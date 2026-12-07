@@ -54,7 +54,8 @@ class ConiveauExtensionsTest(unittest.TestCase):
         # gradient ideal contains a positive power of every variable.
         for name,(_,_,_,_,weights,_) in ROUTES.items():
             xx=sp.symbols('u:'+str(len(weights)));d=3 if name=='Hesse' else 6
-            f=sum((2 if i<2 else 1)*v**(d//w) for i,(v,w) in enumerate(zip(xx,weights)))
+            coeff=(3,1,1,1) if name=='K3-triple' else ((2,2,2) if name=='Hesse' else (2,2,1,1))
+            f=sum(c*v**(d//w) for c,v,w in zip(coeff,xx,weights))
             B=sp.groebner([sp.diff(f,v) for v in xx],*xx)
             self.assertTrue(B.is_zero_dimensional)
             for v,w in zip(xx,weights):self.assertEqual(B.reduce(v**(d//w-1))[1],0)
