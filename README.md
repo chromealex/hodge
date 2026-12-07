@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–22)
+## Current result (stages 1–24)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -24,6 +24,9 @@ An independent experimental mathematics project investigating rational Hodge cla
 - The independent full character census partitions 1296 blocks into twelve symmetry orbits, with eight mixed orbits and 581 additional possible (2,2) directions. Symmetry alone restricts the primitive rational Hodge rank to 222 possible integer values; realization of all values is not established.
 - The full characteristic-zero orbit calculation for the two special surfaces finds 30 additional nonpersistent algebraic directions on each of the fibers t^6=1331/8 and t^6=125/27. The constructed primitive rank is at least 1200 on each; the exact full rational Hodge rank of those fibers is not known.
 
+- Exact scalar period operators for all eight mixed character orbits; three full third-order equations are symmetric squares of Gauss equations. Two elliptic projective comparisons and four ordinary finite-field reductions yield a candidate rational-structure/Schneider argument excluding 270 possible additional directions at both special parameters.
+- Conditional on review of that argument, each special fiber has primitive rational Hodge rank between 1200 and 1481, with 66 symmetry-compatible values. Five mixed orbits remain unresolved. No algebraic correspondence is inferred from period comparisons.
+
 ## Reproduce
 
 Python 3.10+; SymPy 1.14.0 for the cycle computations.
@@ -41,9 +44,10 @@ python3 special_orbits.py
 python3 projectors.py
 python3 type_c_family.py
 python3 exceptional_loci.py
+python3 mixed_periods.py
 python3 -m unittest discover -s tests -v
 ```
 
 The character census uses only the standard library. The cycle certificates use exact symbolic polynomials, Jacobian rings, and good-reduction finite-field witnesses, without floating-point periods.
 
-See [exceptional Hodge ranks](docs/exceptional-loci.md), the [stage 22 handoff](docs/handoff-stage22.md), [relative type-C construction and rank proof](docs/type-c-family.md), the [stage 20 handoff](docs/handoff-stage20.md), [character research notes](docs/research.md), [surface constructions](docs/cycle-constructions.md), [type-C projector and obstruction](docs/type-c-projector.md), [type-C periods and nodal sections](docs/type-c-periods.md), [coordinate-pair sections](docs/pair-sections.md), [three-coordinate sections](docs/triple-sections.md), [cubic-square classification and special cycles](docs/cubic-squares.md), [special orbit ranks and first-order obstructions](docs/special-orbits.md), [rational projectors and elliptic quotient](docs/projectors-elliptic-quotient.md), and the [stage 02](docs/handoff-stage02.md), [stage 04](docs/handoff-stage04.md), [stage 06](docs/handoff-stage06.md), [stage 08](docs/handoff-stage08.md), [stage 10](docs/handoff-stage10.md), [stage 12](docs/handoff-stage12.md), [stage 14](docs/handoff-stage14.md), [stage 16](docs/handoff-stage16.md), and [stage 18](docs/handoff-stage18.md) handoffs for definitions, justification, sources and limitations.
+See [mixed period equations and conditional exclusions](docs/mixed-periods.md), the [stage 24 handoff](docs/handoff-stage24.md), [exceptional Hodge ranks](docs/exceptional-loci.md), the [stage 22 handoff](docs/handoff-stage22.md), [relative type-C construction and rank proof](docs/type-c-family.md), the [stage 20 handoff](docs/handoff-stage20.md), [character research notes](docs/research.md), [surface constructions](docs/cycle-constructions.md), [type-C projector and obstruction](docs/type-c-projector.md), [type-C periods and nodal sections](docs/type-c-periods.md), [coordinate-pair sections](docs/pair-sections.md), [three-coordinate sections](docs/triple-sections.md), [cubic-square classification and special cycles](docs/cubic-squares.md), [special orbit ranks and first-order obstructions](docs/special-orbits.md), [rational projectors and elliptic quotient](docs/projectors-elliptic-quotient.md), and the [stage 02](docs/handoff-stage02.md), [stage 04](docs/handoff-stage04.md), [stage 06](docs/handoff-stage06.md), [stage 08](docs/handoff-stage08.md), [stage 10](docs/handoff-stage10.md), [stage 12](docs/handoff-stage12.md), [stage 14](docs/handoff-stage14.md), [stage 16](docs/handoff-stage16.md), and [stage 18](docs/handoff-stage18.md) handoffs for definitions, justification, sources and limitations.
