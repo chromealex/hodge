@@ -1,6 +1,6 @@
 // Each test module throws on a failing assertion; no external dependencies.
-for (const file of ["test.mjs","weighted-test.mjs","layer-test.mjs","characters-test.mjs","spin-networks-test.mjs","two-plaquettes-test.mjs"]) {
+for (const file of ["test.mjs","weighted-test.mjs","layer-test.mjs","characters-test.mjs","spin-networks-test.mjs","two-plaquettes-test.mjs","theta-spectrum-test.mjs"]) {
   console.log("=== "+file+" ===");
   await import("./"+file);
 }
-console.log("All six Yang-Mills stage suites completed successfully.");
+console.log("All seven Yang-Mills stage suites completed successfully.");
