@@ -1,0 +1,32 @@
+import { Q, add, sub, mul, div, cmp, pow, min, serialize } from "./two-plaquettes.mjs";
+import {damping} from "./transfer-trace.mjs";
+import {lattice,plaquetteEdges} from "./lattice.mjs";
+import { rat, positive, nonnegative, integer, ceilLog2, inverseBandExponent, dyadicBound, bandCertificate, jointTail, rootedTail, choose, regionTail, canonicalLink, faceKey, supportAudit, supportTail, verifyBand, verifySupport, scoreCertificate, verifyScore, curvatureCertificate, verifyCurvature, localConditionalBudget, scalingBudget, mixtureExample } from "./localized-spectrum.mjs";
+
+function runTests(){
+ let passed=0;const T=(n,f)=>{if(!f())throw Error(n);passed++},eq=(a,b)=>cmp(a,b)===0,beta=Q(10n),r=Q(1n,2n),N=200n,c=bandCertificate(beta,N,r);
+ T("local band margin and inverse threshold",()=>eq(c.ratePerHighEdge,sub(damping(beta,201n),Q(80n)))&&c.bandPrefactorDyadicExponent===1n&&c.positiveLocalRate&&verifyBand(beta,N,r,c));
+ T("band ceiling exact and monotone",()=>[Q(1n),Q(1n,2n),Q(2n,3n),Q(1n,3n),Q(1n,8n),Q(3n,25n)].map(inverseBandExponent).join(",")==="0,1,1,2,3,4");
+ T("joint spectral tail prefactor counted only once",()=>{const a=jointTail(c,1n),b=jointTail(c,10n);return a.probabilityDyadicExponent===15n&&b.probabilityDyadicExponent===163n&&b.prefactorDyadicExponent===1n});
+ T("rooted edge animals and volume-free decay",()=>{const a=rootedTail(c,10n);return a.animalDegreeUpper===10&&a.animalDyadicExponent===54n&&a.probabilityDyadicExponent===109n&&cmp(c.rootedClusterRateLower,Q(0n))>0});
+ T("region exact binomial and monotone threshold",()=>{const a=regionTail(c,16n,4n),b=regionTail(c,16n,8n);return choose(16n,4n)===1820n&&a.exactBinomialExponent===11n&&b.probabilityDyadicExponent>a.probabilityDyadicExponent});
+ T("symbolic region budget avoids huge materialization",()=>{const a=regionTail(c,10n**50n,10n**49n);return a.exactBinomialExponent===null&&a.probabilityUpper===null&&a.probabilityDyadicExponent>0n});
+ T("insufficient label cutoff capped at one",()=>{const a=bandCertificate(beta,0n,r);return !a.positiveLocalRate&&eq(jointTail(a,10n).probabilityUpper,Q(1n))});
+ const shape=[4n,4n,4n],z=[0n,0n,0n],S=[{x:z,mu:0,N},{x:z,mu:1,N},{x:[0n,1n,0n],mu:0,N},{x:[1n,0n,0n],mu:1,N}];
+ T("local plaquette union gives smaller removal cost",()=>{const a=supportTail(beta,shape,S,r),b=jointTail(c,4n);return a.support.touchedPlaquettes===13n&&a.support.maximumPlaquettes===16n&&eq(a.removalLogCost,Q(260n))&&a.probabilityDyadicExponent>b.probabilityDyadicExponent&&verifySupport(beta,shape,S,r,a)});
+ T("one-edge support matches uniform certificate",()=>{const a=supportTail(beta,shape,[S[0]],r),b=jointTail(c,1n);return a.support.touchedPlaquettes===4n&&a.probabilityDyadicExponent===b.probabilityDyadicExponent});
+ T("heterogeneous label thresholds",()=>{const a=supportTail(beta,shape,[S[0],{...S[1],N:300n}],r);return eq(a.dampingSum,add(damping(beta,201n),damping(beta,301n)))&&a.support.touchedPlaquettes===7n});
+ T("periodic support counts agree with independent incidence enumeration",()=>{for(const dims of [[2,2,2],[3,4,2],[4,4,4]]){const L=lattice(dims),sel=[0,1,L.edges-1,L.edges-3],ids=new Set(sel),s=sel.map(e=>{const x=Math.floor(e/3);return {x:dims.map((n,i)=>BigInt(Math.floor(x/L.strides[i])%n)),mu:e%3,N:1n}});let P=0;for(let x=0;x<L.sites;x++)for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)if(plaquetteEdges(L,x,i,j).some(e=>ids.has(e)))P++;if(supportAudit(dims.map(BigInt),s).touchedPlaquettes!==BigInt(P))return false}return true});
+ T("huge periodic coordinates exact and duplicate aliases rejected",()=>{const a=10n**60n,s=[a,4n,4n],u={x:[-1n,0n,0n],mu:0,N:1n};if(supportAudit(s,[u]).edges[0].x[0]!==a-1n)return false;try{supportAudit(s,[u,{...u,x:[a-1n,0n,0n]}]);return false}catch{return true}});
+ T("score conditional bridge exact",()=>{const a=scoreCertificate(Q(2n),Q(3n),Q(4n),Q(1n,2n));return eq(a.scoreBudget,Q(48n))&&eq(a.excitedRatioSquaredUpper,Q(48n,49n))&&eq(a.physicalGapRationalLower,Q(1n,49n))&&cmp(a.physicalGapLogLower,a.physicalGapRationalLower)>=0&&a.conditional&&!a.volumeUniformLatticeGapCertified&&verifyScore(Q(2n),Q(3n),Q(4n),Q(1n,2n),a)});
+ T("curvature strong coupling supplies actual hypotheses",()=>{const a=curvatureCertificate(Q(1n,20n));return a.certified&&a.volumeUniformLatticeGapCertified&&!a.score.conditional&&eq(a.weightedCurvatureLower,Q(1n))&&eq(a.stationaryPoincareUpper,Q(1n))&&eq(a.score.excitedRatioSquaredUpper,Q(1n,401n))&&verifyCurvature(Q(1n,20n),Q(1n),a)});
+ T("positive curvature failure is not gap closure",()=>!curvatureCertificate(Q(1n,10n)).certified&&!curvatureCertificate(Q(10n)).volumeUniformLatticeGapCertified);
+ T("all beta local oscillation exact and symbolic",()=>{const a=localConditionalBudget(Q(1n,2n)),b=localConditionalBudget(Q(1000n));return eq(a.groundStateLogOscillation,Q(3n))&&eq(a.stationaryConditionalLogOscillation,Q(6n))&&eq(a.singleLinkPoincareUpper,Q(2048n))&&b.singleLinkPoincareUpper===null});
+ T("local conditionals cannot imply uniform joint Poincare",()=>{const a=mixtureExample(16n,Q(1n,2n)),b=mixtureExample(1024n,Q(1n,2n));return eq(a.jointPoincareLower,Q(1n,4n))&&eq(b.jointPoincareLower,Q(16n))&&eq(a.singleLinkPoincareUpper,b.singleLinkPoincareUpper)&&cmp(b.jointPoincareLower,b.singleLinkPoincareUpper)>0});
+ T("conditional target physical scaling budget",()=>{const a=scalingBudget(Q(2n),Q(1n,100n),Q(1n));return eq(a.requiredCKUpper,Q(49n,4n))&&a.conditional&&!scalingBudget(Q(1n),Q(1n),Q(1n)).certifiedPossibleByRationalCriterion});
+ T("arbitrary superposition projection bound toy algebra",()=>{const a=Q(3n,4n),b=Q(1n,4n),band=Q(3n,4n),p=Q(1n,2n);const compressed=add(mul(a,p),mul(b,p));return eq(compressed,Q(1n,2n))&&cmp(p,div(compressed,band))<=0}); // diagonal A; rank-one Q at 45 degrees
+ T("forged flags or rates rejected",()=>{const a=bandCertificate(beta,N,r);a.volumeUniformLatticeGapCertified=true;if(verifyBand(beta,N,r,a))return false;const b=curvatureCertificate(Q(1n,20n));b.score.excitedRatioSquaredUpper=Q(0n);return !verifyCurvature(Q(1n,20n),Q(1n),b)});
+ T("invalid inputs rejected",()=>[()=>bandCertificate(Q(0n),N,r),()=>bandCertificate(beta,-1n,r),()=>bandCertificate(beta,N,Q(2n)),()=>jointTail(c,0n),()=>regionTail(c,3n,4n),()=>supportTail(beta,shape,[{...S[0],N:-1n}],r),()=>scoreCertificate(beta,Q(0n),Q(1n)),()=>curvatureCertificate(beta,Q(0n)),()=>mixtureExample(1n,Q(1n))].every(fn=>{try{fn();return false}catch{return true}}));
+ return {status:"PASS",passed};
+}
+console.log(JSON.stringify(runTests(),null,2));
