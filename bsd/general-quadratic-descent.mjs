@@ -146,4 +146,27 @@ function selftest(){
  const C=squareclasses(R,F.K,F.C,F.U,F.G,new Map());ck(C.classes?.length>0,"ideal squareclass control");
  return {squareRootFields:5,norm:pack(R),classes:C.classes.length}
 }
-export {run,verifyReport,selftest,summary,normRep,squareclasses,fieldSquareRoot,pencil,transformModel,reconstruct,lift};
+
+function positiveControl(s36,s39){
+ const n=7747,o=s36.rows.find(r=>r.n===n),r=s39.rows.find(r=>r.n===n),old=r.trials.find(t=>t.hit),ps=primesTo(10000),q=prepareMore(o,512,ps,2,2).queue[old.j];
+ ck(same(q.T,r.hitModel),"control chart");
+ const F=unitsAndClasses(61),R=normRep(q.T.reduction.quartic.map(BigInt),F.K,F.C,F.U);
+ ck(R,"control norm representation");
+ const C=squareclasses(R,F.K,F.C,F.U,F.G,new Map());
+ ck(!C.skipped,"control squareclasses");
+ const [a,b]=old.hit.parameters.map(BigInt);
+ for(const c of C.classes){
+  const beta=fd(F.K,[qe(R.A,a,b),qe(R.B,a,b),1n],[...c.gamma.map(BigInt),1n]),z=fieldSquareRoot(F.K,beta);
+  if(!z)continue;
+  const T=transformModel(R,F.K,c,n,ps);if(!T)continue;
+  const M=T.reduction.matrix.map(BigInt);let x=M[3]*z[0]-M[1]*z[1],y=-M[2]*z[0]+M[0]*z[1];
+  [x,y]=pair(x,y);
+  const h=reconstruct(n,q,R,F.K,T,x,y);
+  if(!h||!same(h.point,r.points.at(-1)))continue;
+  const cert=certificate(n,[r.points[0],h.point]);ck(cert.lower===2&&cert.upper===2,"control rank");
+  return {n,radicand:61,gamma:c.gamma,parameters:h.parameters,squareRoot:h.squareRoot,point:h.point,rank:cert.lower}
+ }
+ throw Error("positive norm reconstruction control")
+}
+
+export {run,verifyReport,selftest,positiveControl,summary,normRep,squareclasses,fieldSquareRoot,pencil,transformModel,reconstruct,lift};
