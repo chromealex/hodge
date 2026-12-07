@@ -44,7 +44,7 @@ function run(s36,s38,H=8192,B=512,R=2,K=2,ns=null){
   const {stats,queue}=prepareMore(o,B,ps,R,K),trials=[],points=r.points.slice();let rank=1,found=false,L=0,hitModel=null;
   for(const h of stages(H)){
    for(let j=0;j<queue.length;j++){
-    const q=queue[j];if(h===4096&&q.origin==="stage38")continue;
+    const q=queue[j];if(h===4096&&B===512&&q.origin==="stage38")continue;
     const t=search(r.n,q.M,q.S,q.T,h,L);trials.push({j,height:h,lowerHeight:L,tested:t.tested,roots:t.roots,hit:t.hit});
     if(t.hit){points.push(t.hit.witness.point);const cert=certificate(r.n,points);ck(cert.lower===2&&cert.upper===2,"rank jump");rank=2;found=true;hitModel=q.T;break}
    }
@@ -60,7 +60,7 @@ function verifyReport(s36,s38,result,ns=null){
  for(let i=0;i<old.length;i++){const o=old[i],r=result.rows[i],pre=certificate(o.n,o.points);ck(pre.lower===1&&pre.upper===2&&r.previousRank===1&&same(o.points,r.points.slice(0,o.points.length)),"prefix");
   const {stats,queue}=prepareMore(prior.get(o.n),B,ps,R,K);ck(same(stats,r.stats),"model accounting");let ti=0,L=0,found=null;
   for(const h of stages(H)){
-   for(let j=0;j<queue.length;j++){const q=queue[j];if(h===4096&&q.origin==="stage38")continue;
+   for(let j=0;j<queue.length;j++){const q=queue[j];if(h===4096&&B===512&&q.origin==="stage38")continue;
     const t=r.trials[ti++];ck(t&&t.j===j&&t.height===h&&t.lowerHeight===L&&Number.isSafeInteger(t.tested)&&Number.isSafeInteger(t.roots)&&t.tested>=t.roots&&t.roots>=0,"trial accounting");
     if(t.hit){const [a,b]=t.hit.parameters;ck(Number.isInteger(a)&&Number.isInteger(b)&&a>=0&&a<=h&&Math.abs(b)<=h&&(!L||Math.max(a,Math.abs(b))>L)&&gcd(BigInt(a),BigInt(b))===1n&&t.roots>=1&&same(q.T,r.hitModel),"hit model/bounds");
      const proof=hit(r.n,q.M,q.S,q.T,BigInt(a),BigInt(b));ck(proof&&same(proof,t.hit),"witness replay");found=proof.witness.point;break}
