@@ -205,4 +205,4 @@ function selftest(){
  checkTransform(g,R);return true
 }
 
-export {run,verifyReport,selftest};
+export {run,verifyReport,selftest,improve,primesTo,checkTransform};
