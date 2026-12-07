@@ -1,0 +1,10 @@
+import {readFileSync} from "node:fs";
+import {checkEta,build,tunnell} from "./sha-analytic.mjs";
+import {selmer} from "./large-census.mjs";
+const read=n=>JSON.parse(readFileSync(new URL(n,import.meta.url),"utf8"));
+checkEta();
+const s6=read("./stage06.json"),s7=read("./stage07.json"),s9=read("./stage09.json"),saved=read("./stage14.json");
+const result=build(s6.limit,s6,s7,s9,selmer);
+if(JSON.stringify(result)!==JSON.stringify(saved))throw Error("analytic Sha replay mismatch");
+for(const r of result.rows.filter(r=>r[0]<=1000))if(r[2]*2!==tunnell(r[0]))throw Error("direct count");
+console.log(JSON.stringify({...result.summary,tests:"PASS"},null,2));
