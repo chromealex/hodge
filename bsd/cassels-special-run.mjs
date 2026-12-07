@@ -1,0 +1,10 @@
+import {readFileSync} from "node:fs";
+import {classify,test} from "./cassels-special.mjs";
+import {monsky} from "./bsd.mjs";
+const read=name=>JSON.parse(readFileSync(new URL(name,import.meta.url),"utf8"));
+test();
+const result=classify(read("./stage06.json")),saved=read("./stage07.json");
+if(JSON.stringify(result)!==JSON.stringify(saved))throw Error("Cassels certificate replay mismatch");
+for(const r of result.rows)if(monsky(r.n).upper!==2)throw Error("invalid Monsky hypothesis");
+const {rows,...summary}=result;
+console.log(JSON.stringify({...summary,tests:"PASS"},null,2));
