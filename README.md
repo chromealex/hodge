@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–18)
+## Current result (stages 1–20)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -18,7 +18,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - Exact characteristic-zero orbit ranks: 180 type-C directions at t^6=1331/8 and all 360 at t^6=125/27, giving a constructed span of all 1170 persistent primitive directions on the latter special fiber. Both original surface classes fail the first-order Hodge condition in the Dwork direction; their type-C projections do not.
 - Explicit rational projector onto all 360 type-C directions (936 nonzero group coefficients), with a rank-four rational character-pair target. A conditional one-seed criterion reduces generic algebraicity to one nonzero relative algebraic cycle using irreducible monodromy and coordinate symmetries.
 - An explicit degree-432 finite torus quotient for the target pair, birational to an elliptic fibration over a three-dimensional torus. Surfaces whose image in this base is at most one-dimensional cannot contribute to that target pair, using the earlier pair-section exclusion.
-- Generic type-C algebraicity on deformed fibers remains open in this project; generic constructive coverage remains 810/1170. The mathematical arguments have not received independent review; novelty is not established.
+- A third explicit relative complete-intersection family of degree 12 over the cubic cover r^3-3t^2r-2=0 realizes type C. Its Fermat symmetry orbit spans all 360 missing directions, and a symbolic rank-two minor independently certifies the rank on every nonzero finite smooth fiber.
+- The constructed persistent primitive rank is now 1170/1170, subject to independent review of the cycle-class and earlier census arguments. This is a candidate proof for very general members of this particular sextic pencil, not the general Hodge conjecture or all extra Hodge classes on exceptional fibers. Novelty is not established.
 
 ## Reproduce
 
@@ -35,9 +36,10 @@ python3 triple_sections.py
 python3 cubic_squares.py
 python3 special_orbits.py
 python3 projectors.py
+python3 type_c_family.py
 python3 -m unittest discover -s tests -v
 ```
 
 The character census uses only the standard library. The cycle certificates use exact symbolic polynomials, Jacobian rings, and good-reduction finite-field witnesses, without floating-point periods.
 
-See [character research notes](docs/research.md), [surface constructions](docs/cycle-constructions.md), [type-C projector and obstruction](docs/type-c-projector.md), [type-C periods and nodal sections](docs/type-c-periods.md), [coordinate-pair sections](docs/pair-sections.md), [three-coordinate sections](docs/triple-sections.md), [cubic-square classification and special cycles](docs/cubic-squares.md), [special orbit ranks and first-order obstructions](docs/special-orbits.md), [rational projectors and elliptic quotient](docs/projectors-elliptic-quotient.md), and the [stage 02](docs/handoff-stage02.md), [stage 04](docs/handoff-stage04.md), [stage 06](docs/handoff-stage06.md), [stage 08](docs/handoff-stage08.md), [stage 10](docs/handoff-stage10.md), [stage 12](docs/handoff-stage12.md), [stage 14](docs/handoff-stage14.md), [stage 16](docs/handoff-stage16.md), and [stage 18](docs/handoff-stage18.md) handoffs for definitions, justification, sources and limitations.
+See [relative type-C construction and rank proof](docs/type-c-family.md), the [stage 20 handoff](docs/handoff-stage20.md), [character research notes](docs/research.md), [surface constructions](docs/cycle-constructions.md), [type-C projector and obstruction](docs/type-c-projector.md), [type-C periods and nodal sections](docs/type-c-periods.md), [coordinate-pair sections](docs/pair-sections.md), [three-coordinate sections](docs/triple-sections.md), [cubic-square classification and special cycles](docs/cubic-squares.md), [special orbit ranks and first-order obstructions](docs/special-orbits.md), [rational projectors and elliptic quotient](docs/projectors-elliptic-quotient.md), and the [stage 02](docs/handoff-stage02.md), [stage 04](docs/handoff-stage04.md), [stage 06](docs/handoff-stage06.md), [stage 08](docs/handoff-stage08.md), [stage 10](docs/handoff-stage10.md), [stage 12](docs/handoff-stage12.md), [stage 14](docs/handoff-stage14.md), [stage 16](docs/handoff-stage16.md), and [stage 18](docs/handoff-stage18.md) handoffs for definitions, justification, sources and limitations.
