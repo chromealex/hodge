@@ -1,0 +1,75 @@
+# Stage 23 — gauge-invariant Hessian obstruction and complete physical observables
+
+Scope: pure SU(2), finite periodic spatial or Euclidean lattice. The first result concerns the Hessian at the trivial configuration of a specified smooth, gauge-invariant interaction decomposition. The second gives a complete finite generator algebra for gauge-invariant continuous observables on each spatial torus and conditional full-spectrum witnesses. Neither is a construction of a positive continuum mass, or a proof that a mass gap is absent. No novelty or formal verification claim.
+
+## 1. Exact gauge identity at the trivial configuration
+
+Use positively oriented links e=(x,x+e_mu) and exponential algebra coordinates U_e=exp(A_e) with A_e imaginary. Suppose a real C2 interaction Phi_S depends on a nonempty finite declared support S of links and is individually invariant under arbitrary vertex gauge transformations. The derivative of Phi_S at the identity is zero: constant global conjugation acts on each imaginary color vector by the adjoint SO(3) representation, and there is no nonzero invariant real linear functional on that representation. Let H_S be its real symmetric Hessian in counting Euclidean coordinates at the identity. Differentiating gauge invariance first along g_x=exp(s v_x), then in a link-field direction at the identity, gives
+    H_S (d0 v)|S = 0.
+The mixed derivative of the transformed coordinates contributes only a first derivative of Phi_S, which vanishes. The sign of d0 is immaterial. This is the infinitesimal Ward identity at the trivial configuration, and does not assume Phi_S is a single Wilson loop. Sum over the interactions (finite or with absolute convergence of the Hessian sums) to obtain H d0=0.
+
+For an individual Wilson loop, the second-order expansion gives the exact Hessian of c(1-s(U_loop)) as c times the outer product of its signed link-occurrence current with itself, tensored with the color identity. Thus its norm is |c| sum_e current_e^2. The current is a divergence-free integral one-cycle, including repeated or reversed traversals. The implementation uses this formula only at the identity.
+
+## 2. A local interaction bound excluding a uniform transverse Hessian mass
+
+Let the lattice dimension be d=3 or 4 and its periodic extents >=2. A support S is called nonwinding if its unoriented edge graph lifts consistently to integer lattice coordinates in each connected component: assign integer vectors l(x), with l(y)-l(x)=e_mu for every positive supported edge from x to y. This is equivalent to zero net integer displacement along every closed walk in S; contractible plaquette cycles are allowed. The lift test is implemented by graph traversal with consistency checks, including edges across the periodic seam. It does not merely test whether the graph is a forest.
+
+For any collection of constant direction-color vectors b_mu, the field A_e=b_mu on a lifted component is a restricted gradient: take the vertex potential v_x=sum_mu l(x)_mu b_mu. Different components may use different b_mu, since their vertex sets are disjoint and the potential extends arbitrarily to the rest of the finite lattice. Therefore H_S annihilates this entire subspace of piecewise constant direction fields.
+
+Assume all nonzero-Hessian terms have nonwinding support. Define the local weighted Hessian budget
+    J=max_e sum_{S contains e} |S|^2 ||H_S||.
+Consider a nonzero torus momentum p=(2 pi/L) e_i along a longest axis of length L, and a transverse plane wave A_(x,mu)=b_mu exp(i p dot x), with b_i=0 and some other b_mu nonzero. We use the complexification of the real Hessian. This field is orthogonal to the range of the periodic gradient, because its discrete divergence vanishes. In each lifted component of S choose a root x_0 and subtract the constant field b_mu exp(i p dot x_0). The subtraction is in the kernel of H_S. Each base vertex of a supported edge is joined to its root by a simple path of length <=|S|. The phase along the lift agrees with the periodic phase since p is a torus momentum. Thus the remainder at edge e has norm <=|b_mu| |p| |S|, by |exp(i u)-1|<=|u|. Selfadjointness and the kernel property give
+    |<A,H_S A>| <= ||H_S|| |p|^2 |S|^2 sum_(e in S) |A_e|^2.
+Summing and using the definition of J gives
+    |<A,H A>|/||A||^2 <= J |p|^2 = 4 pi^2 J/L^2.
+The real and imaginary parts are real transverse fields, and their Rayleigh quotients average to that of the complex field with nonnegative norm weights. At least one nonzero real transverse field has Rayleigh quotient <= the same upper bound. Thus the infimum of the full Hessian Rayleigh quotient on the transverse subspace is <=4 pi^2 J/L^2, even if the Hessian is not positive. For a sequence of increasing boxes, uniformly bounded J rules out a uniformly positive transverse Hessian at the identity. No translation invariance of the decomposition is required.
+
+For the bare Wilson action c=beta per elementary face, each term has |S|=4 and ||H_S||=4 beta, and each link meets 2(d-1) faces. Hence J=128(d-1) beta; the general upper is loose compared to the exact free spectrum of Stage 20. The result also applies to a smooth blocked action satisfying the stated decomposition and Hessian norm hypothesis; Stage 16 controls sup norms of a small class, NOT their Hessians, and does not automatically supply this derivative hypothesis. A winding-loop term (e.g. a Polyakov-type holonomy) can violate the lift condition, and the bound does not apply to it. A nonlocal transverse projector can also evade the locality assumption: on the periodic linear algebra field space, the orthogonal projection P_T onto the complement of gradients satisfies P_T d0=0 and has eigenvalue 1 on that complement. Thus the linear Ward identity alone is not a no-mass theorem. This example only concerns a linear Hessian; we do not construct a nonlinear gauge-invariant action realizing it.
+
+In particular the bound is NOT an upper bound on a physical Hamiltonian gap. A local quadratic mass term for the gauge potential is not the same as the positive gap of gauge-invariant states. Gauge-fixed Hessians, nonlocal effective interactions and composite color-neutral spectra are distinct. At weak coupling the interaction derivatives may also grow with beta; the uniform-J hypothesis must be justified for any scale limit. Stage 21/22 do not supply such a hypothesis for the full weak-coupling trajectory. The result explains why adding a local gauge-potential mass term to the bare action would not establish the Clay problem.
+
+## 3. Complete gauge-invariant observables at finite spatial volume
+
+On the connected spatial graph choose a maximal spanning tree and root. Gauge-transform all tree links to identity using the ordered root-to-vertex path products (as in Stage 18). The remaining M-V+1 group variables Q_i are the based holonomies of the fundamental tree loops, transformed by common conjugation under the residual root gauge group. Every orbit intersects tree gauge, and two tree-gauge fields are gauge-equivalent exactly when their tuples are simultaneously conjugate: a gauge transformation preserving identity on the tree must be constant. Consequently the compact physical configuration quotient is homeomorphic to the tuple quotient by common conjugation.
+
+For SU(2) write Q_i=a_i+v_i with imaginary v_i in R^3. Consider the real scalar traces
+    s(Q_i), s(Q_i Q_j) for i<j, s(Q_i Q_j Q_k) for i<j<k.
+They are Wilson loop traces, allowing concatenations of based loops and hence repeated links; no restriction to elementary plaquettes. They determine the scalars a_i and all inner products v_i dot v_j (diagonal entries are 1-a_i^2; off-diagonal entries are a_i a_j-s(Q_i Q_j)). The triple scalar trace is
+    a_i a_j a_k - a_k v_i dot v_j - a_i v_j dot v_k
+                 - a_j v_i dot v_k - (v_i cross v_j) dot v_k.
+It therefore determines the oriented triple products too. If two tuples agree in the listed traces, their vector Gram matrices agree. The map sending one set of imaginary vectors to the other extends to an orthogonal map on R^3: equality of Gram matrices makes the linear map on their spans well-defined and isometric. If the span has rank three, equality of a nonzero triple product forces determinant +1. For smaller rank choose its extension on the orthogonal complement to have determinant +1. Every such rotation is an SU(2) conjugation. The listed traces thus separate ALL physical orbits, including degenerate commuting tuples. Pair traces alone do not generally suffice (the code tests opposite triple orientations with identical pair traces).
+
+The real algebra generated by these finite traces and constants is dense in continuous real functions of the compact quotient by Stone-Weierstrass. Its complexification is dense in the physical Hilbert space: continuous functions are dense in L2 of compact product Haar, and Haar averaging over vertex gauges projects them to continuous invariant functions. The same density holds for the ground-state measure h^2 dU of Stage 01, since h is continuous, strictly positive, bounded and bounded away from zero in each finite volume. Note that the number of generators and their spatial support can grow with the volume, and polynomials have unbounded degree; this is not a claim that a finite number of vectors spans the full Hilbert space.
+
+Let A=T_phys/lambda0 be the normalized positive transfer and h the normalized vacuum. For every real trace polynomial F center it by subtracting <h,M_F h> and let v_F=M_(F-centered) h. These vectors have dense linear span in h^perp in the physical Hilbert space, by the density argument and the unitary ground-state transform. Suppose every such F has vacuum-subtracted autocorrelation
+    0 <= <v_F,A^n v_F> <= C_F q^n, 0<q<1,
+with the SAME q, while C_F may depend on the observable and fixed spatial volume but not n. For any excited eigenvector psi with eigenvalue r there exists such F with <psi,v_F>!=0 by density. Positivity of A and the spectral theorem give
+    |<psi,v_F>|^2 r^n <= <v_F,A^n v_F>.
+Take nth roots and n->infinity to get r<=q. This applies to every excited state, including winding and other sectors that a few local Wilson loops may miss. If the q bound is uniform across volumes (and suitably scaled with temporal spacing), it is a sufficient physical-gap criterion. No such weak-coupling correlation bound is proved here. In particular Stage 19 bounds bad-plaquette events, not these autocorrelations.
+
+## 4. A finite-observable spectral certificate with a full excited trace remainder
+
+At any fixed integer time n>=1 use the positive compact trace-class operator B=A^n restricted to h^perp. Select finitely many linearly independent centered observable states v_i (for example trace polynomials). Let G_ij=<v_i,v_j> be their real Gram matrix and C_ij=<v_i,B v_j> their real autocorrelation matrix. Then G>0 and 0<=C<=G. A supplied q in [0,1] with C<=q G proves that the compression of B onto their span has norm <=q, by the Rayleigh quotient with metric G. In an orthonormal basis the compressed matrix is G^(-1/2) C G^(-1/2), so its trace is
+    c=tr(G^-1 C).
+This identity does not require the v_i to be orthogonal.
+
+Now require an independent rigorous upper bound R on the ENTIRE excited trace tr B (equivalently tr A^n -1). Write P for the orthogonal projector onto the chosen span within h^perp. Positivity and the trace identity give
+    ||(I-P) B (I-P)|| <= tr((I-P)B(I-P)) <= R-c.
+There is no inference of small omitted norm from a small observed compression. The trace bound must include every physical state. If R<c the input data are inconsistent. The positive-form Cauchy-Schwarz bound across the two complementary subspaces implies for any x in ran(P), y in its orthogonal complement
+    <x+y,B(x+y)> <= (sqrt(q)||x||+sqrt(R-c)||y||)^2
+                  <= (q+R-c)(||x||^2+||y||^2).
+Thus the full excited operator norm is bounded by
+    r_full^n <= min(1,R,q+R-c) = r_upper,
+where the bound by R uses positivity and the full trace directly. A lower trial bound is max_i C_ii/G_ii. If r_upper<1 and n a<=L_phys with L_phys>0, the actual physical lattice gap satisfies
+    Delta >= -log(r_upper)/L_phys >= (1-r_upper)/L_phys.
+The rational last inequality is the certificate output; zero r_upper is interpreted by a limiting logarithmic expression. This is conditional on the actual physical moment and trace inputs. In finite volume the trace is finite by Stage 01; obtaining a sufficiently tight upper bound uniformly in volume and the continuum trajectory is a separate, unsolved problem. Normalization by the actual ground eigenvalue matters. The raw partition function, an approximate coarse transfer, or a trace only on the chosen subspace cannot replace R.
+
+For exact rational example data G=[[1,1],[1,2]], C=[[1/4,1/4],[1/4,3/8]], q=1/4, R=7/16, L_phys=2, the compressed trace is 3/8, complement norm <=1/16, full ratio <=5/16 and the conditional lower bound is 11/32. This is a hypothetical matrix certificate, NOT evaluated Wilson correlation data. A second example with one visible ratio 1/100 and total excited trace upper 1 leaves complement bound 99/100 and fails to certify a positive full gap. It illustrates the hidden-mode obstruction of Stage 17.
+
+The implementation verifies exact rational Gram positivity, moment positivity, C<=G and C<=qG by rational Schur-complement elimination; a zero diagonal pivot in a positive semidefinite matrix requires the rest of that row to vanish. It computes the captured trace by rational inverse and replays the certificate. Approximate floating Monte Carlo data or interval estimates require an additional rigorous outward matrix/trace enclosure; this implementation does not supply one. The complete-observable theorem above supplies a rigorous target for an alternative correlation proof, and the trace remainder method supplies a quantitative target for a finite truncation, not an actual new weak-coupling gap.
+
+## 5. Verification and limitations
+
+Geometry routines check periodic support lifts, Wilson-loop currents, tree gauges and signature invariance. The complete-generator proof uses SU(2) quaternion geometry; its numeric tests are only diagnostics. The Hessian bounds and spectral conditional matrices use exact BigInt arithmetic. All new code remains in yang-mills/. Independent review and Lean proof remain open. No new unconditional physical-gap interval, infrared entrance, nonperturbative running-coupling theorem, continuum reconstruction, or Clay solution.
+
+References: PROOF.md (physical transfer and vacuum); PROOF-04.md (representation basis and physical subspace); PROOF-17.md (full-space spectral bridge); PROOF-20.md (free transverse spectrum); PROOF-21.md and PROOF-22.md (local gauge-fixed integration). Related Wilson-loop coordinates: R. Loll, Independent SU(2)-loop variables, Nuclear Physics B 368 (1992), 121–142, https://dspace.library.uu.nl/handle/1874/7500 . The arguments here explicitly prove the finite-graph separation and conditional trace bound instead of relying on a global continuum gauge section.
