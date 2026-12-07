@@ -84,8 +84,8 @@ function localization(F,p,m,w){
  return Number(mod(-mod(X,M)*mod(Z/scale,M)*inv(Y,M)*inv(BigInt(m),M),M))
 }
 
-function witness(n,points){
- const p=choosePrime(n),m=groupOrder(n,p);
+function witness(n,points,p=choosePrime(n)){
+ const m=groupOrder(n,p);
  const F=points.map(t=>formalPoint(n,parsePoint(n,t),p,m)),w=Math.min(...F.map(t=>t.valuation)),M=p**3;
  const logs=F.map(t=>localization(t,p,m,w));
  if(logs.every(x=>x%p===0))throw Error("nonprimitive localization");

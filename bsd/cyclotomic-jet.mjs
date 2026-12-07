@@ -201,4 +201,4 @@ function run(s2,s20,s22,maxN=1000){
  return {summary,baseWeights:B.weights,rows}
 }
 
-export {base,character,twisted,jet,selftest,run};
+export {base,character,twisted,jet,centerCheck,sameReduction,selftest,run};
