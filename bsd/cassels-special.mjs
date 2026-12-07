@@ -52,7 +52,7 @@ function classify(prior){
       const prime=ps.length===1?primeCheck(n):null;
       if(prime&&prime.nondegenerate!==nondegenerate)throw Error("class number/prime mismatch "+n);
       out.push({n,primes:ps,h,valuation2:v,h8,centralZero,nondegenerate,prime,
-        conclusion:nondegenerate?"rank0_sha2primary_order4":centralZero?"unresolved_rank0_or2":"rank0_sha2primary_contains_C4xC4"})
+        conclusion:nondegenerate?"rank0_sha2primary_order4":centralZero?"pairing_inconclusive_rank_0_to_2":"rank0_sha2primary_contains_C4xC4"})
     }
   }
   out.sort((a,b)=>a.n-b.n);

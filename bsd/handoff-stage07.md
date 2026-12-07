@@ -12,13 +12,13 @@ The class group of Q(sqrt(-n)) has k nontrivial cyclic 2-primary factors and exa
 For primes, independently verify two equivalent criteria from Theorem 3: the quartic symbol 2^((p-1)/4) mod p equals (-1)^((p-9)/8), and the integer v in p=u²+8v² is odd.
 
 ## Higher-descent interpretation
-An alternating form on a two-dimensional F2 space is either nondegenerate or identically zero. Its radical is the image of 4-Selmer modulo rational 2-torsion (Cassels). In the degenerate case with nonzero L(E,1), Kolyvagin gives rank zero and finite Sha, and the pure 2-Selmer group is Sha[2]. Both independent Sha[2] classes then lift under multiplication by 2 from Sha[4]. Consequently Sha[2^infty] contains C4 x C4. This conclusion does not determine the full 2-primary order. In the degenerate case with vanishing L(E,1), the pairing alone does not distinguish rank 2 from rank 0 with deeper Sha; do not conclude rank 2.
+An alternating form on a two-dimensional F2 space is either nondegenerate or identically zero. Its radical is the image of 4-Selmer modulo rational 2-torsion (Cassels). In the degenerate case with nonzero L(E,1), Kolyvagin gives rank zero and finite Sha, and the pure 2-Selmer group is Sha[2]. Both independent Sha[2] classes then lift under multiplication by 2 from Sha[4]. Consequently Sha[2^infty] contains C4 x C4. This conclusion does not determine the full 2-primary order. In the degenerate case with vanishing L(E,1), the pairing alone gives only 0 <= rank <= 2. Rank 1 is not excluded without additional input, such as a suitable algebraic parity theorem or finiteness of Sha. Do not conclude rank 2.
 
 ## Results
 2634 parameters in the specialized domain (2384 prime, 250 composite).
 - Nondegenerate: 1326, all rank 0 with Sha[2^infty]=C2 x C2.
 - Degenerate with nonzero central L-value: 1018, rank 0 with Sha[2^infty] containing C4 x C4.
-- Degenerate with zero central value: 290, not resolved by the pairing.
+- Degenerate with zero central value: 290, not resolved by the pairing (this includes 7 curves independently certified in Stage 05).
 - Nondegenerate with zero central value: 0; would require separate mathematical and computational audit if nonempty.
 
 All class numbers, valuations, prime criterion witnesses and classifications are saved. Executed independent signed reduced-form enumeration for squarefree n=1 mod 4 below 1000, known class-number regression cases, and all prime quartic/norm parity cross-checks. The Node CLI additionally verifies the Monsky hypothesis for every row. Node replay is pending.
