@@ -8,18 +8,28 @@ from mixed_periods import D, Z, gauss, normal, pull_normal, symmetric_square_che
 
 S, W = sp.symbols('s w')
 SIGMA = (4, 5, 2, 3, 0, 1)
-# Negative rational CM coordinates from Errthum, arXiv:0711.4316v2,
-# Table 2, pp. 28-29; normalized by (-4,-24,-3) -> (0,1,infinity).
-NEGATIVE_CM = {
-    -84: Q(-2**2*7**2, 3**3),
-    -168: Q(-7**2*11**4, 5**6),
-    -51: Q(-7**4, 2**10),
-    -372: Q(-2**2*7**4*19**4*31**2, 3**3*5**6*11**6),
-    -408: Q(-7**4*11**4*31**4, 3**6*5**6*17**3),
-    -123: Q(-7**4*19**4, 2**10*5**6),
-    -147: Q(-11**4*23**4, 2**10*3**3*5**6*7),
-    -267: Q(-7**4*31**4*43**4, 2**16*5**6*11**6),
-}
+# Absolute values in Errthum, arXiv:0711.4316v2, Table 2, pp. 28-29.
+# Signs in that table do not agree with the stated normalization s=1-t_Elkies.
+# Absolute values suffice for exclusion; inclusion needs a signed primary witness.
+CM_NORMS = {
+    -4: Q(0), -24: Q(1),
+    -40: Q(3**7,5**3), -52: Q(2**2*3**7,5**6),
+    -19: Q(3**7,2**10), -84: Q(2**2*7**2,3**3),
+    -88: Q(3**7*7**4,5**6*11**3), -100: Q(2**4*3**7*7**4*5,11**6),
+    -120: Q(7**4,3**3*5**3), -132: Q(2**4*11**2,5**6),
+    -148: Q(2**2*3**7*7**4*11**4,5**6*17**6),
+    -168: Q(7**2*11**4,5**6), -43: Q(3**7*7**4,2**10*5**6),
+    -51: Q(7**4,2**10), -228: Q(2**6*7**4*19**2,3**6*5**6),
+    -232: Q(3**7*7**4*11**4*19**4,5**6*23**6*29**3),
+    -67: Q(3**7*7**4*11**4,2**16*5**6), -75: Q(11**4,2**10*3**3*5),
+    -312: Q(7**4*23**4,5**6*11**6),
+    -372: Q(2**2*7**4*19**4*31**2,3**3*5**6*11**6),
+    -408: Q(7**4*11**4*31**4,3**6*5**6*17**3),
+    -123: Q(7**4*19**4,2**10*5**6), -147: Q(11**4*23**4,2**10*3**3*5**6*7),
+    -163: Q(3**11*7**4*19**4*23**4,2**10*5**6*11**6*17**6),
+    -708: Q(2**8*7**4*11**4*47**4*59**2,5**6*17**6*29**6),
+    -267: Q(7**4*31**4*43**4,2**16*5**6*11**6),
+}  # The 27th point, discriminant -3, is at infinity.
 
 
 def shimura_coordinate(z):
@@ -78,22 +88,36 @@ def adjoint_check():
 
 
 def cm_comparison():
-    rows=[]
-    for z in (Q(1331,8),Q(125,27)):
-        s=shimura_coordinate(z)
-        if s>=0 or s in NEGATIVE_CM.values():
-            raise ValueError('negative CM exclusion failed')
-        # Absolute values alone do NOT suffice for the second parameter.
-        rows.append({'z':str(z),'s':str(s),'negative_cm_table_match':False,
-                     'absolute_value_equals_positive_CM_minus120':abs(s)==Q(7**4,3**3*5**3)})
-    return rows
+    z1,z2=Q(1331,8),Q(125,27)
+    s1,s2=map(shimura_coordinate,(z1,z2))
+    if len(CM_NORMS)!=26 or abs(s1) in CM_NORMS.values():
+        raise ValueError('first CM norm exclusion failed')
+    # Elkies, math/0005160, section 3.4, and Yang 2014, Lemma 10:
+    # t_Elkies = 1+135*x^4+324*x^5+540*x^6, w5(x)=(42-55*x)/(55+300*x).
+    # At the fixed point x=7/30 the image is CM (discriminant -120).
+    x=Q(7,30)
+    w5=(42-55*x)/(55+300*x)
+    elkies=1+135*x**4+324*x**5+540*x**6
+    if w5!=x or elkies!=Q(5776,3375) or 1-elkies!=s2:
+        raise ValueError('signed CM fixed-point witness failed')
+    if abs(s2)!=CM_NORMS[-120]:
+        raise ValueError('CM norm cross-check failed')
+    return [{'z':str(z1),'s':str(s1),'elkies_coordinate':str(1-s1),
+             'cm':False,'certificate':'no absolute value match in complete rational CM list'},
+            {'z':str(z2),'s':str(s2),'elkies_coordinate':str(elkies),'cm':True,
+             'cm_discriminant':-120,'w5_fixed_point':str(x)}]
 
 
 def bounds():
-    ranks=sorted({1200+e+15*b+120*c+20*f for e,b,c,f in product(range(2),range(3),range(2),range(3))})
-    return {'lower_bound':ranks[0],'upper_bound':ranks[-1],
-            'additional_excluded_capacity':90,'remaining_capacity':ranks[-1]-ranks[0],
-            'symmetry_compatible_ranks':ranks,'conditional':True}
+    increments={e+15*b+120*c+20*f for e,b,c,f in product(range(2),range(3),range(2),range(3))}
+    rows=[]
+    for z,known,extra in (('1331/8',1200,0),('125/27',1290,90)):
+        ranks=sorted(known+i for i in increments)
+        rows.append({'z':z,'hodge_lower_bound':known,'hodge_upper_bound':ranks[-1],
+                     'algebraic_lower_bound':1200,'rank90_hodge_contribution':extra,
+                     'remaining_capacity':ranks[-1]-known,
+                     'symmetry_compatible_ranks':ranks,'conditional':True})
+    return rows
 
 
 def certificate():
