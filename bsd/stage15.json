@@ -1,0 +1,635 @@
+{
+  "targets": [
+    113,
+    337,
+    409,
+    482,
+    521,
+    569,
+    577,
+    593,
+    706,
+    802,
+    809,
+    857,
+    881,
+    898,
+    939,
+    953
+  ],
+  "caseCount": 36,
+  "cases": [
+    {
+      "n": 17,
+      "basis": 1,
+      "kind": "nondegenerate_control",
+      "ds": [
+        1,
+        2,
+        2
+      ],
+      "coefficients": [
+        "578",
+        "0",
+        "0",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "n": 17,
+      "basis": 2,
+      "kind": "nondegenerate_control",
+      "ds": [
+        1,
+        17,
+        17
+      ],
+      "coefficients": [
+        "68",
+        "0",
+        "0",
+        "0",
+        "17"
+      ]
+    },
+    {
+      "n": 41,
+      "basis": 1,
+      "kind": "rank_two_control",
+      "ds": [
+        1,
+        2,
+        2
+      ],
+      "coefficients": [
+        "3362",
+        "0",
+        "0",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "n": 41,
+      "basis": 2,
+      "kind": "rank_two_control",
+      "ds": [
+        1,
+        41,
+        41
+      ],
+      "coefficients": [
+        "164",
+        "0",
+        "0",
+        "0",
+        "41"
+      ]
+    },
+    {
+      "n": 113,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        2,
+        2
+      ],
+      "coefficients": [
+        "25538",
+        "0",
+        "0",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "n": 113,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        113,
+        113
+      ],
+      "coefficients": [
+        "452",
+        "0",
+        "0",
+        "0",
+        "113"
+      ]
+    },
+    {
+      "n": 337,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        2,
+        2
+      ],
+      "coefficients": [
+        "227138",
+        "0",
+        "0",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "n": 337,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        337,
+        337
+      ],
+      "coefficients": [
+        "1348",
+        "0",
+        "0",
+        "0",
+        "337"
+      ]
+    },
+    {
+      "n": 409,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        2,
+        2
+      ],
+      "coefficients": [
+        "334562",
+        "0",
+        "0",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "n": 409,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        409,
+        409
+      ],
+      "coefficients": [
+        "1636",
+        "0",
+        "0",
+        "0",
+        "409"
+      ]
+    },
+    {
+      "n": 482,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        241,
+        241
+      ],
+      "coefficients": [
+        "3856",
+        "0",
+        "0",
+        "0",
+        "241"
+      ]
+    },
+    {
+      "n": 482,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        2,
+        2,
+        1
+      ],
+      "coefficients": [
+        "595678736",
+        "-39030432",
+        "1393944",
+        "-40488",
+        "641"
+      ]
+    },
+    {
+      "n": 521,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        2,
+        2
+      ],
+      "coefficients": [
+        "542882",
+        "0",
+        "0",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "n": 521,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        521,
+        521
+      ],
+      "coefficients": [
+        "2084",
+        "0",
+        "0",
+        "0",
+        "521"
+      ]
+    },
+    {
+      "n": 569,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        2,
+        2
+      ],
+      "coefficients": [
+        "647522",
+        "0",
+        "0",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "n": 569,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        569,
+        569
+      ],
+      "coefficients": [
+        "2276",
+        "0",
+        "0",
+        "0",
+        "569"
+      ]
+    },
+    {
+      "n": 577,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        2,
+        2
+      ],
+      "coefficients": [
+        "665858",
+        "0",
+        "0",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "n": 577,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        577,
+        577
+      ],
+      "coefficients": [
+        "2308",
+        "0",
+        "0",
+        "0",
+        "577"
+      ]
+    },
+    {
+      "n": 593,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        2,
+        2
+      ],
+      "coefficients": [
+        "703298",
+        "0",
+        "0",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "n": 593,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        593,
+        593
+      ],
+      "coefficients": [
+        "2372",
+        "0",
+        "0",
+        "0",
+        "593"
+      ]
+    },
+    {
+      "n": 706,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        353,
+        353
+      ],
+      "coefficients": [
+        "5648",
+        "0",
+        "0",
+        "0",
+        "353"
+      ]
+    },
+    {
+      "n": 706,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        2,
+        2,
+        1
+      ],
+      "coefficients": [
+        "735691536",
+        "-75762272",
+        "2990616",
+        "-53656",
+        "369"
+      ]
+    },
+    {
+      "n": 802,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        401,
+        401
+      ],
+      "coefficients": [
+        "6416",
+        "0",
+        "0",
+        "0",
+        "401"
+      ]
+    },
+    {
+      "n": 802,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        2,
+        2,
+        1
+      ],
+      "coefficients": [
+        "1690340112",
+        "-118349536",
+        "3859224",
+        "-73784",
+        "657"
+      ]
+    },
+    {
+      "n": 809,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        2,
+        2
+      ],
+      "coefficients": [
+        "1308962",
+        "0",
+        "0",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "n": 809,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        809,
+        809
+      ],
+      "coefficients": [
+        "3236",
+        "0",
+        "0",
+        "0",
+        "809"
+      ]
+    },
+    {
+      "n": 857,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        2,
+        2
+      ],
+      "coefficients": [
+        "1468898",
+        "0",
+        "0",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "n": 857,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        857,
+        857
+      ],
+      "coefficients": [
+        "3428",
+        "0",
+        "0",
+        "0",
+        "857"
+      ]
+    },
+    {
+      "n": 881,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        2,
+        2
+      ],
+      "coefficients": [
+        "1552322",
+        "0",
+        "0",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "n": 881,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        881,
+        881
+      ],
+      "coefficients": [
+        "3524",
+        "0",
+        "0",
+        "0",
+        "881"
+      ]
+    },
+    {
+      "n": 898,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        449,
+        449
+      ],
+      "coefficients": [
+        "7184",
+        "0",
+        "0",
+        "0",
+        "449"
+      ]
+    },
+    {
+      "n": 898,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        2,
+        2,
+        1
+      ],
+      "coefficients": [
+        "3977184528",
+        "-187085728",
+        "4838424",
+        "-104168",
+        "1233"
+      ]
+    },
+    {
+      "n": 939,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        313,
+        313
+      ],
+      "coefficients": [
+        "11268",
+        "0",
+        "0",
+        "0",
+        "313"
+      ]
+    },
+    {
+      "n": 939,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        3,
+        2,
+        6
+      ],
+      "coefficients": [
+        "40069321",
+        "-7445644",
+        "587814",
+        "-23788",
+        "409"
+      ]
+    },
+    {
+      "n": 953,
+      "basis": 1,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        2,
+        2
+      ],
+      "coefficients": [
+        "1816418",
+        "0",
+        "0",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "n": 953,
+      "basis": 2,
+      "kind": "rank_zero_target",
+      "ds": [
+        1,
+        953,
+        953
+      ],
+      "coefficients": [
+        "3812",
+        "0",
+        "0",
+        "0",
+        "953"
+      ]
+    }
+  ]
+}
