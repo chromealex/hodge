@@ -1,0 +1,10 @@
+import {readFileSync} from "node:fs";
+import {certificate} from "./bsd.mjs";
+import {run,verifyReport,selftest} from "./equal-pair-search.mjs";
+const read=n=>JSON.parse(readFileSync(new URL(n,import.meta.url),"utf8"));
+const s29=read("./stage29.json"),s34=read("./stage34.json"),saved=read("./stage35.json");
+const control=selftest();
+verifyReport(s29,s34,saved,certificate);
+const recomputed=process.argv.includes("--recompute");
+if(recomputed&&JSON.stringify(run(s29,s34,saved.summary.height,saved.summary.contactBound,certificate))!==JSON.stringify(saved))throw Error("bounded search replay mismatch");
+console.log(JSON.stringify({...saved.summary,control,tests:"PASS",recomputed},null,2));
