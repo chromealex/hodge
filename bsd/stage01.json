@@ -1,0 +1,56 @@
+{
+  "rank34": {
+    "n": 34,
+    "lower": 2,
+    "upper": 2,
+    "sha2Dimension": 0,
+    "kummerRows": [
+      "57",
+      "22",
+      "25",
+      "11"
+    ],
+    "monsky": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "rank41": {
+    "n": 41,
+    "lower": 2,
+    "upper": 2,
+    "sha2Dimension": 0,
+    "kummerRows": [
+      "41",
+      "20",
+      "9",
+      "4"
+    ],
+    "monsky": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "analytic": {
+    "integralLower": "135",
+    "integralUpper": "141",
+    "tailUpper": "155/1000",
+    "positive": true,
+    "terms": 320,
+    "cutoff": 256,
+    "stepsPerUnit": 8
+  },
+  "tests": "PASS"
+}
