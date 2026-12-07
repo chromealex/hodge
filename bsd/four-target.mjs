@@ -13,12 +13,21 @@ function extend(space,ds){
  const next=new Set(space);for(const x of space){const a=x.split(",").map(Number);next.add(key([product(a[0],ds[0]),product(a[1],ds[1])]))}return next
 }
 
+function exactContact(h,d,e){
+ // A² - p B² = p T²: if p=u²+v², use A=p,B=u,T=v.
+ if(d===1&&e===h&&h>0){
+  for(let t=1;t*t<h;t++){const z=h-t*t,b=Math.floor(Math.sqrt(z));if(b*b===z)return [h,b,t]}
+ }
+ return null
+}
+
 function tangents(n,ds){
  const off=[0,-n,n],out=[];
  for(let i=0;i<3;i++){
    const j=(i+1)%3,k=(i+2)%3,h=off[j]-off[k];
    let P=null;
    for(const B of [64,256,1024,2048]){P=contact(h,ds[j],ds[k],B);if(P)break}
+   if(!P)P=exactContact(h,ds[j],ds[k]);
    if(!P)return null;
    let [A,B,T]=P.map(BigInt),g=gcd(gcd(A,B),T);
    if(!g||BigInt(ds[j])*A*A-BigInt(ds[k])*B*B!==BigInt(h)*T*T)throw Error("invalid contact");
