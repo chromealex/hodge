@@ -1,0 +1,105 @@
+{
+  "genera": [
+    {
+      "p": 5,
+      "level": 25,
+      "index": 300,
+      "cusps": 28,
+      "genus": 12,
+      "divisionFieldDegreeUpper": 20
+    },
+    {
+      "p": 13,
+      "level": 169,
+      "index": 14196,
+      "cusps": 228,
+      "genus": 1070,
+      "divisionFieldDegreeUpper": 156
+    },
+    {
+      "p": 17,
+      "level": 289,
+      "index": 41616,
+      "cusps": 400,
+      "genus": 3269,
+      "divisionFieldDegreeUpper": 272
+    },
+    {
+      "p": 29,
+      "level": 841,
+      "index": 353220,
+      "cusps": 1204,
+      "genus": 28834,
+      "divisionFieldDegreeUpper": 812
+    },
+    {
+      "p": 37,
+      "level": 1369,
+      "index": 936396,
+      "cusps": 1980,
+      "genus": 77044,
+      "divisionFieldDegreeUpper": 1332
+    }
+  ],
+  "splitting": [
+    {
+      "p": 5,
+      "m": 1,
+      "vectors": 25,
+      "stable": 9,
+      "split": 9
+    },
+    {
+      "p": 5,
+      "m": 2,
+      "vectors": 625,
+      "stable": 49,
+      "split": 49
+    },
+    {
+      "p": 5,
+      "m": 3,
+      "vectors": 15625,
+      "stable": 249,
+      "split": 249
+    },
+    {
+      "p": 13,
+      "m": 1,
+      "vectors": 169,
+      "stable": 25,
+      "split": 25
+    }
+  ],
+  "products": [
+    {
+      "p": 5,
+      "m": 1,
+      "tuples": 125,
+      "primitive": 124,
+      "annihilatorChecks": 496
+    },
+    {
+      "p": 5,
+      "m": 2,
+      "tuples": 15625,
+      "primitive": 15500,
+      "annihilatorChecks": 62496
+    },
+    {
+      "p": 13,
+      "m": 1,
+      "tuples": 2197,
+      "primitive": 2196,
+      "annihilatorChecks": 8784
+    }
+  ],
+  "counts": {
+    "genusFormulaChecks": 5,
+    "spectralProjectorChecks": 16444,
+    "stableCyclicSubgroupsChecks": 332,
+    "productProjectionChecks": 17947,
+    "factoredMapChecks": 71776
+  },
+  "tests": "PASS"
+}
