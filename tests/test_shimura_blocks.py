@@ -16,12 +16,15 @@ class ShimuraBlocksTest(unittest.TestCase):
     def test_signed_cm_comparison(self):
         rows=cm_comparison()
         self.assertEqual([r['s'] for r in rows],['-1750329/42592','-2401/3375'])
-        self.assertEqual([r['absolute_value_equals_positive_CM_minus120'] for r in rows],[False,True])
+        self.assertEqual([r['cm'] for r in rows],[False,True])
+        self.assertEqual(rows[1]['cm_discriminant'],-120)
+        self.assertEqual(rows[1]['w5_fixed_point'],'7/30')
 
     def test_conditional_bounds(self):
-        r=bounds()
-        self.assertEqual((r['lower_bound'],r['upper_bound'],r['remaining_capacity']),(1200,1391,191))
-        self.assertEqual(len(r['symmetry_compatible_ranks']),36)
+        rows=bounds()
+        self.assertEqual([(r['hodge_lower_bound'],r['hodge_upper_bound'],r['remaining_capacity']) for r in rows],[(1200,1391,191),(1290,1481,191)])
+        self.assertEqual([len(r['symmetry_compatible_ranks']) for r in rows],[36,36])
+        self.assertEqual([r['algebraic_lower_bound'] for r in rows],[1200,1200])
 
 
 if __name__=='__main__':unittest.main()
