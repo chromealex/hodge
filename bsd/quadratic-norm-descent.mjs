@@ -130,4 +130,4 @@ function selftest(){
  const f=[5801n,15396n,-11382n,30572n,-17183n],R=rep(f);ck(R&&R.C!==0n,"norm control");const C=squareclasses(R);ck(C&&C.out.length>0,"squareclass control");
  return {norm:pack(R),squareclasses:C.out.length}
 }
-export {run,verifyReport,selftest,summary,rep,pencil};
+export {run,verifyReport,selftest,summary,rep,pencil,reconstruct};
