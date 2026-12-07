@@ -6,5 +6,6 @@ beal: src/beal.cpp
 	$(CXX) $(CXXFLAGS) $< -o $@
 test: beal
 	python3 tests/test.py
+	python3 tests/test_dispatch.py
 clean:
 	rm -f beal

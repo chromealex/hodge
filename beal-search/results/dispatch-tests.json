@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "passed": 14,
+  "checks": [
+    "bounded partial run",
+    "resume preserves checkpoints",
+    "exact counters and positive controls match unsplit kernel",
+    "verify only and worker-count change",
+    "idempotent resume",
+    "reject changed search scope",
+    "reject changed executable",
+    "reject corrupted checkpoint",
+    "missing shard detected and recomputed",
+    "reject unexpected shard",
+    "exclusive run-directory lock",
+    "worker failure never marks coverage complete",
+    "orientation and signature deduplication",
+    "ordered Beal-signature smoke test"
+  ]
+}

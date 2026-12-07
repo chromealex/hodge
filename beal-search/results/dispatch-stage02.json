@@ -1,0 +1,46 @@
+{
+  "status": "COMPLETE",
+  "identity": "b34536e86f82821bd069b9d38beaafd3e39c3b8668e146734e66e0456d5be6fd",
+  "spec": {
+    "schema": 1,
+    "binary_sha256": "3c34f7d7c42094051718839865ed8c7475b6948546cad890c276614e9ce9f46c",
+    "limit": "100000000000000000000000000000000",
+    "shard_size": 128,
+    "signatures": [
+      [
+        3,
+        5,
+        11
+      ],
+      [
+        3,
+        11,
+        5
+      ],
+      [
+        5,
+        11,
+        3
+      ]
+    ],
+    "primitive_only": true,
+    "plain": false
+  },
+  "shards_total": 21,
+  "shards_complete": 21,
+  "resumed_shards": 5,
+  "new_shards": 16,
+  "invocation_seconds": 0.8950227450000057,
+  "kernel_seconds_sum": 3.8496109,
+  "counters": {
+    "pair_space": "6111418638",
+    "wheel_visits": "151272497",
+    "in_range": "99573686",
+    "sieve_survivors": "20432",
+    "gcd_survivors": "9775",
+    "root_checks": "9775"
+  },
+  "hits": [],
+  "counterexamples": [],
+  "error": null
+}
