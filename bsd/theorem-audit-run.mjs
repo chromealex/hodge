@@ -1,0 +1,12 @@
+import {readFileSync} from "node:fs";
+import {rankZero,positiveCorank,test} from "./theorem-audit.mjs";
+import {build,checkEta} from "./sha-analytic.mjs";
+import {selmer} from "./large-census.mjs";
+const read=n=>JSON.parse(readFileSync(new URL(n,import.meta.url),"utf8"));
+test();
+const s6=read("./stage06.json"),s14=read("./stage14.json");
+checkEta();
+if(JSON.stringify(build(s6.limit,s6,read("./stage07.json"),read("./stage09.json"),selmer))!==JSON.stringify(s14))throw Error("Stage 14 replay mismatch");
+const a=rankZero(s6,s14),b=positiveCorank(s6,read("./stage05.json"));
+if(JSON.stringify(a)!==JSON.stringify(read("./stage16.json"))||JSON.stringify(b)!==JSON.stringify(read("./stage17.json")))throw Error("theorem audit replay mismatch");
+console.log(JSON.stringify({rankZero:a.summary,centralZero:b.summary,tests:"PASS",independentEightDescent:"NOT_RUN"},null,2));
