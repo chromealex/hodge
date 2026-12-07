@@ -193,4 +193,4 @@ function selftest(){
  return true
 }
 
-export {classify,selftest,verifyWitness,checkLocal};
+export {classify,selftest,verifyWitness,checkLocal,verifyTangent};
