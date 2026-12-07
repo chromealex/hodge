@@ -12,7 +12,7 @@ function options(C,first){
  const out=[];
  for(const p of [5,13,17,29,37])if(p!==first&&C.n%p)for(const k of [2,3,4]){
    const den=p**k,work=C.residues.length*(den-den/p)/2;
-   if(den<=100000&&work<=3000000)out.push({p,k,work})
+   if(den<=100000&&work<=6000000)out.push({p,k,work})
  }
  return out.sort((a,b)=>a.work-b.work||a.p-b.p||a.k-b.k)
 }

@@ -19,12 +19,10 @@ Moreover a nonzero single rational point has nonzero p-adic logarithm at every g
 ## Results
 {
   "targets": 88,
-  "twoDistinctOrdinaryCorankTwo": 87,
-  "onePointAtTwoPrimes": 76,
+  "twoDistinctOrdinaryCorankTwo": 88,
+  "onePointAtTwoPrimes": 77,
   "noPointAtTwoPrimes": 11,
-  "unresolved": [
-    8801
-  ],
+  "unresolved": [],
   "newRankTwoProofs": 0,
   "actualKatoClassesComputed": 0
 }
