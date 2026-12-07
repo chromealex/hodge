@@ -139,5 +139,4 @@ def certificate(verify_twists=False):
                     'invariant_algebraic_rank':0,'invariant_rational_hodge_rank':'unknown: 0 or 1'})
     return out
 
-
 if __name__=='__main__':print(json.dumps(certificate(),indent=2))
