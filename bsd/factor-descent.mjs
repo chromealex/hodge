@@ -81,4 +81,4 @@ function selftest(){
  for(const ds of C.out){const T=model(41,S,ds,64,primesTo(10000));if(!T)continue;const h=search(41,M,S,T,128);if(h.hit){ck(certificate(41,[h.hit.witness.point]).lower===1,"control rank");return h.hit.witness.point}}throw Error("E41 control not found")
 }
 
-export {run,verifyReport,selftest};
+export {run,verifyReport,selftest,split,classes,conic,substitute,hit,pack,localSmall};
