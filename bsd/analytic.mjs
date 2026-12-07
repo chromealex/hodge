@@ -159,4 +159,4 @@ function test(table){
   return true;
 }
 
-export {primeTable,coefficients,derivative,test};
+export {primeTable,coefficients,derivative,test,S,floor,ceil,mul,constants,expBound,logBound,leg,fixedFloat,intervalProduct};
