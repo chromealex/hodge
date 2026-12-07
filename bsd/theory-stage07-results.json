@@ -1,0 +1,318 @@
+{
+  "n": 34,
+  "p": 5,
+  "m": 1,
+  "modulus": 3400,
+  "auxiliary": 3,
+  "orbitPerPrime": 819200,
+  "orbitEvaluations": 6553600,
+  "coefficientFit": [
+    2,
+    2
+  ],
+  "fitPrimes": 2,
+  "heldOutPrimes": 6,
+  "formalParametersMod125": [
+    70,
+    80
+  ],
+  "rows": [
+    {
+      "prime": 23126801,
+      "gaussian": [
+        3401,
+        3400
+      ],
+      "pairing": 1620001,
+      "gaussRoot": 13698071,
+      "rotations": 2,
+      "sqrtMinusOne": 6801,
+      "groupOrder": 23120000,
+      "generator": [
+        12863525,
+        475582
+      ],
+      "zeta": 6769201,
+      "dualTorsion": [
+        6841114,
+        355046
+      ],
+      "orbit": 819200,
+      "etaCounts": [
+        163840,
+        163840,
+        163840,
+        163840,
+        163840
+      ],
+      "moments": [
+        0,
+        0
+      ],
+      "weil": [
+        1,
+        4
+      ]
+    },
+    {
+      "prime": 46240001,
+      "gaussian": [
+        1,
+        6800
+      ],
+      "pairing": 36063335,
+      "gaussRoot": 43928341,
+      "rotations": 0,
+      "sqrtMinusOne": 6800,
+      "groupOrder": 46240000,
+      "generator": [
+        1746951,
+        18716309
+      ],
+      "zeta": 32732438,
+      "dualTorsion": [
+        2003519,
+        15984708
+      ],
+      "orbit": 819200,
+      "etaCounts": [
+        163840,
+        163840,
+        163840,
+        163840,
+        163840
+      ],
+      "moments": [
+        0,
+        1
+      ],
+      "weil": [
+        1,
+        2
+      ]
+    },
+    {
+      "prime": 57813601,
+      "gaussian": [
+        6801,
+        3400
+      ],
+      "pairing": 44564522,
+      "gaussRoot": 27700443,
+      "rotations": 3,
+      "sqrtMinusOne": 17002,
+      "groupOrder": 57800000,
+      "generator": [
+        14355564,
+        35790307
+      ],
+      "zeta": 51157923,
+      "dualTorsion": [
+        27732397,
+        10715695
+      ],
+      "orbit": 819200,
+      "etaCounts": [
+        163840,
+        163840,
+        163840,
+        163840,
+        163840
+      ],
+      "moments": [
+        0,
+        1
+      ],
+      "weil": [
+        3,
+        0
+      ]
+    },
+    {
+      "prime": 115606801,
+      "gaussian": [
+        3401,
+        10200
+      ],
+      "pairing": 9478879,
+      "gaussRoot": 24555519,
+      "rotations": 2,
+      "sqrtMinusOne": 38546934,
+      "groupOrder": 115600000,
+      "generator": [
+        48146030,
+        74566556
+      ],
+      "zeta": 22159731,
+      "dualTorsion": [
+        101244055,
+        54342320
+      ],
+      "orbit": 819200,
+      "etaCounts": [
+        163840,
+        163840,
+        163840,
+        163840,
+        163840
+      ],
+      "moments": [
+        0,
+        1
+      ],
+      "weil": [
+        0,
+        3
+      ]
+    },
+    {
+      "prime": 208100401,
+      "gaussian": [
+        10201,
+        10200
+      ],
+      "pairing": 25318675,
+      "gaussRoot": 121321465,
+      "rotations": 0,
+      "sqrtMinusOne": 20401,
+      "groupOrder": 208080000,
+      "generator": [
+        202981676,
+        28254542
+      ],
+      "zeta": 10558985,
+      "dualTorsion": [
+        158324228,
+        8252208
+      ],
+      "orbit": 819200,
+      "etaCounts": [
+        163840,
+        163840,
+        163840,
+        163840,
+        163840
+      ],
+      "moments": [
+        0,
+        3
+      ],
+      "weil": [
+        0,
+        4
+      ]
+    },
+    {
+      "prime": 231213601,
+      "gaussian": [
+        6801,
+        13600
+      ],
+      "pairing": 126048386,
+      "gaussRoot": 69507442,
+      "rotations": 3,
+      "sqrtMinusOne": 115623801,
+      "groupOrder": 231200000,
+      "generator": [
+        217817766,
+        143852963
+      ],
+      "zeta": 155641142,
+      "dualTorsion": [
+        98285102,
+        170653526
+      ],
+      "orbit": 819200,
+      "etaCounts": [
+        163840,
+        163840,
+        163840,
+        163840,
+        163840
+      ],
+      "moments": [
+        0,
+        0
+      ],
+      "weil": [
+        3,
+        2
+      ]
+    },
+    {
+      "prime": 231227201,
+      "gaussian": [
+        13601,
+        6800
+      ],
+      "pairing": 230299046,
+      "gaussRoot": 218986566,
+      "rotations": 0,
+      "sqrtMinusOne": 34002,
+      "groupOrder": 231200000,
+      "generator": [
+        27725774,
+        121714616
+      ],
+      "zeta": 59067178,
+      "dualTorsion": [
+        57597678,
+        181835747
+      ],
+      "orbit": 819200,
+      "etaCounts": [
+        163840,
+        163840,
+        163840,
+        163840,
+        163840
+      ],
+      "moments": [
+        0,
+        1
+      ],
+      "weil": [
+        1,
+        2
+      ]
+    },
+    {
+      "prime": 289000001,
+      "gaussian": [
+        1,
+        17000
+      ],
+      "pairing": 145824051,
+      "gaussRoot": 67044694,
+      "rotations": 0,
+      "sqrtMinusOne": 17000,
+      "groupOrder": 289000000,
+      "generator": [
+        203975473,
+        170165727
+      ],
+      "zeta": 122566501,
+      "dualTorsion": [
+        5291148,
+        225699185
+      ],
+      "orbit": 819200,
+      "etaCounts": [
+        163840,
+        163840,
+        163840,
+        163840,
+        163840
+      ],
+      "moments": [
+        0,
+        2
+      ],
+      "weil": [
+        3,
+        3
+      ]
+    }
+  ],
+  "tests": "PASS"
+}
