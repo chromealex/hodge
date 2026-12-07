@@ -14,9 +14,9 @@ Unlike the previous attempts to find a particular complete intersection, this ar
 
 Let Y be smooth quasi-projective and V a dense open subvariety. Deligne's mixed Hodge theory gives
 
-    W_k H^k(V,Q) = image(H^k(Y,Q) -> H^k(V,Q)).
+    W_k H^k(V,Q) = image(W_k H^k(Y,Q) -> H^k(V,Q)).
 
-Indeed take a smooth projective compactification of Y; it is also one of V, and the image from the compactification is the lowest weight part on both opens. All restriction and pullback maps preserve weights. Finite etale quotient maps identify the cohomology of the quotient with the invariant cohomology of the cover, also as mixed Hodge structures (transfer, or the finite-group spectral sequence over Q).
+Indeed take a smooth projective compactification of Y; it is also one of V, and the image from the compactification is the lowest weight part on both opens. In particular every class of W_k H^k(V,Q) lifts to H^k(Y,Q). The reverse inclusion for the image of ALL of H^k(Y,Q) need not hold when Y is nonproper; the original stage-32 statement inadvertently omitted W_k on the source. The corrected assertion is exactly what the arguments below use. All restriction and pullback maps preserve weights. Finite etale quotient maps identify the cohomology of the quotient with the invariant cohomology of the cover, also as mixed Hodge structures (transfer, or the finite-group spectral sequence over Q).
 
 Second, if a rational class of type (2,2) on a smooth projective fourfold vanishes on a nonempty open set, it is algebraic. Enlarge its closed support to a divisor Z and resolve the irreducible components of Z into smooth projective threefolds Z_i. By the standard support lemma (Voisin, The Hodge conjecture, Theorem 3 and Lemma 6, pp. 15–16), the kernel of restriction to X minus Z equals the image of the sum of Gysin maps
 
