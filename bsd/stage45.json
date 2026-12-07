@@ -1,0 +1,159 @@
+{
+  "summary": {
+    "targets": 5,
+    "jobsPrepared": 10,
+    "backendJobsExecuted": 0,
+    "newEightCoverings": 0,
+    "newRankTwo": 0,
+    "rankOneOnly": 5,
+    "totalRankTwo": 435,
+    "census": 440
+  },
+  "controls": {
+    "control": 9281,
+    "priorCertificates": 5,
+    "maskedControls": [
+      {
+        "doublings": 1,
+        "halvings": 1,
+        "rank": 2
+      },
+      {
+        "doublings": 2,
+        "halvings": 2,
+        "rank": 2
+      },
+      {
+        "doublings": 3,
+        "halvings": 3,
+        "rank": 2
+      }
+    ],
+    "mixedPointHalvings": 3,
+    "knownCombinationRejected": true,
+    "boundedSearchRejected": true,
+    "partialLogRecovered": true,
+    "duplicateLogDeduplicated": true,
+    "invalidLogsRejected": 5,
+    "emitterModes": 2
+  },
+  "jobs": [
+    {
+      "n": 3593,
+      "mode": "auto",
+      "bytes": 865
+    },
+    {
+      "n": 3593,
+      "mode": "targeted",
+      "bytes": 1911
+    },
+    {
+      "n": 4481,
+      "mode": "auto",
+      "bytes": 865
+    },
+    {
+      "n": 4481,
+      "mode": "targeted",
+      "bytes": 1908
+    },
+    {
+      "n": 5602,
+      "mode": "auto",
+      "bytes": 865
+    },
+    {
+      "n": 5602,
+      "mode": "targeted",
+      "bytes": 1913
+    },
+    {
+      "n": 9377,
+      "mode": "auto",
+      "bytes": 865
+    },
+    {
+      "n": 9377,
+      "mode": "targeted",
+      "bytes": 1911
+    },
+    {
+      "n": 9442,
+      "mode": "auto",
+      "bytes": 865
+    },
+    {
+      "n": 9442,
+      "mode": "targeted",
+      "bytes": 1916
+    }
+  ],
+  "rows": [
+    {
+      "n": 3593,
+      "rankLower": 1,
+      "rankUpper": 2,
+      "analyticRank": 2,
+      "points": [
+        [
+          "10092737",
+          "28",
+          "30789512865"
+        ]
+      ]
+    },
+    {
+      "n": 4481,
+      "rankLower": 1,
+      "rankUpper": 2,
+      "analyticRank": 2,
+      "points": [
+        [
+          "18932225",
+          "16",
+          "82224983295"
+        ]
+      ]
+    },
+    {
+      "n": 5602,
+      "rankLower": 1,
+      "rankUpper": 2,
+      "analyticRank": 2,
+      "points": [
+        [
+          "7285401",
+          "10",
+          "19606156899"
+        ]
+      ]
+    },
+    {
+      "n": 9377,
+      "rankLower": 1,
+      "rankUpper": 2,
+      "analyticRank": 2,
+      "points": [
+        [
+          "371496345025",
+          "2576",
+          "223230113353289055"
+        ]
+      ]
+    },
+    {
+      "n": 9442,
+      "rankLower": 1,
+      "rankUpper": 2,
+      "analyticRank": 2,
+      "points": [
+        [
+          "22287841",
+          "40",
+          "77361096111"
+        ]
+      ]
+    }
+  ]
+}
