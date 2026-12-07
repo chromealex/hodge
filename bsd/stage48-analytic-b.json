@@ -1,0 +1,341 @@
+{
+  "summary": {
+    "start": 33,
+    "end": 66,
+    "targets": 33,
+    "positive": 33,
+    "unresolved": []
+  },
+  "rows": [
+    {
+      "n": 25259,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 606216,
+      "lower": "250785",
+      "upper": "631376",
+      "positive": true
+    },
+    {
+      "n": 25690,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 616560,
+      "lower": "470501",
+      "upper": "864190",
+      "positive": true
+    },
+    {
+      "n": 25795,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 619080,
+      "lower": "2056064",
+      "upper": "2452978",
+      "positive": true
+    },
+    {
+      "n": 26265,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 630360,
+      "lower": "1192684",
+      "upper": "1604195",
+      "positive": true
+    },
+    {
+      "n": 26826,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 643824,
+      "lower": "354581",
+      "upper": "783858",
+      "positive": true
+    },
+    {
+      "n": 26970,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 647280,
+      "lower": "1132023",
+      "upper": "1565921",
+      "positive": true
+    },
+    {
+      "n": 27186,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 652464,
+      "lower": "195225",
+      "upper": "636101",
+      "positive": true
+    },
+    {
+      "n": 27258,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 654192,
+      "lower": "1949082",
+      "upper": "2392295",
+      "positive": true
+    },
+    {
+      "n": 28770,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 690480,
+      "lower": "1425105",
+      "upper": "1918852",
+      "positive": true
+    },
+    {
+      "n": 29281,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 702744,
+      "lower": "176793",
+      "upper": "688236",
+      "positive": true
+    },
+    {
+      "n": 29289,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 702936,
+      "lower": "143760",
+      "upper": "655482",
+      "positive": true
+    },
+    {
+      "n": 30305,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 727320,
+      "lower": "948952",
+      "upper": "1496792",
+      "positive": true
+    },
+    {
+      "n": 30810,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 739440,
+      "lower": "1311260",
+      "upper": "1877510",
+      "positive": true
+    },
+    {
+      "n": 31065,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 745560,
+      "lower": "1103468",
+      "upper": "1679131",
+      "positive": true
+    },
+    {
+      "n": 31234,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 749616,
+      "lower": "508754",
+      "upper": "1090697",
+      "positive": true
+    },
+    {
+      "n": 31785,
+      "K": 32,
+      "panels": 21,
+      "T": 2097152,
+      "terms": 762840,
+      "lower": "2006756",
+      "upper": "2609412",
+      "positive": true
+    },
+    {
+      "n": 33299,
+      "K": 64,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 799176,
+      "lower": "273786",
+      "upper": "315200",
+      "positive": true
+    },
+    {
+      "n": 35931,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 862344,
+      "lower": "1903933",
+      "upper": "2674063",
+      "positive": true
+    },
+    {
+      "n": 36210,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 869040,
+      "lower": "1373790",
+      "upper": "2155925",
+      "positive": true
+    },
+    {
+      "n": 36570,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 877680,
+      "lower": "1831164",
+      "upper": "2628928",
+      "positive": true
+    },
+    {
+      "n": 38595,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 926280,
+      "lower": "1024373",
+      "upper": "1912935",
+      "positive": true
+    },
+    {
+      "n": 38690,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 928560,
+      "lower": "375381",
+      "upper": "1268322",
+      "positive": true
+    },
+    {
+      "n": 40001,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 960024,
+      "lower": "104619",
+      "upper": "1059100",
+      "positive": true
+    },
+    {
+      "n": 41385,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 993240,
+      "lower": "1843560",
+      "upper": "2865231",
+      "positive": true
+    },
+    {
+      "n": 42218,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 1013232,
+      "lower": "307751",
+      "upper": "1370963",
+      "positive": true
+    },
+    {
+      "n": 42594,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 1022256,
+      "lower": "249351",
+      "upper": "1331586",
+      "positive": true
+    },
+    {
+      "n": 42770,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 1026480,
+      "lower": "1112106",
+      "upper": "2203304",
+      "positive": true
+    },
+    {
+      "n": 43010,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 1032240,
+      "lower": "843960",
+      "upper": "1947439",
+      "positive": true
+    },
+    {
+      "n": 43035,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 1032840,
+      "lower": "1341430",
+      "upper": "2446192",
+      "positive": true
+    },
+    {
+      "n": 43194,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 1036656,
+      "lower": "606008",
+      "upper": "1718948",
+      "positive": true
+    },
+    {
+      "n": 43401,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 1041624,
+      "lower": "1768326",
+      "upper": "2891960",
+      "positive": true
+    },
+    {
+      "n": 43554,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 1045296,
+      "lower": "1214018",
+      "upper": "2345587",
+      "positive": true
+    },
+    {
+      "n": 43945,
+      "K": 32,
+      "panels": 22,
+      "T": 4194304,
+      "terms": 1054680,
+      "lower": "1377018",
+      "upper": "2528996",
+      "positive": true
+    }
+  ]
+}
