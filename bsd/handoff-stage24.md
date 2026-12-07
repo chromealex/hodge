@@ -18,27 +18,27 @@ The nonzero Kato class spans F. Hence proving its image in D is zero is equivale
 ## Executed summary
 
 {
-  "candidates": 144,
-  "certifiedOddPrimeSelmerCorankTwo": 144,
-  "knownRankTwoFiniteAtPrime": 127,
-  "onePointKatoNonvanishing": 16,
-  "noPointKnownCorankTwo": 1,
+  "candidates": 237,
+  "certifiedOddPrimeSelmerCorankTwo": 237,
+  "knownRankTwoFiniteAtPrime": 196,
+  "onePointKatoNonvanishing": 39,
+  "noPointKnownCorankTwo": 2,
   "unresolved": [],
   "ordinaryPrimeDistribution": {
-    "5": 100,
-    "13": 35,
-    "17": 8,
-    "29": 1
+    "5": 172,
+    "13": 51,
+    "17": 12,
+    "29": 2
   },
   "depthDistribution": {
-    "2": 127,
-    "3": 16,
+    "2": 206,
+    "3": 30,
     "4": 1
   },
   "actualKatoClassesComputed": 0,
   "newRankTwoProofs": 0
 }
 
-The complete first batch was executed in JavaScript, and contains both previously known rank-two examples and cases with only a rank-one lower bound. The external Mac replay is pending. No new Mordell-Weil rank-two proof, no actual generalized Kato class and no full BSD formula are claimed.
+The batches through n=5000 were executed in JavaScript, and contains both previously known rank-two examples and cases with only a rank-one lower bound. The external Mac replay is pending. No new Mordell-Weil rank-two proof, no actual generalized Kato class and no full BSD formula are claimed.
 
 Reproduce: node bsd/cyclotomic-wide-run.mjs
