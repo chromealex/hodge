@@ -189,4 +189,4 @@ function selftest(){
  return true
 }
 
-export {positiveClasses,span,reconstruct,run,selftest};
+export {positiveClasses,span,contact,setup,reconstruct,run,selftest};
