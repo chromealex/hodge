@@ -19,9 +19,9 @@ This follows from the geometric sums and inequalities 1/(exp(lambda)-1)<=1/lambd
 {
   "algebraicRankTwo": 506,
   "previousEqualRanks": 141,
-  "newEqualRankCertificates": 299,
-  "certifiedEqualRanks": 440,
-  "awaitingAnalyticCertificate": 66,
+  "newEqualRankCertificates": 365,
+  "certifiedEqualRanks": 506,
+  "awaitingAnalyticCertificate": 0,
   "unresolvedAnalyticIntervals": [],
   "coveredParameterRanges": [
     [
@@ -31,6 +31,10 @@ This follows from the geometric sums and inequalities 1/(exp(lambda)-1)<=1/lambd
     [
       20001,
       50000
+    ],
+    [
+      50001,
+      100000
     ]
   ]
 }
