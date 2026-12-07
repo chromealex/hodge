@@ -196,4 +196,4 @@ function selftest(){
  return true
 }
 
-export {run,verifyHit,selftest};
+export {run,verifyHit,selftest,minimize,masks,evaluate,conv};
