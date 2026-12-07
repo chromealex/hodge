@@ -23,8 +23,9 @@ export function scaleBound(c,levels,M=0n){
  const B=1n<<BigInt(levels);if(B<BigInt(c.B0))throw Error("scale below certified minimum");
  const m=4n*(B-1n),threshold=M>m?M:m,prefactor=mul(Q(2n*B),c.params.ap);
  const rational=threshold<=4096n?div(prefactor,pow(c.w,Number(threshold))):null;
- const tv=rational===null?null:min(Q(1n),div(rational,Q(4n)));
- return {levels,B,minimumNonconstantFaces:m,discardedSizeCutoff:M,exponent:threshold,weight:c.w,prefactor,oscillationRationalUpper:rational,singleLinkConditionalTVUpper:tv,conditionalTVSymbolicFactor:div(prefactor,Q(4n)),scope:"exact blocked marginal; tail of original-fine-face cluster expansion",physicalGapCertified:false,continuumCertified:false};
+ const full=m<=4096n?div(prefactor,pow(c.w,Number(m))):null;
+ const tv=full===null?null:min(Q(1n),div(full,Q(4n))),tailTV=rational===null?null:min(Q(1n),div(rational,Q(4n)));
+ return {levels,B,minimumNonconstantFaces:m,discardedSizeCutoff:M,exponent:threshold,weight:c.w,prefactor,oscillationRationalUpper:rational,fullOscillationRationalUpper:full,singleLinkConditionalTVUpper:tv,tailConditionalTVUpper:tailTV,conditionalTVSymbolicFactor:div(prefactor,Q(4n)),haarTVExponent:m,tailTVExponent:threshold,scope:"exact blocked marginal; Haar TV uses full interaction; tail TV compares full and truncated conditionals at the same boundary",physicalGapCertified:false,continuumCertified:false};
 }
 
 export function summedScaleBound(c,levels){

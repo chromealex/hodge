@@ -11,6 +11,7 @@ function runTests(){
  t("exact dyadic oscillation at b=2,4,8",()=>{const c=certificate(1n,20000n),s=[1,2,3].map(k=>scaleBound(c,k));return eq(s[0].oscillationRationalUpper,Q(1n,32n))&&eq(s[1].oscillationRationalUpper,Q(1n,4096n))&&eq(s[2].oscillationRationalUpper,Q(1n,134217728n))});
  t("conditional TV is at most quarter oscillation",()=>{const c=certificate(1n,20000n),s=scaleBound(c,2);return eq(s.singleLinkConditionalTVUpper,Q(1n,16384n))});
  t("tail uses maximum of cutoff and structural minimum",()=>{const c=certificate(1n,20000n),a=scaleBound(c,3,10n),b=scaleBound(c,3,30n);return a.exponent===28n&&b.exponent===30n&&eq(b.oscillationRationalUpper,div(a.oscillationRationalUpper,Q(4n)))});
+ t("cutoff cannot improve full conditional Haar bound",()=>{const c=certificate(1n,20000n),a=scaleBound(c,3),b=scaleBound(c,3,30n);return eq(a.singleLinkConditionalTVUpper,b.singleLinkConditionalTVUpper)&&eq(a.fullOscillationRationalUpper,b.fullOscillationRationalUpper)&&eq(b.tailConditionalTVUpper,div(a.tailConditionalTVUpper,Q(4n)))&&b.haarTVExponent===28n&&b.tailTVExponent===30n});
  t("huge scale symbolic without huge denominator",()=>{const s=scaleBound(certificate(1n,20000n),1024);return s.B===2n**1024n&&s.exponent===4n*(s.B-1n)&&s.oscillationRationalUpper===null});
  t("sum bound exact",()=>{const c=certificate(1n,20000n),s=summedScaleBound(c,1);return s.certified&&eq(s.ratioUpper,Q(1n,128n))&&eq(s.sumUpper,Q(4n,127n))});
  t("minimum scale requirement enforced",()=>{const c=certificate(1n,1250n,4,5n,4n);try{scaleBound(c,1);return false}catch{return true}});
