@@ -212,4 +212,4 @@ function selftest(s10){
  return {charts:cs.length,point:hit.point}
 }
 
-export {run,verifyReport,selftest,charts,lambda};
+export {run,verifyReport,selftest,charts,lambda,search,norm,roots,findLift};
