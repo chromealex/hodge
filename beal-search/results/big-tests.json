@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "differential_runs": 198,
+  "large_window_oracles": 18,
+  "checks": [
+    "fixed-width parity, including unfiltered path",
+    "primitive positive control with >64-bit bases and >128-bit powers",
+    "large nonprimitive hit, primitive rejection",
+    "base one and inclusive limit",
+    "18 independent large-window oracles",
+    "big dispatcher window, resume, verify and identity",
+    "six invalid-input cases"
+  ]
+}

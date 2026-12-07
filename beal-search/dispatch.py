@@ -77,17 +77,27 @@ def plan(args, binary):
             'limit': str(args.limit), 'shard_size': args.shard_size,
             'signatures': [list(s) for s in orientations(args.signature, args.ordered)],
             'primitive_only': not args.allow_nonprimitive, 'plain': args.plain}
+    if args.big:
+        spec.update(schema=2, arithmetic='cpp_int',
+                    window={k: getattr(args, k) for k in ('inner_start', 'inner_end', 'outer_start', 'outer_end')})
     jobs = []
     for sig in spec['signatures']:
         k, i, j = sorted(range(3), key=lambda q: (sig[q], q))
         imax, jmax = iroot(args.limit, sig[i]), iroot(args.limit, sig[j])
-        if len(jobs) + (jmax + args.shard_size - 1) // args.shard_size > MAX_SHARDS:
+        il, ih = args.inner_start or 1, args.inner_end or imax
+        ol, oh = args.outer_start or 1, args.outer_end or jmax
+        if not (1 <= il <= ih <= imax and 1 <= ol <= oh <= jmax):
+            raise ValueError('window outside exact base bounds')
+        if len(jobs) + (oh - ol + args.shard_size) // args.shard_size > MAX_SHARDS:
             raise ValueError('too many shards; increase --shard-size')
-        for lo in range(1, jmax + 1, args.shard_size):
-            hi = min(jmax, lo + args.shard_size - 1)
-            jobs.append({'signature': sig, 'missing_index': k, 'inner_index': i,
-                         'outer_index': j, 'inner_max': imax, 'outer_max': jmax,
-                         'outer_start': lo, 'outer_end': hi})
+        for lo in range(ol, oh + 1, args.shard_size):
+            hi = min(oh, lo + args.shard_size - 1)
+            job = {'signature': sig, 'missing_index': k, 'inner_index': i,
+                   'outer_index': j, 'inner_max': imax, 'outer_max': jmax,
+                   'outer_start': lo, 'outer_end': hi}
+            if args.big:
+                job.update(inner_start=il, inner_end=ih)
+            jobs.append(job)
     return spec, jobs
 
 
@@ -98,8 +108,11 @@ def check(row, spec, job):
     for key in ('limit', 'primitive_only'):
         if row.get(key) != spec[key]:
             raise ValueError(f'wrong {key}')
+    if spec['schema'] == 2 and row.get('arithmetic') != 'cpp_int':
+        raise ValueError('wrong arithmetic backend')
+    il, ih = job.get('inner_start', 1), job.get('inner_end', job['inner_max'])
     nums = [int(row[k]) for k in COUNTERS]
-    if nums[0] != (job['outer_end'] - job['outer_start'] + 1) * job['inner_max']:
+    if nums[0] != (job['outer_end'] - job['outer_start'] + 1) * (ih - il + 1):
         raise ValueError('incorrect pair space')
     if any(x < 0 for x in nums) or nums != sorted(nums, reverse=True) or nums[-1] != nums[-2]:
         raise ValueError('invalid counters')
@@ -113,6 +126,8 @@ def check(row, spec, job):
             raise ValueError('invalid/duplicate hit')
         if not job['outer_start'] <= bases[job['outer_index']] <= job['outer_end']:
             raise ValueError('hit outside shard')
+        if not il <= bases[job['inner_index']] <= ih:
+            raise ValueError('hit outside inner window')
         if a**x + b**y != c**z or c**z > int(spec['limit']) or (x == y and a > b):
             raise ValueError('invalid witness')
         if spec['primitive_only'] and math.gcd(math.gcd(a, b), c) != 1:
@@ -126,6 +141,8 @@ def execute(binary, spec, job, timeout):
     cmd = [str(binary), '--ordered', '--signature', *map(str, job['signature']),
            '--limit', spec['limit'], '--outer-start', str(job['outer_start']),
            '--outer-end', str(job['outer_end'])]
+    if spec['schema'] == 2:
+        cmd.extend(['--inner-start', str(job['inner_start']), '--inner-end', str(job['inner_end'])])
     if not spec['primitive_only']:
         cmd.append('--allow-nonprimitive')
     if spec['plain']:
@@ -221,6 +238,9 @@ def run(args):
                    'kernel_seconds_sum': sum(r['seconds'] for r in valid.values()),
                    'counters': {k: str(sum(int(r[k]) for r in valid.values())) for k in COUNTERS},
                    'hits': hits, 'counterexamples': counterexamples, 'error': failure}
+        if args.big:
+            summary['coverage'] = ('WINDOW' if any(v is not None for v in spec['window'].values())
+                                   else 'FULL_BOUNDED_SIGNATURES')
         atomic(summary_path, summary)
         print(json.dumps(summary, indent=2))
         return 1 if failure else 128+caught[0] if caught[0] else 0 if complete else 3
@@ -228,7 +248,10 @@ def run(args):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--binary', type=Path, default=Path(__file__).resolve().with_name('beal'))
+    p.add_argument('--binary', type=Path)
+    p.add_argument('--big', action='store_true', help='use the arbitrary-precision backend')
+    for key in ('inner-start', 'inner-end', 'outer-start', 'outer-end'):
+        p.add_argument('--'+key, type=int)
     p.add_argument('--run-dir', type=Path, required=True)
     p.add_argument('--signature', type=int, nargs=3, action='append', required=True)
     p.add_argument('--limit', type=int, required=True)
@@ -239,7 +262,12 @@ def main():
     for flag in ('ordered', 'plain', 'allow-nonprimitive', 'verify-only'):
         p.add_argument('--'+flag, action='store_true')
     args = p.parse_args()
-    if not (1 <= args.limit <= 10**36 and args.shard_size > 0 and args.workers > 0
+    if args.binary is None:
+        args.binary = Path(__file__).resolve().with_name('beal-big' if args.big else 'beal')
+    window = (args.inner_start, args.inner_end, args.outer_start, args.outer_end)
+    if any(v is not None for v in window) and (not args.big or not args.ordered or len(args.signature) != 1 or any(v is not None and v < 1 for v in window)):
+        p.error('explicit windows require --big --ordered, one signature and positive endpoints')
+    if not (1 <= args.limit and (args.big or args.limit <= 10**36) and args.shard_size > 0 and args.workers > 0
             and all(2 <= e <= 127 for s in args.signature for e in s)
             and (args.max_new_shards is None or args.max_new_shards >= 0)
             and (args.timeout is None or math.isfinite(args.timeout) and args.timeout > 0)):

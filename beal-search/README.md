@@ -25,3 +25,7 @@ bash run_extended.sh
 - `run_extended.sh`: reproduce expanded runs.
 
 All recorded searches were performed in a Linux execution environment, not on a Mac Studio or GPU. The reported range is a bounded engineering validation, not a record claim.
+
+## Arbitrary precision (Stage 03)
+
+The optional `beal-big` backend uses Boost.Multiprecision. Build with `make big`, test with `make test-big` (Python 3.10+), and select it using `dispatch.py --big`. See [HANDOFF-03.md](HANDOFF-03.md) for reproduction, exact window semantics, limitations and measured results. `make test` still tests the dependency-free fixed-width backend and legacy dispatcher. The big backend is CPU-only.

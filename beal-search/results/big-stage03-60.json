@@ -1,0 +1,54 @@
+{
+  "status": "COMPLETE",
+  "identity": "578353608e659fc06734ccfef2e34132c9548bbb01223e6ecc4b44a6c65b05a8",
+  "spec": {
+    "schema": 2,
+    "binary_sha256": "680f761969d69922a42a56d03354e958303249434c37322eaeaccb11519382dc",
+    "limit": "1000000000000000000000000000000000000000000000000000000000000",
+    "shard_size": 256,
+    "signatures": [
+      [
+        3,
+        17,
+        19
+      ],
+      [
+        3,
+        19,
+        17
+      ],
+      [
+        17,
+        19,
+        3
+      ]
+    ],
+    "primitive_only": true,
+    "plain": false,
+    "arithmetic": "cpp_int",
+    "window": {
+      "inner_start": null,
+      "inner_end": null,
+      "outer_start": null,
+      "outer_end": null
+    }
+  },
+  "shards_total": 18,
+  "shards_complete": 18,
+  "resumed_shards": 0,
+  "new_shards": 18,
+  "invocation_seconds": 0.10968031299989889,
+  "kernel_seconds_sum": 0.27896571,
+  "counters": {
+    "pair_space": "14594262",
+    "wheel_visits": "360760",
+    "in_range": "240001",
+    "sieve_survivors": "41",
+    "gcd_survivors": "15",
+    "root_checks": "15"
+  },
+  "hits": [],
+  "counterexamples": [],
+  "error": null,
+  "coverage": "FULL_BOUNDED_SIGNATURES"
+}
