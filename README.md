@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–10)
+## Current result (stages 1–12)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -13,6 +13,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 - Exact rank-two type-C period equation, radical solutions and an explicit six-sheeted genus-four cover trivializing type-C monodromy.
 - The 216-node coordinate-pair hyperplane sections have defect 12; their primitive class images are exhausted by known pair surfaces and do not contribute type C.
 - A finite flat degree-48 Fermat cover and Chow-group argument rule out the remaining isolated-vertex coordinate-pair sections. All hyperplanes involving at most two coordinates are excluded as sources of type C on nonzero smooth fibers (using the stage-08 nodal result).
+- Three-coordinate hyperplane reduction to binary sextics and a nodal interpolation bound. The symmetric section has 108 nodes and defect 2 at t^6=1331/8; its deficient evaluation characters overlap type C, but no nonzero type-C pushforward or generic family is certified.
 - Type-C algebraicity on deformed fibers remains open in this project. The mathematical arguments have not received independent review; novelty is not established.
 
 ## Reproduce
@@ -26,9 +27,10 @@ python3 cycles.py
 python3 aoki.py
 python3 periods.py
 python3 sections.py
+python3 triple_sections.py
 python3 -m unittest discover -s tests -v
 ```
 
 The character census uses only the standard library. The cycle certificates use exact symbolic polynomials and the Fermat Jacobian ring, without floating-point periods.
 
-See [character research notes](docs/research.md), [surface constructions](docs/cycle-constructions.md), [type-C projector and obstruction](docs/type-c-projector.md), [type-C periods and nodal sections](docs/type-c-periods.md), [coordinate-pair sections](docs/pair-sections.md), and the [stage 02](docs/handoff-stage02.md), [stage 04](docs/handoff-stage04.md), [stage 06](docs/handoff-stage06.md), [stage 08](docs/handoff-stage08.md), and [stage 10](docs/handoff-stage10.md) handoffs for definitions, justification, sources and limitations.
+See [character research notes](docs/research.md), [surface constructions](docs/cycle-constructions.md), [type-C projector and obstruction](docs/type-c-projector.md), [type-C periods and nodal sections](docs/type-c-periods.md), [coordinate-pair sections](docs/pair-sections.md), [three-coordinate sections](docs/triple-sections.md), and the [stage 02](docs/handoff-stage02.md), [stage 04](docs/handoff-stage04.md), [stage 06](docs/handoff-stage06.md), [stage 08](docs/handoff-stage08.md), [stage 10](docs/handoff-stage10.md), and [stage 12](docs/handoff-stage12.md) handoffs for definitions, justification, sources and limitations.
