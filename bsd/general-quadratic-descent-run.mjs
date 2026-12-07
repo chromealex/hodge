@@ -1,0 +1,11 @@
+import {readFileSync} from "node:fs";
+import {run,verifyReport,selftest} from "./general-quadratic-descent.mjs";
+import {packField,selftest as fieldSelftest} from "./real-quadratic.mjs";
+const read=n=>JSON.parse(readFileSync(new URL(n,import.meta.url),"utf8"));
+const s36=read("./stage36.json"),s40=read("./stage40.json"),saved=read("./stage41.json"),fields=read("./stage41-fields.json");
+const fieldControl=fieldSelftest(),control=selftest();
+if(JSON.stringify(fieldControl)!==JSON.stringify(fields.control)||JSON.stringify(fields.rows.map(r=>packField(r.radicand)))!==JSON.stringify(fields.rows))throw Error("field replay mismatch");
+verifyReport(s36,s40,saved);
+const recomputed=process.argv.includes("--recompute");
+if(recomputed&&JSON.stringify(run(s36,s40,saved.summary.height,saved.summary.modelsPerField))!==JSON.stringify(saved))throw Error("bounded search replay mismatch");
+console.log(JSON.stringify({...saved.summary,fieldControl,control,tests:"PASS",recomputed},null,2));
