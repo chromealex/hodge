@@ -1,0 +1,99 @@
+{
+  "controls": [
+    {
+      "n": 34,
+      "excluded": [],
+      "rows": [
+        {
+          "l": 3,
+          "trace": 0,
+          "pointCount": 4,
+          "gcd": 4
+        }
+      ],
+      "annihilator": 4,
+      "status": "PASS"
+    },
+    {
+      "n": 34,
+      "excluded": [
+        3
+      ],
+      "rows": [
+        {
+          "l": 7,
+          "trace": 0,
+          "pointCount": 8,
+          "gcd": 8
+        },
+        {
+          "l": 11,
+          "trace": 0,
+          "pointCount": 12,
+          "gcd": 4
+        }
+      ],
+      "annihilator": 4,
+      "status": "PASS"
+    },
+    {
+      "n": 34,
+      "excluded": [
+        3,
+        7,
+        11,
+        19,
+        23
+      ],
+      "rows": [
+        {
+          "l": 31,
+          "trace": 0,
+          "pointCount": 32,
+          "gcd": 32
+        },
+        {
+          "l": 43,
+          "trace": 0,
+          "pointCount": 44,
+          "gcd": 4
+        }
+      ],
+      "annihilator": 4,
+      "status": "PASS"
+    },
+    {
+      "n": 34,
+      "excluded": [
+        3,
+        5,
+        7,
+        11,
+        13,
+        19,
+        23,
+        31,
+        43,
+        47
+      ],
+      "rows": [
+        {
+          "l": 59,
+          "trace": 0,
+          "pointCount": 60,
+          "gcd": 60
+        },
+        {
+          "l": 67,
+          "trace": 0,
+          "pointCount": 68,
+          "gcd": 4
+        }
+      ],
+      "annihilator": 4,
+      "status": "PASS"
+    }
+  ],
+  "pointCountOracleChecks": 7,
+  "tests": "PASS"
+}
