@@ -7,6 +7,7 @@ function runTests(){
  T("elementary plaquette Hessian and nonwinding support",()=>P.support.length===4&&eq(P.hessianNorm,Q(4n))&&P.nonwindingSupport&&P.windingDisplacement.every(x=>x===0));
  T("plaquette crossing torus seams still lifts",()=>loopCurrent(s,[3,3,3,3],[1,2,-1,-2]).nonwindingSupport);
  T("winding Wilson line is not a local lift",()=>{const a=loopCurrent(s,z,[1,1,1,1]),b=liftAudit(s,a.support);return !a.nonwindingSupport&&a.windingDisplacement[0]===4&&b.windingDisplacement[0]!==0});
+ T("large safe integer periodic addresses avoid overflow",()=>{const n=Number.MAX_SAFE_INTEGER,s=[n,4,4,4];return vertex(s,[n-2,-1,0,0]).join(",")===[n-2,3,0,0].join(",")&&vertex(s,[-1,0,0,0])[0]===n-1&&loopCurrent(s,[n-1,3,0,0],[1,2,-1,-2]).nonwindingSupport});
  T("backtracking current cancels exactly",()=>eq(loopCurrent(s,z,[1,-1]).hessianNorm,Q(0n)));
  T("two disconnected components lift separately",()=>{const a=liftAudit(s,[{x:z,mu:0},{x:[2,2,2,2],mu:1}]);return a.nonwinding&&a.components===2});
  T("winding interaction refused by locality theorem",()=>{const a=localityBudget(s,[loopCurrent(s,z,[1,1,1,1])]);return !a.certified&&a.windingTerms[0]===0});

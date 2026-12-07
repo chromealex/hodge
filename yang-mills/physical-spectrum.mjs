@@ -10,7 +10,7 @@ export function positive(x){const r=rat(x);if(r[0]<=0n)throw Error("positive rat
 
 export function shapeCheck(shape){if(!Array.isArray(shape)||![3,4].includes(shape.length)||shape.some(n=>!Number.isSafeInteger(n)||n<2))throw Error("three or four safe integer extents >=2 required");return [...shape]}
 
-export function vertex(shape,x){if(!Array.isArray(x)||x.length!==shape.length||x.some(n=>!Number.isSafeInteger(n)))throw Error("invalid vertex");return x.map((n,i)=>((n%shape[i])+shape[i])%shape[i])}
+export function vertex(shape,x){if(!Array.isArray(x)||x.length!==shape.length||x.some(n=>!Number.isSafeInteger(n)))throw Error("invalid vertex");return x.map((n,i)=>{const r=n%shape[i];return r<0?r+shape[i]:r})}
 
 export function link(shape,e){if(!e||!Number.isSafeInteger(e.mu)||e.mu<0||e.mu>=shape.length)throw Error("invalid oriented link");return {x:vertex(shape,e.x),mu:e.mu}}
 
