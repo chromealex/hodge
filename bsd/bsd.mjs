@@ -14,7 +14,7 @@ function kummer(n,P){const ps=[...new Set([2,...factorSquarefree(n)])],N=BigInt(
 
 function certificate(n,points){const rows=[kummer(n,[0,1,0]),kummer(n,[n,1,0]),...points.map(p=>kummer(n,p))],lower=gf2Rank(rows)-2,upper=monsky(n).upper;if(lower<0||lower>upper)throw Error("inconsistent rank certificate");return {n,lower,upper,sha2Dimension:lower===upper?0:null,kummerRows:rows.map(String),monsky:monsky(n).matrix}}
 
-function ap(n,p){const sq=new Uint32Array(p);for(let y=0;y<p;y++)sq[y*y%p]++;let a=p;for(let x=0;x<p;x++){const f=((x*x*x-n*n*x)%p+p)%p;a-=sq[f]}return a}
+function ap(n,p){n%=p;const sq=new Uint32Array(p);for(let y=0;y<p;y++)sq[y*y%p]++;let a=p;for(let x=0;x<p;x++){const f=((x*x*x-n*n*x)%p+p)%p;a-=sq[f]}return a}
 
 function coeff(n,M){factorSquarefree(n);if(n>1000000||M>10000||M<1||!Number.isInteger(M))throw Error("coefficient range unsupported");const a=Array(M+1).fill(0);a[1]=1;for(const p of primes(M)){if(2*n%p===0)continue;const b=ap(n,p);for(let q=p,v=b,w=1;q<=M;q*=p){for(let j=1;j*q<=M;j++)if(j%p!==0)a[j*q]=a[j]*v;[v,w]=[b*v-p*w,v]}}return a}
 
@@ -47,7 +47,7 @@ const r=certificate(34,[[-16,1,120],[-2,1,48]]);eq([r.lower,r.upper,r.sha2Dimens
 const r41=certificate(41,[[-64,5,8184],[18081,20,1023729]]);eq([r41.lower,r41.upper],[2,2]);
 eq(coeff(34,29).slice(1),[1,0,0,0,-2,0,0,0,-3,0,0,0,-6,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,-10]);
 for(const n of [1,5,6,34,41])for(const p of primes(101).filter(p=>2*n%p!==0)){let count=1;for(let x=0;x<p;x++)for(let y=0;y<p;y++)if((y*y-x*x*x+n*n*x)%p===0)count++;eq(ap(n,p),p+1-count)}
-const analytic=rank34Analytic();eq(analytic.positive,true);return {rank34:r,rank41:r41,analytic,tests:"PASS"};
+eq(ap(999983,9973),-114);const analytic=rank34Analytic();eq(analytic.positive,true);return {rank34:r,rank41:r41,analytic,tests:"PASS"};
 }
 
 export {monsky,certificate,coeff,rank34Analytic,selftest};
