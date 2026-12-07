@@ -165,4 +165,4 @@ function selftest(){
  }
  throw Error("E41 all-chart control")
 }
-export {run,verifyReport,selftest,summary,fastContact};
+export {run,verifyReport,selftest,summary,fastContact,prepare,canonical,additionalLocal,quadraticMasks,search};
