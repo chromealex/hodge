@@ -1,0 +1,125 @@
+{
+  "surfaces": [
+    {
+      "p": 5,
+      "a": 1,
+      "q": 5,
+      "root": 2,
+      "total": 625,
+      "kernel": 25,
+      "index": 25,
+      "determinantChecks": 25,
+      "diagonalChecks": 25
+    },
+    {
+      "p": 5,
+      "a": 2,
+      "q": 25,
+      "root": 7,
+      "total": 390625,
+      "kernel": 625,
+      "index": 625,
+      "determinantChecks": 625,
+      "diagonalChecks": 625
+    },
+    {
+      "p": 13,
+      "a": 1,
+      "q": 13,
+      "root": 5,
+      "total": 28561,
+      "kernel": 169,
+      "index": 169,
+      "determinantChecks": 169,
+      "diagonalChecks": 169
+    }
+  ],
+  "higher": {
+    "higherDeterminants": 288,
+    "sharpExamples": 36
+  },
+  "residues": [
+    {
+      "q": 5,
+      "priorRows": 8,
+      "priorCoefficients": [
+        2,
+        2
+      ],
+      "lifts": [
+        {
+          "name": "negation",
+          "lambda": 4,
+          "translationCoefficients": [
+            4,
+            4
+          ],
+          "checks": 8
+        },
+        {
+          "name": "CM_i",
+          "lambda": 2,
+          "translationCoefficients": [
+            3,
+            3
+          ],
+          "checks": 8
+        },
+        {
+          "name": "CM_minus_i",
+          "lambda": 3,
+          "translationCoefficients": [
+            1,
+            1
+          ],
+          "checks": 8
+        }
+      ]
+    },
+    {
+      "q": 25,
+      "priorRows": 4,
+      "priorCoefficients": [
+        2,
+        17
+      ],
+      "lifts": [
+        {
+          "name": "negation",
+          "lambda": 24,
+          "translationCoefficients": [
+            4,
+            9
+          ],
+          "checks": 4
+        },
+        {
+          "name": "CM_i",
+          "lambda": 7,
+          "translationCoefficients": [
+            13,
+            23
+          ],
+          "checks": 4
+        },
+        {
+          "name": "CM_minus_i",
+          "lambda": 18,
+          "translationCoefficients": [
+            16,
+            11
+          ],
+          "checks": 4
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "surfaceClasses": 419811,
+    "determinantChecks": 1107,
+    "diagonalChecks": 819,
+    "sharpExamples": 36,
+    "residueChecks": 36
+  },
+  "tests": "PASS"
+}
