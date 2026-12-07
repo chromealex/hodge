@@ -1,0 +1,144 @@
+{
+  "status": "NO_COUNTEREXAMPLE_IN_TESTED_RANGES",
+  "environment": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "ordered_jobs": 12,
+  "pair_space": "44743690584",
+  "wheel_visits": "974471476",
+  "root_checks": "93743",
+  "seconds_sum": 15.386477,
+  "hits": 0,
+  "ranges": [
+    {
+      "signature": [
+        4,
+        13,
+        3
+      ],
+      "limit": "1000000000000000000000000000000",
+      "outer_start": 1,
+      "outer_end": 203,
+      "outer_max": 203
+    },
+    {
+      "signature": [
+        3,
+        13,
+        4
+      ],
+      "limit": "1000000000000000000000000000000",
+      "outer_start": 1,
+      "outer_end": 203,
+      "outer_max": 203
+    },
+    {
+      "signature": [
+        3,
+        4,
+        13
+      ],
+      "limit": "1000000000000000000000000000000",
+      "outer_start": 1,
+      "outer_end": 203,
+      "outer_max": 203
+    },
+    {
+      "signature": [
+        5,
+        11,
+        3
+      ],
+      "limit": "1000000000000000000000000000000",
+      "outer_start": 1,
+      "outer_end": 533,
+      "outer_max": 533
+    },
+    {
+      "signature": [
+        3,
+        11,
+        5
+      ],
+      "limit": "1000000000000000000000000000000",
+      "outer_start": 1,
+      "outer_end": 533,
+      "outer_max": 533
+    },
+    {
+      "signature": [
+        3,
+        5,
+        11
+      ],
+      "limit": "1000000000000000000000000000000",
+      "outer_start": 1,
+      "outer_end": 533,
+      "outer_max": 533
+    },
+    {
+      "signature": [
+        5,
+        7,
+        3
+      ],
+      "limit": "10000000000000000000000000000",
+      "outer_start": 1,
+      "outer_end": 10000,
+      "outer_max": 10000
+    },
+    {
+      "signature": [
+        3,
+        7,
+        5
+      ],
+      "limit": "10000000000000000000000000000",
+      "outer_start": 1,
+      "outer_end": 10000,
+      "outer_max": 10000
+    },
+    {
+      "signature": [
+        3,
+        5,
+        7
+      ],
+      "limit": "10000000000000000000000000000",
+      "outer_start": 1,
+      "outer_end": 10000,
+      "outer_max": 10000
+    },
+    {
+      "signature": [
+        5,
+        7,
+        4
+      ],
+      "limit": "10000000000000000000000000000",
+      "outer_start": 1,
+      "outer_end": 10000,
+      "outer_max": 10000
+    },
+    {
+      "signature": [
+        4,
+        7,
+        5
+      ],
+      "limit": "10000000000000000000000000000",
+      "outer_start": 1,
+      "outer_end": 10000,
+      "outer_max": 10000
+    },
+    {
+      "signature": [
+        4,
+        5,
+        7
+      ],
+      "limit": "10000000000000000000000000000",
+      "outer_start": 1,
+      "outer_end": 10000,
+      "outer_max": 10000
+    }
+  ]
+}
