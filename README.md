@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–26)
+## Current result (stages 1–28)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -30,6 +30,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - The 90-block symmetric-square period equation admits an exact comparison with the discriminant-six quaternionic Shimura curve via s=-(z-1)^2/(4z), z=t^6. Rational involution and adjoint local-system descent give a candidate CM criterion. The primary-source fixed-point computation corrects a sign discrepancy in the secondary CM table: the first special parameter is not CM, while z=125/27 maps to the CM point of discriminant -120.
 - Conditional primitive Hodge rank bounds are now 1200..1391 at z=1331/8 and 1290..1481 at z=125/27. The algebraic lower bound remains 1200 on both. Four mixed orbits (191 possible directions) remain unclassified on each; the 90 additional rational Hodge directions on the second fiber need algebraic representatives. No general Hodge conjecture proof is claimed.
 
+- Independent arithmetic certificate: exact twisted counts at four good reductions, all 1296 character traces, and exhaustive rank-two/rank-three Frobenius polynomial candidates exclude Tate roots in the 120-block and 240-block mixed orbits on both special fibers. This excludes 360 potential algebraic directions, 120 of them newly excluded. Primitive algebraic rank is at most 1391 on either fiber using arithmetic and the Hodge-number census, and conditionally at most 1271 and 1361 respectively when combined with the earlier period/CM exclusions. The Hodge rank bounds themselves are unchanged: arithmetic alone does not exclude rational Hodge classes.
+
 ## Reproduce
 
 Python 3.10+; SymPy 1.14.0 for the cycle computations.
@@ -49,9 +51,10 @@ python3 type_c_family.py
 python3 exceptional_loci.py
 python3 mixed_periods.py
 python3 shimura_blocks.py
+python3 frobenius.py
 python3 -m unittest discover -s tests -v
 ```
 
 The character census uses only the standard library. The cycle certificates use exact symbolic polynomials, Jacobian rings, and good-reduction finite-field witnesses, without floating-point periods.
 
-See [Shimura comparison and CM criterion](docs/shimura-blocks.md), the [stage 26 handoff](docs/handoff-stage26.md), [mixed period equations and conditional exclusions](docs/mixed-periods.md), the [stage 24 handoff](docs/handoff-stage24.md), [exceptional Hodge ranks](docs/exceptional-loci.md), the [stage 22 handoff](docs/handoff-stage22.md), [relative type-C construction and rank proof](docs/type-c-family.md), the [stage 20 handoff](docs/handoff-stage20.md), [character research notes](docs/research.md), [surface constructions](docs/cycle-constructions.md), [type-C projector and obstruction](docs/type-c-projector.md), [type-C periods and nodal sections](docs/type-c-periods.md), [coordinate-pair sections](docs/pair-sections.md), [three-coordinate sections](docs/triple-sections.md), [cubic-square classification and special cycles](docs/cubic-squares.md), [special orbit ranks and first-order obstructions](docs/special-orbits.md), [rational projectors and elliptic quotient](docs/projectors-elliptic-quotient.md), and the [stage 02](docs/handoff-stage02.md), [stage 04](docs/handoff-stage04.md), [stage 06](docs/handoff-stage06.md), [stage 08](docs/handoff-stage08.md), [stage 10](docs/handoff-stage10.md), [stage 12](docs/handoff-stage12.md), [stage 14](docs/handoff-stage14.md), [stage 16](docs/handoff-stage16.md), and [stage 18](docs/handoff-stage18.md) handoffs for definitions, justification, sources and limitations.
+See [arithmetic exclusion and stage 28 handoff](docs/handoff-stage28.md), [Shimura comparison and CM criterion](docs/shimura-blocks.md), the [stage 26 handoff](docs/handoff-stage26.md), [mixed period equations and conditional exclusions](docs/mixed-periods.md), the [stage 24 handoff](docs/handoff-stage24.md), [exceptional Hodge ranks](docs/exceptional-loci.md), the [stage 22 handoff](docs/handoff-stage22.md), [relative type-C construction and rank proof](docs/type-c-family.md), the [stage 20 handoff](docs/handoff-stage20.md), [character research notes](docs/research.md), [surface constructions](docs/cycle-constructions.md), [type-C projector and obstruction](docs/type-c-projector.md), [type-C periods and nodal sections](docs/type-c-periods.md), [coordinate-pair sections](docs/pair-sections.md), [three-coordinate sections](docs/triple-sections.md), [cubic-square classification and special cycles](docs/cubic-squares.md), [special orbit ranks and first-order obstructions](docs/special-orbits.md), [rational projectors and elliptic quotient](docs/projectors-elliptic-quotient.md), and the [stage 02](docs/handoff-stage02.md), [stage 04](docs/handoff-stage04.md), [stage 06](docs/handoff-stage06.md), [stage 08](docs/handoff-stage08.md), [stage 10](docs/handoff-stage10.md), [stage 12](docs/handoff-stage12.md), [stage 14](docs/handoff-stage14.md), [stage 16](docs/handoff-stage16.md), and [stage 18](docs/handoff-stage18.md) handoffs for definitions, justification, sources and limitations.
