@@ -19,14 +19,18 @@ This follows from the geometric sums and inequalities 1/(exp(lambda)-1)<=1/lambd
 {
   "algebraicRankTwo": 506,
   "previousEqualRanks": 141,
-  "newEqualRankCertificates": 230,
-  "certifiedEqualRanks": 371,
-  "awaitingAnalyticCertificate": 135,
+  "newEqualRankCertificates": 299,
+  "certifiedEqualRanks": 440,
+  "awaitingAnalyticCertificate": 66,
   "unresolvedAnalyticIntervals": [],
   "coveredParameterRanges": [
     [
       1,
       20000
+    ],
+    [
+      20001,
+      50000
     ]
   ]
 }
