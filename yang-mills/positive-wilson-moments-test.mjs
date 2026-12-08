@@ -1,0 +1,27 @@
+import {Q,cmp} from "./two-plaquettes.mjs";
+import {rat,nn,pos,count,unitOpen,ceilQ,ceilLog2,shapeCheck,pow2,tail,cutoff,cyclePlan,polynomialPlan,combine,totalPlan,sphereMoment,firstOrder,verifyTotal,audit} from "./positive-wilson-moments.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),zero=Q(0n),s=[2n,2n,2n];
+ T("zero cutoff tail one",()=>eq(tail(Q(1n,4n),0n).relativeTailUpper,o));
+ T("geometric relative tail",()=>eq(tail(o,2n).relativeTailUpper,Q(1n,2n)));
+ T("cutoff bound",()=>{const c=cutoff(o,3n);return c.cutoff===16n&&cmp(tail(o,c.cutoff).relativeTailUpper,Q(1n,8n))<=0});
+ T("tree complement count",()=>cyclePlan(Q(1n,100n),s,4n).treeComplement===17n);
+ T("cycle buffer explicit",()=>{const c=cyclePlan(Q(1n,100n),s,4n);return c.minorizationDyadicExponent===1n&&c.buffer===17n});
+ T("cycle symbolic",()=>cyclePlan(Q(8n),[100n,100n,100n],8n).buffer===null);
+ T("Taylor degree includes volume",()=>polynomialPlan(Q(1n,100n),192n,8n).firstOmittedDegree===17n);
+ T("Taylor degree includes beta",()=>polynomialPlan(Q(10n),192n,8n).firstOmittedDegree===160n);
+ T("zero error leaves regularization",()=>eq(combine(o,o,zero,zero,zero).relativeUpper,Q(2n)));
+ T("positive relative composition",()=>{const c=combine(Q(1n,4n),o,Q(1n,100n),Q(1n,100n),Q(1n,100n));return c.certified&&eq(c.relativeHLower,Q(970299n,1000000n))});
+ T("insufficient precision no certificate",()=>!combine(Q(1n,100n),o,Q(1n,10n),zero,zero).certified);
+ T("actual plan",()=>{const c=totalPlan(Q(1n,10000n),s,4n,3n);return c.materialized&&c.certificate.certified&&cmp(c.certificate.relativeUpper,Q(9n,8n))<0&&verifyTotal(Q(1n,10000n),s,4n,3n,c)});
+ T("Haar normalized",()=>eq(sphereMoment([0,0,0,0]),o));
+ T("Haar second",()=>eq(sphereMoment([2,0,0,0]),Q(1n,4n)));
+ T("Haar odd vanishes",()=>eq(sphereMoment([1,1,0,0]),zero));
+ T("Haar fourth",()=>eq(sphereMoment([4,0,0,0]),Q(1n,8n))&&eq(sphereMoment([2,2,0,0]),Q(1n,24n)));
+ T("finite actual Wilson first order",()=>{const c=firstOrder(Q(1n,10000n),s,4n,1n);return c.certified&&eq(c.polynomialDeficit,Q(1n,4n))&&cmp(c.lower,Q(1n,4n))<0&&cmp(c.upper,Q(1n,4n))>0});
+ T("large coupling first order inconclusive",()=>!firstOrder(o,s,4n,1n).certified);
+ T("rational moment audit",()=>audit(Q(1n,4n),32).verified);
+ T("coarse moment audit",()=>audit(Q(1n,4n),1).verified);
+ T("tampering rejected",()=>{const c=totalPlan(Q(1n,10000n),s,4n,3n);c.fullYangMillsGapCertified=true;return !verifyTotal(Q(1n,10000n),s,4n,3n,c)});
+ T("invalid inputs",()=>[()=>tail(zero,1n),()=>cutoff(o,0n),()=>cyclePlan(o,[1n,2n,2n],1n),()=>polynomialPlan(o,0n,1n),()=>firstOrder(o,s,3n,3n),()=>sphereMoment([1,2]),()=>combine(o,o,o,zero,zero)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));

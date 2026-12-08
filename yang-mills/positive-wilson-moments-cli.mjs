@@ -1,0 +1,12 @@
+import {Q} from "./two-plaquettes.mjs";
+import {tail,cutoff,cyclePlan,polynomialPlan,combine,totalPlan,sphereMoment,firstOrder,audit} from "./positive-wilson-moments.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="tail"&&v.length===3)out=tail(Q(v[0],v[1]),v[2]);
+else if(cmd==="cycle"&&v.length===6)out=cyclePlan(Q(v[0],v[1]),v.slice(2,5),v[5]);
+else if(cmd==="poly"&&v.length===4)out=polynomialPlan(Q(v[0],v[1]),v[2],v[3]);
+else if(cmd==="plan"&&v.length===7)out=totalPlan(Q(v[0],v[1]),v.slice(2,5),v[5],v[6]);
+else if(cmd==="first"&&v.length===7)out=firstOrder(Q(v[0],v[1]),v.slice(2,5),v[5],v[6]);
+else if(cmd==="haar"&&v.length===4)out=sphereMoment(v.map(Number));
+else if(cmd==="audit"&&(v.length===0||v.length===3))out=v.length?audit(Q(v[0],v[1]),Number(v[2])):audit(Q(1n,4n),32);
+else throw Error("tail Z_NUM Z_DEN N | cycle BETA_NUM BETA_DEN L0 L1 L2 J | poly BETA_NUM BETA_DEN FACES J | plan BETA_NUM BETA_DEN L0 L1 L2 K J | first BETA_NUM BETA_DEN L0 L1 L2 T LAG | haar A0 A1 A2 A3 | audit [Z_NUM Z_DEN N]");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
