@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "relationSha256": "6a3ffab679a94d75c5c75a15ae0dd827dc536fd061f4647a30b4bfdcc41a4e75",
+  "generators": 3418,
+  "relationCount": 3430,
+  "idealChecks": 14568,
+  "rank": 3418,
+  "unitBasis": [
+    0,
+    1,
+    2
+  ],
+  "unitCharacterRank": 3,
+  "steps": [
+    {
+      "p": 49477,
+      "before": 1116,
+      "after": 6,
+      "counts": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "survivors": [
+        [
+          1,
+          1,
+          28
+        ],
+        [
+          1,
+          6,
+          12
+        ],
+        [
+          5,
+          2,
+          15
+        ],
+        [
+          5,
+          5,
+          28
+        ],
+        [
+          6,
+          1,
+          30
+        ],
+        [
+          6,
+          6,
+          12
+        ]
+      ]
+    },
+    {
+      "p": 62497,
+      "before": 6,
+      "after": 0,
+      "counts": [
+        1,
+        6,
+        3,
+        3,
+        6,
+        1
+      ],
+      "survivors": []
+    }
+  ],
+  "remaining": 0
+}
