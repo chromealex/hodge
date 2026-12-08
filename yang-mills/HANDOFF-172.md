@@ -1,0 +1,10 @@
+# Stage 172 handoff
+
+Parent 665eff61163dcc8ec2aeb354b8d68cfb9da4f47a. Stage117 slice-wise exact curvature/holonomy coordinates with all temporal links retained. H=epsilon h, projective h, signs in 3 independent conditional cyclic Ising chains at fixed Z=(Q,T,[H]); |J_i,t|<=beta A_i. Exact sign-integrated density exp(V) prod cosh J times D_N=prod_i(1+prod_t tanh J_i,t). At fixed finite spatial volume/beta, theta=max tanh(beta A_i)<1; D_N in [(1-theta^N)^3,(1+theta^N)^3], normalized ratio to law without D_N tends uniformly to 1 as N->infty. Actual stationary projected law inherits local-in-time specification by finite conditional kernels and cylinder limit. Proper sign interval r+1 law is open Markov factor times [1+endpoint sign product * complement tanh product]/[1+full tanh product]; error <=(theta^(N-r)+theta^N)/(1-theta^N). At fixed r yields actual conditional independent sign chains given entire Z, uniform one-site signs and product tanh correlations. Exact physical character two-point formula; neutral character contains no sign damping, odd area bound agrees with Stage59. Coherent exchange of entire projective triple at fixed common Q,T: on-site factors invariant, temporal product cosh factors expanded by min of original/mixed. Flat neutral-distinct pair H_i=I vs imaginary J, others I, Q=T=I, every individual face flat; squared winding trace 1 vs 0. Mixed temporal i field zero, activation 1-sech²(beta A_i), conditional n-chain >=1-4n exp(-2beta A_i). No actual averaged chain probability, no weak-coupling gap, no continuum gates closed. No more worst-field winding exchange refinements alone. Need genuine collective statistical estimate. Independent review required.
+
+Tests 14/14 exact rational and finite sign-enumeration diagnostics in JS isolate with identical emitted function bodies. Full Node runner and CLI not executed; no Wilson integral, actual spectral computation or independent proof verification.
+
+Run:
+    node yang-mills/continuum-coherent-holonomy-exchange-test.mjs
+    node yang-mills/continuum-coherent-holonomy-exchange-cli.mjs budget 100 4 1 2
+    node yang-mills/run-all.mjs
