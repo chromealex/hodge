@@ -1,0 +1,144 @@
+{
+  "status": "PASS_EXACT_FINITE_CHECKS",
+  "model": "864b1",
+  "discriminantFactors": {
+    "2": 84,
+    "3": 60,
+    "13": 54
+  },
+  "relativeLocal": {
+    "M2": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "M3": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "splitAt2": 2,
+    "splitAt3": 4
+  },
+  "places": [
+    {
+      "p": 2,
+      "K": [
+        2,
+        1
+      ],
+      "splitMPlaces": 0,
+      "localKernelDimension": 0,
+      "localImageDimension": 0,
+      "localH1Dimension": 0
+    },
+    {
+      "p": 2,
+      "K": [
+        2,
+        2
+      ],
+      "splitMPlaces": 0,
+      "localKernelDimension": 0,
+      "localImageDimension": 0,
+      "localH1Dimension": 0
+    },
+    {
+      "p": 2,
+      "K": [
+        4,
+        2
+      ],
+      "splitMPlaces": 2,
+      "localKernelDimension": 2,
+      "localImageDimension": 2,
+      "localH1Dimension": 4
+    },
+    {
+      "p": 3,
+      "K": [
+        2,
+        1
+      ],
+      "splitMPlaces": 2,
+      "localKernelDimension": 2,
+      "localImageDimension": 4,
+      "localH1Dimension": 8
+    },
+    {
+      "p": 3,
+      "K": [
+        3,
+        2
+      ],
+      "splitMPlaces": 1,
+      "localKernelDimension": 1,
+      "localImageDimension": 7,
+      "localH1Dimension": 14
+    },
+    {
+      "p": 3,
+      "K": [
+        6,
+        1
+      ],
+      "splitMPlaces": 1,
+      "localKernelDimension": 1,
+      "localImageDimension": 7,
+      "localH1Dimension": 14
+    }
+  ],
+  "summary": [
+    {
+      "p": 2,
+      "localH1": 4,
+      "localImage": 2
+    },
+    {
+      "p": 3,
+      "localH1": 36,
+      "localImage": 18
+    }
+  ],
+  "globalAmbientDimension": "20 + relative S-class 3-rank",
+  "finiteFunctionChecks": {
+    "affine": 16388,
+    "alt": 16423,
+    "normChecks": 16463,
+    "splitDivisors": 5713,
+    "nonsplitDivisors": 15324,
+    "basepointChecks": 25,
+    "branchChecks": 25
+  },
+  "scope": "Mac local-decomposition input; algebraic descent formula and finite-field controls. No p-adic local image basis or Selmer dimension computed."
+}
