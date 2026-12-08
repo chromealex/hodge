@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "coverage_cells": 6084,
+  "tile_cells": 19440,
+  "other_checks": 4,
+  "execution": "JavaScript isolate; same core functions and equivalent test loops"
+}

@@ -1,0 +1,653 @@
+{
+  "schema": 1,
+  "notes": "Local reports are previous bounded execution reports, not independently certified mathematics. External reports never exclude jobs. No global completeness claim. Only integer powers of ten at or below the cited bounds are recorded.",
+  "records": [
+    {
+      "signature": [
+        4,
+        13,
+        3
+      ],
+      "limit": "1000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/search-3-4-13-extended.jsonl"
+    },
+    {
+      "signature": [
+        3,
+        13,
+        4
+      ],
+      "limit": "1000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/search-3-4-13-extended.jsonl"
+    },
+    {
+      "signature": [
+        3,
+        4,
+        13
+      ],
+      "limit": "1000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/search-3-4-13-extended.jsonl"
+    },
+    {
+      "signature": [
+        5,
+        11,
+        3
+      ],
+      "limit": "100000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/dispatch-stage02.json"
+    },
+    {
+      "signature": [
+        3,
+        11,
+        5
+      ],
+      "limit": "100000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/dispatch-stage02.json"
+    },
+    {
+      "signature": [
+        3,
+        5,
+        11
+      ],
+      "limit": "100000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/dispatch-stage02.json"
+    },
+    {
+      "signature": [
+        5,
+        7,
+        3
+      ],
+      "limit": "10000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/search-3-5-7-extended.jsonl"
+    },
+    {
+      "signature": [
+        3,
+        7,
+        5
+      ],
+      "limit": "10000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/search-3-5-7-extended.jsonl"
+    },
+    {
+      "signature": [
+        3,
+        5,
+        7
+      ],
+      "limit": "10000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/search-3-5-7-extended.jsonl"
+    },
+    {
+      "signature": [
+        5,
+        7,
+        4
+      ],
+      "limit": "10000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/search-4-5-7-extended.jsonl"
+    },
+    {
+      "signature": [
+        4,
+        7,
+        5
+      ],
+      "limit": "10000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/search-4-5-7-extended.jsonl"
+    },
+    {
+      "signature": [
+        4,
+        5,
+        7
+      ],
+      "limit": "10000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/search-4-5-7-extended.jsonl"
+    },
+    {
+      "signature": [
+        17,
+        19,
+        3
+      ],
+      "limit": "1000000000000000000000000000000000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/big-stage03-60.json"
+    },
+    {
+      "signature": [
+        3,
+        19,
+        17
+      ],
+      "limit": "1000000000000000000000000000000000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/big-stage03-60.json"
+    },
+    {
+      "signature": [
+        3,
+        17,
+        19
+      ],
+      "limit": "1000000000000000000000000000000000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/big-stage03-60.json"
+    },
+    {
+      "signature": [
+        19,
+        23,
+        5
+      ],
+      "limit": "1000000000000000000000000000000000000000000000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/big-stage03-72.json"
+    },
+    {
+      "signature": [
+        5,
+        23,
+        19
+      ],
+      "limit": "1000000000000000000000000000000000000000000000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/big-stage03-72.json"
+    },
+    {
+      "signature": [
+        5,
+        19,
+        23
+      ],
+      "limit": "1000000000000000000000000000000000000000000000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/big-stage03-72.json"
+    },
+    {
+      "signature": [
+        7,
+        11,
+        3
+      ],
+      "limit": "1000000000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/stage05-pilot36.jsonl"
+    },
+    {
+      "signature": [
+        3,
+        11,
+        7
+      ],
+      "limit": "1000000000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/stage05-pilot36.jsonl"
+    },
+    {
+      "signature": [
+        3,
+        7,
+        11
+      ],
+      "limit": "1000000000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/stage05-pilot36.jsonl"
+    },
+    {
+      "signature": [
+        7,
+        13,
+        3
+      ],
+      "limit": "1000000000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/stage05-pilot36.jsonl"
+    },
+    {
+      "signature": [
+        3,
+        13,
+        7
+      ],
+      "limit": "1000000000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/stage05-pilot36.jsonl"
+    },
+    {
+      "signature": [
+        3,
+        7,
+        13
+      ],
+      "limit": "1000000000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/stage05-pilot36.jsonl"
+    },
+    {
+      "signature": [
+        11,
+        13,
+        3
+      ],
+      "limit": "1000000000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/stage05-pilot36.jsonl"
+    },
+    {
+      "signature": [
+        3,
+        13,
+        11
+      ],
+      "limit": "1000000000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/stage05-pilot36.jsonl"
+    },
+    {
+      "signature": [
+        3,
+        11,
+        13
+      ],
+      "limit": "1000000000000000000000000000000000000",
+      "kind": "local_complete_report",
+      "source": "results/stage05-pilot36.jsonl"
+    },
+    {
+      "signature": [
+        4,
+        13,
+        3
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        13,
+        4
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        4,
+        13
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        4,
+        17,
+        3
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        17,
+        4
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        4,
+        17
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        4,
+        19,
+        3
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        19,
+        4
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        4,
+        19
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        4,
+        23,
+        3
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        23,
+        4
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        4,
+        23
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        4,
+        29,
+        3
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        29,
+        4
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        4,
+        29
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        4,
+        31,
+        3
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        31,
+        4
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        4,
+        31
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        5,
+        11,
+        3
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        11,
+        5
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        5,
+        11
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        5,
+        7,
+        3
+      ],
+      "limit": "1000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        7,
+        5
+      ],
+      "limit": "1000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        5,
+        7
+      ],
+      "limit": "1000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        5,
+        7,
+        4
+      ],
+      "limit": "1000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        4,
+        7,
+        5
+      ],
+      "limit": "1000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        4,
+        5,
+        7
+      ],
+      "limit": "1000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        5,
+        13,
+        3
+      ],
+      "limit": "100000000000000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        13,
+        5
+      ],
+      "limit": "100000000000000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        5,
+        13
+      ],
+      "limit": "100000000000000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        5,
+        17,
+        3
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        17,
+        5
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        5,
+        17
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        5,
+        19,
+        3
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        19,
+        5
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    },
+    {
+      "signature": [
+        3,
+        5,
+        19
+      ],
+      "limit": "100000000000000000000000000000000000000000000",
+      "kind": "external_report",
+      "source": "https://isitsolved.com/journal/iis:2611.00328"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1016/j.exmath.2025.125688",
+      "kind": "peer_reviewed_survey",
+      "note": "Use original theorem hypotheses before excluding additional signatures."
+    },
+    {
+      "url": "https://www.norvig.com/httpsecure/www/htdocs/beal.html",
+      "kind": "historical_report",
+      "note": "Reported base/exponent rectangle not converted to power-height coverage."
+    },
+    {
+      "url": "https://isitsolved.com/journal/iis:2611.00328",
+      "kind": "unreviewed_report",
+      "note": "Reported bounded searches; conditional abc conclusions not unconditional exclusions."
+    }
+  ]
+}
