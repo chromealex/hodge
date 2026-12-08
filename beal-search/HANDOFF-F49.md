@@ -1,0 +1,3 @@
+# HANDOFF-F49
+
+Added exact projective Frobenius order on 24 x-coordinates of E[7] using psi7, exhaustive 336-matrix SL2(F7) classification and 1979 small-curve trace fixtures. Distinguishes scalar/unipotent even when traces coincide. Targeted CRT replay through 3.5M plus up to ten eligible witnesses through 12M per r finds no additional exclusions. At r=71 local mod71^2 + reference trace gives exact nonzero sets for s F71(L), hence F71(L)!=0 for both t=34,70. Other r retain F_r(L)=0 from F48. Still 35 tuples, five third exponents, 551/552 directed pairs, no full Beal signature proved. Exact JS executed, Node/Sage not separately run. BNF untouched. Avoid presenting a larger sieve as global closure.

@@ -1,0 +1,7341 @@
+{
+  "status": "PASS",
+  "matrices": 336,
+  "table": {
+    "1": 2,
+    "2": 42,
+    "3": 112,
+    "4": 84,
+    "7": 96
+  },
+  "fixtures": 1979,
+  "fixtureCounts": {
+    "0:2": 243,
+    "3:4": 240,
+    "6:3": 328,
+    "1:3": 356,
+    "4:4": 243,
+    "2:7": 298,
+    "5:7": 266,
+    "2:1": 3,
+    "5:1": 2
+  },
+  "checks": 3344,
+  "cosetChecks": 902,
+  "referenceTraceChecks": 144,
+  "rows": [
+    {
+      "r": 47,
+      "initial": 2,
+      "ids": [
+        534,
+        1516
+      ],
+      "trials": 39,
+      "steps": [
+        {
+          "l": 20399,
+          "ref": 4,
+          "referenceTrace": 256,
+          "before": 2,
+          "after": 2,
+          "ratios": 2,
+          "certificates": [
+            {
+              "k": 6,
+              "witness": 17817,
+              "examined": 1,
+              "cosetSize": 2
+            },
+            {
+              "k": 17,
+              "witness": 8332,
+              "examined": 1,
+              "cosetSize": 2
+            }
+          ]
+        },
+        {
+          "l": 122389,
+          "ref": 7,
+          "referenceTrace": 310,
+          "before": 2,
+          "after": 2,
+          "ratios": 2,
+          "certificates": [
+            {
+              "k": 36,
+              "witness": 50269,
+              "examined": 6,
+              "cosetSize": 12
+            },
+            {
+              "k": 46,
+              "witness": 99398,
+              "examined": 3,
+              "cosetSize": 12
+            }
+          ]
+        },
+        {
+          "l": 142787,
+          "ref": 4,
+          "referenceTrace": -108,
+          "before": 2,
+          "after": 2,
+          "ratios": 1,
+          "certificates": [
+            {
+              "k": 3,
+              "witness": 65774,
+              "examined": 1,
+              "cosetSize": 14
+            }
+          ]
+        },
+        {
+          "l": 305971,
+          "ref": 7,
+          "referenceTrace": 684,
+          "before": 2,
+          "after": 2,
+          "ratios": 5,
+          "certificates": [
+            {
+              "k": 10,
+              "witness": 95000,
+              "examined": 16,
+              "cosetSize": 30
+            },
+            {
+              "k": 35,
+              "witness": 231973,
+              "examined": 25,
+              "cosetSize": 30
+            }
+          ]
+        },
+        {
+          "l": 326369,
+          "ref": 3,
+          "referenceTrace": 146,
+          "before": 2,
+          "after": 2,
+          "ratios": 3,
+          "certificates": [
+            {
+              "k": 12,
+              "witness": 97333,
+              "examined": 17,
+              "cosetSize": 32
+            },
+            {
+              "k": 7,
+              "witness": 189201,
+              "examined": 2,
+              "cosetSize": 32
+            }
+          ]
+        },
+        {
+          "l": 489553,
+          "ref": 3,
+          "referenceTrace": -526,
+          "before": 2,
+          "after": 2,
+          "ratios": 11,
+          "certificates": [
+            {
+              "k": 43,
+              "witness": 413037,
+              "examined": 11,
+              "cosetSize": 48
+            },
+            {
+              "k": 34,
+              "witness": 6815,
+              "examined": 32,
+              "cosetSize": 48
+            }
+          ]
+        },
+        {
+          "l": 693533,
+          "ref": 3,
+          "referenceTrace": 6,
+          "before": 2,
+          "after": 2,
+          "ratios": 2,
+          "certificates": [
+            {
+              "k": 4,
+              "witness": 548790,
+              "examined": 3,
+              "cosetSize": 68
+            },
+            {
+              "k": 24,
+              "witness": 16357,
+              "examined": 2,
+              "cosetSize": 68
+            }
+          ]
+        },
+        {
+          "l": 734329,
+          "ref": 3,
+          "referenceTrace": -358,
+          "before": 2,
+          "after": 2,
+          "ratios": 6,
+          "certificates": [
+            {
+              "k": 46,
+              "witness": 288200,
+              "examined": 4,
+              "cosetSize": 72
+            },
+            {
+              "k": 41,
+              "witness": 384152,
+              "examined": 35,
+              "cosetSize": 72
+            }
+          ]
+        },
+        {
+          "l": 856717,
+          "ref": 3,
+          "referenceTrace": -818,
+          "before": 2,
+          "after": 2,
+          "ratios": 8,
+          "certificates": [
+            {
+              "k": 10,
+              "witness": 592293,
+              "examined": 23,
+              "cosetSize": 84
+            },
+            {
+              "k": 13,
+              "witness": 747889,
+              "examined": 11,
+              "cosetSize": 84
+            }
+          ]
+        },
+        {
+          "l": 938309,
+          "ref": 4,
+          "referenceTrace": -1810,
+          "before": 2,
+          "after": 2,
+          "ratios": 6,
+          "certificates": [
+            {
+              "k": 2,
+              "witness": 331047,
+              "examined": 20,
+              "cosetSize": 92
+            },
+            {
+              "k": 6,
+              "witness": 524003,
+              "examined": 8,
+              "cosetSize": 92
+            }
+          ]
+        },
+        {
+          "l": 1244279,
+          "ref": 4,
+          "referenceTrace": -1200,
+          "before": 2,
+          "after": 2,
+          "ratios": 5,
+          "certificates": [
+            {
+              "k": 30,
+              "witness": 1089120,
+              "examined": 20,
+              "cosetSize": 122
+            },
+            {
+              "k": 44,
+              "witness": 645579,
+              "examined": 3,
+              "cosetSize": 122
+            }
+          ]
+        },
+        {
+          "l": 1366667,
+          "ref": 7,
+          "referenceTrace": -716,
+          "before": 2,
+          "after": 2,
+          "ratios": 5,
+          "certificates": [
+            {
+              "k": 46,
+              "witness": 1352905,
+              "examined": 3,
+              "cosetSize": 134
+            },
+            {
+              "k": 6,
+              "witness": 351572,
+              "examined": 45,
+              "cosetSize": 134
+            }
+          ]
+        },
+        {
+          "l": 1468657,
+          "ref": 4,
+          "referenceTrace": 178,
+          "before": 2,
+          "after": 2,
+          "ratios": 1,
+          "certificates": [
+            {
+              "k": 7,
+              "witness": 331660,
+              "examined": 1,
+              "cosetSize": 144
+            }
+          ]
+        },
+        {
+          "l": 1529851,
+          "ref": 4,
+          "referenceTrace": -724,
+          "before": 2,
+          "after": 2,
+          "ratios": 7,
+          "certificates": [
+            {
+              "k": 10,
+              "witness": 489364,
+              "examined": 4,
+              "cosetSize": 150
+            },
+            {
+              "k": 19,
+              "witness": 475434,
+              "examined": 45,
+              "cosetSize": 150
+            }
+          ]
+        },
+        {
+          "l": 1672637,
+          "ref": 7,
+          "referenceTrace": -282,
+          "before": 2,
+          "after": 2,
+          "ratios": 8,
+          "certificates": [
+            {
+              "k": 19,
+              "witness": 213297,
+              "examined": 5,
+              "cosetSize": 164
+            },
+            {
+              "k": 23,
+              "witness": 664707,
+              "examined": 41,
+              "cosetSize": 164
+            }
+          ]
+        },
+        {
+          "l": 2019403,
+          "ref": 3,
+          "referenceTrace": -1980,
+          "before": 2,
+          "after": 2,
+          "ratios": 3,
+          "certificates": [
+            {
+              "k": 4,
+              "witness": 1424875,
+              "examined": 3,
+              "cosetSize": 198
+            },
+            {
+              "k": 19,
+              "witness": 976643,
+              "examined": 6,
+              "cosetSize": 198
+            }
+          ]
+        },
+        {
+          "l": 2080597,
+          "ref": 3,
+          "referenceTrace": 78,
+          "before": 2,
+          "after": 2,
+          "ratios": 6,
+          "certificates": [
+            {
+              "k": 17,
+              "witness": 2079269,
+              "examined": 8,
+              "cosetSize": 204
+            },
+            {
+              "k": 23,
+              "witness": 241693,
+              "examined": 65,
+              "cosetSize": 204
+            }
+          ]
+        },
+        {
+          "l": 2141791,
+          "ref": 4,
+          "referenceTrace": -1480,
+          "before": 2,
+          "after": 2,
+          "ratios": 15,
+          "certificates": [
+            {
+              "k": 26,
+              "witness": 1231149,
+              "examined": 28,
+              "cosetSize": 210
+            },
+            {
+              "k": 38,
+              "witness": 598255,
+              "examined": 93,
+              "cosetSize": 210
+            }
+          ]
+        },
+        {
+          "l": 2223383,
+          "ref": 3,
+          "referenceTrace": -624,
+          "before": 2,
+          "after": 2,
+          "ratios": 8,
+          "certificates": [
+            {
+              "k": 15,
+              "witness": 1134941,
+              "examined": 33,
+              "cosetSize": 218
+            },
+            {
+              "k": 33,
+              "witness": 2215400,
+              "examined": 18,
+              "cosetSize": 218
+            }
+          ]
+        },
+        {
+          "l": 2386567,
+          "ref": 3,
+          "referenceTrace": 2120,
+          "before": 2,
+          "after": 2,
+          "ratios": 2,
+          "certificates": [
+            {
+              "k": 24,
+              "witness": 2103896,
+              "examined": 6,
+              "cosetSize": 234
+            },
+            {
+              "k": 25,
+              "witness": 1271706,
+              "examined": 6,
+              "cosetSize": 234
+            }
+          ]
+        },
+        {
+          "l": 2447761,
+          "ref": 7,
+          "referenceTrace": -1566,
+          "before": 2,
+          "after": 2,
+          "ratios": 3,
+          "certificates": [
+            {
+              "k": 44,
+              "witness": 343639,
+              "examined": 7,
+              "cosetSize": 240
+            },
+            {
+              "k": 27,
+              "witness": 774341,
+              "examined": 11,
+              "cosetSize": 240
+            }
+          ]
+        },
+        {
+          "l": 2590547,
+          "ref": 4,
+          "referenceTrace": 1452,
+          "before": 2,
+          "after": 2,
+          "ratios": 8,
+          "certificates": [
+            {
+              "k": 23,
+              "witness": 1550439,
+              "examined": 20,
+              "cosetSize": 254
+            },
+            {
+              "k": 10,
+              "witness": 2164371,
+              "examined": 26,
+              "cosetSize": 254
+            }
+          ]
+        },
+        {
+          "l": 2651741,
+          "ref": 4,
+          "referenceTrace": 766,
+          "before": 2,
+          "after": 2,
+          "ratios": 4,
+          "certificates": [
+            {
+              "k": 35,
+              "witness": 1654648,
+              "examined": 19,
+              "cosetSize": 260
+            },
+            {
+              "k": 1,
+              "witness": 2383069,
+              "examined": 16,
+              "cosetSize": 260
+            }
+          ]
+        },
+        {
+          "l": 2692537,
+          "ref": 4,
+          "referenceTrace": -1110,
+          "before": 2,
+          "after": 2,
+          "ratios": 6,
+          "certificates": [
+            {
+              "k": 15,
+              "witness": 2677828,
+              "examined": 13,
+              "cosetSize": 264
+            },
+            {
+              "k": 2,
+              "witness": 521670,
+              "examined": 16,
+              "cosetSize": 264
+            }
+          ]
+        },
+        {
+          "l": 2774129,
+          "ref": 3,
+          "referenceTrace": 1282,
+          "before": 2,
+          "after": 2,
+          "ratios": 5,
+          "certificates": [
+            {
+              "k": 15,
+              "witness": 1460383,
+              "examined": 4,
+              "cosetSize": 272
+            },
+            {
+              "k": 38,
+              "witness": 1446436,
+              "examined": 33,
+              "cosetSize": 272
+            }
+          ]
+        },
+        {
+          "l": 2835323,
+          "ref": 3,
+          "referenceTrace": 92,
+          "before": 2,
+          "after": 2,
+          "ratios": 8,
+          "certificates": [
+            {
+              "k": 16,
+              "witness": 1171446,
+              "examined": 12,
+              "cosetSize": 278
+            },
+            {
+              "k": 3,
+              "witness": 2521971,
+              "examined": 38,
+              "cosetSize": 278
+            }
+          ]
+        },
+        {
+          "l": 2876119,
+          "ref": 4,
+          "referenceTrace": -640,
+          "before": 2,
+          "after": 2,
+          "ratios": 8,
+          "certificates": [
+            {
+              "k": 30,
+              "witness": 2442749,
+              "examined": 6,
+              "cosetSize": 282
+            },
+            {
+              "k": 18,
+              "witness": 2185074,
+              "examined": 20,
+              "cosetSize": 282
+            }
+          ]
+        },
+        {
+          "l": 3365671,
+          "ref": 7,
+          "referenceTrace": -264,
+          "before": 2,
+          "after": 2,
+          "ratios": 9,
+          "certificates": [
+            {
+              "k": 28,
+              "witness": 1139520,
+              "examined": 34,
+              "cosetSize": 330
+            },
+            {
+              "k": 25,
+              "witness": 2575202,
+              "examined": 4,
+              "cosetSize": 330
+            }
+          ]
+        },
+        {
+          "l": 3488059,
+          "ref": 2,
+          "referenceTrace": 476,
+          "before": 2,
+          "after": 2,
+          "ratios": 16,
+          "certificates": [
+            {
+              "k": 44,
+              "witness": 3447084,
+              "examined": 15,
+              "cosetSize": 342
+            },
+            {
+              "k": 17,
+              "witness": 1080267,
+              "examined": 88,
+              "cosetSize": 342
+            }
+          ]
+        },
+        {
+          "l": 3508457,
+          "ref": 4,
+          "referenceTrace": -998,
+          "before": 2,
+          "after": 2,
+          "ratios": 7,
+          "certificates": [
+            {
+              "k": 1,
+              "witness": 3256760,
+              "examined": 38,
+              "cosetSize": 344
+            },
+            {
+              "k": 2,
+              "witness": 982223,
+              "examined": 13,
+              "cosetSize": 344
+            }
+          ]
+        },
+        {
+          "l": 3549253,
+          "ref": 4,
+          "referenceTrace": 1606,
+          "before": 2,
+          "after": 2,
+          "ratios": 4,
+          "certificates": [
+            {
+              "k": 39,
+              "witness": 3396395,
+              "examined": 21,
+              "cosetSize": 348
+            },
+            {
+              "k": 43,
+              "witness": 2582659,
+              "examined": 1,
+              "cosetSize": 348
+            }
+          ]
+        },
+        {
+          "l": 3569651,
+          "ref": 4,
+          "referenceTrace": 3244,
+          "before": 2,
+          "after": 2,
+          "ratios": 2,
+          "certificates": [
+            {
+              "k": 33,
+              "witness": 439682,
+              "examined": 2,
+              "cosetSize": 350
+            },
+            {
+              "k": 12,
+              "witness": 1302335,
+              "examined": 2,
+              "cosetSize": 350
+            }
+          ]
+        },
+        {
+          "l": 3814427,
+          "ref": 4,
+          "referenceTrace": 1124,
+          "before": 2,
+          "after": 2,
+          "ratios": 5,
+          "certificates": [
+            {
+              "k": 22,
+              "witness": 1061374,
+              "examined": 4,
+              "cosetSize": 374
+            },
+            {
+              "k": 41,
+              "witness": 566828,
+              "examined": 17,
+              "cosetSize": 374
+            }
+          ]
+        },
+        {
+          "l": 3855223,
+          "ref": 3,
+          "referenceTrace": -456,
+          "before": 2,
+          "after": 2,
+          "ratios": 5,
+          "certificates": [
+            {
+              "k": 19,
+              "witness": 2833780,
+              "examined": 37,
+              "cosetSize": 378
+            },
+            {
+              "k": 2,
+              "witness": 311606,
+              "examined": 3,
+              "cosetSize": 378
+            }
+          ]
+        },
+        {
+          "l": 4059203,
+          "ref": 7,
+          "referenceTrace": 1356,
+          "before": 2,
+          "after": 2,
+          "ratios": 10,
+          "certificates": [
+            {
+              "k": 1,
+              "witness": 3741426,
+              "examined": 53,
+              "cosetSize": 398
+            },
+            {
+              "k": 30,
+              "witness": 773302,
+              "examined": 72,
+              "cosetSize": 398
+            }
+          ]
+        },
+        {
+          "l": 4161193,
+          "ref": 2,
+          "referenceTrace": 714,
+          "before": 2,
+          "after": 2,
+          "ratios": 14,
+          "certificates": [
+            {
+              "k": 2,
+              "witness": 2311685,
+              "examined": 23,
+              "cosetSize": 408
+            },
+            {
+              "k": 14,
+              "witness": 3176683,
+              "examined": 47,
+              "cosetSize": 408
+            }
+          ]
+        },
+        {
+          "l": 4283581,
+          "ref": 2,
+          "referenceTrace": -658,
+          "before": 2,
+          "after": 2,
+          "ratios": 15,
+          "certificates": [
+            {
+              "k": 19,
+              "witness": 1515362,
+              "examined": 30,
+              "cosetSize": 420
+            },
+            {
+              "k": 35,
+              "witness": 2842912,
+              "examined": 22,
+              "cosetSize": 420
+            }
+          ]
+        },
+        {
+          "l": 4528357,
+          "ref": 4,
+          "referenceTrace": 206,
+          "before": 2,
+          "after": 2,
+          "ratios": 6,
+          "certificates": [
+            {
+              "k": 34,
+              "witness": 3526710,
+              "examined": 16,
+              "cosetSize": 444
+            },
+            {
+              "k": 0,
+              "witness": 922088,
+              "examined": 23,
+              "cosetSize": 444
+            }
+          ]
+        },
+        {
+          "l": 4609949,
+          "ref": 3,
+          "referenceTrace": 1086,
+          "before": 2,
+          "after": 2,
+          "ratios": 3,
+          "certificates": [
+            {
+              "k": 34,
+              "witness": 2686158,
+              "examined": 24,
+              "cosetSize": 452
+            },
+            {
+              "k": 17,
+              "witness": 3444059,
+              "examined": 6,
+              "cosetSize": 452
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "r": 67,
+      "initial": 11,
+      "ids": [
+        682,
+        873,
+        1203,
+        2538,
+        2801,
+        3024,
+        3117,
+        3451,
+        3725,
+        4091,
+        4378
+      ],
+      "trials": 29,
+      "steps": [
+        {
+          "l": 145391,
+          "ref": 4,
+          "referenceTrace": -360,
+          "before": 11,
+          "after": 11,
+          "ratios": 7,
+          "certificates": [
+            {
+              "k": 42,
+              "witness": 53742,
+              "examined": 5,
+              "cosetSize": 10
+            },
+            {
+              "k": 2,
+              "witness": 132720,
+              "examined": 7,
+              "cosetSize": 10
+            },
+            {
+              "k": 41,
+              "witness": 45546,
+              "examined": 3,
+              "cosetSize": 10
+            },
+            {
+              "k": 12,
+              "witness": 3964,
+              "examined": 6,
+              "cosetSize": 10
+            },
+            {
+              "k": 53,
+              "witness": 21132,
+              "examined": 10,
+              "cosetSize": 10
+            },
+            {
+              "k": 26,
+              "witness": 79196,
+              "examined": 9,
+              "cosetSize": 10
+            }
+          ]
+        },
+        {
+          "l": 174469,
+          "ref": 2,
+          "referenceTrace": 406,
+          "before": 11,
+          "after": 11,
+          "ratios": 13,
+          "certificates": [
+            {
+              "k": 47,
+              "witness": 99495,
+              "examined": 3,
+              "cosetSize": 12
+            },
+            {
+              "k": 29,
+              "witness": 55141,
+              "examined": 6,
+              "cosetSize": 12
+            },
+            {
+              "k": 36,
+              "witness": 103590,
+              "examined": 10,
+              "cosetSize": 12
+            },
+            {
+              "k": 65,
+              "witness": 151250,
+              "examined": 6,
+              "cosetSize": 12
+            },
+            {
+              "k": 5,
+              "witness": 81829,
+              "examined": 5,
+              "cosetSize": 12
+            },
+            {
+              "k": 24,
+              "witness": 130115,
+              "examined": 7,
+              "cosetSize": 12
+            },
+            {
+              "k": 8,
+              "witness": 171353,
+              "examined": 5,
+              "cosetSize": 12
+            },
+            {
+              "k": 14,
+              "witness": 79015,
+              "examined": 8,
+              "cosetSize": 12
+            },
+            {
+              "k": 54,
+              "witness": 105985,
+              "examined": 9,
+              "cosetSize": 12
+            }
+          ]
+        },
+        {
+          "l": 348937,
+          "ref": 2,
+          "referenceTrace": 378,
+          "before": 11,
+          "after": 11,
+          "ratios": 31,
+          "certificates": [
+            {
+              "k": 62,
+              "witness": 149770,
+              "examined": 21,
+              "cosetSize": 24
+            },
+            {
+              "k": 52,
+              "witness": 105090,
+              "examined": 13,
+              "cosetSize": 24
+            },
+            {
+              "k": 2,
+              "witness": 330669,
+              "examined": 14,
+              "cosetSize": 24
+            },
+            {
+              "k": 66,
+              "witness": 281109,
+              "examined": 16,
+              "cosetSize": 24
+            },
+            {
+              "k": 16,
+              "witness": 41366,
+              "examined": 11,
+              "cosetSize": 24
+            },
+            {
+              "k": 8,
+              "witness": 46571,
+              "examined": 3,
+              "cosetSize": 24
+            },
+            {
+              "k": 23,
+              "witness": 35585,
+              "examined": 20,
+              "cosetSize": 24
+            },
+            {
+              "k": 58,
+              "witness": 333846,
+              "examined": 19,
+              "cosetSize": 24
+            },
+            {
+              "k": 40,
+              "witness": 268043,
+              "examined": 15,
+              "cosetSize": 24
+            },
+            {
+              "k": 10,
+              "witness": 44324,
+              "examined": 14,
+              "cosetSize": 24
+            },
+            {
+              "k": 42,
+              "witness": 131707,
+              "examined": 6,
+              "cosetSize": 24
+            }
+          ]
+        },
+        {
+          "l": 436171,
+          "ref": 7,
+          "referenceTrace": 908,
+          "before": 11,
+          "after": 11,
+          "ratios": 26,
+          "certificates": [
+            {
+              "k": 16,
+              "witness": 330473,
+              "examined": 21,
+              "cosetSize": 30
+            },
+            {
+              "k": 58,
+              "witness": 221902,
+              "examined": 5,
+              "cosetSize": 30
+            },
+            {
+              "k": 38,
+              "witness": 90340,
+              "examined": 29,
+              "cosetSize": 30
+            },
+            {
+              "k": 37,
+              "witness": 105768,
+              "examined": 8,
+              "cosetSize": 30
+            },
+            {
+              "k": 17,
+              "witness": 428166,
+              "examined": 3,
+              "cosetSize": 30
+            },
+            {
+              "k": 0,
+              "witness": 367907,
+              "examined": 5,
+              "cosetSize": 30
+            },
+            {
+              "k": 52,
+              "witness": 106928,
+              "examined": 13,
+              "cosetSize": 30
+            },
+            {
+              "k": 22,
+              "witness": 181733,
+              "examined": 12,
+              "cosetSize": 30
+            },
+            {
+              "k": 33,
+              "witness": 407365,
+              "examined": 23,
+              "cosetSize": 30
+            },
+            {
+              "k": 11,
+              "witness": 98115,
+              "examined": 4,
+              "cosetSize": 30
+            }
+          ]
+        },
+        {
+          "l": 494327,
+          "ref": 4,
+          "referenceTrace": -816,
+          "before": 11,
+          "after": 11,
+          "ratios": 12,
+          "certificates": [
+            {
+              "k": 19,
+              "witness": 205044,
+              "examined": 21,
+              "cosetSize": 34
+            },
+            {
+              "k": 36,
+              "witness": 346983,
+              "examined": 1,
+              "cosetSize": 34
+            },
+            {
+              "k": 1,
+              "witness": 43586,
+              "examined": 18,
+              "cosetSize": 34
+            },
+            {
+              "k": 15,
+              "witness": 467919,
+              "examined": 15,
+              "cosetSize": 34
+            },
+            {
+              "k": 16,
+              "witness": 285038,
+              "examined": 12,
+              "cosetSize": 34
+            },
+            {
+              "k": 66,
+              "witness": 258743,
+              "examined": 2,
+              "cosetSize": 34
+            }
+          ]
+        },
+        {
+          "l": 610639,
+          "ref": 3,
+          "referenceTrace": -1408,
+          "before": 11,
+          "after": 11,
+          "ratios": 30,
+          "certificates": [
+            {
+              "k": 3,
+              "witness": 67802,
+              "examined": 18,
+              "cosetSize": 42
+            },
+            {
+              "k": 6,
+              "witness": 84932,
+              "examined": 30,
+              "cosetSize": 42
+            },
+            {
+              "k": 23,
+              "witness": 471054,
+              "examined": 2,
+              "cosetSize": 42
+            },
+            {
+              "k": 32,
+              "witness": 103350,
+              "examined": 13,
+              "cosetSize": 42
+            },
+            {
+              "k": 49,
+              "witness": 126386,
+              "examined": 16,
+              "cosetSize": 42
+            },
+            {
+              "k": 17,
+              "witness": 78219,
+              "examined": 34,
+              "cosetSize": 42
+            },
+            {
+              "k": 45,
+              "witness": 535291,
+              "examined": 25,
+              "cosetSize": 42
+            },
+            {
+              "k": 53,
+              "witness": 137708,
+              "examined": 6,
+              "cosetSize": 42
+            },
+            {
+              "k": 55,
+              "witness": 276528,
+              "examined": 14,
+              "cosetSize": 42
+            },
+            {
+              "k": 28,
+              "witness": 386512,
+              "examined": 17,
+              "cosetSize": 42
+            },
+            {
+              "k": 61,
+              "witness": 395170,
+              "examined": 30,
+              "cosetSize": 42
+            }
+          ]
+        },
+        {
+          "l": 785107,
+          "ref": 7,
+          "referenceTrace": 796,
+          "before": 11,
+          "after": 11,
+          "ratios": 32,
+          "certificates": [
+            {
+              "k": 7,
+              "witness": 568809,
+              "examined": 1,
+              "cosetSize": 54
+            },
+            {
+              "k": 61,
+              "witness": 133951,
+              "examined": 11,
+              "cosetSize": 54
+            },
+            {
+              "k": 14,
+              "witness": 655309,
+              "examined": 26,
+              "cosetSize": 54
+            },
+            {
+              "k": 16,
+              "witness": 511752,
+              "examined": 32,
+              "cosetSize": 54
+            },
+            {
+              "k": 36,
+              "witness": 365534,
+              "examined": 6,
+              "cosetSize": 54
+            },
+            {
+              "k": 51,
+              "witness": 39798,
+              "examined": 6,
+              "cosetSize": 54
+            },
+            {
+              "k": 28,
+              "witness": 321285,
+              "examined": 30,
+              "cosetSize": 54
+            },
+            {
+              "k": 39,
+              "witness": 135656,
+              "examined": 29,
+              "cosetSize": 54
+            },
+            {
+              "k": 52,
+              "witness": 335171,
+              "examined": 14,
+              "cosetSize": 54
+            },
+            {
+              "k": 24,
+              "witness": 228011,
+              "examined": 12,
+              "cosetSize": 54
+            },
+            {
+              "k": 47,
+              "witness": 14766,
+              "examined": 31,
+              "cosetSize": 54
+            }
+          ]
+        },
+        {
+          "l": 1134043,
+          "ref": 3,
+          "referenceTrace": 1828,
+          "before": 11,
+          "after": 11,
+          "ratios": 39,
+          "certificates": [
+            {
+              "k": 16,
+              "witness": 264046,
+              "examined": 11,
+              "cosetSize": 78
+            },
+            {
+              "k": 0,
+              "witness": 111468,
+              "examined": 30,
+              "cosetSize": 78
+            },
+            {
+              "k": 19,
+              "witness": 37006,
+              "examined": 18,
+              "cosetSize": 78
+            },
+            {
+              "k": 50,
+              "witness": 500435,
+              "examined": 4,
+              "cosetSize": 78
+            },
+            {
+              "k": 2,
+              "witness": 810927,
+              "examined": 49,
+              "cosetSize": 78
+            },
+            {
+              "k": 15,
+              "witness": 621739,
+              "examined": 21,
+              "cosetSize": 78
+            },
+            {
+              "k": 23,
+              "witness": 405236,
+              "examined": 4,
+              "cosetSize": 78
+            },
+            {
+              "k": 40,
+              "witness": 478130,
+              "examined": 21,
+              "cosetSize": 78
+            },
+            {
+              "k": 64,
+              "witness": 429930,
+              "examined": 28,
+              "cosetSize": 78
+            },
+            {
+              "k": 43,
+              "witness": 1086052,
+              "examined": 20,
+              "cosetSize": 78
+            },
+            {
+              "k": 12,
+              "witness": 873100,
+              "examined": 23,
+              "cosetSize": 78
+            }
+          ]
+        },
+        {
+          "l": 1366667,
+          "ref": 7,
+          "referenceTrace": -716,
+          "before": 11,
+          "after": 11,
+          "ratios": 32,
+          "certificates": [
+            {
+              "k": 5,
+              "witness": 52445,
+              "examined": 16,
+              "cosetSize": 94
+            },
+            {
+              "k": 50,
+              "witness": 863966,
+              "examined": 6,
+              "cosetSize": 94
+            },
+            {
+              "k": 6,
+              "witness": 746397,
+              "examined": 3,
+              "cosetSize": 94
+            },
+            {
+              "k": 59,
+              "witness": 648658,
+              "examined": 24,
+              "cosetSize": 94
+            },
+            {
+              "k": 15,
+              "witness": 1274309,
+              "examined": 23,
+              "cosetSize": 94
+            },
+            {
+              "k": 28,
+              "witness": 445633,
+              "examined": 5,
+              "cosetSize": 94
+            },
+            {
+              "k": 12,
+              "witness": 832250,
+              "examined": 20,
+              "cosetSize": 94
+            },
+            {
+              "k": 21,
+              "witness": 351572,
+              "examined": 32,
+              "cosetSize": 94
+            },
+            {
+              "k": 40,
+              "witness": 1017861,
+              "examined": 5,
+              "cosetSize": 94
+            },
+            {
+              "k": 2,
+              "witness": 651542,
+              "examined": 45,
+              "cosetSize": 94
+            }
+          ]
+        },
+        {
+          "l": 1628369,
+          "ref": 7,
+          "referenceTrace": 1570,
+          "before": 11,
+          "after": 11,
+          "ratios": 38,
+          "certificates": [
+            {
+              "k": 25,
+              "witness": 152489,
+              "examined": 51,
+              "cosetSize": 112
+            },
+            {
+              "k": 11,
+              "witness": 76611,
+              "examined": 44,
+              "cosetSize": 112
+            },
+            {
+              "k": 6,
+              "witness": 1036318,
+              "examined": 17,
+              "cosetSize": 112
+            },
+            {
+              "k": 54,
+              "witness": 251438,
+              "examined": 39,
+              "cosetSize": 112
+            },
+            {
+              "k": 49,
+              "witness": 1299326,
+              "examined": 2,
+              "cosetSize": 112
+            },
+            {
+              "k": 32,
+              "witness": 374779,
+              "examined": 4,
+              "cosetSize": 112
+            },
+            {
+              "k": 51,
+              "witness": 933455,
+              "examined": 55,
+              "cosetSize": 112
+            },
+            {
+              "k": 56,
+              "witness": 1127678,
+              "examined": 45,
+              "cosetSize": 112
+            },
+            {
+              "k": 50,
+              "witness": 679885,
+              "examined": 6,
+              "cosetSize": 112
+            },
+            {
+              "k": 12,
+              "witness": 885771,
+              "examined": 59,
+              "cosetSize": 112
+            }
+          ]
+        },
+        {
+          "l": 1802837,
+          "ref": 3,
+          "referenceTrace": -946,
+          "before": 11,
+          "after": 11,
+          "ratios": 23,
+          "certificates": [
+            {
+              "k": 45,
+              "witness": 1025380,
+              "examined": 13,
+              "cosetSize": 124
+            },
+            {
+              "k": 62,
+              "witness": 163616,
+              "examined": 6,
+              "cosetSize": 124
+            },
+            {
+              "k": 17,
+              "witness": 1454220,
+              "examined": 6,
+              "cosetSize": 124
+            },
+            {
+              "k": 0,
+              "witness": 983755,
+              "examined": 26,
+              "cosetSize": 124
+            },
+            {
+              "k": 52,
+              "witness": 253577,
+              "examined": 51,
+              "cosetSize": 124
+            },
+            {
+              "k": 58,
+              "witness": 1136017,
+              "examined": 17,
+              "cosetSize": 124
+            },
+            {
+              "k": 2,
+              "witness": 1763906,
+              "examined": 23,
+              "cosetSize": 124
+            },
+            {
+              "k": 66,
+              "witness": 248547,
+              "examined": 13,
+              "cosetSize": 124
+            },
+            {
+              "k": 49,
+              "witness": 25752,
+              "examined": 3,
+              "cosetSize": 124
+            }
+          ]
+        },
+        {
+          "l": 1919149,
+          "ref": 4,
+          "referenceTrace": -10,
+          "before": 11,
+          "after": 11,
+          "ratios": 28,
+          "certificates": [
+            {
+              "k": 17,
+              "witness": 1802079,
+              "examined": 32,
+              "cosetSize": 132
+            },
+            {
+              "k": 29,
+              "witness": 1449347,
+              "examined": 39,
+              "cosetSize": 132
+            },
+            {
+              "k": 59,
+              "witness": 896536,
+              "examined": 46,
+              "cosetSize": 132
+            },
+            {
+              "k": 55,
+              "witness": 77615,
+              "examined": 6,
+              "cosetSize": 132
+            },
+            {
+              "k": 18,
+              "witness": 225473,
+              "examined": 12,
+              "cosetSize": 132
+            },
+            {
+              "k": 21,
+              "witness": 233500,
+              "examined": 46,
+              "cosetSize": 132
+            },
+            {
+              "k": 0,
+              "witness": 1412457,
+              "examined": 20,
+              "cosetSize": 132
+            },
+            {
+              "k": 19,
+              "witness": 1624356,
+              "examined": 28,
+              "cosetSize": 132
+            },
+            {
+              "k": 65,
+              "witness": 33280,
+              "examined": 5,
+              "cosetSize": 132
+            }
+          ]
+        },
+        {
+          "l": 2093617,
+          "ref": 7,
+          "referenceTrace": 754,
+          "before": 11,
+          "after": 11,
+          "ratios": 32,
+          "certificates": [
+            {
+              "k": 12,
+              "witness": 178283,
+              "examined": 16,
+              "cosetSize": 144
+            },
+            {
+              "k": 36,
+              "witness": 1588099,
+              "examined": 9,
+              "cosetSize": 144
+            },
+            {
+              "k": 22,
+              "witness": 1141173,
+              "examined": 10,
+              "cosetSize": 144
+            },
+            {
+              "k": 56,
+              "witness": 142585,
+              "examined": 8,
+              "cosetSize": 144
+            },
+            {
+              "k": 42,
+              "witness": 1650766,
+              "examined": 28,
+              "cosetSize": 144
+            },
+            {
+              "k": 21,
+              "witness": 471866,
+              "examined": 46,
+              "cosetSize": 144
+            },
+            {
+              "k": 52,
+              "witness": 615583,
+              "examined": 15,
+              "cosetSize": 144
+            },
+            {
+              "k": 35,
+              "witness": 853469,
+              "examined": 33,
+              "cosetSize": 144
+            },
+            {
+              "k": 38,
+              "witness": 1448378,
+              "examined": 48,
+              "cosetSize": 144
+            },
+            {
+              "k": 43,
+              "witness": 1541552,
+              "examined": 36,
+              "cosetSize": 144
+            },
+            {
+              "k": 60,
+              "witness": 472232,
+              "examined": 60,
+              "cosetSize": 144
+            }
+          ]
+        },
+        {
+          "l": 2239007,
+          "ref": 3,
+          "referenceTrace": -832,
+          "before": 11,
+          "after": 11,
+          "ratios": 33,
+          "certificates": [
+            {
+              "k": 32,
+              "witness": 420943,
+              "examined": 10,
+              "cosetSize": 154
+            },
+            {
+              "k": 29,
+              "witness": 1155671,
+              "examined": 30,
+              "cosetSize": 154
+            },
+            {
+              "k": 14,
+              "witness": 80622,
+              "examined": 23,
+              "cosetSize": 154
+            },
+            {
+              "k": 60,
+              "witness": 1302854,
+              "examined": 21,
+              "cosetSize": 154
+            },
+            {
+              "k": 45,
+              "witness": 168638,
+              "examined": 15,
+              "cosetSize": 154
+            },
+            {
+              "k": 56,
+              "witness": 397135,
+              "examined": 37,
+              "cosetSize": 154
+            },
+            {
+              "k": 27,
+              "witness": 2156533,
+              "examined": 27,
+              "cosetSize": 154
+            },
+            {
+              "k": 4,
+              "witness": 2184052,
+              "examined": 52,
+              "cosetSize": 154
+            },
+            {
+              "k": 12,
+              "witness": 1446303,
+              "examined": 44,
+              "cosetSize": 154
+            },
+            {
+              "k": 3,
+              "witness": 1420784,
+              "examined": 47,
+              "cosetSize": 154
+            },
+            {
+              "k": 26,
+              "witness": 1888797,
+              "examined": 13,
+              "cosetSize": 154
+            }
+          ]
+        },
+        {
+          "l": 2500709,
+          "ref": 3,
+          "referenceTrace": 454,
+          "before": 11,
+          "after": 11,
+          "ratios": 25,
+          "certificates": [
+            {
+              "k": 30,
+              "witness": 29154,
+              "examined": 37,
+              "cosetSize": 172
+            },
+            {
+              "k": 52,
+              "witness": 184938,
+              "examined": 18,
+              "cosetSize": 172
+            },
+            {
+              "k": 31,
+              "witness": 864553,
+              "examined": 9,
+              "cosetSize": 172
+            },
+            {
+              "k": 33,
+              "witness": 290310,
+              "examined": 61,
+              "cosetSize": 172
+            },
+            {
+              "k": 12,
+              "witness": 545145,
+              "examined": 1,
+              "cosetSize": 172
+            },
+            {
+              "k": 45,
+              "witness": 1993115,
+              "examined": 2,
+              "cosetSize": 172
+            },
+            {
+              "k": 44,
+              "witness": 2236375,
+              "examined": 8,
+              "cosetSize": 172
+            },
+            {
+              "k": 46,
+              "witness": 2162458,
+              "examined": 12,
+              "cosetSize": 172
+            },
+            {
+              "k": 58,
+              "witness": 2498073,
+              "examined": 6,
+              "cosetSize": 172
+            },
+            {
+              "k": 18,
+              "witness": 123015,
+              "examined": 28,
+              "cosetSize": 172
+            }
+          ]
+        },
+        {
+          "l": 2762411,
+          "ref": 3,
+          "referenceTrace": 1156,
+          "before": 11,
+          "after": 11,
+          "ratios": 35,
+          "certificates": [
+            {
+              "k": 5,
+              "witness": 25044,
+              "examined": 28,
+              "cosetSize": 190
+            },
+            {
+              "k": 46,
+              "witness": 507655,
+              "examined": 7,
+              "cosetSize": 190
+            },
+            {
+              "k": 7,
+              "witness": 2696420,
+              "examined": 13,
+              "cosetSize": 190
+            },
+            {
+              "k": 16,
+              "witness": 779732,
+              "examined": 10,
+              "cosetSize": 190
+            },
+            {
+              "k": 44,
+              "witness": 1553738,
+              "examined": 40,
+              "cosetSize": 190
+            },
+            {
+              "k": 66,
+              "witness": 2612540,
+              "examined": 28,
+              "cosetSize": 190
+            },
+            {
+              "k": 26,
+              "witness": 1601050,
+              "examined": 35,
+              "cosetSize": 190
+            },
+            {
+              "k": 4,
+              "witness": 1636576,
+              "examined": 10,
+              "cosetSize": 190
+            },
+            {
+              "k": 37,
+              "witness": 155264,
+              "examined": 30,
+              "cosetSize": 190
+            },
+            {
+              "k": 63,
+              "witness": 722859,
+              "examined": 3,
+              "cosetSize": 190
+            },
+            {
+              "k": 41,
+              "witness": 226429,
+              "examined": 14,
+              "cosetSize": 190
+            }
+          ]
+        },
+        {
+          "l": 3198581,
+          "ref": 7,
+          "referenceTrace": 1430,
+          "before": 11,
+          "after": 11,
+          "ratios": 31,
+          "certificates": [
+            {
+              "k": 50,
+              "witness": 1564894,
+              "examined": 23,
+              "cosetSize": 220
+            },
+            {
+              "k": 42,
+              "witness": 873886,
+              "examined": 4,
+              "cosetSize": 220
+            },
+            {
+              "k": 7,
+              "witness": 779185,
+              "examined": 30,
+              "cosetSize": 220
+            },
+            {
+              "k": 55,
+              "witness": 1380734,
+              "examined": 21,
+              "cosetSize": 220
+            },
+            {
+              "k": 20,
+              "witness": 1708268,
+              "examined": 57,
+              "cosetSize": 220
+            },
+            {
+              "k": 8,
+              "witness": 2267355,
+              "examined": 32,
+              "cosetSize": 220
+            },
+            {
+              "k": 51,
+              "witness": 2898167,
+              "examined": 12,
+              "cosetSize": 220
+            },
+            {
+              "k": 32,
+              "witness": 2092997,
+              "examined": 3,
+              "cosetSize": 220
+            },
+            {
+              "k": 52,
+              "witness": 2689461,
+              "examined": 3,
+              "cosetSize": 220
+            },
+            {
+              "k": 30,
+              "witness": 500287,
+              "examined": 5,
+              "cosetSize": 220
+            }
+          ]
+        },
+        {
+          "l": 3314893,
+          "ref": 3,
+          "referenceTrace": -1786,
+          "before": 11,
+          "after": 11,
+          "ratios": 13,
+          "certificates": [
+            {
+              "k": 60,
+              "witness": 2147862,
+              "examined": 19,
+              "cosetSize": 228
+            },
+            {
+              "k": 51,
+              "witness": 2400538,
+              "examined": 31,
+              "cosetSize": 228
+            },
+            {
+              "k": 25,
+              "witness": 718248,
+              "examined": 5,
+              "cosetSize": 228
+            },
+            {
+              "k": 49,
+              "witness": 567053,
+              "examined": 1,
+              "cosetSize": 228
+            },
+            {
+              "k": 23,
+              "witness": 2169913,
+              "examined": 9,
+              "cosetSize": 228
+            },
+            {
+              "k": 24,
+              "witness": 2263419,
+              "examined": 3,
+              "cosetSize": 228
+            },
+            {
+              "k": 28,
+              "witness": 1365270,
+              "examined": 21,
+              "cosetSize": 228
+            },
+            {
+              "k": 36,
+              "witness": 733090,
+              "examined": 7,
+              "cosetSize": 228
+            },
+            {
+              "k": 2,
+              "witness": 3302235,
+              "examined": 3,
+              "cosetSize": 228
+            },
+            {
+              "k": 0,
+              "witness": 3039590,
+              "examined": 16,
+              "cosetSize": 228
+            }
+          ]
+        },
+        {
+          "l": 3402127,
+          "ref": 7,
+          "referenceTrace": 1472,
+          "before": 11,
+          "after": 11,
+          "ratios": 43,
+          "certificates": [
+            {
+              "k": 31,
+              "witness": 188373,
+              "examined": 17,
+              "cosetSize": 234
+            },
+            {
+              "k": 15,
+              "witness": 842633,
+              "examined": 51,
+              "cosetSize": 234
+            },
+            {
+              "k": 54,
+              "witness": 3088544,
+              "examined": 18,
+              "cosetSize": 234
+            },
+            {
+              "k": 32,
+              "witness": 334474,
+              "examined": 55,
+              "cosetSize": 234
+            },
+            {
+              "k": 4,
+              "witness": 2355246,
+              "examined": 8,
+              "cosetSize": 234
+            },
+            {
+              "k": 8,
+              "witness": 1782705,
+              "examined": 53,
+              "cosetSize": 234
+            },
+            {
+              "k": 6,
+              "witness": 2901485,
+              "examined": 17,
+              "cosetSize": 234
+            },
+            {
+              "k": 7,
+              "witness": 359650,
+              "examined": 20,
+              "cosetSize": 234
+            },
+            {
+              "k": 64,
+              "witness": 1833919,
+              "examined": 9,
+              "cosetSize": 234
+            },
+            {
+              "k": 18,
+              "witness": 77806,
+              "examined": 11,
+              "cosetSize": 234
+            },
+            {
+              "k": 11,
+              "witness": 1325265,
+              "examined": 17,
+              "cosetSize": 234
+            }
+          ]
+        },
+        {
+          "l": 3547517,
+          "ref": 7,
+          "referenceTrace": -1818,
+          "before": 11,
+          "after": 11,
+          "ratios": 44,
+          "certificates": [
+            {
+              "k": 57,
+              "witness": 1559348,
+              "examined": 45,
+              "cosetSize": 244
+            },
+            {
+              "k": 38,
+              "witness": 932050,
+              "examined": 38,
+              "cosetSize": 244
+            },
+            {
+              "k": 54,
+              "witness": 2225941,
+              "examined": 18,
+              "cosetSize": 244
+            },
+            {
+              "k": 59,
+              "witness": 2715648,
+              "examined": 88,
+              "cosetSize": 244
+            },
+            {
+              "k": 8,
+              "witness": 767247,
+              "examined": 45,
+              "cosetSize": 244
+            },
+            {
+              "k": 40,
+              "witness": 3020505,
+              "examined": 3,
+              "cosetSize": 244
+            },
+            {
+              "k": 13,
+              "witness": 838951,
+              "examined": 26,
+              "cosetSize": 244
+            },
+            {
+              "k": 51,
+              "witness": 919463,
+              "examined": 87,
+              "cosetSize": 244
+            },
+            {
+              "k": 9,
+              "witness": 1882564,
+              "examined": 3,
+              "cosetSize": 244
+            },
+            {
+              "k": 31,
+              "witness": 3445932,
+              "examined": 1,
+              "cosetSize": 244
+            },
+            {
+              "k": 24,
+              "witness": 2116517,
+              "examined": 34,
+              "cosetSize": 244
+            }
+          ]
+        },
+        {
+          "l": 4274467,
+          "ref": 7,
+          "referenceTrace": -1332,
+          "before": 11,
+          "after": 11,
+          "ratios": 34,
+          "certificates": [
+            {
+              "k": 52,
+              "witness": 3637653,
+              "examined": 15,
+              "cosetSize": 294
+            },
+            {
+              "k": 46,
+              "witness": 97010,
+              "examined": 28,
+              "cosetSize": 294
+            },
+            {
+              "k": 0,
+              "witness": 1753977,
+              "examined": 24,
+              "cosetSize": 294
+            },
+            {
+              "k": 54,
+              "witness": 658282,
+              "examined": 13,
+              "cosetSize": 294
+            },
+            {
+              "k": 8,
+              "witness": 271358,
+              "examined": 57,
+              "cosetSize": 294
+            },
+            {
+              "k": 64,
+              "witness": 731920,
+              "examined": 22,
+              "cosetSize": 294
+            },
+            {
+              "k": 14,
+              "witness": 3420470,
+              "examined": 50,
+              "cosetSize": 294
+            },
+            {
+              "k": 21,
+              "witness": 4139664,
+              "examined": 42,
+              "cosetSize": 294
+            },
+            {
+              "k": 24,
+              "witness": 2690772,
+              "examined": 15,
+              "cosetSize": 294
+            },
+            {
+              "k": 26,
+              "witness": 2063941,
+              "examined": 12,
+              "cosetSize": 294
+            }
+          ]
+        },
+        {
+          "l": 4681559,
+          "ref": 7,
+          "referenceTrace": -3320,
+          "before": 11,
+          "after": 11,
+          "ratios": 29,
+          "certificates": [
+            {
+              "k": 59,
+              "witness": 3357030,
+              "examined": 1,
+              "cosetSize": 322
+            },
+            {
+              "k": 56,
+              "witness": 2779214,
+              "examined": 23,
+              "cosetSize": 322
+            },
+            {
+              "k": 10,
+              "witness": 3037245,
+              "examined": 75,
+              "cosetSize": 322
+            },
+            {
+              "k": 41,
+              "witness": 1137857,
+              "examined": 13,
+              "cosetSize": 322
+            },
+            {
+              "k": 62,
+              "witness": 4632888,
+              "examined": 11,
+              "cosetSize": 322
+            },
+            {
+              "k": 30,
+              "witness": 990582,
+              "examined": 32,
+              "cosetSize": 322
+            },
+            {
+              "k": 50,
+              "witness": 3056964,
+              "examined": 13,
+              "cosetSize": 322
+            },
+            {
+              "k": 25,
+              "witness": 2001746,
+              "examined": 12,
+              "cosetSize": 322
+            },
+            {
+              "k": 12,
+              "witness": 1575005,
+              "examined": 2,
+              "cosetSize": 322
+            },
+            {
+              "k": 51,
+              "witness": 237803,
+              "examined": 3,
+              "cosetSize": 322
+            }
+          ]
+        },
+        {
+          "l": 4943261,
+          "ref": 3,
+          "referenceTrace": 6,
+          "before": 11,
+          "after": 11,
+          "ratios": 24,
+          "certificates": [
+            {
+              "k": 20,
+              "witness": 2636256,
+              "examined": 48,
+              "cosetSize": 340
+            },
+            {
+              "k": 2,
+              "witness": 3647635,
+              "examined": 2,
+              "cosetSize": 340
+            },
+            {
+              "k": 43,
+              "witness": 600765,
+              "examined": 19,
+              "cosetSize": 340
+            },
+            {
+              "k": 25,
+              "witness": 1958557,
+              "examined": 7,
+              "cosetSize": 340
+            },
+            {
+              "k": 13,
+              "witness": 2583685,
+              "examined": 11,
+              "cosetSize": 340
+            },
+            {
+              "k": 22,
+              "witness": 4197537,
+              "examined": 35,
+              "cosetSize": 340
+            },
+            {
+              "k": 23,
+              "witness": 4899282,
+              "examined": 19,
+              "cosetSize": 340
+            },
+            {
+              "k": 0,
+              "witness": 2236334,
+              "examined": 18,
+              "cosetSize": 340
+            },
+            {
+              "k": 56,
+              "witness": 101388,
+              "examined": 14,
+              "cosetSize": 340
+            },
+            {
+              "k": 21,
+              "witness": 2268310,
+              "examined": 4,
+              "cosetSize": 340
+            }
+          ]
+        },
+        {
+          "l": 5379431,
+          "ref": 3,
+          "referenceTrace": 2736,
+          "before": 11,
+          "after": 11,
+          "ratios": 42,
+          "certificates": [
+            {
+              "k": 30,
+              "witness": 1338338,
+              "examined": 2,
+              "cosetSize": 370
+            },
+            {
+              "k": 49,
+              "witness": 3376773,
+              "examined": 31,
+              "cosetSize": 370
+            },
+            {
+              "k": 15,
+              "witness": 1019503,
+              "examined": 4,
+              "cosetSize": 370
+            },
+            {
+              "k": 51,
+              "witness": 2466298,
+              "examined": 6,
+              "cosetSize": 370
+            },
+            {
+              "k": 17,
+              "witness": 2992417,
+              "examined": 22,
+              "cosetSize": 370
+            },
+            {
+              "k": 40,
+              "witness": 1401851,
+              "examined": 103,
+              "cosetSize": 370
+            },
+            {
+              "k": 9,
+              "witness": 759125,
+              "examined": 40,
+              "cosetSize": 370
+            },
+            {
+              "k": 39,
+              "witness": 2208752,
+              "examined": 8,
+              "cosetSize": 370
+            },
+            {
+              "k": 58,
+              "witness": 1221486,
+              "examined": 42,
+              "cosetSize": 370
+            },
+            {
+              "k": 25,
+              "witness": 4842263,
+              "examined": 10,
+              "cosetSize": 370
+            },
+            {
+              "k": 64,
+              "witness": 1929840,
+              "examined": 45,
+              "cosetSize": 370
+            }
+          ]
+        },
+        {
+          "l": 5641133,
+          "ref": 7,
+          "referenceTrace": -562,
+          "before": 11,
+          "after": 11,
+          "ratios": 55,
+          "certificates": [
+            {
+              "k": 28,
+              "witness": 617397,
+              "examined": 106,
+              "cosetSize": 388
+            },
+            {
+              "k": 62,
+              "witness": 277841,
+              "examined": 74,
+              "cosetSize": 388
+            },
+            {
+              "k": 1,
+              "witness": 4449320,
+              "examined": 11,
+              "cosetSize": 388
+            },
+            {
+              "k": 17,
+              "witness": 4181682,
+              "examined": 29,
+              "cosetSize": 388
+            },
+            {
+              "k": 23,
+              "witness": 1923631,
+              "examined": 56,
+              "cosetSize": 388
+            },
+            {
+              "k": 57,
+              "witness": 1940996,
+              "examined": 8,
+              "cosetSize": 388
+            },
+            {
+              "k": 21,
+              "witness": 5353911,
+              "examined": 3,
+              "cosetSize": 388
+            },
+            {
+              "k": 60,
+              "witness": 1721776,
+              "examined": 29,
+              "cosetSize": 388
+            },
+            {
+              "k": 65,
+              "witness": 3079374,
+              "examined": 34,
+              "cosetSize": 388
+            },
+            {
+              "k": 37,
+              "witness": 314248,
+              "examined": 7,
+              "cosetSize": 388
+            },
+            {
+              "k": 53,
+              "witness": 4886561,
+              "examined": 16,
+              "cosetSize": 388
+            }
+          ]
+        },
+        {
+          "l": 5844679,
+          "ref": 4,
+          "referenceTrace": -760,
+          "before": 11,
+          "after": 11,
+          "ratios": 55,
+          "certificates": [
+            {
+              "k": 35,
+              "witness": 2175544,
+              "examined": 18,
+              "cosetSize": 402
+            },
+            {
+              "k": 60,
+              "witness": 4408191,
+              "examined": 2,
+              "cosetSize": 402
+            },
+            {
+              "k": 14,
+              "witness": 2414225,
+              "examined": 69,
+              "cosetSize": 402
+            },
+            {
+              "k": 9,
+              "witness": 835838,
+              "examined": 48,
+              "cosetSize": 402
+            },
+            {
+              "k": 30,
+              "witness": 880302,
+              "examined": 53,
+              "cosetSize": 402
+            },
+            {
+              "k": 3,
+              "witness": 5573931,
+              "examined": 62,
+              "cosetSize": 402
+            },
+            {
+              "k": 51,
+              "witness": 4124060,
+              "examined": 2,
+              "cosetSize": 402
+            },
+            {
+              "k": 40,
+              "witness": 1632659,
+              "examined": 5,
+              "cosetSize": 402
+            },
+            {
+              "k": 34,
+              "witness": 4747076,
+              "examined": 51,
+              "cosetSize": 402
+            },
+            {
+              "k": 38,
+              "witness": 898943,
+              "examined": 1,
+              "cosetSize": 402
+            },
+            {
+              "k": 61,
+              "witness": 4109472,
+              "examined": 42,
+              "cosetSize": 402
+            }
+          ]
+        },
+        {
+          "l": 6164537,
+          "ref": 2,
+          "referenceTrace": -1638,
+          "before": 11,
+          "after": 11,
+          "ratios": 80,
+          "certificates": [
+            {
+              "k": 4,
+              "witness": 3339710,
+              "examined": 19,
+              "cosetSize": 424
+            },
+            {
+              "k": 11,
+              "witness": 2270899,
+              "examined": 37,
+              "cosetSize": 424
+            },
+            {
+              "k": 2,
+              "witness": 1846428,
+              "examined": 76,
+              "cosetSize": 424
+            },
+            {
+              "k": 47,
+              "witness": 2240002,
+              "examined": 16,
+              "cosetSize": 424
+            },
+            {
+              "k": 38,
+              "witness": 3252447,
+              "examined": 79,
+              "cosetSize": 424
+            },
+            {
+              "k": 50,
+              "witness": 3497723,
+              "examined": 66,
+              "cosetSize": 424
+            },
+            {
+              "k": 28,
+              "witness": 753346,
+              "examined": 8,
+              "cosetSize": 424
+            },
+            {
+              "k": 32,
+              "witness": 2693203,
+              "examined": 129,
+              "cosetSize": 424
+            },
+            {
+              "k": 39,
+              "witness": 925469,
+              "examined": 63,
+              "cosetSize": 424
+            },
+            {
+              "k": 48,
+              "witness": 618391,
+              "examined": 10,
+              "cosetSize": 424
+            },
+            {
+              "k": 13,
+              "witness": 1573099,
+              "examined": 15,
+              "cosetSize": 424
+            }
+          ]
+        },
+        {
+          "l": 6251771,
+          "ref": 4,
+          "referenceTrace": -1676,
+          "before": 11,
+          "after": 11,
+          "ratios": 38,
+          "certificates": [
+            {
+              "k": 8,
+              "witness": 2611578,
+              "examined": 32,
+              "cosetSize": 430
+            },
+            {
+              "k": 55,
+              "witness": 2958990,
+              "examined": 11,
+              "cosetSize": 430
+            },
+            {
+              "k": 46,
+              "witness": 1721238,
+              "examined": 19,
+              "cosetSize": 430
+            },
+            {
+              "k": 30,
+              "witness": 1723637,
+              "examined": 4,
+              "cosetSize": 430
+            },
+            {
+              "k": 21,
+              "witness": 2295737,
+              "examined": 40,
+              "cosetSize": 430
+            },
+            {
+              "k": 39,
+              "witness": 4734607,
+              "examined": 12,
+              "cosetSize": 430
+            },
+            {
+              "k": 63,
+              "witness": 1129625,
+              "examined": 5,
+              "cosetSize": 430
+            },
+            {
+              "k": 13,
+              "witness": 2639263,
+              "examined": 8,
+              "cosetSize": 430
+            },
+            {
+              "k": 57,
+              "witness": 5877337,
+              "examined": 18,
+              "cosetSize": 430
+            },
+            {
+              "k": 56,
+              "witness": 2920303,
+              "examined": 32,
+              "cosetSize": 430
+            }
+          ]
+        },
+        {
+          "l": 6368083,
+          "ref": 2,
+          "referenceTrace": -1316,
+          "before": 11,
+          "after": 11,
+          "ratios": 91,
+          "certificates": [
+            {
+              "k": 10,
+              "witness": 1859714,
+              "examined": 10,
+              "cosetSize": 438
+            },
+            {
+              "k": 14,
+              "witness": 4123871,
+              "examined": 194,
+              "cosetSize": 438
+            },
+            {
+              "k": 0,
+              "witness": 2144184,
+              "examined": 154,
+              "cosetSize": 438
+            },
+            {
+              "k": 31,
+              "witness": 3890953,
+              "examined": 16,
+              "cosetSize": 438
+            },
+            {
+              "k": 17,
+              "witness": 2068290,
+              "examined": 22,
+              "cosetSize": 438
+            },
+            {
+              "k": 2,
+              "witness": 3010254,
+              "examined": 117,
+              "cosetSize": 438
+            },
+            {
+              "k": 13,
+              "witness": 5380952,
+              "examined": 25,
+              "cosetSize": 438
+            },
+            {
+              "k": 53,
+              "witness": 183171,
+              "examined": 56,
+              "cosetSize": 438
+            },
+            {
+              "k": 51,
+              "witness": 1207876,
+              "examined": 6,
+              "cosetSize": 438
+            },
+            {
+              "k": 5,
+              "witness": 2735374,
+              "examined": 27,
+              "cosetSize": 438
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "r": 71,
+      "initial": 2,
+      "ids": [
+        2414,
+        4970
+      ],
+      "trials": 24,
+      "steps": [
+        {
+          "l": 308141,
+          "ref": 7,
+          "referenceTrace": 558,
+          "before": 2,
+          "after": 2,
+          "ratios": 4,
+          "certificates": [
+            {
+              "k": 34,
+              "witness": 19335,
+              "examined": 19,
+              "cosetSize": 20
+            },
+            {
+              "k": 70,
+              "witness": 283230,
+              "examined": 9,
+              "cosetSize": 20
+            }
+          ]
+        },
+        {
+          "l": 585467,
+          "ref": 4,
+          "referenceTrace": 788,
+          "before": 2,
+          "after": 2,
+          "ratios": 12,
+          "certificates": [
+            {
+              "k": 53,
+              "witness": 220018,
+              "examined": 32,
+              "cosetSize": 38
+            },
+            {
+              "k": 59,
+              "witness": 117432,
+              "examined": 35,
+              "cosetSize": 38
+            }
+          ]
+        },
+        {
+          "l": 1386631,
+          "ref": 4,
+          "referenceTrace": 200,
+          "before": 2,
+          "after": 2,
+          "ratios": 8,
+          "certificates": [
+            {
+              "k": 37,
+              "witness": 1244104,
+              "examined": 5,
+              "cosetSize": 90
+            },
+            {
+              "k": 1,
+              "witness": 889503,
+              "examined": 40,
+              "cosetSize": 90
+            }
+          ]
+        },
+        {
+          "l": 1479073,
+          "ref": 4,
+          "referenceTrace": 1586,
+          "before": 2,
+          "after": 2,
+          "ratios": 10,
+          "certificates": [
+            {
+              "k": 45,
+              "witness": 513870,
+              "examined": 68,
+              "cosetSize": 96
+            },
+            {
+              "k": 30,
+              "witness": 253519,
+              "examined": 10,
+              "cosetSize": 96
+            }
+          ]
+        },
+        {
+          "l": 1509887,
+          "ref": 3,
+          "referenceTrace": 1112,
+          "before": 2,
+          "after": 2,
+          "ratios": 5,
+          "certificates": [
+            {
+              "k": 54,
+              "witness": 127585,
+              "examined": 18,
+              "cosetSize": 98
+            },
+            {
+              "k": 36,
+              "witness": 1449791,
+              "examined": 14,
+              "cosetSize": 98
+            }
+          ]
+        },
+        {
+          "l": 1848841,
+          "ref": 3,
+          "referenceTrace": 1338,
+          "before": 2,
+          "after": 2,
+          "ratios": 5,
+          "certificates": [
+            {
+              "k": 3,
+              "witness": 203096,
+              "examined": 17,
+              "cosetSize": 120
+            },
+            {
+              "k": 2,
+              "witness": 1793517,
+              "examined": 8,
+              "cosetSize": 120
+            }
+          ]
+        },
+        {
+          "l": 1972097,
+          "ref": 3,
+          "referenceTrace": -1086,
+          "before": 2,
+          "after": 2,
+          "ratios": 3,
+          "certificates": [
+            {
+              "k": 37,
+              "witness": 385552,
+              "examined": 11,
+              "cosetSize": 128
+            },
+            {
+              "k": 1,
+              "witness": 338948,
+              "examined": 23,
+              "cosetSize": 128
+            }
+          ]
+        },
+        {
+          "l": 2126167,
+          "ref": 2,
+          "referenceTrace": 2240,
+          "before": 2,
+          "after": 2,
+          "ratios": 8,
+          "certificates": [
+            {
+              "k": 67,
+              "witness": 948841,
+              "examined": 28,
+              "cosetSize": 138
+            },
+            {
+              "k": 21,
+              "witness": 1114875,
+              "examined": 51,
+              "cosetSize": 138
+            }
+          ]
+        },
+        {
+          "l": 2218609,
+          "ref": 3,
+          "referenceTrace": -2302,
+          "before": 2,
+          "after": 2,
+          "ratios": 6,
+          "certificates": [
+            {
+              "k": 62,
+              "witness": 1145156,
+              "examined": 13,
+              "cosetSize": 144
+            },
+            {
+              "k": 65,
+              "witness": 951723,
+              "examined": 2,
+              "cosetSize": 144
+            }
+          ]
+        },
+        {
+          "l": 2311051,
+          "ref": 4,
+          "referenceTrace": 1012,
+          "before": 2,
+          "after": 2,
+          "ratios": 13,
+          "certificates": [
+            {
+              "k": 54,
+              "witness": 832000,
+              "examined": 4,
+              "cosetSize": 150
+            },
+            {
+              "k": 36,
+              "witness": 1595238,
+              "examined": 94,
+              "cosetSize": 150
+            }
+          ]
+        },
+        {
+          "l": 2680819,
+          "ref": 3,
+          "referenceTrace": 316,
+          "before": 2,
+          "after": 2,
+          "ratios": 11,
+          "certificates": [
+            {
+              "k": 35,
+              "witness": 1433238,
+              "examined": 35,
+              "cosetSize": 174
+            },
+            {
+              "k": 47,
+              "witness": 331844,
+              "examined": 42,
+              "cosetSize": 174
+            }
+          ]
+        },
+        {
+          "l": 3050587,
+          "ref": 7,
+          "referenceTrace": 940,
+          "before": 2,
+          "after": 2,
+          "ratios": 7,
+          "certificates": [
+            {
+              "k": 28,
+              "witness": 231778,
+              "examined": 7,
+              "cosetSize": 198
+            },
+            {
+              "k": 66,
+              "witness": 1960531,
+              "examined": 27,
+              "cosetSize": 198
+            }
+          ]
+        },
+        {
+          "l": 3143029,
+          "ref": 4,
+          "referenceTrace": 1110,
+          "before": 2,
+          "after": 2,
+          "ratios": 5,
+          "certificates": [
+            {
+              "k": 13,
+              "witness": 429468,
+              "examined": 16,
+              "cosetSize": 204
+            },
+            {
+              "k": 56,
+              "witness": 1216590,
+              "examined": 15,
+              "cosetSize": 204
+            }
+          ]
+        },
+        {
+          "l": 3235471,
+          "ref": 3,
+          "referenceTrace": -720,
+          "before": 2,
+          "after": 2,
+          "ratios": 3,
+          "certificates": [
+            {
+              "k": 54,
+              "witness": 1594443,
+              "examined": 2,
+              "cosetSize": 210
+            },
+            {
+              "k": 36,
+              "witness": 2927396,
+              "examined": 30,
+              "cosetSize": 210
+            }
+          ]
+        },
+        {
+          "l": 3512797,
+          "ref": 7,
+          "referenceTrace": 2718,
+          "before": 2,
+          "after": 2,
+          "ratios": 4,
+          "certificates": [
+            {
+              "k": 63,
+              "witness": 524791,
+              "examined": 6,
+              "cosetSize": 228
+            },
+            {
+              "k": 42,
+              "witness": 3348191,
+              "examined": 31,
+              "cosetSize": 228
+            }
+          ]
+        },
+        {
+          "l": 3543611,
+          "ref": 7,
+          "referenceTrace": -2844,
+          "before": 2,
+          "after": 2,
+          "ratios": 8,
+          "certificates": [
+            {
+              "k": 6,
+              "witness": 2243131,
+              "examined": 14,
+              "cosetSize": 230
+            },
+            {
+              "k": 4,
+              "witness": 2986792,
+              "examined": 60,
+              "cosetSize": 230
+            }
+          ]
+        },
+        {
+          "l": 3636053,
+          "ref": 4,
+          "referenceTrace": -2202,
+          "before": 2,
+          "after": 2,
+          "ratios": 9,
+          "certificates": [
+            {
+              "k": 70,
+              "witness": 2877364,
+              "examined": 35,
+              "cosetSize": 236
+            },
+            {
+              "k": 23,
+              "witness": 3380994,
+              "examined": 34,
+              "cosetSize": 236
+            }
+          ]
+        },
+        {
+          "l": 4005821,
+          "ref": 3,
+          "referenceTrace": 2358,
+          "before": 2,
+          "after": 2,
+          "ratios": 6,
+          "certificates": [
+            {
+              "k": 12,
+              "witness": 1798960,
+              "examined": 40,
+              "cosetSize": 260
+            },
+            {
+              "k": 8,
+              "witness": 1499350,
+              "examined": 29,
+              "cosetSize": 260
+            }
+          ]
+        },
+        {
+          "l": 4437217,
+          "ref": 3,
+          "referenceTrace": 1490,
+          "before": 2,
+          "after": 2,
+          "ratios": 3,
+          "certificates": [
+            {
+              "k": 41,
+              "witness": 3933904,
+              "examined": 2,
+              "cosetSize": 288
+            },
+            {
+              "k": 51,
+              "witness": 2106040,
+              "examined": 1,
+              "cosetSize": 288
+            }
+          ]
+        },
+        {
+          "l": 4560473,
+          "ref": 3,
+          "referenceTrace": 1434,
+          "before": 2,
+          "after": 2,
+          "ratios": 10,
+          "certificates": [
+            {
+              "k": 45,
+              "witness": 152102,
+              "examined": 38,
+              "cosetSize": 296
+            },
+            {
+              "k": 30,
+              "witness": 3912938,
+              "examined": 54,
+              "cosetSize": 296
+            }
+          ]
+        },
+        {
+          "l": 5022683,
+          "ref": 3,
+          "referenceTrace": 4276,
+          "before": 2,
+          "after": 2,
+          "ratios": 2,
+          "certificates": [
+            {
+              "k": 59,
+              "witness": 1067391,
+              "examined": 3,
+              "cosetSize": 326
+            },
+            {
+              "k": 63,
+              "witness": 2280927,
+              "examined": 5,
+              "cosetSize": 326
+            }
+          ]
+        },
+        {
+          "l": 5207567,
+          "ref": 7,
+          "referenceTrace": 1360,
+          "before": 2,
+          "after": 2,
+          "ratios": 3,
+          "certificates": [
+            {
+              "k": 37,
+              "witness": 2345165,
+              "examined": 2,
+              "cosetSize": 338
+            },
+            {
+              "k": 1,
+              "witness": 1869861,
+              "examined": 14,
+              "cosetSize": 338
+            }
+          ]
+        },
+        {
+          "l": 5361637,
+          "ref": 3,
+          "referenceTrace": 1534,
+          "before": 2,
+          "after": 2,
+          "ratios": 2,
+          "certificates": [
+            {
+              "k": 38,
+              "witness": 4048007,
+              "examined": 8,
+              "cosetSize": 348
+            },
+            {
+              "k": 49,
+              "witness": 5300360,
+              "examined": 11,
+              "cosetSize": 348
+            }
+          ]
+        },
+        {
+          "l": 5454079,
+          "ref": 4,
+          "referenceTrace": 4056,
+          "before": 2,
+          "after": 2,
+          "ratios": 15,
+          "certificates": [
+            {
+              "k": 44,
+              "witness": 1498392,
+              "examined": 136,
+              "cosetSize": 354
+            },
+            {
+              "k": 53,
+              "witness": 2359237,
+              "examined": 22,
+              "cosetSize": 354
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "r": 73,
+      "initial": 11,
+      "ids": [
+        181,
+        200,
+        798,
+        1085,
+        1537,
+        1970,
+        2477,
+        3973,
+        4317,
+        5221,
+        5317
+      ],
+      "trials": 25,
+      "steps": [
+        {
+          "l": 190093,
+          "ref": 4,
+          "referenceTrace": 374,
+          "before": 11,
+          "after": 11,
+          "ratios": 14,
+          "certificates": [
+            {
+              "k": 0,
+              "witness": 20701,
+              "examined": 9,
+              "cosetSize": 12
+            },
+            {
+              "k": 9,
+              "witness": 163913,
+              "examined": 5,
+              "cosetSize": 12
+            },
+            {
+              "k": 30,
+              "witness": 144621,
+              "examined": 5,
+              "cosetSize": 12
+            },
+            {
+              "k": 6,
+              "witness": 184524,
+              "examined": 8,
+              "cosetSize": 12
+            },
+            {
+              "k": 18,
+              "witness": 142607,
+              "examined": 3,
+              "cosetSize": 12
+            },
+            {
+              "k": 3,
+              "witness": 81427,
+              "examined": 9,
+              "cosetSize": 12
+            },
+            {
+              "k": 55,
+              "witness": 45363,
+              "examined": 7,
+              "cosetSize": 12
+            },
+            {
+              "k": 67,
+              "witness": 101014,
+              "examined": 4,
+              "cosetSize": 12
+            },
+            {
+              "k": 66,
+              "witness": 181210,
+              "examined": 5,
+              "cosetSize": 12
+            }
+          ]
+        },
+        {
+          "l": 285139,
+          "ref": 4,
+          "referenceTrace": -284,
+          "before": 11,
+          "after": 11,
+          "ratios": 17,
+          "certificates": [
+            {
+              "k": 64,
+              "witness": 234997,
+              "examined": 6,
+              "cosetSize": 18
+            },
+            {
+              "k": 17,
+              "witness": 76985,
+              "examined": 1,
+              "cosetSize": 18
+            },
+            {
+              "k": 66,
+              "witness": 182061,
+              "examined": 17,
+              "cosetSize": 18
+            },
+            {
+              "k": 3,
+              "witness": 152894,
+              "examined": 9,
+              "cosetSize": 18
+            },
+            {
+              "k": 67,
+              "witness": 262247,
+              "examined": 15,
+              "cosetSize": 18
+            },
+            {
+              "k": 62,
+              "witness": 75782,
+              "examined": 1,
+              "cosetSize": 18
+            },
+            {
+              "k": 13,
+              "witness": 108019,
+              "examined": 6,
+              "cosetSize": 18
+            },
+            {
+              "k": 70,
+              "witness": 123631,
+              "examined": 2,
+              "cosetSize": 18
+            },
+            {
+              "k": 9,
+              "witness": 16901,
+              "examined": 10,
+              "cosetSize": 18
+            },
+            {
+              "k": 37,
+              "witness": 220325,
+              "examined": 5,
+              "cosetSize": 18
+            }
+          ]
+        },
+        {
+          "l": 728687,
+          "ref": 3,
+          "referenceTrace": -552,
+          "before": 11,
+          "after": 11,
+          "ratios": 31,
+          "certificates": [
+            {
+              "k": 16,
+              "witness": 172687,
+              "examined": 4,
+              "cosetSize": 46
+            },
+            {
+              "k": 44,
+              "witness": 458711,
+              "examined": 20,
+              "cosetSize": 46
+            },
+            {
+              "k": 3,
+              "witness": 87637,
+              "examined": 23,
+              "cosetSize": 46
+            },
+            {
+              "k": 9,
+              "witness": 62126,
+              "examined": 33,
+              "cosetSize": 46
+            },
+            {
+              "k": 5,
+              "witness": 607883,
+              "examined": 8,
+              "cosetSize": 46
+            },
+            {
+              "k": 47,
+              "witness": 508702,
+              "examined": 1,
+              "cosetSize": 46
+            },
+            {
+              "k": 28,
+              "witness": 358939,
+              "examined": 16,
+              "cosetSize": 46
+            },
+            {
+              "k": 11,
+              "witness": 93399,
+              "examined": 38,
+              "cosetSize": 46
+            },
+            {
+              "k": 64,
+              "witness": 387847,
+              "examined": 10,
+              "cosetSize": 46
+            },
+            {
+              "k": 57,
+              "witness": 700568,
+              "examined": 12,
+              "cosetSize": 46
+            },
+            {
+              "k": 27,
+              "witness": 191672,
+              "examined": 5,
+              "cosetSize": 46
+            }
+          ]
+        },
+        {
+          "l": 918779,
+          "ref": 2,
+          "referenceTrace": -700,
+          "before": 11,
+          "after": 11,
+          "ratios": 44,
+          "certificates": [
+            {
+              "k": 36,
+              "witness": 853801,
+              "examined": 2,
+              "cosetSize": 58
+            },
+            {
+              "k": 51,
+              "witness": 150875,
+              "examined": 30,
+              "cosetSize": 58
+            },
+            {
+              "k": 11,
+              "witness": 645195,
+              "examined": 3,
+              "cosetSize": 58
+            },
+            {
+              "k": 43,
+              "witness": 219591,
+              "examined": 37,
+              "cosetSize": 58
+            },
+            {
+              "k": 35,
+              "witness": 898938,
+              "examined": 36,
+              "cosetSize": 58
+            },
+            {
+              "k": 40,
+              "witness": 767892,
+              "examined": 4,
+              "cosetSize": 58
+            },
+            {
+              "k": 66,
+              "witness": 642962,
+              "examined": 4,
+              "cosetSize": 58
+            },
+            {
+              "k": 30,
+              "witness": 498307,
+              "examined": 47,
+              "cosetSize": 58
+            },
+            {
+              "k": 37,
+              "witness": 63435,
+              "examined": 35,
+              "cosetSize": 58
+            },
+            {
+              "k": 19,
+              "witness": 808382,
+              "examined": 26,
+              "cosetSize": 58
+            }
+          ]
+        },
+        {
+          "l": 950461,
+          "ref": 3,
+          "referenceTrace": 1030,
+          "before": 11,
+          "after": 11,
+          "ratios": 18,
+          "certificates": [
+            {
+              "k": 6,
+              "witness": 827422,
+              "examined": 29,
+              "cosetSize": 60
+            },
+            {
+              "k": 27,
+              "witness": 784362,
+              "examined": 2,
+              "cosetSize": 60
+            },
+            {
+              "k": 56,
+              "witness": 791003,
+              "examined": 18,
+              "cosetSize": 60
+            },
+            {
+              "k": 32,
+              "witness": 732768,
+              "examined": 9,
+              "cosetSize": 60
+            },
+            {
+              "k": 12,
+              "witness": 731613,
+              "examined": 14,
+              "cosetSize": 60
+            },
+            {
+              "k": 68,
+              "witness": 763389,
+              "examined": 8,
+              "cosetSize": 60
+            },
+            {
+              "k": 47,
+              "witness": 797980,
+              "examined": 2,
+              "cosetSize": 60
+            },
+            {
+              "k": 17,
+              "witness": 544920,
+              "examined": 26,
+              "cosetSize": 60
+            },
+            {
+              "k": 67,
+              "witness": 368586,
+              "examined": 1,
+              "cosetSize": 60
+            },
+            {
+              "k": 5,
+              "witness": 540876,
+              "examined": 4,
+              "cosetSize": 60
+            }
+          ]
+        },
+        {
+          "l": 1298963,
+          "ref": 3,
+          "referenceTrace": -1380,
+          "before": 11,
+          "after": 11,
+          "ratios": 16,
+          "certificates": [
+            {
+              "k": 20,
+              "witness": 933288,
+              "examined": 30,
+              "cosetSize": 82
+            },
+            {
+              "k": 63,
+              "witness": 243823,
+              "examined": 2,
+              "cosetSize": 82
+            },
+            {
+              "k": 0,
+              "witness": 440990,
+              "examined": 2,
+              "cosetSize": 82
+            },
+            {
+              "k": 47,
+              "witness": 162461,
+              "examined": 15,
+              "cosetSize": 82
+            },
+            {
+              "k": 4,
+              "witness": 116325,
+              "examined": 1,
+              "cosetSize": 82
+            },
+            {
+              "k": 31,
+              "witness": 1155830,
+              "examined": 17,
+              "cosetSize": 82
+            },
+            {
+              "k": 51,
+              "witness": 1256149,
+              "examined": 3,
+              "cosetSize": 82
+            },
+            {
+              "k": 16,
+              "witness": 42257,
+              "examined": 2,
+              "cosetSize": 82
+            },
+            {
+              "k": 26,
+              "witness": 552118,
+              "examined": 9,
+              "cosetSize": 82
+            },
+            {
+              "k": 53,
+              "witness": 222155,
+              "examined": 1,
+              "cosetSize": 82
+            },
+            {
+              "k": 62,
+              "witness": 1158545,
+              "examined": 3,
+              "cosetSize": 82
+            }
+          ]
+        },
+        {
+          "l": 1584101,
+          "ref": 7,
+          "referenceTrace": 54,
+          "before": 11,
+          "after": 11,
+          "ratios": 36,
+          "certificates": [
+            {
+              "k": 45,
+              "witness": 1192213,
+              "examined": 3,
+              "cosetSize": 100
+            },
+            {
+              "k": 36,
+              "witness": 927703,
+              "examined": 34,
+              "cosetSize": 100
+            },
+            {
+              "k": 49,
+              "witness": 1190574,
+              "examined": 30,
+              "cosetSize": 100
+            },
+            {
+              "k": 17,
+              "witness": 1357229,
+              "examined": 21,
+              "cosetSize": 100
+            },
+            {
+              "k": 53,
+              "witness": 1131900,
+              "examined": 93,
+              "cosetSize": 100
+            },
+            {
+              "k": 71,
+              "witness": 1162655,
+              "examined": 54,
+              "cosetSize": 100
+            },
+            {
+              "k": 31,
+              "witness": 1325050,
+              "examined": 23,
+              "cosetSize": 100
+            },
+            {
+              "k": 65,
+              "witness": 303118,
+              "examined": 8,
+              "cosetSize": 100
+            },
+            {
+              "k": 56,
+              "witness": 860505,
+              "examined": 28,
+              "cosetSize": 100
+            },
+            {
+              "k": 28,
+              "witness": 711134,
+              "examined": 15,
+              "cosetSize": 100
+            },
+            {
+              "k": 21,
+              "witness": 1229014,
+              "examined": 16,
+              "cosetSize": 100
+            }
+          ]
+        },
+        {
+          "l": 1995967,
+          "ref": 3,
+          "referenceTrace": -2232,
+          "before": 11,
+          "after": 11,
+          "ratios": 19,
+          "certificates": [
+            {
+              "k": 0,
+              "witness": 703307,
+              "examined": 20,
+              "cosetSize": 126
+            },
+            {
+              "k": 43,
+              "witness": 1284086,
+              "examined": 18,
+              "cosetSize": 126
+            },
+            {
+              "k": 46,
+              "witness": 699705,
+              "examined": 27,
+              "cosetSize": 126
+            },
+            {
+              "k": 53,
+              "witness": 1705890,
+              "examined": 11,
+              "cosetSize": 126
+            },
+            {
+              "k": 13,
+              "witness": 1074032,
+              "examined": 19,
+              "cosetSize": 126
+            },
+            {
+              "k": 63,
+              "witness": 823318,
+              "examined": 9,
+              "cosetSize": 126
+            },
+            {
+              "k": 60,
+              "witness": 473496,
+              "examined": 1,
+              "cosetSize": 126
+            },
+            {
+              "k": 20,
+              "witness": 143895,
+              "examined": 31,
+              "cosetSize": 126
+            },
+            {
+              "k": 72,
+              "witness": 1960448,
+              "examined": 2,
+              "cosetSize": 126
+            }
+          ]
+        },
+        {
+          "l": 2059331,
+          "ref": 4,
+          "referenceTrace": 1116,
+          "before": 11,
+          "after": 11,
+          "ratios": 37,
+          "certificates": [
+            {
+              "k": 25,
+              "witness": 1750860,
+              "examined": 10,
+              "cosetSize": 130
+            },
+            {
+              "k": 24,
+              "witness": 867531,
+              "examined": 3,
+              "cosetSize": 130
+            },
+            {
+              "k": 0,
+              "witness": 809955,
+              "examined": 44,
+              "cosetSize": 130
+            },
+            {
+              "k": 4,
+              "witness": 901633,
+              "examined": 49,
+              "cosetSize": 130
+            },
+            {
+              "k": 5,
+              "witness": 483818,
+              "examined": 9,
+              "cosetSize": 130
+            },
+            {
+              "k": 57,
+              "witness": 1147411,
+              "examined": 14,
+              "cosetSize": 130
+            },
+            {
+              "k": 9,
+              "witness": 138784,
+              "examined": 23,
+              "cosetSize": 130
+            },
+            {
+              "k": 20,
+              "witness": 1443411,
+              "examined": 2,
+              "cosetSize": 130
+            },
+            {
+              "k": 69,
+              "witness": 29471,
+              "examined": 15,
+              "cosetSize": 130
+            },
+            {
+              "k": 48,
+              "witness": 140574,
+              "examined": 70,
+              "cosetSize": 130
+            },
+            {
+              "k": 41,
+              "witness": 358484,
+              "examined": 18,
+              "cosetSize": 130
+            }
+          ]
+        },
+        {
+          "l": 2186059,
+          "ref": 4,
+          "referenceTrace": 1628,
+          "before": 11,
+          "after": 11,
+          "ratios": 43,
+          "certificates": [
+            {
+              "k": 65,
+              "witness": 1959327,
+              "examined": 78,
+              "cosetSize": 138
+            },
+            {
+              "k": 6,
+              "witness": 1933630,
+              "examined": 18,
+              "cosetSize": 138
+            },
+            {
+              "k": 31,
+              "witness": 1952423,
+              "examined": 105,
+              "cosetSize": 138
+            },
+            {
+              "k": 2,
+              "witness": 2147553,
+              "examined": 13,
+              "cosetSize": 138
+            },
+            {
+              "k": 17,
+              "witness": 758006,
+              "examined": 24,
+              "cosetSize": 138
+            },
+            {
+              "k": 71,
+              "witness": 1582948,
+              "examined": 2,
+              "cosetSize": 138
+            },
+            {
+              "k": 42,
+              "witness": 2033261,
+              "examined": 26,
+              "cosetSize": 138
+            },
+            {
+              "k": 48,
+              "witness": 1651501,
+              "examined": 26,
+              "cosetSize": 138
+            },
+            {
+              "k": 8,
+              "witness": 586057,
+              "examined": 2,
+              "cosetSize": 138
+            },
+            {
+              "k": 58,
+              "witness": 1422803,
+              "examined": 8,
+              "cosetSize": 138
+            }
+          ]
+        },
+        {
+          "l": 2344469,
+          "ref": 7,
+          "referenceTrace": 2382,
+          "before": 11,
+          "after": 11,
+          "ratios": 33,
+          "certificates": [
+            {
+              "k": 51,
+              "witness": 2189761,
+              "examined": 1,
+              "cosetSize": 148
+            },
+            {
+              "k": 20,
+              "witness": 295735,
+              "examined": 30,
+              "cosetSize": 148
+            },
+            {
+              "k": 30,
+              "witness": 481175,
+              "examined": 50,
+              "cosetSize": 148
+            },
+            {
+              "k": 72,
+              "witness": 1234512,
+              "examined": 1,
+              "cosetSize": 148
+            },
+            {
+              "k": 13,
+              "witness": 511259,
+              "examined": 88,
+              "cosetSize": 148
+            },
+            {
+              "k": 52,
+              "witness": 1114724,
+              "examined": 9,
+              "cosetSize": 148
+            },
+            {
+              "k": 53,
+              "witness": 909006,
+              "examined": 47,
+              "cosetSize": 148
+            },
+            {
+              "k": 22,
+              "witness": 1205894,
+              "examined": 54,
+              "cosetSize": 148
+            },
+            {
+              "k": 27,
+              "witness": 1440645,
+              "examined": 12,
+              "cosetSize": 148
+            }
+          ]
+        },
+        {
+          "l": 2534561,
+          "ref": 3,
+          "referenceTrace": -1086,
+          "before": 11,
+          "after": 11,
+          "ratios": 29,
+          "certificates": [
+            {
+              "k": 42,
+              "witness": 2093531,
+              "examined": 38,
+              "cosetSize": 160
+            },
+            {
+              "k": 21,
+              "witness": 529015,
+              "examined": 2,
+              "cosetSize": 160
+            },
+            {
+              "k": 67,
+              "witness": 690594,
+              "examined": 3,
+              "cosetSize": 160
+            },
+            {
+              "k": 61,
+              "witness": 1512653,
+              "examined": 53,
+              "cosetSize": 160
+            },
+            {
+              "k": 34,
+              "witness": 804971,
+              "examined": 24,
+              "cosetSize": 160
+            },
+            {
+              "k": 28,
+              "witness": 1310231,
+              "examined": 8,
+              "cosetSize": 160
+            },
+            {
+              "k": 8,
+              "witness": 859189,
+              "examined": 9,
+              "cosetSize": 160
+            },
+            {
+              "k": 12,
+              "witness": 1429541,
+              "examined": 1,
+              "cosetSize": 160
+            },
+            {
+              "k": 31,
+              "witness": 552682,
+              "examined": 6,
+              "cosetSize": 160
+            },
+            {
+              "k": 44,
+              "witness": 80186,
+              "examined": 20,
+              "cosetSize": 160
+            }
+          ]
+        },
+        {
+          "l": 2724653,
+          "ref": 3,
+          "referenceTrace": 2190,
+          "before": 11,
+          "after": 11,
+          "ratios": 34,
+          "certificates": [
+            {
+              "k": 9,
+              "witness": 467298,
+              "examined": 30,
+              "cosetSize": 172
+            },
+            {
+              "k": 65,
+              "witness": 2175045,
+              "examined": 24,
+              "cosetSize": 172
+            },
+            {
+              "k": 37,
+              "witness": 1109257,
+              "examined": 27,
+              "cosetSize": 172
+            },
+            {
+              "k": 3,
+              "witness": 1059153,
+              "examined": 47,
+              "cosetSize": 172
+            },
+            {
+              "k": 24,
+              "witness": 2059099,
+              "examined": 45,
+              "cosetSize": 172
+            },
+            {
+              "k": 14,
+              "witness": 2157925,
+              "examined": 13,
+              "cosetSize": 172
+            },
+            {
+              "k": 5,
+              "witness": 526523,
+              "examined": 21,
+              "cosetSize": 172
+            },
+            {
+              "k": 58,
+              "witness": 1824766,
+              "examined": 8,
+              "cosetSize": 172
+            },
+            {
+              "k": 70,
+              "witness": 2215203,
+              "examined": 16,
+              "cosetSize": 172
+            },
+            {
+              "k": 64,
+              "witness": 517445,
+              "examined": 5,
+              "cosetSize": 172
+            },
+            {
+              "k": 29,
+              "witness": 79951,
+              "examined": 5,
+              "cosetSize": 172
+            }
+          ]
+        },
+        {
+          "l": 3041473,
+          "ref": 4,
+          "referenceTrace": 850,
+          "before": 11,
+          "after": 11,
+          "ratios": 39,
+          "certificates": [
+            {
+              "k": 29,
+              "witness": 2100082,
+              "examined": 21,
+              "cosetSize": 192
+            },
+            {
+              "k": 71,
+              "witness": 1171152,
+              "examined": 28,
+              "cosetSize": 192
+            },
+            {
+              "k": 66,
+              "witness": 1018755,
+              "examined": 18,
+              "cosetSize": 192
+            },
+            {
+              "k": 12,
+              "witness": 2412520,
+              "examined": 12,
+              "cosetSize": 192
+            },
+            {
+              "k": 60,
+              "witness": 293150,
+              "examined": 14,
+              "cosetSize": 192
+            },
+            {
+              "k": 26,
+              "witness": 2548518,
+              "examined": 73,
+              "cosetSize": 192
+            },
+            {
+              "k": 15,
+              "witness": 1730863,
+              "examined": 22,
+              "cosetSize": 192
+            },
+            {
+              "k": 42,
+              "witness": 2387031,
+              "examined": 77,
+              "cosetSize": 192
+            },
+            {
+              "k": 61,
+              "witness": 838156,
+              "examined": 32,
+              "cosetSize": 192
+            },
+            {
+              "k": 44,
+              "witness": 1836632,
+              "examined": 14,
+              "cosetSize": 192
+            },
+            {
+              "k": 38,
+              "witness": 2837107,
+              "examined": 37,
+              "cosetSize": 192
+            }
+          ]
+        },
+        {
+          "l": 3421657,
+          "ref": 3,
+          "referenceTrace": -694,
+          "before": 11,
+          "after": 11,
+          "ratios": 27,
+          "certificates": [
+            {
+              "k": 33,
+              "witness": 713425,
+              "examined": 10,
+              "cosetSize": 216
+            },
+            {
+              "k": 62,
+              "witness": 197905,
+              "examined": 45,
+              "cosetSize": 216
+            },
+            {
+              "k": 67,
+              "witness": 470207,
+              "examined": 26,
+              "cosetSize": 216
+            },
+            {
+              "k": 7,
+              "witness": 670071,
+              "examined": 14,
+              "cosetSize": 216
+            },
+            {
+              "k": 3,
+              "witness": 557729,
+              "examined": 32,
+              "cosetSize": 216
+            },
+            {
+              "k": 25,
+              "witness": 2574399,
+              "examined": 1,
+              "cosetSize": 216
+            },
+            {
+              "k": 55,
+              "witness": 3105648,
+              "examined": 5,
+              "cosetSize": 216
+            },
+            {
+              "k": 30,
+              "witness": 669985,
+              "examined": 8,
+              "cosetSize": 216
+            },
+            {
+              "k": 66,
+              "witness": 549361,
+              "examined": 11,
+              "cosetSize": 216
+            },
+            {
+              "k": 40,
+              "witness": 1118803,
+              "examined": 5,
+              "cosetSize": 216
+            },
+            {
+              "k": 38,
+              "witness": 866677,
+              "examined": 15,
+              "cosetSize": 216
+            }
+          ]
+        },
+        {
+          "l": 3580067,
+          "ref": 4,
+          "referenceTrace": -2580,
+          "before": 11,
+          "after": 11,
+          "ratios": 57,
+          "certificates": [
+            {
+              "k": 8,
+              "witness": 1387937,
+              "examined": 96,
+              "cosetSize": 226
+            },
+            {
+              "k": 67,
+              "witness": 2344984,
+              "examined": 93,
+              "cosetSize": 226
+            },
+            {
+              "k": 42,
+              "witness": 1782445,
+              "examined": 26,
+              "cosetSize": 226
+            },
+            {
+              "k": 71,
+              "witness": 1629091,
+              "examined": 59,
+              "cosetSize": 226
+            },
+            {
+              "k": 56,
+              "witness": 748481,
+              "examined": 45,
+              "cosetSize": 226
+            },
+            {
+              "k": 2,
+              "witness": 2414156,
+              "examined": 1,
+              "cosetSize": 226
+            },
+            {
+              "k": 31,
+              "witness": 73658,
+              "examined": 18,
+              "cosetSize": 226
+            },
+            {
+              "k": 25,
+              "witness": 907485,
+              "examined": 30,
+              "cosetSize": 226
+            },
+            {
+              "k": 65,
+              "witness": 1526429,
+              "examined": 16,
+              "cosetSize": 226
+            },
+            {
+              "k": 15,
+              "witness": 261052,
+              "examined": 38,
+              "cosetSize": 226
+            }
+          ]
+        },
+        {
+          "l": 3960251,
+          "ref": 3,
+          "referenceTrace": -3284,
+          "before": 11,
+          "after": 11,
+          "ratios": 34,
+          "certificates": [
+            {
+              "k": 15,
+              "witness": 2352449,
+              "examined": 8,
+              "cosetSize": 250
+            },
+            {
+              "k": 35,
+              "witness": 2613900,
+              "examined": 17,
+              "cosetSize": 250
+            },
+            {
+              "k": 20,
+              "witness": 637844,
+              "examined": 9,
+              "cosetSize": 250
+            },
+            {
+              "k": 21,
+              "witness": 1937014,
+              "examined": 1,
+              "cosetSize": 250
+            },
+            {
+              "k": 7,
+              "witness": 3291120,
+              "examined": 7,
+              "cosetSize": 250
+            },
+            {
+              "k": 32,
+              "witness": 380189,
+              "examined": 11,
+              "cosetSize": 250
+            },
+            {
+              "k": 0,
+              "witness": 104754,
+              "examined": 9,
+              "cosetSize": 250
+            },
+            {
+              "k": 52,
+              "witness": 3805102,
+              "examined": 53,
+              "cosetSize": 250
+            },
+            {
+              "k": 58,
+              "witness": 3757186,
+              "examined": 56,
+              "cosetSize": 250
+            },
+            {
+              "k": 54,
+              "witness": 1439290,
+              "examined": 12,
+              "cosetSize": 250
+            }
+          ]
+        },
+        {
+          "l": 4150343,
+          "ref": 7,
+          "referenceTrace": -1272,
+          "before": 11,
+          "after": 11,
+          "ratios": 28,
+          "certificates": [
+            {
+              "k": 68,
+              "witness": 2888486,
+              "examined": 27,
+              "cosetSize": 262
+            },
+            {
+              "k": 1,
+              "witness": 3314499,
+              "examined": 21,
+              "cosetSize": 262
+            },
+            {
+              "k": 42,
+              "witness": 1560854,
+              "examined": 4,
+              "cosetSize": 262
+            },
+            {
+              "k": 69,
+              "witness": 3280388,
+              "examined": 16,
+              "cosetSize": 262
+            },
+            {
+              "k": 10,
+              "witness": 2696218,
+              "examined": 5,
+              "cosetSize": 262
+            },
+            {
+              "k": 39,
+              "witness": 639429,
+              "examined": 6,
+              "cosetSize": 262
+            },
+            {
+              "k": 72,
+              "witness": 3939751,
+              "examined": 36,
+              "cosetSize": 262
+            },
+            {
+              "k": 31,
+              "witness": 1507078,
+              "examined": 15,
+              "cosetSize": 262
+            },
+            {
+              "k": 5,
+              "witness": 1229376,
+              "examined": 16,
+              "cosetSize": 262
+            }
+          ]
+        },
+        {
+          "l": 4530527,
+          "ref": 7,
+          "referenceTrace": 1864,
+          "before": 11,
+          "after": 11,
+          "ratios": 36,
+          "certificates": [
+            {
+              "k": 25,
+              "witness": 1056759,
+              "examined": 12,
+              "cosetSize": 286
+            },
+            {
+              "k": 37,
+              "witness": 1215609,
+              "examined": 40,
+              "cosetSize": 286
+            },
+            {
+              "k": 19,
+              "witness": 2827410,
+              "examined": 15,
+              "cosetSize": 286
+            },
+            {
+              "k": 31,
+              "witness": 503305,
+              "examined": 1,
+              "cosetSize": 286
+            },
+            {
+              "k": 35,
+              "witness": 4143829,
+              "examined": 10,
+              "cosetSize": 286
+            },
+            {
+              "k": 67,
+              "witness": 4520480,
+              "examined": 108,
+              "cosetSize": 286
+            },
+            {
+              "k": 36,
+              "witness": 3831039,
+              "examined": 15,
+              "cosetSize": 286
+            },
+            {
+              "k": 48,
+              "witness": 2292210,
+              "examined": 2,
+              "cosetSize": 286
+            },
+            {
+              "k": 39,
+              "witness": 1247697,
+              "examined": 34,
+              "cosetSize": 286
+            }
+          ]
+        },
+        {
+          "l": 4562209,
+          "ref": 3,
+          "referenceTrace": 2290,
+          "before": 11,
+          "after": 11,
+          "ratios": 46,
+          "certificates": [
+            {
+              "k": 65,
+              "witness": 3184401,
+              "examined": 18,
+              "cosetSize": 288
+            },
+            {
+              "k": 35,
+              "witness": 4541167,
+              "examined": 25,
+              "cosetSize": 288
+            },
+            {
+              "k": 6,
+              "witness": 3163932,
+              "examined": 35,
+              "cosetSize": 288
+            },
+            {
+              "k": 70,
+              "witness": 237201,
+              "examined": 63,
+              "cosetSize": 288
+            },
+            {
+              "k": 2,
+              "witness": 4512381,
+              "examined": 47,
+              "cosetSize": 288
+            },
+            {
+              "k": 32,
+              "witness": 667346,
+              "examined": 24,
+              "cosetSize": 288
+            },
+            {
+              "k": 27,
+              "witness": 3945439,
+              "examined": 6,
+              "cosetSize": 288
+            },
+            {
+              "k": 63,
+              "witness": 3955120,
+              "examined": 5,
+              "cosetSize": 288
+            },
+            {
+              "k": 3,
+              "witness": 3918297,
+              "examined": 35,
+              "cosetSize": 288
+            },
+            {
+              "k": 8,
+              "witness": 2444596,
+              "examined": 12,
+              "cosetSize": 288
+            }
+          ]
+        },
+        {
+          "l": 4752301,
+          "ref": 4,
+          "referenceTrace": 3958,
+          "before": 11,
+          "after": 11,
+          "ratios": 45,
+          "certificates": [
+            {
+              "k": 2,
+              "witness": 2581505,
+              "examined": 21,
+              "cosetSize": 300
+            },
+            {
+              "k": 36,
+              "witness": 2448896,
+              "examined": 34,
+              "cosetSize": 300
+            },
+            {
+              "k": 26,
+              "witness": 391597,
+              "examined": 1,
+              "cosetSize": 300
+            },
+            {
+              "k": 61,
+              "witness": 2905715,
+              "examined": 27,
+              "cosetSize": 300
+            },
+            {
+              "k": 16,
+              "witness": 3808507,
+              "examined": 28,
+              "cosetSize": 300
+            },
+            {
+              "k": 13,
+              "witness": 2369638,
+              "examined": 16,
+              "cosetSize": 300
+            },
+            {
+              "k": 28,
+              "witness": 4076532,
+              "examined": 16,
+              "cosetSize": 300
+            },
+            {
+              "k": 59,
+              "witness": 3945190,
+              "examined": 19,
+              "cosetSize": 300
+            },
+            {
+              "k": 12,
+              "witness": 1323742,
+              "examined": 27,
+              "cosetSize": 300
+            },
+            {
+              "k": 71,
+              "witness": 2303432,
+              "examined": 5,
+              "cosetSize": 300
+            },
+            {
+              "k": 5,
+              "witness": 1773330,
+              "examined": 37,
+              "cosetSize": 300
+            }
+          ]
+        },
+        {
+          "l": 5005757,
+          "ref": 3,
+          "referenceTrace": 1518,
+          "before": 11,
+          "after": 11,
+          "ratios": 32,
+          "certificates": [
+            {
+              "k": 16,
+              "witness": 3342296,
+              "examined": 7,
+              "cosetSize": 316
+            },
+            {
+              "k": 12,
+              "witness": 4932128,
+              "examined": 11,
+              "cosetSize": 316
+            },
+            {
+              "k": 18,
+              "witness": 2981526,
+              "examined": 16,
+              "cosetSize": 316
+            },
+            {
+              "k": 14,
+              "witness": 1436427,
+              "examined": 35,
+              "cosetSize": 316
+            },
+            {
+              "k": 37,
+              "witness": 2614347,
+              "examined": 16,
+              "cosetSize": 316
+            },
+            {
+              "k": 2,
+              "witness": 2068270,
+              "examined": 17,
+              "cosetSize": 316
+            },
+            {
+              "k": 61,
+              "witness": 1683669,
+              "examined": 32,
+              "cosetSize": 316
+            },
+            {
+              "k": 57,
+              "witness": 4216995,
+              "examined": 16,
+              "cosetSize": 316
+            },
+            {
+              "k": 60,
+              "witness": 713424,
+              "examined": 29,
+              "cosetSize": 316
+            }
+          ]
+        },
+        {
+          "l": 5195849,
+          "ref": 3,
+          "referenceTrace": 4026,
+          "before": 11,
+          "after": 11,
+          "ratios": 18,
+          "certificates": [
+            {
+              "k": 39,
+              "witness": 1309143,
+              "examined": 2,
+              "cosetSize": 328
+            },
+            {
+              "k": 63,
+              "witness": 1275337,
+              "examined": 8,
+              "cosetSize": 328
+            },
+            {
+              "k": 56,
+              "witness": 2190169,
+              "examined": 54,
+              "cosetSize": 328
+            },
+            {
+              "k": 70,
+              "witness": 3194010,
+              "examined": 2,
+              "cosetSize": 328
+            },
+            {
+              "k": 4,
+              "witness": 1175552,
+              "examined": 31,
+              "cosetSize": 328
+            },
+            {
+              "k": 71,
+              "witness": 3054835,
+              "examined": 1,
+              "cosetSize": 328
+            },
+            {
+              "k": 3,
+              "witness": 2756010,
+              "examined": 24,
+              "cosetSize": 328
+            },
+            {
+              "k": 34,
+              "witness": 2056864,
+              "examined": 3,
+              "cosetSize": 328
+            },
+            {
+              "k": 47,
+              "witness": 1145766,
+              "examined": 30,
+              "cosetSize": 328
+            }
+          ]
+        },
+        {
+          "l": 5512669,
+          "ref": 2,
+          "referenceTrace": 4214,
+          "before": 11,
+          "after": 11,
+          "ratios": 140,
+          "certificates": [
+            {
+              "k": 21,
+              "witness": 1678612,
+              "examined": 128,
+              "cosetSize": 348
+            },
+            {
+              "k": 17,
+              "witness": 1296902,
+              "examined": 19,
+              "cosetSize": 348
+            },
+            {
+              "k": 43,
+              "witness": 899338,
+              "examined": 104,
+              "cosetSize": 348
+            },
+            {
+              "k": 47,
+              "witness": 4289005,
+              "examined": 269,
+              "cosetSize": 348
+            },
+            {
+              "k": 30,
+              "witness": 3475466,
+              "examined": 274,
+              "cosetSize": 348
+            },
+            {
+              "k": 4,
+              "witness": 1733322,
+              "examined": 91,
+              "cosetSize": 348
+            },
+            {
+              "k": 10,
+              "witness": 3591495,
+              "examined": 15,
+              "cosetSize": 348
+            },
+            {
+              "k": 64,
+              "witness": 3547713,
+              "examined": 64,
+              "cosetSize": 348
+            },
+            {
+              "k": 26,
+              "witness": 871293,
+              "examined": 5,
+              "cosetSize": 348
+            },
+            {
+              "k": 52,
+              "witness": 4387350,
+              "examined": 74,
+              "cosetSize": 348
+            }
+          ]
+        },
+        {
+          "l": 5861171,
+          "ref": 4,
+          "referenceTrace": -1068,
+          "before": 11,
+          "after": 11,
+          "ratios": 52,
+          "certificates": [
+            {
+              "k": 42,
+              "witness": 2693846,
+              "examined": 22,
+              "cosetSize": 370
+            },
+            {
+              "k": 28,
+              "witness": 515013,
+              "examined": 26,
+              "cosetSize": 370
+            },
+            {
+              "k": 66,
+              "witness": 21946,
+              "examined": 8,
+              "cosetSize": 370
+            },
+            {
+              "k": 17,
+              "witness": 2046125,
+              "examined": 49,
+              "cosetSize": 370
+            },
+            {
+              "k": 48,
+              "witness": 5678019,
+              "examined": 44,
+              "cosetSize": 370
+            },
+            {
+              "k": 6,
+              "witness": 133272,
+              "examined": 63,
+              "cosetSize": 370
+            },
+            {
+              "k": 8,
+              "witness": 83713,
+              "examined": 108,
+              "cosetSize": 370
+            },
+            {
+              "k": 67,
+              "witness": 5794427,
+              "examined": 49,
+              "cosetSize": 370
+            },
+            {
+              "k": 56,
+              "witness": 3807310,
+              "examined": 14,
+              "cosetSize": 370
+            },
+            {
+              "k": 31,
+              "witness": 1608277,
+              "examined": 35,
+              "cosetSize": 370
+            },
+            {
+              "k": 71,
+              "witness": 2738760,
+              "examined": 3,
+              "cosetSize": 370
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "r": 89,
+      "initial": 9,
+      "ids": [
+        1444,
+        2639,
+        3168,
+        4012,
+        4642,
+        4930,
+        5016,
+        6923,
+        7282
+      ],
+      "trials": 27,
+      "steps": [
+        {
+          "l": 115879,
+          "ref": 7,
+          "referenceTrace": -376,
+          "before": 9,
+          "after": 9,
+          "ratios": 10,
+          "certificates": [
+            {
+              "k": 64,
+              "witness": 31221,
+              "examined": 5,
+              "cosetSize": 6
+            },
+            {
+              "k": 57,
+              "witness": 111442,
+              "examined": 3,
+              "cosetSize": 6
+            },
+            {
+              "k": 30,
+              "witness": 20198,
+              "examined": 5,
+              "cosetSize": 6
+            },
+            {
+              "k": 20,
+              "witness": 98518,
+              "examined": 1,
+              "cosetSize": 6
+            },
+            {
+              "k": 12,
+              "witness": 13823,
+              "examined": 5,
+              "cosetSize": 6
+            },
+            {
+              "k": 14,
+              "witness": 16942,
+              "examined": 3,
+              "cosetSize": 6
+            },
+            {
+              "k": 61,
+              "witness": 45756,
+              "examined": 3,
+              "cosetSize": 6
+            }
+          ]
+        },
+        {
+          "l": 463513,
+          "ref": 3,
+          "referenceTrace": -1126,
+          "before": 9,
+          "after": 9,
+          "ratios": 24,
+          "certificates": [
+            {
+              "k": 0,
+              "witness": 242039,
+              "examined": 6,
+              "cosetSize": 24
+            },
+            {
+              "k": 50,
+              "witness": 127139,
+              "examined": 15,
+              "cosetSize": 24
+            },
+            {
+              "k": 54,
+              "witness": 185535,
+              "examined": 9,
+              "cosetSize": 24
+            },
+            {
+              "k": 30,
+              "witness": 133492,
+              "examined": 18,
+              "cosetSize": 24
+            },
+            {
+              "k": 27,
+              "witness": 437873,
+              "examined": 13,
+              "cosetSize": 24
+            },
+            {
+              "k": 82,
+              "witness": 441384,
+              "examined": 10,
+              "cosetSize": 24
+            },
+            {
+              "k": 62,
+              "witness": 172164,
+              "examined": 15,
+              "cosetSize": 24
+            },
+            {
+              "k": 44,
+              "witness": 279182,
+              "examined": 22,
+              "cosetSize": 24
+            },
+            {
+              "k": 66,
+              "witness": 125122,
+              "examined": 5,
+              "cosetSize": 24
+            }
+          ]
+        },
+        {
+          "l": 695269,
+          "ref": 4,
+          "referenceTrace": -746,
+          "before": 9,
+          "after": 9,
+          "ratios": 17,
+          "certificates": [
+            {
+              "k": 52,
+              "witness": 211373,
+              "examined": 4,
+              "cosetSize": 36
+            },
+            {
+              "k": 42,
+              "witness": 363911,
+              "examined": 10,
+              "cosetSize": 36
+            },
+            {
+              "k": 68,
+              "witness": 116723,
+              "examined": 22,
+              "cosetSize": 36
+            },
+            {
+              "k": 17,
+              "witness": 38586,
+              "examined": 9,
+              "cosetSize": 36
+            },
+            {
+              "k": 46,
+              "witness": 116008,
+              "examined": 15,
+              "cosetSize": 36
+            },
+            {
+              "k": 45,
+              "witness": 6913,
+              "examined": 5,
+              "cosetSize": 36
+            },
+            {
+              "k": 38,
+              "witness": 236229,
+              "examined": 3,
+              "cosetSize": 36
+            },
+            {
+              "k": 77,
+              "witness": 308932,
+              "examined": 2,
+              "cosetSize": 36
+            },
+            {
+              "k": 59,
+              "witness": 229199,
+              "examined": 6,
+              "cosetSize": 36
+            }
+          ]
+        },
+        {
+          "l": 811147,
+          "ref": 2,
+          "referenceTrace": -1372,
+          "before": 9,
+          "after": 9,
+          "ratios": 12,
+          "certificates": [
+            {
+              "k": 12,
+              "witness": 309233,
+              "examined": 26,
+              "cosetSize": 42
+            },
+            {
+              "k": 80,
+              "witness": 415073,
+              "examined": 2,
+              "cosetSize": 42
+            },
+            {
+              "k": 50,
+              "witness": 115635,
+              "examined": 10,
+              "cosetSize": 42
+            },
+            {
+              "k": 42,
+              "witness": 124040,
+              "examined": 6,
+              "cosetSize": 42
+            },
+            {
+              "k": 62,
+              "witness": 499226,
+              "examined": 22,
+              "cosetSize": 42
+            },
+            {
+              "k": 46,
+              "witness": 198283,
+              "examined": 8,
+              "cosetSize": 42
+            },
+            {
+              "k": 19,
+              "witness": 798446,
+              "examined": 29,
+              "cosetSize": 42
+            },
+            {
+              "k": 70,
+              "witness": 420069,
+              "examined": 7,
+              "cosetSize": 42
+            }
+          ]
+        },
+        {
+          "l": 849773,
+          "ref": 7,
+          "referenceTrace": 1174,
+          "before": 9,
+          "after": 9,
+          "ratios": 25,
+          "certificates": [
+            {
+              "k": 58,
+              "witness": 517807,
+              "examined": 3,
+              "cosetSize": 44
+            },
+            {
+              "k": 17,
+              "witness": 520327,
+              "examined": 31,
+              "cosetSize": 44
+            },
+            {
+              "k": 5,
+              "witness": 694611,
+              "examined": 6,
+              "cosetSize": 44
+            },
+            {
+              "k": 88,
+              "witness": 803305,
+              "examined": 41,
+              "cosetSize": 44
+            },
+            {
+              "k": 33,
+              "witness": 321552,
+              "examined": 42,
+              "cosetSize": 44
+            },
+            {
+              "k": 86,
+              "witness": 163562,
+              "examined": 4,
+              "cosetSize": 44
+            },
+            {
+              "k": 47,
+              "witness": 817290,
+              "examined": 8,
+              "cosetSize": 44
+            },
+            {
+              "k": 8,
+              "witness": 21303,
+              "examined": 3,
+              "cosetSize": 44
+            },
+            {
+              "k": 26,
+              "witness": 793324,
+              "examined": 17,
+              "cosetSize": 44
+            }
+          ]
+        },
+        {
+          "l": 1042903,
+          "ref": 4,
+          "referenceTrace": -368,
+          "before": 9,
+          "after": 9,
+          "ratios": 22,
+          "certificates": [
+            {
+              "k": 38,
+              "witness": 211759,
+              "examined": 16,
+              "cosetSize": 54
+            },
+            {
+              "k": 33,
+              "witness": 26050,
+              "examined": 3,
+              "cosetSize": 54
+            },
+            {
+              "k": 7,
+              "witness": 845786,
+              "examined": 36,
+              "cosetSize": 54
+            },
+            {
+              "k": 72,
+              "witness": 257284,
+              "examined": 8,
+              "cosetSize": 54
+            },
+            {
+              "k": 2,
+              "witness": 62174,
+              "examined": 6,
+              "cosetSize": 54
+            },
+            {
+              "k": 62,
+              "witness": 454573,
+              "examined": 30,
+              "cosetSize": 54
+            },
+            {
+              "k": 32,
+              "witness": 248193,
+              "examined": 15,
+              "cosetSize": 54
+            },
+            {
+              "k": 85,
+              "witness": 756138,
+              "examined": 9,
+              "cosetSize": 54
+            },
+            {
+              "k": 40,
+              "witness": 166364,
+              "examined": 14,
+              "cosetSize": 54
+            }
+          ]
+        },
+        {
+          "l": 1197407,
+          "ref": 3,
+          "referenceTrace": 1784,
+          "before": 9,
+          "after": 9,
+          "ratios": 21,
+          "certificates": [
+            {
+              "k": 31,
+              "witness": 876194,
+              "examined": 19,
+              "cosetSize": 62
+            },
+            {
+              "k": 66,
+              "witness": 804110,
+              "examined": 40,
+              "cosetSize": 62
+            },
+            {
+              "k": 17,
+              "witness": 221727,
+              "examined": 26,
+              "cosetSize": 62
+            },
+            {
+              "k": 33,
+              "witness": 702874,
+              "examined": 2,
+              "cosetSize": 62
+            },
+            {
+              "k": 67,
+              "witness": 312243,
+              "examined": 3,
+              "cosetSize": 62
+            },
+            {
+              "k": 43,
+              "witness": 1069667,
+              "examined": 29,
+              "cosetSize": 62
+            },
+            {
+              "k": 80,
+              "witness": 964831,
+              "examined": 48,
+              "cosetSize": 62
+            }
+          ]
+        },
+        {
+          "l": 1429163,
+          "ref": 7,
+          "referenceTrace": -68,
+          "before": 9,
+          "after": 9,
+          "ratios": 34,
+          "certificates": [
+            {
+              "k": 38,
+              "witness": 1312345,
+              "examined": 27,
+              "cosetSize": 74
+            },
+            {
+              "k": 35,
+              "witness": 702337,
+              "examined": 14,
+              "cosetSize": 74
+            },
+            {
+              "k": 59,
+              "witness": 105566,
+              "examined": 50,
+              "cosetSize": 74
+            },
+            {
+              "k": 2,
+              "witness": 588432,
+              "examined": 39,
+              "cosetSize": 74
+            },
+            {
+              "k": 28,
+              "witness": 680820,
+              "examined": 19,
+              "cosetSize": 74
+            },
+            {
+              "k": 19,
+              "witness": 923184,
+              "examined": 20,
+              "cosetSize": 74
+            },
+            {
+              "k": 6,
+              "witness": 273012,
+              "examined": 27,
+              "cosetSize": 74
+            },
+            {
+              "k": 12,
+              "witness": 853665,
+              "examined": 10,
+              "cosetSize": 74
+            },
+            {
+              "k": 64,
+              "witness": 1039928,
+              "examined": 38,
+              "cosetSize": 74
+            }
+          ]
+        },
+        {
+          "l": 1545041,
+          "ref": 7,
+          "referenceTrace": -1710,
+          "before": 9,
+          "after": 9,
+          "ratios": 26,
+          "certificates": [
+            {
+              "k": 88,
+              "witness": 549653,
+              "examined": 23,
+              "cosetSize": 80
+            },
+            {
+              "k": 43,
+              "witness": 963483,
+              "examined": 44,
+              "cosetSize": 80
+            },
+            {
+              "k": 56,
+              "witness": 1226184,
+              "examined": 32,
+              "cosetSize": 80
+            },
+            {
+              "k": 53,
+              "witness": 566322,
+              "examined": 15,
+              "cosetSize": 80
+            },
+            {
+              "k": 62,
+              "witness": 43985,
+              "examined": 47,
+              "cosetSize": 80
+            },
+            {
+              "k": 26,
+              "witness": 155872,
+              "examined": 48,
+              "cosetSize": 80
+            },
+            {
+              "k": 87,
+              "witness": 1454402,
+              "examined": 4,
+              "cosetSize": 80
+            },
+            {
+              "k": 70,
+              "witness": 103528,
+              "examined": 7,
+              "cosetSize": 80
+            },
+            {
+              "k": 71,
+              "witness": 252525,
+              "examined": 18,
+              "cosetSize": 80
+            }
+          ]
+        },
+        {
+          "l": 1738171,
+          "ref": 3,
+          "referenceTrace": -1660,
+          "before": 9,
+          "after": 9,
+          "ratios": 29,
+          "certificates": [
+            {
+              "k": 3,
+              "witness": 1287810,
+              "examined": 24,
+              "cosetSize": 90
+            },
+            {
+              "k": 83,
+              "witness": 1175966,
+              "examined": 35,
+              "cosetSize": 90
+            },
+            {
+              "k": 4,
+              "witness": 1323178,
+              "examined": 13,
+              "cosetSize": 90
+            },
+            {
+              "k": 75,
+              "witness": 393353,
+              "examined": 18,
+              "cosetSize": 90
+            },
+            {
+              "k": 78,
+              "witness": 264434,
+              "examined": 12,
+              "cosetSize": 90
+            },
+            {
+              "k": 81,
+              "witness": 1379907,
+              "examined": 14,
+              "cosetSize": 90
+            },
+            {
+              "k": 9,
+              "witness": 1100517,
+              "examined": 17,
+              "cosetSize": 90
+            },
+            {
+              "k": 62,
+              "witness": 678754,
+              "examined": 5,
+              "cosetSize": 90
+            },
+            {
+              "k": 17,
+              "witness": 629804,
+              "examined": 13,
+              "cosetSize": 90
+            }
+          ]
+        },
+        {
+          "l": 2008553,
+          "ref": 3,
+          "referenceTrace": -246,
+          "before": 9,
+          "after": 9,
+          "ratios": 32,
+          "certificates": [
+            {
+              "k": 13,
+              "witness": 1426182,
+              "examined": 9,
+              "cosetSize": 104
+            },
+            {
+              "k": 7,
+              "witness": 968484,
+              "examined": 45,
+              "cosetSize": 104
+            },
+            {
+              "k": 15,
+              "witness": 1080232,
+              "examined": 2,
+              "cosetSize": 104
+            },
+            {
+              "k": 60,
+              "witness": 218986,
+              "examined": 75,
+              "cosetSize": 104
+            },
+            {
+              "k": 55,
+              "witness": 1942801,
+              "examined": 29,
+              "cosetSize": 104
+            },
+            {
+              "k": 42,
+              "witness": 921287,
+              "examined": 30,
+              "cosetSize": 104
+            },
+            {
+              "k": 58,
+              "witness": 761331,
+              "examined": 30,
+              "cosetSize": 104
+            },
+            {
+              "k": 84,
+              "witness": 107754,
+              "examined": 29,
+              "cosetSize": 104
+            }
+          ]
+        },
+        {
+          "l": 2124431,
+          "ref": 4,
+          "referenceTrace": -1592,
+          "before": 9,
+          "after": 9,
+          "ratios": 28,
+          "certificates": [
+            {
+              "k": 32,
+              "witness": 1350344,
+              "examined": 62,
+              "cosetSize": 110
+            },
+            {
+              "k": 48,
+              "witness": 254233,
+              "examined": 31,
+              "cosetSize": 110
+            },
+            {
+              "k": 77,
+              "witness": 1751215,
+              "examined": 5,
+              "cosetSize": 110
+            },
+            {
+              "k": 84,
+              "witness": 1532051,
+              "examined": 25,
+              "cosetSize": 110
+            },
+            {
+              "k": 63,
+              "witness": 1098177,
+              "examined": 45,
+              "cosetSize": 110
+            },
+            {
+              "k": 58,
+              "witness": 1597625,
+              "examined": 9,
+              "cosetSize": 110
+            },
+            {
+              "k": 64,
+              "witness": 1161813,
+              "examined": 4,
+              "cosetSize": 110
+            },
+            {
+              "k": 74,
+              "witness": 87599,
+              "examined": 10,
+              "cosetSize": 110
+            },
+            {
+              "k": 42,
+              "witness": 1305000,
+              "examined": 35,
+              "cosetSize": 110
+            }
+          ]
+        },
+        {
+          "l": 2356187,
+          "ref": 3,
+          "referenceTrace": 1268,
+          "before": 9,
+          "after": 9,
+          "ratios": 26,
+          "certificates": [
+            {
+              "k": 26,
+              "witness": 1452402,
+              "examined": 32,
+              "cosetSize": 122
+            },
+            {
+              "k": 19,
+              "witness": 955659,
+              "examined": 19,
+              "cosetSize": 122
+            },
+            {
+              "k": 71,
+              "witness": 108924,
+              "examined": 5,
+              "cosetSize": 122
+            },
+            {
+              "k": 34,
+              "witness": 2308441,
+              "examined": 12,
+              "cosetSize": 122
+            },
+            {
+              "k": 86,
+              "witness": 9078,
+              "examined": 24,
+              "cosetSize": 122
+            },
+            {
+              "k": 21,
+              "witness": 874940,
+              "examined": 44,
+              "cosetSize": 122
+            },
+            {
+              "k": 45,
+              "witness": 1134001,
+              "examined": 2,
+              "cosetSize": 122
+            },
+            {
+              "k": 67,
+              "witness": 2232933,
+              "examined": 52,
+              "cosetSize": 122
+            },
+            {
+              "k": 50,
+              "witness": 1840344,
+              "examined": 3,
+              "cosetSize": 122
+            }
+          ]
+        },
+        {
+          "l": 2549317,
+          "ref": 3,
+          "referenceTrace": -1786,
+          "before": 9,
+          "after": 9,
+          "ratios": 23,
+          "certificates": [
+            {
+              "k": 35,
+              "witness": 1968734,
+              "examined": 27,
+              "cosetSize": 132
+            },
+            {
+              "k": 68,
+              "witness": 1585346,
+              "examined": 49,
+              "cosetSize": 132
+            },
+            {
+              "k": 45,
+              "witness": 426729,
+              "examined": 21,
+              "cosetSize": 132
+            },
+            {
+              "k": 50,
+              "witness": 606425,
+              "examined": 10,
+              "cosetSize": 132
+            },
+            {
+              "k": 34,
+              "witness": 1056653,
+              "examined": 29,
+              "cosetSize": 132
+            },
+            {
+              "k": 25,
+              "witness": 1702290,
+              "examined": 10,
+              "cosetSize": 132
+            },
+            {
+              "k": 2,
+              "witness": 212348,
+              "examined": 4,
+              "cosetSize": 132
+            },
+            {
+              "k": 77,
+              "witness": 174680,
+              "examined": 3,
+              "cosetSize": 132
+            },
+            {
+              "k": 15,
+              "witness": 629593,
+              "examined": 10,
+              "cosetSize": 132
+            }
+          ]
+        },
+        {
+          "l": 2781073,
+          "ref": 4,
+          "referenceTrace": -494,
+          "before": 9,
+          "after": 9,
+          "ratios": 43,
+          "certificates": [
+            {
+              "k": 34,
+              "witness": 2360397,
+              "examined": 4,
+              "cosetSize": 144
+            },
+            {
+              "k": 28,
+              "witness": 677494,
+              "examined": 7,
+              "cosetSize": 144
+            },
+            {
+              "k": 79,
+              "witness": 2564174,
+              "examined": 35,
+              "cosetSize": 144
+            },
+            {
+              "k": 71,
+              "witness": 2514399,
+              "examined": 17,
+              "cosetSize": 144
+            },
+            {
+              "k": 85,
+              "witness": 1081707,
+              "examined": 5,
+              "cosetSize": 144
+            },
+            {
+              "k": 11,
+              "witness": 1130935,
+              "examined": 74,
+              "cosetSize": 144
+            },
+            {
+              "k": 17,
+              "witness": 1602921,
+              "examined": 99,
+              "cosetSize": 144
+            },
+            {
+              "k": 69,
+              "witness": 1177467,
+              "examined": 39,
+              "cosetSize": 144
+            }
+          ]
+        },
+        {
+          "l": 3283211,
+          "ref": 2,
+          "referenceTrace": -1204,
+          "before": 9,
+          "after": 9,
+          "ratios": 51,
+          "certificates": [
+            {
+              "k": 24,
+              "witness": 207704,
+              "examined": 5,
+              "cosetSize": 170
+            },
+            {
+              "k": 81,
+              "witness": 3013172,
+              "examined": 5,
+              "cosetSize": 170
+            },
+            {
+              "k": 4,
+              "witness": 866243,
+              "examined": 149,
+              "cosetSize": 170
+            },
+            {
+              "k": 1,
+              "witness": 2369490,
+              "examined": 22,
+              "cosetSize": 170
+            },
+            {
+              "k": 76,
+              "witness": 820788,
+              "examined": 30,
+              "cosetSize": 170
+            },
+            {
+              "k": 55,
+              "witness": 2737635,
+              "examined": 16,
+              "cosetSize": 170
+            },
+            {
+              "k": 86,
+              "witness": 1941452,
+              "examined": 25,
+              "cosetSize": 170
+            },
+            {
+              "k": 15,
+              "witness": 1523055,
+              "examined": 47,
+              "cosetSize": 170
+            },
+            {
+              "k": 82,
+              "witness": 262195,
+              "examined": 110,
+              "cosetSize": 170
+            }
+          ]
+        },
+        {
+          "l": 3399089,
+          "ref": 3,
+          "referenceTrace": -846,
+          "before": 9,
+          "after": 9,
+          "ratios": 25,
+          "certificates": [
+            {
+              "k": 63,
+              "witness": 428324,
+              "examined": 54,
+              "cosetSize": 176
+            },
+            {
+              "k": 45,
+              "witness": 976549,
+              "examined": 4,
+              "cosetSize": 176
+            },
+            {
+              "k": 80,
+              "witness": 2849009,
+              "examined": 10,
+              "cosetSize": 176
+            },
+            {
+              "k": 40,
+              "witness": 767976,
+              "examined": 31,
+              "cosetSize": 176
+            },
+            {
+              "k": 34,
+              "witness": 42991,
+              "examined": 46,
+              "cosetSize": 176
+            },
+            {
+              "k": 27,
+              "witness": 169918,
+              "examined": 20,
+              "cosetSize": 176
+            },
+            {
+              "k": 13,
+              "witness": 1469528,
+              "examined": 44,
+              "cosetSize": 176
+            },
+            {
+              "k": 0,
+              "witness": 259114,
+              "examined": 26,
+              "cosetSize": 176
+            },
+            {
+              "k": 6,
+              "witness": 951410,
+              "examined": 2,
+              "cosetSize": 176
+            }
+          ]
+        },
+        {
+          "l": 3978479,
+          "ref": 3,
+          "referenceTrace": 3704,
+          "before": 9,
+          "after": 9,
+          "ratios": 17,
+          "certificates": [
+            {
+              "k": 15,
+              "witness": 2585676,
+              "examined": 26,
+              "cosetSize": 206
+            },
+            {
+              "k": 88,
+              "witness": 674135,
+              "examined": 1,
+              "cosetSize": 206
+            },
+            {
+              "k": 62,
+              "witness": 2318559,
+              "examined": 3,
+              "cosetSize": 206
+            },
+            {
+              "k": 72,
+              "witness": 1725902,
+              "examined": 4,
+              "cosetSize": 206
+            },
+            {
+              "k": 55,
+              "witness": 3276195,
+              "examined": 7,
+              "cosetSize": 206
+            },
+            {
+              "k": 4,
+              "witness": 22826,
+              "examined": 6,
+              "cosetSize": 206
+            },
+            {
+              "k": 24,
+              "witness": 3715807,
+              "examined": 29,
+              "cosetSize": 206
+            },
+            {
+              "k": 8,
+              "witness": 468848,
+              "examined": 3,
+              "cosetSize": 206
+            },
+            {
+              "k": 77,
+              "witness": 350971,
+              "examined": 2,
+              "cosetSize": 206
+            }
+          ]
+        },
+        {
+          "l": 4866877,
+          "ref": 4,
+          "referenceTrace": 326,
+          "before": 9,
+          "after": 9,
+          "ratios": 51,
+          "certificates": [
+            {
+              "k": 1,
+              "witness": 655157,
+              "examined": 12,
+              "cosetSize": 252
+            },
+            {
+              "k": 77,
+              "witness": 3195128,
+              "examined": 43,
+              "cosetSize": 252
+            },
+            {
+              "k": 38,
+              "witness": 762433,
+              "examined": 60,
+              "cosetSize": 252
+            },
+            {
+              "k": 19,
+              "witness": 2855227,
+              "examined": 51,
+              "cosetSize": 252
+            },
+            {
+              "k": 74,
+              "witness": 2610020,
+              "examined": 3,
+              "cosetSize": 252
+            },
+            {
+              "k": 64,
+              "witness": 4178115,
+              "examined": 83,
+              "cosetSize": 252
+            },
+            {
+              "k": 44,
+              "witness": 1200071,
+              "examined": 5,
+              "cosetSize": 252
+            },
+            {
+              "k": 0,
+              "witness": 4716838,
+              "examined": 32,
+              "cosetSize": 252
+            },
+            {
+              "k": 34,
+              "witness": 2442233,
+              "examined": 74,
+              "cosetSize": 252
+            }
+          ]
+        },
+        {
+          "l": 5484893,
+          "ref": 4,
+          "referenceTrace": 2726,
+          "before": 9,
+          "after": 9,
+          "ratios": 37,
+          "certificates": [
+            {
+              "k": 69,
+              "witness": 97382,
+              "examined": 28,
+              "cosetSize": 284
+            },
+            {
+              "k": 47,
+              "witness": 4215201,
+              "examined": 9,
+              "cosetSize": 284
+            },
+            {
+              "k": 7,
+              "witness": 2926244,
+              "examined": 14,
+              "cosetSize": 284
+            },
+            {
+              "k": 56,
+              "witness": 31062,
+              "examined": 42,
+              "cosetSize": 284
+            },
+            {
+              "k": 16,
+              "witness": 3781134,
+              "examined": 87,
+              "cosetSize": 284
+            },
+            {
+              "k": 66,
+              "witness": 2874507,
+              "examined": 5,
+              "cosetSize": 284
+            },
+            {
+              "k": 27,
+              "witness": 4006536,
+              "examined": 11,
+              "cosetSize": 284
+            },
+            {
+              "k": 58,
+              "witness": 328672,
+              "examined": 20,
+              "cosetSize": 284
+            },
+            {
+              "k": 30,
+              "witness": 3794848,
+              "examined": 38,
+              "cosetSize": 284
+            }
+          ]
+        },
+        {
+          "l": 5716649,
+          "ref": 3,
+          "referenceTrace": 106,
+          "before": 9,
+          "after": 9,
+          "ratios": 15,
+          "certificates": [
+            {
+              "k": 43,
+              "witness": 5073334,
+              "examined": 9,
+              "cosetSize": 296
+            },
+            {
+              "k": 63,
+              "witness": 5042008,
+              "examined": 1,
+              "cosetSize": 296
+            },
+            {
+              "k": 45,
+              "witness": 5009629,
+              "examined": 5,
+              "cosetSize": 296
+            },
+            {
+              "k": 29,
+              "witness": 5191244,
+              "examined": 24,
+              "cosetSize": 296
+            },
+            {
+              "k": 49,
+              "witness": 3284148,
+              "examined": 56,
+              "cosetSize": 296
+            },
+            {
+              "k": 61,
+              "witness": 3633943,
+              "examined": 18,
+              "cosetSize": 296
+            },
+            {
+              "k": 4,
+              "witness": 994056,
+              "examined": 1,
+              "cosetSize": 296
+            },
+            {
+              "k": 44,
+              "witness": 805080,
+              "examined": 6,
+              "cosetSize": 296
+            }
+          ]
+        },
+        {
+          "l": 5832527,
+          "ref": 4,
+          "referenceTrace": -304,
+          "before": 9,
+          "after": 9,
+          "ratios": 39,
+          "certificates": [
+            {
+              "k": 49,
+              "witness": 838942,
+              "examined": 37,
+              "cosetSize": 302
+            },
+            {
+              "k": 69,
+              "witness": 1735810,
+              "examined": 4,
+              "cosetSize": 302
+            },
+            {
+              "k": 76,
+              "witness": 2361287,
+              "examined": 17,
+              "cosetSize": 302
+            },
+            {
+              "k": 8,
+              "witness": 4309121,
+              "examined": 62,
+              "cosetSize": 302
+            },
+            {
+              "k": 63,
+              "witness": 3727210,
+              "examined": 4,
+              "cosetSize": 302
+            },
+            {
+              "k": 2,
+              "witness": 5262092,
+              "examined": 37,
+              "cosetSize": 302
+            },
+            {
+              "k": 23,
+              "witness": 2002678,
+              "examined": 16,
+              "cosetSize": 302
+            },
+            {
+              "k": 5,
+              "witness": 2794400,
+              "examined": 72,
+              "cosetSize": 302
+            },
+            {
+              "k": 27,
+              "witness": 1011331,
+              "examined": 37,
+              "cosetSize": 302
+            }
+          ]
+        },
+        {
+          "l": 6296039,
+          "ref": 2,
+          "referenceTrace": 3696,
+          "before": 9,
+          "after": 9,
+          "ratios": 57,
+          "certificates": [
+            {
+              "k": 51,
+              "witness": 4500154,
+              "examined": 31,
+              "cosetSize": 326
+            },
+            {
+              "k": 79,
+              "witness": 1992204,
+              "examined": 89,
+              "cosetSize": 326
+            },
+            {
+              "k": 57,
+              "witness": 4365099,
+              "examined": 100,
+              "cosetSize": 326
+            },
+            {
+              "k": 13,
+              "witness": 2875131,
+              "examined": 67,
+              "cosetSize": 326
+            },
+            {
+              "k": 30,
+              "witness": 1667241,
+              "examined": 26,
+              "cosetSize": 326
+            },
+            {
+              "k": 22,
+              "witness": 4806173,
+              "examined": 47,
+              "cosetSize": 326
+            },
+            {
+              "k": 25,
+              "witness": 2157288,
+              "examined": 90,
+              "cosetSize": 326
+            },
+            {
+              "k": 10,
+              "witness": 4375585,
+              "examined": 16,
+              "cosetSize": 326
+            },
+            {
+              "k": 58,
+              "witness": 636542,
+              "examined": 15,
+              "cosetSize": 326
+            }
+          ]
+        },
+        {
+          "l": 6373291,
+          "ref": 3,
+          "referenceTrace": -1100,
+          "before": 9,
+          "after": 9,
+          "ratios": 23,
+          "certificates": [
+            {
+              "k": 43,
+              "witness": 4678581,
+              "examined": 7,
+              "cosetSize": 330
+            },
+            {
+              "k": 56,
+              "witness": 6302413,
+              "examined": 57,
+              "cosetSize": 330
+            },
+            {
+              "k": 41,
+              "witness": 6058825,
+              "examined": 8,
+              "cosetSize": 330
+            },
+            {
+              "k": 21,
+              "witness": 1675821,
+              "examined": 3,
+              "cosetSize": 330
+            },
+            {
+              "k": 27,
+              "witness": 4205099,
+              "examined": 19,
+              "cosetSize": 330
+            },
+            {
+              "k": 66,
+              "witness": 5292221,
+              "examined": 18,
+              "cosetSize": 330
+            },
+            {
+              "k": 63,
+              "witness": 3853477,
+              "examined": 29,
+              "cosetSize": 330
+            },
+            {
+              "k": 37,
+              "witness": 604800,
+              "examined": 44,
+              "cosetSize": 330
+            },
+            {
+              "k": 49,
+              "witness": 4776761,
+              "examined": 44,
+              "cosetSize": 330
+            }
+          ]
+        },
+        {
+          "l": 7416193,
+          "ref": 7,
+          "referenceTrace": -5070,
+          "before": 9,
+          "after": 9,
+          "ratios": 46,
+          "certificates": [
+            {
+              "k": 0,
+              "witness": 3572267,
+              "examined": 3,
+              "cosetSize": 384
+            },
+            {
+              "k": 73,
+              "witness": 1040670,
+              "examined": 27,
+              "cosetSize": 384
+            },
+            {
+              "k": 29,
+              "witness": 5870332,
+              "examined": 25,
+              "cosetSize": 384
+            },
+            {
+              "k": 26,
+              "witness": 3981241,
+              "examined": 6,
+              "cosetSize": 384
+            },
+            {
+              "k": 59,
+              "witness": 1337277,
+              "examined": 3,
+              "cosetSize": 384
+            },
+            {
+              "k": 77,
+              "witness": 3761875,
+              "examined": 4,
+              "cosetSize": 384
+            },
+            {
+              "k": 30,
+              "witness": 3061236,
+              "examined": 118,
+              "cosetSize": 384
+            },
+            {
+              "k": 50,
+              "witness": 6835136,
+              "examined": 94,
+              "cosetSize": 384
+            },
+            {
+              "k": 75,
+              "witness": 7344781,
+              "examined": 4,
+              "cosetSize": 384
+            }
+          ]
+        },
+        {
+          "l": 7647949,
+          "ref": 2,
+          "referenceTrace": 2646,
+          "before": 9,
+          "after": 9,
+          "ratios": 82,
+          "certificates": [
+            {
+              "k": 71,
+              "witness": 953066,
+              "examined": 44,
+              "cosetSize": 396
+            },
+            {
+              "k": 79,
+              "witness": 7583091,
+              "examined": 48,
+              "cosetSize": 396
+            },
+            {
+              "k": 26,
+              "witness": 4973327,
+              "examined": 64,
+              "cosetSize": 396
+            },
+            {
+              "k": 3,
+              "witness": 6850961,
+              "examined": 78,
+              "cosetSize": 396
+            },
+            {
+              "k": 2,
+              "witness": 7010874,
+              "examined": 97,
+              "cosetSize": 396
+            },
+            {
+              "k": 58,
+              "witness": 6991568,
+              "examined": 86,
+              "cosetSize": 396
+            },
+            {
+              "k": 10,
+              "witness": 6962451,
+              "examined": 34,
+              "cosetSize": 396
+            },
+            {
+              "k": 61,
+              "witness": 5558009,
+              "examined": 63,
+              "cosetSize": 396
+            }
+          ]
+        },
+        {
+          "l": 7763827,
+          "ref": 7,
+          "referenceTrace": -3596,
+          "before": 9,
+          "after": 9,
+          "ratios": 22,
+          "certificates": [
+            {
+              "k": 87,
+              "witness": 2280369,
+              "examined": 7,
+              "cosetSize": 402
+            },
+            {
+              "k": 75,
+              "witness": 4838878,
+              "examined": 3,
+              "cosetSize": 402
+            },
+            {
+              "k": 4,
+              "witness": 1887811,
+              "examined": 8,
+              "cosetSize": 402
+            },
+            {
+              "k": 46,
+              "witness": 4707179,
+              "examined": 21,
+              "cosetSize": 402
+            },
+            {
+              "k": 70,
+              "witness": 180058,
+              "examined": 6,
+              "cosetSize": 402
+            },
+            {
+              "k": 66,
+              "witness": 2509288,
+              "examined": 34,
+              "cosetSize": 402
+            },
+            {
+              "k": 50,
+              "witness": 5345071,
+              "examined": 32,
+              "cosetSize": 402
+            },
+            {
+              "k": 52,
+              "witness": 1702447,
+              "examined": 12,
+              "cosetSize": 402
+            },
+            {
+              "k": 10,
+              "witness": 6673985,
+              "examined": 18,
+              "cosetSize": 402
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "local71": {
+    "r": 71,
+    "ref": 8,
+    "F31": 70,
+    "rows": [
+      {
+        "t": 34,
+        "a": 37,
+        "allowed": [
+          5,
+          7,
+          9,
+          12,
+          13,
+          14,
+          15,
+          18,
+          20,
+          21,
+          27,
+          28,
+          31,
+          38,
+          40,
+          45,
+          47,
+          52,
+          60,
+          61,
+          64,
+          69
+        ],
+        "ratios": [
+          {
+            "u": 2139,
+            "b": 2901,
+            "tr": -8,
+            "F": 47
+          },
+          {
+            "u": 2826,
+            "b": 2214,
+            "tr": -8,
+            "F": 12
+          },
+          {
+            "u": 1360,
+            "b": 3680,
+            "tr": 8,
+            "F": 64
+          },
+          {
+            "u": 840,
+            "b": 4200,
+            "tr": -8,
+            "F": 14
+          },
+          {
+            "u": 4344,
+            "b": 696,
+            "tr": 8,
+            "F": 45
+          },
+          {
+            "u": 842,
+            "b": 4198,
+            "tr": 8,
+            "F": 18
+          },
+          {
+            "u": 441,
+            "b": 4599,
+            "tr": 8,
+            "F": 52
+          },
+          {
+            "u": 2090,
+            "b": 2950,
+            "tr": -8,
+            "F": 69
+          },
+          {
+            "u": 2477,
+            "b": 2563,
+            "tr": -8,
+            "F": 27
+          },
+          {
+            "u": 2564,
+            "b": 2476,
+            "tr": 8,
+            "F": 60
+          },
+          {
+            "u": 1728,
+            "b": 3312,
+            "tr": 8,
+            "F": 7
+          },
+          {
+            "u": 2999,
+            "b": 2041,
+            "tr": -8,
+            "F": 40
+          },
+          {
+            "u": 1272,
+            "b": 3768,
+            "tr": -8,
+            "F": 9
+          },
+          {
+            "u": 3979,
+            "b": 1061,
+            "tr": -8,
+            "F": 61
+          },
+          {
+            "u": 3143,
+            "b": 1897,
+            "tr": -8,
+            "F": 64
+          },
+          {
+            "u": 3885,
+            "b": 1155,
+            "tr": 8,
+            "F": 31
+          },
+          {
+            "u": 4327,
+            "b": 713,
+            "tr": 8,
+            "F": 5
+          },
+          {
+            "u": 3910,
+            "b": 1130,
+            "tr": 8,
+            "F": 13
+          },
+          {
+            "u": 3248,
+            "b": 1792,
+            "tr": 8,
+            "F": 38
+          },
+          {
+            "u": 1111,
+            "b": 3929,
+            "tr": -8,
+            "F": 15
+          },
+          {
+            "u": 2902,
+            "b": 2138,
+            "tr": -8,
+            "F": 20
+          },
+          {
+            "u": 2634,
+            "b": 2406,
+            "tr": 8,
+            "F": 28
+          },
+          {
+            "u": 820,
+            "b": 4220,
+            "tr": 8,
+            "F": 20
+          },
+          {
+            "u": 2682,
+            "b": 2358,
+            "tr": -8,
+            "F": 21
+          }
+        ]
+      },
+      {
+        "t": 70,
+        "a": 1,
+        "allowed": [
+          6,
+          7,
+          11,
+          13,
+          15,
+          23,
+          28,
+          31,
+          32,
+          34,
+          36,
+          42,
+          43,
+          44,
+          49,
+          50,
+          51,
+          54,
+          63,
+          67,
+          69
+        ],
+        "ratios": [
+          {
+            "u": 1565,
+            "b": 3475,
+            "tr": -8,
+            "F": 34
+          },
+          {
+            "u": 1567,
+            "b": 3473,
+            "tr": 8,
+            "F": 54
+          },
+          {
+            "u": 362,
+            "b": 4678,
+            "tr": 8,
+            "F": 32
+          },
+          {
+            "u": 2848,
+            "b": 2192,
+            "tr": 8,
+            "F": 28
+          },
+          {
+            "u": 4979,
+            "b": 61,
+            "tr": -8,
+            "F": 43
+          },
+          {
+            "u": 4271,
+            "b": 769,
+            "tr": 8,
+            "F": 31
+          },
+          {
+            "u": 2285,
+            "b": 2755,
+            "tr": 8,
+            "F": 42
+          },
+          {
+            "u": 3494,
+            "b": 1546,
+            "tr": 8,
+            "F": 36
+          },
+          {
+            "u": 1082,
+            "b": 3958,
+            "tr": -8,
+            "F": 6
+          },
+          {
+            "u": 1297,
+            "b": 3743,
+            "tr": -8,
+            "F": 44
+          },
+          {
+            "u": 2580,
+            "b": 2460,
+            "tr": 8,
+            "F": 69
+          },
+          {
+            "u": 670,
+            "b": 4370,
+            "tr": -8,
+            "F": 43
+          },
+          {
+            "u": 4725,
+            "b": 315,
+            "tr": 8,
+            "F": 63
+          },
+          {
+            "u": 2744,
+            "b": 2296,
+            "tr": -8,
+            "F": 13
+          },
+          {
+            "u": 3175,
+            "b": 1865,
+            "tr": 8,
+            "F": 23
+          },
+          {
+            "u": 2609,
+            "b": 2431,
+            "tr": 8,
+            "F": 50
+          },
+          {
+            "u": 2114,
+            "b": 2926,
+            "tr": -8,
+            "F": 11
+          },
+          {
+            "u": 2329,
+            "b": 2711,
+            "tr": -8,
+            "F": 6
+          },
+          {
+            "u": 414,
+            "b": 4626,
+            "tr": -8,
+            "F": 7
+          },
+          {
+            "u": 487,
+            "b": 4553,
+            "tr": 8,
+            "F": 49
+          },
+          {
+            "u": 62,
+            "b": 4978,
+            "tr": -8,
+            "F": 15
+          },
+          {
+            "u": 2193,
+            "b": 2847,
+            "tr": -8,
+            "F": 67
+          },
+          {
+            "u": 1059,
+            "b": 3981,
+            "tr": -8,
+            "F": 51
+          },
+          {
+            "u": 4185,
+            "b": 855,
+            "tr": 8,
+            "F": 28
+          }
+        ]
+      }
+    ],
+    "nonWieferich": true
+  },
+  "remaining": [
+    {
+      "r": 47,
+      "n": 2
+    },
+    {
+      "r": 67,
+      "n": 11
+    },
+    {
+      "r": 71,
+      "n": 2
+    },
+    {
+      "r": 73,
+      "n": 11
+    },
+    {
+      "r": 89,
+      "n": 9
+    }
+  ],
+  "remainingThirdExponents": 5,
+  "remainingTuples": 35,
+  "totalExcludedPairs": 551,
+  "remainingPairs": 1
+}
