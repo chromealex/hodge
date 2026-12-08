@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "exhaustiveMatrices": 19683,
+  "coefficientField": "F3",
+  "minkowskiCeilingUpperBounds": {
+    "original": "30548635919905863614205035792826828544",
+    "alternateA1": "5727869234982349427663444211155030352",
+    "alternateB1C1": "74462300054770542559624774745015394575"
+  },
+  "generationCertified": false,
+  "newObstructionRank": false,
+  "numericalSelmerBoundComputed": false
+}
