@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–60)
+## Current result (stages 1–62)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -62,6 +62,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Scalar spin operator and elliptic parabolic model (stages 57–58):** the known Yifan Yang operator (AESZ 95) is verified by an exact gauged exterior-square identity with the sextic fifth-order operator. Its quadratic pullback is the Hadamard product of the two Legendrian Gauss periods with parameters 1/6 and 1/3; an exact symbolic recurrence proves the series identity at all orders. Two explicit elliptic curves give a candidate weight-three rank-four parabolic variation, with a proposed rational VHS comparison to the invariant Dwork block via primitive exterior square, Tate twist and the theorem of the fixed part. This is not a motivated or algebraic correspondence or a proof of arithmetic compatibility. Ordinary special-fiber rational Hodge endomorphisms remain unresolved. No new Hodge rank or priority claim.
 
 - **Arithmetic spin comparison and determinant certificate (stages 59–60):** independent finite-field parabolic traces at the split special reductions reproduce the full Dwork wedge polynomials. Direct Dwork quotient counts at r=2, z=-1/8 give matching first and second power traces at five primes. An additional cubic-extension count at 7 and purity at 13 and 17 eliminate all nontrivial orientation characters unramified outside 2 and 3. On the common double cover the normalized Dwork determinant is trivial. Conditional on the stage-58 geometric identification, the one-dimensional Hom line therefore gives an l-adic comparison without a quadratic twist, and the earlier full SO5 result implies connected GSp4 for the spin model. A separate de Rham norm argument gives sign-independent tensor-square comparison. Ordinary special-fiber rational Hodge endomorphisms remain unresolved; no motivatedness of the comparison itself or new Hodge rank is claimed.
+
+- **Motivated spin comparison candidate (stages 61–62):** the global invariant Hom line is a motivated subobject via the fixed-part theorem. Its square is trivial by the trace pairing and its fifth tensor power is trivial by determinant comparison. The normalized Dwork determinant is motivated by deformation from the smooth Fermat fiber; the spin determinant is trivial by symplectic tensor identities. Coprimality yields a motivated comparison on the relative smooth compactification locus, conditional on the stage-58 geometric identification. A proposed uniform resolution of the elliptic fiber product still needs review at the special fibers. No algebraic correspondence, ordinary Hodge-endomorphism exclusion, or new Hodge rank is claimed. See [stage 62 handoff and proof](docs/handoff-stage62.md).
 
 ## Reproduce
 
