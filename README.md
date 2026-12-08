@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–170)
+## Current result (stages 1–172)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -172,6 +172,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Spin norm square class and coniveau reduction (stages 167–168):** the explicit trace-free symplectic self-adjoint model squares to Q0*I, and the rational comparison multiplier has square class one by the odd dimension. Conditional on the earlier geometric motivated projector and full arithmetic spin group, the projected geometric N^1 of H^3(Y) vanishes by spreading divisor Gysin maps and irreducibility. The square-norm alternative would therefore yield a GHC(1,3) discrepancy on this spin summand; no GHC proof is claimed. In the nonsquare non-CM case Res_F SL2 and Galois-exchanged highest weights imply every pure internal tensor object of level <=2 is Tate. Exact algebra audit PASS, no full regression or rank improvement. See [stage 168 proof](docs/handoff-stage168.md).
 
 - **Spin threefold Betti numbers and algebraic cohomological projector (stages 169–170):** the specified blowup of the minimal elliptic fiber product has Betti numbers (1,0,23,32,23,0,1), with a nondegenerate rank-28 boundary contribution given by eight and six copies of H^1 of the smooth elliptic factors, Tate twisted. Inverse E8/E6 intersection matrices and algebraic even-degree Kunneth projectors give an algebraic cohomological projector onto the rank-four interior summand. Conditional on prior spin/Dwork and arithmetic comparisons, GHC(1,3) for this model is equivalent to absence of the square-norm ordinary Hodge alternative. No proof of GHC, Chow-level idempotence, comparison or rank improvement; exact audit PASS, no full regression. See [stage 170 proof](docs/handoff-stage170.md).
+
+- **Triple-odd cycles and generic Griffiths-group factorization (stages 171–172):** for a constant elliptic E the triple-negative part of H^4(E times M) is H^1(B,H^1(E) tensor L1 tensor L2), and its compact interior summand is H^1(E) tensor W. The projected generic cycle-class map is independent of spreading, kills decomposable cycles and geometric generic algebraic equivalences by joint SL2 times SL2 monodromy, very-general level-three simplicity and normal-function functoriality. A nonzero elliptic correspondence must therefore arise from a triple-odd grade-one Griffiths class with nonzero parabolic normal-function class. No ordinary Hodge morphism algebraicity or rank improvement; exact audit PASS, no full regression. See [stage 172 proof](docs/handoff-stage172.md).
 
 ## Reproduce
 
