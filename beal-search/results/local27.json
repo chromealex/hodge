@@ -1,0 +1,227 @@
+{
+  "status": "FULL_LOCAL_BASIS",
+  "model": "864b1",
+  "prime": 2,
+  "localDegree": 8,
+  "precisionBits": 24,
+  "uniformizer": "(v-3*w)/4",
+  "factor": [
+    [
+      "6621506",
+      "4661746"
+    ],
+    [
+      "13833824",
+      "11224608"
+    ],
+    [
+      "16653728",
+      "10475740"
+    ],
+    [
+      "14004870",
+      "12389290"
+    ]
+  ],
+  "seedCount": 384,
+  "squareRootPrecision": 36,
+  "squareRootsOfRadicands": [
+    [
+      "3926785",
+      "11160317",
+      "8555768",
+      "13385204",
+      "10072960",
+      "7996640",
+      "1598592",
+      "2265856"
+    ],
+    [
+      "13601143",
+      "14742766",
+      "8082084",
+      "9308740",
+      "8378848",
+      "14690592",
+      "16589312",
+      "11402624"
+    ]
+  ],
+  "radicandHensel": [
+    {
+      "rootVal": 0,
+      "residualVal": 36,
+      "derivativeVal": 4,
+      "rootErrorLowerBound": 32
+    },
+    {
+      "rootVal": 0,
+      "residualVal": 37,
+      "derivativeVal": 4,
+      "rootErrorLowerBound": 33
+    }
+  ],
+  "trials": 769,
+  "squareRoots": 769,
+  "usable": 769,
+  "rank": 2,
+  "basis": [
+    {
+      "x": [
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "y": [
+        "14046648",
+        "9483304",
+        "14761708",
+        "2030272",
+        "14687984",
+        "14259664",
+        "4748880",
+        "9002320"
+      ],
+      "vector": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "cert": [
+        {
+          "numeratorVal": 13,
+          "denominatorVal": 22,
+          "numeratorChar": [
+            1,
+            2
+          ],
+          "denominatorChar": [
+            1,
+            0
+          ],
+          "errorLowerBound": 32
+        },
+        {
+          "numeratorVal": 16,
+          "denominatorVal": 13,
+          "numeratorChar": [
+            1,
+            1
+          ],
+          "denominatorChar": [
+            1,
+            0
+          ],
+          "errorLowerBound": 33
+        }
+      ],
+      "yHensel": {
+        "rootVal": 9,
+        "residualVal": 54,
+        "derivativeVal": 13,
+        "rootErrorLowerBound": 41
+      }
+    },
+    {
+      "x": [
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "y": [
+        "2730568",
+        "7293912",
+        "2015508",
+        "14746944",
+        "2089232",
+        "2517552",
+        "12028336",
+        "7774896"
+      ],
+      "vector": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "cert": [
+        {
+          "numeratorVal": 13,
+          "denominatorVal": 22,
+          "numeratorChar": [
+            1,
+            2
+          ],
+          "denominatorChar": [
+            1,
+            1
+          ],
+          "errorLowerBound": 32
+        },
+        {
+          "numeratorVal": 13,
+          "denominatorVal": 16,
+          "numeratorChar": [
+            1,
+            0
+          ],
+          "denominatorChar": [
+            1,
+            2
+          ],
+          "errorLowerBound": 33
+        }
+      ],
+      "yHensel": {
+        "rootVal": 9,
+        "residualVal": 54,
+        "derivativeVal": 13,
+        "rootErrorLowerBound": 41
+      }
+    }
+  ],
+  "target": 2,
+  "higherPrecisionReplay": {
+    "bits": 28,
+    "rank": 2,
+    "vectors": [
+      [
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "hensel": [
+      {
+        "rootVal": 9,
+        "residualVal": 54,
+        "derivativeVal": 13,
+        "rootErrorLowerBound": 41
+      },
+      {
+        "rootVal": 9,
+        "residualVal": 54,
+        "derivativeVal": 13,
+        "rootErrorLowerBound": 41
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "method": "independent 8x8 multiplication matrices",
+  "precisionBits": 24,
+  "vectors": [
+    [
+      0,
+      2,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "rank": 2
+}
