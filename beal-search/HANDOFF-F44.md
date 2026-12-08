@@ -1,0 +1,3 @@
+# HANDOFF-F44
+
+Invoked published unconditional BCDF (2019) Theorem 3 for x^5+y^5=z^31 with 31|z; all nine (31,5) tuples eliminated. Cumulative 551/552 specified weight-two directed pairs. Last pair (31,7) exact normal form A=31^155*a^217, B=b^7, C=2^215*c^217, A+B+C=0; diagonal genus-15 curve 31*x^7+y^7+32*z^7=0 with x=31^22*a^31,z=2^30*c^31. Necessary character and trace conditions at every prime dividing B; s F31(L)=19 mod31. If third exponent r=5 its support must be {31,L}, singleton supports excluded using BCDF and Dahmen–Siksek. No whole signature excluded; final pair open. Exact JS audit executed, external theorems invoked rather than re-proved, Node/Sage not separately run, BNF untouched.
