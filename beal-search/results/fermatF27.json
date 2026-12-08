@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "rigidity": [
+    {
+      "p": 7,
+      "level2Kernel": 0,
+      "level8Kernel": 1,
+      "traceProfile": [
+        0,
+        2,
+        3,
+        2,
+        1,
+        1,
+        0,
+        6,
+        1,
+        5,
+        2,
+        3
+      ]
+    },
+    {
+      "p": 17,
+      "level2Kernel": 2,
+      "level8Kernel": 4,
+      "traceProfile": [
+        0,
+        15,
+        4,
+        0,
+        15,
+        13,
+        4,
+        6,
+        4,
+        15,
+        11,
+        4
+      ]
+    },
+    {
+      "p": 31,
+      "level2Kernel": 1,
+      "level8Kernel": 3,
+      "traceProfile": [
+        0,
+        29,
+        0,
+        0,
+        2,
+        25,
+        4,
+        8,
+        2,
+        10,
+        25,
+        8
+      ]
+    }
+  ],
+  "kummer": [
+    {
+      "p": 7,
+      "e": 3,
+      "referenceUnit": 44,
+      "referenceFermatQuotient": 6,
+      "F2": 2,
+      "allowedK": [
+        4
+      ]
+    },
+    {
+      "p": 17,
+      "e": 4,
+      "referenceUnit": 52,
+      "referenceFermatQuotient": 14,
+      "F2": 13,
+      "allowedK": []
+    },
+    {
+      "p": 31,
+      "e": 5,
+      "referenceUnit": 593,
+      "referenceFermatQuotient": 15,
+      "F2": 6,
+      "allowedK": [
+        7
+      ]
+    }
+  ],
+  "auxiliary": [
+    {
+      "p": 5,
+      "l": 11,
+      "e": 3,
+      "target": 4,
+      "H": [
+        1,
+        10
+      ],
+      "table": [
+        {
+          "u": 1,
+          "trace": 0,
+          "character": 4,
+          "agrees": false
+        }
+      ],
+      "allowed": []
+    },
+    {
+      "p": 7,
+      "l": 29,
+      "e": 3,
+      "target": 6,
+      "H": [
+        1,
+        12,
+        17,
+        28
+      ],
+      "table": [
+        {
+          "u": 1,
+          "trace": -10,
+          "character": 16,
+          "agrees": false
+        },
+        {
+          "u": 12,
+          "trace": 6,
+          "character": 25,
+          "agrees": true
+        },
+        {
+          "u": 17,
+          "trace": -6,
+          "character": 25,
+          "agrees": true
+        }
+      ],
+      "allowed": [
+        3
+      ]
+    }
+  ],
+  "pointChecks": 40,
+  "unitChecks": 97512,
+  "coefficientChecks": 10,
+  "masksChecked": 5733,
+  "configurations": 96,
+  "distinctSupportPatterns": 18
+}
