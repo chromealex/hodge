@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "exactChangeOfVariables": true,
+  "unitChecks": 4,
+  "defectAt2": 0,
+  "defectAt13": 0,
+  "numericalSelmerBoundComputed": false
+}
