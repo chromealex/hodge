@@ -1,0 +1,27 @@
+import {Q,cmp} from "./two-plaquettes.mjs";
+import {rat,nn,pos,unit,count,ceilQ,sum,shapeCheck,rejectionBudget,verifyRejection,physicalBridge,schurBridge,packing,colorAudit,diag,outer,product,tensorAudit,bridgeAudit} from "./parallel-conditional-energy.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n);
+ T("zero field exact refresh",()=>{const c=rejectionBudget(z,10n);return eq(c.acceptanceLower,o)&&c.trialLimitPerLink===1n});
+ T("acceptance lower rational",()=>{const c=rejectionBudget(Q(1n,2n),8n);return eq(c.acceptanceLower,Q(1n,128n))&&c.trialLimitPerLink===1024n&&verifyRejection(Q(1n,2n),8n,c)});
+ T("certified acceptance decreases with beta",()=>cmp(rejectionBudget(Q(100n),8n).acceptanceLower,rejectionBudget(Q(10n),8n).acceptanceLower)<0);
+ T("failure certificate",()=>eq(rejectionBudget(Q(8n),8n).uniformParallelComparisonLower,Q(255n,256n)));
+ T("symbolic precision",()=>rejectionBudget(Q(8n),10000n).failureUpper===null);
+ T("physical conversion",()=>eq(physicalBridge(Q(1n,4n),Q(1n,10n)).physicalGapLower,Q(5n,4n)));
+ T("energy-band budget",()=>eq(physicalBridge(z,Q(1n,100n),Q(3n)).bandReferenceEnergyUpper,Q(3n,50n)));
+ T("no false gap",()=>eq(physicalBridge(z,o).physicalGapLower,z));
+ T("Schur lower includes automatic coefficient",()=>{const c=schurBridge(Q(1n,2n),Q(1n,4n),o);return eq(c.compressionCoefficientLower,Q(1n,4n))&&eq(c.fullDeficitLower,Q(1n,18n))});
+ T("triangle improves for small c",()=>{const c=schurBridge(Q(1n,100n),o,o);return cmp(c.compressionCoefficientLower,c.automaticCoefficient)>0});
+ T("even disjoint plaquette packing",()=>packing([4n,4n,4n]).affectedLinks===64n);
+ T("odd packing",()=>packing([3n,5n,2n]).affectedLinks===16n);
+ T("sum obstruction volume scaling",()=>eq(packing([8n,8n,8n]).necessaryUnnormalizedSumCoefficientUpper,Q(1n,512n)));
+ T("color geometry period two",()=>colorAudit([2,2,2]).verified);
+ T("rectangular color geometry",()=>colorAudit([3,5,4]).verified);
+ T("parallel relative form",()=>tensorAudit([Q(1n,3n),Q(2n,5n)],[Q(3n,4n),Q(7n,8n)]).verified);
+ T("parallel acceptance not all accept",()=>{const c=tensorAudit(Array(5).fill(Q(1n,2n)),Array(5).fill(Q(9n,10n)));return eq(c.relativeLower,Q(9n,10n))&&cmp(c.allAcceptProbability,c.relativeLower)<0});
+ T("exact parallel refresh",()=>eq(tensorAudit([Q(1n,3n),Q(2n,5n)],[o,o]).relativeLower,o));
+ T("one fully failing coordinate",()=>eq(tensorAudit([Q(1n,3n),Q(2n,5n)],[o,z]).relativeLower,z));
+ T("exact conditional neighbor and Schur diagnostic",()=>bridgeAudit().verified);
+ T("tampering rejected",()=>{const c=rejectionBudget(Q(8n),8n);c.fullYangMillsGapCertified=true;return !verifyRejection(Q(8n),8n,c)});
+ T("invalid inputs rejected",()=>[()=>rejectionBudget(Q(-1n),1n),()=>rejectionBudget(o,0n),()=>physicalBridge(Q(2n),o),()=>schurBridge(z,o,o),()=>packing([1n,2n,2n]),()=>tensorAudit([z],[o])].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));

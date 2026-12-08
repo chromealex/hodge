@@ -1,0 +1,12 @@
+import {Q} from "./two-plaquettes.mjs";
+import {rejectionBudget,physicalBridge,schurBridge,packing,colorAudit,tensorAudit,bridgeAudit} from "./parallel-conditional-energy.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="rejection"&&v.length===3)out=rejectionBudget(Q(v[0],v[1]),v[2]);
+else if(cmd==="physical"&&v.length===6)out=physicalBridge(Q(v[0],v[1]),Q(v[2],v[3]),Q(v[4],v[5]));
+else if(cmd==="schur"&&v.length===6)out=schurBridge(Q(v[0],v[1]),Q(v[2],v[3]),Q(v[4],v[5]));
+else if(cmd==="packing"&&v.length===3)out=packing(v);
+else if(cmd==="geometry"&&v.length===3)out=colorAudit(v.map(Number));
+else if(cmd==="tensor"&&!v.length)out=tensorAudit([Q(1n,3n),Q(2n,5n),Q(1n,2n)],[Q(3n,4n),Q(7n,8n),Q(9n,10n)]);
+else if(cmd==="audit"&&!v.length)out=bridgeAudit();
+else throw Error("rejection BETA_NUM BETA_DEN J | physical B_NUM B_DEN A_NUM A_DEN E_NUM E_DEN | schur C_NUM C_DEN G_NUM G_DEN A_NUM A_DEN | packing|geometry L0 L1 L2 | tensor | audit");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
