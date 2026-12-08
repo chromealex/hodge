@@ -1,0 +1,3 @@
+# HANDOFF-F20
+
+Cross-characteristic common-trace test on actual F18/F19 profiles rules out every pair of individually surviving empty odd supports. At most one empty R_m in either tested range. Three distinct tested exponents therefore force at least two nonempty supports; all three nonempty force union size >=2. Singleton union forces unique prime outside the three exponent primes, on the leg whose residual support is empty; its characteristic divides another leg with valuation divisible by the other two exponent primes but not itself. Exact JS audit executed, standalone Node not run. No full signature excluded, no BNF change.

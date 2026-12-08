@@ -1,0 +1,329 @@
+{
+  "status": "PASS",
+  "levels": [
+    {
+      "level": 2,
+      "characteristics": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83,
+        89,
+        97,
+        101
+      ],
+      "individualSurvivors": [
+        17,
+        31
+      ],
+      "pairs": [
+        {
+          "characteristics": [
+            17,
+            31
+          ],
+          "witnesses": [
+            {
+              "l": 7,
+              "residues": [
+                4,
+                0
+              ],
+              "allowed": [
+                -8,
+                -4,
+                0,
+                4,
+                8
+              ],
+              "compatible": []
+            }
+          ]
+        }
+      ],
+      "triples": 2024,
+      "allIndividuallyExcluded": 1540,
+      "goodOnly": [
+        {
+          "p": 17,
+          "requiredGood": [
+            3,
+            5,
+            7,
+            11,
+            13,
+            19,
+            23
+          ],
+          "requiredBad": []
+        },
+        {
+          "p": 31,
+          "requiredGood": [
+            3,
+            5,
+            7,
+            11,
+            13,
+            17,
+            19,
+            23
+          ],
+          "requiredBad": []
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "characteristics": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31
+      ],
+      "individualSurvivors": [
+        5,
+        7,
+        17,
+        31
+      ],
+      "pairs": [
+        {
+          "characteristics": [
+            5,
+            7
+          ],
+          "witnesses": [
+            {
+              "l": 11,
+              "residues": [
+                4,
+                3
+              ],
+              "allowed": [
+                -12,
+                -4,
+                0,
+                4,
+                12
+              ],
+              "compatible": []
+            }
+          ]
+        },
+        {
+          "characteristics": [
+            5,
+            17
+          ],
+          "witnesses": [
+            {
+              "l": 7,
+              "residues": [
+                1,
+                4
+              ],
+              "allowed": [
+                -8,
+                -4,
+                0,
+                4,
+                8
+              ],
+              "compatible": []
+            }
+          ]
+        },
+        {
+          "characteristics": [
+            5,
+            31
+          ],
+          "witnesses": [
+            {
+              "l": 7,
+              "residues": [
+                1,
+                0
+              ],
+              "allowed": [
+                -8,
+                -4,
+                0,
+                4,
+                8
+              ],
+              "compatible": []
+            }
+          ]
+        },
+        {
+          "characteristics": [
+            7,
+            17
+          ],
+          "witnesses": [
+            {
+              "l": 5,
+              "residues": [
+                2,
+                15
+              ],
+              "allowed": [
+                -6,
+                -2,
+                2,
+                6
+              ],
+              "compatible": []
+            }
+          ]
+        },
+        {
+          "characteristics": [
+            7,
+            31
+          ],
+          "witnesses": [
+            {
+              "l": 5,
+              "residues": [
+                2,
+                29
+              ],
+              "allowed": [
+                -6,
+                -2,
+                2,
+                6
+              ],
+              "compatible": []
+            }
+          ]
+        },
+        {
+          "characteristics": [
+            17,
+            31
+          ],
+          "witnesses": [
+            {
+              "l": 7,
+              "residues": [
+                4,
+                0
+              ],
+              "allowed": [
+                -8,
+                -4,
+                0,
+                4,
+                8
+              ],
+              "compatible": []
+            }
+          ]
+        }
+      ],
+      "triples": 84,
+      "allIndividuallyExcluded": 10,
+      "goodOnly": [
+        {
+          "p": 5,
+          "requiredGood": [
+            3,
+            7,
+            11,
+            13,
+            19,
+            29,
+            37,
+            41,
+            43
+          ],
+          "requiredBad": []
+        },
+        {
+          "p": 7,
+          "requiredGood": [
+            3,
+            5,
+            11,
+            13,
+            17,
+            23,
+            29,
+            31,
+            37,
+            41,
+            43
+          ],
+          "requiredBad": []
+        },
+        {
+          "p": 17,
+          "requiredGood": [
+            3,
+            5,
+            7,
+            11,
+            13,
+            19,
+            23,
+            29,
+            31,
+            37,
+            41,
+            43
+          ],
+          "requiredBad": []
+        },
+        {
+          "p": 31,
+          "requiredGood": [
+            3,
+            5,
+            7,
+            11,
+            13,
+            17,
+            19,
+            23,
+            29,
+            37,
+            41,
+            43
+          ],
+          "requiredBad": []
+        }
+      ]
+    }
+  ],
+  "profilePairs": 7,
+  "traceChecks": 73,
+  "signatureTriples": 2108,
+  "supportConfigurations": 343,
+  "onePrimeConfigurations": 3
+}
