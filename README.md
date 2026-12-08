@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–224)
+## Current result (stages 1–226)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -226,6 +226,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Beta density domination and global third-Wronskian certificate (stages 221–222):** the weighted boundary variable T=(1-V)/(1+V) has decreasing density ratio relative to beta(1/2,5/6). This gives H lower bounds and -H'/H<=min(27*s/112,3*s/(8*(s-1))). Analytic endpoint bounds plus exact rational enclosures on all 3575 closed cells covering [1/4,36] prove W3>0 everywhere (compact lower bound >1/3). The three base weights form a global extended complete Chebyshev system; first three prefix type-II multi-indices normal with distinct interior zeros. No higher-index AT theorem, arithmetic smallness or rank improvement; exact audit PASS, no full regression. See [stage 222 proof](docs/handoff-stage222.md).
 
 - **Localized multiple normality and confluent Laguerre limits (stages 223–224):** polynomial modification d nu_N=(1-u)^N d nu gives rational signed moments. Log-centered scaling y=Nu yields a confluent gamma-moment determinant with nonzero Vandermonde formula, proving eventual normality for every fixed prefix and simple interior roots at large N. The scaled limit is explicit via sum c_i(s)_i=prod_k(s-k-3/4)^(d_k). Modified transforms are invertibly affine-related to the original ones at the marked rational arguments. Exact modular certificates cover all 24 consecutive prefixes for N=0,1,4,16, including original diagonals through (8,8,8). No uniform threshold, joint-degree arithmetic estimate, general original AT theorem or rank improvement; exact audit PASS, no full regression. See [stage 224 proof](docs/handoff-stage224.md).
+
+- **Off-diagonal localization and scalar reduced-denominator obstruction (stages 225–226):** t=-x/(1-x) identifies localized type-II approximants with transformed off-diagonal Padé rows. The fixed diagonal degree recovered errors have explicit nonzero Mellin leading constants and root rate x/(1-x). Exact transformed moment valuations and adjacent-term comparison prove actual degree-one scalar reduced residual growth at 27/125 for all large N, and at 8/1331 on N=0 or 2 mod 3. Remaining residue class, higher degrees, joint scaling and special-value independence unresolved; no rank improvement. Exact audit PASS, no full regression. See [stage 226 proof](docs/handoff-stage226.md).
 
 ## Reproduce
 
