@@ -1,0 +1,22 @@
+import {Q,cmp} from "./two-plaquettes.mjs";
+import {rat,nn,pos,strict,degree,parameter,budget,stability,gapFromH,plan,verifyBudget,audit} from "./stable-schur-moments.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n),r=Q(1n,2n);
+ T("rational parameter",()=>eq(parameter(r).z,Q(1n,8n))&&eq(parameter(r).factor,Q(8n,3n)));
+ T("coefficient tail",()=>eq(budget(r,0,z,o).tailFractionOfCoefficientSum,Q(2n,3n)));
+ T("tail declines",()=>cmp(budget(r,10,z,o).relativeHError,budget(r,5,z,o).relativeHError)<0);
+ T("zero perturbation regularization",()=>eq(stability(Q(1n,8n),z,Q(1n,4n)).relativeUpper,Q(3n,2n)));
+ T("critical inverse margin",()=>!stability(Q(1n,8n),Q(1n,8n),o).certified);
+ T("certified small perturbation",()=>budget(r,16,Q(1n,1000000n),Q(1n,8n)).certified);
+ T("exact first degree diagnostic",()=>audit(r,0).verified);
+ T("exact moment and inverse diagnostic",()=>audit(r,16).verified&&audit(r,16).reconstructed!==null);
+ T("different rational parameter",()=>audit(Q(1n,3n),12).verified);
+ T("vacuum preserved",()=>audit(r,16).perturbed[0].every(x=>!x[0]));
+ T("gap conversion exact",()=>eq(gapFromH(Q(1n,4n),Q(1n,2n),z,Q(1n,4n),o).fullDeficitLower,Q(1n,12n)));
+ T("absolute uncertainty prevents gap",()=>eq(gapFromH(Q(1n,4n),Q(1n,2n),Q(1n,2n),o,o).physicalGapLower,z));
+ T("symbolic plan",()=>plan(100000n,8n).degree===null);
+ T("plan coefficients",()=>{const p=plan(10n,8n);return p.oneMinusRExponent===10n&&p.degree===60416n&&p.momentRelativeErrorExponent===58n});
+ T("replay certificate",()=>verifyBudget(r,16,z,o,budget(r,16,z,o)));
+ T("tampering rejected",()=>{const c=budget(r,16,z,o);c.fullYangMillsGapCertified=true;return !verifyBudget(r,16,z,o,c)});
+ T("invalid inputs",()=>[()=>parameter(o),()=>budget(r,-1,z,o),()=>stability(o,z,z),()=>gapFromH(o,o,z,o,o),()=>plan(0n,1n)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
