@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–318)
+## Current result (stages 1–320)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -310,6 +310,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Full orbifold size and shared 7-adic obstruction (stages 315–316):** the (infinity,2,6) Schwarz triangle gives the exact maximum R_full=2h(a)sqrt(1-a)F(a)^2, with h=log(108/a)-J/F and F=2F1(1/6,1/3;1;a). Certified sizes 11.130..11.131 and 19.542..19.543 are below the common single-prime cost 49 forced by the conifold at 7. The obstruction persists after determinant removal and the explicit orthogonal gauges. This excludes the full-matrix uniform-cost size comparison in this coordinate, not refined arithmetic holonomy or special-value methods. Exact audit PASS; no Hodge rank improvement. See [stage 316 handoff](docs/handoff-stage316.md).
 
 - **Projective row and Plucker obstruction (stages 317–318):** cyclic Wronskian reconstruction implies that a complete rational projective row chart of the standard or exterior-square module cannot have all 7-adic radii >1/49, since the conifold has two exponent classes mod Z. Projective monodromy has the same local orders infinity,2,6, so the full conformal maximum remains below the single-prime cost even for the Plucker coordinates of F^3. Conditional on prior geometric irreducibility; no statement about individual Hodge ratios or ordinary rank. Exact audit PASS. See [stage 318 handoff](docs/handoff-stage318.md).
+
+- **Galois trace of hypothetical algebraic Hodge projectors (stages 319–320):** conjugate normalized de Rham vectors differ in the radical F^1. Their averaged projector A satisfies A^2=E_mu and A=E_mu+N with N^2=E_mu N=N E_mu=0. The mean projector preserves Hodge types iff the original normalized ratios are rational. For totally real line fields idempotence is equivalent to descent; non-totally-real Eisenstein fixtures show failure in general, and centered moments through the field degree give a sharp descent test. No actual algebraicity, total reality, ordinary-to-absolute bridge or Hodge rank improvement. Exact audit PASS. See [stage 320 handoff](docs/handoff-stage320.md).
 
 ## Reproduce
 
