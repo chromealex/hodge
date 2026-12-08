@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–304)
+## Current result (stages 1–306)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -296,6 +296,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Projective binary radius and Cayley convergence boundary (stages 301–302):** removing the determinant scalar leaves n! times the projective coefficient congruent to I+R mod 2, giving exact binary radius 1/2 before and after the rational orthogonal gauge. The raw Cayley series has radius <=1/2 and cannot converge at w=1 over Q2; a convergent Cayley output sequence would have to limit on the exceptional divisor. Actual binary exponent 5 persists through order 18 only as a finite diagnostic. No complex convergence or ordinary rank improvement. Exact audit PASS. See [stage 302 handoff](docs/handoff-stage302.md).
 
 - **Certified complex convergence of subdivided Cayley transport (stages 303–304):** a balanced skew connection has norm <8 on relative disks of radius 1/16; 164 rational subintervals yield exactly polarized rational approximants with uniform local error <=4*2^(-n) and explicit global convergence. Odd-dimensional skew adjunction removes one denominator factor, giving a quartic local denominator bound. Actual composed denominators at orders 1,2,4 remain very large; no simultaneous arithmetic smallness or rank improvement. Exact audit PASS. See [stage 304 handoff](docs/handoff-stage304.md).
+
+- **Hodge-adapted auxiliary rows and effective cyclic zero estimate (stages 305–306):** conditional on historical geometric irreducibility, the polynomial cyclic determinant has degree <=5d+10 and a universal conifold factor of order six. Every nonzero solution pairing has ordinary zero order <=5d+8. A simultaneous auxiliary row with contact floor((5(d+1)-1)/3) on the three-dimensional candidate initial subspace has at most eleven residual exceptional zeros; the first sixteen covariant rows span every other ordinary fiber. Exact fixtures in both directions through d=6 and an elementary height bound; no remote evaluated smallness or rank improvement. See [stage 306 handoff](docs/handoff-stage306.md).
 
 ## Reproduce
 
