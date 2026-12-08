@@ -1,0 +1,10 @@
+# Stage 208 handoff
+
+Parent bb603a500dcab9b8b6d68c3c04f981ef59bbd254. Exact Stage13 4D straight paths, select longitudinal bases 1..b-2 per path, b>=4. All selected links private and no two share fine plaquette: parallel transverse coarse lines separated by multiples b, orthogonal paths intersect only at coarse vertices excluded by selection. Actual full Wilson or restored stationary interior condition on outside gives independent tilted Haar |h|<=6beta. Stage103/104 convolution joint product, u=e^[-(b-2)/(4beta+2)], eps=s(u), L2 density error²<=s(u²), joint min (1-eps)^K, chi²<=(1+s(u²))^K-1. For 32K u<=1/2, full finite coarse torus log density sup<=64K u; one declared full-support interaction norm<=64K 4^K u, entrance<=1/32 if floor((b-2)/(4beta+2))>=11+ceil log2 K+2K. Not uniform K or local interaction decomposition; no thermodynamic gate closed. Stationary finite coarse window Y, exterior contains full fine spatial X1 (not coarse time). Conditional density maximal corr squared<=v=min(1,128K u²) in sufficient regime, otherwise1. Centered unit f: ||E[f(X0)|Y]||<=sqrt(2q_f)+sqrt(v), q_f=<f,(I-P)f>, band squared norm<=min(1,4aE+2v). Bare path RG almost Haar AND almost blind to surviving low-energy states for bounded K, b/beta large and aE small; no existence of such states proved. Independent relative observability D q_b would imply q_b>=(1-2v)/(D+4), not established. Next physically renormalized/smeared observations with actual retention, not another bare-path estimate. No scale, thermodynamic entrance, physical gap or continuum gates closed. Independent review needed incl inherited Stage103/104.
+
+11/11 exact geometry/arithmetic diagnostics evaluated in JS isolate. Full Node runner and CLI not executed; no Wilson integral, actual spectral computation or independent verification.
+
+Run:
+    node yang-mills/continuum-rg-private-path-noise-test.mjs
+    node yang-mills/continuum-rg-private-path-noise-cli.mjs 100 1 1000000000 100 1 1000000000
+    node yang-mills/run-all.mjs
