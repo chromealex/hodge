@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "bound": 5000,
+  "models": [
+    {
+      "name": "864a1",
+      "local13": [
+        {
+          "e": 14,
+          "f": 1
+        }
+      ],
+      "primes": 666,
+      "forbidden": 526,
+      "residuePower": 0,
+      "residueNonpower": 5
+    },
+    {
+      "name": "864b1",
+      "local13": [
+        {
+          "e": 1,
+          "f": 1
+        },
+        {
+          "e": 13,
+          "f": 1
+        }
+      ],
+      "primes": 666,
+      "forbidden": 540,
+      "residuePower": 0,
+      "residueNonpower": 10
+    },
+    {
+      "name": "864c1",
+      "local13": [
+        {
+          "e": 1,
+          "f": 1
+        },
+        {
+          "e": 13,
+          "f": 1
+        }
+      ],
+      "primes": 666,
+      "forbidden": 529,
+      "residuePower": 1,
+      "residueNonpower": 7
+    }
+  ],
+  "universalForbidden": 349,
+  "universalExamples": [
+    5,
+    7,
+    17,
+    23,
+    29,
+    31,
+    43,
+    47,
+    53,
+    59,
+    83,
+    101,
+    103,
+    107,
+    127,
+    131,
+    137,
+    139,
+    163,
+    191
+  ],
+  "newBeyond1153": 242
+}

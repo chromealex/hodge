@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "factorizations": 1998,
+  "local13_checks": 3,
+  "sha256": "0624649c7b1f53c8ca87ec31e221eae4db61aedf62cdd30d71e51bdb72e40d55",
+  "execution": "Independent SymPy direct factorization and mod-13 constant-term checks; compared canonical rows by SHA-256. Full file-loaded verifier wrapper not run here."
+}
