@@ -1,0 +1,11 @@
+import {Q} from "./two-plaquettes.mjs";
+import {budget,actualPlan,necessary,posterior} from "./retained-history-correlation.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(s=>!/^\d+$/.test(s)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="budget"&&v.length===8)out=budget(Q(v[0],v[1]),v[2],Q(v[3],v[4]),v[5],Q(v[6],v[7]));
+else if(cmd==="plan"&&v.length===8)out=actualPlan(Q(v[0],v[1]),v[2],Q(v[3],v[4]),v[5],Q(v[6],v[7]));
+else if(cmd==="necessary"&&v.length===6)out=necessary(Q(v[0],v[1]),v[2],Q(v[3],v[4]),v[5]);
+else if(cmd==="posterior"&&v.length===4)out=posterior(Q(v[0],v[1]),Q(v[2],v[3]));
+else throw Error("budget A_NUM A_DEN N C_NUM C_DEN ELL RHO_NUM RHO_DEN | plan BETA_NUM BETA_DEN F_COUNT A_NUM A_DEN ELL RHO_NUM RHO_DEN | necessary D_NUM D_DEN N C_NUM C_DEN ELL | posterior D_NUM D_DEN C_NUM C_DEN");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
