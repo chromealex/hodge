@@ -38,3 +38,10 @@ Conclusion: no earlier statement or proof of the theorem was found, and the clos
 6. **Very general step** (countably many proper analytic Hodge loci): standard, but must be written carefully on the universal cover of P^1 minus {t^6 = 1, infinity}.
 
 None of the above has had external review.
+
+## Update (same day, while drafting)
+
+- Assumption 1: Villaflor's Theorem 1 needs only X smooth and I(Z) = (f_1, f_2, f_3); Z may be singular, and the proof deforms to smooth Z, so [Z] is the fundamental cycle of the complete-intersection scheme. Our A_i form regular sequences, so this holds. Stated explicitly in the paper (Section 4).
+- Assumption 2: the regular-sequence arguments for families I, II, C were re-read and are correct (written out in Prop. 5.2 of the paper). Not formalized by machine.
+- Assumption 3 is no longer needed for the main proof: the paper uses the elementary Taylor-expansion argument (verification/PERSISTENCE.md) for the upper bound 1170 and keeps Katz only as a cross-check.
+- Explicit determinants at t = 0 factor completely; paper/check_paper.py verifies them.

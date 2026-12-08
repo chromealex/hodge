@@ -1,0 +1,395 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,amsmath,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Hdg}{\operatorname{Hdg}}
+\newcommand{\Alg}{\operatorname{Alg}}
+\newcommand{\prim}{\mathrm{prim}}
+
+\title{The Hodge conjecture for a very general member of the sextic Dwork pencil}
+\author{[Author name]}
+\date{December 2026}
+
+\begin{document}
+
+\begin{abstract}
+Let $X_t\subset\PP^5$ be the sextic fourfold $x_0^6+\dots+x_5^6-6t\,x_0x_1\cdots x_5=0$.
+We prove the rational Hodge conjecture for $X_t$ when $t$ lies outside a countable subset of $\C$.
+The rational primitive Hodge classes of a very general member form a space of dimension $1170$, which we determine by an elementary Taylor expansion of Fermat periods.
+We show that it is spanned by the classes of three explicit flat families of complete intersection surfaces, of degrees $12$, $6$ and $12$, defined over finite \'etale covers of the smooth parameter locus, together with their translates under the diagonal torus and coordinate permutations.
+One of these families lives over the cubic cover $r^3-3t^2r-2=0$.
+The cycle classes are computed with Villaflor Loyola's formula for complete intersection cycles.
+As a by-product, the $1170$-dimensional space of flat Hodge classes is algebraic on every smooth member of the pencil.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+The Hodge conjecture is known for few classes of fourfolds with many Hodge classes.
+For hypersurfaces in $\PP^5$ of degree $d\ge 3$, Noether--Lefschetz theory shows that a very general hypersurface has $H^{2,2}\cap H^4(X,\Q)=\Q h^2$, so the conjecture is trivially true there and interesting only along special loci.
+The best understood special points are Fermat hypersurfaces, where Shioda, Ran, Aoki and others established the conjecture in many degrees by exhibiting linear and Aoki--Shioda cycles \cite{Shioda,Ran,Aoki,MMRV}.
+For the Fermat sextic fourfold this is classical; an explicit set of generators is given in \cite{BFLV}.
+
+Moving away from a Fermat point, much less is known.
+The Fermat sextic fourfold $X_0$ has $1751$ independent primitive Hodge classes, the maximum possible, and they do not deform in general.
+Along the one-parameter Dwork deformation, which is the unique deformation invariant under the Greene--Plesser group, Braun and Valandro \cite[\S5.3, \S6]{BV} study which fluxes stay of type $(2,2)$; they note explicitly that outside the Fermat point it is not known whether the Hodge conjecture holds.
+Our main result settles this for very general members of that deformation.
+
+\begin{theorem}\label{thm:main}
+Let $X_t=\{F_t=0\}\subset\PP^5$, with $F_t=\sum_{i=0}^5x_i^6-6t\prod_{i=0}^5x_i$ and $t^6\ne1$.
+\begin{enumerate}
+\item There is a countable set $E\subset\C$ such that for $t\notin E$ every rational Hodge class on $X_t$ is algebraic: $H^{2,2}(X_t)\cap H^4(X_t,\Q)$ is spanned by $h^2$ and by $1170$ classes of algebraic surfaces.
+\item For every $t$ with $t^6\ne1$, the $1170$-dimensional space $P_t$ of primitive rational classes that remain of type $(2,2)$ under parallel transport along the whole pencil consists of algebraic classes.
+\end{enumerate}
+\end{theorem}
+
+The proof has two independent halves.
+
+\emph{Upper bound} (Section~\ref{sec:persistent}).
+The Hodge classes of a very general fiber are the flat ones.
+Expanding periods of Griffiths residues in Taylor series at the Fermat point, every coefficient isolates one Fermat character; this shows that the flat Hodge classes are exactly the span of the Fermat characters lying in \emph{pure} eigenspaces of the Greene--Plesser group $W$.
+There are $1170$ such characters.
+The same count follows from Katz's description of the $W$-eigenspaces as hypergeometric local systems \cite{Katz}; we include this as a cross-check.
+
+\emph{Lower bound} (Sections~\ref{sec:families}--\ref{sec:rank}).
+We write $F_t=A_1B_1+A_2B_2+A_3B_3$ in three ways, with parameters on finite \'etale covers of the smooth locus.
+Each gives a flat family of complete intersection surfaces $\{A_1=A_2=A_3=0\}\subset X_t$.
+At $t=0$, Villaflor Loyola's theorem \cite{VL} identifies the primitive part of the cycle class with the determinant of the Jacobian matrix of $(A_1,B_1,A_2,B_2,A_3,B_3)$ in the Jacobian ring.
+These determinants factor completely (Lemma~\ref{lem:dets}), and their supports, under the torus $\mu_6^6$ and permutations, cover exactly the $1170$ flat characters: $90$, $720$ and $360$ characters for the three families.
+Parallel transport along the families carries these classes to every smooth fiber.
+
+The third family (``type C'') is the essential new ingredient: the obvious constructions (two disjoint triples, a linear form plus a pair splitting) only reach $810$ of the $1170$ directions, and single Aoki--Shioda cycles of $X_0$ do not deform along the pencil.
+
+\begin{remark}
+Theorem~\ref{thm:main} does not say anything about the countably many special fibers $t\in E$, where extra Hodge classes appear.
+For example, at $t^6=125/27$ there are algebraic classes beyond $P_t$.
+Determining the full Hodge rank there is left open.
+\end{remark}
+
+\subsection*{Computations}
+All statements below that involve explicit polynomials can be checked by hand from the formulas given; we also provide short scripts (Appendix~\ref{app:code}) that verify every identity and count.
+They use only exact arithmetic (Python and SymPy) and finite-field evaluation where indicated.
+
+\section{Fermat characters and the group action}\label{sec:setup}
+
+Write $\mu_6=\{\zeta:\zeta^6=1\}$ and $G=\mu_6^6$, acting on $\PP^5$ by $g\cdot x=(g_0x_0,\dots,g_5x_5)$.
+For $g\in G$ put $\delta(g)=\prod g_i$.
+Then
+\begin{equation}\label{eq:twist}
+F_t(g\cdot x)=F_{\delta(g)t}(x),
+\end{equation}
+so $g$ maps $X_{\delta(g)t}$ isomorphically onto $X_t$.
+The subgroup $W=\{g:\delta(g)=1\}/\mu_6$ acts on every $X_t$, and so does the symmetric group $S_6$ permuting coordinates.
+The fiber $X_t$ is smooth exactly when $t^6\ne1$.
+Put $B=\{t\in\C:t^6\neq1\}$ and let $\mathcal H$ be the local system $t\mapsto H^4_\prim(X_t,\Q)$ on $B$.
+
+\subsection{Fermat characters}
+Let $\mathcal A$ be the set of $a=(a_0,\dots,a_5)\in\{1,\dots,5\}^6$ with $\sum a_i\equiv0\pmod 6$.
+It is classical \cite{Shioda,Ran} that
+\[
+H^4_\prim(X_0,\C)=\bigoplus_{a\in\mathcal A}V_a,\qquad \dim V_a=1,
+\]
+where $G$ acts on $V_a$ through the character $g\mapsto\prod g_i^{a_i}$.
+Distinct $a\in\mathcal A$ give distinct characters of $G$.
+By Griffiths' residue theory, $V_a$ is spanned by the residue of $x^{a-1}\Omega/F_0^{q+1}$, where $\Omega=\sum(-1)^ix_i\,dx_0\wedge\cdots\widehat{dx_i}\cdots\wedge dx_5$, $x^{a-1}=\prod x_i^{a_i-1}$ and $6(q+1)=\sum a_i$; hence $V_a\subset H^{4-q,q}$.
+In particular $V_a$ is of type $(2,2)$ if and only if $\sum a_i=18$.
+One counts $|\mathcal A|=2605$ and $\#\{a:\sum a_i=18\}=1751$.
+
+\subsection{$W$-blocks}
+Since $W$ acts on the whole family, $\mathcal H\otimes\C$ splits into $W$-isotypic sub-local systems.
+A character of $W$ is a character of $G$ modulo the characters trivial on $\{\delta=1\}$, i.e.\ modulo multiples of $(1,\dots,1)$.
+Hence the $W$-eigenspace through $a$ is
+\[
+E_a=\bigoplus_{k\in\Z/6,\ a+k\mathbf 1\in\mathcal A}V_{a+k\mathbf 1},\qquad \mathbf 1=(1,\dots,1),
+\]
+where $a+k\mathbf1$ is reduced to $\{0,\dots,5\}^6$ and only shifts without zero entries occur.
+We call $E_a$ (and the set of characters in it) a \emph{block}.
+
+\begin{definition}
+A block is \emph{pure} if all of its characters satisfy $\sum a_i=18$.
+Let $\Pi\subset\mathcal A$ be the union of pure blocks.
+\end{definition}
+
+\begin{lemma}\label{lem:count}
+There are $1296$ blocks, of which $750$ are pure, and $|\Pi|=1170$.
+The pure blocks have sizes $1,2,3$ ($360$, $360$ and $30$ blocks).
+Up to permutation, the characters in $\Pi$ have the multisets
+\[
+\begin{array}{lr lr lr}
+\{1,1,3,3,5,5\}&90 &\{1,1,2,4,5,5\}&180&\{1,2,2,4,4,5\}&180\\
+\{1,2,3,3,4,5\}&360&\{1,1,3,4,4,5\}&180&\{1,2,2,3,5,5\}&180.
+\end{array}
+\]
+$\Pi$ is stable under $a\mapsto 6-a$.
+\end{lemma}
+\begin{proof}
+Direct enumeration of the $2605$ characters (Appendix~\ref{app:code}).
+The last statement holds since $a\mapsto 6-a$ maps blocks to blocks and preserves $\sum a_i=18$.
+\end{proof}
+
+\section{Hodge classes on a very general member}\label{sec:persistent}
+
+Let $\widetilde B\to B$ be the universal cover.
+A \emph{flat class} is a section of the pullback of $\mathcal H$ to $\widetilde B$; it is \emph{persistent} if it is of type $(2,2)$ at every point.
+Let $P\subset H^0(\widetilde B,\mathcal H)$ be the $\Q$-space of persistent classes, and $P_t$ its value at (a lift of) $t$.
+
+\begin{proposition}\label{prop:persistent}
+\begin{enumerate}
+\item $P_0\otimes\C=\bigoplus_{a\in\Pi}V_a$; in particular $\dim_\Q P=1170$.
+\item There is a countable set $E\subset B$ such that for $t\in B\setminus E$, the rational primitive Hodge classes of $X_t$ are exactly $P_t$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\emph{(a), inclusion $\supseteq$.}
+The Hodge filtration is $W$-stable, so $F^p\cap E_a$ is a holomorphic subbundle of $E_a\otimes\mathcal O$; its rank is constant because the ranks of $F^p\cap E_{a'}$ are upper semicontinuous for every block $a'$ and add up to the constant rank of $F^p$.
+Hence a block that is pure at $t=0$ is of type $(2,2)$ at every point.
+The span of $\Pi$ is stable under complex conjugation and under $\operatorname{Gal}(\Q(\zeta_6)/\Q)$, which acts on characters by $a\mapsto\pm a$ (Lemma~\ref{lem:count}).
+So it is defined over $\Q$, and its rational points are persistent classes.
+
+\emph{(a), inclusion $\subseteq$.}
+Let $\lambda=\sum_{a\in\mathcal A}c_a\delta_a$ be a flat class near $t=0$, where $\delta_a$ is the flat continuation of a generator of $V_a$, viewed via Poincar\'e duality as a homology class.
+The class $\lambda$ is of type $(2,2)$ on $X_t$ if and only if it is orthogonal to $F^3H^4(X_t)$, which is spanned by residues of
+\[
+\omega_{\beta,k}(t)=\frac{x^\beta\,\Omega}{F_t^k},\qquad k\in\{1,2\},\ \deg\beta=6k-6.
+\]
+Write $m=x_0\cdots x_5$. For small $t$,
+\[
+\omega_{\beta,k}(t)=\sum_{r\ge0}\binom{k+r-1}{r}(6t)^r\,\frac{x^{\beta+r\mathbf1}\Omega}{F_0^{k+r}}.
+\]
+The integral of $x^\gamma\Omega/F_0^K$ over $\delta_a$ vanishes unless $\gamma+\mathbf1\equiv a\pmod 6$, by $G$-equivariance.
+If some $\gamma_i\equiv5\pmod 6$, the form is exact (Griffiths reduction produces $\partial_i x_i^{\gamma_i-5}$ with exponent $0$), so the integral is $0$.
+Otherwise, Griffiths reduction using $x_i^5=\tfrac16\partial_iF_0$ replaces $x^\gamma\Omega/F_0^K$ by a nonzero rational multiple of $x^{\gamma'}\Omega/F_0^{K'}$ with $\gamma'\equiv\gamma$, $0\le\gamma'_i\le4$; the multiplier is a product of factors $(\gamma_i-5)/(6(K-1))$, nonzero since $\gamma_i\not\equiv5$.
+The period of $x^{a-1}\Omega/F_0^{q+1}$ over $\delta_a$ is a nonzero product of Gamma values.
+Hence the coefficient of $t^r$ in $\int_\lambda\omega_{\beta,k}(t)$ is a nonzero multiple of the single coefficient $c_a$ with $a\equiv\beta+\mathbf1+r\mathbf1$, whenever this has no zero entry.
+If $\lambda$ is Hodge for all small $t$, all these coefficients vanish.
+As $\beta+\mathbf1$ runs over the characters with $\sum a_i\in\{6,12\}$ and $r$ over $\mathbb N$, we get $c_a=0$ for every $a$ whose block contains a character of type $(4,0)$ or $(3,1)$.
+If $\lambda$ is rational, $c_{6-a}=\overline{c_a}$ in a suitable normalization, so also $c_a=0$ when the block of $a$ contains a character of type $(1,3)$ or $(0,4)$.
+The remaining characters are exactly $\Pi$.
+
+\emph{(b).}
+Let $\lambda$ be a flat rational class with $\lambda\notin P$.
+The locus $Z_\lambda\subset\widetilde B$ where $\lambda$ is of type $(2,2)$ is analytic.
+If it had nonempty interior, then, $\widetilde B$ being connected, $\lambda$ would be Hodge everywhere by analytic continuation, i.e.\ $\lambda\in P$.
+So $Z_\lambda$ is a proper analytic subset of a one-dimensional manifold, hence discrete and countable.
+There are countably many flat rational classes; let $E$ be the union of the images of the $Z_\lambda$ in $B$.
+\end{proof}
+
+\begin{remark}[Cross-check via Katz]\label{rem:katz}
+Katz \cite[Thm.~5.3]{Katz} identifies each $E_a$, after the pullback $t\mapsto t^6$, with a Kummer twist of a hypergeometric sheaf whose upper characters are all characters of order dividing $6$ and whose lower characters are the $-a_i$, after cancellation.
+For all $1296$ blocks the cancelled lists are disjoint (so the sheaf is irreducible), and for every non-pure block they are not invariant under a nontrivial shift (so the pullback stays irreducible).
+Thus a non-pure block is an irreducible local system containing non-$(2,2)$ classes, which carries no persistent class, giving the bound $1170$ a second time.
+\end{remark}
+
+\section{Cycle classes of complete intersection surfaces}\label{sec:VL}
+
+\begin{theorem}[Villaflor Loyola {\cite[Thm.~1]{VL}}]\label{thm:VL}
+Let $X=\{F=0\}\subset\PP^{n+1}$ be a smooth hypersurface of degree $d$ and even dimension $n$, and let $Z=\{f_1=\cdots=f_{n/2+1}=0\}\subset X$ be a complete intersection with $I(Z)=(f_1,\dots,f_{n/2+1})$ and $F=\sum f_ig_i$.
+Then
+\[
+[Z]=\frac{\deg Z}{\deg X}\,h^{n/2}-\frac{(n/2)!}{\deg X}\operatorname{res}\Big(\frac{\det\operatorname{Jac}(f_1,g_1,\dots,f_{n/2+1},g_{n/2+1})\,\Omega}{F^{n/2+1}}\Big)^{n/2,n/2}.
+\]
+\end{theorem}
+
+The hypothesis does not require $Z$ to be smooth or reduced; $[Z]$ is the class of the fundamental cycle of the complete intersection scheme (the proof deforms to the smooth case, and the fundamental class is constant in flat families).
+
+\begin{corollary}\label{cor:fermat}
+Let $Z\subset X_0$ be a complete intersection surface as in Theorem~\ref{thm:VL}, and let $D=\det\operatorname{Jac}(f_1,g_1,f_2,g_2,f_3,g_3)$, of degree $12$.
+The component of $[Z]_\prim$ in $V_a$ ($\sum a_i=18$) is nonzero if and only if the coefficient of $x^{a-1}$ in $D$ is nonzero.
+\end{corollary}
+\begin{proof}
+The Jacobian ideal of $F_0$ is $(x_0^5,\dots,x_5^5)$, so $D$ is congruent to the sum of its monomials with all exponents $\le4$.
+Each such monomial $x^{a-1}$ gives the residue of $x^{a-1}\Omega/F_0^3$, a nonzero vector of $V_a$, and distinct monomials give distinct $V_a$.
+\end{proof}
+
+\section{Three families of surfaces}\label{sec:families}
+
+Write $\Delta(u,v,w)=(u-v)(u-w)(v-w)$ and $Q(u,v,w)=u^2+v^2+w^2-uv-vw-wu$, so that $(u+v+w)Q(u,v,w)=u^3+v^3+w^3-3uvw$.
+
+\subsection*{Family I (degrees $2,2,3$; degree $12$)}
+Let $\lambda^2-2t\lambda+1=0$, $U=x_0x_1x_2$, $V=x_3x_4x_5$, and
+\[
+\begin{aligned}
+A_1&=x_0^2+x_1^2+x_2^2, & B_1&=Q(x_0^2,x_1^2,x_2^2),\\
+A_2&=x_3^2+x_4^2+x_5^2, & B_2&=Q(x_3^2,x_4^2,x_5^2),\\
+A_3&=U-\lambda V, & B_3&=3\big(U-(2t-\lambda)V\big).
+\end{aligned}
+\]
+
+\subsection*{Family II (degrees $1,3,2$; degree $6$)}
+Let $\alpha^6-2t^3\alpha^3+1=0$, $\kappa=-t\alpha$, $i^2=-1$, $p=x_2^3+x_3^3$, $q=x_4^3+x_5^3$, and
+\[
+\begin{aligned}
+A_1&=x_0-\alpha x_1, & B_1&=\textstyle\sum_{j=0}^5x_0^{5-j}(\alpha x_1)^j-6t\,x_1x_2x_3x_4x_5,\\
+A_2&=p+iq, & B_2&=p-iq,\\
+A_3&=x_2x_3+x_4x_5+\kappa x_1^2, & B_3&=-2\,Q(x_2x_3,x_4x_5,\kappa x_1^2).
+\end{aligned}
+\]
+
+\subsection*{Family C (degrees $2,2,3$; degree $12$)}
+Fix $\varepsilon$ with $\varepsilon^2=-3$, let $r^3-3t^2r-2=0$, write $(x,y,z,a,b,c)=(x_0,\dots,x_5)$, $U=xyz$, $V=abc$, $p=y^3+z^3$, and
+\[
+\begin{aligned}
+A_1&=x^2-ryz, & B_1&=x^4+rx^2yz+(r^2-3t^2)y^2z^2,\\
+A_2&=a^2+b^2+c^2, & B_2&=a^4+b^4+c^4-a^2b^2-a^2c^2-b^2c^2,\\
+A_3&=p+\varepsilon(V-tU), & B_3&=p-\varepsilon(V-tU).
+\end{aligned}
+\]
+
+\begin{proposition}\label{prop:identities}
+In each family, $F_t=A_1B_1+A_2B_2+A_3B_3$ modulo the equation of the parameter.
+\end{proposition}
+\begin{proof}
+Family I: $A_1B_1+A_2B_2=\sum x_i^6-3U^2-3V^2$ and $A_3B_3=3U^2-6tUV+3\lambda(2t-\lambda)V^2$, with $\lambda(2t-\lambda)=1$.
+
+Family II: $A_2B_2=x_2^6+x_3^6+x_4^6+x_5^6+2(x_2^3x_3^3+x_4^3x_5^3)$, and $A_3B_3=-2\big((x_2x_3)^3+(x_4x_5)^3+\kappa^3x_1^6-3\kappa x_1^2x_2x_3x_4x_5\big)$.
+Further $A_1B_1=x_0^6-\alpha^6x_1^6-6t\,x_0x_1x_2x_3x_4x_5+6t\alpha\,x_1^2x_2x_3x_4x_5$.
+Summing, the $x_2x_3x_4x_5x_1^2$ terms cancel because $6\kappa=-6t\alpha$, and the coefficient of $x_1^6$ is $-\alpha^6-2\kappa^3=-\alpha^6+2t^3\alpha^3=1$.
+
+Family C: direct expansion gives
+\[
+F_t-\sum A_iB_i=(r^3-3t^2r-2)(yz)^3+(\varepsilon^2+3)(V-tU)^2=0.\qedhere
+\]
+\end{proof}
+
+\begin{proposition}\label{prop:flat}
+For every $t$ with $t^6\ne1$ and every admissible parameter, $A_1,A_2,A_3$ is a regular sequence in $\C[x_0,\dots,x_5]$ (in a suitable order).
+Hence each family is a flat family $\mathcal S\to T$ of complete intersection surfaces $S_\tau\subset X_t$ over a finite \'etale cover $T\to B$, and $\tau\mapsto[S_\tau]$ is a flat section of the pullback of $H^4$.
+\end{proposition}
+\begin{proof}
+\emph{Covers.}
+The parameter polynomials have discriminants (in their variable) vanishing only for $t^2=1$ (Family I), $t^6=1$ (Family II, using $\alpha^3\ne0$), and $108(t^6-1)$ (Family C).
+So each defines a finite \'etale cover of $B$.
+
+\emph{Family I.}
+$A_1$ and $A_2$ are rank-$3$ quadrics in disjoint sets of variables, so their common zero set in $\C^6$ is a product of two integral cones, hence integral.
+$A_3$ does not vanish identically on it: at $(1,1,\sqrt{-2};1,i,0)$ we have $A_1=A_2=0$ and $A_3=\sqrt{-2}$.
+
+\emph{Family II.}
+Use the order $A_1,A_3,A_2$.
+Modulo $A_1$ we are in $\C[x_1,\dots,x_5]$, where $A_3$ is a quadratic form of rank at least $4$, hence irreducible.
+$A_2$ does not vanish identically on $\{A_3=0\}$: take $x_2=1$, all other variables $0$.
+
+\emph{Family C.}
+$r\neq0$, so $A_1$ and $A_2$ are rank-$3$ quadrics in disjoint variables; as before their zero set is integral, and $A_3(0,1,0,0,0,0)=1$.
+
+In each case the Koszul complex is a resolution on every fiber, with the same graded Betti numbers, so the Hilbert polynomial is constant and the family is flat.
+The fundamental class of a flat family of cycles is locally constant.
+\end{proof}
+
+\section{The rank of the constructed classes}\label{sec:rank}
+
+\begin{lemma}\label{lem:dets}
+At $t=0$, modulo the Jacobian ideal $(x_0^5,\dots,x_5^5)$, the Jacobian determinants $D=\det\operatorname{Jac}(A_1,B_1,A_2,B_2,A_3,B_3)$ are:
+\[
+\begin{aligned}
+D_{\mathrm I}&\equiv 864\,\lambda\;\Delta(x_0^2,x_1^2,x_2^2)\,\Delta(x_3^2,x_4^2,x_5^2),\\
+D_{\mathrm{II}}&\equiv 648\,i\,\alpha\,(x_2-x_3)(x_4-x_5)(x_2x_3-x_4x_5)(x_2^2+x_2x_3+x_3^2)(x_4^2+x_4x_5+x_5^2)\textstyle\sum_{j=0}^4x_0^{4-j}(\alpha x_1)^j,\\
+D_{\mathrm C}&\equiv -432\,\varepsilon\,r\;x\,(y-z)(x^2+ryz)(y^2+yz+z^2)\,\Delta(a^2,b^2,c^2),
+\end{aligned}
+\]
+with the rows of the Jacobian matrix in the order $A_1,B_1,A_2,B_2,A_3,B_3$, where in each case the right side has no monomial with an exponent $\ge5$ and the parameters satisfy their equations at $t=0$ ($\lambda=\pm i$, $\alpha^6=-1$, $r^3=2$).
+\end{lemma}
+\begin{proof}
+Expand the $6\times6$ determinants and drop monomials with an exponent $\ge5$; the factorizations are then checked by expansion (Appendix~\ref{app:code}).
+\end{proof}
+
+\begin{proposition}\label{prop:support}
+Let $\Sigma_{\mathrm F}\subset\mathcal A$ be the set of characters $a$ such that $x^{\sigma(a)-1}$ occurs in $D_{\mathrm F}$ for some branch of the parameter at $t=0$ and some $\sigma\in S_6$.
+Then $\Sigma_{\mathrm I}$, $\Sigma_{\mathrm{II}}$, $\Sigma_{\mathrm C}$ are pairwise disjoint, of sizes $90$, $720$, $360$, and $\Sigma_{\mathrm I}\cup\Sigma_{\mathrm{II}}\cup\Sigma_{\mathrm C}=\Pi$.
+\end{proposition}
+\begin{proof}
+From Lemma~\ref{lem:dets}: $\Delta(u,v,w)$ has the six monomials $u^2v,\dots$, so $D_{\mathrm I}$ has the characters $\sigma(5,3,1,5,3,1)$, i.e.\ all $6!/2^3=90$ arrangements of $\{1,1,3,3,5,5\}$.
+For $D_{\mathrm{II}}$ the monomials of exponent $\le4$ give the multisets $\{1,1,2,4,5,5\}$, $\{1,2,2,4,4,5\}$ and $\{1,2,3,3,4,5\}$, with $180+180+360$ arrangements.
+For $D_{\mathrm C}$ one finds $24$ monomials with multisets $\{1,1,3,4,4,5\}$ and $\{1,2,2,3,5,5\}$, $180+180$ arrangements.
+Compare Lemma~\ref{lem:count}.
+\end{proof}
+
+\begin{proposition}\label{prop:span}
+For every $t\in B$, the algebraic classes in $H^4_\prim(X_t,\Q)$ contain $P_t$.
+\end{proposition}
+\begin{proof}
+\emph{The fiber $t=0$.}
+Let $S$ be a member over $t=0$ of one of the families and $g\in G$, $\sigma\in S_6$.
+By \eqref{eq:twist}, $g\sigma S\subset X_0$ is again algebraic; its class is $g\sigma[S]$.
+Since $G$ acts on $V_a$ through pairwise distinct characters, the $\C$-span of $\{g\cdot v:g\in G\}$ contains each nonzero $V_a$-component of $v$.
+By Corollary~\ref{cor:fermat} and Proposition~\ref{prop:support}, the $\C$-span of the classes $g\sigma[S]_\prim$ contains $\bigoplus_{a\in\Pi}V_a=P_0\otimes\C$.
+All these classes are of type $(2,2)$ and rational, so by Proposition~\ref{prop:persistent}(a) they lie in $P_0$, and their $\Q$-span is $P_0$.
+
+\emph{Transport.}
+Let $t_1\in B$ and $\gamma$ a path in $B$ from $0$ to $t_1$.
+For a family $\mathcal S\to T$ and $g\in G$, the surfaces $g\,S_\tau$ with $\tau$ over $\delta(g)t$ lie in $X_t$ by \eqref{eq:twist}, and form a flat family over the pullback of $T$ along $t\mapsto\delta(g)t$, again finite \'etale over $B$.
+Lift $\gamma$ to this cover, starting at the chosen point over $0$.
+By Proposition~\ref{prop:flat}, the class at the endpoint is the parallel transport along $\gamma$ of the class at $0$, and it is algebraic on $X_{t_1}$.
+Parallel transport is a linear isomorphism and preserves $P$, so the algebraic classes on $X_{t_1}$ contain the transport of $P_0$, which is $P_{t_1}$.
+\end{proof}
+
+\begin{remark}[Type C away from $t=0$]
+The rank of the Family C classes can also be checked directly on each fiber.
+For $t\ne0$, in the $W$-block of $e_0=(3,3,0,4,2,0)$ the degree-$12$ Jacobian ring of $F_t$ is two-dimensional, with basis $x^{e_0}$ and $x^{(1,1,4,2,0,4)}$, and the class of $S_r$ has coordinates $\big(-432\varepsilon r,\;432\varepsilon(r^2-2t^2)\big)$.
+For distinct roots $r,s$ of the cubic the $2\times2$ determinant is $186624\,\varepsilon^2(r-s)(rs+2t^2)$, and
+\[
+\operatorname{Res}_r\!\big(\operatorname{Res}_s(s^2+rs+r^2-3t^2,\ rs+2t^2),\ r^3-3t^2r-2\big)=16(t^6-1)^2,
+\]
+so the rank is $2$ on every smooth fiber.
+\end{remark}
+
+\section{Proof of Theorem~\ref{thm:main}}
+
+Part (b) is Proposition~\ref{prop:span}.
+For (a), let $E$ be the countable set of Proposition~\ref{prop:persistent}(b).
+For $t\in B\setminus E$, $H^{2,2}(X_t)\cap H^4(X_t,\Q)=\Q h^2\oplus P_t$, $h^2$ is the class of a codimension-two linear section, and $P_t$ is algebraic by Proposition~\ref{prop:span}.
+Adding $t^6=1$ and $t=\infty$ (excluded anyway), the exceptional set is countable. \qed
+
+\section{Remarks and questions}
+
+\begin{enumerate}
+\item \emph{Special fibers.} For $t\in E$ the Hodge rank jumps.
+Explicit degree-six surfaces show that at $t^6=1331/8$ and $t^6=125/27$ the algebraic primitive rank is at least $1200$.
+Upper bounds and a complete answer at these points are not addressed here.
+\item \emph{Integral classes.} We do not know whether the integral Hodge conjecture holds for very general $X_t$; the index of the lattice spanned by the surfaces of Section~\ref{sec:families} in $P_t\cap H^4(X_t,\Z)$ is not computed.
+\item \emph{Other pencils.} The method (persistent census by Taylor expansion, then complete intersection families over finite covers) applies to weighted Dwork pencils $\sum x_i^d-d\,t\,x^w$. In some of them, for example $(d;w)=(9;2,2,2,1,1,1)$ and $(15;4,4,4,1,1,1)$, analogous families appear to cover all persistent classes; we plan to return to this.
+\end{enumerate}
+
+\appendix
+\section{Computer verification}\label{app:code}
+
+The repository \url{https://github.com/chromealex/hodge} contains, in \texttt{verification/}:
+\begin{itemize}
+\item \texttt{persistent\_census.py}: enumerates $\mathcal A$, the blocks, the counts of Lemma~\ref{lem:count}, and the Katz cross-check of Remark~\ref{rem:katz};
+\item \texttt{persistence.py}: the Taylor-expansion criterion of Proposition~\ref{prop:persistent};
+\item \texttt{cycle\_span.py}: the identities of Proposition~\ref{prop:identities} (at $t=0$ and with $t$ symbolic), the determinants and supports of Lemma~\ref{lem:dets} and Proposition~\ref{prop:support} (evaluating parameter branches modulo a prime ideal over $p=109$, where all parameter polynomials split; a coefficient nonzero modulo $p$ is nonzero in characteristic $0$), and the resultant of the type-C remark.
+\end{itemize}
+Each script runs in under a few minutes with Python~3 and SymPy.
+
+\begin{thebibliography}{99}
+\bibitem{Aoki} N.~Aoki, \emph{Simple factors of the Jacobian of a Fermat curve and the Picard number of a product of Fermat curves}, Amer.\ J.\ Math.\ \textbf{113} (1991); and N.~Aoki, T.~Shioda, \emph{Generators of the N\'eron--Severi group of a Fermat surface}, Progr.\ Math.\ \textbf{35} (1983).
+\bibitem{BV} A.~P.~Braun, R.~Valandro, \emph{$G_4$ flux, algebraic cycles and complex structure moduli stabilization}, JHEP (2021), arXiv:2009.11873.
+\bibitem{BFLV} A.~P.~Braun, H.~Fortin, D.~Lopez Garcia, R.~Villaflor Loyola, \emph{More on $G$-flux and general Hodge cycles on the Fermat sextic}, arXiv:2401.00470.
+\bibitem{Katz} N.~M.~Katz, \emph{Another look at the Dwork family}, in: Algebra, Arithmetic, and Geometry (Manin Festschrift), Progr.\ Math.\ \textbf{270}, Birkh\"auser, 2009, 89--126.
+\bibitem{ESDE} N.~M.~Katz, \emph{Exponential sums and differential equations}, Ann.\ of Math.\ Stud.\ \textbf{124}, 1990.
+\bibitem{BH} F.~Beukers, G.~Heckman, \emph{Monodromy for the hypergeometric function ${}_nF_{n-1}$}, Invent.\ Math.\ \textbf{95} (1989).
+\bibitem{MMRV} M.~Miranda, H.~Movasati, L.~Rufino, R.~Villaflor Loyola, \emph{Lengths of Hodge characters in Fermat varieties}, arXiv:2609.27301.
+\bibitem{Mov} H.~Movasati, \emph{Gauss--Manin connection in disguise: Noether--Lefschetz and Hodge loci}, Asian J.\ Math.\ (2017), arXiv:1411.1766.
+\bibitem{Ran} Z.~Ran, \emph{Cycles on Fermat hypersurfaces}, Compositio Math.\ \textbf{42} (1980), 121--142.
+\bibitem{Shioda} T.~Shioda, \emph{The Hodge conjecture for Fermat varieties}, Math.\ Ann.\ \textbf{245} (1979), 175--184.
+\bibitem{VL} R.~Villaflor Loyola, \emph{Periods of complete intersection algebraic cycles}, Manuscripta Math.\ (2022), arXiv:1812.03964.
+\bibitem{VL2} R.~Villaflor Loyola, \emph{Small codimension components of the Hodge locus containing the Fermat variety}, Commun.\ Contemp.\ Math., arXiv:2001.01019.
+\end{thebibliography}
+
+\end{document}
