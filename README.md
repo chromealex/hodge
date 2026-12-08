@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–198)
+## Current result (stages 1–200)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -200,6 +200,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Quadratic cusp approximation and two-point arithmetic height gap (stages 195–196):** for the dimensionless moment curve define A=-6*alpha-15 and B=24*beta-10*A+11. The positive root Z of 27*Z^2+2*A*(9*B-A^2)*Z-B*(A^2-B)^2 has signed error asymptotic (70*C/(81*pi^3))*L*exp(-L) from C^2, C=420*zeta(3)/pi^3. A rational coefficient pair yields a polynomial of height <=120000000*H^5. Resultant separation gives H1*H2 >= const*(exp(L1)/L1)^(1/10) for two hypothetical rational Hodge points sufficiently near the cusp with L2>=L1+log(4), without arithmetic assumptions on C^2. No effective cutoff, individual upper bound, marked-point exclusion or rank improvement; exact audit PASS, no full regression. See [stage 196 proof](docs/handoff-stage196.md).
 
 - **Cusp derivative and height-versus-parameter count (stages 197–198):** controlled differentiation gives Z_x~K log(1/x)>0 using the exact identity dC_hat/dy=(s-r)A_y/(2 sqrt(s)). Resultant separation now applies to arbitrary distinct near-cusp parameters and gives N(epsilon,H)<=1+const*H^20*epsilon*log(1/epsilon) for rational coefficient pairs. A hypothetical upper bound H<=const*height(x)^kappa with kappa<1/20 would imply at most one such point in suitably shrinking parameter-height tails, but that upper bound is not proved. No effective cutoff, marked-point exclusion or rank improvement; exact audit PASS. See [stage 198 proof](docs/handoff-stage198.md).
+
+- **Sparse cumulant elimination and two-fiber logarithm relation (stages 199–200):** six analytic ratios from the normalized G-series logarithmic coefficients yield a zeta(3)-free quartic in log(6^6/x) and quadratic in pi^2 with fixed nonzero leading coefficients at both marked points. Hypothetical rationality bounds the respective extension degrees by four and two over the indicated G-value fields. Simultaneous rationality yields a nonzero resultant of degree eight in each of the two logarithms over their joint field of twelve analytic quantities. No special-value independence, height upper bound or rank improvement; exact audit PASS, no full regression. See [stage 200 proof](docs/handoff-stage200.md).
 
 ## Reproduce
 
