@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "model": "864a1",
+      "ordinaryInputs": 2,
+      "projectedRank": 2,
+      "ordinaryObstructionRank": 1,
+      "projectedObstructionRank": 1,
+      "epsilonLower": 0,
+      "globalCubeRankLower": 2,
+      "unramifiedClassRankLower": 0,
+      "selmerUpperConstant": 14,
+      "gramChecks": 4
+    },
+    {
+      "model": "864b1",
+      "ordinaryInputs": 2,
+      "projectedRank": 2,
+      "ordinaryObstructionRank": 1,
+      "projectedObstructionRank": 1,
+      "epsilonLower": 0,
+      "globalCubeRankLower": 2,
+      "unramifiedClassRankLower": 0,
+      "selmerUpperConstant": 14,
+      "gramChecks": 4
+    },
+    {
+      "model": "864c1",
+      "ordinaryInputs": 0,
+      "projectedRank": 0,
+      "ordinaryObstructionRank": 0,
+      "projectedObstructionRank": 0,
+      "epsilonLower": 0,
+      "globalCubeRankLower": 0,
+      "unramifiedClassRankLower": 0,
+      "selmerUpperConstant": 15,
+      "gramChecks": 0
+    }
+  ],
+  "nonordinaryRejected": 2,
+  "newGlobalClasses": 0
+}
