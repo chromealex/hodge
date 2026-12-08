@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–186)
+## Current result (stages 1–188)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -188,6 +188,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Full higher-cancellation radius theorem (stages 183–184):** binary odd witnesses separate B0 from D^2 modulo 4, and ternary witnesses n=3^k separate B0-4B1 from B1 modulo 27 after the stronger congruence modulo 9. Every relevant rational Q has exact Taylor radius 2^(-6-3/101) or 3^(-18/5) at its respective place, even in the leading-cancellation cases (except the irrelevant zero rational pair at p=3). No complex-to-p-adic transfer or alternative analytic continuation is obtained, and no pointwise rank improvement. Exact audit PASS, no full regression. See [stage 184 proof](docs/handoff-stage184.md).
 
 - **Local fundamental radii and power-Frobenius obstruction (stages 185–186):** at x=8/1331 and 27/125 the relative-coordinate fundamental matrix radii are exactly 2^(-1) and 3^(-3/4), via nonnilpotent binary p-curvature and ternary scaled companion reduction. The power pullback x->x^p has guaranteed solution radius at least p^(-1/(p*(p-1))), strictly larger, ruling out an invertible analytic horizontal comparison on the entire indicated disk. This is domain- and lift-specific, not an exclusion of other p-adic comparisons or ordinary Hodge vectors. Exact audit PASS, no full regression or rank improvement. See [stage 186 proof](docs/handoff-stage186.md).
+
+- **Full connected local arithmetic monodromy via cubic obstruction (stages 187–188):** conditional on stages 121–124, the only possible proper connected irreducible orthogonal subgroup is the Sym^4 SL2 image, which preserves a cubic. Four crystalline flags give 60 constraints on 35 symmetric trilinear coordinates. At p=11 the matrix has rank 35 mod 11; at p=5 it has 34 unit pivots and a nonzero residual pivot mod 25. This rules out the cubic and proves full connected local SO5 at both good ramified lifts, not an ordinary Betti-to-arithmetic comparison. Exact audit PASS, no full regression or rank improvement. See [stage 188 proof](docs/handoff-stage188.md).
 
 ## Reproduce
 
