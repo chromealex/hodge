@@ -1,0 +1,616 @@
+{
+  "schema": 1,
+  "source": "frey13-07.json",
+  "initial": 22,
+  "survivors": [
+    {
+      "name": "864a1",
+      "d": 2,
+      "classes": [
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          19
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          28,
+          7
+        ],
+        [
+          28,
+          19
+        ]
+      ]
+    },
+    {
+      "name": "864b1",
+      "d": -6,
+      "classes": [
+        [
+          1,
+          6
+        ],
+        [
+          25,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "864c1",
+      "d": 2,
+      "classes": [
+        [
+          1,
+          18
+        ],
+        [
+          25,
+          18
+        ]
+      ]
+    },
+    {
+      "name": "864c1",
+      "d": -6,
+      "classes": [
+        [
+          1,
+          18
+        ],
+        [
+          25,
+          18
+        ]
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "name": "96a2",
+      "d": -1,
+      "reason": "square-and-symplectic-2-3"
+    },
+    {
+      "name": "96a2",
+      "d": -2,
+      "reason": "square-and-symplectic-2-3"
+    },
+    {
+      "name": "96a2",
+      "d": 3,
+      "reason": "square-and-symplectic-2-3"
+    },
+    {
+      "name": "96a2",
+      "d": 6,
+      "reason": "square-and-symplectic-2-3"
+    },
+    {
+      "name": "96a2",
+      "d": 13,
+      "reason": "twist-support-lemma-2.3"
+    },
+    {
+      "name": "96a2",
+      "d": 26,
+      "reason": "twist-support-lemma-2.3"
+    },
+    {
+      "name": "96a2",
+      "d": -39,
+      "reason": "twist-support-lemma-2.3"
+    },
+    {
+      "name": "96a2",
+      "d": -78,
+      "reason": "twist-support-lemma-2.3"
+    },
+    {
+      "name": "864a1",
+      "d": -3,
+      "reason": "square-and-symplectic-2-3"
+    },
+    {
+      "name": "864a1",
+      "d": -13,
+      "reason": "twist-support-lemma-2.3"
+    },
+    {
+      "name": "864a1",
+      "d": 78,
+      "reason": "twist-support-lemma-2.3"
+    },
+    {
+      "name": "864b1",
+      "d": 78,
+      "reason": "twist-support-lemma-2.3"
+    },
+    {
+      "name": "864c1",
+      "d": 1,
+      "reason": "square-and-symplectic-2-3"
+    },
+    {
+      "name": "864c1",
+      "d": -3,
+      "reason": "square-and-symplectic-2-3"
+    },
+    {
+      "name": "864c1",
+      "d": -13,
+      "reason": "twist-support-lemma-2.3"
+    },
+    {
+      "name": "864c1",
+      "d": -26,
+      "reason": "twist-support-lemma-2.3"
+    },
+    {
+      "name": "864c1",
+      "d": 39,
+      "reason": "twist-support-lemma-2.3"
+    },
+    {
+      "name": "864c1",
+      "d": 78,
+      "reason": "twist-support-lemma-2.3"
+    }
+  ],
+  "forbidden": [
+    {
+      "q": 5,
+      "kind": "cube"
+    },
+    {
+      "q": 5,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 7,
+      "kind": "fourth"
+    },
+    {
+      "q": 7,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 11,
+      "kind": "fourth"
+    },
+    {
+      "q": 11,
+      "kind": "cube"
+    },
+    {
+      "q": 11,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 17,
+      "kind": "cube"
+    },
+    {
+      "q": 17,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 19,
+      "kind": "fourth"
+    },
+    {
+      "q": 19,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 23,
+      "kind": "fourth"
+    },
+    {
+      "q": 23,
+      "kind": "cube"
+    },
+    {
+      "q": 23,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 29,
+      "kind": "fourth"
+    },
+    {
+      "q": 29,
+      "kind": "cube"
+    },
+    {
+      "q": 29,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 31,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 37,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 41,
+      "kind": "cube"
+    },
+    {
+      "q": 41,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 43,
+      "kind": "fourth"
+    },
+    {
+      "q": 43,
+      "kind": "cube"
+    },
+    {
+      "q": 43,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 47,
+      "kind": "fourth"
+    },
+    {
+      "q": 47,
+      "kind": "cube"
+    },
+    {
+      "q": 47,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 53,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 59,
+      "kind": "fourth"
+    },
+    {
+      "q": 59,
+      "kind": "cube"
+    },
+    {
+      "q": 59,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 67,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 71,
+      "kind": "fourth"
+    },
+    {
+      "q": 71,
+      "kind": "cube"
+    },
+    {
+      "q": 71,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 73,
+      "kind": "fourth"
+    },
+    {
+      "q": 73,
+      "kind": "cube"
+    },
+    {
+      "q": 79,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 83,
+      "kind": "fourth"
+    },
+    {
+      "q": 83,
+      "kind": "cube"
+    },
+    {
+      "q": 83,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 89,
+      "kind": "cube"
+    },
+    {
+      "q": 97,
+      "kind": "fourth"
+    },
+    {
+      "q": 97,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 101,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 103,
+      "kind": "fourth"
+    },
+    {
+      "q": 103,
+      "kind": "cube"
+    },
+    {
+      "q": 103,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 107,
+      "kind": "fourth"
+    },
+    {
+      "q": 107,
+      "kind": "cube"
+    },
+    {
+      "q": 107,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 109,
+      "kind": "cube"
+    },
+    {
+      "q": 109,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 113,
+      "kind": "cube"
+    },
+    {
+      "q": 127,
+      "kind": "fourth"
+    },
+    {
+      "q": 127,
+      "kind": "cube"
+    },
+    {
+      "q": 127,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 131,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 137,
+      "kind": "fourth"
+    },
+    {
+      "q": 137,
+      "kind": "cube"
+    },
+    {
+      "q": 137,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 139,
+      "kind": "fourth"
+    },
+    {
+      "q": 139,
+      "kind": "cube"
+    },
+    {
+      "q": 139,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 149,
+      "kind": "cube"
+    },
+    {
+      "q": 149,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 151,
+      "kind": "fourth"
+    },
+    {
+      "q": 151,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 157,
+      "kind": "cube"
+    },
+    {
+      "q": 157,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 163,
+      "kind": "fourth"
+    },
+    {
+      "q": 163,
+      "kind": "cube"
+    },
+    {
+      "q": 163,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 167,
+      "kind": "fourth"
+    },
+    {
+      "q": 167,
+      "kind": "cube"
+    },
+    {
+      "q": 173,
+      "kind": "fourth"
+    },
+    {
+      "q": 173,
+      "kind": "cube"
+    },
+    {
+      "q": 179,
+      "kind": "fourth"
+    },
+    {
+      "q": 179,
+      "kind": "cube"
+    },
+    {
+      "q": 191,
+      "kind": "fourth"
+    },
+    {
+      "q": 191,
+      "kind": "cube"
+    },
+    {
+      "q": 191,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 193,
+      "kind": "fourth"
+    },
+    {
+      "q": 193,
+      "kind": "cube"
+    },
+    {
+      "q": 193,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 197,
+      "kind": "cube"
+    },
+    {
+      "q": 197,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 199,
+      "kind": "fourth"
+    },
+    {
+      "q": 199,
+      "kind": "cube"
+    },
+    {
+      "q": 199,
+      "kind": "thirteenth"
+    }
+  ],
+  "previousForbidden": 70,
+  "newForbidden": [
+    {
+      "q": 19,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 23,
+      "kind": "fourth"
+    },
+    {
+      "q": 23,
+      "kind": "cube"
+    },
+    {
+      "q": 41,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 73,
+      "kind": "fourth"
+    },
+    {
+      "q": 73,
+      "kind": "cube"
+    },
+    {
+      "q": 79,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 107,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 109,
+      "kind": "cube"
+    },
+    {
+      "q": 109,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 127,
+      "kind": "cube"
+    },
+    {
+      "q": 137,
+      "kind": "fourth"
+    },
+    {
+      "q": 137,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 139,
+      "kind": "cube"
+    },
+    {
+      "q": 157,
+      "kind": "cube"
+    },
+    {
+      "q": 157,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 163,
+      "kind": "cube"
+    },
+    {
+      "q": 191,
+      "kind": "fourth"
+    },
+    {
+      "q": 191,
+      "kind": "cube"
+    },
+    {
+      "q": 199,
+      "kind": "cube"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "inputTwists": 22,
+  "remainingTwists": 4,
+  "curveClasses": 12,
+  "residueClassChecks": 2112,
+  "traceBranchChecks": 688,
+  "forbidden": 90,
+  "newForbidden": 20,
+  "allUnitForbidden": 0
+}
