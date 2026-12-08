@@ -1,0 +1,24 @@
+import {Q,cmp,div} from "./two-plaquettes.mjs";
+import {rat,nn,pos,unit,count,ceilQ,ceilLog2,sum,overlapStep,hierarchy,level,verifyHierarchy,physicalTarget,diag,outer,projection,overlapAudit,canonicalAudit} from "./overlap-coercivity.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n);
+ T("overlap step",()=>eq(overlapStep(o,Q(1n,4n),Q(1n,2n)).lower,Q(1n,2n)));
+ T("perfect angle fails",()=>eq(overlapStep(o,o,z).lower,z));
+ T("independent case symbolic base",()=>{const c=hierarchy(z,1n);return c.baseLength===512n&&eq(c.uniformConditionalGapLower,Q(1n,2048n))});
+ T("actual fixed exterior flag",()=>{const c=hierarchy(Q(8n),1n);return c.actualFixedExteriorComponentGap&&!c.fullYangMillsGapCertified&&verifyHierarchy(Q(8n),1n,c)});
+ T("component cost",()=>hierarchy(Q(8n),2n).totalDyadicExponent>hierarchy(Q(8n),1n).totalDyadicExponent);
+ T("very large symbolic",()=>hierarchy(Q(100000n),1n).uniformConditionalGapLower===null);
+ T("first level packing",()=>level(z,1n,0n,768n).verified&&level(z,1n,0n,768n).choices===64n);
+ T("hierarchy geometry varied",()=>{let cap=hierarchy(Q(1n,2n),1n).baseLength;for(let j=0n;j<20n;j++){const next=3n*cap/2n;if(!level(Q(1n,2n),1n,j,next).verified)return false;cap=next}return true});
+ T("overlap choice bound worst end",()=>{const a=level(z,1n,0n,513n),b=level(z,1n,0n,768n);return a.choices>=b.choices});
+ T("angle decays dyadically",()=>{const a=level(z,1n,0n,768n),b=level(z,1n,1n,1152n);return eq(b.angleUpper,div(a.angleUpper,Q(2n)))});
+ T("summable angle budget",()=>eq(hierarchy(o,1n).angleSumUpper,Q(1n,8n)));
+ T("summable overlap budget",()=>eq(hierarchy(o,1n).overlapSumUpper,Q(1n,2n)));
+ T("conditional vs physical distinction",()=>!hierarchy(o,1n).fullYangMillsGapCertified&&physicalTarget(o,o).conditionalOnActualFullSpacetimeGap);
+ T("target scale",()=>eq(physicalTarget(o,Q(1n,2n),1n,1n).squaredPhysicalLower,Q(1n,2n)));
+ T("zero target",()=>eq(physicalTarget(z,o).squaredPhysicalLower,z));
+ T("exact noncommuting overlap",()=>overlapAudit().verified);
+ T("canonical path exact diagnostic",()=>canonicalAudit().verified);
+ T("tampering rejected",()=>{const c=hierarchy(o,1n);c.fullYangMillsGapCertified=true;return !verifyHierarchy(o,1n,c)});
+ T("invalid inputs",()=>[()=>hierarchy(Q(-1n),1n),()=>hierarchy(o,0n),()=>level(z,1n,0n,512n),()=>overlapStep(o,Q(2n),z),()=>physicalTarget(o,z)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));

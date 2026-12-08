@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {hierarchy,level,overlapStep,physicalTarget,overlapAudit,canonicalAudit} from "./overlap-coercivity.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="chain"&&v.length===3)out=hierarchy(Q(v[0],v[1]),v[2]);
+else if(cmd==="level"&&v.length===5)out=level(Q(v[0],v[1]),v[2],v[3],v[4]);
+else if(cmd==="overlap"&&v.length===6)out=overlapStep(...Array.from({length:3},(_,i)=>Q(v[2*i],v[2*i+1])));
+else if(cmd==="physical"&&v.length===4)out=physicalTarget(Q(v[0],v[1]),Q(v[2],v[3]));
+else if(cmd==="audit"&&!v.length)out={overlap:overlapAudit(),canonical:canonicalAudit()};
+else throw Error("chain BETA_NUM BETA_DEN S | level BETA_NUM BETA_DEN S J N | overlap G RHO NU (three rational pairs) | physical G_NUM G_DEN A_NUM A_DEN | audit");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
