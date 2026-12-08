@@ -1,0 +1,10 @@
+# Stage 189 handoff
+
+Parent 633002e54695b707186feb3f10a369dbd63658b8. Actual Stage183 stationary pair, xi=sqrt(beta)(U+V)+G. Attenuate deterministic per-link fraction tau in [0,1] via Y=sqrt(1-tau)xi+sqrt(tau)W independent standard W. U->xi->Y, actual pair conditional y has common prior b_y=b exp(sum sqrt(beta(1-tau)) y.U) and residual pair kernel exp(sum kappa_e U_e.V_e), kappa=beta tau. Total K=sum kappa. Row log-ratio oscillation<=4K, sharp TV<=tanh K via normalized likelihood ratio chord bound. Iterated oscillation + spectral theorem yields conditional centered maximal correlation<=tanh K for all L2; no prior factorization. J_tau=E[Jf|Y], P_tau=J_tau*J_tau, 0<=P_tau<=P, q_tau=q+E|Jf-J_tau f|². Conditional increment >=(1-tanh K) Var(f|Y) implies q<=q_tau<=C_K q, C_K=(1+e^(2K))/2. Observation loss <=(C_K-1)q, all states and invariant sectors, no spatial volume factor for fixed total K. Deterministic weak distributed attenuation sum beta tau<=K0, or independent randomized masks with pattern retained. Ordered eigenvalues bounded by max(0,1-C_K(1-lambda_j(P))) and lambda_j(P), no commutation. Normalized original band loss<=min(1,(C_K-1)aE). For one full erased link and CONDITIONAL Stage17 UV trajectory, s=3pi²/11>2 gives a exp(2beta)->0; not scale proof, not equivalence after O(1/a) steps. Sharp arbitrary-prior two-point locked sign example saturates factor, not actual Wilson. Extensive erasure costs extensive K; no collective lower or actual posterior spatial factorization proved. Next actual spatial collective comparison, not iterating local constants over total volume. All global gates open; independent review needed.
+
+Tests 17/17 exact rational diagnostics in JS isolate with identical emitted functions. Full Node runner and CLI not executed; no Wilson integral, actual spectral computation or independent verification.
+
+Run:
+    node yang-mills/continuum-local-gaussian-erasure-test.mjs
+    node yang-mills/continuum-local-gaussian-erasure-cli.mjs 100 1 1 100 1 1000000
+    node yang-mills/run-all.mjs
