@@ -1,0 +1,241 @@
+{
+  "curve": 21,
+  "p": 5,
+  "runs": [
+    {
+      "precision": 125,
+      "degree": 48,
+      "baseDegree": 8,
+      "relativeDegree": 6,
+      "seedCount": 8,
+      "representedPoints": 384,
+      "nestedTraceChecks": 24,
+      "distributionChecks": 3,
+      "frobeniusEKChecks": 3,
+      "seedRows": [
+        {
+          "a": 0,
+          "b": 1,
+          "sign": 1,
+          "traces": [
+            53,
+            2,
+            122
+          ]
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "sign": 1,
+          "traces": [
+            18,
+            37,
+            72
+          ]
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "sign": 1,
+          "traces": [
+            88,
+            99,
+            109
+          ]
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "sign": -1,
+          "traces": [
+            103,
+            46,
+            101
+          ]
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "sign": -1,
+          "traces": [
+            106,
+            4,
+            79
+          ]
+        },
+        {
+          "a": 2,
+          "b": 0,
+          "sign": 1,
+          "traces": [
+            17,
+            16,
+            76
+          ]
+        },
+        {
+          "a": 2,
+          "b": 1,
+          "sign": -1,
+          "traces": [
+            116,
+            119,
+            104
+          ]
+        },
+        {
+          "a": 2,
+          "b": 2,
+          "sign": -1,
+          "traces": [
+            96,
+            0,
+            95
+          ]
+        }
+      ],
+      "values": [
+        {
+          "k": 17,
+          "l": 0,
+          "trace": 5,
+          "V": 20,
+          "euler2": 79
+        },
+        {
+          "k": 13,
+          "l": 4,
+          "trace": 110,
+          "V": 35,
+          "euler2": 1
+        },
+        {
+          "k": 9,
+          "l": 8,
+          "trace": 0,
+          "V": 0,
+          "euler2": 1
+        }
+      ]
+    },
+    {
+      "precision": 625,
+      "degree": 48,
+      "baseDegree": 8,
+      "relativeDegree": 6,
+      "seedCount": 8,
+      "representedPoints": 384,
+      "nestedTraceChecks": 24,
+      "distributionChecks": 3,
+      "frobeniusEKChecks": 3,
+      "seedRows": [
+        {
+          "a": 0,
+          "b": 1,
+          "sign": 1,
+          "traces": [
+            178,
+            502,
+            622
+          ]
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "sign": 1,
+          "traces": [
+            143,
+            162,
+            197
+          ]
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "sign": 1,
+          "traces": [
+            338,
+            349,
+            109
+          ]
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "sign": -1,
+          "traces": [
+            478,
+            46,
+            476
+          ]
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "sign": -1,
+          "traces": [
+            356,
+            129,
+            329
+          ]
+        },
+        {
+          "a": 2,
+          "b": 0,
+          "sign": 1,
+          "traces": [
+            17,
+            141,
+            576
+          ]
+        },
+        {
+          "a": 2,
+          "b": 1,
+          "sign": -1,
+          "traces": [
+            616,
+            494,
+            104
+          ]
+        },
+        {
+          "a": 2,
+          "b": 2,
+          "sign": -1,
+          "traces": [
+            96,
+            250,
+            595
+          ]
+        }
+      ],
+      "values": [
+        {
+          "k": 17,
+          "l": 0,
+          "trace": 380,
+          "V": 20,
+          "euler2": 79
+        },
+        {
+          "k": 13,
+          "l": 4,
+          "trace": 235,
+          "V": 410,
+          "euler2": 1
+        },
+        {
+          "k": 9,
+          "l": 8,
+          "trace": 0,
+          "V": 0,
+          "euler2": 1
+        }
+      ]
+    }
+  ],
+  "actualTarget10011KatzValuesComputed": 0,
+  "newRankEqualities": 0,
+  "tests": "PASS"
+}
