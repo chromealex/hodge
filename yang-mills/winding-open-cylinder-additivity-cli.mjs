@@ -1,0 +1,11 @@
+import {kernel,budget,envelopeAudit,depthAudit,glueAudit} from "./winding-open-cylinder-additivity.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(x=>!/^\d+$/.test(x)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="budget"&&v.length===6)out=budget(v[0],v[1],v[2],v[3],[v[4],v[5]]);
+else if(cmd==="kernel"&&v.length===2)out=kernel(v);
+else if(cmd==="envelope"&&v.length>0&&v.length%2===0)out=envelopeAudit(Array.from({length:v.length/2},(_,i)=>v.slice(2*i,2*i+2)));
+else if(cmd==="depth"&&v.length===1)out=depthAudit(Number(v[0]));
+else if(cmd==="glue"&&!v.length)out=glueAudit();
+else throw Error("budget L R B C T_NUM T_DEN | kernel T_NUM T_DEN | envelope E_NUM E_DEN ... | depth R | glue");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
