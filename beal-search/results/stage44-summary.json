@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "models": {
+    "864a1": {
+      "prime": 19,
+      "vResidue": 12,
+      "cubicRhsResidue": 12,
+      "cubicResidueValues": [
+        7,
+        5,
+        9,
+        6,
+        2,
+        3,
+        15,
+        6,
+        1,
+        6,
+        8,
+        13,
+        8,
+        18,
+        11,
+        12,
+        8,
+        5,
+        9
+      ],
+      "relativeDegree": 3,
+      "absoluteHDegree": 42,
+      "absoluteHPolynomialSquarefree": true,
+      "absoluteHPolynomialSha256": "7b9e166385cb703290dbc55c775afae26eee1b492bbd93313fbbcf4d117ab837",
+      "ellipticBaseDegree": 28,
+      "ellipticRankFieldDegree": 84
+    },
+    "864b1": {
+      "prime": 5,
+      "vResidue": 0,
+      "cubicRhsResidue": 1,
+      "cubicResidueValues": [
+        4,
+        2,
+        1,
+        2,
+        1
+      ],
+      "relativeDegree": 3,
+      "absoluteHDegree": 42,
+      "absoluteHPolynomialSquarefree": true,
+      "absoluteHPolynomialSha256": "ac63a7ea26a746781799d4c14335a7cc35d0b7c3bf2aec97885de702d65039bb",
+      "ellipticBaseDegree": 28,
+      "ellipticRankFieldDegree": 84
+    },
+    "864c1": {
+      "prime": 5,
+      "vResidue": 0,
+      "cubicRhsResidue": 1,
+      "cubicResidueValues": [
+        4,
+        2,
+        1,
+        2,
+        1
+      ],
+      "relativeDegree": 3,
+      "absoluteHDegree": 42,
+      "absoluteHPolynomialSquarefree": true,
+      "absoluteHPolynomialSha256": "9d25e01242e530e626efcc2cc9fc1f536af9290dc9219e8d655e5f4e1f2c8ea4",
+      "ellipticBaseDegree": 28,
+      "ellipticRankFieldDegree": 84
+    }
+  },
+  "quotientJInvariants": [
+    "17787*d/2 - 61763/2",
+    "-17787*d/2 - 61763/2"
+  ],
+  "symbolicChecks": "sextic, cyclic action, cubic discriminant, descent twists, two quotient and j identities, trace-zero matrix",
+  "classRankComputed": false,
+  "mordellWeilUpperBoundComputed": false,
+  "fullOutputSha256": "68ab64c37b13c6565cdeda120c1cd01355e30d92cb9ae2d317d69cdda8dccab3",
+  "byteIdenticalReplay": true
+}
