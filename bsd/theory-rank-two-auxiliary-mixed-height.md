@@ -1,0 +1,64 @@
+# BSD — certified nonzero mixed height for E_34 over Q(sqrt(-111)) at p=5
+
+Continuation of theory-rank-two-auxiliary-field.md at 0cd6d314. This is a genuine arithmetic calculation, not a synthetic height matrix. We establish H6 of Calonge Fabregat's Hypotheses 5.1 for the E_34 fixture of that note. Since the earlier fixture has independently certified H1–H5, the stated theorem can now be applied to this concrete example, subject to the source theorem itself. It is not a rank-two converse: H1 includes the already certified complex rank two.
+
+## 1. Sources and normalization
+
+J. S. Balakrishnan, M. Ciperiani, J. Lang, B. Mirza and R. Newton, Shadow lines in the arithmetic of elliptic curves, arXiv:1610.08729, https://arxiv.org/abs/1610.08729, Proposition 2.4 and Algorithm 4.2 (actual formula retrieved from https://math.bu.edu/people/jbala/ShadowLines.pdf#page=6 ; screenshot retrieval failed, so only the extracted text was checked). Their formula corrects a sign in the anticyclotomic formula in Mazur–Stein–Tate. For the cyclotomic formula use Mazur, Stein and Tate, Computation of p-adic heights and log convergence, sections 2.7–2.8 and theorem 1.3, https://www.wstein.org/papers/pheight/pheight.pdf (relevant excerpts retrieved). We use the good ordinary canonical sigma function, odd and in t+t^3 Z_p[[t]], and the corresponding cyclotomic and anticyclotomic idèle characters with 1/p normalization. The latter is a nonzero scalar multiple of the anticyclotomic character used in Calonge Fabregat, arXiv:2611.09192v1, https://arxiv.org/html/2611.09192v1, Hypotheses 5.1, section 5.2 and Theorem 5.9 (H6 and theorem statement retrieved). The two pairings can each be rescaled by a nonzero constant and still give the same zero/nonzero test for H6. We polarize the quadratic height with a factor 1/2; the sign and factor convention in the shadow-lines article differ from this polarization, without affecting nonvanishing. We do not assert the displayed residues in the preprint's absolute normalization.
+
+## 2. Exact points and local conditions
+
+Use E:y^2=x^3-1156*x, F=Q(sqrt(-111)), O_F=Z[omega] with omega=(1+sqrt(-111))/2, omega^2=omega-28 and h(F)=8 (0cd6d314). Take the already certified independent rational points
+    P=(306/8,6936/64), Q=(850/9,69360/81).
+An exploratory search restricted m,n to integers whose squarefree parts divide 3774 found
+    m=131072, n=106097, s=147736320,
+    m*n*(m^2-n^2)=3774*s^2.
+This gives a point (3774*m/n,3774^2*s/n^2) on E_3774. The quadratic twist isomorphism maps it to
+    S=(-34*m/n,34^2*s*sqrt(-111)/n^2)
+      =(-262144/6241,7480320*sqrt(-111)/493039)
+on E over F. All three curve equations are checked in exact quadratic-field arithmetic. The nonzero y-coordinate of S makes it nontorsion: its image on E_3774(Q) has y nonzero, and the rational torsion is exactly the full rational 2-torsion (standard congruent-number curve torsion theorem; for this fixture one can alternatively use the good-prime counts at 5 and 11, which are 8 and 12, and prime-to-residue-characteristic torsion injection). In fact the nonzero y-coordinate and known congruent-number torsion theorem suffice here. The prior rank-one certificate gives rank E_3774(Q)=1. Thus P,Q,S form a basis over Q_5 even if they do not generate the integral Mordell-Weil lattice.
+
+For every height evaluation multiply the input by 8. The good-prime point count at 5 is 8, and the code directly checks both formal valuations v_5(t)>=1. At the bad primes 2 and 17 the field F is split, so the short model is locally the same as over Q. It is minimal at 17 (discriminant valuation 6); at 2 the short-model discriminant has valuation 12, and nonminimality would force a good integral model of discriminant valuation zero, contradicting the nontrivial conductor at 2. The replay checks at both roots of omega^2-omega+28 at each bad prime that the multiplied point reduces either to infinity or to a nonsingular affine point, using the exact valuations and partial derivatives. Therefore all hypotheses of the height formula hold, without guessing Tamagawa numbers. All other primes have good reduction.
+
+## 3. Exact denominator ideal without factoring large integers
+
+For R=8 times an input point, write x(R)=(a+b*omega)/c with integers, c>0. The denominator ideal delta is the inverse fractional ideal of O_F+O_F*x, hence delta=(c)*I^(-1), where I=(c,a+b*omega). In the integral basis, I is generated as a Z-lattice by (c,0),(0,c),(a,b),(-28*b,a+b). The denominator ideal is the square of a local denominator ideal because v_w(x)<0 implies v_w(x)=-2e_w by the integral Weierstrass equation. As h=8, delta^8 is principal, equal to (d_h^2) in Proposition 2.4's notation.
+
+We compute I^8 by three exact ideal squarings. The HNF algorithm obtains the gcd C of the second coordinates with its Bezout lift b, and the index I0 as gcd of all two-by-two minors. The lattice basis is (I0/C,0),(b mod (I0/C),C). Products of two integral ideals are generated by the four products of basis vectors. To find a generator g of I^8, perform binary Gauss reduction in the positive definite norm a^2+a*b+28*b^2. The transformations are unimodular, so the resulting vector belongs to I^8; its norm is checked to equal the lattice index. That equality certifies (g)=I^8, independently of any shortest-vector optimality claim. Then d=c^8/g generates delta^8. The generator is determined up to a unit +/-1, killed by the p-adic logarithm. This avoids factoring huge denominator integers, and avoids choosing a square root generator. It captures the contributions at ALL finite primes, not just the two primes over 5.
+
+Write t=-x(R)/y(R), and use the two embeddings of F into Q_5 given by omega congruent to 4 and 2 modulo 5 respectively. Their roots are lifted digit by digit, with simple-root uniqueness. For either embedding evaluate t and d as 5^v times a unit modulo 25, increasing root precision until the valuation and two unit digits are certified. The check verifies v(d)=16*v(t) at each place, as required by the denominator ideal.
+
+## 4. Heights modulo 5 and nonvanishing
+
+Because t is in 5 Z_5 and sigma(t)/t is in 1+25 Z_5, sigma can be replaced by t for computing log_5(sigma(t))/5 modulo 5. For a 5-adic unit u known modulo 25, compute
+    ell(u)= (u^4-1)/(4*5) mod 5
+by the logarithm series; set log_5(5)=0. Thus the normalized logarithm of t or d is obtained from its unit part. Writing ell_plus and ell_minus for the two embeddings, the formulas of the cited papers give quadratic heights
+    H_a(R)=ell_plus(t)-ell_minus(t)+(ell_minus(d)-ell_plus(d))/16,
+    H_c(R)=ell_plus(t)+ell_minus(t)-(ell_plus(d)+ell_minus(d))/16
+modulo 5. The 16 is 2*h because d generates delta^h=(d_h^2), not the ordinary denominator ideal itself. Division by 16 is legal and 16=1 mod5. Divide both outputs by 8^2=64 to get the heights of the original input. The cyclotomic global term is the logarithm of the norm of the denominator, as in MST section 2.8; the ratio in the anticyclotomic formula uses the corrected sign in Proposition 2.4. No unknown sigma coefficient enters this precision.
+
+Executed output (all residues mod5):
+    input       H_a H_c     unit(t+) unit(t-) unit(d+) unit(d-)
+    P            0   4          14      14       21      21
+    Q            0   3           9       9       11      11
+    P+Q          0   3          23      23        6       6
+    S            0   0           3      22       21      21
+    P+S          0   4          17      11        9       4
+    Q+S          3   3          12       6       19      19
+All t valuations are 1 and d valuations 16, in this run.
+
+Polarize the quadratic heights, with pairing B(U,V)=(H(U+V)-H(U)-H(V))/2. In the basis P,Q and S this gives
+    H (cyclotomic plus block) = [[4,3],[3,3]] mod5,
+    v (anticyclotomic mixed vector) = [0,4]^t mod5,
+    det H = 3 mod5,
+    v^t adj(H) v = 4 mod5.
+The last identity follows also from q=(v_2,-v_1)=(4,0) mod5 and q^t H q=4. Thus H6 holds. Additionally -det H=2 mod5 is nonsquare, so the cyclotomic plus block is anisotropic. The radical of the anticyclotomic height is a line over Q_5 with primitive direction in the known lattice reducing to P modulo 5. This is not a claim that the actual integral derived class is primitive, nor that P,Q,S are p-saturated generators.
+
+For this fixed example the previous H1–H5 certificates and this H6 test permit application of the preprint's Theorem 5.9 giving a nonzero derived Heegner specialization. This is a consequence of the stated external theorem, not an actual computation of the Heegner class or its scalar/divisibility. H1 in this application is already independently known, so no general weakening of H1 or converse to BSD follows. The cyclotomic minus height happens to be zero modulo 5 in this normalization; that is not evidence that it is zero in Q_5 (nor is it required for the H6 test).
+
+## 5. Handoff
+
+- Added and executed rank-two-auxiliary-mixed-height-check.mjs: exact arithmetic in Q(sqrt(-111)), exact elliptic operations, denominator-ideal powers and verified principal generator, Hensel roots and unit logarithms. An initial run with multiplier 24 timed out; the completed run uses multiplier 8 and checks the actual bad-prime reduction conditions. An initial exponent type error was fixed before the successful run.
+- Certified a nontorsion anti-invariant point and all six quadratic height residues on the genuine fixture. No full p-adic height expansion or absolute period normalization, no independent Sage/PARI cross-check or repository-wide suite.
+- H6 is verified for one actual curve-field-prime triple; no theorem guaranteeing existence for arbitrary rank-two curves. The source formula screenshot was inaccessible; extracted proposition was checked, and no independent proof of the published sigma-function/height theorem is claimed.
+- Next: if useful, compute the valuation of the actual derived specialization via precise compatible constants, or pursue a genuinely new real reciprocity law. Do not equate satisfaction of H1–H6 for a previously certified rank-equality example with a proof of the general rank-two converse or BSD. No originality claim.
