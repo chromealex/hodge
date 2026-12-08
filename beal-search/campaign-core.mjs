@@ -1,6 +1,6 @@
 function root(n,e){if(n<0n)throw Error("negative root");let a=0n,b=1n;while(b**BigInt(e)<=n)b*=2n;while(b-a>1n){const m=(a+b)/2n;if(m**BigInt(e)<=n)a=m;else b=m;}return a;}
 
-function normalized(e){if(!Number.isInteger(e)||e<3||e>127)return false;if(e===4)return true;if(e%2===0)return false;for(let i=3;i*i<=e;i+=2)if(e%i===0)return false;return true;}
+function normalized(e){if(!Number.isInteger(e)||e<3||e>1021)return false;if(e===4)return true;if(e%2===0)return false;for(let i=3;i*i<=e;i+=2)if(e%i===0)return false;return true;}
 
 function orders(s){return [...new Set(s.map((_,i)=>[...s.filter((_,j)=>i!==j).sort((a,b)=>a-b),s[i]].join(",")))].map(s=>s.split(",").map(Number));}
 

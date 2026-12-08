@@ -27,7 +27,7 @@ case '--binary':binary=resolve(take());break;
 case '--catalog':catalog=resolve(take());break;
 default:throw Error('unknown option '+a);
 }}
-if(!Number.isInteger(maxExp)||maxExp<3||maxExp>127||![workers,shard].every(Number.isSafeInteger)||!(maxJobs===Infinity||Number.isSafeInteger(maxJobs)))throw Error('invalid numeric option');
+if(!Number.isInteger(maxExp)||maxExp<3||maxExp>1021||![workers,shard].every(Number.isSafeInteger)||!(maxJobs===Infinity||Number.isSafeInteger(maxJobs)))throw Error('invalid numeric option');
 if(!signatures.length){const e=Array.from({length:maxExp-2},(_,i)=>i+3).filter(normalized);for(let i=0;i<e.length;i++)for(let j=i;j<e.length;j++)for(let k=j;k<e.length;k++)signatures.push([e[i],e[j],e[k]]);}
 const records=JSON.parse(readFileSync(catalog,'utf8')).records;
 const plan=build(signatures,n,budget,max,records,reuse);

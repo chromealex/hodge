@@ -180,7 +180,7 @@ int main(int argc,char** argv) {
         for(int q=1;q<argc;q++) {
             std::string s=argv[q];auto arg=[&](){if(++q>=argc)throw std::runtime_error("missing argument");return std::string(argv[q]);};
             if(s=="--limit")o.n=parse(arg());
-            else if(s=="--signature"){for(int& e:o.e){Z v=parse(arg());if(v<2||v>127)throw std::runtime_error("exponent must be 2..127");e=v.convert_to<int>();}}
+            else if(s=="--signature"){for(int& e:o.e){Z v=parse(arg());if(v<2||v>1021)throw std::runtime_error("exponent must be 2..1021");e=v.convert_to<int>();}}
             else if(s=="--ordered")o.ordered=true;
             else if(s=="--plain")o.plain=true;
 #ifdef BEAL_SCREEN

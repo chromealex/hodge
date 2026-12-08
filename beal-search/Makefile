@@ -34,3 +34,7 @@ beal-metal: src/beal_big.cpp src/screen.hpp src/screen_search.hpp src/screen_met
 	$(METAL_CXX) $(CPPFLAGS) $(CXXFLAGS) -DBEAL_SCREEN -DBEAL_METAL -fobjc-arc src/beal_big.cpp src/screen_metal.mm -framework Metal -framework Foundation -o $@
 test-metal: beal-big beal-metal
 	python3 tests/test_screen.py --metal
+
+.PHONY: test-infinite
+test-infinite: beal-big beal-screen
+	python3 tests/test_infinite_search.py

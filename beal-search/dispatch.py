@@ -268,7 +268,7 @@ def main():
     if any(v is not None for v in window) and (not args.big or not args.ordered or len(args.signature) != 1 or any(v is not None and v < 1 for v in window)):
         p.error('explicit windows require --big --ordered, one signature and positive endpoints')
     if not (1 <= args.limit and (args.big or args.limit <= 10**36) and args.shard_size > 0 and args.workers > 0
-            and all(2 <= e <= 127 for s in args.signature for e in s)
+            and all(2 <= e <= (1021 if args.big else 127) for s in args.signature for e in s)
             and (args.max_new_shards is None or args.max_new_shards >= 0)
             and (args.timeout is None or math.isfinite(args.timeout) and args.timeout > 0)):
         p.error('invalid bounds')

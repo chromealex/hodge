@@ -100,7 +100,7 @@ with tempfile.TemporaryDirectory() as d:
     verify=dispatch('--verify-only');assert verify['new_shards']==0 and verify['hits']==full['hits']
     dispatch('--inner-start',str(b),code=2)
 CHECKS.append('big dispatcher window, resume, verify and identity')
-for flags in [('--limit','0'),('--signature','2','3','128'),('--inner-start','0'),('--inner-start','2'),('--ordered','--inner-start','9','--inner-end','2'),('--ordered','--outer-end','99999999999999999999999')]:
+for flags in [('--limit','0'),('--signature','2','3','1022'),('--inner-start','0'),('--inner-start','2'),('--ordered','--inner-start','9','--inner-end','2'),('--ordered','--outer-end','99999999999999999999999')]:
     assert subprocess.run([str(ROOT/'beal-big'),*flags],capture_output=True).returncode==2
 CHECKS.append('six invalid-input cases')
 print(json.dumps({'status':'PASS','differential_runs':count,'large_window_oracles':18,'checks':CHECKS},indent=2))

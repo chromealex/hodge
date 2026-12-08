@@ -1,0 +1,9 @@
+{
+  "status": "PASS_PLANNER_FUNCTIONS_ONLY",
+  "coverage_cells": 2586,
+  "tiles": 9044,
+  "tiling_cases": 864,
+  "growth_cases": 5,
+  "full_scheduler_and_cpp_tests": "NOT_RUN",
+  "execution": "Linux Python standalone transferred planner functions, matching integer-root algorithm"
+}
