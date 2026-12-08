@@ -1,0 +1,26 @@
+import {Q,cmp,mul} from "./two-plaquettes.mjs";
+import {flatWeights} from "./weighted-finite-size.mjs";
+import {rat,nn,unit,count,sum,tapered,criterion,pairLower,obstruction,geometryAudit,pairGeometry,operatorAudit,verify} from "./diffusive-finite-size.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n);
+ T("flat l2",()=>{const c=tapered(2n);return eq(c.aggregateTransferFactor,o)&&eq(c.aggregateThresholdAtUnitAngle,flatWeights(2n).pairPenalty)});
+ T("aggregate improves min-weight",()=>cmp(tapered(64n).aggregateTransferFactor,tapered(64n).transferFactor)>0);
+ T("diffusive threshold",()=>{const c=tapered(1024n);return cmp(mul(Q(1024n**2n),c.aggregateThresholdAtUnitAngle),Q(226n))<0&&cmp(mul(Q(1024n**2n),c.aggregateThresholdAtUnitAngle),Q(220n))>0});
+ T("nonvanishing factor",()=>{const c=tapered(1024n);return cmp(c.aggregateTransferFactor,Q(59n,100n))>0&&cmp(c.aggregateTransferFactor,Q(61n,100n))<0});
+ T("universal lower",()=>eq(tapered(10n).universalScalarWeightThresholdLowerAtUnitAngle,Q(6n,11n)));
+ T("zero input",()=>eq(criterion(64n,z,o).globalGapLower,z));
+ T("commuting limit",()=>eq(criterion(64n,o,z).globalGapLower,o));
+ T("improved actual same weights",()=>cmp(criterion(64n,Q(1n,10n),o).rawLower,criterion(64n,Q(1n,10n),o).oldSameWeightsRawLower)>0);
+ T("pair cold lower",()=>eq(pairLower(Q(100n)).rawUniformPairAngleLower,Q(197n,200n)));
+ T("pair small beta lower",()=>eq(pairLower(Q(1n)).rawUniformPairAngleLower,z));
+ T("universal comparison at cold angle",()=>obstruction(1024n,Q(100n)).universalComparisonStrict);
+ T("explicit limit only",()=>!obstruction(64n,Q(100n)).finiteBetaLocalUpperCertified);
+ T("geometry l2",()=>geometryAudit(3,2).verified);
+ T("geometry l4",()=>geometryAudit(5,4).verified);
+ T("pair L4",()=>pairGeometry(4).verified);
+ T("pair L5",()=>pairGeometry(5).verified);
+ T("noncommuting operator",()=>operatorAudit().verified);
+ T("certificate replay",()=>verify(64n,o,Q(1n,2n),1n,criterion(64n,o,Q(1n,2n))));
+ T("tamper",()=>{const c=criterion(64n,o,o);c.fullYangMillsGapCertified=true;return !verify(64n,o,o,1n,c)});
+ T("invalid",()=>[()=>tapered(1n),()=>criterion(4n,o,Q(2n)),()=>pairLower(Q(-1n)),()=>pairGeometry(3),()=>obstruction(2n,o)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));

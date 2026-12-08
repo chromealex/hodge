@@ -1,0 +1,11 @@
+import {Q} from "./two-plaquettes.mjs";
+import {tapered,criterion,pairLower,obstruction,geometryAudit,pairGeometry,operatorAudit} from "./diffusive-finite-size.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="weights"&&[1,2].includes(v.length))out=tapered(v[0],v[1]);
+else if(cmd==="criterion"&&[5,6].includes(v.length))out=criterion(v[0],Q(v[1],v[2]),Q(v[3],v[4]),v[5]);
+else if(cmd==="pair"&&v.length===2)out=pairLower(Q(...v));
+else if(cmd==="obstruction"&&[3,4].includes(v.length))out=obstruction(v[0],Q(v[1],v[2]),v[3]);
+else if(cmd==="geometry"&&[2,3].includes(v.length))out=geometryAudit(...v.map(Number));
+else if(cmd==="audit"&&!v.length)out={pair:pairGeometry(4),geometry:geometryAudit(5,4),operator:operatorAudit(),comparison:obstruction(1024n,Q(100n))};
+else throw Error("weights L [H] | criterion L GAMMA_NUM GAMMA_DEN RHO_NUM RHO_DEN [H] | pair BETA_NUM BETA_DEN | obstruction L BETA_NUM BETA_DEN [H] | geometry TORUS L [H] | audit");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
