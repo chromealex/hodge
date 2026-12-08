@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "model": "864a1",
+  "precisionBits": [
+    16,
+    18
+  ],
+  "components": 5,
+  "componentDegrees": [
+    8,
+    4,
+    4,
+    8,
+    4
+  ],
+  "squareStatuses": [
+    "SQUARE",
+    "NONSQUARE_UNIT",
+    "NONSQUARE_UNIT",
+    "SQUARE",
+    "NONSQUARE_UNIT"
+  ],
+  "splitPlaces": 2,
+  "ambientDimension": 4,
+  "imageDimension": 2,
+  "rows": [
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      2
+    ]
+  ],
+  "rref": [
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "valuationProjectionRank": 0,
+  "linearCombinations": 9,
+  "trials": 193,
+  "roots": 193,
+  "usable": 382,
+  "fullOutputHashes": {
+    "fields.json": "d564cbca008b6daeff14b940f3ba26251b0d8596d24938a95a947984a269ff84",
+    "squares.json": "8ea414ebaaf7c06d27d66aa491ea470cfb641f3ee3bbe8e0ae288c0d47505641",
+    "image.json": "a87cb71b9637e836dab01b7888439fa39d02c928ec0f4b96cfddac37790cd80c",
+    "fields-replay.json": "2be7f642887cdc59d3f99ddf9ece5b4d09456282fd83067e8775757ab76fa6f3",
+    "squares-replay.json": "9e9fc40862e3686c79ef5efd20258ad04aae0b5f49c6294befe40d23ddeeb827",
+    "image-replay.json": "f330e4504e67b7439a832f3a9a9ec7c07299a7b9fe9d83868ffa6212d6847ddf"
+  },
+  "supportAbove3": {
+    "M": 1,
+    "L": 2
+  },
+  "globalAmbientFormula": "15 + relative S-class 3-rank",
+  "globalSelmer": "NOT_COMPUTED"
+}
