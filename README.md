@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–322)
+## Current result (stages 1–324)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -314,6 +314,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Galois trace of hypothetical algebraic Hodge projectors (stages 319–320):** conjugate normalized de Rham vectors differ in the radical F^1. Their averaged projector A satisfies A^2=E_mu and A=E_mu+N with N^2=E_mu N=N E_mu=0. The mean projector preserves Hodge types iff the original normalized ratios are rational. For totally real line fields idempotence is equivalent to descent; non-totally-real Eisenstein fixtures show failure in general, and centered moments through the field degree give a sharp descent test. No actual algebraicity, total reality, ordinary-to-absolute bridge or Hodge rank improvement. Exact audit PASS. See [stage 320 handoff](docs/handoff-stage320.md).
 
 - **Signature-sensitive projector descent (stages 321–322):** the rational model gives a real embedding of a hypothetical algebraic line field, not total reality. With s complex pairs and affine dimension r, the trace defect rank is >=max(0,r-s,2r-(d-1)); some centered moment is nonzero by min(d,2 max(1,s-r+2)) for a nonrational pair. Explicit nilpotent flag-preserving isometries show the abstract filtration and norm cannot bound the field degree. No actual algebraicity, trace idempotence, absoluteness or Hodge rank improvement. Exact audit PASS. See [stage 322 handoff](docs/handoff-stage322.md).
+
+- **Algebraic conifold limit and square-root departure (stages 323–324):** quadratic base change and blowup of all 1296 nodes give exceptional Q4 components; their two plane-ruling differences survive the weight-four spectral sequence and span the invariant deck-odd rational Tate line after averaging. The pure limiting middle line is v, while its normalized real smoothing has exact form v+s U(s^2), U(0) nonzero and of negative norm. The flat limit vector is not Hodge on nearby smooth fibers, and hypothetical rational line height grows at least as a constant times (1-c)^(-1/2). No marked-point rank or ordinary-to-absolute bridge. Exact audit PASS. See [stage 324 handoff](docs/handoff-stage324.md).
 
 ## Reproduce
 
