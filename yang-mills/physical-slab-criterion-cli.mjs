@@ -1,0 +1,12 @@
+import {Q} from "./two-plaquettes.mjs";
+import {gaugeSweep,strong,slabGap,slabTarget,bridgeCov,binaryAudit,geometryAudit} from "./physical-slab-criterion.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="gauge"&&v.length===5)out=gaugeSweep(Q(v[0],v[1]),Q(v[2],v[3]),v[4]);
+else if(cmd==="strong"&&v.length===4)out=strong(Q(v[0],v[1]),Q(v[2],v[3]));
+else if(cmd==="slab"&&v.length===5)out=slabGap(Q(v[0],v[1]),v[2],Q(v[3],v[4]));
+else if(cmd==="target"&&v.length===5)out=slabTarget(Q(v[0],v[1]),Q(v[2],v[3]),v[4]);
+else if(cmd==="bridge"&&v.length===3)out=bridgeCov(Q(v[0],v[1]),Number(v[2]));
+else if(cmd==="binary"&&v.length===3)out=binaryAudit(Q(v[0],v[1]),Number(v[2]));
+else if(cmd==="geometry"&&v.length===4)out=geometryAudit(v.map(Number));
+else throw Error("gauge GAMMA_NUM GAMMA_DEN A_NUM A_DEN COLORS | strong BETA_NUM BETA_DEN A_NUM A_DEN | slab GAMMA_NUM GAMMA_DEN M A_NUM A_DEN | target E_NUM E_DEN A_NUM A_DEN M | bridge|binary R_NUM R_DEN M | geometry L0 L1 L2 T");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));

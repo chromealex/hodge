@@ -1,0 +1,26 @@
+import {Q,cmp} from "./two-plaquettes.mjs";
+import {rat,nn,pos,unit,count,sum,sqrtLower,gaugeSweep,strong,slabWeight,blockUpper,slabGap,slabTarget,verifySlab,bridgeCov,binaryAudit,geometryAudit} from "./physical-slab-criterion.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n);
+ T("gauge invariant sweep coefficient",()=>eq(gaugeSweep(o,o).parallelDeficitLower,Q(1n,24700n)));
+ T("gauge sweep zero input",()=>eq(gaugeSweep(z,o).physicalGapLower,z));
+ T("unfixed strong threshold",()=>strong(Q(19n,100n),o).actualStrongCouplingInput);
+ T("unfixed strong outside interval",()=>!strong(Q(1n,5n),o).actualStrongCouplingInput);
+ T("Dirichlet inverse sum m1",()=>eq(slabWeight(1n),Q(1n,2n)));
+ T("Dirichlet inverse sum m4",()=>eq(slabWeight(4n),Q(10n)));
+ T("zero ratio upper finite",()=>eq(blockUpper(z,4n).varianceUpper,Q(16n)));
+ T("exact single bridge",()=>eq(bridgeCov(Q(1n,2n),1).linearResidualVariance,Q(3n,5n)));
+ T("exact four-slice bridge",()=>bridgeCov(Q(3n,4n),4).verified);
+ T("zero ratio bridge exact",()=>eq(bridgeCov(z,5).linearResidualVariance,Q(5n)));
+ T("slow bridge",()=>bridgeCov(Q(999n,1000n),8).verified);
+ T("binary exact conditional",()=>binaryAudit(Q(3n,4n),5).verified);
+ T("binary m1 equality",()=>eq(binaryAudit(Q(1n,2n),1).actualConditionalVariance,Q(3n,5n)));
+ T("target scale",()=>eq(slabTarget(o,Q(1n,100n),1n).requiredSlabGapLower,Q(1n,19800n)));
+ T("target inversion safe",()=>{const a=Q(1n,100n),t=slabTarget(o,a,3n),c=slabGap(t.requiredSlabGapLower,3n,a);return cmp(c.physicalGapLower,o)<=0&&cmp(c.physicalGapLower,Q(999n,1000n))>0});
+ T("zero slab input",()=>eq(slabGap(z,3n,o).physicalGapLower,z));
+ T("longer block at same gamma weaker",()=>cmp(slabGap(o,10n,o).physicalGapLower,slabGap(o,1n,o).physicalGapLower)<0);
+ T("4D extent two geometry",()=>geometryAudit([2,2,2,4]).verified);
+ T("4D odd rectangle",()=>geometryAudit([3,3,2,3]).verified);
+ T("tampering rejected",()=>{const c=slabGap(o,1n,o);c.fullYangMillsGapCertified=true;return !verifySlab(o,1n,o,c)});
+ T("invalid inputs",()=>[()=>gaugeSweep(o,o,20n),()=>slabGap(o,0n,o),()=>bridgeCov(o,3),()=>binaryAudit(o,3),()=>slabTarget(o,z,1n)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
