@@ -1,0 +1,10 @@
+# Stage 191 handoff
+
+Parent efe1dcf86933ceca20af8d060aa5b74c5ce0f7e3. Actual stationary temporal-gauge path augmented on every bond xi_t=sqrt(beta)(X_t+X_(t+1))+independent G_t. Likelihood cancels all temporal interactions; given internal observations finite interval slices independent, endpoints prior b=w h, interior pi_t ∝ w² exp(sqrt(beta)(xi_(t-1)+xi_t).U) Haar, true local spatial law with no unknown h. Larger observation windows add no information to central slice given adjacent observations; conditional product and separating-bond independence by factorization/martingale convergence. Given U, L=xi_-1,R=xi_0 iid. For physical f let h_f=(I+P)^-1 f; predictor A=Jh_f(L)+Jh_f(R), squared error exactly <f,(I-P)(I+P)^-1 f>. Conditional residual D_two<=that, normalized physical band <=tanh(aE/2)<=aE/2. Orthogonal residual to each adjacent bond by J(I+P)h_f=Jf; to all other single bonds via separating-bond independence. Optimal over closure additive single-bond functions, not necessarily full joint predictor. Explicit actual worst-exterior spatial conditional star four parallel x links at transverse 0,+y,-y,+z; all other links I, arbitrary linear observed fields compensate frozen spatial terms and realize Stage179 A=-(3/5)sum J_i,B_i=3/4 J_i. Exact two wells, D loss>=1/64, cap h=1/4096 loss<=30h<1/128, sign-center trial conditional gap<=4(8*4096³)^4 e^-beta/128; invariant contractible diagonal loop witness. Fixed prescribed exterior only; no actual rarity or global spectral upper. Extra two adjacent observations not single attenuated Y; Stage190 missing environment information remains uncontrolled. Next actual random-field law/collective estimate, not arbitrary exterior polynomial gap. All six global gates open; independent review needed.
+
+Tests 14/14 exact rational and geometry diagnostics in JS isolate with identical emitted functions. Full Node runner and CLI not executed; no Wilson integral, actual spectral computation or independent verification.
+
+Run:
+    node yang-mills/continuum-two-sided-latent-posterior-test.mjs
+    node yang-mills/continuum-two-sided-latent-posterior-cli.mjs 999 1000
+    node yang-mills/run-all.mjs
