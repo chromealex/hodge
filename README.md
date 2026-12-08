@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–158)
+## Current result (stages 1–160)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -160,6 +160,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Sharp Rodrigues saddle rate and actual boundary denominator obstruction (stages 155–156):** the positive base residual has nth-root limit ((1-sqrt(1-x^(1/5)))/(1+sqrt(1-x^(1/5))))^5. The pole-shift boundary admits a binomial expression whose 2- and 3-adic valuations on n=1+6^m imply an actual denominator lower rate at least 6^6. At x=27/125 this overwhelms the exact analytic decay along that subsequence for every clearing integer of the specified representation; at x=8/1331 the lower bound is inconclusive. No general obstruction to other subsequences or constructions, evaluated independence, or rank improvement. Exact audit PASS; no full regression. See [stage 156 proof](docs/handoff-stage156.md).
 
 - **Direct beta-log integral and analytic Wronskians (stages 157–158):** gamma reflection converts the Barnes generating series to an even sine quotient times logarithmic moments of one beta-product measure. Strict covariance monotonicity proves W(F_0,F_1),W(F_0,F_2)>0 on the full real interval. The remaining double-zero condition becomes two rational-function integrals on (0,1)^10 (the Wronskian on (0,1)^16), with all external special constants removed using a secant beta moment and log integrals. Exact quartic brackets show two sign changes at each marked point, not nonvanishing or irrationality. Exact Taylor/interval audit PASS; no full regression or rank improvement. See [stage 158 proof](docs/handoff-stage158.md).
+
+- **Direct divergence weights and global strict convexity (stages 159–160):** integration by parts transfers the first two theta derivatives to explicit rational beta-density weights, with integrable corner bounds. The earlier real-cycle/residue comparison excludes triple zeros of the even moment combinations throughout T>1; asymptotics and the stage-158 monotonicity imply strict convexity of T_4 as a function of T_2. Each fixed nonzero real coefficient triple has at most two zeros with multiplicity, and at most one double zero on the sheet. No rationality exclusion or rank improvement; exact algebra audit PASS, no full regression. See [stage 160 proof](docs/handoff-stage160.md).
 
 ## Reproduce
 
