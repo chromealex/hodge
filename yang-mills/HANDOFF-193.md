@@ -1,0 +1,10 @@
+# Stage 193 handoff
+
+Parent 717d7047547de2936dafe1f7c17c40b9ebe1cb34. Actual Stage191 two-sided spatial posterior, condition on Z=(L,R,U outside any deterministic F). Exact signed plaquette Hessian Re(P)|sum transported imaginary a_i|²-2Re[(sum cross(a_i,a_j))P], negative part <=3|Im P| sum |v_e|² when Re P>=0. Four incident spatial faces => lower -12c beta if chord<=c. Good environment |H_e|>=3beta, reference c_e=H_e/|H_e| on F and frozen elsewhere, touched ref chord<=1/16. Product round caps r=1/64: touched chord<=1/8, Hess V >=[3(1-r²/2)-12/8]beta I>=beta I. Mixed Hessian row <=12beta. On normalized TRUNCATED cap law, product Neumann Bochner identity gives ||Lu||²>=(beta+2) int |grad u|², sum ||L_e u||²<=[1+12beta/(beta+2)]||Lu||² by mixed block bound. Coordinate Neumann core via unweighted product eigenbasis and fixed-parameter drift relative bound, centered range dense. E_e L_e u=0, Cauchy-Schwarz with arbitrary centered f => actual cap-restricted rate-one heatbath gap >=(beta+2)/(13beta+2)>=1/13, diffusion gap>=beta+2. No full measure gap. Actual band mass: s=1/64, |H/beta-4U|>s implies temporal defect >=s²/18 (either bond) or noise norm>=sqrt(beta)s/3; Stage192 p_t=4e^-beta s²/144, independent N(0,2I4) p_g=4e^-beta s²/72, weighted failure<=4p_t+4q+p_g. Otherwise |c-U|<=s/2, in cap; actual touched spatial chords<=1/32 ensure ref<=1/16. Stage61 p_s=e^(aE+C_ent-alpha/2048), beta>=8 extents divisible4. Union for m free links bad env or cap exit mass<=min(1,m[4p_t+4min(1,aE)+p_g+4p_s]). Not relative excluded energy and not spatial-volume uniform when m grows. Need genuine cap repair/latent collective variance, no weak-coupling physical gap or global gates closed. Independent review needed incl inherited estimates.
+
+Tests 11/11 exact rational and geometry diagnostics in JS isolate with identical emitted functions. Full Node runner and CLI not executed; no Wilson integral, actual heatbath spectrum or independent verification.
+
+Run:
+    node yang-mills/continuum-posterior-cap-coercivity-test.mjs
+    node yang-mills/continuum-posterior-cap-coercivity-cli.mjs 1000000000 1 16 1 10000000000 6 1
+    node yang-mills/run-all.mjs
