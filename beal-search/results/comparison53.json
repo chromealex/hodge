@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "D4ProjectionChecks": 5,
+  "coordinateSubspaceProfiles": 32,
+  "originalOrdinaryLocalImageDimension": 17,
+  "relaxedOrdinaryLocalImageDimension": 19,
+  "originalObstructionDimension": 15,
+  "relaxedObstructionDimension": 13,
+  "maximumObstructionRankLoss": 2,
+  "numericalGlobalRankComputed": false
+}
