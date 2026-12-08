@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "bound": 600,
+  "primitiveTriples": 54750,
+  "trivial": 1,
+  "oddGcdOne": 54738,
+  "oddGcdTwo": 11,
+  "witnessChecks": 547490,
+  "exceptionalOnly": 9,
+  "normalFormChecks": 164247
+}
