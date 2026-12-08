@@ -1,0 +1,23 @@
+import {Q,cmp,add} from "./two-plaquettes.mjs";
+import {rat,nn,pos,targetRatio,count,ceilQ,sum,precision,twistCount,plan,freeEnergy,strong,classify,bracket,stepMatching,polynomialMeanBudget,binaryAudit} from "./twist-scale-setting.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n);
+ T("one twist area",()=>plan(o,4n,1n,Q(1n,8n)).A===16n);
+ T("three twist area",()=>plan(o,4n,7n,o).A===48n);
+ T("error budget",()=>{const p=plan(Q(10n),4n,1n,Q(1n,100n));return cmp(add(p.quadratureWidthUpper,p.meanUncertaintyWidthUpper),p.eps)<=0});
+ T("zero beta",()=>eq(freeEnergy(z,1n,[[z,z],[z,z]]).upper,z));
+ T("constant slope exact",()=>{const c=freeEnergy(o,1n,[[Q(1n,2n),Q(1n,2n)],[Q(1n,2n),Q(1n,2n)]]);return eq(c.lower,o)&&eq(c.upper,o)});
+ T("monotone tightening",()=>{const c=freeEnergy(o,1n,[[z,Q(1n,2n)],[Q(-1n,2n),o],[Q(1n,2n),o]]);return eq(c.tightenedNodes[1][0],z)});
+ T("convex diagnostic",()=>binaryAudit().verified);
+ T("zero beta twist ratio",()=>eq(strong(z,4n).twistedToUntwistedRatioLower,o));
+ T("strong nontrivial bracket side",()=>cmp(strong(Q(1n,1000n),4n).twistedToUntwistedRatioLower,Q(1n,2n))>0);
+ T("outside subcritical no claim",()=>!strong(o,4n).subcritical&&eq(strong(o,4n).twistedToUntwistedRatioLower,z));
+ T("large size safe dyadic",()=>strong(Q(1n,1000n),10000n).twistedToUntwistedRatioLower[0]>0n);
+ T("target above",()=>classify({lower:z,upper:Q(1n,2n)},Q(1n,2n)).status==="ratio-above-target");
+ T("target below",()=>classify({lower:o,upper:Q(2n)},Q(1n,2n)).status==="ratio-below-target");
+ T("target unresolved",()=>classify({lower:z,upper:o},Q(1n,2n)).status==="unresolved");
+ T("nonmonotone bracket",()=>{const c=bracket([{beta:o,lower:z,upper:Q(1n,2n)},{beta:Q(2n),lower:o,upper:Q(2n)},{beta:Q(3n),lower:z,upper:Q(1n,2n)}],Q(1n,2n));return c.existenceCertified&&!c.uniqueRootCertified&&eq(c.bracket.width,o)});
+ T("step matching",()=>{const c=stepMatching(4n,o,{lowerBeta:Q(2n),upperBeta:Q(21n,10n)},{lowerBeta:Q(23n,10n),upperBeta:Q(24n,10n)});return eq(c.bareBetaIncrementLower,Q(1n,5n))&&eq(c.bareBetaIncrementUpper,Q(2n,5n))&&eq(c.a2L,Q(1n,8n))});
+ T("positive integration budget",()=>{const c=polynomialMeanBudget(o,4n,1n,8n);return c.firstOmittedDegree===24n&&c.P===1536n});
+ T("invalid inputs",()=>[()=>plan(o,2n,1n,o),()=>freeEnergy(o,1n,[[o,o],[z,z]]),()=>classify({lower:z,upper:o},o),()=>polynomialMeanBudget(o,4n,0n,8n),()=>stepMatching(4n,o,{}, {})].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
