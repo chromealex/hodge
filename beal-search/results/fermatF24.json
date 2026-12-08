@@ -1,0 +1,251 @@
+{
+  "status": "PASS",
+  "q": 31,
+  "total": 892800,
+  "plus": 29729,
+  "minus": 29729,
+  "both": 992,
+  "union": 58466,
+  "byDet": [
+    {
+      "det": 1,
+      "total": 29760,
+      "plus": 961,
+      "minus": 961,
+      "both": 0,
+      "union": 1922
+    },
+    {
+      "det": 2,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 3,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 4,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 5,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 6,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 7,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 8,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 9,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 10,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 11,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 12,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 13,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 14,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 15,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 16,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 17,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 18,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 19,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 20,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 21,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 22,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 23,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 24,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 25,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 26,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 27,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 28,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 29,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 0,
+      "union": 1984
+    },
+    {
+      "det": 30,
+      "total": 29760,
+      "plus": 992,
+      "minus": 992,
+      "both": 992,
+      "union": 992
+    }
+  ]
+}

@@ -1,3 +1,3 @@
-# HANDOFF-F23 (partial)
+# HANDOFF-F23
 
-Corrected F22 presentation for order-two elliptic points: S-fixed symbols vanish in odd characteristic. Sparse pivot reduction. Actual audit for L=641 saved; remaining levels not yet certified. No full signature excluded, BNF untouched.
+Completed four remaining levels, all 92 systems excluded. Correct S-fixed symbol treatment, sparse row reduction; four separate successful runs after aggregate timeout. Singleton prime >1000 under F21 assumptions. No full signature excluded, BNF untouched.
