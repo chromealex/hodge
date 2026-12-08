@@ -1,0 +1,3 @@
+# HANDOFF-F37
+
+Removed the F36 parity hypothesis in the weight-two branch. Track e mod p, e mod q and nonzero t=v_p(A) mod q; exact local q^2 and conditional F32/F33 restrictions, auxiliary power characters and shared Hecke kernels. Preserve joint coefficient tuples at primes with both characters active and permit both bad-reduction signs. Excluded 514/552 (even A), 516/552 (even B), 472/552 (even C), 472/552 for all placements; 80 pairs remain, 42 only even C. Unknown L unbounded. q|v_q(ABC) still required. No entire Beal signature excluded. JS audit executed, standalone Node/Sage not run; Mac BNF untouched.
