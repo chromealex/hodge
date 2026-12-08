@@ -1,0 +1,3 @@
+# HANDOFF-56
+
+Exact norm-minus-one element h=(A_P-s)/(2*(v-3*omega)) has div(h)=k2*Q0-k3*D0, with (k2,k3)=(3,3),(9,3),(9,1) for a1,b1,c1. Gives explicit fractional ideals I with I^3=(h)^(-1) for a1,b1; for b1 D modulo 3 is image of a particular actual 3-torsion class, and c1 actual [D0]=9[Q0]. Do not cancel 3 in class group; a1,b1 D remain unresolved. No new ordinary obstruction or numeric rank. JS audit executed, standalone Node and new local/GP engines not run. Next compute I modulo cubes or certify D via unramified characters, and obtain global compact ordinary inputs. Existing Mac computation untouched.
