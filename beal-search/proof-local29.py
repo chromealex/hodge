@@ -1,7 +1,7 @@
 import json,itertools,sys
 from derive29 import construct
 
-def audit(bits=30,depth=3):
+def audit(bits=30,depth=3,localizer=None):
  m=3**bits; big=m*9; dg=construct(bits+7); g=dg['uniformizerPolynomial']; assert dg['precision']>=bits+2
  z=(0,0); o=(1,0); w=(0,1)
  def aa(a,b,mod=m):return ((a[0]+b[0])%mod,(a[1]+b[1])%mod)
@@ -141,6 +141,8 @@ def audit(bits=30,depth=3):
    rv=val(sub(mul(y,y),a));assert rv>2*val(y) and rv>100
   return y,rv
  s,sv=sqrt(mul(delta,sub(scale(omega,3),one)));assert s is not None
+ if localizer is not None:
+  return localizer(v,omega,s,one,Z,n,mul,add,sub,char,val,min(sv-val(s),6*bits-12),6,10)
  def curve(x):
   x2=mul(x,x);x3=mul(x2,x);xx=add(x2,x)
   N=sub(mul(v,sub(sub(x3,scale(x,3)),one)),scale(xx,9));D=add(sub(add(x3,scale(x2,3)),one),mul(v,xx));return N,D,mul(delta,add(powe(add(N,scale(D,2)),2),scale(powe(D,2),4)))

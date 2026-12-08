@@ -1,7 +1,7 @@
 import json,itertools,sys
 F=[1,12,78,312,819,1248,494,-2340,-4719,-2392,4212,4992,-208,11904,-14400]
 
-def audit(bits=24,depth=6,replay=None):
+def audit(bits=24,depth=6,replay=None,localizer=None):
  m=3**bits
  def add(a,b):return ((a[0]+b[0])%m,(a[1]+b[1])%m)
  def neg(a):return (-a[0]%m,-a[1]%m)
@@ -79,6 +79,8 @@ def audit(bits=24,depth=6,replay=None):
   b=a
   for i in range(n):b=divpi(b)
   return (n%3,)+lookup[res(b,4)]
+ if localizer is not None:
+  return [localizer(v,o,s,one,zero,c,mul,add,sub,char,val,min(val(sub(sq(s),mul(delta,sub(scale(o,3),one))))-val(s),2*bits-4),2,4) for o,s in zip(ws,ss)]
  def rank(rows):
   a=[list(r) for r in rows];k=0
   for j in range(8):
