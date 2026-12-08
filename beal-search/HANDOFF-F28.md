@@ -1,0 +1,3 @@
+# HANDOFF-F28
+
+For each fixed odd residual characteristic m>=5 and fixed support S, primitive additive triples reduce to finitely many diagonal Fermat curves, genus (m-1)(m-2)/2, hence finite by Faltings. Two-prime support graph locally finite but no effective uniform bound. For R_m={3}, e>=4 forces weight m+1 at level 3 or6, U3=+/-1. Complete level-six cusp basis exact audit excludes R31={3} at U3 and T5; eight other tested characteristics have surviving profiles. Thus in a Beal union {3,L} containing exponent31, R31 must contain L. No entire signature or all two-prime supports excluded. JS audit executed, standalone Node/Sage not run; BNF untouched.
