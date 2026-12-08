@@ -1,0 +1,11 @@
+import {Q} from "./two-plaquettes.mjs";
+import {capBudget,roughness,packedRoughness,geometryAudit,integratedPlan,finiteAudit} from "./broad-fluctuations.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="cap"&&v.length===9)out=capBudget(Q(v[0],v[1]),Q(v[2],v[3]),Q(v[4],v[5]),Q(v[6],v[7]),v[8]);
+else if(cmd==="rough"&&v.length===8)out=roughness(Q(v[0],v[1]),v[2],Q(v[3],v[4]),Q(v[5],v[6]),v[7]);
+else if(cmd==="packed"&&v.length===10)out=packedRoughness(Q(v[0],v[1]),v.slice(2,5),Q(v[5],v[6]),Q(v[7],v[8]),v[9]);
+else if(cmd==="geometry"&&v.length===3)out=geometryAudit(v.map(Number));
+else if(cmd==="integrate"&&v.length===9)out=integratedPlan(Q(v[0],v[1]),v[2],Q(v[3],v[4]),Q(v[5],v[6]),Q(v[7],v[8]));
+else if(cmd==="audit"&&!v.length)out=finiteAudit();
+else throw Error("cap BETA_NUM BETA_DEN DELTA2_NUM DELTA2_DEN A_NUM A_DEN E_NUM E_DEN POWER | rough BETA_NUM BETA_DEN M A_NUM A_DEN E_NUM E_DEN POWER | packed BETA_NUM BETA_DEN L0 L1 L2 A_NUM A_DEN E_NUM E_DEN POWER | geometry L0 L1 L2 | integrate BETA_NUM BETA_DEN M A_NUM A_DEN E_NUM E_DEN OBS_NORM_NUM OBS_NORM_DEN | audit");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
