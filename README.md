@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–138)
+## Current result (stages 1–140)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -140,6 +140,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Exact conifold jump and pointwise imaginary-part independence (stages 135–136):** the 3/2 Frobenius solution and Stirling/Abelian limit give Im G_j proportional to j!/(6^j Gamma((j+1)/6)^6). Thus R is recovered from the imaginary-part ratio and Chudnovsky gives Qbar-linear independence of all five unscaled imaginary parts at both test points. The Betti gamma normalization cancels these powers, so no Hodge rank follows. Polarization and stage-134 rank give exact rational restrictions c1=2c3=c2+c4 and two gamma-free real ratios whose rationality is unresolved. Exact weight and Fourier checks PASS; no full regression. See [stage 136 proof](docs/handoff-stage136.md).
 
 - **Reciprocal Barnes connection and zeta(3)-free relation (stages 137–138):** a common repeated-pole Barnes expansion expresses the two real differences through even coefficients of a single Frobenius series at x=1/z inside |x|<1. Certified nonzero Wronskians force the fourth-period coefficient of a hypothetical Hodge relation to be nonzero. Expanding the gamma prefactor and eliminating zeta(3) gives a necessary nontrivial special-value Wronskian relation in convergent G-series, log and pi, free of gamma constants and zeta(3). No pointwise independence theorem or ordinary rank improvement; exact interval PASS, no full regression. See [stage 138 proof](docs/handoff-stage138.md).
+
+- **Rational G-function embedding and Hermite–Pade construction (stages 139–140):** the stage-138 Wronskian triple is realized exactly at s=1 by three rational-coefficient G-functions analytic on |s|<2, by a split logarithm and Machin arctangent formula. Logarithmic monodromy proves functional linear independence over C(s). Exact integer type-I Padé systems at degrees 1–4 have evaluated row rank three at both fibers; an explicit determinant argument identifies the required height/remainder asymptotic bound. No such bound or independence of the fixed values proved; no ordinary rank improvement or full regression. See [stage 140 proof](docs/handoff-stage140.md).
 
 ## Reproduce
 
