@@ -1,0 +1,66 @@
+# BSD — eliminate the base Sha gluing correction for E34 over Q(sqrt(-111))
+
+Continuation of theory-rank-two-gluing-sha-capitulation.md at 2c968c8e. We give an exact rank-one cyclotomic primary-Sha certificate for the auxiliary twist E_3774, thereby eliminating the previously unknown base capitulation correction on the entire anticyclotomic tower of E_34 over F=Q(sqrt(-111)). We also derive an upper bound on the primitive Selmer multiplicities using the local norm comparison of Mazur–Rubin. This does not evaluate an archimedean rank-two leading term.
+
+## 1. Base input and point saturation
+
+Use the convention E_D:y^2=x^3-D^2*x. At 0cd6d314 the exact complex derivative certificate for D=3774=2*3*17*37 established analytic rank one, hence algebraic rank one and finite Sha by Gross–Zagier–Kolyvagin. At 15c9e70a the exact triangle parameters m=131072,n=106097,s=147736320 with m*n*(m^2-n^2)=3774*s^2 gave the rational point
+    P=(29097984/6241,92165022720/493039).
+The new height check independently verifies this point equation. At p=5 the good reduction group has order 8 (a_5=-2). The curve has no rational 5-torsion (prime-to-p reduction alone would not prove this at p=5; use the torsion-free formal group over Q_5 and the order-8 reduction). At l=19, a good prime, the independent finite-field count gives #E(F_19)=20, and P reduces to (6,13). Four times this point is (4,1), of exact order 5. If P were a multiple of 5 in E(Q), its reduction multiplied by 4 would vanish. Thus P is not divisible by 5. Since rank is one and there is no 5-torsion, P generates the full 5-adic Mordell–Weil lattice. No computation of its index at other primes is required.
+
+## 2. A short exact higher-precision sigma certificate
+
+Use Mazur–Stein–Tate, Computation of p-adic heights and log convergence, Documenta Math. Extra Volume Coates (2006), Theorem 1.3, equation (1.5) on printed p.588 and formula (1.1) on p.587, https://wstein.org/papers/pheight/pheight.pdf (Theorem 1.3 visually checked on PDF index 3). The ordinary sigma function is the unique odd integral series sigma(t)=t+... paired with a constant c satisfying
+    x+c = -(d/domega)^2 log sigma.
+For j=1728 and p split, c=0 and sigma(t)/t has no t^2 term. Here is a direct argument using the uniqueness theorem, avoiding a numerical approximation to the Katz Eisenstein series. Choose i in Z_5 with i^2=-1. The automorphism I:(x,y)->(-x,i*y) sends t=-x/y to i*t and pulls omega=dx/(2y) back to i*omega. The series sigma'(t)=sigma(i*t)/i is odd, integral and has leading coefficient 1. Applying the differential equation under pullback shows that its constant is -c, since (d/domega)^2 of a pullback acquires the factor i^2=-1 and x(i*t)=-x(t). Uniqueness gives sigma'=sigma and c=-c, hence c=0. In particular sigma has terms only of degrees 1 mod4: its t^3 coefficient vanishes, and all other coefficients are integral by the theorem. Thus for t in 5 Z_5,
+    log_5(sigma(t)/t) in 5^4 Z_5.
+This is the reason precision modulo 5^3 is possible without evaluating any nontrivial sigma coefficient. It is not true for a general ordinary curve with no such automorphism.
+
+Use R=8P. The new script rank-one-auxiliary-height-check.mjs checks three exact doublings and all actual connected or formal reductions at the bad primes 2,3,17,37. The equation is globally minimal by the even squarefree conductor argument from earlier stages. The square denominator d of x(R) and parameter t=-x(R)/y(R) satisfy v_5(t)=v_5(d)=1. Their exact units modulo 625 are respectively 309 and 9. Thus u=t/d mod625 is 451. In the MST normalization
+    h_5(P)=log_5(sigma(t)/d)/(5*64)
+          = log_5(u)/(5*64) mod125.
+For z=u^4-1 mod625, the formula log_5(u)=log(1+z)/4 applies. For every integer k>=4, k-v_5(k)-1>=3, so all terms of degree >=4 in log(1+z)/5 vanish modulo 125. Hence the exact residue is
+    h_5(P) = (z/5-z^2/(2*5)+z^3/(3*5))/(4*64) = 60 mod125.
+The script implements only exact BigInt rational arithmetic and modular inverses. This proves valuation 1 of h_5(P). The canonical normalized rank-one regulator in the leading-term theorem differs from h_5 by a prime-to-5 scalar: the usual self-pairing is -2*5*h_5 and the generator normalization divides by log_5(6), of valuation one. The valuation is therefore 1. Saturation from Section 1 proves this for the actual global free lattice, not just for the chosen point.
+
+## 3. Exact cyclotomic coefficient
+
+The script rank-one-auxiliary-symbol-check.mjs reuses the exact integer level-32 plus Manin vector from 46399f18 (it does not independently recompute the nullspace in that earlier proof). It twists by the primitive quadratic character of discriminant 4*3774=15096, with 4608 nonzero terms. The prior factor-16 period normalization at c7990147 applies to every positive even squarefree D, not just the two rank-two fixtures: the Gauss sum is 2 sqrt(D), the full Neron real period scales by 1/sqrt(D), and the base central quotient of y^2=x^3-x is 1/8. Thus the raw symbols B_D are sixteen times the Neron-normalized symbols. This factor is a 5-adic unit.
+
+The exact ordinary measure bins are computed modulo 5 and 25 using the compatible unit roots alpha=3 mod5, alpha=13 mod25 of X^2+2X+5. These are the trivial Teichmueller component bins for gamma=6, using the same binomial moments as 46399f18. The raw central symbol at 0 is zero by exact summation (as also follows from the sign). The moment formula is c1=sum j*bin_j mod p^r at level p^(r+1), since j is the exponent of the principal unit modulo p^r, and reduction modulo p^r makes the choice of lift immaterial. The executed raw moments (c0,c1,c2) are (0,0,0) mod5 and (0,5,15) mod25. The two bin distributions are compatible. Therefore the Neron-normalized c1 is 5 mod25, of exact valuation 1, and its augmentation order is exactly one. All 125 needed symbol evaluations use exact integer continued fractions and character arithmetic; the cache includes the central symbol. No floating-point L-value or numerical derivative is used.
+
+## 4. Primary Sha vanishes for the auxiliary twist
+
+The ordinary cyclotomic main conjecture for CM elliptic curves over Q is Rubin's theorem (Theorem 12.3, Invent. Math. 103 (1991), 25–68); the introduction of Pollack–Rubin, Ann. Math. 159 (2004), 447–464, https://math.bu.edu/people/rpollack/Papers/Main_conjecture_for_CM_elliptic_curves_at_ss_primes.pdf explicitly identifies the ordinary result. Use the ordinary algebraic leading-term theorem of Schneider and Perrin–Riou, as stated in Stein–Wuthrich, Algorithms for the arithmetic of elliptic curves using Iwasawa theory, Math. Comp. 82 (2013), 1757–1792, Theorem 6.1 (PDF index 19, printed p.1776, visually checked this turn), https://wstein.org/papers/mcom2649-iwasawa-alg.pdf. We do not apply the non-CM hypotheses of the computational examples in that paper; the leading-term theorem is the general ordinary one and Rubin supplies the equality of characteristic ideals here. At exact augmentation order and nondegenerate height its valuation formula is
+    v_5(c1) = v_5(epsilon_5) + v_5(Reg_gamma) + v_5(product c_l) 
+              + v_5(#Sha[5^infinity]) - 2 v_5(#E(Q)[5^infinity]).
+Here epsilon_5=(1-alpha^-1)^2 is a unit because alpha=3 mod5. All bad primes are additive potentially good and their rational Tamagawa numbers are prime to 5; torsion has no 5-part. Sections 1–3 give equality of the two remaining valuations at 1. Thus
+    Sha(E_3774/Q)[5^infinity]=0.
+This conclusion uses an established p-adic valuation theorem, not the conjectural rank-two equality of p-adic and real quotients. The previous complex rank-one certificate is an independent input.
+
+## 5. Exact cancellation throughout the anticyclotomic gluing formula
+
+Let E=E_34 and F=Q(sqrt(-111)). The twist by F is E_3774. The plus/minus idempotents of the quadratic extension on 5-primary cohomology and local conditions identify the two parts of Sha(E/F)[5^infinity] with those of E_34/Q and E_3774/Q. Restriction/corestriction and twisting give these isomorphisms because 2 is a unit on 5-primary groups. The plus part was shown zero at c7990147; Section 4 shows that the minus part is zero too. Hence
+    Sha(E_34/F)[5^infinity]=0.
+The previous local norm proof at 2c968c8e applies to every finite layer F_n and also to every adjacent local step: both primes over 5 are totally ramified with unchanged residue field F_5, order 8, and ordinary unit root 3 mod5; away from 5 extensions are unramified of 5-power degree with component groups of order prime to 5. The formal norm statement is Mazur–Rubin, Finding large Selmer rank via an arithmetic theory of local constants, Ann. Math. 166 (2007), 579–612, diagram (B.1), printed p.609, PDF index 30 visually rechecked this turn at https://annals.math.princeton.edu/wp-content/uploads/annals-v166-n2-p08.pdf. The capitulation kernel C_n is consequently zero for ALL n, and the formula of 2c968c8e is exact without its unknown correction:
+    H^1(G_n,E(F_n) tensor Z_5)=0,
+    J_n=5^(sum_(k=1)^n b_k),
+    R(L_n)=R(A_n) R(B_n)/5^(2 sum_(k=1)^n b_k).
+Here b_k are the true primitive Mordell–Weil multiplicities, not a rank prediction. The integral regulator convention is that of the preceding note (actual integral invariant and trace-zero free lattices, absolute real height). The base invariant lattice has rank 3 and J_n divides 5^(3n) since it is a subgroup of A_n/5^n A_n. In particular sum b_k<=3n. This exact formula removes the entire base-capitulation factor at once, not just on a finite sample. It does NOT prove that Sha(E/F_n)[5^infinity] vanishes at higher layers.
+
+## 6. Primitive Selmer multiplicities are 1 or 3
+
+There is a complementary upper bound on each primitive multiplicity, not just their sum. For k>=1 let A_k be the primitive cyclotomic abelian variety of Mazur–Rubin Definition 3.3 attached to F_k/F (the primitive factor of restriction of scalars), and R_k=Z_5[zeta_(5^k)], maximal ideal mathfrak p_k. Define d_k to be the R_k-corank of its 5-primary Selmer group. Equivalently d_k is the multiplicity over Q_5(zeta_(5^k)) of the primitive factor of the rationalized pro-5 Selmer module of E over F_k. This is a Selmer multiplicity, not necessarily a Mordell–Weil multiplicity b_k.
+
+Apply the local comparison Mazur–Rubin Proposition 5.2 and Proposition 4.4. The condition (7.1) in their proof of Theorem 7.3 is satisfied at every place here: the local norm for the top adjacent step F_k/F_(k-1) is onto by the local argument in Section 5, and if the prime splits at that step the norm from the product of completions is onto as well. These comparisons identify the two local Selmer subspaces of H^1(F_v,E[5]); norm surjectivity gives containment and self-duality gives equality. Consequently
+    Sel_mathfrak p_k(A_k/F) = Sel_5(E/F)
+under the canonical torsion identification of Proposition 4.1. We use this step of their proof, NOT Theorem 7.3 itself (which has a rank-one hypothesis and a stronger bad-prime splitting assumption). See printed pp.591,597, PDF indices 12,18, visually checked in this turn. Since E(F)[5]=0 and Section 5 gives Sha[5]=0, the right side is a 3-dimensional F_5-vector space. The torsion identification gives A_k(F)[mathfrak p_k]=0, and the corank inequality in that proof now yields d_k<=3. Proposition 5.2 also gives local parity defects zero; Theorem 6.4 shows d_k congruent to the base Selmer corank 3 mod2. Hence
+    d_k in {1,3},     b_k<=d_k<=3.
+No upper bound of one is claimed. In particular every finite layer has Selmer corank 3+sum_(k<=n) d_k*phi(5^k) between 5^n+2 and 3*5^n. This is an upper bound derived from the exact base Selmer group, independent of any higher-layer Sha finiteness. It does not impose oddness on b_k without knowing the divisible Sha contributions. The earlier conditional Heegner-derived lower bound for b_k is a distinct statement.
+
+## 7. Handoff and limits
+
+- Executed two new exact JS checks, for rank-one height and saturation, and for ordinary first coefficient. Both passed in the JavaScript execution environment. Verified the sigma uniqueness theorem, the algebraic leading-term theorem, and the local norm and Selmer comparison pages of Mazur–Rubin against actual PDFs. Other external input is the established Rubin theorem and previous exact rank and symbol certificates; no independent full proof audit.
+- Proved triviality of the auxiliary and full base 5-primary Sha, exact all-level cancellation of the capitulation correction, and the primitive Selmer multiplicity dichotomy.
+- No actual higher-layer gluing index computed as a number, since b_k are still unknown. No computation of the integral Heegner specialization, actual higher-layer Sha, rank-one generic primitive multiplicity, real leading coefficient, or full regulator. No full repository suite, external CAS cross-check or formal proof checker.
+- This is a concrete arithmetic improvement on the example whose complex rank was already known. Neither the general rank-two converse nor the archimedean derived-class formula follows. Next, if this approach is pursued, seek a rank-sensitive theorem excluding primitive Selmer multiplicity three at sufficiently high conductor and then an independent complex comparison; do not identify the Selmer bounds with bounds on analytic rank. No priority claim or general BSD proof.
