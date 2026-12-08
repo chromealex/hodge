@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–64)
+## Current result (stages 1–66)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -66,6 +66,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Motivated spin comparison candidate (stages 61–62):** the global invariant Hom line is a motivated subobject via the fixed-part theorem. Its square is trivial by the trace pairing and its fifth tensor power is trivial by determinant comparison. The normalized Dwork determinant is motivated by deformation from the smooth Fermat fiber; the spin determinant is trivial by symplectic tensor identities. Coprimality yields a motivated comparison on the relative smooth compactification locus, conditional on the stage-58 geometric identification. A proposed uniform resolution of the elliptic fiber product still needs review at the special fibers. No algebraic correspondence, ordinary Hodge-endomorphism exclusion, or new Hodge rank is claimed. See [stage 62 handoff and proof](docs/handoff-stage62.md).
 
 - **Relative boundary audit and special Hodge groups (stages 63–64):** a uniform relative resolution of the elliptic fiber product and smooth boundary normalization give a candidate motivated parabolic summand at every good parameter, including the two special fibers. The exact support/weight argument and earlier VHS comparison need independent review. Conditional on the existence of the last rational invariant Hodge vector, the split case has five possible Hodge group types, and the real quadratic case has only the full restriction of scalars SL2 or a two-dimensional quartic-CM norm-one torus. The unequal Hodge circle weights exclude diagonal SL2 and a one-dimensional torus in the real quadratic case. An equivalent period-plane rationality/quadratic-conjugacy criterion is given. Three finite checks passed; no rank improvement, general conjecture proof, or ordinary Hodge-endomorphism exclusion. See [stage 64 handoff](docs/handoff-stage64.md).
+
+- **Rational spin period coordinates (stages 65–66):** the Fermat period coefficients and Hodge bilinear relations determine the invariant polarization in the actual stage-36 rational cycle basis up to scale. An explicit Witt transformation and Clifford norm identity identify the spin endomorphism coordinates; the holomorphic spin line is recovered as a common kernel, and the real Hodge line yields complementary spin-plane projectors. Exact algebraic controls including Fermat and a real quadratic example were checked independently. The new interval pipeline for both special fibers has not yet been executed; no new height exclusion or Hodge rank is claimed. See [stage 66 handoff](docs/handoff-stage66.md).
 
 ## Reproduce
 
