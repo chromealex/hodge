@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–128)
+## Current result (stages 1–130)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -130,6 +130,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Rational-model weak absoluteness and restricted motivic fullness (stages 125–126):** the rational residue-functional chart on the z-model has coordinates [0:0:1:X:Y]. For a hypothetical rational invariant Hodge vector, weak Betti–de Rham absoluteness is equivalent to X,Y in Q and to unscaled Betti–de Rham absoluteness (all conjugates are signs by the norm). Algebraic nonrational coordinate pairs have exactly one conjugate (0,0) line. Algebraic de Rham descent would give a nonzero de Rham–Betti class with no motivated realization under the prior arithmetic exclusion; restricted Hom(1,M) fullness would exclude it, but remains conjectural. No bridge or special-value theorem proved, no pointwise rank improvement or regression. See [stage 126 proof and limitations](docs/handoff-stage126.md).
 
 - **Gamma-free bounded-degree G-function obstruction (stages 127–128):** reflection and duplication reduce the five Fermat normalization constants to rational multiples of powers of one gamma ratio. Eliminating that ratio from the two Hodge equations by a Sylvester resultant gives a necessary extra polynomial relation of degree <=8 in the five normalized hypergeometric solutions and their first derivatives, with coefficients in Q(zeta_6). An isotropic-pair orbit argument proves the resultant is nontrivial relative to the connected geometric SO(5) system. No pointwise nonvanishing theorem for either test fiber is obtained; density of generic values does not suffice. No period computation or regression. See [stage 128 proof](docs/handoff-stage128.md).
+
+- **Bombieri globality audit and local resultant obstruction (stages 129–130):** the theorem requires relations at all relevant convergence places and bounds heights rather than excluding a specified point. At p=5,11 the origin-series residues are A_j=1 and B_j=j; endpoint units and squarefree reduction of the coefficient polynomial imply local nonvanishing of the stage-128 resultant. Supports one or two cannot give local vanishing; three-term support has an exact norm-ratio condition with residue 1/4. Exact finite field checks PASS. These restrictions concern globality only, not the ordinary complex Hodge relation; no pointwise rank improvement or regression. See [stage 130 proof](docs/handoff-stage130.md).
 
 ## Reproduce
 
