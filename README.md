@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–136)
+## Current result (stages 1–138)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -138,6 +138,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Four-term Fourier exclusion at the physical gamma root (stages 133–134):** conjugation reduces support {0,1,3,4} to a real determinant of degree six in v=(128/9)*|q|^2. At q=t/R the elementary gamma lower bound and certified interval coefficients give positive determinant throughout v in [0,4/5] or [0,1/4], respectively. Thus every hypothetical rational invariant Hodge vector has full five-term Fourier support in the chosen basis. The determinant changes sign by v=1, so this is not universal nonvanishing of the four-term resultant for arbitrary conjugate-paired coefficients and roots. Full-support rationality and ordinary ranks remain open; exact interval PASS, no full regression. See [stage 134 proof](docs/handoff-stage134.md).
 
 - **Exact conifold jump and pointwise imaginary-part independence (stages 135–136):** the 3/2 Frobenius solution and Stirling/Abelian limit give Im G_j proportional to j!/(6^j Gamma((j+1)/6)^6). Thus R is recovered from the imaginary-part ratio and Chudnovsky gives Qbar-linear independence of all five unscaled imaginary parts at both test points. The Betti gamma normalization cancels these powers, so no Hodge rank follows. Polarization and stage-134 rank give exact rational restrictions c1=2c3=c2+c4 and two gamma-free real ratios whose rationality is unresolved. Exact weight and Fourier checks PASS; no full regression. See [stage 136 proof](docs/handoff-stage136.md).
+
+- **Reciprocal Barnes connection and zeta(3)-free relation (stages 137–138):** a common repeated-pole Barnes expansion expresses the two real differences through even coefficients of a single Frobenius series at x=1/z inside |x|<1. Certified nonzero Wronskians force the fourth-period coefficient of a hypothetical Hodge relation to be nonzero. Expanding the gamma prefactor and eliminating zeta(3) gives a necessary nontrivial special-value Wronskian relation in convergent G-series, log and pi, free of gamma constants and zeta(3). No pointwise independence theorem or ordinary rank improvement; exact interval PASS, no full regression. See [stage 138 proof](docs/handoff-stage138.md).
 
 ## Reproduce
 
