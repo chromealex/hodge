@@ -26,5 +26,11 @@ class MultiEngine(unittest.TestCase):
         self.assertEqual((len(S), len(S & P)), (120, 120))
 
 
+    def test_pts_roles_coverage(self):
+        import pts_roles as pr
+        n, nnew, tot, rest = pr.coverage()
+        self.assertEqual((n, nnew, tot, len(rest)), (24, 240, 648, 24))
+
+
 if __name__ == '__main__':
     unittest.main()
