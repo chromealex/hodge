@@ -1,0 +1,24 @@
+import {Q,add,sub,mul,div,cmp,pow,neg,min,max,serialize} from "./two-plaquettes.mjs";
+import {basisQuat} from "./vacuum-renormalization.mjs";
+import {rat,pos,count,ceilQ,sum,confiningForm,gaussianTrials,gapCertificate,verifyGap,scaling,chartBound,dot,norm2,cross,commutatorAudit,homogeneousAudit,momentAudit} from "./constant-modes.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0;
+ T("confining split exact",()=>{const c=confiningForm();return eq(add(c.kineticFraction,mul(Q(2n),c.pairKinetic)),Q(1n))&&eq(mul(Q(2n),c.pairPotential),Q(1n))&&eq(mul(Q(16n),mul(c.pairKinetic,c.pairPotential)),c.linearPotentialCoefficientSquared)});
+ T("Gaussian moments exact",()=>momentAudit().verified);
+ T("full and singlet trial bounds",()=>eq(gaussianTrials().fullSecondEigenvalueUpper,Q(12n))&&eq(gaussianTrials().singletSecondEigenvalueUpper,Q(20n)));
+ T("explicit reduced gap arithmetic",()=>{const c=gapCertificate();return c.gapDyadicExponent===126478n&&c.potentialUpperOnBridge===771147n&&verifyGap(c)});
+ T("gap bound not full theory",()=>!gapCertificate().fullYangMillsGapCertified);
+ T("tail inside mass",()=>{const c=gapCertificate();return eq(sub(Q(1n),div(c.lowBandEnergyUpper,c.exteriorFormLower)),c.insideSquaredNormLower)});
+ T("equal sign mass",()=>{const c=gapCertificate();return eq(div(c.insideSquaredNormLower,mul(Q(2n),c.supNormUpper)),c.balancedSignL1Lower)});
+ T("Gaussian heat bridge time",()=>eq(gapCertificate().heatExponent,Q(505881n,8n)));
+ T("scaling coefficients",()=>{const c=scaling(Q(1n),Q(1n),1n);return eq(c.A,Q(1n,2n))&&eq(c.B,Q(2n))&&eq(c.energyScaleCubed,Q(1n,2n))&&eq(c.coordinateScaleSixth,Q(1n,4n))});
+ T("scaling volume",()=>eq(scaling(Q(2n),Q(3n),8n).energyScaleCubed,Q(3n,64n)));
+ T("symbolic huge volume",()=>scaling(Q(1n),Q(1n),10n**30n).energyScaleCubed[1]===2n*10n**30n);
+ T("homogeneous quaternion exact",()=>homogeneousAudit().verified);
+ T("commuting zero defect",()=>eq(commutatorAudit(basisQuat(1),basisQuat(1)).e,Q(0n)));
+ T("orthogonal maximum defect",()=>eq(commutatorAudit(basisQuat(1),basisQuat(2)).e,Q(2n)));
+ T("chart bound at zero",()=>eq(chartBound(Q(0n)).quarticRelativeLower,Q(1n)));
+ T("chart bound at unit radius",()=>eq(chartBound(Q(1n)).quarticRelativeLower,Q(625n,1296n)));
+ T("forgery rejected",()=>{const c=gapCertificate();c.fullYangMillsGapCertified=true;return !verifyGap(c)});
+ T("invalid inputs rejected",()=>[()=>scaling(Q(0n),Q(1n),1n),()=>scaling(Q(1n),Q(1n),0n),()=>chartBound(Q(2n)),()=>commutatorAudit([],[])].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
