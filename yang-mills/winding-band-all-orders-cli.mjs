@@ -1,0 +1,10 @@
+import {budget,hop,freeAudit,graphAudit} from "./winding-band-all-orders.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(s=>!/^\d+$/.test(s)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="budget"&&v.length===4)out=budget(v[0],[v[1],v[2]],v[3]);
+else if(cmd==="hop"&&v.length===1)out=hop(v[0]);
+else if(cmd==="free"&&v.length===1)out=freeAudit(Number(v[0]));
+else if(cmd==="geometry"&&v.length===4)out=graphAudit(v.slice(0,3).map(Number),Number(v[3]));
+else throw Error("budget L T_NUM T_DEN R | hop L | free L | geometry L0 L1 L2 I");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
