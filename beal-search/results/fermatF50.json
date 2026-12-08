@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "quartic": "-331*x**4 + 16170*x**3*z + 3*x**2*y**2 - 328683*x**2*z**2 - 13860*x*y*z**2 + 3823050*x*z**3 + 2*y**3*z - 993*y**2*z**2 + 219122*y*z**3 - 21344400*z**4",
+  "shortModel": [
+    -331,
+    2310
+  ],
+  "psi": 3936256,
+  "identityPoint": [
+    0,
+    1,
+    0
+  ],
+  "identityJ": "979146657/3844",
+  "degrees": [
+    4,
+    6,
+    14,
+    21
+  ],
+  "terms": [
+    10,
+    26,
+    120,
+    253
+  ],
+  "symbolicSyzygy": true,
+  "smoothMod5Charts": 3,
+  "minNegativeJValuations": {
+    "2": 422,
+    "31": 310
+  },
+  "minHValuations": {
+    "2": 59,
+    "31": 44
+  },
+  "Hdivisor": "240261549098709618788308215927361758127795011913186287902468780100087371019843534848",
+  "HcoefficientL1": 1359061358413752,
+  "projectiveHeightLowerBound": 236904986126,
+  "remainingPairs": 1,
+  "totalExcludedPairs": 551,
+  "remainingBoundedThirdExponents": [
+    47,
+    67,
+    71,
+    73,
+    89
+  ],
+  "remainingTuples": 35,
+  "rationalPointsClassified": false
+}
