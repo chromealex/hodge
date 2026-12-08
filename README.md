@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–314)
+## Current result (stages 1–316)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -306,6 +306,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Full-contact auxiliary height tradeoffs (stages 311–312):** the explicit graph basis has monomial determinant and degree <=m with sufficient log-height O(m log m) by factorial convolution. A strengthened box argument gives five rational-function independent full-contact rows of degree <=(3/5+epsilon)m+8 and exponential height, with a residual exceptional divisor. Overshooting contact and using divided covariant rows gives five full-contact exponential-height rows independent at any fixed ordinary rational target, degree <=(3/5+epsilon)m+22. No simultaneous canonical exponential-height theorem or special-value rank improvement. Exact audit PASS. See [stage 312 handoff](docs/handoff-stage312.md).
 
 - **Arithmetic holonomy size and ramification boundary (stages 313–314):** the full relative-coordinate transport requires exponential denominator cost at least 8 at 27/125 (binary) and 27 at 8/1331 (3-adic determinant). Exact AGM conformal-size comparisons show unramified holomorphic disks cannot beat these single-prime thresholds. Full meromorphic pullbacks require no zeros, even conifold multiplicities and pole orders divisible by six. Allowing even conifold ramification without poles removes the single binary size obstruction but not the 3-adic one. No full holonomy theorem application or fixed-value rank improvement. Exact audit PASS. See [stage 314 handoff](docs/handoff-stage314.md).
+
+- **Full orbifold size and shared 7-adic obstruction (stages 315–316):** the (infinity,2,6) Schwarz triangle gives the exact maximum R_full=2h(a)sqrt(1-a)F(a)^2, with h=log(108/a)-J/F and F=2F1(1/6,1/3;1;a). Certified sizes 11.130..11.131 and 19.542..19.543 are below the common single-prime cost 49 forced by the conifold at 7. The obstruction persists after determinant removal and the explicit orthogonal gauges. This excludes the full-matrix uniform-cost size comparison in this coordinate, not refined arithmetic holonomy or special-value methods. Exact audit PASS; no Hodge rank improvement. See [stage 316 handoff](docs/handoff-stage316.md).
 
 ## Reproduce
 
