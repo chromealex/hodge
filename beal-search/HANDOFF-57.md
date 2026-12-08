@@ -1,0 +1,3 @@
+# HANDOFF-57
+
+Exact kernel of ordinary localization modulo the four unramified lines is H, so global projected image G has dimension 14 independent of class rank. Global Hilbert reciprocity makes G Lagrangian in physical dimension 28. No explicit Hilbert-symbol coordinate matrix yet. Actual Stage 39/36 data give projected obstruction lower bounds (1,1,0) and two independent projected ordinary classes for a1,b1. Reference is outside H in all models, hence Selmer six requires cstar<=5. Principal cube from Stage56 is not unramified and does not decide D for a1,b1. JS audit executed, standalone Node not run. No numerical class bound or new ordinary rank, all cases open. Next obtain compact ordinary inputs and certify global class quotient; do not restart Mac BNF.

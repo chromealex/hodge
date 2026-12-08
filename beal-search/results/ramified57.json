@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "model": "864a1",
+      "ordinaryGlobalProjectedDimension": 14,
+      "localProjectedDimension": 28,
+      "projectedLocalImageDimension": 14,
+      "certifiedProjectedObstructionLowerBound": 1,
+      "referenceOutsideUnramified": true,
+      "referenceOrdinary": true,
+      "certifiedOrdinaryProjectedWitnessRank": 2,
+      "necessaryClassQuotientUpperBoundForSelmerSix": 5
+    },
+    {
+      "model": "864b1",
+      "ordinaryGlobalProjectedDimension": 14,
+      "localProjectedDimension": 28,
+      "projectedLocalImageDimension": 14,
+      "certifiedProjectedObstructionLowerBound": 1,
+      "referenceOutsideUnramified": true,
+      "referenceOrdinary": true,
+      "certifiedOrdinaryProjectedWitnessRank": 2,
+      "necessaryClassQuotientUpperBoundForSelmerSix": 5
+    },
+    {
+      "model": "864c1",
+      "ordinaryGlobalProjectedDimension": 14,
+      "localProjectedDimension": 28,
+      "projectedLocalImageDimension": 14,
+      "certifiedProjectedObstructionLowerBound": 0,
+      "referenceOutsideUnramified": true,
+      "referenceOrdinary": false,
+      "certifiedOrdinaryProjectedWitnessRank": 0,
+      "necessaryClassQuotientUpperBoundForSelmerSix": 5
+    }
+  ],
+  "localBlocksChecked": 9,
+  "globalClassRankComputed": false,
+  "newOrdinaryObstructionRank": false,
+  "distinguishedClassDecidedForA1B1": false
+}
