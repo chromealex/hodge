@@ -1,0 +1,3 @@
+# HANDOFF-F33
+
+First-case clean-factor lemma for regular p>=5: if p does not divide x^p+y^p and a nonzero-index cyclotomic factor has pth-power ideal, both unit bases are congruent modulo p^2 and have Fermat quotient zero; if one base is p-divisible, it is divisible by p^2 and the other has quotient zero. Clean for coefficient 2^s L^t when L!=1 mod p or L divides x+y. Applied to singleton residual supports when the two non-L terms are pth powers; t F_p(L)=(1-s) F_p(2) when p absent, -s F_p(2) when p divides one pure base. Exact residue lift count and JS audit executed, standalone Node/Sage not run. No whole two-prime union or signature excluded. Next: investigate fully split exception and coupled singleton constraints. BNF untouched.

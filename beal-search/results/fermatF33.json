@@ -1,0 +1,529 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "p": 5,
+      "F2": 3,
+      "sparseCases": 25,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 13,
+      "liftTargets": 20,
+      "nonSplitLiftsPerFixedCoefficient": 3,
+      "nonSplitUnitResidues": 15
+    },
+    {
+      "p": 7,
+      "F2": 2,
+      "sparseCases": 49,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 15,
+      "liftTargets": 42,
+      "nonSplitLiftsPerFixedCoefficient": 5,
+      "nonSplitUnitResidues": 35
+    },
+    {
+      "p": 11,
+      "F2": 5,
+      "sparseCases": 121,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 15,
+      "liftTargets": 110,
+      "nonSplitLiftsPerFixedCoefficient": 9,
+      "nonSplitUnitResidues": 99
+    },
+    {
+      "p": 13,
+      "F2": 3,
+      "sparseCases": 169,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 16,
+      "liftTargets": 156,
+      "nonSplitLiftsPerFixedCoefficient": 11,
+      "nonSplitUnitResidues": 143
+    },
+    {
+      "p": 17,
+      "F2": 13,
+      "sparseCases": 289,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 272,
+      "nonSplitLiftsPerFixedCoefficient": 15,
+      "nonSplitUnitResidues": 255
+    },
+    {
+      "p": 19,
+      "F2": 3,
+      "sparseCases": 361,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 342,
+      "nonSplitLiftsPerFixedCoefficient": 17,
+      "nonSplitUnitResidues": 323
+    },
+    {
+      "p": 23,
+      "F2": 17,
+      "sparseCases": 529,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 506,
+      "nonSplitLiftsPerFixedCoefficient": 21,
+      "nonSplitUnitResidues": 483
+    },
+    {
+      "p": 29,
+      "F2": 1,
+      "sparseCases": 841,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 812,
+      "nonSplitLiftsPerFixedCoefficient": 27,
+      "nonSplitUnitResidues": 783
+    },
+    {
+      "p": 31,
+      "F2": 6,
+      "sparseCases": 961,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 930,
+      "nonSplitLiftsPerFixedCoefficient": 29,
+      "nonSplitUnitResidues": 899
+    },
+    {
+      "p": 41,
+      "F2": 23,
+      "sparseCases": 1681,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 1640,
+      "nonSplitLiftsPerFixedCoefficient": 39,
+      "nonSplitUnitResidues": 1599
+    },
+    {
+      "p": 43,
+      "F2": 25,
+      "sparseCases": 1849,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 1806,
+      "nonSplitLiftsPerFixedCoefficient": 41,
+      "nonSplitUnitResidues": 1763
+    },
+    {
+      "p": 47,
+      "F2": 44,
+      "sparseCases": 2209,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 2162,
+      "nonSplitLiftsPerFixedCoefficient": 45,
+      "nonSplitUnitResidues": 2115
+    },
+    {
+      "p": 53,
+      "F2": 36,
+      "sparseCases": 2809,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 2756,
+      "nonSplitLiftsPerFixedCoefficient": 51,
+      "nonSplitUnitResidues": 2703
+    },
+    {
+      "p": 61,
+      "F2": 36,
+      "sparseCases": 3721,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 3660,
+      "nonSplitLiftsPerFixedCoefficient": 59,
+      "nonSplitUnitResidues": 3599
+    },
+    {
+      "p": 71,
+      "F2": 2,
+      "sparseCases": 5041,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 4970,
+      "nonSplitLiftsPerFixedCoefficient": 69,
+      "nonSplitUnitResidues": 4899
+    },
+    {
+      "p": 73,
+      "F2": 56,
+      "sparseCases": 5329,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 5256,
+      "nonSplitLiftsPerFixedCoefficient": 71,
+      "nonSplitUnitResidues": 5183
+    },
+    {
+      "p": 79,
+      "F2": 19,
+      "sparseCases": 6241,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 6162,
+      "nonSplitLiftsPerFixedCoefficient": 77,
+      "nonSplitUnitResidues": 6083
+    },
+    {
+      "p": 83,
+      "F2": 48,
+      "sparseCases": 6889,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 6806,
+      "nonSplitLiftsPerFixedCoefficient": 81,
+      "nonSplitUnitResidues": 6723
+    },
+    {
+      "p": 89,
+      "F2": 6,
+      "sparseCases": 7921,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 7832,
+      "nonSplitLiftsPerFixedCoefficient": 87,
+      "nonSplitUnitResidues": 7743
+    },
+    {
+      "p": 97,
+      "F2": 57,
+      "sparseCases": 9409,
+      "accepted": [
+        {
+          "a": 0,
+          "b": 1,
+          "h": 2
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "h": 1
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "h": 0
+        }
+      ],
+      "localSamples": 17,
+      "liftTargets": 9312,
+      "nonSplitLiftsPerFixedCoefficient": 95,
+      "nonSplitUnitResidues": 9215
+    }
+  ],
+  "sparseChecks": 56444,
+  "localPowerChecks": 331,
+  "liftChecks": 55552,
+  "quotientChecks": 111104
+}
