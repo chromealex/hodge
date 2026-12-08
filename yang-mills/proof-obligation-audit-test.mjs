@@ -1,0 +1,21 @@
+import {Q,cmp} from "./two-plaquettes.mjs";
+import {rat,nn,pos,unit,sum,bitsCheck,sqrtLower,spectralBound,fromIntervals,sectorBound,verify,traceData,parity,twistAudit,thermodynamicAudit,auditMap} from "./proof-obligation-audit.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n);
+ T("two-level sharp identity",()=>{const c=traceData([o,Q(1n,3n)]);return eq(c.purity,Q(5n,8n))&&eq(c.bound,Q(1n,3n))});
+ T("zero threshold",()=>!spectralBound(Q(1n,2n),o).informative);
+ T("pure vacuum",()=>spectralBound(o,o).zeroExcitedUpper);
+ T("many levels",()=>traceData([o,Q(2n,5n),Q(1n,10n),Q(1n,20n)]).verified);
+ T("normalization cancels",()=>eq(traceData([Q(9n),Q(3n)]).purity,Q(5n,8n)));
+ T("conservative rational root",()=>{const c=traceData([o,Q(2n,7n),Q(1n,9n)]);return cmp(c.bound,c.actualExcitedRatio)>=0});
+ T("trace interval",()=>eq(fromIntervals([Q(4n),Q(4n)],[Q(10n),Q(10n)],o).purityLower,Q(5n,8n)));
+ T("sector all states",()=>{const c=sectorBound(Q(5n,8n),Array(7).fill(Q(1n,10n)),Array(7).fill(Q(1n,100n)),o);return eq(c.fullRatioUpper,Q(1n,3n))});
+ T("slow even despite all matching",()=>{const c=twistAudit(Q(1n,1000000n));return eq(c.fullExcitedRatio,Q(999999n,1000000n))});
+ T("identical twists different spectra",()=>{const a=twistAudit(Q(1n,2n)),b=twistAudit(Q(1n,100n));return a.twistRatios.every((x,i)=>eq(x,b.twistRatios[i]))&&cmp(a.fullExcitedRatio,b.fullExcitedRatio)<0});
+ T("tensor purity decreases",()=>cmp(thermodynamicAudit(Q(1n,2n),10n).productPurity,thermodynamicAudit(Q(1n,2n),1n).productPurity)<0);
+ T("tensor gap unchanged",()=>eq(thermodynamicAudit(Q(1n,2n),100n).fullExcitedRatio,Q(1n,2n)));
+ T("replay",()=>verify(Q(5n,8n),o,spectralBound(Q(5n,8n),o)));
+ T("tamper",()=>{const c=spectralBound(Q(5n,8n),o);c.fullYangMillsGapCertified=true;return !verify(Q(5n,8n),o,c)});
+ T("open gate list",()=>auditMap().filter(x=>x.status==="open").length===4);
+ T("invalid",()=>[()=>spectralBound(Q(2n),o),()=>spectralBound(o,z),()=>fromIntervals([o,o],[Q(2n),Q(2n)],o),()=>sectorBound(z,[],[],o),()=>twistAudit(z),()=>thermodynamicAudit(o,1n)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));

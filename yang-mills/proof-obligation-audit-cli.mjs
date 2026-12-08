@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {spectralBound,fromIntervals,twistAudit,thermodynamicAudit,auditMap} from "./proof-obligation-audit.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="purity"&&v.length===4)out=spectralBound(Q(v[0],v[1]),Q(v[2],v[3]));
+else if(cmd==="twist"&&v.length===2)out=twistAudit(Q(...v));
+else if(cmd==="product"&&v.length===3)out=thermodynamicAudit(Q(v[0],v[1]),v[2]);
+else if(cmd==="gates"&&!v.length)out=auditMap();
+else if(cmd==="audit"&&!v.length)out={purity:spectralBound(Q(5n,8n),Q(1n)),twist:twistAudit(Q(1n,1000000n)),product:thermodynamicAudit(Q(1n,2n),100n),gates:auditMap()};
+else throw Error("purity P_NUM P_DEN TIME_NUM TIME_DEN | twist EPS_NUM EPS_DEN | product R_NUM R_DEN M | gates | audit");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
