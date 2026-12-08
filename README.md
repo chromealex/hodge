@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–106)
+## Current result (stages 1–108)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -108,6 +108,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Independent mixed-character Frobenius audit (stages 103–104):** direct weighted counting on the fixed quotient torus plus boundary Fourier sums independently reproduce the six distinct witnesses (12 traces), with unique characteristic polynomials and no normalized roots of unity. The four disjoint mixed orbits of total middle capacity 430 are excluded on each special fiber. With the earlier Chow-support argument this excludes their ordinary rational Hodge classes; the remaining elliptic and Shimura scalar comparisons still need independent symbolic replay. Conditional exact primitive algebraic ranks 1200 and 1290 and ordinary Hodge intervals 1200..1201 and 1290..1291 are unchanged; no invariant Hodge rank improvement. No full CI run. See [stage 104 audit](docs/handoff-stage104.md) and `node audit/stage104-mixed-frobenius.mjs`.
 
 - **Independent scalar period-system audit (stages 105–106):** exact BigInt rational-function arithmetic reproduces all eight residue parameter sets, the three full symmetric-square operators and the direct rank-two identity. Solving a seven-by-seven system independently recovers the elliptic Picard–Fuchs equation and its exact differential. All three full pullback/gauge comparisons pass, and the invariant reciprocal-variable gauge reconciles the residue and companion-matrix conventions. The finite replay of the noninvariant rank account is now complete, subject to the geometric residue/Chow arguments, standard theorems and independent expert review. The primitive ranks 1200/1290 (algebraic) and 1200–1201/1290–1291 (Hodge) remain conditional; no pointwise invariant Hodge theorem, full CI run or general conjecture proof. See [stage 106 audit](docs/handoff-stage106.md) and `node audit/stage106-period-operators.mjs`.
+
+- **Atypical period domains and subpolynomial Hodge-locus count (stages 107–108):** the rank-five period domain has complex dimension four, while keeping a positive rational invariant Hodge vector fixes a dimension-two subdomain with very general group its SO(4) stabilizer. Every such Hodge point on the pencil is isolated and atypical. Applying Urbanik's Theorem 1.10 (arXiv:2512.04491) with tensor degree one yields O_epsilon(B^epsilon) parameters with a nonzero integral invariant Hodge vector of polarization norm at most B for every epsilon>0, conditional on that preprint and the geometric monodromy proof. No uniform norm bound or pointwise exclusion follows, and neither test fiber is resolved. No numerical experiment or regression. See [stage 108 proof](docs/handoff-stage108.md).
 
 ## Reproduce
 
