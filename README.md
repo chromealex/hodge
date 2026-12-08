@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–78)
+## Current result (stages 1–80)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -80,6 +80,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Proof-first Chow projector and audit (stages 75–76):** exact character coverage on all 1296 characters of the finite diagonal group gives the group-algebra identity 1-e_G=1-product(1-p_i). Under the earlier Hesse genus-one and K3 Chow identities it yields a single boundary-supported Chow projector for the entire noninvariant motive, factoring through smooth projective threefold motives with appropriate twists. This strengthens the previous cohomological sum-of-images argument. The full invariant projector cannot have such boundary support because it acts nontrivially on the holomorphic four-form. The invariant ordinary rational Hodge question is still open; arithmetic exclusions and global motivated comparison do not settle it. Exact finite character verification was executed; no new period search, full historical regression, or complete independent review. See [stage 76 proof and audit](docs/handoff-stage76.md).
 
 - **Proof-first special-locus theorems (stages 77–78):** averaging the 108-plane orbit at Fermat gives an explicit primitive invariant algebraic cycle of square 1/6. The invariant period derivative criterion gives isolated reduced Hodge points for each nonzero flat rational vector; Cattani–Deligne–Kaplan then implies finitely many such parameters for each fixed integral polarization-norm bound. The relative Hilbert scheme shows that nonzero primitive invariant algebraic classes occur only at algebraic parameters, with finitely many per surface Hilbert polynomial. Conditional on the earlier noninvariant Chow proof, all very general smooth Dwork fibers satisfy the rational Hodge conjecture. The June 2026 Baldi–Binyamini–Urbanik preprint abstract additionally suggests density of algebraic such fibers; that application is conditional on the preprint and its full theorem was not reviewed. Neither special non-Fermat fiber is settled. Exact finite plane intersection computation passed; no new period search or full regression. See [stage 78 handoff](docs/handoff-stage78.md).
+
+- **Linear-cycle classification and divisor defects (stages 79–80):** independence of small sets of powers of linear forms and an elementary line-arrangement lemma prove that no plane lies on a nonzero Dwork parameter, while the Fermat fiber has exactly 3240 paired-coordinate planes. The relative scheme of planes is reduced and supported entirely at Fermat by its tangent calculation. For any smooth projective hypersurface fourfold in P^5, every surface lies in an integral normal ample threefold divisor, and the primitive algebraic subspace is the sum of the pushforward images of Cl(D)_Q/Pic(D)_Q. This is a constructive reduction to divisor-class defects, not a proof that ordinary Hodge classes lie in these images. No new period search, full regression, or unrestricted Hodge-rank result. See [stage 80 proof](docs/handoff-stage80.md).
 
 ## Reproduce
 
