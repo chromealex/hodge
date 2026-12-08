@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–200)
+## Current result (stages 1–202)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -202,6 +202,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Cusp derivative and height-versus-parameter count (stages 197–198):** controlled differentiation gives Z_x~K log(1/x)>0 using the exact identity dC_hat/dy=(s-r)A_y/(2 sqrt(s)). Resultant separation now applies to arbitrary distinct near-cusp parameters and gives N(epsilon,H)<=1+const*H^20*epsilon*log(1/epsilon) for rational coefficient pairs. A hypothetical upper bound H<=const*height(x)^kappa with kappa<1/20 would imply at most one such point in suitably shrinking parameter-height tails, but that upper bound is not proved. No effective cutoff, marked-point exclusion or rank improvement; exact audit PASS. See [stage 198 proof](docs/handoff-stage198.md).
 
 - **Sparse cumulant elimination and two-fiber logarithm relation (stages 199–200):** six analytic ratios from the normalized G-series logarithmic coefficients yield a zeta(3)-free quartic in log(6^6/x) and quadratic in pi^2 with fixed nonzero leading coefficients at both marked points. Hypothetical rationality bounds the respective extension degrees by four and two over the indicated G-value fields. Simultaneous rationality yields a nonzero resultant of degree eight in each of the two logarithms over their joint field of twelve analytic quantities. No special-value independence, height upper bound or rank improvement; exact audit PASS, no full regression. See [stage 200 proof](docs/handoff-stage200.md).
+
+- **Polarization identities and the reduced logarithmic field (stages 201–202):** the inverse Gram matrix of the logarithmic basis gives d=-6b^2, g=3f^2/4-3b, h=-12bf, so the stage-200 field is Qbar(u,b,f). The necessary quartic collapses to 3W^2+(30+12alpha)W-(161+60alpha+24beta)=0 for W=(m^2+fm-b)/pi^2; its discriminant is 48 Q_*(1,alpha,beta). Joint geometric SO5 times additive logarithm monodromy proves functional independence of u,b,c,f,ell_0 over C(x), not pointwise independence. No degree lower bound at the marked values or rank improvement; exact audit PASS, no full regression. See [stage 202 proof](docs/handoff-stage202.md).
 
 ## Reproduce
 
