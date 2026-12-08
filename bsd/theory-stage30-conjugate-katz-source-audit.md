@@ -1,0 +1,26 @@
+# BSD — audit of the conjugate Katz derivative criterion
+
+This note checks a specific apparent shortcut to primary Sha finiteness in the rank-two CM setting. No new proof of BSD, no new rank certificate, and no numerical experiment are claimed. It does not reopen finite enumeration.
+
+## Sources checked
+
+1. F. Castella, Generalised Kato classes on CM elliptic curves of rank 2, arXiv:2204.09608v3, https://arxiv.org/abs/2204.09608 , last revised February 13, 2026 according to the arXiv version metadata. The author's 28-page final PDF https://web.math.ucsb.edu/~castella/Kato-Schoen.pdf was opened; printed pages 1 and 6 (PDF indices 0 and 5) were visually inspected, and the text of Theorem B on p.5 was checked. Theorem B gives the Selmer dimension and nonzero-localization characterization, not Mordell-Weil rank two. Theorem C explicitly assumes primary Sha finite. Remark 1.3.1 contains an apparent stronger sufficiency in the conjugate derivative direction, citing Rubin 1994 Theorem 5.
+2. A. Agboola, On Rubin's variant of the p-adic Birch and Swinnerton-Dyer conjecture, Compositio Math. 143 (2007), 1374–1398, https://doi.org/10.1112/S0010437X07002904 , author PDF https://web.math.ucsb.edu/~agboola/papers/bisi_compositio_2007.pdf . Theorem 5.2, Proposition 6.5 and Corollary 6.8 on printed pp.1386, 1388–1389 (PDF indices 12, 14–15) were visually inspected; the definition of the strong Leopoldt condition and its validity in this abelian setting on p.1383 were checked in extracted text.
+3. K. Rubin, p-adic variants of the Birch and Swinnerton-Dyer conjecture for elliptic curves with complex multiplication, Contemporary Mathematics 165 (1994), 71–80. This exact chapter and its Theorem 5 were not obtained for primary-source verification. The 1992 Inventiones paper and the later expository notes are distinct sources. Do not silently substitute their statements for the cited theorem.
+4. M. Calonge Fabregat, Elliptic units, derived Heegner classes and the p-adic Birch and Swinnerton-Dyer quotient of CM elliptic curves of rank two, arXiv:2611.09192, November 6, 2026, https://arxiv.org/abs/2611.09192 . Abstract and section 1 checked: the author starts with Mordell-Weil rank two; Theorem A's quadratic leading-form comparison assumes finite primary Sha and a nonzero regulator. It is not a rank-two converse.
+
+## Precise distinction
+
+Use the previous assumptions E/Q with CM by Z[i], K=Q(i), good split p>=5, a known nontorsion rational point, and rational p-Selmer dimension two. Let L_p^*(s) be Castella's conjugate one-variable Katz specialization, not the cyclotomic L-function or the other branch L_p(s).
+
+Castella Remark 1.3.1, read literally, includes finiteness of primary Sha among the necessary conditions for equality ord_(s=1) L_p^*(s)=1 when Selmer dimension is two. If this implication holds with exactly our hypotheses, it would give a direct sufficient test for the rank-two Mordell-Weil conclusion. It is essential not to confuse this remark with Theorem C, which assumes finiteness. We have not verified the cited Rubin theorem, so this is not adopted as an established new implication in the project.
+
+In contrast, Agboola Proposition 6.5 uses positive Mordell-Weil rank and identifies the restricted Selmer lattice with the corresponding strict Selmer lattice; its rank is ordinary Selmer rank minus one. Theorem 5.2 computes the order of the associated characteristic series from that restricted rank, conditional on nondegeneracy of the restricted p-adic height and the strong Leopoldt hypothesis. The latter is known in the abelian setting in question. The link to the conjugate Katz specialization is equation (2.6). Corollary 6.8(a) expresses this as algebraic rank minus one with a separate assumption of finite primary Sha.
+
+In particular, writing s_p=r+d_p, with r the Mordell-Weil rank and d_p the primary Sha corank, the restricted rank for positive r is s_p-1, not r-1 in general. Both possibilities (r,d_p)=(1,1) and (2,0) give restricted rank one. The order formula from the restricted Selmer group under its nondegeneracy hypothesis does not on its own distinguish them. Its nondegeneracy hypothesis is not proved here and could encode additional arithmetic information. We do not assert that Agboola disproves Castella's remark or that the latter is erroneous; verifying the exact additional hypothesis or argument in Rubin's theorem is necessary.
+
+## Decision
+
+The precise apparent shortcut is the implication s_p=2 and ord L_p^*=1 => finite primary Sha. It must not be used without verification of the full hypotheses and proof of the cited result. Even if verified, a uniform proof of the necessary simple-zero condition would be needed for the intended family; testing it at finitely many curves is not that proof. The new November preprint does not supply this missing input.
+
+The last actual mathematical advances in the previous audits are necessary bounds for special splitting fields, not proof of their existence. No new independent arithmetic lemma was established in this audit. Preserve the stop rule of theory-stage30.md. Do not describe this source check as proof progress, and do not claim a new stage of the BSD proof. No calculations or code tests were run.
