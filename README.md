@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–68)
+## Current result (stages 1–70)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -70,6 +70,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Rational spin period coordinates (stages 65–66):** the Fermat period coefficients and Hodge bilinear relations determine the invariant polarization in the actual stage-36 rational cycle basis up to scale. An explicit Witt transformation and Clifford norm identity identify the spin endomorphism coordinates; the holomorphic spin line is recovered as a common kernel, and the real Hodge line yields complementary spin-plane projectors. Exact algebraic controls including Fermat and a real quadratic example were checked independently. The new interval pipeline for both special fibers has not yet been executed; no new height exclusion or Hodge rank is claimed. See [stage 66 handoff](docs/handoff-stage66.md).
 
 - **Interval spin projectors and exact lattice exclusion (stages 67–68):** both special-fiber interval projector computations succeeded, with positive normalized spin norms and entry widths below 2e-26 and 2e-33. Exact shortest-vector enumeration and simultaneous ratio subsets strengthen the coefficient-height exclusions to 108154972923175775666 and 2344749536442747173002883, respectively. Five new tests passed; the old two-ratio bounds were reproduced. The local interval replay used a compact transcription of the stage-36 functions rather than a byte-identical checkout; the new module and tests match their remote blobs. No unrestricted rationality result, new Hodge rank or conjecture proof is claimed. See [stage 68 handoff](docs/handoff-stage68.md).
+
+- **Exact conjugation and reduced real period kernel (stages 69–70):** complex conjugation in the transported Fermat-cycle basis is identified using the Picard–Lefschetz reflection at t=1. Exact cyclotomic residue identities leave four reflection candidates; rigorous rational bounds on the convergent vanishing-period series exclude three. For the upper-half-plane transport to the real fibers t>1, the unique real middle Hodge line satisfies c1=2c3 and c2=2c3-c4. A reduced three-coordinate interval kernel pipeline is implemented and checked on a rational control. The symbolic certificate passed in an isolated interpreter; the new special-fiber pipeline and full regression were not run. No improved numerical height or unrestricted rationality result is claimed. See [stage 70 handoff](docs/handoff-stage70.md).
 
 ## Reproduce
 
