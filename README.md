@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–180)
+## Current result (stages 1–182)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -182,6 +182,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Two-branch quadratic specialization target (stages 177–178):** complementary conifold jump products eliminate gamma factors and reduce the ordinary rational Hodge condition to a quadratic relation and its derivative in upper/lower normalized period values. Existential algebraic polynomial pullbacks put the two branches inside a common convergence disk; disjoint singular preimages and geometric SO5 times SO5 monodromy prove linear independence of three resulting G-functions over C(s). Their values at s=1 are the needed specialization target, not proved independent. The maps are not explicitly computed; no pointwise threshold or rank improvement. Exact audit PASS, no full regression. See [stage 178 proof](docs/handoff-stage178.md).
 
 - **Explicit branch polynomials and arithmetic costs (stages 179–180):** in z=T^6 use phi_±(s)=1-(1-a_±s)^d with a_±=1-(z_*-1)^(1/d)*exp(∓i*pi/d), d=101 and 5 for the two endpoints. Exact radius bounds 201/200 and 5/4 ensure convergent compositions; odd conifold ramification retains independent SO5 monodromy. Explicit coefficient denominator/conjugate bounds and p-adic divergence of the constituent A0 pullbacks at s=1 expose the missing quantitative specialization step. No independence of the three values, rank improvement or full regression; exact audit PASS. See [stage 180 proof](docs/handoff-stage180.md).
+
+- **Exact nonarchimedean quadratic radii and leading cancellation (stages 181–182):** factorial digit-sum formulas and scaled reductions give exact divergent radii 2^(-6-3/101) for C0,C2 at the first endpoint, 3^(-18/5) for C0,C1 at the second, and convergence at s=1 for the remaining quadratic at each place. The divergent pairs have equal unprefactored leading reductions, with explicit sufficient divergence tests for rational combinations away from cancellation. No implication from complex equality to p-adic equality, pointwise independence or rank improvement; exact audit PASS, no full regression. See [stage 182 proof](docs/handoff-stage182.md).
 
 ## Reproduce
 
