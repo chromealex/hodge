@@ -1,0 +1,455 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "name": "864a1",
+      "j0": -216,
+      "irreducibility": {
+        "p": 5,
+        "checks": [
+          {
+            "power": 2,
+            "gcdDegree": 0
+          },
+          {
+            "power": 7,
+            "gcdDegree": 0
+          }
+        ]
+      },
+      "cycle13": {
+        "p": 17,
+        "root": 10,
+        "quotientAscending": [
+          1,
+          9,
+          3,
+          6,
+          1,
+          3,
+          3,
+          15,
+          15,
+          11,
+          11,
+          9,
+          5,
+          1
+        ],
+        "checks": [
+          {
+            "power": 1,
+            "gcdDegree": 0
+          }
+        ]
+      },
+      "tracePowers": [
+        "14",
+        "-26",
+        "26",
+        "130",
+        "-910",
+        "3094",
+        "-5434",
+        "-6578",
+        "89570",
+        "-360230",
+        "780026",
+        "-3458",
+        "-7510594",
+        "32309758",
+        "-64301302"
+      ],
+      "shiftedPolynomialDescending": [
+        "1",
+        "26",
+        "325",
+        "2548",
+        "13832",
+        "54340",
+        "157118",
+        "333580",
+        "509366",
+        "534820",
+        "354536",
+        "124852",
+        "15145",
+        "962",
+        "13"
+      ],
+      "controls": [
+        {
+          "name": "one",
+          "sign": 1,
+          "pass": true,
+          "firstNonzero": 0,
+          "j": "-216"
+        },
+        {
+          "name": "one",
+          "sign": -1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "negativeOne",
+          "sign": 1,
+          "pass": true,
+          "firstNonzero": 0,
+          "j": "-216"
+        },
+        {
+          "name": "negativeOne",
+          "sign": -1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "two",
+          "sign": 1,
+          "pass": true,
+          "firstNonzero": 0,
+          "j": "-216"
+        },
+        {
+          "name": "two",
+          "sign": -1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "generator",
+          "sign": 1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "generator",
+          "sign": -1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "generatorMinusOne",
+          "sign": 1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "generatorMinusOne",
+          "sign": -1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        }
+      ]
+    },
+    {
+      "name": "864b1",
+      "j0": -13824,
+      "irreducibility": {
+        "p": 7,
+        "checks": [
+          {
+            "power": 2,
+            "gcdDegree": 0
+          },
+          {
+            "power": 7,
+            "gcdDegree": 0
+          }
+        ]
+      },
+      "cycle13": {
+        "p": 29,
+        "root": 11,
+        "quotientAscending": [
+          12,
+          13,
+          28,
+          18,
+          1,
+          4,
+          26,
+          20,
+          7,
+          19,
+          9,
+          12,
+          23,
+          1
+        ],
+        "checks": [
+          {
+            "power": 1,
+            "gcdDegree": 0
+          }
+        ]
+      },
+      "tracePowers": [
+        "14",
+        "-26",
+        "26",
+        "130",
+        "-910",
+        "3094",
+        "-5434",
+        "-6578",
+        "89570",
+        "-360230",
+        "780026",
+        "-3458",
+        "-7510594",
+        "32132854",
+        "-59347990"
+      ],
+      "shiftedPolynomialDescending": [
+        "1",
+        "26",
+        "325",
+        "2548",
+        "13832",
+        "54340",
+        "157118",
+        "333580",
+        "509366",
+        "534820",
+        "354536",
+        "124852",
+        "15145",
+        "14570",
+        "13"
+      ],
+      "controls": [
+        {
+          "name": "one",
+          "sign": 1,
+          "pass": true,
+          "firstNonzero": 0,
+          "j": "-13824"
+        },
+        {
+          "name": "one",
+          "sign": -1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "negativeOne",
+          "sign": 1,
+          "pass": true,
+          "firstNonzero": 0,
+          "j": "-13824"
+        },
+        {
+          "name": "negativeOne",
+          "sign": -1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "two",
+          "sign": 1,
+          "pass": true,
+          "firstNonzero": 0,
+          "j": "-13824"
+        },
+        {
+          "name": "two",
+          "sign": -1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "generator",
+          "sign": 1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "generator",
+          "sign": -1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "generatorMinusOne",
+          "sign": 1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "generatorMinusOne",
+          "sign": -1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        }
+      ]
+    },
+    {
+      "name": "864c1",
+      "j0": 1536,
+      "irreducibility": {
+        "p": 31,
+        "checks": [
+          {
+            "power": 2,
+            "gcdDegree": 0
+          },
+          {
+            "power": 7,
+            "gcdDegree": 0
+          }
+        ]
+      },
+      "cycle13": {
+        "p": 29,
+        "root": 20,
+        "quotientAscending": [
+          10,
+          8,
+          5,
+          16,
+          28,
+          5,
+          10,
+          16,
+          8,
+          25,
+          27,
+          22,
+          3,
+          1
+        ],
+        "checks": [
+          {
+            "power": 1,
+            "gcdDegree": 0
+          }
+        ]
+      },
+      "tracePowers": [
+        "14",
+        "-26",
+        "26",
+        "130",
+        "-910",
+        "3094",
+        "-5434",
+        "-6578",
+        "89570",
+        "-360230",
+        "780026",
+        "-3458",
+        "-7510594",
+        "32332534",
+        "-64939030"
+      ],
+      "shiftedPolynomialDescending": [
+        "1",
+        "26",
+        "325",
+        "2548",
+        "13832",
+        "54340",
+        "157118",
+        "333580",
+        "509366",
+        "534820",
+        "354536",
+        "124852",
+        "15145",
+        "-790",
+        "13"
+      ],
+      "controls": [
+        {
+          "name": "one",
+          "sign": 1,
+          "pass": true,
+          "firstNonzero": 0,
+          "j": "1536"
+        },
+        {
+          "name": "one",
+          "sign": -1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "negativeOne",
+          "sign": 1,
+          "pass": true,
+          "firstNonzero": 0,
+          "j": "1536"
+        },
+        {
+          "name": "negativeOne",
+          "sign": -1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "two",
+          "sign": 1,
+          "pass": true,
+          "firstNonzero": 0,
+          "j": "1536"
+        },
+        {
+          "name": "two",
+          "sign": -1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "generator",
+          "sign": 1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "generator",
+          "sign": -1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "generatorMinusOne",
+          "sign": 1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        },
+        {
+          "name": "generatorMinusOne",
+          "sign": -1,
+          "pass": false,
+          "firstNonzero": 1,
+          "j": null
+        }
+      ]
+    }
+  ],
+  "determinantChecks": 180,
+  "traceChecks": 168,
+  "projectiveChecks": 30
+}

@@ -1,0 +1,38 @@
+{
+  "status": "PASS_LOG_CONSISTENCY",
+  "scope": "User-supplied successful PARI/GP logs; GP computations not rerun here",
+  "models": [
+    {
+      "name": "864a1",
+      "provisionalClassNumber": "2",
+      "provisionalCyclicInvariants": [
+        2
+      ],
+      "quotientCertificateReported": true,
+      "classNumberDivides": "2",
+      "cl7Trivial": true,
+      "unitClasses": 7
+    },
+    {
+      "name": "864b1",
+      "provisionalClassNumber": "1",
+      "provisionalCyclicInvariants": [],
+      "quotientCertificateReported": true,
+      "classNumberDivides": "1",
+      "cl7Trivial": true,
+      "unitClasses": 1
+    },
+    {
+      "name": "864c1",
+      "provisionalClassNumber": "1",
+      "provisionalCyclicInvariants": [],
+      "quotientCertificateReported": true,
+      "classNumberDivides": "1",
+      "cl7Trivial": true,
+      "unitClasses": 1
+    }
+  ],
+  "unitFormula": "epsilon_1=13*(element_5/element_4^2)^14",
+  "unitClassesTotal": 9,
+  "negativeControls": 3
+}
