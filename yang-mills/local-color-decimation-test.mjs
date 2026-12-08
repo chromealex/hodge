@@ -1,0 +1,26 @@
+import {Q,cmp} from "./two-plaquettes.mjs";
+import {rat,nn,pos,sum,count,precision,actionBudget,localBudget,defectBudget,clusterBudget,verifyBudget,dot,staples,geometryAudit} from "./local-color-decimation.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n),s=[4n,4n,4n,4n],I=[o,z,z,z],J=[z,o,z,z],minusI=[Q(-1n),z,z,z];
+ T("weak coupling relative lower positive",()=>actionBudget(Q(100n)).relativeActionLower[0]>0n);
+ T("relative error improves",()=>cmp(actionBudget(Q(1000n)).relativeActionErrorUpper,actionBudget(Q(100n)).relativeActionErrorUpper)<0);
+ T("aligned exact zero potential",()=>eq(localBudget(o,Q(6n)).inducedPotentialUpper,z)&&eq(localBudget(o,Q(6n)).entropyCorrectionUpper,z));
+ T("all-field bound clipped",()=>eq(actionBudget(Q(1n,1000n)).relativeActionLower,z));
+ T("good field improved",()=>eq(localBudget(Q(100n),Q(3n)).entropyCorrectionUpper,Q(3n,2n)));
+ T("gaussian radial factor",()=>eq(localBudget(o,Q(3n)).normalizedRadialGaussianFactorLower,Q(3n,4n)));
+ T("zero field no radial Gaussian",()=>localBudget(o,z).normalizedRadialGaussianFactorLower===null);
+ T("all fields nonnegative lower",()=>[0n,1n,3n,6n].every(R=>localBudget(o,Q(R)).inducedPotentialLower[0]>=0n));
+ T("staple pair aligned",()=>eq(staples(Array(6).fill(I)).DUpper,z));
+ T("staple cancellation",()=>eq(staples([I,I,I,minusI,minusI,minusI]).DLower,Q(6n)));
+ T("orthogonal staples",()=>{const c=staples([I,I,I,J,J,J]);return eq(c.r2,Q(18n))&&eq(c.pairSquaredDistance,Q(18n))});
+ T("twisted geometry degree period two",()=>geometryAudit([2,2,2,2]).verified);
+ T("rectangular geometry",()=>geometryAudit([3,3,2,4]).verified);
+ T("defect bound inconclusive at beta8",()=>eq(defectBudget(Q(8n),s).badStapleOrthantBase,o));
+ T("defect bound positive suppression",()=>defectBudget(Q(5000n),s).subcriticalBadStaples);
+ T("defect mean correction shrinks",()=>cmp(defectBudget(Q(10000n),s).meanEntropyCorrectionPerDeletedLinkUpper,defectBudget(Q(5000n),s).meanEntropyCorrectionPerDeletedLinkUpper)<0);
+ T("cluster bound decreases",()=>cmp(clusterBudget(Q(5000n),s,4n).rootClusterProbabilityUpper,clusterBudget(Q(5000n),s,1n).rootClusterProbabilityUpper)<0);
+ T("unproven cluster regime trivial",()=>eq(clusterBudget(Q(8n),s,5n).rootClusterProbabilityUpper,o));
+ T("replay certificate",()=>verifyBudget(Q(100n),actionBudget(Q(100n))));
+ T("tampering rejected",()=>{const c=actionBudget(Q(100n));c.fullYangMillsGapCertified=true;return !verifyBudget(Q(100n),c)});
+ T("invalid inputs",()=>[()=>actionBudget(z),()=>localBudget(o,Q(7n)),()=>defectBudget(Q(7n),s),()=>defectBudget(Q(8n),[2n,4n,4n,4n]),()=>clusterBudget(Q(8n),s,0n),()=>staples([])].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
