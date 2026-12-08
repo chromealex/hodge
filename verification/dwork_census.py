@@ -11,7 +11,8 @@ upstairs all characters of order dividing d and downstairs the w_i-th roots of
 chi^(a_i), cancelled. If the cancelled lists are disjoint the sheaf is
 irreducible; if in addition it is not Kummer-induced the [d]-pullback stays
 irreducible. Then a block carries persistent Hodge classes iff it is entirely of
-type (m/2, m/2). Blocks where this argument does not apply are reported as
+type (m/2, m/2) and so are all its Galois conjugates
+(u*a, u in (Z/d)^*). Blocks where this argument does not apply are reported as
 'unresolved' and are NOT counted as persistent.
 
 Usage: python3 dwork_census.py d W1 W2 ... Wn
@@ -45,22 +46,40 @@ def census(d, W):
     res['prim'] = len(chars)
     res['mid_prim'] = sum(sum(a) == mid for a in chars)
     res['blocks'] = len(blocks)
-    persistent_chars = []
+    # Rational structure: Gal(Q(zeta_d)/Q) maps the eigenspace of a to that of u*a,
+    # u in (Z/d)^*, so P (x) C is Galois-stable. A pure block B carries persistent
+    # rational classes only if no conjugate block is forced to meet P in 0
+    # (a resolved mixed block, or a block with no middle-type characters).
+    block_of = {a: i for i, bl in enumerate(blocks) for a in bl}
+    status = []
     for bl in blocks:
+        nmid = sum(sum(a) == mid for a in bl)
+        if nmid == len(bl):
+            status.append('pure')
+        elif nmid == 0:
+            status.append('none')
+        else:
+            up, dn = katz_lists(d, W, bl[0])
+            status.append('unres' if set(up) & set(dn) or kummer_induced(d, up, dn) else 'mixed')
+    units = [u for u in range(1, d) if gcd(u, d) == 1]
+    persistent_chars = []
+    for i, bl in enumerate(blocks):
         up, dn = katz_lists(d, W, bl[0])
         assert sum(up.values()) == sum(dn.values()) == len(bl), (d, W, bl)
-        allmid = all(sum(a) == mid for a in bl)
         nmid = sum(sum(a) == mid for a in bl)
-        if allmid:
-            res['persistent'] += len(bl)
-            persistent_chars += bl
-            continue
-        if nmid == 0:
-            continue
-        if set(up) & set(dn) or kummer_induced(d, up, dn):
-            res['unresolved'] += nmid
-        else:
+        if status[i] == 'pure':
+            conj = {status[block_of[tuple(u * x % d for x in bl[0])]] for u in units}
+            if conj == {'pure'}:
+                res['persistent'] += len(bl)
+                persistent_chars += bl
+            elif conj & {'mixed', 'none'}:
+                res['pure_not_rational'] += len(bl)
+            else:
+                res['unresolved'] += len(bl)
+        elif status[i] == 'mixed':
             res['mixed_mid'] += nmid
+        elif status[i] == 'unres':
+            res['unresolved'] += nmid
     res['persistent_linear'] = sum(is_linear(a, d) for a in persistent_chars)
     return dict(res), persistent_chars
 

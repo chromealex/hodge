@@ -14,7 +14,7 @@ class DworkCensus(unittest.TestCase):
 
     def test_septic_target(self):
         r, _ = census(7, (2, 1, 1, 1, 1, 1))
-        self.assertEqual((r['persistent'], r['persistent_linear'], r.get('unresolved', 0)), (2100, 1140, 0))
+        self.assertEqual((r['persistent'], r['persistent_linear'], r.get('unresolved', 0)), (720, 720, 0))
 
 
 if __name__ == '__main__':
