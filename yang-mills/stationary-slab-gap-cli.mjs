@@ -1,0 +1,11 @@
+import {Q} from "./two-plaquettes.mjs";
+import {ratio,budget,target,wilson,finiteTaper,enumerate} from "./stationary-slab-gap.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="ratio"&&v.length===3)out=ratio(Q(v[0],v[1]),Number(v[2]));
+else if(cmd==="budget"&&v.length===7)out=budget(Q(v[0],v[1]),Q(v[2],v[3]),Q(v[4],v[5]),v[6]);
+else if(cmd==="target"&&v.length===8)out=target(...Array.from({length:4},(_,i)=>Q(v[2*i],v[2*i+1])));
+else if(cmd==="wilson"&&v.length===6)out=wilson(Q(v[0],v[1]),v.slice(2,5),v[5]);
+else if(cmd==="taper"&&v.length===4)out=finiteTaper(Q(v[0],v[1]),Number(v[2]),Number(v[3]));
+else if(cmd==="audit"&&v.length===4)out=enumerate(Q(v[0],v[1]),Number(v[2]),Number(v[3]));
+else throw Error("ratio R_NUM R_DEN M | budget D L U (three rational pairs) M | target D L U EPS (four rational pairs) | wilson BETA_NUM BETA_DEN L0 L1 L2 M | taper|audit R_NUM R_DEN M SUM_LENGTH");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
