@@ -1,0 +1,163 @@
+{
+  "rows": [
+    {
+      "coefficients": [
+        1,
+        0
+      ],
+      "transitivePrime": 89,
+      "unipotent": {
+        "l": 15809,
+        "sqrt34": 487,
+        "sqrtMinusOne": 6520,
+        "X": 10320,
+        "Y": 3174,
+        "j": 7073,
+        "A": 5944,
+        "B": 14502,
+        "points": 16036,
+        "trace": -226,
+        "quadraticTwistSign": 1,
+        "signedGroupOrder": 16036,
+        "cycleLengths": [
+          1,
+          19
+        ]
+      },
+      "projectiveImage": "PGL2(F19)"
+    },
+    {
+      "coefficients": [
+        0,
+        1
+      ],
+      "transitivePrime": 29,
+      "unipotent": {
+        "l": 2129,
+        "sqrt34": 949,
+        "sqrtMinusOne": 372,
+        "X": 2115,
+        "Y": 1167,
+        "j": 1108,
+        "A": 1530,
+        "B": 1020,
+        "points": 2052,
+        "trace": 78,
+        "quadraticTwistSign": 1,
+        "signedGroupOrder": 2052,
+        "cycleLengths": [
+          1,
+          19
+        ]
+      },
+      "projectiveImage": "PGL2(F19)"
+    },
+    {
+      "coefficients": [
+        1,
+        1
+      ],
+      "transitivePrime": 29,
+      "unipotent": {
+        "l": 7297,
+        "sqrt34": 694,
+        "sqrtMinusOne": 3553,
+        "X": 2230,
+        "Y": 2940,
+        "j": 1683,
+        "A": 3031,
+        "B": 4453,
+        "points": 7300,
+        "trace": -2,
+        "quadraticTwistSign": -1,
+        "signedGroupOrder": 7296,
+        "cycleLengths": [
+          1,
+          19
+        ]
+      },
+      "projectiveImage": "PGL2(F19)"
+    },
+    {
+      "coefficients": [
+        1,
+        -1
+      ],
+      "transitivePrime": 29,
+      "unipotent": {
+        "l": 1901,
+        "sqrt34": 138,
+        "sqrtMinusOne": 218,
+        "X": 170,
+        "Y": 489,
+        "j": 1664,
+        "A": 78,
+        "B": 52,
+        "points": 1824,
+        "trace": 78,
+        "quadraticTwistSign": 1,
+        "signedGroupOrder": 1824,
+        "cycleLengths": [
+          1,
+          19
+        ]
+      },
+      "projectiveImage": "PGL2(F19)"
+    },
+    {
+      "coefficients": [
+        3,
+        3
+      ],
+      "transitivePrime": 29,
+      "unipotent": {
+        "l": 10337,
+        "sqrt34": 826,
+        "sqrtMinusOne": 2747,
+        "X": 1123,
+        "Y": 8231,
+        "j": 8273,
+        "A": 1176,
+        "B": 784,
+        "points": 10336,
+        "trace": 2,
+        "quadraticTwistSign": 1,
+        "signedGroupOrder": 10336,
+        "cycleLengths": [
+          1,
+          19
+        ]
+      },
+      "projectiveImage": "PGL2(F19)"
+    },
+    {
+      "coefficients": [
+        4,
+        4
+      ],
+      "transitivePrime": 29,
+      "unipotent": {
+        "l": 16189,
+        "sqrt34": 6391,
+        "sqrtMinusOne": 969,
+        "X": 14185,
+        "Y": 15698,
+        "j": 15273,
+        "A": 11657,
+        "B": 2375,
+        "points": 16188,
+        "trace": 2,
+        "quadraticTwistSign": 1,
+        "signedGroupOrder": 16188,
+        "cycleLengths": [
+          1,
+          19
+        ]
+      },
+      "projectiveImage": "PGL2(F19)"
+    }
+  ],
+  "projectiveImageCertificates": 6,
+  "independentPointCountChecks": 12,
+  "tests": "PASS"
+}
