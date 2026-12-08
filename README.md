@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–184)
+## Current result (stages 1–186)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -186,6 +186,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Exact nonarchimedean quadratic radii and leading cancellation (stages 181–182):** factorial digit-sum formulas and scaled reductions give exact divergent radii 2^(-6-3/101) for C0,C2 at the first endpoint, 3^(-18/5) for C0,C1 at the second, and convergence at s=1 for the remaining quadratic at each place. The divergent pairs have equal unprefactored leading reductions, with explicit sufficient divergence tests for rational combinations away from cancellation. No implication from complex equality to p-adic equality, pointwise independence or rank improvement; exact audit PASS, no full regression. See [stage 182 proof](docs/handoff-stage182.md).
 
 - **Full higher-cancellation radius theorem (stages 183–184):** binary odd witnesses separate B0 from D^2 modulo 4, and ternary witnesses n=3^k separate B0-4B1 from B1 modulo 27 after the stronger congruence modulo 9. Every relevant rational Q has exact Taylor radius 2^(-6-3/101) or 3^(-18/5) at its respective place, even in the leading-cancellation cases (except the irrelevant zero rational pair at p=3). No complex-to-p-adic transfer or alternative analytic continuation is obtained, and no pointwise rank improvement. Exact audit PASS, no full regression. See [stage 184 proof](docs/handoff-stage184.md).
+
+- **Local fundamental radii and power-Frobenius obstruction (stages 185–186):** at x=8/1331 and 27/125 the relative-coordinate fundamental matrix radii are exactly 2^(-1) and 3^(-3/4), via nonnilpotent binary p-curvature and ternary scaled companion reduction. The power pullback x->x^p has guaranteed solution radius at least p^(-1/(p*(p-1))), strictly larger, ruling out an invertible analytic horizontal comparison on the entire indicated disk. This is domain- and lift-specific, not an exclusion of other p-adic comparisons or ordinary Hodge vectors. Exact audit PASS, no full regression or rank improvement. See [stage 186 proof](docs/handoff-stage186.md).
 
 ## Reproduce
 
