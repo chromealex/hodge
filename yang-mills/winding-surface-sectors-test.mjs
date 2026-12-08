@@ -1,0 +1,27 @@
+import {Q,cmp,mul} from "./two-plaquettes.mjs";
+import {rat,nn,pos,count,ceilQ,sum,parity,span,solve,lattice,geometryAudit,surfaceBudget,verifyBudget,finiteExpansionAudit} from "./winding-surface-sectors.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n),shape=[2n,2n,2n];
+ T("parity",()=>parity(7n)===1&&parity(6n)===0);
+ T("unconstrained character cancellation",()=>{const c=solve([],3,3);return c.characters[0]===64n&&c.characters.slice(1).every(x=>x===0n)});
+ T("forced twist sign",()=>{const c=solve([{edge:0n,twist:1n,rhs:1}],2,1);return c.compatible&&c.characters[1]===-4n});
+ T("frustrated nonwinding excluded",()=>!solve([{edge:0n,twist:0n,rhs:1}],2,1).compatible);
+ T("edge elimination",()=>{const c=solve([{edge:1n,twist:0n,rhs:0},{edge:1n,twist:1n,rhs:1}],2,1);return c.rank===1&&c.characters[1]===-2n});
+ T("homology span not union",()=>{const c=solve([{edge:0n,twist:3n,rhs:0},{edge:0n,twist:5n,rhs:0}],0,3);return c.homology.includes(6n)&&!c.homology.includes(1n)});
+ T("2D torus surface",()=>geometryAudit([2,3]).verified);
+ T("4D period two",()=>{const c=geometryAudit([2,2,2,3]);return c.verified&&c.surfaces.every(s=>s.minimumArea===6&&s.seamArea===4)});
+ T("4D rectangular",()=>geometryAudit([3,2,4,3]).verified);
+ T("full periodic degree cap",()=>geometryAudit([3,3,3,3]).faceConflictDegree<=20);
+ T("strong subcritical",()=>surfaceBudget(Q(1n,1000n),shape,1n).subcritical);
+ T("strong bound linear length",()=>{const x=surfaceBudget(Q(1n,1000n),shape,1n);return eq(x.directions[0].connectedSurfaceGapLower,Q(42n,25n))});
+ T("weak no subcritical bound",()=>!surfaceBudget(Q(8n),shape,1n).subcritical);
+ T("multiple directions",()=>surfaceBudget(Q(1n,100n),shape,5n).directions.length===2);
+ T("zero beta conservative",()=>eq(surfaceBudget(z,shape,1n).physicalOddSectorGapLower,Q(2n)));
+ T("large symbolic exponent",()=>surfaceBudget(Q(100n),[1000n,1000n,1000n],1n).directions[0].cutGapLower===null);
+ T("physical units",()=>eq(surfaceBudget(Q(1n,1000n),shape,1n,Q(1n,10n)).physicalOddSectorGapLower,mul(Q(10n),surfaceBudget(Q(1n,1000n),shape,1n).physicalOddSectorGapLower)));
+ T("exact frustrated surface expansion",()=>finiteExpansionAudit().verified);
+ T("sign cannot be discarded as equality",()=>finiteExpansionAudit().signedRatio[0]<0n);
+ T("replay certificate",()=>{const c=surfaceBudget(Q(1n,1000n),shape,1n);return verifyBudget(Q(1n,1000n),shape,1n,o,c)});
+ T("tampering rejected",()=>{const c=surfaceBudget(o,shape,1n);c.uniformWeakCouplingCertified=true;return !verifyBudget(o,shape,1n,o,c)});
+ T("invalid inputs",()=>[()=>solve([{edge:4n,twist:0n,rhs:0}],2,1),()=>geometryAudit([1,2]),()=>surfaceBudget(o,shape,0n),()=>surfaceBudget(o,shape,1n,z)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
