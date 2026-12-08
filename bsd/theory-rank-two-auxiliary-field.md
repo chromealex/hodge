@@ -1,0 +1,47 @@
+# BSD — auxiliary-field selection, odd relative class numbers and a rank-one certificate
+
+Continuation of theory-rank-two-mixed-height-obstruction.md at bb1c496c. We reduce H4 to an ordinary imaginary quadratic class number in the j=1728 setting, and certify an actual auxiliary field for E_34 at p=5 satisfying H1–H5 of the November 2026 preprint, but NOT H6. We also certify H3–H4 for E_210 at p=13. This is a preparatory arithmetic result, not a proof of the rank-two converse.
+
+## 1. Exact reduction of H4
+
+Source: M. Calonge Fabregat, arXiv:2611.09192v1, https://arxiv.org/html/2611.09192v1, Hypotheses 5.1 and Remark 6.6, actual HTML read this session. With K=Q(i), F=Q(sqrt(-d)), M=KF, Fplus=Q(sqrt(d)), H4 requires p not dividing 6*h^-(M)*disc(Fplus), with h^-(M)=h(M)/h(Fplus). H3 includes p split in F and -d odd fundamental. The author explicitly does not guarantee H4 and H6 generally. H1 includes the desired complex rank equality and is not an allowed premise for a hypothetical discrepancy.
+
+Let p be odd. For a finite Galois extension L/B of degree prime to p, the p-primary class group of B identifies, by extension of ideals, with the invariants of the p-primary class group of L. Indeed the norm composed with extension is multiplication by the degree on Cl(B), and extension composed with norm is the sum of the Galois operators on Cl(L). Both identities follow on ideals, including ramified primes. Since the degree is a unit on p-primary groups, the image of extension is exactly the invariants, and extension is injective.
+
+Apply this to M/Q with Galois group C2 x C2. The four character idempotents, with denominators 4, split the finite p-primary class group into its character eigensummands. Its trivial summand is zero because Cl(Q)=0. Each of the three nontrivial summands is the invariants of the corresponding order-two subgroup and identifies with the p-primary class group of that quadratic subfield. Thus
+    v_p(h(M)) = v_p(h(K)) + v_p(h(F)) + v_p(h(Fplus)).
+Since h(Q(i))=1, v_p(h^-(M))=v_p(h(F)). Under H2–H3, p>=5 and p does not divide d, hence p does not divide 6*disc(Fplus) either (disc(Fplus)=4d for d=3 mod 4). Therefore H4 is equivalent to p not dividing h(F). No class group computation in degree four is required. This argument does not guarantee the existence of a field satisfying H4 simultaneously with the rank-one condition and H6. The nonvanishing theorem of Bump–Friedberg–Hoffstein cited in Remark 6.6 supplies auxiliary twists of analytic rank one subject to splitting conditions, not the additional class number restriction.
+
+## 2. Concrete splitting and class-number certificates
+
+We use the repository convention E_D:y^2=x^3-D^2*x (different from the preprint's coefficient parameter). For even positive squarefree D, the conductor is 16D^2. For E_34 at p=5 choose d=111=3*37. For E_210 at p=13 choose d=311. Both are squarefree, d=7 mod 8, hence -d is odd fundamental and 2 splits. The replay verifies the Legendre symbols (-d/q)=1 for q in {5,17} and {3,5,7,13}, respectively. These include p and every odd conductor prime. Enumerate primitive reduced positive definite binary quadratic forms of discriminant -d using |b|<=a<=c, b^2-4ac=-d, with b>=0 on the boundary |b|=a or a=c. The standard reduction theorem identifies their count with h(F). The search bound 3a^2<=d follows from b^2<=a^2 and c>=a. The full form lists are emitted by the replay, giving h(-111)=8 and h(-311)=19. Both pass H4 by Section 1. These are not assertions about nonzero mixed heights.
+
+## 3. Exact analytic rank-one certificate for the auxiliary twist of E_34
+
+The quadratic twist by -111 is isomorphic to E_3774, since the sign of the twisting parameter disappears for this j=1728 model and 34*111=3774. It has even squarefree parameter 3774=6 mod 8, conductor N=16*3774^2 and root number -1 (Root numbers and parity phenomena, Theorem 3.40, https://doi.org/10.1112/blms.12931, actual HTML theorem checked; standard conductor formula as used in the earlier notes). Thus L(1)=0. We certify L'(1)>0 without assuming BSD.
+
+Let c=pi/(2D), D=3774. The completed Mellin transform with odd sign gives
+    L'(1)=2c*integral_1^infinity f(i*y/sqrt(N))*log(y) dy.
+The relation between completed and uncompleted derivatives uses L(1)=0. For the coefficients we use the CM trace formula for E_1 at odd primes: a_q=0 at q=3 mod 4; at q=1 mod 4 write q=a^2+b^2 with a odd, b even, a+b=1 mod 4, then a_q=2a. See E. Kowalski, Elliptic curves, rank in families and random matrices, Example 1.10, pp.8–9, https://people.math.ethz.ch/~kowalski/elliptic-curves-families.pdf (PDF page index 8 visually checked). Twist the trace at good odd q by (D/q), put zero at additive bad primes, and use multiplicativity and the good-prime recurrence. For q=1 mod 4 enumeration of a,b with positive odd a and positive even b and the unique sign of a satisfying a+b=1 mod 4 supplies the trace. The replay also cross-checks the formula by direct point counts at all 51 good primes <=257. All integers and modular arithmetic in the recurrence are within the exact binary64 integer range for the selected K.
+
+Take K=73728, B=2403 with c>1/B, Y=131072. The uniform Hasse consequence |a_n|<=2n and log(y)<=y-1 give the omitted Fourier contribution to the completed derivative bounded by
+    4 B^2 (B+1) exp(-(K+1)/B)/(K+1).
+This follows by integrating (y-1)*exp(-c*n*y) and summing the geometric majorant. For y>=Y the truncated Fourier series has absolute value <=8 exp(-y/B), since exp(-Y/B)<=1/2. Using log y<=y gives the remaining integrated tail bound
+    16 (B Y+B^2) exp(-Y/B).
+Both exponential factors are bounded above by (2/5)^floor(t) using e>5/2, and the bounds are calculated exactly as integers rounded upwards at scale 10^24.
+
+For the compact integral use 32 equal subdivisions of each dyadic interval from 1 to Y (544 cells). Pi, exponential and log use the explicit outward-rounded BigInt series method of earlier stages, with scale 10^24. At each endpoint convert the exponential interval to outward dyadic bounds with denominator 2^52. These bounds are EXACT binary64 numbers (the numerator is an integer <=2^52). Evaluate separately the nonnegative and negative coefficient polynomials by Horner, each at the two dyadic bounds. Monotonicity then supplies endpoint intervals.
+
+To accelerate Horner without treating floating-point output as exact, we use the following rounding proof. Binary64 round-to-nearest on each nonnegative addition/multiplication differs from its exact result by at most u times the result plus eta, with u=2^-53, eta=2^-1074 (including subnormals). There are 2K<2^18 operations per polynomial, q in [0,1], and no overflow because sum 2n<=K(K+1). Expanding the nonnegative recurrence gives multiplicative upper/lower factors (1+u)^(2K),(1-u)^(2K), and the accumulated absolute underflow allowance is at most 2K*eta*(1+u)^(2K). Relative to the computed result the multiplicative error is strictly below 2^-30; the remaining absolute allowance is far below 2^-20. At scale H=2^20 the computed value t=v*H is an exact binary scaling, with safe integer floor and ceil. Enclose the true endpoint polynomial by floor(t)-ceil(t*2^-30)-2 and ceil(t)+ceil(t*2^-30)+2, divided by H (clipping lower to zero). The power-of-two scaling in the error term is exact apart from possible subnormals, already covered by two units. No transcendental Math.exp/log/sqrt is used in the certificate. With these endpoint enclosures the positive and negative sums separately decrease, and the increasing log weight supplies signed cell bounds, integrated using BigInt arithmetic as before. Multiply the positive completed-derivative enclosure by the interval for c.
+
+Executed result, scale 10^24:
+    L'(E_3774,1) in
+    [15495655109924382558284159,17501216860964209271605631]/10^24.
+The strict sign proves complex analytic rank exactly one. Gross-Zagier–Kolyvagin gives algebraic rank one and finite Sha for this twist. Combined with the earlier certified rank two of E_34, rank E_34(F)=3 by the quadratic eigenspace decomposition. Together with the previous ordinary p-adic rank certificate at p=5, and previous complex certificate at the base, this verifies H1–H5 for this specific example. It does NOT verify H6; the mixed height still has to be computed. For E_210 and F=Q(sqrt(-311)), only H3–H4 (and the already separately known base conditions) are verified here, not the auxiliary rank-one condition.
+
+## 4. Handoff
+
+- Proved reduction of H4 to the p-part of a single imaginary quadratic class number using ideal norm and extension and character decomposition.
+- Executed exact reduced-form and splitting checks for both fields. Executed independent rank-one complex certificate for E_3774 with 73728 Fourier coefficients, 544 interval cells, rigorous Horner rounding allowances and both infinite tails.
+- Added rank-two-auxiliary-field-check.mjs and this note. JavaScript isolate ran successfully; no full repository suite, external CAS or formal proof audit. No actual mixed height or Heegner vector was computed. The E_210 auxiliary derivative was not evaluated.
+- Next: calculate the actual anticyclotomic mixed pairing for the now admissible E_34/F/p fixture using a verified p-adic height algorithm, or certify the first derived class by finite Heegner data. This can test the mechanism on a genuine example; it will not by itself prove H6 for arbitrary curves or give the missing complex/p-adic comparison. No general rank-two converse or BSD proof; no priority claim.
