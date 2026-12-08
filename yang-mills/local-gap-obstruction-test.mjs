@@ -1,0 +1,22 @@
+import {Q,cmp,mul} from "./two-plaquettes.mjs";
+import {rat,profile,compare,geometryAudit,gaussianAudit,pairAudit,verify} from "./local-gap-obstruction.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n);
+ T("one interior profile",()=>{const c=profile(3n);return c.S0===1n&&c.S1===2n&&c.S2===6n&&eq(c.rayleigh,Q(9n))});
+ T("quadratic invariant factor",()=>eq(profile(3n).limsupInvariantLocalGapUpper,Q(3n)));
+ T("geometry ell3",()=>geometryAudit(3).verified);
+ T("geometry ell4",()=>geometryAudit(4).verified);
+ T("geometry ell6",()=>geometryAudit(6).verified);
+ T("geometry ell8",()=>geometryAudit(8).verified);
+ T("diffusive order",()=>{const c=profile(1024n);return cmp(mul(Q(1024n**2n),c.limsupInvariantLocalGapUpper),Q(27n))<0});
+ T("nontrivial obstruction",()=>compare(1024n).weightedThresholdExceedsUpper);
+ T("raw pair angle reference",()=>compare(4096n,Q(1n,6n)).weightedThresholdExceedsUpper);
+ T("zero angle no obstruction",()=>!compare(1024n,Q(0n)).weightedThresholdExceedsUpper);
+ T("flat obstruction",()=>compare(128n).flatThresholdExceedsUpper);
+ T("Gaussian moments",()=>eq(gaussianAudit(Q(2n),Q(3n)).heatbathTrialRatioUpper,Q(2n,9n)));
+ T("pair covariance",()=>eq(pairAudit().liminfRawPairMaximalCorrelationLower,Q(1n,6n)));
+ T("order of limits flagged",()=>!profile(1024n).uniformInBetaAndBox);
+ T("replay",()=>verify(64n,o,8n,compare(64n,o,8n)));
+ T("tamper",()=>{const c=compare(64n,o,8n);c.fullYangMillsGapCertified=true;return !verify(64n,o,8n,c)});
+ T("invalid",()=>[()=>profile(2n),()=>compare(3n,Q(2n)),()=>geometryAudit(10),()=>gaussianAudit(Q(0n),o)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
