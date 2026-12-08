@@ -1,0 +1,11 @@
+import {Q} from "./two-plaquettes.mjs";
+import {dimensions,responseBounds,recurrence,exactMode,complexAudit,scalarProfileAudit,derivativeBudget} from "./boundary-response.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="bounds"&&v.length===1)out={dimensions:dimensions(v[0]),response:responseBounds(v[0])};
+else if(cmd==="mode"&&v.length===1)out=exactMode(v[0]);
+else if(cmd==="recurrence"&&v.length===3)out=recurrence(v[0],Q(v[1],v[2]));
+else if(cmd==="complex"&&v.length===1)out=complexAudit(Number(v[0]));
+else if(cmd==="derivative"&&v.length===3)out=derivativeBudget(Q(v[0],v[1]),v[2]);
+else if(cmd==="audit"&&!v.length)out={complex:complexAudit(2),profiles:[scalarProfileAudit(2),scalarProfileAudit(3)]};
+else throw Error("bounds|mode|complex B | recurrence B MU_NUM MU_DEN | derivative BETA_NUM BETA_DEN SHARED_FACE | audit");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));

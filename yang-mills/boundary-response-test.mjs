@@ -1,0 +1,21 @@
+import {Q,cmp} from "./two-plaquettes.mjs";
+import {rat,nn,count,sum,dimensions,responseBounds,recurrence,exactMode,derivativeBudget,boxGeometry,rankMod,complexAudit,scalarProfileAudit} from "./boundary-response.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n);
+ T("dimensions b2",()=>{const d=dimensions(2n);return d.deletedLinks===8n&&d.internalGaugeVertices===1n&&d.normalDimension===21n});
+ T("dimensions b4",()=>dimensions(4n).normalDimension===1053n);
+ T("response bounds scale",()=>eq(responseBounds(4n).normalizedOppositeFaceMagnitudeLower,Q(1n,972n))&&eq(responseBounds(4n).normalizedOppositeFaceMagnitudeUpper,Q(1n,4n)));
+ T("massless recurrence",()=>eq(recurrence(10n,Q(0n)).responseMagnitude,Q(1n,10n)));
+ T("b2 exact",()=>eq(exactMode(2n).responseMagnitude,Q(1n,6n)));
+ T("b3 exact",()=>eq(exactMode(3n).responseMagnitude,Q(1n,15n)));
+ T("rational enclosure monotonic",()=>cmp(recurrence(10n,Q(1n,10n)).responseMagnitude,recurrence(10n,Q(1n,5n)).responseMagnitude)>0);
+ T("b2 relative complex",()=>complexAudit(2).verified);
+ T("b3 relative complex",()=>complexAudit(3).verified);
+ T("b2 actual harmonic extension",()=>eq(scalarProfileAudit(2).mixedResponse,Q(-1n,3n)));
+ T("b3 actual harmonic extension",()=>eq(scalarProfileAudit(3).mixedResponse,Q(-4n,5n)));
+ T("b4 active incidence",()=>(()=>{const g=boxGeometry(4);return g.edges.every((e,i)=>e.inside||g.inc[i]<=1)})());
+ T("local derivative bounds",()=>eq(derivativeBudget(Q(10n),1n).oneCellMixedDerivativeUpper,Q(110n)));
+ T("nonshared covariance bound",()=>eq(derivativeBudget(Q(10n)).oneCellMixedDerivativeUpper,Q(100n)));
+ T("scope flags",()=>!dimensions(3n).uniformInGrowingBlocks&&!responseBounds(3n).fullYangMillsGapCertified);
+ T("invalid inputs",()=>[()=>dimensions(1n),()=>recurrence(2n,Q(-1n)),()=>exactMode(4n),()=>complexAudit(4),()=>derivativeBudget(o,2n)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
