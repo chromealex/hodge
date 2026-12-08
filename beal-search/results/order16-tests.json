@@ -1,0 +1,204 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "name": "864a1",
+      "j": -216,
+      "lambda": 2,
+      "square_factor": "3/4",
+      "discriminant": "379752872857420887269572608",
+      "index": "14281868906496",
+      "bad_places": [
+        {
+          "p": 2,
+          "nilradical_dimension": 9,
+          "multiplier_rank": 14,
+          "places_ef": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        },
+        {
+          "p": 3,
+          "nilradical_dimension": 10,
+          "multiplier_rank": 14,
+          "places_ef": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "p": 13,
+          "nilradical_dimension": 13,
+          "multiplier_rank": 14,
+          "places_ef": [
+            [
+              14,
+              1
+            ]
+          ]
+        }
+      ],
+      "unit_rank": 7,
+      "unit_classes_mod_7": 823543,
+      "previous_unit_classes_mod_14": 210827008
+    },
+    {
+      "name": "864b1",
+      "j": -13824,
+      "lambda": 1,
+      "square_factor": "3",
+      "discriminant": "379752872857420887269572608",
+      "index": "122680319758319203909632",
+      "bad_places": [
+        {
+          "p": 2,
+          "nilradical_dimension": 9,
+          "multiplier_rank": 14,
+          "places_ef": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        },
+        {
+          "p": 3,
+          "nilradical_dimension": 10,
+          "multiplier_rank": 14,
+          "places_ef": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "p": 13,
+          "nilradical_dimension": 12,
+          "multiplier_rank": 14,
+          "places_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              13,
+              1
+            ]
+          ]
+        }
+      ],
+      "unit_rank": 7,
+      "unit_classes_mod_7": 823543,
+      "previous_unit_classes_mod_14": 210827008
+    },
+    {
+      "name": "864c1",
+      "j": 1536,
+      "lambda": 1,
+      "square_factor": "1/3",
+      "discriminant": "379752872857420887269572608",
+      "index": "35184372088832",
+      "bad_places": [
+        {
+          "p": 2,
+          "nilradical_dimension": 9,
+          "multiplier_rank": 14,
+          "places_ef": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        },
+        {
+          "p": 3,
+          "nilradical_dimension": 10,
+          "multiplier_rank": 14,
+          "places_ef": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "p": 13,
+          "nilradical_dimension": 12,
+          "multiplier_rank": 14,
+          "places_ef": [
+            [
+              1,
+              1
+            ],
+            [
+              13,
+              1
+            ]
+          ]
+        }
+      ],
+      "unit_rank": 7,
+      "unit_classes_mod_7": 823543,
+      "previous_unit_classes_mod_14": 210827008
+    }
+  ],
+  "maximality_checks": 9,
+  "multiplication_table_checks": 8232,
+  "symbolic_identities": 2,
+  "squareclass_checks": 3,
+  "class_groups": "NOT_COMPUTED"
+}
