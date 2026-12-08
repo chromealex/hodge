@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "model": "864a1",
+      "blocks": [
+        {
+          "unramifiedIndices": [
+            5
+          ],
+          "unramifiedDimension": 1,
+          "intersectionDimension": 0,
+          "obstructionDimension": 1
+        },
+        {
+          "unramifiedIndices": [
+            13
+          ],
+          "unramifiedDimension": 1,
+          "intersectionDimension": 1,
+          "obstructionDimension": 0
+        },
+        {
+          "unramifiedIndices": [
+            13,
+            27
+          ],
+          "unramifiedDimension": 2,
+          "intersectionDimension": 2,
+          "obstructionDimension": 0
+        }
+      ],
+      "unramifiedDimension": 4,
+      "unramifiedImageInOrdinaryObstruction": 1,
+      "projectedObstructionDimension": 14,
+      "knownValuationLineAttained": false,
+      "distinguishedClassNonzero": null
+    },
+    {
+      "model": "864b1",
+      "blocks": [
+        {
+          "unramifiedIndices": [
+            3,
+            7
+          ],
+          "unramifiedDimension": 2,
+          "intersectionDimension": 1,
+          "obstructionDimension": 1
+        },
+        {
+          "unramifiedIndices": [
+            13
+          ],
+          "unramifiedDimension": 1,
+          "intersectionDimension": 1,
+          "obstructionDimension": 0
+        },
+        {
+          "unramifiedIndices": [
+            13
+          ],
+          "unramifiedDimension": 1,
+          "intersectionDimension": 1,
+          "obstructionDimension": 0
+        }
+      ],
+      "unramifiedDimension": 4,
+      "unramifiedImageInOrdinaryObstruction": 1,
+      "projectedObstructionDimension": 14,
+      "knownValuationLineAttained": false,
+      "distinguishedClassNonzero": null
+    },
+    {
+      "model": "864c1",
+      "blocks": [
+        {
+          "unramifiedIndices": [
+            3,
+            7
+          ],
+          "unramifiedDimension": 2,
+          "intersectionDimension": 1,
+          "obstructionDimension": 1
+        },
+        {
+          "unramifiedIndices": [
+            13
+          ],
+          "unramifiedDimension": 1,
+          "intersectionDimension": 1,
+          "obstructionDimension": 0
+        },
+        {
+          "unramifiedIndices": [
+            13
+          ],
+          "unramifiedDimension": 1,
+          "intersectionDimension": 1,
+          "obstructionDimension": 0
+        }
+      ],
+      "unramifiedDimension": 4,
+      "unramifiedImageInOrdinaryObstruction": 1,
+      "projectedObstructionDimension": 14,
+      "knownValuationLineAttained": true,
+      "distinguishedClassNonzero": false
+    }
+  ],
+  "localBlocksChecked": 9,
+  "dimensionProfiles": 435,
+  "globalClassRankComputed": false,
+  "newObstructionRank": false
+}
