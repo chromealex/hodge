@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "name": "864c1",
+  "reference_quartic": [
+    -1,
+    3,
+    -1,
+    0,
+    1
+  ],
+  "local_degrees": [
+    1,
+    1,
+    4,
+    4,
+    4
+  ],
+  "linear_projection": [
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      6
+    ]
+  ],
+  "regular": [
+    {
+      "j_mod49": 17,
+      "projected": 384
+    },
+    {
+      "j_mod49": 24,
+      "projected": 384
+    },
+    {
+      "j_mod49": 31,
+      "projected": 384
+    },
+    {
+      "j_mod49": 38,
+      "projected": 384
+    },
+    {
+      "j_mod49": 45,
+      "projected": 384
+    },
+    {
+      "j_mod49": 3,
+      "projected": 384
+    },
+    {
+      "j_mod49": 10,
+      "projected": 384
+    }
+  ],
+  "singular": [
+    {
+      "c": 1,
+      "cube_roots": 3,
+      "projected_k1": 384,
+      "projected_k2plus": 64
+    },
+    {
+      "c": 2,
+      "cube_roots": 0
+    },
+    {
+      "c": 3,
+      "cube_roots": 0
+    },
+    {
+      "c": 4,
+      "cube_roots": 0
+    },
+    {
+      "c": 5,
+      "cube_roots": 0
+    },
+    {
+      "c": 6,
+      "cube_roots": 3,
+      "projected_k1": 384,
+      "projected_k2plus": 64
+    }
+  ],
+  "regular_projected": 2688,
+  "singular_projected": 832,
+  "intersection": 0,
+  "union_projected": 3520,
+  "union_full": 24640,
+  "ambient_projected": 13841287201,
+  "ambient_full": 96889010407,
+  "inverseChecks": 2400,
+  "liftChecks": 129,
+  "characterChecks": 153,
+  "imageChecks": 98,
+  "cubeChecks": 14406,
+  "assignments": 4224,
+  "normChecks": 4224
+}
