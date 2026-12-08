@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–144)
+## Current result (stages 1–146)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -146,6 +146,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Arithmetic denominator control and base hypergeometric type-II Pade (stages 141–142):** refactored log/arctan G-function embedding preserves the three target values and reduces sufficient denominator bases by 239 and 1195. The factorial-ratio expansion proves the uniform coefficient bound 24*D0^(n+1)*lcm(1,...,6(n+1))^5. A beta-product moment representation gives rational orthogonal-polynomial Pade approximants to S_0 with an all-orders geometric error bound, not a simultaneous height/remainder theorem for the Wronskian triple. Exact denominator, moment and finite type-I checks PASS; no full regression or rank improvement. See [stage 142 proof](docs/handoff-stage142.md).
 
 - **Common beta-moment/Chebyshev approximations and arithmetic obstruction (stages 143–144):** parameter-dependent beta measures give a common rational approximation for S_0,...,S_4 and derivatives with geometric errors and explicit common denominators; polynomial substitution extends to the Wronskian triple. The natural integer clearing factor times even the positive base-function error diverges, rigorously by the cosine-square limit. No arithmetic small-linear-form inequality, rational independence or ordinary rank improvement; finite exact audit PASS, no full regression. See [stage 144 proof](docs/handoff-stage144.md).
+
+- **Sharp base-series denominator rate and positive integral obstruction (stages 145–146):** Legendre factorial valuations give the exact exponential rate M^3 of the minimal common denominators of the unperturbed scaled series (only polynomial savings from multinomial cancellation). A positive density lower bound and shifted Legendre minimal norms prove that every naturally cleared positive square integral of a nonzero integer polynomial P(aU) is bounded away from zero and grows exponentially with degree at a=8,27. This rules out merely replacing the Chebyshev polynomial, not reduced-denominator cancellation or general Padé/Apéry constructions. Exact finite audit PASS; no pointwise rank improvement or full regression. See [stage 146 proof](docs/handoff-stage146.md).
 
 ## Reproduce
 
