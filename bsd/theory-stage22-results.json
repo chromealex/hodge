@@ -1,0 +1,442 @@
+{
+  "controls": [
+    {
+      "p": 5,
+      "samples": [
+        {
+          "k": 17,
+          "l": 0,
+          "X": 80,
+          "Y": 0,
+          "a": 1,
+          "b": 0
+        },
+        {
+          "k": 13,
+          "l": 4,
+          "X": 85,
+          "Y": 105,
+          "a": 2,
+          "b": 1
+        },
+        {
+          "k": 9,
+          "l": 8,
+          "X": 115,
+          "Y": 110,
+          "a": 3,
+          "b": 2
+        }
+      ],
+      "quadraticFormsTested": 125,
+      "anisotropic": 40
+    },
+    {
+      "p": 13,
+      "samples": [
+        {
+          "k": 49,
+          "l": 0,
+          "X": 117,
+          "Y": 0,
+          "a": 9,
+          "b": 0
+        },
+        {
+          "k": 37,
+          "l": 12,
+          "X": 1482,
+          "Y": 2041,
+          "a": 10,
+          "b": 1
+        },
+        {
+          "k": 25,
+          "l": 24,
+          "X": 819,
+          "Y": 2054,
+          "a": 11,
+          "b": 2
+        }
+      ],
+      "quadraticFormsTested": 2197,
+      "anisotropic": 936
+    },
+    {
+      "p": 17,
+      "samples": [
+        {
+          "k": 65,
+          "l": 0,
+          "X": 3978,
+          "Y": 0,
+          "a": 13,
+          "b": 0
+        },
+        {
+          "k": 49,
+          "l": 16,
+          "X": 2550,
+          "Y": 4641,
+          "a": 14,
+          "b": 1
+        },
+        {
+          "k": 33,
+          "l": 32,
+          "X": 1411,
+          "Y": 4658,
+          "a": 15,
+          "b": 2
+        }
+      ],
+      "quadraticFormsTested": 4913,
+      "anisotropic": 2176
+    },
+    {
+      "p": 29,
+      "samples": [
+        {
+          "k": 113,
+          "l": 0,
+          "X": 11658,
+          "Y": 0,
+          "a": 25,
+          "b": 0
+        },
+        {
+          "k": 85,
+          "l": 28,
+          "X": 7482,
+          "Y": 23577,
+          "a": 26,
+          "b": 1
+        },
+        {
+          "k": 57,
+          "l": 56,
+          "X": 4147,
+          "Y": 23606,
+          "a": 27,
+          "b": 2
+        }
+      ],
+      "quadraticFormsTested": 343,
+      "anisotropic": 125
+    },
+    {
+      "p": 37,
+      "samples": [
+        {
+          "k": 145,
+          "l": 0,
+          "X": 19018,
+          "Y": 0,
+          "a": 33,
+          "b": 0
+        },
+        {
+          "k": 109,
+          "l": 36,
+          "X": 12210,
+          "Y": 49321,
+          "a": 34,
+          "b": 1
+        },
+        {
+          "k": 73,
+          "l": 72,
+          "X": 6771,
+          "Y": 49358,
+          "a": 35,
+          "b": 2
+        }
+      ],
+      "quadraticFormsTested": 343,
+      "anisotropic": 125
+    }
+  ],
+  "control34": {
+    "n": 34,
+    "p": 5,
+    "D": 136,
+    "pointCount": 8,
+    "ap": -2,
+    "center": 0,
+    "coefficients": [
+      0,
+      0,
+      3
+    ]
+  },
+  "invalidInputsRejected": 1,
+  "targets": [
+    {
+      "n": 10011,
+      "p": 5,
+      "D": 40044,
+      "pointCount": 8,
+      "ap": -2,
+      "center": 0,
+      "coefficients": [
+        0,
+        0,
+        2
+      ],
+      "priorRankLower": 1,
+      "priorRankUpper": 2,
+      "priorAnalytic": false,
+      "knownPoint": [
+        "368064",
+        "1",
+        "223215480"
+      ]
+    },
+    {
+      "n": 10329,
+      "p": 5,
+      "D": 10329,
+      "pointCount": 8,
+      "ap": -2,
+      "center": 0,
+      "coefficients": [
+        0,
+        0,
+        4
+      ],
+      "priorRankLower": 1,
+      "priorRankUpper": 2,
+      "priorAnalytic": false,
+      "knownPoint": [
+        "263233",
+        "4",
+        "105120737"
+      ]
+    },
+    {
+      "n": 10434,
+      "p": 5,
+      "D": 41736,
+      "pointCount": 8,
+      "ap": -2,
+      "center": 0,
+      "coefficients": [
+        0,
+        0,
+        0
+      ],
+      "priorRankLower": 1,
+      "priorRankUpper": 2,
+      "priorAnalytic": false,
+      "knownPoint": [
+        "16428",
+        "1",
+        "1626372"
+      ]
+    },
+    {
+      "n": 10491,
+      "p": 5,
+      "D": 41964,
+      "pointCount": 8,
+      "ap": -2,
+      "center": 0,
+      "coefficients": [
+        0,
+        0,
+        3
+      ],
+      "priorRankLower": 1,
+      "priorRankUpper": 2,
+      "priorAnalytic": false,
+      "knownPoint": [
+        "206592",
+        "1",
+        "93779856"
+      ]
+    },
+    {
+      "n": 10562,
+      "p": 5,
+      "D": 42248,
+      "pointCount": 4,
+      "ap": 2,
+      "center": 0,
+      "coefficients": [
+        0,
+        0,
+        4
+      ],
+      "priorRankLower": 1,
+      "priorRankUpper": 2,
+      "priorAnalytic": false,
+      "knownPoint": [
+        "18383161",
+        "30",
+        "67463396659"
+      ]
+    },
+    {
+      "n": 10619,
+      "p": 5,
+      "D": 42476,
+      "pointCount": 8,
+      "ap": -2,
+      "center": 0,
+      "coefficients": [
+        0,
+        0,
+        4
+      ],
+      "priorRankLower": 1,
+      "priorRankUpper": 2,
+      "priorAnalytic": false,
+      "knownPoint": [
+        "92988",
+        "1",
+        "28170198"
+      ]
+    },
+    {
+      "n": 10649,
+      "p": 5,
+      "D": 10649,
+      "pointCount": 8,
+      "ap": -2,
+      "center": 0,
+      "coefficients": [
+        0,
+        0,
+        4
+      ],
+      "priorRankLower": 1,
+      "priorRankUpper": 2,
+      "priorAnalytic": false,
+      "knownPoint": [
+        "118528",
+        "3",
+        "24009328"
+      ]
+    },
+    {
+      "n": 10699,
+      "p": 5,
+      "D": 42796,
+      "pointCount": 8,
+      "ap": -2,
+      "center": 0,
+      "coefficients": [
+        0,
+        0,
+        0
+      ],
+      "priorRankLower": 1,
+      "priorRankUpper": 2,
+      "priorAnalytic": false,
+      "knownPoint": [
+        "8901568",
+        "3",
+        "26556715432"
+      ]
+    },
+    {
+      "n": 11211,
+      "p": 5,
+      "D": 44844,
+      "pointCount": 8,
+      "ap": -2,
+      "center": 0,
+      "coefficients": [
+        0,
+        0,
+        4
+      ],
+      "priorRankLower": 1,
+      "priorRankUpper": 2,
+      "priorAnalytic": false,
+      "knownPoint": [
+        "19392",
+        "1",
+        "2203416"
+      ]
+    },
+    {
+      "n": 11234,
+      "p": 5,
+      "D": 44936,
+      "pointCount": 8,
+      "ap": -2,
+      "center": 0,
+      "coefficients": [
+        0,
+        0,
+        4
+      ],
+      "priorRankLower": 1,
+      "priorRankUpper": 2,
+      "priorAnalytic": false,
+      "knownPoint": [
+        "29932993",
+        "12",
+        "163527221087"
+      ]
+    },
+    {
+      "n": 11297,
+      "p": 5,
+      "D": 11297,
+      "pointCount": 4,
+      "ap": 2,
+      "center": 0,
+      "coefficients": [
+        0,
+        0,
+        1
+      ],
+      "priorRankLower": 1,
+      "priorRankUpper": 2,
+      "priorAnalytic": false,
+      "knownPoint": [
+        "28028",
+        "1",
+        "4294290"
+      ]
+    },
+    {
+      "n": 11523,
+      "p": 5,
+      "D": 46092,
+      "pointCount": 4,
+      "ap": 2,
+      "center": 0,
+      "coefficients": [
+        0,
+        0,
+        0
+      ],
+      "priorRankLower": 1,
+      "priorRankUpper": 2,
+      "priorAnalytic": false,
+      "knownPoint": [
+        "19362481",
+        "20",
+        "82751153129"
+      ]
+    }
+  ],
+  "eligibleCount": 9,
+  "eligible": [
+    10011,
+    10329,
+    10491,
+    10562,
+    10619,
+    10649,
+    11211,
+    11234,
+    11297
+  ],
+  "actualTwoVariableKatzValuesComputed": 0,
+  "newRankEqualities": 0,
+  "tests": "PASS"
+}
