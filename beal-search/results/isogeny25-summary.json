@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "symbolic_checks": 7,
+  "resultant_evaluations": 258,
+  "squarefree_degree_checks": 6,
+  "models": [
+    {
+      "name": "864a1",
+      "j": -216,
+      "F_degree": 28,
+      "L_degree": 56,
+      "delta_norm": "49128768",
+      "local13": {
+        "ramified": 2,
+        "inert": 0,
+        "split": 0
+      },
+      "F_coeff_sha256": "35e24216a0c7460c9ae66d2e34cda104bedd61ce1a8396171a2278428b0b50a1",
+      "L_coeff_sha256": "4ecde5cd7421c3638c39e024d21e5182c51c9a792a9b3a8a5911c45aea162cfb"
+    },
+    {
+      "name": "864b1",
+      "j": -13824,
+      "F_degree": 28,
+      "L_degree": 56,
+      "delta_norm": "3144241152",
+      "local13": {
+        "ramified": 2,
+        "inert": 2,
+        "split": 0,
+        "simple_root_shift": 9,
+        "simple_unit_residue": 2
+      },
+      "F_coeff_sha256": "9f934647c2f43a4f62180412777aeeaab34bc563aa9d31e64a7a79dfd748b77b",
+      "L_coeff_sha256": "da974ae8b08c9effefb769b32a770486d061cbcddfde519109ea565a43e54116"
+    },
+    {
+      "name": "864c1",
+      "j": 1536,
+      "F_degree": 28,
+      "L_degree": 56,
+      "delta_norm": "479232",
+      "local13": {
+        "ramified": 2,
+        "inert": 2,
+        "split": 0,
+        "simple_root_shift": 4,
+        "simple_unit_residue": 8
+      },
+      "F_coeff_sha256": "75ca443a988b3efa859e431f65815ee72194257bc16c10b78934464402b9bdb7",
+      "L_coeff_sha256": "c965511f24d4494117c969d3f08030e6eac7be22ae91ab5836154dac93bf9b52"
+    }
+  ],
+  "full_json_sha256": "647b2c05b49c786da2d14beafe289ce854389703233b69e69c90e2e40a2c8aa4",
+  "gp_status": "NOT_RUN",
+  "rank_bound_12": "NOT_PROVED"
+}
