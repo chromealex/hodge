@@ -1,0 +1,21 @@
+import {Q,cmp} from "./two-plaquettes.mjs";
+import {positive,unit,parity,shapeCheck,maskCheck,sum,probabilityUpper,pathBound,collective,verifyCollective,rowCoverage,graphHomology,signedAudit,torusGraph,geometryAudit} from "./electric-flux-graphs.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,w=Q(2n),ring=[[0,1,0,0,w],[1,2,0,0,w],[2,3,0,0,w],[3,0,1,0,w]];
+ T("all periodic homologies",()=>geometryAudit([2,3,4]).verified&&geometryAudit([4,4,4]).verified);
+ T("tree has zero homology",()=>graphHomology(4,ring.slice(0,3).map(e=>e.slice(0,3)),[true,true,true]).rank===0);
+ T("winding cycle has rank one",()=>graphHomology(4,ring.map(e=>e.slice(0,3)),[true,true,true,true]).span.includes(1));
+ T("positive ring exact Fourier ratio",()=>{const c=signedAudit(4,ring,1);return c.verified&&eq(c.characterRatio,Q(1n,16n))&&eq(c.homologyProbability,c.characterRatio)});
+ T("frustrated winding sign",()=>{const E=ring.map((e,i)=>i===0?[...e.slice(0,3),1,w]:e),c=signedAudit(4,E,1);return eq(c.characterRatio,Q(-1n,16n))&&eq(c.homologyProbability,Q(1n,16n))});
+ T("absent character cancels",()=>eq(signedAudit(4,ring,2).characterRatio,Q(0n)));
+ T("inconsistent contractible cycle excluded",()=>signedAudit(3,[[0,1,0,0,w],[1,2,0,0,w],[2,0,0,1,w]],1).verified);
+ T("two independent winding characters",()=>signedAudit(5,[[0,1,0,0,w],[1,2,0,0,w],[2,0,1,0,w],[0,3,0,0,w],[3,4,0,0,w],[4,0,2,1,w]],3).verified);
+ T("parallel bonds on two-site periodic ring",()=>signedAudit(2,[[0,1,0,0,w],[1,0,1,0,w]],1).verified);
+ T("strict subcritical bound",()=>{const c=collective(Q(1n,20n),Q(1n),[16n,4n,4n],1);return c.nontrivial&&cmp(c.transferRatioUpper,Q(1n,100n))<0&&verifyCollective(Q(1n,20n),Q(1n),[16n,4n,4n],1,c)});
+ T("weak coupling not certified",()=>!collective(Q(100n),Q(1n),[100n,100n,100n],7).nontrivial);
+ T("symbolic length",()=>pathBound(Q(1n,10n),10n**20n,16n).upper[0]>0n);
+ T("large area can defeat path estimate",()=>eq(pathBound(Q(1n,10n),2n,1000n).upper,Q(1n)));
+ T("row weighted energy",()=>{const c=rowCoverage(Q(1n,2n),Q(1n,4n),Q(3n,4n));return eq(c.ratioUpper,Q(5n,8n))&&eq(c.requiredBadMassLower,Q(1n,2n))});
+ T("zero-weight edge never open",()=>signedAudit(2,[[0,1,0,0,Q(0n)],[1,0,1,0,w]],1).verified);
+ T("invalid inputs",()=>[()=>collective(Q(0n),Q(1n),[2n,2n,2n],1),()=>collective(Q(1n),Q(1n),[2n,2n,2n],0),()=>pathBound(Q(2n),2n,1n),()=>rowCoverage(Q(2n),Q(0n),Q(0n))].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));

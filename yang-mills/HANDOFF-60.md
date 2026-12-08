@@ -1,0 +1,5 @@
+# Stage 60 handoff
+Parent 7f7c57563e6e3e166931b6685a06d637340b1ba4. Scope yang-mills only.
+Results: exact signed center/gauge occupied-edge expansion, affine winding character cancellation, actual odd transfer ratio <= Bernoulli probability of required homology with p=1-exp(-2 beta). Subcritical path bound A_i p (5p)^(L_i-1)/(1-5p), minimum across odd axes. Weighted actual row form I-P >=1-q_chi on sector, conditional exceptional-set mass criterion. Weak-coupling bound remains missing; Bernoulli domination is trivial at large beta. No confinement, physical scale or continuum claim.
+Tests 16/16 JS and replay 16/16; prior 1178 functions reported. Combined Node runner not executed here. Independent mathematical review open. Next: actual signed graph probabilities and relative exceptional spectral mass, or separate nonperturbative physical criterion.
+Run node yang-mills/run-all.mjs; node yang-mills/electric-flux-graphs-cli.mjs signed; node yang-mills/electric-flux-graphs-cli.mjs geometry 4 4 4; node yang-mills/electric-flux-graphs-cli.mjs bound 1 20 1 1 16 4 4 1.
