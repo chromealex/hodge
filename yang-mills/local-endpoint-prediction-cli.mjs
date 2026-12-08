@@ -1,0 +1,12 @@
+import {Q} from "./two-plaquettes.mjs";
+import {boundaryBudget,positionUpper,energyBand,retainedBudget,uvAudit,endpointAudit,obstruction} from "./local-endpoint-prediction.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="budget"&&v.length===5)out=boundaryBudget(Q(v[0],v[1]),v[2],v[3],v[4]);
+else if(cmd==="position"&&v.length===6)out=positionUpper(Q(v[0],v[1]),v[2],v[3],v[4],v[5]);
+else if(cmd==="band"&&v.length===9)out=energyBand(Q(v[0],v[1]),v[2],v[3],v[4],Q(v[5],v[6]),Q(v[7],v[8]));
+else if(cmd==="retained"&&v.length===11)out=retainedBudget(Q(v[0],v[1]),v[2],v[3],v[4],Q(v[5],v[6]),Q(v[7],v[8]),Q(v[9],v[10]));
+else if(cmd==="uv"&&v.length===1)out=uvAudit(v[0]);
+else if(cmd==="audit"&&(v.length===0||v.length===3))out=v.length?endpointAudit(Number(v[0]),Q(v[1],v[2])):endpointAudit();
+else if(cmd==="obstruction"&&v.length===2)out=obstruction(Q(...v));
+else throw Error("budget BETA_NUM BETA_DEN LINKS MAX_COMPONENT M | position (same) I | band (budget args) A_NUM A_DEN E_NUM E_DEN | retained (band args) G_NUM G_DEN | uv MAX_COMPONENT | audit [M BOND_NUM BOND_DEN] | obstruction R_NUM R_DEN");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));

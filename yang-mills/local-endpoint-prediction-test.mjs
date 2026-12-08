@@ -1,0 +1,26 @@
+import {Q,cmp} from "./two-plaquettes.mjs";
+import {rat,nn,pos,unit,count,sum,ceilQ,ceilLog2,boundaryBudget,verifyBudget,positionUpper,energyBand,retainedBudget,uvAudit,bond,conditionalMeans,endpointAudit,obstruction} from "./local-endpoint-prediction.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n);
+ T("zero coupling exact",()=>boundaryBudget(z,2n,1n,100n).correlationSumUpper===0n);
+ T("no touched components exact",()=>boundaryBudget(o,0n,1n,100n).correlationSumUpper===0n);
+ T("single site clipped",()=>boundaryBudget(o,1n,1n,1n).correlationSumUpper===1n);
+ T("beta one dyadic",()=>{const c=boundaryBudget(o,1n,1n,100n);return c.marginExponent===3n&&c.correlationSumUpper===16n&&eq(c.endpointPredictionLossPerTimeUpper,Q(64n,25n))});
+ T("count increases only logarithmic unclipped",()=>{const a=boundaryBudget(o,1n,1n,10000n),b=boundaryBudget(o,1024n,1n,10000n);return b.dampingBits-a.dampingBits===10n&&b.correlationSumUpper===11n*a.correlationSumUpper});
+ T("larger component costs more",()=>boundaryBudget(o,2n,2n,10000n).marginExponent>boundaryBudget(o,2n,1n,10000n).marginExponent);
+ T("huge symbolic clip",()=>{const c=boundaryBudget(Q(100000n),1n,1n,100n);return c.clippedUsingTrivialBound&&c.correlationSumUpper===100n});
+ T("position symmetric",()=>eq(positionUpper(o,1n,1n,100n,12n),positionUpper(o,1n,1n,100n,89n)));
+ T("interior decay",()=>cmp(positionUpper(o,1n,1n,100n,50n),positionUpper(o,1n,1n,100n,1n))<0);
+ T("band budget exact",()=>eq(energyBand(o,1n,1n,100n,Q(1n,1000n),o).uncappedRelativeLossUpper,Q(8n,3125n)));
+ T("zero energy",()=>eq(energyBand(o,1n,1n,100n,o,z).asymptoticRelativeLossUpper,z));
+ T("relative loss improves with m when unclipped",()=>cmp(energyBand(o,1n,1n,1000n,Q(1n,1000n),o).uncappedRelativeLossUpper,energyBand(o,1n,1n,100n,Q(1n,1000n),o).uncappedRelativeLossUpper)<0);
+ T("conditional retained bridge",()=>eq(retainedBudget(o,1n,1n,100n,Q(1n,1000n),o,Q(1n,2n)).fullSlabRatioLower,Q(3109n,6250n)));
+ T("UV one component",()=>uvAudit(1n).vanishingRelativeEndpointLossConditional);
+ T("UV larger component not certified",()=>!uvAudit(2n).vanishingRelativeEndpointLossConditional);
+ T("correlated endpoints exact",()=>endpointAudit().verified);
+ T("stronger bond diagnostic",()=>endpointAudit(5,Q(2n)).verified);
+ T("independent chains zero effect",()=>eq(endpointAudit(5,o).totalPosteriorVariance,z));
+ T("retained obstruction",()=>eq(obstruction(Q(999999n,1000000n)).fullTransferDeficit,Q(1n,1000000n)));
+ T("tampering rejected",()=>{const c=boundaryBudget(o,1n,1n,100n);c.fullYangMillsGapCertified=true;return !verifyBudget(o,1n,1n,100n,c)});
+ T("invalid inputs",()=>[()=>boundaryBudget(Q(-1n),1n,1n,1n),()=>boundaryBudget(o,1n,2n,1n),()=>boundaryBudget(o,1n,1n,0n),()=>positionUpper(o,1n,1n,2n,3n),()=>retainedBudget(o,1n,1n,2n,o,o,Q(2n)),()=>obstruction(o)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
