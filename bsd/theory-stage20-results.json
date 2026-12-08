@@ -1,0 +1,296 @@
+{
+  "n": 34,
+  "p": 5,
+  "points": [
+    "P",
+    "Q",
+    "P+Q",
+    "iP",
+    "iP+Q",
+    "P-Q",
+    "iP-Q"
+  ],
+  "pointCount": 8,
+  "rank": {
+    "n": 34,
+    "lower": 2,
+    "upper": 2,
+    "sha2Dimension": 0,
+    "kummerRows": [
+      "57",
+      "22",
+      "36",
+      "32"
+    ],
+    "monsky": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "priorSelmerCorank": 2,
+  "priorFinitePrimarySha": true,
+  "runs": [
+    {
+      "k": 8,
+      "rows": [
+        {
+          "plus": {
+            "u": 19,
+            "h": 15,
+            "normDenBits": 452
+          },
+          "minus": {
+            "u": 19,
+            "h": 15,
+            "normDenBits": 452
+          }
+        },
+        {
+          "plus": {
+            "u": 14,
+            "h": 5,
+            "normDenBits": 542
+          },
+          "minus": {
+            "u": 14,
+            "h": 5,
+            "normDenBits": 542
+          }
+        },
+        {
+          "plus": {
+            "u": 4,
+            "h": 10,
+            "normDenBits": 753
+          },
+          "minus": {
+            "u": 4,
+            "h": 10,
+            "normDenBits": 753
+          }
+        },
+        {
+          "plus": {
+            "u": 6,
+            "h": 15,
+            "normDenBits": 452
+          },
+          "minus": {
+            "u": 6,
+            "h": 15,
+            "normDenBits": 452
+          }
+        },
+        {
+          "plus": {
+            "u": 18,
+            "h": 0,
+            "normDenBits": 1010
+          },
+          "minus": {
+            "u": 17,
+            "h": 15,
+            "normDenBits": 1010
+          }
+        },
+        {
+          "plus": {
+            "u": 11,
+            "h": 5,
+            "normDenBits": 1262
+          },
+          "minus": {
+            "u": 11,
+            "h": 5,
+            "normDenBits": 1262
+          }
+        },
+        {
+          "plus": {
+            "u": 17,
+            "h": 15,
+            "normDenBits": 1010
+          },
+          "minus": {
+            "u": 18,
+            "h": 0,
+            "normDenBits": 1010
+          }
+        }
+      ],
+      "normalizedH": [
+        1,
+        3,
+        2
+      ],
+      "normalizedJ": 1,
+      "det": 3,
+      "form": [
+        3,
+        0,
+        4
+      ]
+    },
+    {
+      "k": 24,
+      "rows": [
+        {
+          "plus": {
+            "u": 21,
+            "h": 15,
+            "normDenBits": 4163
+          },
+          "minus": {
+            "u": 21,
+            "h": 15,
+            "normDenBits": 4163
+          }
+        },
+        {
+          "plus": {
+            "u": 9,
+            "h": 5,
+            "normDenBits": 5006
+          },
+          "minus": {
+            "u": 9,
+            "h": 5,
+            "normDenBits": 5006
+          }
+        },
+        {
+          "plus": {
+            "u": 19,
+            "h": 10,
+            "normDenBits": 6862
+          },
+          "minus": {
+            "u": 19,
+            "h": 10,
+            "normDenBits": 6862
+          }
+        },
+        {
+          "plus": {
+            "u": 4,
+            "h": 15,
+            "normDenBits": 4163
+          },
+          "minus": {
+            "u": 4,
+            "h": 15,
+            "normDenBits": 4163
+          }
+        },
+        {
+          "plus": {
+            "u": 7,
+            "h": 0,
+            "normDenBits": 9183
+          },
+          "minus": {
+            "u": 3,
+            "h": 15,
+            "normDenBits": 9183
+          }
+        },
+        {
+          "plus": {
+            "u": 9,
+            "h": 5,
+            "normDenBits": 11500
+          },
+          "minus": {
+            "u": 9,
+            "h": 5,
+            "normDenBits": 11500
+          }
+        },
+        {
+          "plus": {
+            "u": 3,
+            "h": 15,
+            "normDenBits": 9183
+          },
+          "minus": {
+            "u": 7,
+            "h": 0,
+            "normDenBits": 9183
+          }
+        }
+      ],
+      "normalizedH": [
+        1,
+        3,
+        2
+      ],
+      "normalizedJ": 1,
+      "det": 3,
+      "form": [
+        3,
+        0,
+        4
+      ]
+    }
+  ],
+  "projectiveForm": [
+    3,
+    0,
+    4
+  ],
+  "discriminantMod5": 2,
+  "directions": [
+    {
+      "direction": [
+        1,
+        0
+      ],
+      "value": 3
+    },
+    {
+      "direction": [
+        0,
+        1
+      ],
+      "value": 4
+    },
+    {
+      "direction": [
+        1,
+        1
+      ],
+      "value": 2
+    },
+    {
+      "direction": [
+        2,
+        1
+      ],
+      "value": 1
+    },
+    {
+      "direction": [
+        3,
+        1
+      ],
+      "value": 1
+    },
+    {
+      "direction": [
+        4,
+        1
+      ],
+      "value": 2
+    }
+  ],
+  "absoluteKatzNormalizationComputed": false,
+  "actualAnnihilatorComputed": false,
+  "globalOriginNewCases": 0,
+  "tests": "PASS"
+}
