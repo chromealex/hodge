@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "degree": 56,
+  "independencePrime": 5,
+  "multiplicationChecks": 20,
+  "negativeExportControls": 6,
+  "referenceRoundtrip": true,
+  "referenceLocalBlocks": {
+    "atDegree2": [
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "at32": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      2,
+      2,
+      1,
+      1
+    ],
+    "at61": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      0,
+      1
+    ]
+  },
+  "higherPrecisionReplay": true,
+  "gpDriverExecuted": false,
+  "newSupportedClasses": 0,
+  "globalObstructionRankLowerBound": 0
+}

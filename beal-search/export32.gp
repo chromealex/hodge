@@ -1,0 +1,100 @@
+\\ Stage 32: 864b1 compact supported global elements. GP driver not yet executed.
+\\ Modes 0=preflight, 1=new BNF+save+export, 2=load saved BNF+export, 3=load BNF+certify only.
+\\ Run mode 1 only in a fresh directory; writebin appends.
+if(type(beal_mode)!="t_INT",beal_mode=0);
+if(type(beal_certify)!="t_INT",beal_certify=0);
+if(beal_mode<0 || beal_mode>3 || (beal_certify!=0 && beal_certify!=1),error("invalid options"));
+
+support32(B,U,S)={
+  my(D=Map(),A,H,key,pr,old,e,ks);
+  if(type(U)!="t_MAT",error("expected compact factorization matrix"));
+  for(j=1,matsize(U)[1],
+    if(U[j,1]==0,error("zero compact factor"));
+    e=U[j,2];if(type(e)!="t_INT",error("nonintegral exponent"));
+    if(e==0,next);
+    A=idealfactor(B,U[j,1]);
+    if(idealhnf(B,idealfactorback(B,A))!=idealhnf(B,U[j,1]),error("incomplete principal ideal factorization"));
+    for(k=1,matsize(A)[1],
+      pr=A[k,1];if(!isprime(pr.p),error("uncertified rational prime"));
+      H=idealhnf(B,pr);
+      if(sum(i=1,#S,H==S[i])>0,next);
+      key=Str(H);old=if(mapisdefined(D,key),mapget(D,key),0);
+      mapput(D,key,old+e*A[k,2]);
+    );
+  );
+  ks=mapdomain(D);
+  for(j=1,#ks,if(mapget(D,ks[j])!=0,error("compact product not an S-unit")));
+  return(1);
+};
+
+run32()={
+  my(f,delta,T,P,a,b,B,N,Q,S,SH,U,u,z,C,den,r,ck,disc=2^84*3^60*13^54);
+  f=(y^2+3*y+9)*(y^4+3*y^3+5*y^2-4*y-4)^3+13824*(y-1);
+  delta=(y+2)^2+4;
+  T=polresultant(f,x^4+5*delta*x^2+13*delta^2,y);
+  if(poldegree(T)!=56 || pollead(T)!=1 || !polisirreducible(T),error("unexpected original field"));
+  if(beal_mode>=2,
+    ck=read("bnf32.gpbin");
+    if(#ck!=5 || ck[1]!=T,error("checkpoint field mismatch"));
+    P=ck[2];a=ck[3];b=ck[4];B=ck[5];
+    if(B.pol!=P,error("checkpoint BNF polynomial mismatch"));
+    N=B.nf;
+  ,
+    print("START_POLREDBEST_WITH_MAP");
+    [P,a]=polredbest(T,1);b=modreverse(a);
+    N=nfinit(P);
+  );
+  if(poldegree(P)!=56 || subst(T,x,a)!=0 || subst(P,x,b)!=0 || subst(lift(a),x,b)!=Mod(x,T) || subst(lift(b),x,a)!=Mod(x,P),error("invalid field isomorphism"));
+  if(N.sign!=[0,28] || N.disc!=disc || #nfcertify(N)!=0,error("unexpected or uncertified maximal order"));
+  print("FIELD_AND_MAP_CERTIFIED 1");
+  Q=idealprimedec(N,3);S=select(q->q.e==2 && q.f==1,Q);
+  if(#S!=4 || sum(i=1,#Q,Q[i].e*Q[i].f)!=56,error("wrong S-support"));
+  print("SUPPORT_PRIME_COUNT ",#S);
+  if(beal_mode==0,print("PREFLIGHT_DONE");return());
+  if(beal_mode==1,
+    print("START_EXACT_BNFINIT");setdebug("bnf",1);
+    B=bnfinit(P,1,[0,0,0,0,0,1]);
+    writebin("bnf32.gpbin",[T,P,a,b,B]);
+    print("BNF_CHECKPOINT_WRITTEN 1");
+    if(B.pol!=P || B.disc!=disc || #nfcertify(B.nf)!=0,error("BNF order mismatch"));
+  );
+  print("PROVISIONAL_CLASS_NUMBER ",B.no);
+  print("PROVISIONAL_CLASS_CYCLIC_INVARIANTS ",B.cyc);
+  r=sum(i=1,#B.cyc,B.cyc[i]%3==0);
+  print("PROVISIONAL_CL3_DIMENSION ",r);
+  if(beal_mode==3,
+    print("START_QUOTIENT_CERTIFICATION");
+    if(bnfcertify(B,1)!=1,error("quotient certification failed"));
+    print("CERTIFIED_CL3_DIMENSION_UPPER ",r);
+    print("STAGE32_DONE");return();
+  );
+  \\ Reconstruct primes in B's own integral basis before ideal arithmetic.
+  Q=idealprimedec(B,3);S=select(q->q.e==2 && q.f==1,Q);
+  if(#S!=4,error("BNF support mismatch"));
+  SH=vector(#S,i,idealhnf(B,S[i]));
+  U=bnfunits(B,S)[1];
+  if(#U==0,error("empty compact unit list"));
+  print("BEAL32_POLY ",vector(57,i,polcoef(T,i-1)));
+  print("BEAL32_BEGIN ",#U);
+  for(i=1,#U,
+    u=U[i];if(!support32(B,u,SH),error("support check failed"));
+    print("BEAL32_UNIT ",[i,matsize(u)[1]]);
+    for(j=1,matsize(u)[1],
+      z=lift(subst(lift(nfbasistoalg(B,u[j,1])),x,b));
+      if(z==0,error("mapped zero factor"));
+      den=denominator(z);z=den*z;
+      C=vector(56,k,polcoef(z,k-1));
+      if(sum(k=1,56,type(C[k])!="t_INT"),error("nonintegral cleared coefficients"));
+      print("BEAL32_FACTOR ",[u[j,2],C]);
+    );
+    print("BEAL32_SUPPORTED ",i);
+  );
+  print("BEAL32_DONE ",#U);
+  if(beal_certify,
+    print("START_QUOTIENT_CERTIFICATION");
+    if(bnfcertify(B,1)!=1,error("quotient certification failed"));
+    print("CERTIFIED_CL3_DIMENSION_UPPER ",r);
+  );
+  print("STAGE32_DONE");
+};
+run32();
