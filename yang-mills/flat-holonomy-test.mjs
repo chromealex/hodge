@@ -1,0 +1,23 @@
+import {Q,cmp} from "./two-plaquettes.mjs";
+import {rat,positive,shapeCheck,maskCheck,sum,parity,floorQ,expNegUpper,twistCost,flatKernelBudget,verify,rotor,anglesCheck,fluctuation,hol,winding,flatAudit,twistAudit} from "./flat-holonomy.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,S=[4n,4n,4n];
+ T("twist cost unit axis",()=>eq(twistCost(S,1).minimumCostLower,Q(8n)));
+ T("twist cost additive",()=>eq(twistCost(S,7).minimumCostUpper,Q(60n)));
+ T("rectangular cost",()=>eq(twistCost([2n,3n,4n],3).minimumCostLower,Q(52n,3n)));
+ T("twist minimizer all masks",()=>[1,2,3,4,5,6,7].every(m=>twistAudit([2,3,4],m).verified));
+ T("flat gauge covariance",()=>flatAudit([2,3,4],[.2,-1.1,2.4]).verified);
+ T("center flat gauge covariance",()=>flatAudit([4,4,4],[Math.PI,0,-Math.PI]).verified);
+ T("generic zero modes",()=>{const c=fluctuation([2,3,4],[.2,0,0]);return c.harmonicTangentDimension===3&&c.positiveTransverseDimension===142});
+ T("central triple zero modes",()=>{const c=fluctuation([2,3,4],[Math.PI,0,-Math.PI]);return c.harmonicTangentDimension===9&&c.positiveTransverseDimension===138});
+ T("soft charged modes near central stratum",()=>fluctuation([4,4,4],[.0001,0,0]).minPositive<1e-8);
+ T("rotor metric",()=>eq(rotor(S,Q(1n),1).metric[0],Q(4n)));
+ T("rotor odd energy additive",()=>eq(rotor(S,Q(1n),7).exactAuxiliaryRotorGap,Q(3n,8n)));
+ T("rotor not physical claim",()=>!rotor(S,Q(1n),1).quantumYangMillsGapCertified);
+ T("pointwise kernel ratio tends to one",()=>{const c=flatKernelBudget(Q(100000n),S,1);return c.nontrivial&&cmp(c.pointwiseCharacterRatioLower,Q(999n,1000n))>0&&verify(Q(100000n),S,1,c)});
+ T("bound honest at ordinary beta",()=>!flatKernelBudget(Q(8n),S,1).nontrivial);
+ T("large volume pointwise budget insufficient",()=>!flatKernelBudget(Q(1000n),[10000n,10000n,10000n],1).nontrivial);
+ T("four odd twists",()=>flatKernelBudget(Q(100000n),S,7).rows.length===4);
+ T("forgery rejected",()=>{const c=flatKernelBudget(Q(8n),S,1);c.continuumCertified=true;return !verify(Q(8n),S,1,c)});
+ T("invalid input",()=>[()=>twistCost([1n,2n,2n],1),()=>twistCost(S,0),()=>flatKernelBudget(Q(0n),S,1),()=>rotor(S,Q(-1n),1),()=>fluctuation([2,2,2],[4,0,0])].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
