@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–182)
+## Current result (stages 1–184)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -184,6 +184,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Explicit branch polynomials and arithmetic costs (stages 179–180):** in z=T^6 use phi_±(s)=1-(1-a_±s)^d with a_±=1-(z_*-1)^(1/d)*exp(∓i*pi/d), d=101 and 5 for the two endpoints. Exact radius bounds 201/200 and 5/4 ensure convergent compositions; odd conifold ramification retains independent SO5 monodromy. Explicit coefficient denominator/conjugate bounds and p-adic divergence of the constituent A0 pullbacks at s=1 expose the missing quantitative specialization step. No independence of the three values, rank improvement or full regression; exact audit PASS. See [stage 180 proof](docs/handoff-stage180.md).
 
 - **Exact nonarchimedean quadratic radii and leading cancellation (stages 181–182):** factorial digit-sum formulas and scaled reductions give exact divergent radii 2^(-6-3/101) for C0,C2 at the first endpoint, 3^(-18/5) for C0,C1 at the second, and convergence at s=1 for the remaining quadratic at each place. The divergent pairs have equal unprefactored leading reductions, with explicit sufficient divergence tests for rational combinations away from cancellation. No implication from complex equality to p-adic equality, pointwise independence or rank improvement; exact audit PASS, no full regression. See [stage 182 proof](docs/handoff-stage182.md).
+
+- **Full higher-cancellation radius theorem (stages 183–184):** binary odd witnesses separate B0 from D^2 modulo 4, and ternary witnesses n=3^k separate B0-4B1 from B1 modulo 27 after the stronger congruence modulo 9. Every relevant rational Q has exact Taylor radius 2^(-6-3/101) or 3^(-18/5) at its respective place, even in the leading-cancellation cases (except the irrelevant zero rational pair at p=3). No complex-to-p-adic transfer or alternative analytic continuation is obtained, and no pointwise rank improvement. Exact audit PASS, no full regression. See [stage 184 proof](docs/handoff-stage184.md).
 
 ## Reproduce
 
