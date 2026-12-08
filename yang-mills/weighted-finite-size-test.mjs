@@ -1,0 +1,25 @@
+import {Q,cmp,mul} from "./two-plaquettes.mjs";
+import {rat,nn,unit,count,sum,ceilSqrt,weights,flatWeights,finiteSize,wilson,target,verify,geometryAudit,diag,outer,projection,operatorAudit} from "./weighted-finite-size.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n);
+ T("ceil root",()=>ceilSqrt(1n)===1n&&ceilSqrt(9n)===3n&&ceilSqrt(10n)===4n);
+ T("l2 constant weight",()=>eq(weights(2n,1n).pairPenalty,flatWeights(2n).pairPenalty));
+ T("flat threshold",()=>eq(flatWeights(10n).pairPenalty,Q(177n,100n)));
+ T("l3 shell sums",()=>{const c=weights(3n,2n);return c.S1===163n&&c.S2===329n&&c.D1===109n&&c.D2===181n});
+ T("zero input no gap",()=>eq(finiteSize(16n,z,o).globalGapLower,z));
+ T("commuting limit",()=>eq(finiteSize(16n,o,z).globalGapLower,o));
+ T("weighted threshold decreases",()=>cmp(weights(128n).localThresholdAtUnitAngle,weights(32n).localThresholdAtUnitAngle)<0);
+ T("weighted improves threshold",()=>cmp(weights(1024n).localThresholdAtUnitAngle,flatWeights(1024n).localThresholdAtUnitAngle)<0);
+ T("target inversion",()=>{const t=target(32n,Q(1n,10n),Q(1n,100n)),c=finiteSize(32n,t.requiredWeightedLocalLower,t.rho,t.h);return eq(c.weightedGapLower,t.globalTarget)});
+ T("rho scales",()=>eq(finiteSize(32n,o,Q(1n,2n)).sufficientLocalGapThreshold,mul(Q(1n,2n),weights(32n).localThresholdAtUnitAngle)));
+ T("actual strong coupling",()=>wilson(16n,Q(1n,100n)).strongCouplingCertificate);
+ T("weak coupling not certified",()=>!wilson(16n,Q(8n)).strongCouplingCertificate);
+ T("symbolic lower not overstated",()=>wilson(16n,Q(100n)).elementaryLocalDensityLower===null);
+ T("geometry minimal",()=>geometryAudit(3,2,2).verified);
+ T("geometry nested",()=>geometryAudit(4,3,2).verified);
+ T("geometry shifted boundary",()=>geometryAudit(5,4,2).verified);
+ T("exact noncommuting operators",()=>operatorAudit().verified);
+ T("replay",()=>verify(8n,o,Q(1n,2n),3n,finiteSize(8n,o,Q(1n,2n),3n)));
+ T("tampering",()=>{const c=finiteSize(8n,o,o);c.fullYangMillsGapCertified=true;return !verify(8n,o,o,c.h,c)});
+ T("invalid",()=>[()=>weights(1n),()=>weights(4n,0n),()=>finiteSize(4n,Q(-1n),o),()=>finiteSize(4n,o,Q(2n)),()=>geometryAudit(3,3,1)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));

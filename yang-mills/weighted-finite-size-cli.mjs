@@ -1,0 +1,11 @@
+import {Q} from "./two-plaquettes.mjs";
+import {weights,flatWeights,finiteSize,wilson,target,geometryAudit,operatorAudit} from "./weighted-finite-size.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="weights"&&[1,2].includes(v.length))out={weighted:weights(v[0],v[1]),flat:flatWeights(v[0])};
+else if(cmd==="criterion"&&[5,6].includes(v.length))out=finiteSize(v[0],Q(v[1],v[2]),Q(v[3],v[4]),v[5]);
+else if(cmd==="wilson"&&[3,4].includes(v.length))out=wilson(v[0],Q(v[1],v[2]),v[3]);
+else if(cmd==="target"&&[5,6].includes(v.length))out=target(v[0],Q(v[1],v[2]),Q(v[3],v[4]),v[5]);
+else if(cmd==="geometry"&&v.length===3)out=geometryAudit(...v.map(Number));
+else if(cmd==="audit"&&!v.length)out={geometry:geometryAudit(4,3,2),operator:operatorAudit()};
+else throw Error("weights L [H] | criterion L GAMMA_NUM GAMMA_DEN RHO_NUM RHO_DEN [H] | wilson L BETA_NUM BETA_DEN [H] | target L RHO_NUM RHO_DEN GLOBAL_NUM GLOBAL_DEN [H] | geometry TORUS L H | audit");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
