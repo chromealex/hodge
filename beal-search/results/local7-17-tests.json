@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "name": "864a1",
+      "j": -216,
+      "prime": 7,
+      "residue_degree": 14,
+      "full_classes": 686,
+      "mod_scalar_classes": 98,
+      "linear_span_rank": 13,
+      "ambient_norm_kernel": "96889010407",
+      "ambient_norm_kernel_mod_scalar": "13841287201",
+      "direct_checks": 686,
+      "trace_checks": 686
+    },
+    {
+      "name": "864b1",
+      "j": -13824,
+      "prime": 7,
+      "residue_degree": 14,
+      "full_classes": 686,
+      "mod_scalar_classes": 98,
+      "linear_span_rank": 13,
+      "ambient_norm_kernel": "96889010407",
+      "ambient_norm_kernel_mod_scalar": "13841287201",
+      "direct_checks": 686,
+      "trace_checks": 686
+    }
+  ],
+  "orbit_checksum": "100308774163028364200836100606512928164",
+  "scope": "Independent Hensel and character audit; trace check count refers to generator, not repeated here"
+}
