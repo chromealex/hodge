@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–252)
+## Current result (stages 1–254)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -244,6 +244,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Single-point Fermat height sector (stages 249–250):** absorb the sixth root t into lambda=t/R in the stage-128 gamma elimination, so rational z=t^6 in the origin disk yields a necessary degree <=8 relation on ten fixed rational G-functions. The stage-136 rational anti-diagonal form and connected SO5 give a seven-dimensional irreducible isotropic-pair graph fiber; the resultant is strongly nontrivial. BBU Theorem 3.13 then excludes invariant rational Hodge classes for every rational 0<|z|<=H(z)^(-epsilon) of sufficiently large multiplicative height, for fixed epsilon>0, conditional on prior geometric inputs. In particular all sufficiently large reciprocals (not just density one) are good, and the noninvariant Chow proof would give Hodge conjecture there. No numerical threshold or upper height bound on the unknown vector at the two marked z>1 points, no rank improvement there. Exact rational audit PASS. See [stage 250 proof](docs/handoff-stage250.md).
 
 - **Fermat Gram matrix, differential dimension and exact radii (stages 251–252):** the 25 Euler-jet entries satisfy an explicit rational orthogonal Gram identity, so full geometric SO5 gives exact derivative-field transcendence degree 10, not just 7..25. The factorial formula yields common radii 2^-6, 3^-3 and 1 at primes >=5, and explicit sufficient Taylor clearing. The verified BBU Theorem 3.13 sharpens the conditional single-point Fermat sector to -log|z|>=C*(h(z)*log h(z))^(1/11) for sufficiently large h. Local convergence at the marked numerator primes supplies no transfer of the complex resultant. No numeric constants, fixed-fiber exclusion or rank improvement; exact audit PASS. See [stage 252 proof](docs/handoff-stage252.md).
+
+- **Generic period ideal (stages 253–254):** conditional on stage 251, the fifteen Gram equations generate the full generic polynomial relation ideal; the relative algebraic closure is exactly K(z,sqrt(1-z)). The oriented projection to isotropic pairs has three-dimensional unipotent geometric fibers. No specialized rank improvement. See [stage 254 proof](docs/handoff-stage254.md).
 
 ## Reproduce
 
