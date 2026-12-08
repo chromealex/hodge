@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "q": 5,
+      "d": 20,
+      "m": 1,
+      "projectionToIsogenyMultiplier": 4,
+      "isogenyPointCoefficients": [
+        3,
+        3
+      ],
+      "targetCoefficientsInFPFQ": [
+        3,
+        3
+      ],
+      "plusAndMinusHalfCoefficients": [
+        4,
+        4
+      ],
+      "residueChecks": 8,
+      "residues": [
+        0,
+        4,
+        4,
+        4,
+        2,
+        0,
+        4,
+        3
+      ]
+    },
+    {
+      "q": 25,
+      "d": 200,
+      "m": 2,
+      "projectionToIsogenyMultiplier": 21,
+      "isogenyPointCoefficients": [
+        17,
+        7
+      ],
+      "targetCoefficientsInFPFQ": [
+        16,
+        11
+      ],
+      "plusAndMinusHalfCoefficients": [
+        8,
+        18
+      ],
+      "residueChecks": 4,
+      "residues": [
+        14,
+        17,
+        12,
+        23
+      ]
+    }
+  ],
+  "signDecompositionControls": 650,
+  "tests": "PASS"
+}
