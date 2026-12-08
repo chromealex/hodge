@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "model": "864b1",
+  "matrixRanks": [
+    8,
+    14,
+    14
+  ],
+  "gramChecks": 114,
+  "selectedFactorSymbols": [
+    0,
+    0,
+    0
+  ],
+  "globalReciprocitySum": 0,
+  "globalWitnessPairs": 1
+}
