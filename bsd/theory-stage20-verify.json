@@ -1,0 +1,198 @@
+{
+  "replay": true,
+  "badPlaces": [
+    {
+      "k": 8,
+      "rows": [
+        {
+          "formalAt2OnIntegralModel": true,
+          "at17": [
+            {
+              "X": 9,
+              "Y": 10
+            },
+            {
+              "X": 9,
+              "Y": 10
+            }
+          ]
+        },
+        {
+          "formalAt2OnIntegralModel": true,
+          "at17": [
+            {
+              "X": 4,
+              "Y": 9
+            },
+            {
+              "X": 4,
+              "Y": 9
+            }
+          ]
+        },
+        {
+          "formalAt2OnIntegralModel": true,
+          "at17": [
+            {
+              "X": 2,
+              "Y": 5
+            },
+            {
+              "X": 2,
+              "Y": 5
+            }
+          ]
+        },
+        {
+          "formalAt2OnIntegralModel": true,
+          "at17": [
+            {
+              "X": 8,
+              "Y": 6
+            },
+            {
+              "X": 8,
+              "Y": 11
+            }
+          ]
+        },
+        {
+          "formalAt2OnIntegralModel": true,
+          "at17": [
+            {
+              "X": 13,
+              "Y": 2
+            },
+            {
+              "X": 1,
+              "Y": 1
+            }
+          ]
+        },
+        {
+          "formalAt2OnIntegralModel": true,
+          "at17": [
+            {
+              "X": 13,
+              "Y": 2
+            },
+            {
+              "X": 13,
+              "Y": 2
+            }
+          ]
+        },
+        {
+          "formalAt2OnIntegralModel": true,
+          "at17": [
+            {
+              "X": 1,
+              "Y": 16
+            },
+            {
+              "X": 13,
+              "Y": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "k": 24,
+      "rows": [
+        {
+          "formalAt2OnIntegralModel": true,
+          "at17": [
+            {
+              "X": 1,
+              "Y": 1
+            },
+            {
+              "X": 1,
+              "Y": 1
+            }
+          ]
+        },
+        {
+          "formalAt2OnIntegralModel": true,
+          "at17": [
+            {
+              "X": 8,
+              "Y": 6
+            },
+            {
+              "X": 8,
+              "Y": 6
+            }
+          ]
+        },
+        {
+          "formalAt2OnIntegralModel": true,
+          "at17": [
+            {
+              "X": 4,
+              "Y": 9
+            },
+            {
+              "X": 4,
+              "Y": 9
+            }
+          ]
+        },
+        {
+          "formalAt2OnIntegralModel": true,
+          "at17": [
+            {
+              "X": 16,
+              "Y": 4
+            },
+            {
+              "X": 16,
+              "Y": 13
+            }
+          ]
+        },
+        {
+          "formalAt2OnIntegralModel": true,
+          "at17": [
+            {
+              "X": 9,
+              "Y": 7
+            },
+            {
+              "X": 2,
+              "Y": 12
+            }
+          ]
+        },
+        {
+          "formalAt2OnIntegralModel": true,
+          "at17": [
+            {
+              "X": 9,
+              "Y": 7
+            },
+            {
+              "X": 9,
+              "Y": 7
+            }
+          ]
+        },
+        {
+          "formalAt2OnIntegralModel": true,
+          "at17": [
+            {
+              "X": 2,
+              "Y": 5
+            },
+            {
+              "X": 9,
+              "Y": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tests": "PASS"
+}
