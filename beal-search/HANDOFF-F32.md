@@ -1,0 +1,3 @@
+# HANDOFF-F32
+
+Generalized F30 descent to any two low factors with <=p-3 exceptional prime ideals; no need to principalize exceptional ideals. For regular p, terminal unit/conjugation argument excludes N mod p=0,p-1 and odd residues >=3; rational valuation k mod p allowed only 3,5,...,p-2,p-1. Applied to singleton R_p={L} when p divides L-leg and splitting count bound holds; if p divides different leg, Fermat quotient constraint on L mod p^2. Uniform in L. No whole two-prime union or signature excluded. Exact JS audit executed, standalone Node/Sage not run. Next handle p absent from XYZ and remaining valuation classes or seek coupled obstruction. BNF untouched.
