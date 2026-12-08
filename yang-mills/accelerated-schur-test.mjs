@@ -1,0 +1,21 @@
+import {Q,add,sub,mul,div,cmp,pow,neg,min,max,serialize} from "./two-plaquettes.mjs";
+import {rat,pos,nn,count,ceilQ,sum,plan,wilsonPlan,inherit,polyAdd,polyScale,polyMul,polynomial,zeros,eye,tr,plus,minus,scale,mm,eqM,psd,inv,peval,block,audit} from "./accelerated-schur.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n);
+ T("dyadic plan",()=>plan(10n,8n).degree===160n);
+ T("odd coefficient exponent",()=>plan(9n,8n).sqrtMarginExponent===5n);
+ T("large symbolic degree",()=>plan(100000n,8n).degree===null);
+ T("exact polynomial constant",()=>eq(polynomial(Q(1n,4n),3).residual[0],o));
+ T("first inverse coefficient",()=>eq(polynomial(Q(1n,4n),1).inverse[0],Q(8n,5n)));
+ T("first error",()=>eq(polynomial(Q(1n,4n),1).uniformResidualUpper,Q(3n,5n)));
+ T("decreasing error",()=>cmp(polynomial(Q(1n,4n),4).uniformResidualUpper,polynomial(Q(1n,4n),2).uniformResidualUpper)<0);
+ T("actual one link plan",()=>wilsonPlan(Q(8n),1n,8n).actualStage34Fiber);
+ T("component cost",()=>wilsonPlan(Q(8n),2n,8n).fiberCoefficientExponent>wilsonPlan(Q(8n),1n,8n).fiberCoefficientExponent);
+ T("relative transport",()=>eq(inherit(Q(1n,2n),Q(1n,4n),o,Q(1n,2n)).exactSchurLower,Q(2n,5n)));
+ T("harmonic composition",()=>eq(inherit(Q(1n,2n),Q(1n,4n),o,Q(1n,2n)).fullDeficitLower,Q(2n,9n)));
+ T("no false gap from zero",()=>eq(inherit(Q(0n),o,o,o).physicalLower,Q(0n)));
+ T("degree one exact audit",()=>audit(1).verified);
+ T("degree four exact audit",()=>audit(4).verified);
+ T("degree eight exact audit",()=>audit(8).verified);
+ T("invalid inputs",()=>[()=>plan(0n,1n),()=>polynomial(o,1),()=>polynomial(Q(1n,4n),0),()=>inherit(o,o,o,Q(0n))].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));

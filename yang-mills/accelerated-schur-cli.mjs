@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {plan,wilsonPlan,inherit,polynomial,audit} from "./accelerated-schur.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="plan"&&v.length===2)out=plan(...v);
+else if(cmd==="wilson"&&v.length===4)out=wilsonPlan(Q(v[0],v[1]),v[2],v[3]);
+else if(cmd==="inherit"&&v.length===8)out=inherit(...Array.from({length:4},(_,i)=>Q(v[2*i],v[2*i+1])));
+else if(cmd==="poly"&&v.length===3)out=polynomial(Q(v[0],v[1]),Number(v[2]));
+else if(cmd==="audit"&&v.length<=1)out=audit(v.length?Number(v[0]):4);
+else throw Error("plan K J | wilson BETA_NUM BETA_DEN LINKS TARGET_BITS | inherit G ALPHA A C (four rational pairs) | poly ETA_NUM ETA_DEN N | audit [N]");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
