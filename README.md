@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–220)
+## Current result (stages 1–222)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -222,6 +222,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Conifold reflection and global signed-weight monotonicity (stages 217–218):** exact resonance cancellation gives a logarithm-free local Yang basis. The lifted reflection fixes two spinor lines and yields w2=C-ell*w1-ell^2/2 with C=(pi^2/2)*(5+8sqrt(3)/3), ell=log(6^6*u). The exterior-square/contact identities and positive beta cut imply U_v=Im M0/[2*(s-1)^(3/2)*(Im R0)^2]>0, U=ell+w1, s=1/u=exp(v). Hence w1_v>1 globally and w1 has exactly one sign change. The third Wronskian is (1+U')(1+2U')-U U'' and positive near both endpoints, with global interior sign and higher AT normality unresolved. No arithmetic smallness or rank improvement; exact audit PASS, no full regression. See [stage 218 proof](docs/handoff-stage218.md).
 
 - **Positive boundary kernels and effective Wronskian regions (stages 219–220):** the beta/Hadamard cut formula yields U'=pi*f_beta/(2*h*H^2), explicit positive integral bounds and 0<U<25. Rational lower bounds certify W3>0 on 0<v<=1/4 and v>=144; the compact intervening interval is not certified. The original W has positive representation W=W_c+E_x[(L+v)(L+v+2U)]/pi^2, giving D r>1/pi and D W>2r/pi globally. No global AT theorem, arithmetic smallness or rank improvement; exact audit PASS, no full regression. See [stage 220 proof](docs/handoff-stage220.md).
+
+- **Beta density domination and global third-Wronskian certificate (stages 221–222):** the weighted boundary variable T=(1-V)/(1+V) has decreasing density ratio relative to beta(1/2,5/6). This gives H lower bounds and -H'/H<=min(27*s/112,3*s/(8*(s-1))). Analytic endpoint bounds plus exact rational enclosures on all 3575 closed cells covering [1/4,36] prove W3>0 everywhere (compact lower bound >1/3). The three base weights form a global extended complete Chebyshev system; first three prefix type-II multi-indices normal with distinct interior zeros. No higher-index AT theorem, arithmetic smallness or rank improvement; exact audit PASS, no full regression. See [stage 222 proof](docs/handoff-stage222.md).
 
 ## Reproduce
 
