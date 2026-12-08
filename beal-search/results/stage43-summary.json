@@ -1,0 +1,178 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "name": "864a1",
+      "orderCertificateSha256": "21d2fd04e2072cc83bafab813e87e26d963316a75b0f0d404f99598b105795da",
+      "discoverySha256": "be0bc9bc722c9758ad3e22869b9dafbe80160b66847445ae06c220df3e3629a7",
+      "combinedSha256": "3fce776cbf18f08475409311e9a585e80eb15ec468007ab101960d64bc7741b7",
+      "previousSha256": "ec214a891a5b98de0eb3686372247d76d4a5b2eb6021a0296b27ae026c2d45b6",
+      "idealLattices": 4,
+      "idealBasisCongruences": 224,
+      "tested": 400,
+      "independentNormDeterminants": 6,
+      "goodPrimeCertified": 6,
+      "forcedZero": [],
+      "localized": 6,
+      "rejected": [],
+      "supportRank": 8,
+      "combinedRank": 9,
+      "coefficientKernelDimension": 28,
+      "ordinaryObstructionRank": 1,
+      "newObstructionRank": 0,
+      "targets": [
+        {
+          "label": "[19,7,[[6,0],[1,0]],[[1,0]]]",
+          "power": 1,
+          "index": 19,
+          "tested": 100,
+          "smooth": 3,
+          "minQuotientNorm": "35498699272619388"
+        },
+        {
+          "label": "[19,7,[[6,0],[1,0]],[[1,0]]]",
+          "power": 3,
+          "index": 6859,
+          "tested": 100,
+          "smooth": 0,
+          "minQuotientNorm": "6585700509238556443392"
+        },
+        {
+          "label": "[31,25,[[24,0],[1,0]],[[11,0]]]",
+          "power": 1,
+          "index": 31,
+          "tested": 100,
+          "smooth": 3,
+          "minQuotientNorm": "43389473845248"
+        },
+        {
+          "label": "[31,25,[[24,0],[1,0]],[[11,0]]]",
+          "power": 3,
+          "index": 29791,
+          "tested": 100,
+          "smooth": 0,
+          "minQuotientNorm": "2477681426248971643287"
+        }
+      ]
+    },
+    {
+      "name": "864b1",
+      "orderCertificateSha256": "647a85deea00b0b1c78f2de9298ebea8c40fbbf4e188bb81f7313c3f91d10f68",
+      "discoverySha256": "cfda46d01b5423a376b4d477b6bf1d717812721b258991863d59330f7abdbc3d",
+      "combinedSha256": "642477793a0b13008635e94c92e46b5ab55f5b8bda7b57d681cb85341717ac64",
+      "previousSha256": "120cfafb978ae274e5642b87fc62a8224dfa518c1a3379838f1bfbff6204768e",
+      "idealLattices": 4,
+      "idealBasisCongruences": 224,
+      "tested": 400,
+      "independentNormDeterminants": 1,
+      "goodPrimeCertified": 1,
+      "forcedZero": [
+        0
+      ],
+      "localized": 0,
+      "rejected": [],
+      "supportRank": 8,
+      "combinedRank": 9,
+      "coefficientKernelDimension": 16,
+      "ordinaryObstructionRank": 1,
+      "newObstructionRank": 0,
+      "targets": [
+        {
+          "label": "[61,13,[[54,0],[1,0]],[[27,0]]]",
+          "power": 1,
+          "index": 61,
+          "tested": 100,
+          "smooth": 0,
+          "minQuotientNorm": "97114828705219650816"
+        },
+        {
+          "label": "[61,13,[[54,0],[1,0]],[[27,0]]]",
+          "power": 3,
+          "index": 226981,
+          "tested": 100,
+          "smooth": 0,
+          "minQuotientNorm": "42629530205781100956357"
+        },
+        {
+          "label": "[67,29,[[12,0],[1,0]],[[10,0]]]",
+          "power": 1,
+          "index": 67,
+          "tested": 100,
+          "smooth": 0,
+          "minQuotientNorm": "334327718201723154432"
+        },
+        {
+          "label": "[67,29,[[12,0],[1,0]],[[10,0]]]",
+          "power": 3,
+          "index": 300763,
+          "tested": 100,
+          "smooth": 1,
+          "minQuotientNorm": "3536780384562652484352"
+        }
+      ]
+    },
+    {
+      "name": "864c1",
+      "orderCertificateSha256": "ebe5b990b47bf0fefba1dee81d38a997fc67d6f05780323514ab086360dd86a8",
+      "discoverySha256": "e2d3f0b5a5f712013723ec35cc2b0d4e64926eba5da5a25145689e9ece1dd3b6",
+      "combinedSha256": "ddea432103ae0f18e933fc51bc053659de34443ddc5fc921dbb4a41c920bd2ec",
+      "previousSha256": "d20c79bdbc79c9584acd1946b562ebd867e77f607d9f13fd4413ea3adb1d9b72",
+      "idealLattices": 4,
+      "idealBasisCongruences": 224,
+      "tested": 400,
+      "independentNormDeterminants": 12,
+      "goodPrimeCertified": 12,
+      "forcedZero": [
+        11
+      ],
+      "localized": 11,
+      "rejected": [],
+      "supportRank": 18,
+      "combinedRank": 18,
+      "coefficientKernelDimension": 34,
+      "ordinaryObstructionRank": 0,
+      "newObstructionRank": 0,
+      "targets": [
+        {
+          "label": "[7,2,[[3,0],[1,0]],[[2,0]]]",
+          "power": 1,
+          "index": 7,
+          "tested": 100,
+          "smooth": 9,
+          "minQuotientNorm": "96757041439152"
+        },
+        {
+          "label": "[7,2,[[3,0],[1,0]],[[2,0]]]",
+          "power": 3,
+          "index": 343,
+          "tested": 100,
+          "smooth": 0,
+          "minQuotientNorm": "272685939527748124"
+        },
+        {
+          "label": "[19,11,[[4,0],[1,0]],[[3,0]]]",
+          "power": 1,
+          "index": 19,
+          "tested": 100,
+          "smooth": 3,
+          "minQuotientNorm": "586806564972"
+        },
+        {
+          "label": "[19,11,[[4,0],[1,0]],[[3,0]]]",
+          "power": 3,
+          "index": 6859,
+          "tested": 100,
+          "smooth": 0,
+          "minQuotientNorm": "107022943226469148"
+        }
+      ]
+    }
+  ],
+  "totalIdealLattices": 12,
+  "totalIdealBasisCongruences": 672,
+  "totalTested": 1200,
+  "totalIndependentNormDeterminants": 19,
+  "totalLocalized": 17,
+  "classGroupComputed": false,
+  "selmerTargetReached": false
+}
