@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–126)
+## Current result (stages 1–128)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -128,6 +128,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Potential absolute local irreducibility (stages 123–124):** using the stage-122 crystalline/Taylor comparison, the conjugate filtrations at t and -t force any rank-two subobject into a plane whose odd line fails Frobenius stability (determinant 1 mod p at p=5 and 11). All ranks 1–4 are excluded by the rank-one calculation and orthogonal duality. The unramified Fil^0 line and F^2=1 also force the endomorphism division algebra to be Q_p, giving absolute irreducibility after every finite local extension. This supplies an alternative arithmetic input for stage 116, not a proof of local SO(5) or of ordinary Betti Hodge-line Galois stability. Exact finite certificate PASS; comparison inputs and pointwise Hodge question remain open to review; no full CI. See [stage 124 proof](docs/handoff-stage124.md).
 
 - **Rational-model weak absoluteness and restricted motivic fullness (stages 125–126):** the rational residue-functional chart on the z-model has coordinates [0:0:1:X:Y]. For a hypothetical rational invariant Hodge vector, weak Betti–de Rham absoluteness is equivalent to X,Y in Q and to unscaled Betti–de Rham absoluteness (all conjugates are signs by the norm). Algebraic nonrational coordinate pairs have exactly one conjugate (0,0) line. Algebraic de Rham descent would give a nonzero de Rham–Betti class with no motivated realization under the prior arithmetic exclusion; restricted Hom(1,M) fullness would exclude it, but remains conjectural. No bridge or special-value theorem proved, no pointwise rank improvement or regression. See [stage 126 proof and limitations](docs/handoff-stage126.md).
+
+- **Gamma-free bounded-degree G-function obstruction (stages 127–128):** reflection and duplication reduce the five Fermat normalization constants to rational multiples of powers of one gamma ratio. Eliminating that ratio from the two Hodge equations by a Sylvester resultant gives a necessary extra polynomial relation of degree <=8 in the five normalized hypergeometric solutions and their first derivatives, with coefficients in Q(zeta_6). An isotropic-pair orbit argument proves the resultant is nontrivial relative to the connected geometric SO(5) system. No pointwise nonvanishing theorem for either test fiber is obtained; density of generic values does not suffice. No period computation or regression. See [stage 128 proof](docs/handoff-stage128.md).
 
 ## Reproduce
 
