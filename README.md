@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–104)
+## Current result (stages 1–106)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -106,6 +106,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Independent special-cycle lower bounds and CM audit (stages 101–102):** checked the characteristic-zero binary identities and independently reconstructed the sparse Jacobian determinants modulo 79 and 103, giving orbit rank lower bounds 600 and 810, including 30 new mixed directions on each fiber. Verified the rational CM coordinate normalization and the level-five fixed-point witness of discriminant -120 from primary source page images; the other parameter is excluded by the reduced denominators of the verified rational CM table. Four ordinary elliptic reduction counts were independently replayed. The scalar period-system comparisons and historical 430 mixed-character arithmetic exclusions were not independently recomputed, so the special-fiber exact ranks remain conditional. No invariant Hodge rank improvement or full CI run. See [stage 102 audit](docs/handoff-stage102.md) and `node audit/stage102-special-ranks.mjs`.
 
 - **Independent mixed-character Frobenius audit (stages 103–104):** direct weighted counting on the fixed quotient torus plus boundary Fourier sums independently reproduce the six distinct witnesses (12 traces), with unique characteristic polynomials and no normalized roots of unity. The four disjoint mixed orbits of total middle capacity 430 are excluded on each special fiber. With the earlier Chow-support argument this excludes their ordinary rational Hodge classes; the remaining elliptic and Shimura scalar comparisons still need independent symbolic replay. Conditional exact primitive algebraic ranks 1200 and 1290 and ordinary Hodge intervals 1200..1201 and 1290..1291 are unchanged; no invariant Hodge rank improvement. No full CI run. See [stage 104 audit](docs/handoff-stage104.md) and `node audit/stage104-mixed-frobenius.mjs`.
+
+- **Independent scalar period-system audit (stages 105–106):** exact BigInt rational-function arithmetic reproduces all eight residue parameter sets, the three full symmetric-square operators and the direct rank-two identity. Solving a seven-by-seven system independently recovers the elliptic Picard–Fuchs equation and its exact differential. All three full pullback/gauge comparisons pass, and the invariant reciprocal-variable gauge reconciles the residue and companion-matrix conventions. The finite replay of the noninvariant rank account is now complete, subject to the geometric residue/Chow arguments, standard theorems and independent expert review. The primitive ranks 1200/1290 (algebraic) and 1200–1201/1290–1291 (Hodge) remain conditional; no pointwise invariant Hodge theorem, full CI run or general conjecture proof. See [stage 106 audit](docs/handoff-stage106.md) and `node audit/stage106-period-operators.mjs`.
 
 ## Reproduce
 
