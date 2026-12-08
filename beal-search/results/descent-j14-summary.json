@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "stats": [
+    {
+      "name": "864a1",
+      "places": 191,
+      "degree2": 0,
+      "points": 100346,
+      "multi": 90,
+      "strict": 0,
+      "removed": [],
+      "empty": []
+    },
+    {
+      "name": "864b1",
+      "places": 206,
+      "degree2": 7,
+      "points": 110200,
+      "multi": 92,
+      "strict": 0,
+      "removed": [],
+      "empty": []
+    },
+    {
+      "name": "864c1",
+      "places": 178,
+      "degree2": 0,
+      "points": 94476,
+      "multi": 80,
+      "strict": 0,
+      "removed": [],
+      "empty": []
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "status": "PASS",
+  "places": 575,
+  "groups": 308,
+  "pointCount": 305022,
+  "frobeniusFactorAudits": 564,
+  "previousComparisons": 107,
+  "allTargets": [
+    {
+      "p": 223,
+      "allowed": 78,
+      "forbidden": [
+        "1"
+      ]
+    },
+    {
+      "p": 227,
+      "allowed": 45,
+      "forbidden": [
+        "0",
+        "1",
+        "inf"
+      ]
+    },
+    {
+      "p": 251,
+      "allowed": 24,
+      "forbidden": [
+        "inf"
+      ]
+    },
+    {
+      "p": 269,
+      "allowed": 131,
+      "forbidden": [
+        "0"
+      ]
+    },
+    {
+      "p": 277,
+      "allowed": 117,
+      "forbidden": []
+    },
+    {
+      "p": 283,
+      "allowed": 91,
+      "forbidden": [
+        "1",
+        "inf"
+      ]
+    },
+    {
+      "p": 389,
+      "allowed": 130,
+      "forbidden": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "p": 433,
+      "allowed": 76,
+      "forbidden": [
+        "inf"
+      ]
+    },
+    {
+      "p": 449,
+      "allowed": 150,
+      "forbidden": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "p": 479,
+      "allowed": 153,
+      "forbidden": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "p": 499,
+      "allowed": 158,
+      "forbidden": [
+        "1"
+      ]
+    },
+    {
+      "p": 503,
+      "allowed": 162,
+      "forbidden": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "p": 557,
+      "allowed": 186,
+      "forbidden": [
+        "0"
+      ]
+    },
+    {
+      "p": 631,
+      "allowed": 106,
+      "forbidden": [
+        "1",
+        "inf"
+      ]
+    },
+    {
+      "p": 641,
+      "allowed": 220,
+      "forbidden": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "p": 647,
+      "allowed": 111,
+      "forbidden": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "p": 677,
+      "allowed": 207,
+      "forbidden": [
+        "0"
+      ]
+    },
+    {
+      "p": 751,
+      "allowed": 248,
+      "forbidden": [
+        "0",
+        "1",
+        "inf"
+      ]
+    },
+    {
+      "p": 881,
+      "allowed": 273,
+      "forbidden": [
+        "0",
+        "inf"
+      ]
+    },
+    {
+      "p": 911,
+      "allowed": 152,
+      "forbidden": [
+        "0",
+        "1",
+        "inf"
+      ]
+    },
+    {
+      "p": 941,
+      "allowed": 320,
+      "forbidden": [
+        "0"
+      ]
+    },
+    {
+      "p": 977,
+      "allowed": 326,
+      "forbidden": [
+        "0"
+      ]
+    },
+    {
+      "p": 983,
+      "allowed": 328,
+      "forbidden": [
+        "0",
+        "1",
+        "inf"
+      ]
+    },
+    {
+      "p": 1013,
+      "allowed": 425,
+      "forbidden": []
+    },
+    {
+      "p": 1033,
+      "allowed": 355,
+      "forbidden": []
+    },
+    {
+      "p": 1097,
+      "allowed": 366,
+      "forbidden": [
+        "0",
+        "1",
+        "inf"
+      ]
+    },
+    {
+      "p": 1109,
+      "allowed": 358,
+      "forbidden": [
+        "0",
+        "inf"
+      ]
+    }
+  ],
+  "universalForbidden": 44,
+  "allThree": [
+    227,
+    751,
+    911,
+    983,
+    1097
+  ]
+}
