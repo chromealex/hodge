@@ -1,0 +1,11 @@
+import {majorant,budget,backgroundAudit,parityAudit,minimumAudit} from "./winding-all-order-subtraction.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(s=>!/^\d+$/.test(s)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="majorant"&&v.length===1)out=majorant(Number(v[0]));
+else if(cmd==="budget"&&v.length===9)out=budget(v.slice(0,3),Number(v[3]),Number(v[4]),[v[5],v[6]],[v[7],v[8]]);
+else if(cmd==="background"&&v.length===3)out=backgroundAudit(...v.map(Number));
+else if(cmd==="parity"&&v.length===1)out=parityAudit(Number(v[0]));
+else if(cmd==="minimum"&&!v.length)out=minimumAudit();
+else throw Error("majorant N | budget L0 L1 L2 I N T_NUM T_DEN KAPPA_NUM KAPPA_DEN | background L A B | parity L | minimum");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
