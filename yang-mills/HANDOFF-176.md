@@ -1,0 +1,10 @@
+# Stage 176 handoff
+
+Parent 6017e4df70503374d5a27cf2f6aed4f80014d529. Unconditioned Stage166 actual cyclic retained marginal, N divisible4. Deleted independent F; retained interactions untouched plaquettes and one normalizer per deleted link, support<=18. Each retained i in <=6 original faces, degree<=102 (use d=108); greedy retained colors refined by base time mod4, K<=436. Independent retained color C lifts to disjoint raw stars S_i={i}+deleted neighbors, no original face meets two stars; deleted outside stars conditionally independent of stars given R\C. Jensen + total variance give exact marginal color residual of g=E[u|R] <= original raw-star conditional residual. Assume actual retained invariant single-site heatbath gap gamma uniform long cyclic N and spatial volumes. Stage74 ordered projection => Var(u)<=E Var(u|R)+4(d²+gamma)/gamma sum_C star residual, no beta density comparison. For additive u=sum_M f(X_s), deleted conditional product => first term<=M D_1 finite cyclic increment. Refined anchor times t mod4, stars only affect spatial times [t-1,t+1], full X_(t-2) fixed. Conditional independent time groups, prediction of each affected sum by |I_t| f(X_(t-2)) gives per-color <=3 M max_(lag1..3) D_l. Fixed-M fixed-spatial cyclic limit then M->infty for actual centered eigenf, susceptibility (1+r)/(1-r)<=C_gamma(1-r), C_gamma=2+72K(1+d²/gamma). Full physical mass >=1/(a sqrt(C_gamma)); sufficient gamma>=72K d²(aE)²/[1-(2+72K)(aE)²]. Actual gamma not established weak coupling. No extra exponential-in-beta factor, but all continuum gates open; independent review needed. Next actual retained collective coercivity, not another local constant refinement.
+
+Tests 9/9 exact rational and geometry diagnostics in JS isolate with identical emitted function bodies. Full Node runner and CLI not executed; no actual gap or Wilson spectrum computed.
+
+Run:
+    node yang-mills/continuum-retained-star-bridge-test.mjs
+    node yang-mills/continuum-retained-star-bridge-cli.mjs budget 1 1 1 100000000 1 1
+    node yang-mills/run-all.mjs
