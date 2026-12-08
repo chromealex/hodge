@@ -1,0 +1,10 @@
+# Stage 196 handoff
+
+Parent 015764a790d2498a95c7152c7eb78de35f450083. Actual ordinary temporal-gauge cyclic Wilson law (even N>=4), or fixed outer slices, exact Stage191 augmentation on every temporal bond. At fixed exterior of star S_i (raw site and two adjacent Gaussian bonds), q tilted Haar, Y±=sqrt(beta)(q+x±)+G± independent normals conditional q. T g=E[g(Y)|q], directional score var=2beta |v|², |grad Tg|²<=2beta Var(g|q), Stage41 tilted Poincare >=3 => centered channel squared norm<=2beta/(3+2beta). Two centered projection ranges angle rho<=sqrt ratio => star rate-one two-block gap>=1-rho>=3/(6+4beta), C_beta=2(1+2beta/3). Full spheres, arbitrary exterior, polynomial cost, no ribbon gap claim. Independent spacetime colors (<=13 spatial times time parity <=26) have disjoint stars and exact conditional product law; centered tensor channel norm max rho, same C_beta for grouped raw-color/Gaussian-color deficits independent of color size. Global raw/augmented energy comparison: g(X)=E[F|X], Var_aug F<=sum Gaussian deficits+Var_raw g. Nonincident Gaussian law independent of X_i at fixed raw outside i; Jensen then total variance lifts raw site deficit of g to star deficit of F. Star inequality and incident Gaussian pair tensorization, each bond in <=2 stars, => E_raw(g)<=2 C_beta E_aug(F). Given supplied raw gap gamma_X, gamma_aug>=gamma_X/(gamma_X+2C_beta). Raw-only test E_aug(g)<=E_raw(g) gives gamma_aug<=gamma_X for optimal gaps. All-function and common invariant/neutral sector, volume/time uniform constants conditional on raw gap. Does not prove actual weak-coupling collective gap, physical spectrum, scale or continuum. Next independent collective augmented lower or finite-physical-time contraction. Independent analytic review needed including Stage41.
+
+Tests 15/15 exact rational and geometry diagnostics in JS isolate with identical emitted functions. Full Node runner and CLI not executed; no Wilson integral, actual spectrum computation or independent verification.
+
+Run:
+    node yang-mills/continuum-joint-gaussian-star-test.mjs
+    node yang-mills/continuum-joint-gaussian-star-cli.mjs 100 1 1 100
+    node yang-mills/run-all.mjs
