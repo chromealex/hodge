@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–140)
+## Current result (stages 1–142)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -142,6 +142,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Reciprocal Barnes connection and zeta(3)-free relation (stages 137–138):** a common repeated-pole Barnes expansion expresses the two real differences through even coefficients of a single Frobenius series at x=1/z inside |x|<1. Certified nonzero Wronskians force the fourth-period coefficient of a hypothetical Hodge relation to be nonzero. Expanding the gamma prefactor and eliminating zeta(3) gives a necessary nontrivial special-value Wronskian relation in convergent G-series, log and pi, free of gamma constants and zeta(3). No pointwise independence theorem or ordinary rank improvement; exact interval PASS, no full regression. See [stage 138 proof](docs/handoff-stage138.md).
 
 - **Rational G-function embedding and Hermite–Pade construction (stages 139–140):** the stage-138 Wronskian triple is realized exactly at s=1 by three rational-coefficient G-functions analytic on |s|<2, by a split logarithm and Machin arctangent formula. Logarithmic monodromy proves functional linear independence over C(s). Exact integer type-I Padé systems at degrees 1–4 have evaluated row rank three at both fibers; an explicit determinant argument identifies the required height/remainder asymptotic bound. No such bound or independence of the fixed values proved; no ordinary rank improvement or full regression. See [stage 140 proof](docs/handoff-stage140.md).
+
+- **Arithmetic denominator control and base hypergeometric type-II Pade (stages 141–142):** refactored log/arctan G-function embedding preserves the three target values and reduces sufficient denominator bases by 239 and 1195. The factorial-ratio expansion proves the uniform coefficient bound 24*D0^(n+1)*lcm(1,...,6(n+1))^5. A beta-product moment representation gives rational orthogonal-polynomial Pade approximants to S_0 with an all-orders geometric error bound, not a simultaneous height/remainder theorem for the Wronskian triple. Exact denominator, moment and finite type-I checks PASS; no full regression or rank improvement. See [stage 142 proof](docs/handoff-stage142.md).
 
 ## Reproduce
 
