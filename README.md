@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–278)
+## Current result (stages 1–280)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -270,6 +270,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Real correspondence word obstruction (stages 275–276):** under the historical arithmetic certificate, arbitrary finite compositions of algebraic correspondences and ordinary geometric conjugation, with intermediate varieties allowed, act on the invariant block in Q I+Q C. Its idempotent ranks are 0,2,3,5, so it cannot produce a rank-one projector or a new conjugate involution. The Hodge component of C is the middle-line projector, rational exactly when the ordinary Hodge line is rational; finite Hodge-circle averaging does not make it algebraic. Exact audit PASS, no rank improvement. See [stage 276 handoff](docs/handoff-stage276.md).
 
 - **Motivated polynomial transport and norm-quadric fibers (stages 277–278):** conditional on full connected arithmetic SO5 at l=53, a polynomial encoding by motivated tensor maps whose value is potentially fixed must be constant on the nonzero norm quadric. Every nonconstant such encoding has geometric fibers consisting of a singleton or an antipodal pair, and its actual de Rham value field recovers the source line with at most a quadratic vector extension. Thus this class of transfers cannot erase transcendence or make a direction-sensitive encoding absolute. Exact audit PASS; no rank improvement. See [stage 278 handoff](docs/handoff-stage278.md).
+
+- **Joint arithmetic independence of the two marked motives (stages 279–280):** exact same-prime trace pairs at 13,19,37,43 have different squared traces, excluding a diagonal coupling of the two individual connected SO5 groups even up to sign. Conditional on the historical individual certificates, the joint connected group is SO5 times SO5, and the joint motivated comparison torsor has dimension twenty. Actual joint period transcendence degree >=19 would exclude both ordinary invariant Hodge lines; no such lower bound is proved. Exact audit PASS, no rank improvement. See [stage 280 handoff](docs/handoff-stage280.md).
 
 ## Reproduce
 
