@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–210)
+## Current result (stages 1–212)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -212,6 +212,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Exact arithmetic spin Frobenius normalization (stages 207–208):** cusp logarithmic leading polynomials fix the previously unspecified scalar basis change: y0=R0, y1=-F2/pi^2, y2=F1/pi, y3=-F3/(2pi^3)+70*zeta(3)*R0/pi^3, where F_j are shifted Frobenius coefficients of the explicit rational Yang recurrence. The square identity R0^2=S0^2*Dm/(1-x) and three ratio identities follow from the spinor chart and symplectic wedge comparison. Stage-58 Hadamard G-solution plus the Andre-Chudnovsky-Katz local basis theorem proves all four R_j are G-functions. Necessary W relation is now explicit in three G-values, log(6^6/x), and pi^2; no numerical independence or degree lower bound, no rank improvement. Exact audit PASS, no full regression. See [stage 208 proof](docs/handoff-stage208.md).
 
 - **Exact spin denominators and Taylor clearing obstruction (stages 209–210):** using the stage-58 Hadamard pullback and unique minimal p-adic valuations in Pfaff coefficients, prove den([x^n]R0)=2^(6n-2s2(n))*3^(6n-2s3(n)) for all n. Stage-208 identities give sufficient higher coefficient bounds 12*6^(6n)*lcm(1,...,6n)^(j+1), j=1,2,3. Exact Taylor radius one and termwise clearing imply scaled tail limsup rates at least 46656/1331 and 46656/125, both greater than one. This does not rule out actual Padé cancellations, a different subsequence or reduced whole-sum denominators. No pointwise independence or rank improvement; exact audit PASS, no full regression. See [stage 210 proof](docs/handoff-stage210.md).
+
+- **Simultaneous Hermite–Padé and primitive residual diagnostics (stages 211–212):** strict decreasing bad-prime valuations prove the reduced evaluated ordinary partial sums have exactly the final term valuations, extending the Taylor obstruction to whole-sum cancellation. Construct type-I forms for R0,R1,R2 with vanishing order >=3n+2 and prove functional nonidentity; exact normality for n=1,...,6. At both marked arguments rigorous outward intervals certify that all twelve primitive evaluated integer residuals exceed one in absolute value, even after actual content cancellation. First three evaluated rows independent at each point. Finite diagnostic only, no all-degree Padé obstruction or special-value theorem; no rank improvement. Exact audit PASS, no full regression. See [stage 212 proof](docs/handoff-stage212.md).
 
 ## Reproduce
 
