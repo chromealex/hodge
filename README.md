@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–284)
+## Current result (stages 1–286)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -276,6 +276,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **One-sided Chow support and minimal proof audit (stages 281–282):** the proper graph closure of each finite quotient over its good open transfers fiberwise zero-cycle equalities back to the projective source. Both projector types kill CH0 with rational coefficients; their union projector has a representative supported on D x X, and by transposition on X x D, giving coniveau one on all noninvariant H4. Actual phase-group coverage and all six historical arithmetic traces replay PASS. The ordinary invariant rank remains unresolved; proof requires independent review. See [stage 282 handoff](docs/handoff-stage282.md).
 
 - **Open diagonal quotient and split mixed cohomology (stages 283–284):** the six-hyperplane boundary yields the full rational weight census; explicit local linking tori show that the ambient five-torus classes split off the weight-eight part of ordinary H4, leaving exactly the original rank-five pure weight-four invariant summand. At the two marked parameters the codimension-two cycle-class map on the open quotient is zero under the prior arithmetic certificate. No ordinary invariant Hodge rank improvement. Exact audit PASS. See [stage 284 handoff](docs/handoff-stage284.md).
+
+- **Explicit torus de Rham representatives (stages 285–286):** the S6 sign projector on open H4 isolates the pure invariant block; five torus residues pull back to the Griffiths basis. A global polynomial Bezout identity reduces arbitrary pole orders and yields five explicit regular four-forms on the open quotient, with parameter denominators powers of c-1, c=1/z. The complement cohomology splits into its Tate and primitive parts. No fixed-value transcendence or ordinary rank improvement. Exact audit PASS. See [stage 286 handoff](docs/handoff-stage286.md).
 
 ## Reproduce
 
