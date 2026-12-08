@@ -1,0 +1,10 @@
+# Stage 190 handoff
+
+Parent f8660016e571644417e062b12f3bac2fd9a172cd. Actual stationary temporal-gauge window X_-1,U,V,X_2; physical invariant restrictions as Stage183. Reveal Z=both outer full slices and U,V outside spatial plaquette-independent color F. Vacuum weights only outer endpoints; exact conditional law over F product exp(A_e.u+B_e.v+beta u.v) with DIFFERENT fields allowed. Central Gaussian augmentation xi, independent W; orthogonal Y=sqrt(1-tau)xi+sqrt(tau)W and R=sqrt(tau)xi-sqrt(1-tau)W. Given Z,Y free pairs still product with residual kappa_e=beta tau_e; R|U,V,Z,Y independent N(sqrt(kappa_e)(u+v),I). Channel U_e->R_e mixtures of normal shifts norm<=2sqrt(kappa_e), common minorant l=e^(-2kappa_e-2sqrt(kappa_e)|z|) gamma, epsilon>=e^(-2kappa_e-4sqrt(kappa_e)) Jensen. Independent branch reveals no input info => centered squared channel norm<=1-epsilon arbitrary input prior. Tensorize at fixed Z,Y over product pairs => E Var(f(U)|Z,Y,R) >= epsilon_* E Var(f(U)|Z,Y), epsilon_*=e^(-2kappa_*-4sqrt(kappa_*)), kappa_*=max not sum. D_full=E Var(f(U)|Z,xi)<=q(f), D_att=E Var(f(U)|Z,Y), exact loss D_att-D_full=E|E[f|Z,xi]-E[f|Z,Y]|², D_full<=D_att<=C_*D_full, C_*=1/epsilon_*. Loss <=(C_*-1)q, all states; fixed per-link residual allows entire color (<=13 colors) with no beta/volume factor. Full color erase C*=e^(2beta+4sqrt(beta)); band loss tends zero only under conditional Stage17 scaling or other suitable a(beta). Essential Z retained; latent-only deficit E Var(f|Y)=D_att+E Var(E[f|Z,Y]|Y), last term uncontrolled. No actual collective lower or global gate closed. Independent review needed.
+
+Tests 16/16 exact rational and geometry diagnostics in JS isolate with identical emitted functions. Full Node runner and CLI not executed; no Wilson integral, actual spectral computation or independent verification.
+
+Run:
+    node yang-mills/continuum-parallel-gaussian-blanket-test.mjs
+    node yang-mills/continuum-parallel-gaussian-blanket-cli.mjs 1 4 1 1000
+    node yang-mills/run-all.mjs
