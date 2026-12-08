@@ -30,8 +30,25 @@ function insertionRatio(beta,degrees,k){beta=nn(beta);if(!Array.isArray(degrees)
 
 function exactAudit(){const b=Q(3n),d=[0n,2n,6n,4n],r0=insertionRatio(b,d,0n),r1=insertionRatio(b,d,1n),r2=mul(r0,r1),den=d.reduce((a,x)=>a*(4n+x)*(6n+x),1n);return {r2,verified:cmp(r2,Q(8n*3n**8n,den))===0}}
 
-function amplitudeAudit(){// signed two-point features; exact even insertion equality for each residual
-const s=[Q(-1n,2n),Q(3n,4n)],f=[Q(2n),Q(-3n)],b=[Q(1n,3n),Q(2n,3n)],feature=[Q(-1n),Q(1n)],a=k=>s.reduce((z,x,i)=>add(z,mul(mul(b[i],feature[i]),mul(f[i],k===0?Q(1n):mul(x,x)))),Q(0n)),ratio=mul(insertionRatio(Q(2n),[0n,2n,4n,6n],0n),insertionRatio(Q(2n),[0n,2n,4n,6n],1n));const direct=mul(ratio,mul(a(2),a(2)));return {direct,verified:direct[0]>=0n&&cmp(direct,mul(ratio,mul(a(2),a(2))))===0&&cmp(a(0),a(2))!==0}}
+function amplitudeAudit(){
+ // Four-edge cycle with no residual strands. At each vertex pair its four labelled ends
+ // in every possible way; the two incident edges each carry two strands.
+ // Count actual components, keep only the two once-around circuits.
+ const pairings=[[[0,1],[2,3]],[[0,2],[1,3]],[[0,3],[1,2]]];
+ let accepted=0,all=0,direct=Q(0n);
+ const s=[Q(-1n,2n),Q(3n,4n)],f=[Q(2n),Q(-3n)],b=[Q(1n,3n),Q(2n,3n)],res=[Q(-1n),Q(1n)];
+ const amplitude=k=>s.reduce((sum,z,i)=>{let p=Q(1n);for(let t=0;t<k;t++)p=mul(p,z);return add(sum,mul(mul(mul(b[i],res[i]),f[i]),p))},Q(0n));
+ // beta=2, n_e=2 on four edges: product beta^2/2!=16.
+ // degree=4 at each vertex: denominator 4*6, two loops: factor 4^2.
+ for(let code=0;code<81;code++){let n=code;const adj=Array.from({length:16},()=>[]);const connect=(i,j)=>{adj[i].push(j);adj[j].push(i)};
+ for(let v=0;v<4;v++)for(let r=0;r<2;r++)connect(4*v+2+r,4*((v+1)%4)+r);
+ for(let v=0;v<4;v++){for(const [i,j] of pairings[n%3])connect(4*v+i,4*v+j);n=Math.floor(n/3);}
+ const seen=new Set(),sizes=[];for(let i=0;i<16;i++)if(!seen.has(i)){let stack=[i],size=0;seen.add(i);while(stack.length){const j=stack.pop();size++;for(const k of adj[j])if(!seen.has(k)){seen.add(k);stack.push(k)}}sizes.push(size)}
+ all++;if(sizes.length===2&&sizes.every(v=>v===8)&&Array.from({length:4},(_,v)=>pairings[Math.floor(code/3**v)%3]).every(p=>p.every(([i,j])=>i<2&&j>=2))){accepted++;direct=add(direct,mul(Q(16n*16n,24n**4n),mul(amplitude(2),amplitude(2))))}
+ }
+ const analytic=mul(Q(8n*2n**8n,24n**4n),mul(amplitude(2),amplitude(2)));
+ return {all,accepted,direct,analytic,verified:all===81&&accepted===8&&cmp(direct,analytic)===0&&cmp(amplitude(0),amplitude(2))!==0};
+}
 
 function inequalityAudit(){let checked=0;for(let i=0n;i<=8n;i++)for(let j=0n;j<=8n;j++)for(let k=0n;k<=8n;k++){const a=Q(i,8n),b=Q(j,8n),d=Q(k,8n),lhs=mul(add(add(a,b),d),add(add(a,b),d)),rhs=mul(Q(3n),add(add(mul(a,a),mul(b,b)),mul(d,d)));if(cmp(lhs,rhs)>0)throw Error("CS");checked++}return checked}
 

@@ -1,15 +1,21 @@
 {
   "schema": 1,
-  "stage": 153,
-  "scope": "SU(2) lattice; dependency audit, not independent proof verification",
-  "baseline": "6a579d7deb14cf52a4716929aea8c88c7d10dabe",
+  "stage": 206,
+  "scope": "SU(2) lattice; critical-chain internal mathematical audit, not independent proof verification",
+  "baseline": "c05226fb25fb157ac5b4e149a9a8d4f0fedd8bed",
   "claims": [
     {
       "id": "finite-transfer",
       "status": "paper-derived",
       "stages": [
         1,
-        27
+        27,
+        183,
+        191,
+        198,
+        200,
+        201,
+        202
       ],
       "scope": "finite spatial isotropic Wilson physical transfer"
     },
@@ -73,7 +79,12 @@
         17,
         37,
         77,
-        92
+        92,
+        154,
+        168,
+        169,
+        202,
+        205
       ],
       "scope": "full physical centered transfer at bounded physical time"
     },
@@ -85,7 +96,20 @@
         92,
         93,
         94,
-        95
+        95,
+        183,
+        193,
+        194,
+        195,
+        196,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205
       ],
       "scope": "center-even excitations above vacuum"
     },
@@ -160,12 +184,46 @@
     }
   ],
   "next": {
-    "stage": 154,
-    "target": "Formulate actual blocked-path full-spectrum bridge; separate entrance from retained and omitted contributions",
-    "acceptance": "A theorem with explicit assumptions, scales, quantifiers, and falsification criteria; no new unconditional weak-coupling claim"
+    "stage": 207,
+    "target": "Independent collective estimate on actual neutral physical path at bounded physical separation; distinguish a sufficient bridge from its unproved input",
+    "acceptance": "State exact Wilson measure, full centered sector, scale and volume quantifiers, and a noncircular independently established contraction mechanism or explicitly record a negative result. Do not iterate local contour refinements alone."
   },
   "independentReviewCompleted": false,
   "actualWeakCouplingGapCertified": false,
   "continuumCertified": false,
-  "millenniumSolved": false
+  "millenniumSolved": false,
+  "previousAuditStage": 153,
+  "internalAudit": {
+    "stage": 206,
+    "reviewedCriticalStages": [
+      1,
+      17,
+      18,
+      19,
+      24,
+      27,
+      53,
+      61,
+      153,
+      183,
+      191,
+      192,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205
+    ],
+    "scope": "selected arguments and exact diagnostics; not a line-by-line review of all 205 stages",
+    "independentReviewCompleted": false,
+    "closedGlobalGates": [],
+    "corrections": [
+      "Stage203 signed-amplitude diagnostic was tautological; replaced by direct labelled matching enumeration and independent aggregated formula.",
+      "Stage204 count-tail diagnostic checked only numerator of unit dyadic fraction; replaced by nontrivial exact denominator and threshold checks.",
+      "Stage205 minimumCrossOrbitDefect field denotes a lower bound, not an attained minimum; explicit lower-bound field added."
+    ]
+  }
 }

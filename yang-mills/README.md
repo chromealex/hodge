@@ -12,7 +12,7 @@ Requires Node.js 18+; no npm dependencies.
 
 The bound CLI accepts integer numerator and denominator of Wilson coupling beta and the number of spatial links. It outputs exact symbolic dyadic or rational bounds for the dimensionless gap, not an estimate of the continuum mass.
 
-## Status after Stage 153
+## Status after Stage 206
 
 | Claim | Status |
 | --- | --- |
@@ -31,6 +31,6 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
-See [PROOF-153.md](PROOF-153.md) and [CONTINUUM-OBLIGATIONS.json](CONTINUUM-OBLIGATIONS.json). Start from existing exact RG maps and Stage17/92's obligations. Separate actual UV scale, IR entrance, full-spectrum bridge and continuum reconstruction. Retain prior winding studies but pause them as the main direction; resume only when they address a continuum obligation. The sufficient scale and gap hypotheses must be proved on actual Wilson quantities, not assumed or validated by toy tests. Generalize beyond SU(2) only after establishing the relevant SU(2) theorem.
+See [PROOF-206.md](PROOF-206.md) (selected internal critical-chain audit), [PROOF-153.md](PROOF-153.md) (historical route) and [CONTINUUM-OBLIGATIONS.json](CONTINUUM-OBLIGATIONS.json). The exact Gaussian and loop representations and local compression estimates of Stages183–205 do not supply a centered collective weak-coupling contraction. Stage207 must use the actual interacting prior at bounded physical time, or record the unresolved obstruction. Stop local contour refinements absent an independent collective mechanism. Start from existing exact RG maps and Stage17/92's obligations. Separate actual UV scale, IR entrance, full-spectrum bridge and continuum reconstruction. Retain prior winding studies but pause them as the main direction; resume only when they address a continuum obligation. The sufficient scale and gap hypotheses must be proved on actual Wilson quantities, not assumed or validated by toy tests. Generalize beyond SU(2) only after establishing the relevant SU(2) theorem.
 
 Official problem: https://www.claymath.org/millennium/yang-mills-the-maths-gap/
