@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–202)
+## Current result (stages 1–204)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -204,6 +204,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Sparse cumulant elimination and two-fiber logarithm relation (stages 199–200):** six analytic ratios from the normalized G-series logarithmic coefficients yield a zeta(3)-free quartic in log(6^6/x) and quadratic in pi^2 with fixed nonzero leading coefficients at both marked points. Hypothetical rationality bounds the respective extension degrees by four and two over the indicated G-value fields. Simultaneous rationality yields a nonzero resultant of degree eight in each of the two logarithms over their joint field of twelve analytic quantities. No special-value independence, height upper bound or rank improvement; exact audit PASS, no full regression. See [stage 200 proof](docs/handoff-stage200.md).
 
 - **Polarization identities and the reduced logarithmic field (stages 201–202):** the inverse Gram matrix of the logarithmic basis gives d=-6b^2, g=3f^2/4-3b, h=-12bf, so the stage-200 field is Qbar(u,b,f). The necessary quartic collapses to 3W^2+(30+12alpha)W-(161+60alpha+24beta)=0 for W=(m^2+fm-b)/pi^2; its discriminant is 48 Q_*(1,alpha,beta). Joint geometric SO5 times additive logarithm monodromy proves functional independence of u,b,c,f,ell_0 over C(x), not pointwise independence. No degree lower bound at the marked values or rank improvement; exact audit PASS, no full regression. See [stage 202 proof](docs/handoff-stage202.md).
+
+- **Spinor chart and global differential behavior of W (stages 203–204):** an explicit Veronese chart of the maximal isotropic plane gives W=-2a and its second quadratic root W2=4tau/r. Rationality of the Hodge line is equivalent to rationality of their sum and product. Horizontality gives a'=-mu*r', 2tau'=r*a'-a*r', with r'>0 globally by second-jet independence; hence W_L>0 and W>5+8sqrt(3)/3 on the ordinary real interval. No arithmetic spin comparison, specialized degree lower bound or rank improvement; exact audit PASS. See [stage 204 proof](docs/handoff-stage204.md).
 
 ## Reproduce
 
