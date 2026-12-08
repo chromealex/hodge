@@ -1,0 +1,10 @@
+import {coefficients,geometry,freeWitness,projectionAudit} from "./winding-layer-frustration.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(s=>!/^\d+$/.test(s)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="coefficients"&&v.length===1)out=coefficients(v[0]);
+else if(cmd==="geometry"&&v.length===4)out=geometry(v.slice(0,3).map(Number),Number(v[3]));
+else if(cmd==="free"&&v.length===4)out=freeWitness(v.slice(0,3).map(Number),Number(v[3]));
+else if(cmd==="algebra"&&!v.length)out=projectionAudit();
+else throw Error("coefficients L | geometry L0 L1 L2 I | free L0 L1 L2 I | algebra");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
