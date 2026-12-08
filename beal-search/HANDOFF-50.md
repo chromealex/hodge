@@ -1,0 +1,3 @@
+# HANDOFF-50
+
+Exact Newton segments and Kummer valuations identify one ramified quadratic K-completion, two K' completions, and totally ramified cubic at both, for each model. Etale and connected local isogeny duality give exactly one defect at each, total d3=2. Naive Stage 46 bound can certify the target only if base Selmer dimension zero; do not assume localization onto both defects. JS audit executed, standalone Node not run. Next: refine invariant Selmer bound via localization or simultaneous actions, or prioritize original degree-56 descent with actual BNF certificates. No new global exclusion or numerical rank. Mac process untouched.
