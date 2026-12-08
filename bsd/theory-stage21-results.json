@@ -1,0 +1,105 @@
+{
+  "curve": 34,
+  "p": 5,
+  "pointCount": 8,
+  "twistCharacterTerms": 64,
+  "cyclotomicJets": [
+    {
+      "depth": 2,
+      "modulus": 5,
+      "alpha": 3,
+      "coefficients": [
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "depth": 3,
+      "modulus": 25,
+      "alpha": 13,
+      "coefficients": [
+        0,
+        0,
+        8
+      ]
+    }
+  ],
+  "forms": [
+    {
+      "k": 8,
+      "H": [
+        1,
+        3,
+        2
+      ],
+      "j": 1,
+      "form": [
+        3,
+        0,
+        4
+      ]
+    },
+    {
+      "k": 24,
+      "H": [
+        1,
+        3,
+        2
+      ],
+      "j": 1,
+      "form": [
+        3,
+        0,
+        4
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "a": 1,
+      "b": 0,
+      "value": 3
+    },
+    {
+      "a": 0,
+      "b": 1,
+      "value": 4
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "value": 2
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "value": 1
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "value": 1
+    },
+    {
+      "a": 4,
+      "b": 1,
+      "value": 2
+    }
+  ],
+  "orders": [
+    {
+      "n": 1,
+      "ramification": 4,
+      "primitivePairs": 24
+    },
+    {
+      "n": 2,
+      "ramification": 20,
+      "primitivePairs": 600
+    }
+  ],
+  "primitivePairs": 624,
+  "arithmeticChecks": "PASS",
+  "interpretation": "Theorem-based application uses the stage20 height identity, period-unit normalization, exact cyclotomic control and Agboola–Howard Proposition 2.4.9; no new Kato origin or rank equality."
+}
