@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–110)
+## Current result (stages 1–112)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -112,6 +112,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Atypical period domains and subpolynomial Hodge-locus count (stages 107–108):** the rank-five period domain has complex dimension four, while keeping a positive rational invariant Hodge vector fixes a dimension-two subdomain with very general group its SO(4) stabilizer. Every such Hodge point on the pencil is isolated and atypical. Applying Urbanik's Theorem 1.10 (arXiv:2512.04491) with tensor degree one yields O_epsilon(B^epsilon) parameters with a nonzero integral invariant Hodge vector of polarization norm at most B for every epsilon>0, conditional on that preprint and the geometric monodromy proof. No uniform norm bound or pointwise exclusion follows, and neither test fiber is resolved. No numerical experiment or regression. See [stage 108 proof](docs/handoff-stage108.md).
 
 - **Third-jet field-of-definition criterion (stages 109–110):** Voisin's surjectivity condition still fails for the hypothetical invariant vector. Instead the five-dimensional character-fixed deformation slice has third embedded jet given by its normal graph, whose two coefficients reconstruct both normalized period ratios by polynomial inverse formulas. Thus descent of this nonreduced third jet (or the full-slice third jet) is equivalent to descent of the de Rham line; descent of the reduced point is insufficient. Five residue coefficients independently replayed exactly. Neither jet descent nor weak absoluteness or arithmetic compatibility is established at the test fibers. No rank improvement or full regression. See [stage 110 proof](docs/handoff-stage110.md) and `node audit/stage110-jet-coefficients.mjs`.
+
+- **Reduced Hodge-locus and algebraic arc descent (stages 111–112):** Saito–Schnell's reduced-component field-of-definition theorem does not directly cover nonreduced jets. The full normal graph has quadratic part affine in X and cubic part affine in Y with other coefficients polynomial in X. An actual algebraic arc in a k-defined reduced germ recovers X and Y whenever its tangent directions avoid the respective quadratic/cubic recovery-map zero loci. In particular a coordinate-axis tangent direction suffices, as does a k-defined smooth positive-dimensional diagonal-invariant reduced germ. No such germ or direction is established at the test fibers, and de Rham descent would still require an arithmetic bridge. No new rank, numerical experiment or regression. See [stage 112 proof](docs/handoff-stage112.md).
 
 ## Reproduce
 
