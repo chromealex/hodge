@@ -317,6 +317,16 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 - **Algebraic conifold limit and square-root departure (stages 323–324):** quadratic base change and blowup of all 1296 nodes give exceptional Q4 components; their two plane-ruling differences survive the weight-four spectral sequence and span the invariant deck-odd rational Tate line after averaging. The pure limiting middle line is v, while its normalized real smoothing has exact form v+s U(s^2), U(0) nonzero and of negative norm. The flat limit vector is not Hodge on nearby smooth fibers, and hypothetical rational line height grows at least as a constant times (1-c)^(-1/2). No marked-point rank or ordinary-to-absolute bridge. Exact audit PASS. See [stage 324 handoff](docs/handoff-stage324.md).
 
+## Independent verification (verification/)
+
+Self-contained scripts that do not import the stage code:
+- [PERSISTENT-CENSUS.md](verification/PERSISTENT-CENSUS.md): 1170 persistent primitive directions = pure (2,2) torus blocks; mixed blocks carry none (Katz hypergeometric irreducibility, no Kummer-induced mixed block).
+- [CYCLE-SPAN.md](verification/CYCLE-SPAN.md): families I, II, C reach exactly the 1170 persistent Fermat characters (90+720+360) and nothing else; type-C rank two re-derived over Q(t) at every smooth t.
+
+    cd verification && python3 -m unittest -v
+
+Still unreviewed externally; Villaflor Loyola's cycle formula and family flatness are used as stated.
+
 ## Reproduce
 
 Python 3.10+; SymPy 1.14.0 for the cycle computations and NumPy for exact integer extension-field counts.
