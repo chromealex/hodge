@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–294)
+## Current result (stages 1–296)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -286,6 +286,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Divided-power local bounds and Taylor-transfer obstruction (stages 291–292):** the integral binomial conifold gauge gives v7(d_n)<=2n+sum_{j>=3}floor(n/7^j), and a determinant-15 lattice gives v3(d_n)<=3n+sum_{j>=2}floor(n/3^j)+1 at 8/1331. At 27/125 the exact binary exponent is 2n+v2(n!), also for the actual Taylor partial sums transferred to 8/1331. The exact complex matrix Taylor radius gives a reduced-denominator residual limsup root >=279496/35937>1, ruling out naive full-matrix Taylor transfer, not all auxiliary forms or subsequences. No ordinary rank improvement. Exact audit PASS. See [stage 292 handoff](docs/handoff-stage292.md).
 
 - **Row-wise binary Taylor obstruction (stages 293–294):** each of the five coordinate rows at 27/125 has exact common binary denominator exponent 2n+v2(n!)-(5-i) at large n, also for the actual Taylor partial sums transferred to 8/1331. Conditional on historical geometric irreducibility, every nonzero constant rational row projection has binary radius 1/8 and complex radius 1. No coordinate row or fixed invertible rational full-matrix basis change removes the naive Taylor residual obstruction. Arbitrary row residuals, changing gauges and Padé remain unproved; no rank improvement. Exact audit PASS. See [stage 294 handoff](docs/handoff-stage294.md).
+
+- **Optimal real Mobius transport and binary savings (stages 295–296):** the complex-optimal real fractional-linear change fixing zero has lambda=71/196. For this choice and lambda=1/4, the evaluated Taylor partial sums have exact binary denominator v2(N!) on even orders, improving the binary root cost from 8 to 2. A two-singularity monodromy argument gives the exact complex even-tail root rate q, with 2q>1, so the whole cleared matrix Taylor sequence still cannot tend to zero. Other approximations and favorable subsequences are not excluded; no Hodge rank improvement. Exact audit PASS. See [stage 296 handoff](docs/handoff-stage296.md).
 
 ## Reproduce
 
