@@ -3,7 +3,7 @@ import {rat,nn,pos,unit,count,sum,localAction,verifyLocal,bornHuang,fiberGap,ver
 function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,Z=Q(0n),o=Q(1n);
  T("identity chart error vanishes",()=>eq(localAction(8n,Z,Z).relativeErrorUpper,Z));
  T("explicit local error",()=>{const c=localAction(4n,Q(1n,256n),Q(1n,1024n));return c.positiveHardFormCertified&&eq(c.relativeErrorUpper,Q(1447n,12288n))&&verifyLocal(4n,Q(1n,256n),Q(1n,1024n),c)});
- T("large chart rejects positivity",()=>!localAction(64n,Q(1n,16n),Z).positiveHardFormCertified);
+ T("large chart rejects positivity",()=>{const c=localAction(64n,Q(1n,16n),Z);return !c.positiveHardFormCertified&&cmp(c.relativeLower,Z)<0});
  T("exact noncommuting constant hard Hessian",()=>hardAudit([2,2,2]).verified);
  T("rectangular hard Hessian",()=>hardAudit([2,3,2],Q(1n,256n)).verified);
  T("flat hard Hessian",()=>{const c=hardAudit([2,2,2],Z);return eq(c.exactHessian,c.flatCurlSquared)});

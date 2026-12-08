@@ -18,7 +18,7 @@ export function sum(xs){return xs.reduce(add,Q(0n))}
 
 export function localAction(L,r,h){
  count(L,2n);r=unit(r);h=nn(h);const u=mul(Q(L),r),hardHessianError=add(mul(Q(6n),u),mul(Q(13n),pow(u,2))),taylorError=mul(Q(4n*L*L,3n),h),eta=add(hardHessianError,taylorError);
- return {L,r,h,freeTransverseHessianLower:Q(16n,L*L),hardHessianError,taylorError,relativeErrorUpper:eta,positiveHardFormCertified:cmp(eta,Q(1n))<0,relativeLower:max(Q(0n),sub(Q(1n),eta)),relativeUpper:add(Q(1n),eta),scope:"actual action at homogeneous links with chord <=r, and mean-zero ordinary divergence-free Y, max|Y|<=h; no nonlinear gauge slice or quantum operator comparison"}
+ return {L,r,h,freeTransverseHessianLower:Q(16n,L*L),hardHessianError,taylorError,relativeErrorUpper:eta,positiveHardFormCertified:cmp(eta,Q(1n))<0,relativeLower:sub(Q(1n),eta),relativeUpper:add(Q(1n),eta),scope:"actual action at homogeneous links with chord <=r, and mean-zero ordinary divergence-free Y, max|Y|<=h; no nonlinear gauge slice or quantum operator comparison"}
 }
 
 export function verifyLocal(L,r,h,c){try{return serialize(c)===serialize(localAction(L,r,h))}catch{return false}}
