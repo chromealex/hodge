@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–192)
+## Current result (stages 1–194)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -194,6 +194,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Maximal local period ideal and simultaneous line coordinates (stages 189–190):** conditional on full local SO5 from stage 188, Galois equivariance and density imply the normalized B_dR comparison matrix is generic over Qpbar on its determinant component, with transcendence degree 10. Every nonzero algebraic scalar pairing with a fixed nonzero etale vector is transcendental. The joint Betti-kernel/de Rham-image map to two projective planes is dominant and gives four algebraically independent local line ratios. A single complex residue-pairing zero would contradict the local result if transferred; no such transfer is proved. Exact illustrative audit PASS, no full regression or rank improvement. See [stage 190 proof](docs/handoff-stage190.md).
 
 - **Formal period independence and one-unipotent zero-transfer test (stages 191–192):** conditional on full local SO5 and standard Nori realization comparisons, the single-motive formal torsor component is the full isometry component, and its 25 matrix entries plus 1 are linearly independent. The fixed rational norm-preserving map U(d,p,q)=(d,p-2d,q+2p+8d) acts on the formal period subspace. At any hypothetical real Hodge double zero the top period of Uv (and every positive power) is strictly nonzero by the moment formula and alpha<-5. Thus preservation of this one scalar zero under U would suffice, but is not proved; formal group action does not imply stability of numerical evaluation kernels. No ordinary rank improvement or full regression; exact audit PASS. See [stage 192 proof](docs/handoff-stage192.md).
+
+- **Genuine cusp monodromy and the zero-transfer obstruction (stages 193–194):** six turns about x=0 give an explicit rational logarithmic-period basis and shift matrix. Every nonzero real middle vector is cyclic and none of its nontrivial cusp translates is middle Hodge at the original fiber. The fourth finite difference is 20736*d*pi^4*M0, nonzero, and at least one of the first two symmetric translates has nonzero period at a hypothetical double zero. The formal U does not commute with the cusp generator and cannot arise from a fixed-fiber algebraic self-correspondence. No isolated-zero transfer, full monodromy membership result or rank improvement; exact audit PASS, no full regression. See [stage 194 proof](docs/handoff-stage194.md).
 
 ## Reproduce
 
