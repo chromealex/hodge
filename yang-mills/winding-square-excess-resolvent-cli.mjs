@@ -1,0 +1,11 @@
+import {constants,budget,obstruction,relative,parityAudit,labelAudit} from "./winding-square-excess-resolvent.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(s=>!/^\d+$/.test(s)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="budget"&&v.length===6)out=budget(v[0],v[1],[v[2],v[3]],[v[4],v[5]]);
+else if(cmd==="obstruction"&&v.length===3)out=obstruction(v[0],[v[1],v[2]]);
+else if(cmd==="relative"&&v.length===3)out=relative(v[0],[v[1],v[2]]);
+else if(cmd==="constants"&&!v.length)out=constants();
+else if(cmd==="diagnostics"&&!v.length)out={parity:parityAudit(),labels:labelAudit()};
+else throw Error("budget L AREA K_NUM K_DEN T_NUM T_DEN | obstruction L K_NUM K_DEN | relative L T_NUM T_DEN | constants | diagnostics");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
