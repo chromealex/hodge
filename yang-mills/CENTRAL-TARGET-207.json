@@ -1,0 +1,27 @@
+{
+  "stage": 207,
+  "parent": "aba0dba1605784ed1c4767ef5d22962f6af03e5f",
+  "scope": "actual finite Wilson SU(2), neutral sector; detection reduction, no independent contraction",
+  "target": {
+    "quantity": "limsup_n C_ell(n)^(1/n)",
+    "time": "0 < B a <= tau_*",
+    "uniformRateRequired": true,
+    "uniformPrefactorRequired": false,
+    "allCenterEvenClosedWalks": true,
+    "fullPhysicalGapNeedsAllSectors": true
+  },
+  "actualIndependentContractionProved": false,
+  "actualWeakCouplingGapCertified": false,
+  "independentReviewCompleted": false,
+  "continuumCertified": false,
+  "openGates": [
+    "scale",
+    "rg-entrance",
+    "spectral-bridge",
+    "neutral-weak-gap",
+    "continuum",
+    "all-groups"
+  ],
+  "decision": "pause incremental local contour stages until a genuinely independent collective mechanism is specified",
+  "externalSourceCheck": "targeted, not exhaustive; no external claimed solution imported"
+}
