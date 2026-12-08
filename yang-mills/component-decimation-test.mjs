@@ -1,0 +1,26 @@
+import {Q,cmp,mul} from "./two-plaquettes.mjs";
+import {rat,pos,count,ceilQ,ceilLog2,sum,entropy,localPrecision,conditionalBudget,components,regroup,geometry,binaryAudit,verifyEntropy} from "./component-decimation.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n);
+ T("zero deleted links",()=>eq(entropy(o,0n).entropyUpper,z));
+ T("radius squared at beta one",()=>eq(entropy(o,1n).geodesicRadiusSquared,Q(1n,24n)));
+ T("small beta radius cap",()=>eq(entropy(Q(1n,100n),1n).geodesicRadiusSquared,o));
+ T("linear size budget",()=>eq(entropy(o,17n).entropyUpper,mul(Q(17n),entropy(o,1n).entropyUpper)));
+ T("entropy grows logarithmically",()=>cmp(entropy(Q(100n),1n).entropyUpper,mul(Q(100n),entropy(o,1n).entropyUpper))<0);
+ T("local polynomial order",()=>localPrecision(o,1n,5n).firstOmittedDegree===16n);
+ T("precision scales with logarithm of size",()=>localPrecision(o,1024n,20n).firstOmittedDegree-localPrecision(o,1n,20n).firstOmittedDegree===10n);
+ T("conditional counts original faces",()=>conditionalBudget(o,[2n,3n],4n,8n).affectedOriginalFacesUpper===34n);
+ T("conditional relative interval",()=>eq(conditionalBudget(o,[2n],0n,8n).conditionalDensityUpper,Q(257n,256n)));
+ T("conditional no affected factors",()=>conditionalBudget(o,[],0n,8n).firstOmittedDegree===1n);
+ T("separate components",()=>components([[0,1],[2,3]],[0,2]).length===2);
+ T("connected components",()=>components([[0,1],[1,2]],[0,1,2]).length===1);
+ T("merge original components",()=>{const r=regroup([[0,1],[1,2],[2,3]],[0,2],[1]);return r.newComponents.length===1&&r.newComponents[0].ancestors.length===2&&r.newComponents[0].addedFaces.length===0});
+ T("new untouched face",()=>regroup([[0,1],[1,2]],[0],[1]).newComponents[0].addedFaces.length===1);
+ T("period two geometry",()=>geometry([2,2,2,2]).verified);
+ T("rectangular geometry",()=>geometry([3,2,4,3]).verified);
+ T("actual component growth measured",()=>geometry([4,4,4,4]).largestAfterTwo>1);
+ T("exact nested factor audit",()=>binaryAudit().verified);
+ T("replay",()=>verifyEntropy(o,17n,entropy(o,17n)));
+ T("tampering rejected",()=>{const c=entropy(o,1n);c.fullYangMillsGapCertified=true;return !verifyEntropy(o,1n,c)});
+ T("invalid inputs",()=>[()=>entropy(z,1n),()=>entropy(o,-1n),()=>localPrecision(o,1n,0n),()=>conditionalBudget(o,[0n],0n,1n),()=>regroup([[0,1]],[0],[0]),()=>geometry([1,2,2,2])].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));

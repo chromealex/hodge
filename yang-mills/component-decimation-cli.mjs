@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {entropy,localPrecision,conditionalBudget,geometry,binaryAudit} from "./component-decimation.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="entropy"&&v.length===3)out=entropy(Q(v[0],v[1]),v[2]);
+else if(cmd==="precision"&&v.length===4)out=localPrecision(Q(v[0],v[1]),v[2],v[3]);
+else if(cmd==="conditional"&&v.length>=4)out=conditionalBudget(Q(v[0],v[1]),v.slice(4),v[2],v[3]);
+else if(cmd==="geometry"&&v.length===4)out=geometry(v.map(Number));
+else if(cmd==="audit"&&!v.length)out=binaryAudit();
+else throw Error("entropy BETA_NUM BETA_DEN LINKS | precision BETA_NUM BETA_DEN LINKS J | conditional BETA_NUM BETA_DEN UNTOUCHED_FACES J [COMPONENT_SIZES...] | geometry L0 L1 L2 T | audit");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
