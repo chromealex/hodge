@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–142)
+## Current result (stages 1–144)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -144,6 +144,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Rational G-function embedding and Hermite–Pade construction (stages 139–140):** the stage-138 Wronskian triple is realized exactly at s=1 by three rational-coefficient G-functions analytic on |s|<2, by a split logarithm and Machin arctangent formula. Logarithmic monodromy proves functional linear independence over C(s). Exact integer type-I Padé systems at degrees 1–4 have evaluated row rank three at both fibers; an explicit determinant argument identifies the required height/remainder asymptotic bound. No such bound or independence of the fixed values proved; no ordinary rank improvement or full regression. See [stage 140 proof](docs/handoff-stage140.md).
 
 - **Arithmetic denominator control and base hypergeometric type-II Pade (stages 141–142):** refactored log/arctan G-function embedding preserves the three target values and reduces sufficient denominator bases by 239 and 1195. The factorial-ratio expansion proves the uniform coefficient bound 24*D0^(n+1)*lcm(1,...,6(n+1))^5. A beta-product moment representation gives rational orthogonal-polynomial Pade approximants to S_0 with an all-orders geometric error bound, not a simultaneous height/remainder theorem for the Wronskian triple. Exact denominator, moment and finite type-I checks PASS; no full regression or rank improvement. See [stage 142 proof](docs/handoff-stage142.md).
+
+- **Common beta-moment/Chebyshev approximations and arithmetic obstruction (stages 143–144):** parameter-dependent beta measures give a common rational approximation for S_0,...,S_4 and derivatives with geometric errors and explicit common denominators; polynomial substitution extends to the Wronskian triple. The natural integer clearing factor times even the positive base-function error diverges, rigorously by the cosine-square limit. No arithmetic small-linear-form inequality, rational independence or ordinary rank improvement; finite exact audit PASS, no full regression. See [stage 144 proof](docs/handoff-stage144.md).
 
 ## Reproduce
 
