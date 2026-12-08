@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {vacancy,homologyBudget,flatTwist,dualAudit,algebraAudit} from "./dual-vacancy-obstruction.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="budget"&&v.length===6)out=homologyBudget(Q(v[0],v[1]),v.slice(2,6));
+else if(cmd==="vacancy"&&v.length===6)out=vacancy(Q(v[0],v[1]),v.slice(2,6));
+else if(cmd==="flat"&&v.length===5)out=flatTwist(v.slice(0,4).map(Number),v[4]);
+else if(cmd==="geometry"&&v.length===4)out=dualAudit(v.map(Number));
+else if(cmd==="audit"&&!v.length)out={algebra:algebraAudit(),geometry:dualAudit(),flat:Array.from({length:8},(_,i)=>flatTwist([2,2,2,3],BigInt(i)))};
+else throw Error("budget|vacancy BETA_NUM BETA_DEN L0 L1 L2 T | flat L0 L1 L2 T TWIST | geometry L0 L1 L2 T | audit");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));

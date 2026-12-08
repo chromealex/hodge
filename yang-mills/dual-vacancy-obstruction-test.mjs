@@ -1,0 +1,24 @@
+import {Q,cmp} from "./two-plaquettes.mjs";
+import {rat,nn,count,floorQ,sum,shapeCheck,vacancy,homologyBudget,verifyBudget,qmul,conj,flatTwist,dualAudit,algebraAudit,posteriorAudit} from "./dual-vacancy-obstruction.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n),s=[4n,4n,4n,4n];
+ T("threshold no false suppression",()=>eq(vacancy(Q(8n),s).vacancyOrthantUpper,o));
+ T("large beta vacancy suppression",()=>cmp(vacancy(Q(5000n),s).vacancyOrthantUpper,Q(1n,80n))<0);
+ T("dual minimum area",()=>homologyBudget(Q(8n),[4n,8n,12n,16n]).minimumDualArea===32n);
+ T("positive unsigned lower",()=>homologyBudget(Q(5000n),s).evenAuxFullHomologyLower[0]>0n);
+ T("weak beta no conclusion not false claim",()=>eq(homologyBudget(Q(8n),s).evenAuxFullHomologyLower,z));
+ T("orthant bound monotonic at tested beta",()=>cmp(vacancy(Q(10000n),s).vacancyOrthantUpper,vacancy(Q(5000n),s).vacancyOrthantUpper)<0);
+ T("large area symbolic",()=>homologyBudget(Q(5000n),[128n,128n,128n,4n]).symbolic!==null);
+ T("mixture factor",()=>eq(posteriorAudit(Array(8).fill(o),Q(1n,2n)).universalLower,Q(1n,16n)));
+ T("dominant untwisted",()=>eq(posteriorAudit([o,...Array(7).fill(z)],z).fullHomologyLower,o));
+ T("no sign inference",()=>eq(posteriorAudit(Array(8).fill(o),z).fullHomologyLower,Q(1n,8n)));
+ T("F2 dual identity",()=>algebraAudit().verified);
+ T("4D dual sheet geometry",()=>dualAudit().verified);
+ T("rectangular dual geometry",()=>dualAudit([3,2,4,3]).verified);
+ T("every twist admits zero action",()=>Array.from({length:8},(_,i)=>flatTwist([2,2,2,3],BigInt(i))).every(x=>x.correctedAction===0&&x.verified));
+ T("flat untwisted no negative",()=>flatTwist([2,2,2,3],0n).negativeUntwistedFaces===0);
+ T("twisted flat exact seam count",()=>flatTwist([2,3,4,3],5n).negativeUntwistedFaces===18);
+ T("replay",()=>{const c=homologyBudget(Q(5000n),s);return verifyBudget(Q(5000n),s,c)});
+ T("tampering rejected",()=>{const c=homologyBudget(Q(5000n),s);c.fullYangMillsGapCertified=true;return !verifyBudget(Q(5000n),s,c)});
+ T("invalid inputs",()=>[()=>vacancy(Q(7n),s),()=>vacancy(Q(8n),[2n,4n,4n,4n]),()=>flatTwist([2,2,2,2],8n),()=>posteriorAudit([o],z),()=>posteriorAudit([o,Q(2n),...Array(6).fill(z)],z)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
