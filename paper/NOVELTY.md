@@ -53,3 +53,7 @@ None of the above has had external review.
 - Very general step (6): Prop. 3.1 (b) written with analyticity via a local frame of F^3, identity theorem on B~, countability.
 - Prop. 3.1 (a) rewritten: real-class symmetry lambda_{6-a} = conj(lambda_a), Leray tubes for convergence, explicit Griffiths reduction factors.
 - Remaining assumption: Villaflor's theorem itself (published, used as a black box) and the computer verification. External review still needed.
+
+## Update 3 (assumption 1: Villaflor's formula)
+
+Tested independently on our surfaces (paper/check_villaflor.py, Remark 4.2 of the paper): formula predicts S.S' = degS degS'/6 + K c(S,S') with one universal K. K fixed by plane self-intersection 21 gives K = -1/6^7. 33 properly intersecting pairs (planes, I, II, C and their torus/permutation translates) checked against Singular lengths mod 109 and 157: all agree, 17 with nonzero primitive pairing (incl. C.C' = 20, 28, 32). The formula is now used as a published theorem AND tested on exactly our type of cycles.
