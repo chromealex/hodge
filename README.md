@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–264)
+## Current result (stages 1–266)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -256,6 +256,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Pointwise physical gamma recovery (stages 261–262):** the imaginary Plucker bivector has a rank-one supporting plane containing the gamma rational-normal-quartic point. Exact secant equations and the prior certified real-line boxes exclude every second complex intersection at both marked parameters. The projective imaginary Plucker value field therefore contains R and is transcendental, conditional on the earlier jump and transcendence inputs. This does not exclude rationality of the Hodge line or improve either rank. Exact audit PASS. See [stage 262 handoff](docs/handoff-stage262.md).
 
 - **Gamma-normalized special-value field (stages 263–264):** the projective imaginary Plucker field is exactly Qbar(s,rho,t), with s=R/T and a split rational chart for the normalized radical. The normalized upper plane is recovered using sigma and one quadratic root; rational Hodge descent is equivalent to rho and sqrt(3)*sigma rational. A rational Hodge line forces normalized-field transcendence degree <=1 (<=2 including gamma). No required pointwise lower bound or rank improvement; exact audit PASS. See [stage 264 handoff](docs/handoff-stage264.md).
+
+- **Normalized radical first-jet criterion (stages 265–266):** horizontality makes rho a valid local coordinate at the marked points, and the logarithmic slope H=d log|t|/d rho recovers the normalized plane up to a quadratic extension. The exact square test (sqrt(3)*sigma)^2=(kH+288rho)^2/(16*(kH^2+576rho H-288)) shows rational descent requires rational rho and H of degree <=2; a rational H also requires the indicated rational-square condition. No special-value degree lower bound or rank improvement; exact audit PASS. See [stage 266 handoff](docs/handoff-stage266.md).
 
 ## Reproduce
 
