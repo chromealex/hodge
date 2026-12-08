@@ -1,0 +1,10 @@
+# Stage 170 handoff
+
+Parent b0f118dfd34fa5056d99344082f970c73785ce7a. Direct collective correlation route. Exact two independent Wilson conditional replicas with fixed B assignments differing at one raw link j. W_p=exp(beta(s_p(U)+s_p(V))), R_p=min over 16 partial swaps, expand W_p=R_p+(W_p-R_p). Active indicators conditionally independent given pair, probability<=1-exp(-4 beta). Graph on raw links with active face hyperedges. Swap every component not containing j: augmented density invariant, all equal fixed coordinates unchanged. Coupling yields conditional channel oscillation bound by actual connection probabilities c^B_ij; reverse c^A_ji, maximal correlation<=min(1,sqrt(max_i sum_j c^B_ij * max_j sum_i c^A_ji)) by spectral argument. Shortest path uses distinct faces, <=18 choices/step, time base changes <=1, row bound (18p)^d/(1-18p) if subcritical. Actual retained stationary windows d=2k after fixed-volume cyclic limit, q_k<=min(1,(18p)^(2k)/(1-18p)); beta<=1/144 gives q_k<=2^(1-2k), weaker than known strong-coupling bounds. Sharp obstruction: U all I, V all -I on even periodic lattice are gauge equivalent flat fields, W_p=e^(2beta), one swap makes both faces -I, R_p=e^(-2beta), activation reaches p everywhere. Small curvature alone cannot improve uniform activation. Not a statement about actual cluster percolation or absence of mass gap. No weak-coupling collective upper, scale or continuum gate closed. Next seek an actual gauge-aware collective mechanism or estimate actual connections; no more uniform path constant refinement.
+
+Tests 9/9 exact rational and central-sign exchange diagnostics executed in JS isolate with identical emitted function bodies. Full Node runner and CLI not executed; no numerical Wilson integral, actual weak-coupling connection probability or independent proof verification.
+
+Run:
+    node yang-mills/continuum-replica-connectivity-test.mjs
+    node yang-mills/continuum-replica-connectivity-cli.mjs 1 144 10
+    node yang-mills/run-all.mjs
