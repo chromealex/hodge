@@ -141,6 +141,11 @@ def audit(bits=30,depth=3,localizer=None):
   assert all(b==0 for a,b in ss)
   sr=min(sv,omegaBound+6,6*bits-12);assert sr>2*val(ss)
   roots_data.append((ss,sv,sr-val(ss)))
+ if localizer is not None:
+  parts=[localizer(v,oo,ss,one,Z,n,mul,add,sub,char,val,min(sb,omegaBound,6*bits-12),6,10) for oo,(ss,sv,sb) in zip(omegas,roots_data)]
+  # The image of k*/k*^3 inside the auxiliary unramified field.
+  ambient=[char(pi)]+[char(add(one,rp[j])) for j in range(1,10)]
+  return dict(parts=parts,baseFieldAmbient=ambient)
  def curve(x):
   x2=mul(x,x);x3=mul(x2,x);xx=add(x2,x)
   N=sub(mul(v,sub(sub(x3,scale(x,3)),one)),scale(xx,9));D=add(sub(add(x3,scale(x2,3)),one),mul(v,xx));return N,D,mul(delta,add(powe(add(N,scale(D,2)),2),scale(powe(D,2),4)))

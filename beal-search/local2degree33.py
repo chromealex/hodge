@@ -2,7 +2,7 @@
 import itertools,json,sys
 F=[1,12,78,312,819,1248,494,-2340,-4719,-2392,4212,4992,-208,-1704,-792]
 
-def audit(bits=24,depth=4):
+def audit(bits=24,depth=4,localizer=None):
  m=3**bits
  # Basis 1,i,pi,i*pi; i^2=-1, pi^2=3.
  def c(n):return (n%m,0,0,0)
@@ -101,6 +101,8 @@ def audit(bits=24,depth=4):
   n=val(a);assert n<2*bits-10
   for _ in range(n):a=divpi(a)
   return [n%3,*[2*x%3 for x in lookup[rem4(powe(a,8))]]]
+ if localizer is not None:
+  return localizer(v,omega,s,one,zero,c,mul,add,sub,char,val,min(vbound,sbound),2,4)
  def curve(x):
   x2=powe(x,2);x3=mul(x2,x);xx=add(x2,x)
   N=sub(mul(v,sub(sub(x3,scale(x,3)),one)),scale(xx,9));D=add(sub(add(x3,scale(x2,3)),one),mul(v,xx));return N,D,mul(delta,add(powe(add(N,scale(D,2)),2),scale(powe(D,2),4)))

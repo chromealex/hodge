@@ -13,31 +13,31 @@ def integer(x):
     require(type(x)==int or (isinstance(x,str) and re.fullmatch(r"[+-]?[0-9]+",x)), "exact integer required")
     return int(x)
 
-def mul_v(a,b):
+def mul_v(a,b,f=F):
     c=[0]*(2*N-1)
     for i,x in enumerate(a):
         if x:
             for j,y in enumerate(b):c[i+j]+=x*y
     for k in range(2*N-2,N-1,-1):
-        for j,t in enumerate(F[1:],1):c[k-j]-=c[k]*t
+        for j,t in enumerate(f[1:],1):c[k-j]-=c[k]*t
     return c[:N]
 
-def mul_m(a,b):
+def mul_m(a,b,f=F):
     x,y=a[:N],a[N:]; u,v=b[:N],b[N:]
-    xu,yv,xv,yu=mul_v(x,u),mul_v(y,v),mul_v(x,v),mul_v(y,u)
+    xu,yv,xv,yu=mul_v(x,u,f),mul_v(y,v,f),mul_v(x,v,f),mul_v(y,u,f)
     return [i-j for i,j in zip(xu,yv)]+[i+j-k for i,j,k in zip(xv,yu,yv)]
 
 RAD=[-8,-4,-1]+[0]*11+[24,12,3]+[0]*11
 
-def mul(a,b):
+def mul(a,b,f=F):
     x,y=a[:28],a[28:];u,v=b[:28],b[28:]
-    r=mul_m(x,u);s=mul_m(mul_m(y,v),RAD)
-    return [i+j for i,j in zip(r,s)]+[i+j for i,j in zip(mul_m(x,v),mul_m(y,u))]
+    r=mul_m(x,u,f);s=mul_m(mul_m(y,v,f),RAD,f)
+    return [i+j for i,j in zip(r,s)]+[i+j for i,j in zip(mul_m(x,v,f),mul_m(y,u,f))]
 
-def powers():
+def powers(f=F):
     a=[1]+[0]*55; out=[]
     for _ in range(57):
-        out.append(a);a=mul_m(a[28:],RAD)+a[:28]
+        out.append(a);a=mul_m(a[28:],RAD,f)+a[:28]
     return out
 
 def convert(coeff,ps):
