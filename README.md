@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–302)
+## Current result (stages 1–304)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -294,6 +294,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Diagonal matrix Pade and projective polarization (stages 299–300):** exact right [n/n] systems through n=6 and their actual evaluated denominators are tested. An explicit rational horizontal Gram matrix proves that exact polarization preservation by a rational transfer at the two endpoints is impossible by its nonsquare determinant ratio. After separating the known quadratic scalar, a rational triangular gauge and skew Cayley series give exactly projectively polarized rational approximants. No asymptotic smallness or Hodge rank improvement. Exact audit PASS. See [stage 300 handoff](docs/handoff-stage300.md).
 
 - **Projective binary radius and Cayley convergence boundary (stages 301–302):** removing the determinant scalar leaves n! times the projective coefficient congruent to I+R mod 2, giving exact binary radius 1/2 before and after the rational orthogonal gauge. The raw Cayley series has radius <=1/2 and cannot converge at w=1 over Q2; a convergent Cayley output sequence would have to limit on the exceptional divisor. Actual binary exponent 5 persists through order 18 only as a finite diagnostic. No complex convergence or ordinary rank improvement. Exact audit PASS. See [stage 302 handoff](docs/handoff-stage302.md).
+
+- **Certified complex convergence of subdivided Cayley transport (stages 303–304):** a balanced skew connection has norm <8 on relative disks of radius 1/16; 164 rational subintervals yield exactly polarized rational approximants with uniform local error <=4*2^(-n) and explicit global convergence. Odd-dimensional skew adjunction removes one denominator factor, giving a quartic local denominator bound. Actual composed denominators at orders 1,2,4 remain very large; no simultaneous arithmetic smallness or rank improvement. Exact audit PASS. See [stage 304 handoff](docs/handoff-stage304.md).
 
 ## Reproduce
 
