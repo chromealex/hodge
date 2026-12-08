@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–166)
+## Current result (stages 1–168)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -168,6 +168,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Explicit real polarization and global height–norm comparison (stages 163–164):** the rational coefficient-space polarization is proportional by a positive rational scalar to Q_*=3*c2^2+30*c4*c2+6*c4*c0+59*c4^2. The conifold limits alpha=-5, beta=16/3 and cusp asymptotics imply the global bound Q_*>=3*d*H_proj and the comparison of primitive integral norm with d*H_proj and d^2*(1+log(1/x))^4, where d is the common projective denominator. This gives a lower growth bound near the cusp, not an upper bound on the unknown height at a rational parameter. Exact rational audit PASS; no full regression or rank improvement. See [stage 164 proof](docs/handoff-stage164.md).
 
 - **Split rational polarization and the limit of local norm tests (stages 165–166):** the full normalized form is rationally XY+ZW+R^2; a positive vector of norm nu has complement H perp <1,-nu>, with discriminant nu modulo squares. Rational coefficient directions of every positive norm square class are dense in the positive real chart, including directions meeting any compatible finite local norm classes. Exact witnesses of classes 1,166,193,282 lie in both prior real boxes, not necessarily on the Hodge curve. The previous Frobenius discriminant conflict excludes simultaneous potential stability at the two witness places, but no ordinary Betti-to-Frobenius line-stability theorem is obtained. Exact audit PASS, no full regression or rank improvement. See [stage 166 proof](docs/handoff-stage166.md).
+
+- **Spin norm square class and coniveau reduction (stages 167–168):** the explicit trace-free symplectic self-adjoint model squares to Q0*I, and the rational comparison multiplier has square class one by the odd dimension. Conditional on the earlier geometric motivated projector and full arithmetic spin group, the projected geometric N^1 of H^3(Y) vanishes by spreading divisor Gysin maps and irreducibility. The square-norm alternative would therefore yield a GHC(1,3) discrepancy on this spin summand; no GHC proof is claimed. In the nonsquare non-CM case Res_F SL2 and Galois-exchanged highest weights imply every pure internal tensor object of level <=2 is Tate. Exact algebra audit PASS, no full regression or rank improvement. See [stage 168 proof](docs/handoff-stage168.md).
 
 ## Reproduce
 
