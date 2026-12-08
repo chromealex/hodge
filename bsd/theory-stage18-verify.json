@@ -1,0 +1,286 @@
+{
+  "rows": [
+    {
+      "r": 29,
+      "all": {
+        "w19": {
+          "traceResidues": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "antiTraceResidues": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "halfTargetResidue": 1,
+          "halfTargetAllowed": true,
+          "antiTraceTargetAllowed": true
+        },
+        "w608": {
+          "traceResidues": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "antiTraceResidues": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "halfTargetResidue": 1,
+          "halfTargetAllowed": true,
+          "antiTraceTargetAllowed": true
+        }
+      },
+      "cusps": [
+        null,
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          24,
+          0
+        ],
+        [
+          27,
+          10
+        ],
+        [
+          27,
+          19
+        ]
+      ],
+      "rationalNoncuspNoLifts": 32
+    },
+    {
+      "r": 89,
+      "all": {
+        "w19": {
+          "traceResidues": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "antiTraceResidues": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "halfTargetResidue": 1,
+          "halfTargetAllowed": true,
+          "antiTraceTargetAllowed": true
+        },
+        "w608": {
+          "traceResidues": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "antiTraceResidues": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "halfTargetResidue": 1,
+          "halfTargetAllowed": true,
+          "antiTraceTargetAllowed": true
+        }
+      },
+      "cusps": [
+        null,
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          85
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          68,
+          0
+        ],
+        [
+          87,
+          42
+        ],
+        [
+          87,
+          47
+        ]
+      ],
+      "rationalNoncuspNoLifts": 72
+    }
+  ],
+  "genus": {
+    "X0": 73,
+    "w19": 37,
+    "w608": 31,
+    "frickeDiscriminant": -2432,
+    "frickeClassNumber": 24,
+    "forms": [
+      [
+        1,
+        0,
+        608
+      ],
+      [
+        3,
+        -2,
+        203
+      ],
+      [
+        3,
+        2,
+        203
+      ],
+      [
+        4,
+        4,
+        153
+      ],
+      [
+        7,
+        -2,
+        87
+      ],
+      [
+        7,
+        2,
+        87
+      ],
+      [
+        9,
+        -4,
+        68
+      ],
+      [
+        9,
+        4,
+        68
+      ],
+      [
+        12,
+        -4,
+        51
+      ],
+      [
+        12,
+        4,
+        51
+      ],
+      [
+        13,
+        -8,
+        48
+      ],
+      [
+        13,
+        8,
+        48
+      ],
+      [
+        16,
+        -8,
+        39
+      ],
+      [
+        16,
+        8,
+        39
+      ],
+      [
+        17,
+        -4,
+        36
+      ],
+      [
+        17,
+        4,
+        36
+      ],
+      [
+        19,
+        0,
+        32
+      ],
+      [
+        21,
+        -16,
+        32
+      ],
+      [
+        21,
+        -2,
+        29
+      ],
+      [
+        21,
+        2,
+        29
+      ],
+      [
+        21,
+        16,
+        32
+      ],
+      [
+        23,
+        -12,
+        28
+      ],
+      [
+        23,
+        12,
+        28
+      ],
+      [
+        27,
+        22,
+        27
+      ]
+    ],
+    "fixedW19Residues": []
+  },
+  "replay": true,
+  "tests": "PASS"
+}
