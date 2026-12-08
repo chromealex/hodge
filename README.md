@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–306)
+## Current result (stages 1–308)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -298,6 +298,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Certified complex convergence of subdivided Cayley transport (stages 303–304):** a balanced skew connection has norm <8 on relative disks of radius 1/16; 164 rational subintervals yield exactly polarized rational approximants with uniform local error <=4*2^(-n) and explicit global convergence. Odd-dimensional skew adjunction removes one denominator factor, giving a quartic local denominator bound. Actual composed denominators at orders 1,2,4 remain very large; no simultaneous arithmetic smallness or rank improvement. Exact audit PASS. See [stage 304 handoff](docs/handoff-stage304.md).
 
 - **Hodge-adapted auxiliary rows and effective cyclic zero estimate (stages 305–306):** conditional on historical geometric irreducibility, the polynomial cyclic determinant has degree <=5d+10 and a universal conifold factor of order six. Every nonzero solution pairing has ordinary zero order <=5d+8. A simultaneous auxiliary row with contact floor((5(d+1)-1)/3) on the three-dimensional candidate initial subspace has at most eleven residual exceptional zeros; the first sixteen covariant rows span every other ordinary fiber. Exact fixtures in both directions through d=6 and an elementary height bound; no remote evaluated smallness or rank improvement. See [stage 306 handoff](docs/handoff-stage306.md).
+
+- **Exponential-height auxiliary bases with retained contact (stages 307–308):** distinct analytic orders improve the residual exceptional budget at maximal contact to eight (first thirteen rows suffice). Reusing the earlier Frobenius transport clearing in the pole frame, slack degree d=2k-1 and contact 3k give five evaluated independent integer polynomial rows of degree <=3k+8, contact >=2k-9 and exponential coefficient height. No remote evaluated smallness or rank theorem; conditional on historical geometric and coefficient inputs. Exact audit PASS. See [stage 308 handoff](docs/handoff-stage308.md).
 
 ## Reproduce
 
