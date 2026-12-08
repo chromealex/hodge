@@ -1,0 +1,24 @@
+import {Q,cmp,mul} from "./two-plaquettes.mjs";
+import {rat,pos,sum,shapeCheck,quarticBudget,powers,verifyBudget,dot,cross,potential,pivotAudit,dyadicAudit} from "./singular-vacuum-integrals.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n),s=[2n,2n,2n,3n];
+ T("beta one",()=>{const c=quarticBudget(o);return eq(c.lower,Q(1n,1n<<19n))&&eq(c.upper,Q(1n<<15n))});
+ T("positive enclosure",()=>{const c=quarticBudget(Q(256n));return c.lower[0]>0n&&cmp(c.lower,c.upper)<0});
+ T("logarithmic factor",()=>{const c=quarticBudget(Q(16n));return cmp(mul(c.lower,Q(4096n)),quarticBudget(o).lower)>0});
+ T("certificate replay",()=>{const c=quarticBudget(Q(16n));return verifyBudget(Q(16n),c)});
+ T("dimensions partition",()=>{const c=powers(s);return c.gaugeDimension+c.hardDimension+c.constantDimension===c.rawDimension});
+ T("hard dimension",()=>powers(s).hardDimension===207n);
+ T("untwisted power",()=>eq(powers(s).untwistedPower,Q(213n,2n)));
+ T("twisted power",()=>eq(powers(s).twistedPower,Q(108n)));
+ T("ratio log correction",()=>powers(s).ratioLogPower===-1&&eq(powers(s).ratioPower,Q(3n,2n)));
+ T("central parallel valley",()=>eq(potential([[o,z,z],[Q(2n),z,z],[Q(-1n),z,z],[z,z,z]]),z));
+ T("orthogonal vectors",()=>eq(potential([[o,z,z],[z,o,z],[z,z,o],[z,z,z]]),Q(3n)));
+ T("pivot small tube",()=>{const c=pivotAudit(o,[[Q(1n,2n),Q(1n,4n),z],[Q(-1n,2n),z,Q(1n,4n)],[z,z,z]]);return c.smallTube&&c.verified&&eq(c.pivotLower,Q(1n,8n))});
+ T("pivot outside tube lower",()=>{const c=pivotAudit(o,[[o,o,z],[o,z,o],[z,o,o]]);return !c.smallTube&&c.tubeUpper===null&&c.verified});
+ T("pivot quartic scaling",()=>{const X=[[o,z,z],[z,o,z],[z,z,o],[o,o,o]];return eq(potential(X.map(v=>v.map(x=>mul(x,Q(2n))))),mul(Q(16n),potential(X)))});
+ T("dyadic core",()=>eq(dyadicAudit(0).core,Q(1n,12n)));
+ T("equal critical shell mass",()=>{const c=dyadicAudit(5);return c.shells.length===5&&c.shells.every(s=>eq(s.proxyWithoutLog2,Q(1n,1n<<60n)))});
+ T("nonuniform flagged",()=>!powers(s).constantsUniformInVolume&&!powers(s).constantsEvaluated);
+ T("tampering rejected",()=>{const c=quarticBudget(o);c.fullYangMillsGapCertified=true;return !verifyBudget(o,c)});
+ T("invalid inputs",()=>[()=>quarticBudget(Q(1n,2n)),()=>powers([1n,2n,2n,2n]),()=>potential([]),()=>pivotAudit(z,[]),()=>dyadicAudit(-1)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
