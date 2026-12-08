@@ -1,0 +1,3 @@
+# HANDOFF-F26
+
+Uniformly excluded empty R31 for primitive Beal triples with an exponent 31 and all exponents >=5. F25 gives 30 twisted exponent-31 coefficient profiles. F21 forces good reduction at 311,373 with fixed residual traces. Exact subgroup and independent point-count tests leave (24,16) at 311, then eliminate it at 373. Thus all 2024 distinct prime signatures in [5,101] require all three residual supports nonempty and union size >=2; singleton case completely closed, no prime bound. No full signature excluded. JS audit executed after correcting overly strong fixed-pair sign assertion, standalone Node not run. BNF untouched.

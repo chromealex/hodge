@@ -1,0 +1,354 @@
+{
+  "status": "PASS",
+  "initialProfiles": 30,
+  "steps": [
+    {
+      "l": 311,
+      "referenceTrace": 8,
+      "multiplicativeResidues": [
+        2,
+        29
+      ],
+      "powerSubgroup": [
+        1,
+        6,
+        36,
+        52,
+        95,
+        216,
+        259,
+        275,
+        305,
+        310
+      ],
+      "ratioTable": [
+        {
+          "u": 1,
+          "trace": 0,
+          "character": 91,
+          "agrees": false
+        },
+        {
+          "u": 6,
+          "trace": 8,
+          "character": 169,
+          "agrees": true
+        },
+        {
+          "u": 36,
+          "trace": -12,
+          "character": 265,
+          "agrees": false
+        },
+        {
+          "u": 52,
+          "trace": -8,
+          "character": 169,
+          "agrees": true
+        },
+        {
+          "u": 95,
+          "trace": -24,
+          "character": 83,
+          "agrees": false
+        },
+        {
+          "u": 216,
+          "trace": 12,
+          "character": 265,
+          "agrees": false
+        },
+        {
+          "u": 259,
+          "trace": 0,
+          "character": 225,
+          "agrees": false
+        },
+        {
+          "u": 275,
+          "trace": -24,
+          "character": 83,
+          "agrees": false
+        },
+        {
+          "u": 305,
+          "trace": 0,
+          "character": 225,
+          "agrees": false
+        }
+      ],
+      "ratios": [
+        {
+          "u": 6,
+          "trace": 8,
+          "character": 169
+        },
+        {
+          "u": 52,
+          "trace": -8,
+          "character": 169
+        }
+      ],
+      "possibleCharacters": [
+        169
+      ],
+      "admissible": [
+        {
+          "s": 24,
+          "t": 16,
+          "character": 169
+        }
+      ],
+      "removed": [
+        {
+          "s": 0,
+          "t": 3
+        },
+        {
+          "s": 1,
+          "t": 10
+        },
+        {
+          "s": 2,
+          "t": 17
+        },
+        {
+          "s": 3,
+          "t": 24
+        },
+        {
+          "s": 5,
+          "t": 7
+        },
+        {
+          "s": 6,
+          "t": 14
+        },
+        {
+          "s": 7,
+          "t": 21
+        },
+        {
+          "s": 8,
+          "t": 28
+        },
+        {
+          "s": 9,
+          "t": 4
+        },
+        {
+          "s": 10,
+          "t": 11
+        },
+        {
+          "s": 11,
+          "t": 18
+        },
+        {
+          "s": 12,
+          "t": 25
+        },
+        {
+          "s": 13,
+          "t": 1
+        },
+        {
+          "s": 14,
+          "t": 8
+        },
+        {
+          "s": 15,
+          "t": 15
+        },
+        {
+          "s": 16,
+          "t": 22
+        },
+        {
+          "s": 17,
+          "t": 29
+        },
+        {
+          "s": 18,
+          "t": 5
+        },
+        {
+          "s": 19,
+          "t": 12
+        },
+        {
+          "s": 20,
+          "t": 19
+        },
+        {
+          "s": 21,
+          "t": 26
+        },
+        {
+          "s": 22,
+          "t": 2
+        },
+        {
+          "s": 23,
+          "t": 9
+        },
+        {
+          "s": 25,
+          "t": 23
+        },
+        {
+          "s": 26,
+          "t": 30
+        },
+        {
+          "s": 27,
+          "t": 6
+        },
+        {
+          "s": 28,
+          "t": 13
+        },
+        {
+          "s": 29,
+          "t": 20
+        },
+        {
+          "s": 30,
+          "t": 27
+        }
+      ],
+      "remaining": [
+        {
+          "s": 24,
+          "t": 16
+        }
+      ],
+      "directPairs": 20
+    },
+    {
+      "l": 373,
+      "referenceTrace": -26,
+      "multiplicativeResidues": [
+        2,
+        29
+      ],
+      "powerSubgroup": [
+        1,
+        69,
+        88,
+        89,
+        104,
+        173,
+        200,
+        269,
+        284,
+        285,
+        304,
+        372
+      ],
+      "ratioTable": [
+        {
+          "u": 1,
+          "trace": 14,
+          "character": 366,
+          "agrees": false
+        },
+        {
+          "u": 69,
+          "trace": -26,
+          "character": 119,
+          "agrees": true
+        },
+        {
+          "u": 88,
+          "trace": 38,
+          "character": 1,
+          "agrees": false
+        },
+        {
+          "u": 89,
+          "trace": -10,
+          "character": 356,
+          "agrees": false
+        },
+        {
+          "u": 104,
+          "trace": 10,
+          "character": 309,
+          "agrees": false
+        },
+        {
+          "u": 173,
+          "trace": 26,
+          "character": 119,
+          "agrees": true
+        },
+        {
+          "u": 200,
+          "trace": -14,
+          "character": 163,
+          "agrees": false
+        },
+        {
+          "u": 269,
+          "trace": -10,
+          "character": 309,
+          "agrees": false
+        },
+        {
+          "u": 284,
+          "trace": 38,
+          "character": 1,
+          "agrees": false
+        },
+        {
+          "u": 285,
+          "trace": -10,
+          "character": 356,
+          "agrees": false
+        },
+        {
+          "u": 304,
+          "trace": 14,
+          "character": 163,
+          "agrees": false
+        }
+      ],
+      "ratios": [
+        {
+          "u": 69,
+          "trace": -26,
+          "character": 119
+        },
+        {
+          "u": 173,
+          "trace": 26,
+          "character": 119
+        }
+      ],
+      "possibleCharacters": [
+        119
+      ],
+      "admissible": [
+        {
+          "s": 18,
+          "t": 5,
+          "character": 119
+        }
+      ],
+      "removed": [
+        {
+          "s": 24,
+          "t": 16
+        }
+      ],
+      "remaining": [],
+      "directPairs": 12
+    }
+  ],
+  "remaining": [],
+  "directChecks": 2908,
+  "ratioChecks": 20,
+  "coefficientChecks": 60,
+  "permutationChecks": 2664
+}
