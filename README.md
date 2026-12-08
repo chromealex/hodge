@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–298)
+## Current result (stages 1–300)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -290,6 +290,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Optimal real Mobius transport and binary savings (stages 295–296):** the complex-optimal real fractional-linear change fixing zero has lambda=71/196. For this choice and lambda=1/4, the evaluated Taylor partial sums have exact binary denominator v2(N!) on even orders, improving the binary root cost from 8 to 2. A two-singularity monodromy argument gives the exact complex even-tail root rate q, with 2q>1, so the whole cleared matrix Taylor sequence still cannot tend to zero. Other approximations and favorable subsequences are not excluded; no Hodge rank improvement. Exact audit PASS. See [stage 296 handoff](docs/handoff-stage296.md).
 
 - **Right matrix Pade and exact residual diagnostic (stages 297–298):** normalized [n/1] rows of the optimal Mobius transfer are constructed by matrix inversion; all orders 1..30 are normal and defined at the target. Actual binary denominator exponents are larger than the Taylor partial sums in this range. The exact algebraic determinant of the transfer supplies a rigorous test certifying cleared max-norm residual >1 for all 30 computed rows, without numerical continuation. No all-order Pade smallness or rank theorem. Exact audit PASS. See [stage 298 handoff](docs/handoff-stage298.md).
+
+- **Diagonal matrix Pade and projective polarization (stages 299–300):** exact right [n/n] systems through n=6 and their actual evaluated denominators are tested. An explicit rational horizontal Gram matrix proves that exact polarization preservation by a rational transfer at the two endpoints is impossible by its nonsquare determinant ratio. After separating the known quadratic scalar, a rational triangular gauge and skew Cayley series give exactly projectively polarized rational approximants. No asymptotic smallness or Hodge rank improvement. Exact audit PASS. See [stage 300 handoff](docs/handoff-stage300.md).
 
 ## Reproduce
 
