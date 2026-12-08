@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–74)
+## Current result (stages 1–76)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -76,6 +76,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Higher-precision real period kernel (stages 71–72):** direct three-column continuation with fixed-point scale 10^180, Taylor order 420 and stronger gamma bounds yields finite coefficient-height exclusions 2517768513499204543224658084332361537432496250104813098857832 and 22957591558816716707950707000483781944639023951603104447352859487. The independent ratio interval widths are below 1.28e-91 and 1.92e-97. Both outputs overlap the stage-68 intervals; four new tests passed. The local interval backend is the compact stage-68 transcription, not a byte-identical checkout. Results rely on the earlier basis and conjugation arguments; no unrestricted rationality result or new Hodge rank. See [stage 72 handoff](docs/handoff-stage72.md) and [saved interval endpoints](docs/stage72-intervals.json).
 
 - **Squareclass-conditioned certificates (stages 73–74):** a prescribed positive squarefree spin-norm class supplies a third simultaneous rational ratio with integral numerator after multiplication by 1 or 3. Exact lattice replays of the saved stage-72 intervals strengthen the split-case height bounds to 33173735207144006311692175658840908673387459181808287496751249152611 and 1563714464046836340096500263607796062389924950182739584342406718515515134; separate bounds for classes 10 and 33 are also recorded. The restricted norm has rational hyperbolic form 12xy+9z^2; every positive squareclass is dense in its positive real projective region. Thus the norm and a finite-width enclosure alone cannot bound the height from above. Independent exact calculations reproduced the previous general witnesses and the new selected bounds; committed CLI/tests and full regression were not run from a checkout. No unrestricted exclusion or new Hodge rank. See [stage 74 handoff](docs/handoff-stage74.md).
+
+- **Proof-first Chow projector and audit (stages 75–76):** exact character coverage on all 1296 characters of the finite diagonal group gives the group-algebra identity 1-e_G=1-product(1-p_i). Under the earlier Hesse genus-one and K3 Chow identities it yields a single boundary-supported Chow projector for the entire noninvariant motive, factoring through smooth projective threefold motives with appropriate twists. This strengthens the previous cohomological sum-of-images argument. The full invariant projector cannot have such boundary support because it acts nontrivially on the holomorphic four-form. The invariant ordinary rational Hodge question is still open; arithmetic exclusions and global motivated comparison do not settle it. Exact finite character verification was executed; no new period search, full historical regression, or complete independent review. See [stage 76 proof and audit](docs/handoff-stage76.md).
 
 ## Reproduce
 
