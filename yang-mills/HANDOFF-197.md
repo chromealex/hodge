@@ -1,0 +1,10 @@
+# Stage 197 handoff
+
+Parent 3f3c3323ea54ec7e139474ecef12fd8dc3c8370b. Actual Stage191 full Gaussian path augmentation Xi=sqrt(beta)BX+G, B time sum adjacent raw slices. Exact latent density e^(-|Xi|²/2) prod Z_t(sqrt(beta)(B^T Xi)_t), independent posterior slices, endpoint priors b for stationary open windows. Hess Phi=I-beta B diag(C_t) B^T. Even cyclic exact kernel B^T = alternating time mode, 4M independent standard Gaussian coordinates, zero information loss. Open alternating vector not kernel, boundary residual norm²2 per scalar. On prescribed m spatial links covariance of each slice restricted <=m I; deterministic temporal subspace S with |B^T v|²<=s²|v|², kappa=beta m s²<1 yields conditional Hess>=1-kappa and diffusion Poincare <=1/(1-kappa), arbitrary exterior. Full cyclic kernel on other links can be adjoined free. Cyclic modes k=N/2+j, |j|<=J<N/2, s²<=64 J²/N²; open J smallest sine eigenmodes s²<=16 J²/(N+1)². Real dimensions 4m(2J+1) cyclic, 4mJ open; choose kappa<=1/2. For arbitrary raw path f, g=E[f|Xi], score CS and posterior time independence => |grad_S g|²<=kappa Var(f|Xi); conditional Poincare => D_full<=D_ret<=D_full/(1-kappa), exact observation loss <=kappa/(1-kappa) D_full. Actual stationary interior physical f Stage191 gives D_full<=<f,(I-P)/(I+P) f>, band loss<=kappa/(1-kappa) aE/2. No size factor in time or surrounding spatial volume for fixed m/bandwidth; not whole spatial volume. At Xi=0 actual gauge symmetry implies C_t=I/4 => Hess=I-beta BB^T/4; cyclic constant time mode curvature 1-beta, global logconcavity false beta>1. No low-frequency collective lower, full latent gap, physical gap or continuum gates closed. Independent review needed.
+
+Tests 22/22 exact rational and geometry diagnostics in JS isolate with identical emitted functions. Full Node runner and CLI not executed; no Wilson integral, actual spectral computation or independent verification.
+
+Run:
+    node yang-mills/continuum-latent-temporal-modes-test.mjs
+    node yang-mills/continuum-latent-temporal-modes-cli.mjs cyclic 100 1 4 10000 1 1000000
+    node yang-mills/run-all.mjs
