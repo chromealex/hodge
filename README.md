@@ -321,6 +321,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 Self-contained scripts that do not import the stage code:
 - [PERSISTENT-CENSUS.md](verification/PERSISTENT-CENSUS.md): 1170 persistent primitive directions = pure (2,2) torus blocks; mixed blocks carry none (Katz hypergeometric irreducibility, no Kummer-induced mixed block).
+- [LITERATURE.md](verification/LITERATURE.md): literature check; no prior statement of the very-general Dwork case found (novelty not established).
 - [CYCLE-SPAN.md](verification/CYCLE-SPAN.md): families I, II, C reach exactly the 1170 persistent Fermat characters (90+720+360) and nothing else; type-C rank two re-derived over Q(t) at every smooth t.
 
     cd verification && python3 -m unittest -v
