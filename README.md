@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–98)
+## Current result (stages 1–100)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -100,6 +100,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Density-one family application (stages 95–96):** applying Theorem 6.6 of Baldi–Binyamini–Urbanik (arXiv:2606.08882 v1) to the smooth projective rational z-family gives vanishing ordinary invariant Hodge rank for density-one integer parameters and density-one indices of each fixed rational fractional linear sequence, using the stage-82 residue argument. Intersecting with the earlier arithmetic congruence classes preserves their density 55/17329; the normalized Mumford–Tate equality on the invariant block there is conditional on the previous monodromy certificates. The earlier noninvariant Chow proof would then give the rational Hodge conjecture on density-one integer fibers. The preprint theorem statement was checked in a text mirror, not its complete proof; neither original rational test parameter is individually certified. No numerical experiment or regression. See [stage 96 handoff](docs/handoff-stage96.md).
 
 - **Focused proof audit and independent reduction replay (stages 97–98):** a parity argument proves coverage of every nontrivial diagonal character without enumeration. The two quotient Chow identities and boundary factorization were reviewed for the Dwork pencil, including generic-point descent in the K3 argument. An independent dependency-free JS audit reproduces all six finite-field traces, three unique Frobenius quartics, absence of extra cyclotomic factors and complement square classes at 53 and 193. This checks the arithmetic input to the no-potential-invariant obstruction, not ordinary rational Hodge rank. The full monodromy calculation, historical rank census, spin comparison and latest density preprint proof were not independently audited; no full regression or CI run. See [stage 98 audit](docs/handoff-stage98.md) and `node audit/stage98-reductions.mjs`.
+
+- **Independent monodromy and dimension census (stages 99–100):** exact modular elimination verifies geometric Lie rank ten and the four short-root brackets; exhaustive division by monic degree-one and degree-two polynomials verifies irreducibility of the witness quartic modulo 53. Together with stage 98 these replay the finite witnesses for connected SO(5) under the historical period identification and standard comparison inputs. The independent character census recovers primitive dimension 2605, pure dimension 1170, and mixed middle capacity 581. The special-fiber rational ranks 1200 and 1290 were not independently recalculated; the reviewed spin fixed-part argument remains conditional on its geometric and differential-system inputs. No ordinary invariant Hodge-rank improvement or full CI run. See [stage 100 audit](docs/handoff-stage100.md) and `node audit/stage100-monodromy.mjs`.
 
 ## Reproduce
 
