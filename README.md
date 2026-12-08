@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–288)
+## Current result (stages 1–290)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -280,6 +280,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Explicit torus de Rham representatives (stages 285–286):** the S6 sign projector on open H4 isolates the pure invariant block; five torus residues pull back to the Griffiths basis. A global polynomial Bezout identity reduces arbitrary pole orders and yields five explicit regular four-forms on the open quotient, with parameter denominators powers of c-1, c=1/z. The complement cohomology splits into its Tate and primitive parts. No fixed-value transcendence or ordinary rank improvement. Exact audit PASS. See [stage 286 handoff](docs/handoff-stage286.md).
 
 - **Explicit Gauss–Manin connection and derivative denominators (stages 287–288):** coefficient rescalings and a sixfold residue derivative identity derive the reciprocal hypergeometric operator (removing a horizontal remainder by the historical geometric SO5 certificate). The normalized torus pole basis gives an explicit five-by-five logarithmic connection; integer polynomial matrices P_n reduce all Euler jets with exact pole order n at c=1 and sufficient evaluated denominators (b-a)^n for D=6c d/dc at c=a/b. No fixed-value nonvanishing, general numerator reduction or ordinary rank improvement. Exact audit PASS. See [stage 288 handoff](docs/handoff-stage288.md).
+
+- **All-order specialized Euler denominator savings (stages 289–290):** the scaled conifold connection is gauge-trivial modulo 7, giving content divisibility by 7^h(n), h(n)=floor(n/7)+1 when n mod 7>=2 and floor(n/7) otherwise, at both marked c. A word argument gives 3^(n-1) additional content at 8/1331; modulo 2 the content at 27/125 is odd at every positive order. The reduced common denominators divide 3^(2n+1)*7^(2n-h(n)) and 2^n*7^(2n-h(n)) respectively, with exact binary exponent n in the latter. No small evaluated linear forms, sharp divided-power result or rank improvement. Exact audit PASS. See [stage 290 handoff](docs/handoff-stage290.md).
 
 ## Reproduce
 
