@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–118)
+## Current result (stages 1–120)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -120,6 +120,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Full-slice isolation of hypothetical rational invariant Hodge classes (stages 115–116):** conditional on the fixed-fiber connected arithmetic SO(5) certificate, any projected image of degree-four restriction from a smooth projective complex variety into the invariant block is zero or full, by spreading the morphism and comparison. Global invariant cycles of a nonconstant deformation curve have no holomorphic top-form image by local Torelli, so their projected image is zero. CDK curve selection then forces the fixed-vector ordinary rational Hodge locus to be isolated in the full 426-dimensional transverse slice. No Qbar-descent hypothesis on the locus is needed. If the vector exists, its natural Hodge scheme is nonreduced, Artinian, with length at least 121 using the previous tangent computation. This excludes the actual-arc route at the two test fibers, but does not exclude the vector, establish absoluteness, or solve the Hodge conjecture. No numerical experiment or regression. See [stage 116 proof](docs/handoff-stage116.md).
 
 - **Singularity structure of the hypothetical isolated Hodge scheme (stages 117–118):** conditional on stage 116, normal elimination identifies the natural local algebra with the Tjurina algebra of an isolated cubic-leading potential in 120 variables. Liu's Milnor/Tjurina bound gives length >=ceil(2^120/120), about 1.108e34. Finite diagonal and permutation symmetry forces g not in its Jacobian ideal (an averaged Euler field would have incompatible cubic and fixed-axis weights), hence tau<mu and the natural ideal needs 121 generators, not a complete intersection. These conditions are compatible with isolated invariant polynomial germs and do not contradict rationality or establish a Hodge rank. Exact fixed-axis character checks and integer bound replayed; no full regression. See [stage 118 proof](docs/handoff-stage118.md).
+
+- **Uniform length strata and a general effective upper bound (stages 119–120):** finite jet matrices over Qbar[X,Y] give closed length-threshold strata on the affine plane of normalized initial de Rham functionals, and Noetherianity gives uniform finite length and a closed nonisolated locus. A residue-frame degree argument yields a Noetherian chain of order 2606, degree at most 483688 in 426 variables. Gabrielov–Khovanskii's multiplicity theorem then gives the conservative bound tau<10^(4000000000) for every isolated member, far above the previous lower bound and independent of Betti rationality. No rationality-specific bound, pointwise rank improvement or full regression; exact integer arithmetic checked. See [stage 120 proof](docs/handoff-stage120.md).
 
 ## Reproduce
 
