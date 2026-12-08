@@ -1,0 +1,3 @@
+# HANDOFF-F30
+
+Closed F29's quintic profile u^5+405v^5=w^5 by a Kummer descent with one exceptional inert prime (3), a self-contained fifth-power unit lemma, and N -> N-5 with N=4 mod5. R5={3} impossible for e>=4 when 5 is an exponent. For e>=5 only m=17 survives among the nine 5..31 profiles. The surviving degree-17 equation has the known solution (1,1,1); the Frey curve of 1+288=289 gives the unique global residual system by F28. All 56 unordered triples from {5,7,11,13,19,23,29,31} exclude any two-prime union {3,L}, unbounded L. No entire signature excluded. Exact JS audit executed, standalone Node/Sage not run. BNF untouched.
