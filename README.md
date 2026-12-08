@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–246)
+## Current result (stages 1–248)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -238,6 +238,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **CM tensor models and enlarged non-CM obstruction (stages 239–242):** a hypothetical simple quartic-CM spin Hodge structure is abstractly a rank-four common-embedding tensor of three H^1 factors of CM abelian surfaces, cut out by an explicit algebraic projector. Any algebraic comparison with the geometric spin summand contradicts the incompatible real Frobenius fields after all powers (conditional on prior geometric comparisons). For non-CM real multiplication, the Hodge group of W and any finite direct sum of weight-one structures is the full product, by incompatible adjoint weights; every level <=2 tensor object has trivial W-derived action. This strengthens the internal tensor obstruction, but does not transfer ordinary Hodge tensors to arithmetic realizations. No rank improvement; exact audit PASS, no full regression. See [stage 242 handoff](docs/handoff-stage242.md).
 
 - **Synthesis and exact reciprocal-pair relation lattice (stages 243–246):** record the minimal geometric and arithmetic dependency chain, review the November 25 revision of the Hodge-generic density preprint, classify ordinary Hodge groups conditional on absence of the invariant line (Sp4, principal SL2, or unitary), and prove dihedral splitting groups and exactly the reciprocal multiplicative relations for all powered witness spin quartics. Arithmetic symmetric cubes are excluded, not ordinary ones. The fixed-fiber ordinary-to-arithmetic bridge remains missing; no rank improvement, exact audit PASS, no full regression. See [stage 246 synthesis](docs/handoff-stage246.md).
+
+- **Orthogonal six-point height theorem (stages 247–248):** inspected BBU's November 25, 2026 theorem 3.13 and distinguished fixed-point height hypotheses from density. At either rational center q, the six-copy isometry tuple has dimension 60; six ordinary Hodge vectors impose twelve conditions with a ten-dimensional common unknown initial comparison, leaving projected dimension at most 58 and a uniformly bounded-degree extra G-function relation. Bombieri–André then excludes six bad points among q+1/(t+j) for sufficiently large integer t (conditional on full geometric SO5 and geometric G-operator inputs). For any fixed block length L>=6 at most five bad indices eventually; no threshold computed, no individual or limit-fiber certificate, no rank improvement. Exact bookkeeping audit PASS. See [stage 248 proof](docs/handoff-stage248.md).
 
 ## Reproduce
 
