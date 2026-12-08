@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {coefficient,enclosure,localInterval,nearOne,sheetAudit} from "./twist-leading-coefficient.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="coefficient"&&v.length===2)out=coefficient(...v);
+else if(cmd==="enclosure"&&v.length===4)out=enclosure(v[0],v[1],Q(v[2],v[3]));
+else if(cmd==="local"&&v.length===2)out=localInterval(...v);
+else if(cmd==="match"&&v.length===4)out=nearOne(v[0],v[1],Q(v[2],v[3]));
+else if(cmd==="audit"&&!v.length)out=sheetAudit();
+else throw Error("coefficient|local L TWIST | enclosure L TWIST BETA_NUM BETA_DEN | match L TWIST ETA_NUM ETA_DEN | audit");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
