@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "exactPolynomialIdentities": 6,
+  "quadraticFieldIdentities": 6,
+  "coefficientField": "Q(sqrt(13))",
+  "isogenyDegree": 3,
+  "baseDegree": 28,
+  "baseKummerFieldDegree": 56,
+  "rankFieldDegree": 84,
+  "rankKummerFieldDegree": 168,
+  "compositionDifferential": -3,
+  "ordinaryObstructionRanks": [
+    1,
+    1,
+    0
+  ],
+  "numericalRankBoundComputed": false
+}
