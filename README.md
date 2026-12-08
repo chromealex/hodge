@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–310)
+## Current result (stages 1–312)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -302,6 +302,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Exponential-height auxiliary bases with retained contact (stages 307–308):** distinct analytic orders improve the residual exceptional budget at maximal contact to eight (first thirteen rows suffice). Reusing the earlier Frobenius transport clearing in the pole frame, slack degree d=2k-1 and contact 3k give five evaluated independent integer polynomial rows of degree <=3k+8, contact >=2k-9 and exponential coefficient height. No remote evaluated smallness or rank theorem; conditional on historical geometric and coefficient inputs. Exact audit PASS. See [stage 308 handoff](docs/handoff-stage308.md).
 
 - **Exceptional-free auxiliary module and balanced reduced basis (stages 309–310):** the full polynomial contact module has determinant u^(3m) up to a nonzero constant. A scalar-discrepancy reduced basis has row degrees summing to 3m; conditional on the earlier cyclic estimate each degree lies between max(0,ceil((3m-10)/5)) and 3m/5+8. Five rows retain full contact m and rank five at every target u!=0 without differentiation. Canonical Cramer height gives log-height O(m^2), not exponential height. Exact audit through m=10 PASS; no evaluated smallness or rank improvement. See [stage 310 handoff](docs/handoff-stage310.md).
+
+- **Full-contact auxiliary height tradeoffs (stages 311–312):** the explicit graph basis has monomial determinant and degree <=m with sufficient log-height O(m log m) by factorial convolution. A strengthened box argument gives five rational-function independent full-contact rows of degree <=(3/5+epsilon)m+8 and exponential height, with a residual exceptional divisor. Overshooting contact and using divided covariant rows gives five full-contact exponential-height rows independent at any fixed ordinary rational target, degree <=(3/5+epsilon)m+22. No simultaneous canonical exponential-height theorem or special-value rank improvement. Exact audit PASS. See [stage 312 handoff](docs/handoff-stage312.md).
 
 ## Reproduce
 
