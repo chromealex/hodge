@@ -1,0 +1,9 @@
+# Stage 171 handoff
+
+Parent ab2aae31393d6ed0ca8a091c5978a4009772ac0b. Exact full 4D Stage18 axial tree gauge: original tree variables integrate out, non-tree product Haar reference, remaining common root conjugation. Invariant observable's support in reduced coordinates is contained in its original non-tree support, so Stage170 conditional replica connectivity criterion applies to enlarged reduced-coordinate spaces; no claim of equality or locality of coordinate transform. Gauge-equivalent all I/all -I example becomes identical, activation zero. For each partial face swap S, mixed multilinear rectangle difference bounded by (sum_S delta)(sum_C delta)<=sum delta², delta=chord U-V. Thus activation<=min(1,beta sum delta²). Axial predecessor strips length ell_e=sum higher x coordinates give actual unconditional E delta_e²<=8 ell_e² d_* for nonwrap links; nonwrap face mean activation<=min(1,32 beta ell² d_*). NOT a joint chain or all-exterior conditional bound. Flat pair all I vs -I on direction0 wraps only: different physical winding, already tree-gauged, invariant under root rotations, every face flat but seam faces attain 1-exp(-4beta). Prescribed temporal seam path of n distinct faces conditional on pair has probability >=1-n exp(-4beta); no actual pair neighborhood probability lower. No weak-coupling collective upper, scale or continuum gate closed. Next seek statistical chain control or coherent winding exchange with verified measure preservation and support. Independent review needed.
+
+Tests 12/12 exact rational and geometry diagnostics in JS isolate with identical emitted function bodies. Full Node runner and CLI not executed; no numerical Wilson integration or independent analytic verification.
+
+Run:
+    node yang-mills/continuum-tree-replica-exchange-test.mjs
+    node yang-mills/run-all.mjs
