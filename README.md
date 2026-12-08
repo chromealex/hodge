@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–208)
+## Current result (stages 1–210)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -210,6 +210,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Scalar spin ratios and nonlinear equation (stages 205–206):** using the previously verified Yang exterior-square operator, identify the stage-204 projective spinor chart with ratios of four scalar solutions via the common-factor line of the primitive wedge plane. W=-2*y1/y0 satisfies an explicit nonzero determinant differential equation of order at most seven over Q(x), with formal witness determinant 2625. Full projective symplectic monodromy implies infinite-dimensional span of branches and hence non-D-finiteness of W itself. No arithmetic normalization of the spin basis, special-value degree lower bound or rank improvement; exact audit PASS, no full regression. See [stage 206 proof](docs/handoff-stage206.md).
 
 - **Exact arithmetic spin Frobenius normalization (stages 207–208):** cusp logarithmic leading polynomials fix the previously unspecified scalar basis change: y0=R0, y1=-F2/pi^2, y2=F1/pi, y3=-F3/(2pi^3)+70*zeta(3)*R0/pi^3, where F_j are shifted Frobenius coefficients of the explicit rational Yang recurrence. The square identity R0^2=S0^2*Dm/(1-x) and three ratio identities follow from the spinor chart and symplectic wedge comparison. Stage-58 Hadamard G-solution plus the Andre-Chudnovsky-Katz local basis theorem proves all four R_j are G-functions. Necessary W relation is now explicit in three G-values, log(6^6/x), and pi^2; no numerical independence or degree lower bound, no rank improvement. Exact audit PASS, no full regression. See [stage 208 proof](docs/handoff-stage208.md).
+
+- **Exact spin denominators and Taylor clearing obstruction (stages 209–210):** using the stage-58 Hadamard pullback and unique minimal p-adic valuations in Pfaff coefficients, prove den([x^n]R0)=2^(6n-2s2(n))*3^(6n-2s3(n)) for all n. Stage-208 identities give sufficient higher coefficient bounds 12*6^(6n)*lcm(1,...,6n)^(j+1), j=1,2,3. Exact Taylor radius one and termwise clearing imply scaled tail limsup rates at least 46656/1331 and 46656/125, both greater than one. This does not rule out actual Padé cancellations, a different subsequence or reduced whole-sum denominators. No pointwise independence or rank improvement; exact audit PASS, no full regression. See [stage 210 proof](docs/handoff-stage210.md).
 
 ## Reproduce
 
