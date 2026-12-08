@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "height": 2,
+  "records": [
+    {
+      "name": "864a1",
+      "height": 2,
+      "candidates": 37969,
+      "modularSurvivors": 1,
+      "points": [
+        {
+          "v": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outsideAll14HyperplanesModPrime": 101,
+          "classification": "ON_MODULAR_CURVE"
+        }
+      ]
+    },
+    {
+      "name": "864b1",
+      "height": 2,
+      "candidates": 37969,
+      "modularSurvivors": 1,
+      "points": [
+        {
+          "v": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outsideAll14HyperplanesModPrime": 101,
+          "classification": "ON_MODULAR_CURVE"
+        }
+      ]
+    },
+    {
+      "name": "864c1",
+      "height": 2,
+      "candidates": 37969,
+      "modularSurvivors": 1,
+      "points": [
+        {
+          "v": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outsideAll14HyperplanesModPrime": 101,
+          "classification": "ON_MODULAR_CURVE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "status": "ALL_THREE_TAUTOLOGICAL_J_REJECTED",
+  "records": [
+    {
+      "name": "864a1",
+      "point": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "j": [
+        "-216",
+        "1"
+      ],
+      "decoder": {
+        "n": "-1",
+        "d": "8",
+        "ok": false,
+        "reason": "denominator-not-power"
+      }
+    },
+    {
+      "name": "864b1",
+      "point": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "j": [
+        "-13824",
+        "1"
+      ],
+      "decoder": {
+        "n": "-8",
+        "d": "1",
+        "ok": false,
+        "reason": "difference-not-fourth-power"
+      }
+    },
+    {
+      "name": "864c1",
+      "point": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "j": [
+        "1536",
+        "1"
+      ],
+      "decoder": {
+        "n": "8",
+        "d": "9",
+        "ok": false,
+        "reason": "denominator-not-power"
+      }
+    }
+  ]
+}

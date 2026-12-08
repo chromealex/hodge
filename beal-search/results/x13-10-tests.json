@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "864a1",
+      "p": 101,
+      "status": "PASS",
+      "dimensions": [
+        14,
+        14,
+        13,
+        7
+      ]
+    },
+    {
+      "name": "864a1",
+      "p": 103,
+      "status": "PASS",
+      "dimensions": [
+        14,
+        14,
+        13,
+        7
+      ]
+    },
+    {
+      "name": "864a1",
+      "p": 107,
+      "status": "PASS",
+      "dimensions": [
+        14,
+        14,
+        13,
+        7
+      ]
+    },
+    {
+      "name": "864b1",
+      "p": 101,
+      "status": "PASS",
+      "dimensions": [
+        14,
+        14,
+        13,
+        7
+      ]
+    },
+    {
+      "name": "864b1",
+      "p": 103,
+      "status": "PASS",
+      "dimensions": [
+        14,
+        14,
+        13,
+        7
+      ]
+    },
+    {
+      "name": "864b1",
+      "p": 107,
+      "status": "PASS",
+      "dimensions": [
+        14,
+        14,
+        13,
+        7
+      ]
+    },
+    {
+      "name": "864c1",
+      "p": 101,
+      "status": "PASS",
+      "dimensions": [
+        14,
+        14,
+        13,
+        7
+      ]
+    },
+    {
+      "name": "864c1",
+      "p": 103,
+      "status": "PASS",
+      "dimensions": [
+        14,
+        14,
+        13,
+        7
+      ]
+    },
+    {
+      "name": "864c1",
+      "p": 107,
+      "status": "PASS",
+      "dimensions": [
+        14,
+        14,
+        13,
+        7
+      ]
+    }
+  ],
+  "goodReductions": 9
+}
