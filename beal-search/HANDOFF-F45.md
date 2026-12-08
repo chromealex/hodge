@@ -1,0 +1,3 @@
+# HANDOFF-F45
+
+Final (31,7) weight-two pair: third r in 5..101. F39 E0[7] forces good reduction at r for 15 of 22 candidate third primes; derive A/C rth-power class 31^t, and B/C pure rth power if R_r={31}. Joint coefficient/trace tests exclude every support mask for r=5,11,13,17,19,23,41,43,83. Only double support survives for r=53,59,71,79,97,101, with exact t lists. Seven r=29,37,47,61,67,73,89 not forced good, untreated. Arbitrary L/bases. Still 551/552 directed pairs excluded; last pair restricted but not fully closed; no entire Beal signature proved. Exact JS executed, independent coset enumeration, standalone Node/Sage not run. Next handle characteristic placements at the seven non-forced-good r and remaining double supports. BNF untouched.
