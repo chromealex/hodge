@@ -1,0 +1,20 @@
+{
+  "stage": 219,
+  "parent": "f09123546e69c880b04cdf180476001f9562a6cd",
+  "relativePathObservabilityDerived": true,
+  "rawSkeletonSmallHaarNormEntranceExcludedAtWeakCoupling": true,
+  "rawSingleSiteDobrushinCriterionExcludedAtBetaAtLeast8": true,
+  "actualIndependentCollectiveContractionProved": false,
+  "actualPhysicalGapCertified": false,
+  "continuumCertified": false,
+  "independentReviewCompleted": false,
+  "openGates": [
+    "scale",
+    "rg-entrance",
+    "spectral-bridge",
+    "neutral-weak-gap",
+    "continuum",
+    "all-groups"
+  ],
+  "decision": "pause raw-skeleton small-Haar-norm route; continuation requires independently controlled boundary renormalization and relative retention, adapted-reference collective contraction, or separate nonperturbative scale mechanism"
+}

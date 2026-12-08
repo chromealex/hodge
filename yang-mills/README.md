@@ -12,7 +12,7 @@ Requires Node.js 18+; no npm dependencies.
 
 The bound CLI accepts integer numerator and denominator of Wilson coupling beta and the number of spatial links. It outputs exact symbolic dyadic or rational bounds for the dimensionless gap, not an estimate of the continuum mass.
 
-## Status after Stage 217
+## Status after Stage 219
 
 | Claim | Status |
 | --- | --- |
@@ -31,7 +31,7 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
-Current research plan: [ROADMAP-217.md](ROADMAP-217.md), based on Stage216. It supersedes the older proposed next-stage sequences without altering the historical audit ledger. All six global gates remain open. Stage217 now proves a path-specific relative observability bound for the shifted cell skeleton; see [PROOF-217.md](PROOF-217.md). The retained collective correlation bound and all six global gates remain open.
+Current research plan: [ROADMAP-217.md](ROADMAP-217.md), based on Stage216. It supersedes the older proposed next-stage sequences without altering the historical audit ledger. All six global gates remain open. Stage217 now proves a path-specific relative observability bound for the shifted cell skeleton; see [PROOF-217.md](PROOF-217.md). Stage218 gives a nested skeleton with base-scale observability. Stage219 proves that its retained microscopic Wilson interactions obstruct the raw product-Haar small-norm and direct single-site Dobrushin routes; see [PROOF-219.md](PROOF-219.md) and [RG-CHECKPOINT-219.json](RG-CHECKPOINT-219.json). Pause that specific route absent a different independent mechanism. The retained collective correlation bound and all six global gates remain open.
 
 See [PROOF-206.md](PROOF-206.md) (selected internal critical-chain audit), [PROOF-153.md](PROOF-153.md) (historical route) and [CONTINUUM-OBLIGATIONS.json](CONTINUUM-OBLIGATIONS.json). The exact Gaussian and loop representations and local compression estimates of Stages183–205 do not supply a centered collective weak-coupling contraction. Stage207 established a single-walk correlation criterion and finite-cutoff detection theorem but did not obtain the independent contraction. See [PROOF-207.md](PROOF-207.md) and [CENTRAL-TARGET-207.json](CENTRAL-TARGET-207.json). The Stage206 ledger remains an audit snapshot with all six open gates. Pause local contour refinements absent an independent collective mechanism. Start from existing exact RG maps and Stage17/92's obligations. Separate actual UV scale, IR entrance, full-spectrum bridge and continuum reconstruction. Retain prior winding studies but pause them as the main direction; resume only when they address a continuum obligation. The sufficient scale and gap hypotheses must be proved on actual Wilson quantities, not assumed or validated by toy tests. Generalize beyond SU(2) only after establishing the relevant SU(2) theorem.
 
