@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "prime": 37,
+  "irreducibleDegree": 6,
+  "frobeniusPowers": [
+    [
+      32,
+      34,
+      3,
+      3,
+      17,
+      30
+    ],
+    [
+      26,
+      4,
+      17,
+      16,
+      22,
+      13
+    ],
+    [
+      13,
+      9,
+      21,
+      32,
+      12,
+      4
+    ],
+    [
+      9,
+      32,
+      20,
+      21,
+      15,
+      24
+    ],
+    [
+      27,
+      31,
+      13,
+      2,
+      8,
+      3
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "gcdChecks": [
+    [
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "integerRemainder": [
+    36,
+    54
+  ],
+  "resultant": 16848,
+  "tests": [
+    {
+      "omega": 10,
+      "alpha": 29,
+      "radicandQuadraticCharacter": 36,
+      "normQuadraticCharacter": 36
+    },
+    {
+      "omega": 26,
+      "alpha": 3,
+      "radicandQuadraticCharacter": 36,
+      "normQuadraticCharacter": 36
+    }
+  ],
+  "modelSupport": [
+    {
+      "j": -216,
+      "exponent2": 3,
+      "exponent3": 5
+    },
+    {
+      "j": -13824,
+      "exponent2": 6,
+      "exponent3": 5
+    },
+    {
+      "j": 1536,
+      "exponent2": 6,
+      "exponent3": 1
+    }
+  ],
+  "additionalUniversalDirections": 0
+}
