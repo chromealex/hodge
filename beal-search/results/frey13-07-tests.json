@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "primes": 43,
+  "profiles": 261031,
+  "nodalProfiles": 2083,
+  "targetTraces": 172,
+  "twistCandidates": 64,
+  "rejected": 42,
+  "survivors": 22,
+  "forbiddenBranches": 70,
+  "examples": [
+    {
+      "q": 5,
+      "kind": "cube"
+    },
+    {
+      "q": 5,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 7,
+      "kind": "fourth"
+    },
+    {
+      "q": 7,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 11,
+      "kind": "fourth"
+    },
+    {
+      "q": 11,
+      "kind": "cube"
+    },
+    {
+      "q": 11,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 17,
+      "kind": "cube"
+    },
+    {
+      "q": 17,
+      "kind": "thirteenth"
+    },
+    {
+      "q": 19,
+      "kind": "fourth"
+    }
+  ]
+}
