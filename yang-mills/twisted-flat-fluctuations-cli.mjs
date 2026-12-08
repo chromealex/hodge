@@ -1,0 +1,11 @@
+import {Q} from "./two-plaquettes.mjs";
+import {dimensions,laplaceBudget,signedComplex,determinantAudit,holonomyAudit,traceRatioBound} from "./twisted-flat-fluctuations.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="rank"&&[5,6].includes(v.length))out=dimensions(v.slice(0,4),v[4],v[5]===1n);
+else if(cmd==="laplace"&&v.length===5)out=laplaceBudget(v.slice(0,4),v[4]);
+else if(cmd==="complex"&&v.length===5)out=signedComplex(v.slice(0,4).map(Number),v[4]);
+else if(cmd==="det"&&v.length===1)out=determinantAudit(v[0]);
+else if(cmd==="holonomy"&&v.length===1)out=holonomyAudit(v[0]);
+else if(cmd==="trace"&&v.length===2)out=traceRatioBound(Array(7).fill(Q(...v)));
+else throw Error("rank L0 L1 L2 T TWIST [REGULAR_UNTWISTED_0_OR_1] | laplace L0 L1 L2 T TWIST | complex L0 L1 L2 T MASK | det MASK | holonomy TWIST | trace COMMON_RATIO_NUM COMMON_RATIO_DEN");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
