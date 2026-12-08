@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–84)
+## Current result (stages 1–86)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -86,6 +86,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Divisor detection and relative vanishing (stages 81–82):** the fixed-fiber detection criterion reduces invariant Hodge algebraicity to nonzero pullback to a resolved ample threefold divisor, in agreement with the known Thomas/Totaro and normal-function reductions. Cyclicity of the five invariant residue derivatives proves that every smooth projective relative map from dimension at most three over a connected base dominating the Dwork pencil has zero projected Gysin image in the primitive invariant block. In particular all cancellation hyperplane sections x0=eta*x1 (eta^6=-1) at smooth nonzero t have zero projected contribution, via their isotrivial resolution after t=s^2. A nodal divisor detecting an invariant class must have a nonsurjective node-evaluation map in its defining linear system, by the analytic implicit function theorem and simultaneous resolution. This necessary condition is not sufficient. No existence of a detecting divisor, ordinary Hodge-rank improvement, or conjecture proof is claimed. No numerical experiments or regression runs. See [stage 82 proof](docs/handoff-stage82.md).
 
 - **Bounded divisor complexity and geometric coniveau (stages 83–84):** for each fixed divisor degree, finite resolution stratification over Qbar and relative Gysin vanishing imply that the entire primitive invariant Gysin image of every integral normal divisor vanishes except at finitely many algebraic parameters. A nodal divisor with a nonzero projected image must have at least k+2 nodes for degree k. Conditional on the earlier arithmetic connected SO(5) certificates, all such projected Gysin images vanish at the two test fibers, even for complex divisors of arbitrary degree. Ordinary rational invariant Hodge rank remains unresolved; no effective exceptional list, new Hodge rank, or numerical tests are claimed. See [stage 84 proof](docs/handoff-stage84.md).
+
+- **Tensor algebraicity and fourth-power Hodge-group criterion (stages 85–86):** conditional on the fixed-fiber connected arithmetic SO(5) certificates, every even projected algebraic tensor on powers of the fourfold is a linear combination of algebraic pairing tensors. The entire odd sector is controlled by the determinant tensor, whose algebraicity remains open. Ordinary Betti Hodge group SO(5) is equivalent to algebraicity of all rational Hodge tensors in the fourth tensor power: a proper group gives a nonalgebraic projector onto its Lie algebra in the irreducible adjoint representation. A hypothetical rational Hodge vector already gives a nonalgebraic rank-one projector in the second tensor power. These are conditional reductions, not new Hodge rank or a proof of the missing projector algebraicity. No numerical experiment or regression. See [stage 86 proof](docs/handoff-stage86.md).
 
 ## Reproduce
 
