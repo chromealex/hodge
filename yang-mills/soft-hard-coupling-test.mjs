@@ -1,0 +1,28 @@
+import {Q,add,sub,mul,div,cmp,pow,neg,min,max,abs,serialize} from "./two-plaquettes.mjs";
+import {rat,nn,pos,unit,count,sum,localAction,verifyLocal,bornHuang,fiberGap,verifyFiber,fiberFromDerivative,parity,centerBand,relativeBridge,norm2,qprod,ad,rationalAxis,hardAudit,scalarGaussianAudit,centerAudit} from "./soft-hard-coupling.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,Z=Q(0n),o=Q(1n);
+ T("identity chart error vanishes",()=>eq(localAction(8n,Z,Z).relativeErrorUpper,Z));
+ T("explicit local error",()=>{const c=localAction(4n,Q(1n,256n),Q(1n,1024n));return c.positiveHardFormCertified&&eq(c.relativeErrorUpper,Q(1447n,12288n))&&verifyLocal(4n,Q(1n,256n),Q(1n,1024n),c)});
+ T("large chart rejects positivity",()=>!localAction(64n,Q(1n,16n),Z).positiveHardFormCertified);
+ T("exact noncommuting constant hard Hessian",()=>hardAudit([2,2,2]).verified);
+ T("rectangular hard Hessian",()=>hardAudit([2,3,2],Q(1n,256n)).verified);
+ T("flat hard Hessian",()=>{const c=hardAudit([2,2,2],Z);return eq(c.exactHessian,c.flatCurlSquared)});
+ T("scalar Gaussian derivative exact",()=>scalarGaussianAudit(Q(3n),Q(2n)).verified);
+ T("negative scalar Gaussian derivative",()=>scalarGaussianAudit(Q(2n),Q(-1n)).verified);
+ T("Born Huang derivative factor",()=>eq(bornHuang(Q(2n),Q(16n)).gaussianGradientSquaredUpper,Q(1n,32n)));
+ T("decoupled oscillator bound",()=>{const c=fiberGap(o,Q(10n),Z,Q(2n),o,Q(1n,10n));return c.certified&&eq(c.gapLower,Q(7n,10n))});
+ T("nonzero coupling survives",()=>{const c=fiberGap(o,Q(10n),Q(1n,100n),Q(2n),o,Q(1n,10n));return eq(c.gapLower,Q(69n,100n))&&verifyFiber(o,Q(10n),Q(1n,100n),Q(2n),o,Q(1n,10n),c)});
+ T("fast gap fails",()=>!fiberGap(o,Q(1n,2n),Z,Q(2n),o,Q(1n,10n)).certified);
+ T("rapidly changing projector fails",()=>!fiberGap(o,Q(10n),Q(2n),Q(2n),o,Q(1n,10n)).certified);
+ T("derivative to spectrum bridge",()=>fiberFromDerivative(o,Q(2n),o,o,o,Q(1n,8n)).certified);
+ T("exact center cube character diagonalization",()=>{const c=centerAudit([o,o,Z,o,Z,Z,Z]);return c.verified&&eq(c.centerGap,Q(2n))});
+ T("disconnected chart obstruction",()=>!centerBand([o,Z,Z,Z,Z,Z,Z],o).certified);
+ T("no center coupling gives zero gap",()=>eq(centerBand(Array(7).fill(Z),o).referenceFullGap,Z));
+ T("full gap takes minimum",()=>eq(centerBand([o,o,Z,o,Z,Z,Z],Q(1n,2n)).referenceFullGap,Q(1n,2n)));
+ T("bounded comparison loses twice norm",()=>eq(centerBand([o,o,Z,o,Z,Z,Z],o,Q(1n,10n)).gapLowerAfterNormError,Q(4n,5n)));
+ T("relative form vacuum subtraction",()=>eq(relativeBridge(Q(2n),o,Q(1n,10n),Q(1n,20n)).gapLower,Q(2n,5n)));
+ T("relative form small gap can fail",()=>!relativeBridge(Q(9n),Q(1n,1000n),Q(1n,100n),Z).certified);
+ T("forged certificate rejected",()=>{const c=fiberGap(o,Q(10n),Z,o,o,Q(1n,10n));c.fullYangMillsGapCertified=true;return !verifyFiber(o,Q(10n),Z,o,o,Q(1n,10n),c)});
+ T("invalid inputs rejected",()=>[()=>localAction(1n,Z,Z),()=>localAction(2n,Q(2n),Z),()=>bornHuang(Z,Z),()=>fiberGap(o,o,Z,o,o,o),()=>centerBand([o],o),()=>relativeBridge(o,o,Q(2n),Z)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));

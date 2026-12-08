@@ -1,0 +1,12 @@
+import {Q} from "./two-plaquettes.mjs";
+import {localAction,hardAudit,bornHuang,fiberGap,centerBand,relativeBridge,scalarGaussianAudit} from "./soft-hard-coupling.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="local"&&v.length===5)out=localAction(v[0],Q(v[1],v[2]),Q(v[3],v[4]));
+else if(cmd==="hard"&&[3,5].includes(v.length))out=hardAudit(v.slice(0,3).map(Number),v.length===5?Q(v[3],v[4]):undefined);
+else if(cmd==="born"&&v.length===4)out=bornHuang(Q(v[0],v[1]),Q(v[2],v[3]));
+else if(cmd==="fiber"&&v.length===12)out=fiberGap(...Array.from({length:6},(_,i)=>Q(v[2*i],v[2*i+1])));
+else if(cmd==="center"&&v.length===18)out=centerBand(Array.from({length:7},(_,i)=>Q(v[2*i],v[2*i+1])),Q(v[14],v[15]),Q(v[16],v[17]));
+else if(cmd==="relative"&&v.length===8)out=relativeBridge(...Array.from({length:4},(_,i)=>Q(v[2*i],v[2*i+1])));
+else if(cmd==="gaussian"&&v.length===4)out=scalarGaussianAudit(Q(v[0],v[1]),Q(v[2],v[3]));
+else throw Error("local L R_NUM R_DEN H_NUM H_DEN | hard L0 L1 L2 [T_NUM T_DEN] | born M_NUM M_DEN DK2_NUM DK2_DEN | fiber A M D E0 G EPS (six rational pairs) | center J1..J7 LOCAL_GAP ERROR (nine rational pairs) | relative E0 G ETA DELTA (four rational pairs) | gaussian OMEGA OMEGA_PRIME (two rational pairs)");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
