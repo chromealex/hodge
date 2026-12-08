@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "models": 3,
+  "rabin_certificates": 3,
+  "relative_cubic_certificates": 3,
+  "real_embeddings": 3,
+  "exact_resultants": 9
+}

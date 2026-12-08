@@ -1,0 +1,220 @@
+{
+  "status": "PASS",
+  "scope": "explicit relative descent fields; not Selmer or rational point classification",
+  "symbolic_checks": 11,
+  "models": [
+    {
+      "name": "864a1",
+      "j": -216,
+      "field_polynomial_descending": [
+        1,
+        12,
+        78,
+        312,
+        819,
+        1248,
+        494,
+        -2340,
+        -4719,
+        -2392,
+        4212,
+        4992,
+        -208,
+        -1704,
+        -792
+      ],
+      "irreducibility_prime": 5,
+      "real_interval": [
+        "0",
+        "1"
+      ],
+      "real_endpoint_values": [
+        "-792",
+        "13"
+      ],
+      "cubic_witness": {
+        "p": 17,
+        "v": 10,
+        "i": 4,
+        "coefficients_descending": [
+          3,
+          2,
+          -7,
+          -3
+        ]
+      },
+      "polynomial_discriminant_factors": {
+        "2": 42,
+        "3": 54,
+        "13": 13
+      },
+      "norm_d_factors": {
+        "2": 6,
+        "3": 10,
+        "13": 1
+      },
+      "norm_P_factors": {
+        "2": 6,
+        "3": 6,
+        "13": 1
+      },
+      "bad_prime_support": [
+        "2",
+        "3",
+        "13"
+      ],
+      "field_degrees": [
+        14,
+        28,
+        84
+      ],
+      "genus": 2,
+      "known_point": [
+        "0",
+        "(v+2)^2+4"
+      ]
+    },
+    {
+      "name": "864b1",
+      "j": -13824,
+      "field_polynomial_descending": [
+        1,
+        12,
+        78,
+        312,
+        819,
+        1248,
+        494,
+        -2340,
+        -4719,
+        -2392,
+        4212,
+        4992,
+        -208,
+        11904,
+        -14400
+      ],
+      "irreducibility_prime": 7,
+      "real_interval": [
+        "0",
+        "1"
+      ],
+      "real_endpoint_values": [
+        "-14400",
+        "13"
+      ],
+      "cubic_witness": {
+        "p": 5,
+        "v": 3,
+        "i": 2,
+        "coefficients_descending": [
+          -1,
+          2,
+          0,
+          1
+        ]
+      },
+      "polynomial_discriminant_factors": {
+        "2": 108,
+        "3": 54,
+        "13": 13
+      },
+      "norm_d_factors": {
+        "2": 12,
+        "3": 10,
+        "13": 1
+      },
+      "norm_P_factors": {
+        "2": 18,
+        "3": 6,
+        "13": 1
+      },
+      "bad_prime_support": [
+        "2",
+        "3",
+        "13"
+      ],
+      "field_degrees": [
+        14,
+        28,
+        84
+      ],
+      "genus": 2,
+      "known_point": [
+        "0",
+        "(v+2)^2+4"
+      ]
+    },
+    {
+      "name": "864c1",
+      "j": 1536,
+      "field_polynomial_descending": [
+        1,
+        12,
+        78,
+        312,
+        819,
+        1248,
+        494,
+        -2340,
+        -4719,
+        -2392,
+        4212,
+        4992,
+        -208,
+        -3456,
+        960
+      ],
+      "irreducibility_prime": 31,
+      "real_interval": [
+        "0",
+        "1/2"
+      ],
+      "real_endpoint_values": [
+        "960",
+        "-1542975/16384"
+      ],
+      "cubic_witness": {
+        "p": 5,
+        "v": 3,
+        "i": 2,
+        "coefficients_descending": [
+          -1,
+          2,
+          0,
+          1
+        ]
+      },
+      "polynomial_discriminant_factors": {
+        "2": 108,
+        "3": 14,
+        "13": 13
+      },
+      "norm_d_factors": {
+        "2": 12,
+        "3": 2,
+        "13": 1
+      },
+      "norm_P_factors": {
+        "2": 18,
+        "3": 2,
+        "13": 1
+      },
+      "bad_prime_support": [
+        "2",
+        "3",
+        "13"
+      ],
+      "field_degrees": [
+        14,
+        28,
+        84
+      ],
+      "genus": 2,
+      "known_point": [
+        "0",
+        "(v+2)^2+4"
+      ]
+    }
+  ]
+}
