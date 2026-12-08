@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–248)
+## Current result (stages 1–250)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -240,6 +240,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Synthesis and exact reciprocal-pair relation lattice (stages 243–246):** record the minimal geometric and arithmetic dependency chain, review the November 25 revision of the Hodge-generic density preprint, classify ordinary Hodge groups conditional on absence of the invariant line (Sp4, principal SL2, or unitary), and prove dihedral splitting groups and exactly the reciprocal multiplicative relations for all powered witness spin quartics. Arithmetic symmetric cubes are excluded, not ordinary ones. The fixed-fiber ordinary-to-arithmetic bridge remains missing; no rank improvement, exact audit PASS, no full regression. See [stage 246 synthesis](docs/handoff-stage246.md).
 
 - **Orthogonal six-point height theorem (stages 247–248):** inspected BBU's November 25, 2026 theorem 3.13 and distinguished fixed-point height hypotheses from density. At either rational center q, the six-copy isometry tuple has dimension 60; six ordinary Hodge vectors impose twelve conditions with a ten-dimensional common unknown initial comparison, leaving projected dimension at most 58 and a uniformly bounded-degree extra G-function relation. Bombieri–André then excludes six bad points among q+1/(t+j) for sufficiently large integer t (conditional on full geometric SO5 and geometric G-operator inputs). For any fixed block length L>=6 at most five bad indices eventually; no threshold computed, no individual or limit-fiber certificate, no rank improvement. Exact bookkeeping audit PASS. See [stage 248 proof](docs/handoff-stage248.md).
+
+- **Single-point Fermat height sector (stages 249–250):** absorb the sixth root t into lambda=t/R in the stage-128 gamma elimination, so rational z=t^6 in the origin disk yields a necessary degree <=8 relation on ten fixed rational G-functions. The stage-136 rational anti-diagonal form and connected SO5 give a seven-dimensional irreducible isotropic-pair graph fiber; the resultant is strongly nontrivial. BBU Theorem 3.13 then excludes invariant rational Hodge classes for every rational 0<|z|<=H(z)^(-epsilon) of sufficiently large multiplicative height, for fixed epsilon>0, conditional on prior geometric inputs. In particular all sufficiently large reciprocals (not just density one) are good, and the noninvariant Chow proof would give Hodge conjecture there. No numerical threshold or upper height bound on the unknown vector at the two marked z>1 points, no rank improvement there. Exact rational audit PASS. See [stage 250 proof](docs/handoff-stage250.md).
 
 ## Reproduce
 
