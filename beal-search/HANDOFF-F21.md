@@ -1,0 +1,3 @@
+# HANDOFF-F21
+
+Identified residual E[17] and E[31] globally with reference curves under empty odd support via exact F18 common eigenspaces; the dim2 case at 17 is the oldspace of E6*Delta. The prime 2 forces R17 nonempty for v2>=5. Only 31 can be empty in [5,101], and R31 empty forces split multiplicative at 2 and v2!=4 mod31. Exact reference point counts force any other odd bad prime l to satisfy trace congruence ±(l+1) mod31; smallest passing prime 239. Among 2024 distinct exponent triples, 1771 require union size >=2; singleton remains possible only for triples containing 31 and l>=239. Other two exponent primes necessarily good, weight 2, levels dividing 2*l. JS audit executed, standalone Node not run. No full signature excluded, BNF untouched.
