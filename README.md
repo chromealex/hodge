@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–160)
+## Current result (stages 1–162)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -162,6 +162,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Direct beta-log integral and analytic Wronskians (stages 157–158):** gamma reflection converts the Barnes generating series to an even sine quotient times logarithmic moments of one beta-product measure. Strict covariance monotonicity proves W(F_0,F_1),W(F_0,F_2)>0 on the full real interval. The remaining double-zero condition becomes two rational-function integrals on (0,1)^10 (the Wronskian on (0,1)^16), with all external special constants removed using a secant beta moment and log integrals. Exact quartic brackets show two sign changes at each marked point, not nonvanishing or irrationality. Exact Taylor/interval audit PASS; no full regression or rank improvement. See [stage 158 proof](docs/handoff-stage158.md).
 
 - **Direct divergence weights and global strict convexity (stages 159–160):** integration by parts transfers the first two theta derivatives to explicit rational beta-density weights, with integrable corner bounds. The earlier real-cycle/residue comparison excludes triple zeros of the even moment combinations throughout T>1; asymptotics and the stage-158 monotonicity imply strict convexity of T_4 as a function of T_2. Each fixed nonzero real coefficient triple has at most two zeros with multiplicity, and at most one double zero on the sheet. No rationality exclusion or rank improvement; exact algebra audit PASS, no full regression. See [stage 160 proof](docs/handoff-stage160.md).
+
+- **Nonalgebraic moment/dual curve and global rational-point bound (stages 161–162):** exact beta tilting gives the nonzero beyond-all-powers correction (140/81)*L^2*exp(-L) to the algebraic moment asymptote, proving nonalgebraicity without using monodromy density. Strict convexity transfers it to the dual Hodge coefficient curve. Endpoint Frobenius expansions establish global R_an,exp definability; Pila–Wilkie bounds rational coefficient pairs of height <=B by O_epsilon(B^epsilon), with no parameter-height bound or pointwise exclusion. Exact beta arithmetic PASS; no full regression or rank improvement. See [stage 162 proof](docs/handoff-stage162.md).
 
 ## Reproduce
 
