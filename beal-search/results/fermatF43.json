@@ -1,0 +1,369 @@
+{
+  "identification": {
+    "results": [
+      {
+        "p": 43,
+        "q": 5,
+        "reference": [
+          1,
+          -1,
+          0,
+          16,
+          -10
+        ],
+        "branches": [
+          {
+            "profile": 0,
+            "leg": 0,
+            "a2": 4,
+            "tests": [
+              {
+                "l": 2,
+                "t": -1,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 3,
+                "t": 0,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 5,
+                "t": 1,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 7,
+                "t": -3,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 11,
+                "t": 0,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 13,
+                "t": -3,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 17,
+                "t": -4,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 19,
+                "t": -1,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 43,
+                "t": 1,
+                "ok": true,
+                "dimension": 2
+              }
+            ]
+          },
+          {
+            "profile": 1,
+            "leg": 2,
+            "a2": 4,
+            "tests": [
+              {
+                "l": 2,
+                "t": -1,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 3,
+                "t": 0,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 5,
+                "t": 1,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 7,
+                "t": -3,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 11,
+                "t": 0,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 13,
+                "t": -3,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 17,
+                "t": -4,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 19,
+                "t": -1,
+                "ok": true,
+                "dimension": 2
+              },
+              {
+                "l": 43,
+                "t": 1,
+                "ok": true,
+                "dimension": 2
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "cross": 736,
+    "operatorChecks": 2040,
+    "sturmChecks": 18,
+    "commChecks": 13200
+  },
+  "status": "PASS",
+  "reference": {
+    "v": [
+      1,
+      -1,
+      0,
+      16,
+      -10
+    ],
+    "disc": -268750,
+    "c4": -759,
+    "a3": 0,
+    "irreducibleDiscriminant": 3
+  },
+  "steps": [
+    {
+      "l": 431,
+      "ref": 24,
+      "primitiveRoot": 7,
+      "targetQ": 95,
+      "targetSum": 1,
+      "before": [
+        0,
+        17,
+        21,
+        31
+      ],
+      "after": [
+        0,
+        17,
+        21,
+        31
+      ],
+      "tables": [
+        {
+          "target": 1,
+          "ep": [
+            0
+          ],
+          "table": [
+            {
+              "u": 95,
+              "t": 0,
+              "ok": false
+            },
+            {
+              "u": 336,
+              "t": 24,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "target": 4,
+          "ep": [
+            17
+          ],
+          "table": [
+            {
+              "u": 7,
+              "t": 8,
+              "ok": false
+            },
+            {
+              "u": 424,
+              "t": -36,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "target": 32,
+          "ep": [
+            21
+          ],
+          "table": [
+            {
+              "u": 242,
+              "t": 24,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "target": 149,
+          "ep": [
+            31
+          ],
+          "table": [
+            {
+              "u": 358,
+              "t": 36,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l": 1291,
+      "ref": 50,
+      "primitiveRoot": 2,
+      "targetQ": 319,
+      "targetSum": 319,
+      "before": [
+        0,
+        17,
+        21,
+        31
+      ],
+      "after": [
+        21,
+        31
+      ],
+      "tables": [
+        {
+          "target": 1,
+          "ep": [
+            0
+          ],
+          "table": []
+        },
+        {
+          "target": 900,
+          "ep": [
+            17
+          ],
+          "table": [
+            {
+              "u": 115,
+              "t": -4,
+              "ok": false
+            },
+            {
+              "u": 1175,
+              "t": 4,
+              "ok": false
+            }
+          ]
+        },
+        {
+          "target": 798,
+          "ep": [
+            21
+          ],
+          "table": [
+            {
+              "u": 25,
+              "t": 16,
+              "ok": false
+            },
+            {
+              "u": 387,
+              "t": -60,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "target": 992,
+          "ep": [
+            31
+          ],
+          "table": [
+            {
+              "u": 619,
+              "t": -20,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l": 1721,
+      "ref": 30,
+      "primitiveRoot": 3,
+      "targetQ": 1363,
+      "targetSum": 399,
+      "before": [
+        21,
+        31
+      ],
+      "after": [],
+      "tables": [
+        {
+          "target": 487,
+          "ep": [
+            21
+          ],
+          "table": [
+            {
+              "u": 157,
+              "t": 66,
+              "ok": false
+            }
+          ]
+        },
+        {
+          "target": 420,
+          "ep": [
+            31
+          ],
+          "table": [
+            {
+              "u": 30,
+              "t": -78,
+              "ok": false
+            },
+            {
+              "u": 193,
+              "t": 58,
+              "ok": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pointChecks": 17,
+  "characterChecks": 3437,
+  "subgroupChecks": 10,
+  "totalExcluded": 550,
+  "remainingPairs": 2
+}
