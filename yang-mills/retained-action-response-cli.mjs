@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {rowBudget,correlation,gap} from "./retained-action-response.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(s=>!/^\d+$/.test(s)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="row"&&v.length===4)out=rowBudget(Q(v[0],v[1]),Q(v[2],v[3]));
+else if(cmd==="correlation"&&v.length===6)out=correlation(Q(v[0],v[1]),Q(v[2],v[3]),v[4],v[5]);
+else if(cmd==="gap"&&v.length===11)out=gap(Q(v[0],v[1]),Q(v[2],v[3]),v[4],v[5],Q(v[6],v[7]),v[8],Q(v[9],v[10]));
+else throw Error("row BETA_NUM BETA_DEN W_NUM W_DEN | correlation ... N ELL | gap ... N ELL A_NUM A_DEN N_HISTORY C_NUM C_DEN");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
