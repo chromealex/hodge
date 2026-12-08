@@ -98,3 +98,25 @@ def run(d, W, families):
                        'outside_persistent': len(union - persistent),
                        'missing_by_multiset': dict(Counter(tuple(sorted(a)) for a in missing))}
     return report
+
+
+def triple_family(d, w):
+    """d = 3k, W = (w,w,w,k-w,k-w,k-w). With a,b,c = x0^k,x1^k,x2^k (resp. x3..x5),
+    a^3+b^3+c^3 = (a+b+c) Q(a,b,c) + 3abc, so
+    F_t = A1 B1 + A2 B2 + 3(U^k + V^k) - d t U^w V^(k-w),  U = x0x1x2, V = x3x4x5,
+    and the binary form splits: A3 = U - lam V, lam a root of 3(lam^k+1) - d t lam^w."""
+    from sympy import symbols, div, Poly
+    k = d // 3
+    lam, u = symbols('lam u')
+
+    def Qf(a, b, c):
+        return a**2 + b**2 + c**2 - a*b - b*c - c*a
+
+    def fam(tt):
+        a, b, c, e, f, g = [x**k for x in X]
+        U, V = X[0]*X[1]*X[2], X[3]*X[4]*X[5]
+        q, _ = div(Poly(3*(u**k + 1) - d*tt*u**w, u), Poly(u - lam, u))
+        B3 = expand(q.as_expr().subs(u, U/V) * V**(k-1))
+        return [a+b+c, Qf(a, b, c), e+f+g, Qf(e, f, g), U - lam*V, B3], \
+            {lam: expand(3*(lam**k + 1) - d*tt*lam**w)}
+    return fam

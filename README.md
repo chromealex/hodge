@@ -324,6 +324,7 @@ Self-contained scripts that do not import the stage code:
 - [LITERATURE.md](verification/LITERATURE.md): literature check; no prior statement of the very-general Dwork case found (novelty not established).
 - [DWORK-TABLE.md](verification/DWORK-TABLE.md): `dwork_census.py`, the same census for any pencil sum x_i^d - d t x^W (surfaces and fourfolds, d <= 12 / 10); rational persistent classes require Galois-stable pure blocks; next target (7; 2,1,1,1,1,1) with 720 persistent classes, all pair-decomposable. Katz is applied with weights W != 1 as stated in his Thm 5.3; hypotheses for general W still need checking.
 - `cycle_engine.py`: generic engine for any family F_t = A1B1+A2B2+A3B3 on a Dwork pencil; reports which persistent Fermat characters the family covers (regression: sextic families I, II, C give 1170). Flatness of families is not checked.
+- [TRIPLE-FAMILIES.md](verification/TRIPLE-FAMILIES.md): new candidate complete cases, the pencils (9; 2,2,2,1,1,1) and (15; 4,4,4,1,1,1): persistent 72 and 144 classes, all covered by one explicit triple family.
 - [CYCLE-SPAN.md](verification/CYCLE-SPAN.md): families I, II, C reach exactly the 1170 persistent Fermat characters (90+720+360) and nothing else; type-C rank two re-derived over Q(t) at every smooth t.
 
     cd verification && python3 -m unittest -v
