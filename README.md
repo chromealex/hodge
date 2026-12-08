@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–282)
+## Current result (stages 1–284)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -274,6 +274,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Joint arithmetic independence of the two marked motives (stages 279–280):** exact same-prime trace pairs at 13,19,37,43 have different squared traces, excluding a diagonal coupling of the two individual connected SO5 groups even up to sign. Conditional on the historical individual certificates, the joint connected group is SO5 times SO5, and the joint motivated comparison torsor has dimension twenty. Actual joint period transcendence degree >=19 would exclude both ordinary invariant Hodge lines; no such lower bound is proved. Exact audit PASS, no rank improvement. See [stage 280 handoff](docs/handoff-stage280.md).
 
 - **One-sided Chow support and minimal proof audit (stages 281–282):** the proper graph closure of each finite quotient over its good open transfers fiberwise zero-cycle equalities back to the projective source. Both projector types kill CH0 with rational coefficients; their union projector has a representative supported on D x X, and by transposition on X x D, giving coniveau one on all noninvariant H4. Actual phase-group coverage and all six historical arithmetic traces replay PASS. The ordinary invariant rank remains unresolved; proof requires independent review. See [stage 282 handoff](docs/handoff-stage282.md).
+
+- **Open diagonal quotient and split mixed cohomology (stages 283–284):** the six-hyperplane boundary yields the full rational weight census; explicit local linking tori show that the ambient five-torus classes split off the weight-eight part of ordinary H4, leaving exactly the original rank-five pure weight-four invariant summand. At the two marked parameters the codimension-two cycle-class map on the open quotient is zero under the prior arithmetic certificate. No ordinary invariant Hodge rank improvement. Exact audit PASS. See [stage 284 handoff](docs/handoff-stage284.md).
 
 ## Reproduce
 
