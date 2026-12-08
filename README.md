@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–176)
+## Current result (stages 1–178)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -178,6 +178,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Ceresa generators and primitive normal-function restriction (stages 173–174):** every geometric triple-odd curve class equals half a projected pushforward of its normalization's Ceresa cycle modulo algebraic equivalence, or a projected modified diagonal. Constant-coordinate maps, genus <3, hyperelliptic curves and odd-sign symmetries contribute zero to rho; the induced homology map annihilates the Lefschetz part of the Jacobian exterior cube. Genus-three sources with three degree-two maps necessarily give a Klein-four cover with two branch points of each inertia type. No existence/exclusion of the required source or ordinary Hodge Hom algebraicity; exact audit PASS, no full regression or rank improvement. See [stage 174 proof](docs/handoff-stage174.md).
 
 - **Coefficient two-jet orbit dominance (stages 175–176):** the four residue-period jets have a fixed Gram pattern with nonzero middle norm. An explicit construction of Gram-equivalent quadruples and Witt extension make the normalized kernel, first and second derivative map dominant onto affine six-space. Prior geometric SO5 monodromy then proves algebraic independence of alpha,beta and their first and second derivatives over C(x), strengthening the earlier functional nonalgebraicity without using the candidate spin comparison. The branches are not arithmetic conjugates and this does not exclude rationality of the principal real pair at either marked point. Exact audit PASS, no full regression or rank improvement. See [stage 176 proof](docs/handoff-stage176.md).
+
+- **Two-branch quadratic specialization target (stages 177–178):** complementary conifold jump products eliminate gamma factors and reduce the ordinary rational Hodge condition to a quadratic relation and its derivative in upper/lower normalized period values. Existential algebraic polynomial pullbacks put the two branches inside a common convergence disk; disjoint singular preimages and geometric SO5 times SO5 monodromy prove linear independence of three resulting G-functions over C(s). Their values at s=1 are the needed specialization target, not proved independent. The maps are not explicitly computed; no pointwise threshold or rank improvement. Exact audit PASS, no full regression. See [stage 178 proof](docs/handoff-stage178.md).
 
 ## Reproduce
 
