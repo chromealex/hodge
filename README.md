@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–72)
+## Current result (stages 1–74)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -74,6 +74,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Exact conjugation and reduced real period kernel (stages 69–70):** complex conjugation in the transported Fermat-cycle basis is identified using the Picard–Lefschetz reflection at t=1. Exact cyclotomic residue identities leave four reflection candidates; rigorous rational bounds on the convergent vanishing-period series exclude three. For the upper-half-plane transport to the real fibers t>1, the unique real middle Hodge line satisfies c1=2c3 and c2=2c3-c4. A reduced three-coordinate interval kernel pipeline is implemented and checked on a rational control. The symbolic certificate passed in an isolated interpreter; the new special-fiber pipeline and full regression were not run. No improved numerical height or unrestricted rationality result is claimed. See [stage 70 handoff](docs/handoff-stage70.md).
 
 - **Higher-precision real period kernel (stages 71–72):** direct three-column continuation with fixed-point scale 10^180, Taylor order 420 and stronger gamma bounds yields finite coefficient-height exclusions 2517768513499204543224658084332361537432496250104813098857832 and 22957591558816716707950707000483781944639023951603104447352859487. The independent ratio interval widths are below 1.28e-91 and 1.92e-97. Both outputs overlap the stage-68 intervals; four new tests passed. The local interval backend is the compact stage-68 transcription, not a byte-identical checkout. Results rely on the earlier basis and conjugation arguments; no unrestricted rationality result or new Hodge rank. See [stage 72 handoff](docs/handoff-stage72.md) and [saved interval endpoints](docs/stage72-intervals.json).
+
+- **Squareclass-conditioned certificates (stages 73–74):** a prescribed positive squarefree spin-norm class supplies a third simultaneous rational ratio with integral numerator after multiplication by 1 or 3. Exact lattice replays of the saved stage-72 intervals strengthen the split-case height bounds to 33173735207144006311692175658840908673387459181808287496751249152611 and 1563714464046836340096500263607796062389924950182739584342406718515515134; separate bounds for classes 10 and 33 are also recorded. The restricted norm has rational hyperbolic form 12xy+9z^2; every positive squareclass is dense in its positive real projective region. Thus the norm and a finite-width enclosure alone cannot bound the height from above. Independent exact calculations reproduced the previous general witnesses and the new selected bounds; committed CLI/tests and full regression were not run from a checkout. No unrestricted exclusion or new Hodge rank. See [stage 74 handoff](docs/handoff-stage74.md).
 
 ## Reproduce
 
