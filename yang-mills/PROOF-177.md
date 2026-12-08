@@ -1,0 +1,67 @@
+# Stage 177 — actual all-beta heatbath lower uniform in the temporal circumference at fixed spatial volume
+
+Scope: actual full unfixed finite periodic four-dimensional SU(2) Wilson law, spatial periods >=4, spatial vertex count V, beta>=0. Establish a rate-one raw single-link heatbath lower independent of the temporal circumference (once sufficiently large) by a time-skeleton argument and a hybrid-configuration comparison on bounded time segments. Transfer it to Stage176's exact retained marginal. The constant is exponentially dependent on the spatial volume; it is NOT a uniform spatial weak-coupling bound or a proof of the continuum mass gap. Independent analytic review required.
+
+## 1. Actual raw time layers and long-bond cross odds
+
+Write Y_t for the full collection of 3V spatial and V positive outgoing temporal links with base time t. With normalized product Haar reference on each such layer, the exact cyclic Wilson weight is a product of spatial site factors and temporal bond factors:
+    exp(beta sum_(p spatial at t) s_p(Y_t)) K(Y_t,Y_(t+1)),
+    exp(-3 beta V)<=K(y,z)<=exp(3 beta V).
+The second factor is the exponential of the sum of the 3V temporal plaquette half traces at the bond, times beta. It can depend asymmetrically on its two layer arguments, since the outgoing temporal links are in the first. All statements below are for this original unfixed measure, not a Markov assumption about a gauge-fixed slice. Put c=3 beta V. The log cross-odds diameter of a single bond is <=4c.
+
+For any positive reference weight on the second argument (including spatial site factors and messages), the normalized rows of K have a common minorant of mass exp(-2c) relative to that normalized reference. Hence their total variation diameter is <=theta=1-exp(-2c). For two strictly positive continuous functions f,g, integration against K with the chosen positive reference contracts osc log(f/g) by theta. Indeed interpolate g exp(u log(f/g)), 0<=u<=1, differentiate the log integral, and compare the two normalized row expectations; their difference is bounded by theta osc log(f/g). The same proof holds for the transposed kernel. This is the elementary projective contraction of Stage28, here applied to the full raw time layers, including their spatial weights and without a symmetry assumption.
+
+Integrating out the intermediate layers of a segment of B or more time bonds yields an exact effective bond between its endpoint layers, up to arbitrary separate endpoint factors. Propagate two endpoint-conditioned positive rows through the intermediate integrations. Their initial log-ratio oscillation is <=4c, and each subsequent integration contracts it by theta as just proved. Thus a segment of l>=1 bonds has log cross-odds diameter
+    delta_l <= 12 beta V theta^(l-1).                    (1)
+At beta=0 use delta_l=0. Choose an integer B>=1 such that delta_B<=1/4; a sufficient explicit choice for all beta is
+    B = 1+ceil(exp(6 beta V)[1+log_+(48 beta V)]),
+where log_+(x)=max(0,log x) for x>0 and log_+(0)=0.
+Indeed theta^(B-1)<=exp(-(B-1)exp(-6 beta V)). This B is a sufficient upper mixing length for the bound, not an actual measured mixing time.
+
+For a cyclic time circumference N>=3B, choose k=floor(N/B)>=3 retained whole layers, with successive cyclic spacings B except the last, whose spacing is between B and 2B-1. Condition on these layers: all open intervening bridges are independent, by the nearest-neighbor layer factorization. The exact skeleton marginal is again a cyclic product of effective bonds with spacings >=B, with their original site factors. For a conditional skeleton layer, changing one neighboring retained layer changes its log density by a function of oscillation <=1/4 by (1). Normalized expectation interpolation gives TV change <=1/4 (the weaker bound by oscillation suffices). The two-neighbor row sum is thus <=1/2. The random-scan maximal-coupling spectral proof of Stages27,28 applies to these whole layers, regardless of the dimension of their compact state spaces and the different spacings. In particular for every skeleton function g,
+    Var(g) <= 2 sum_(skeleton i) E Var(g|skeleton outside i).         (2)
+For completeness, update a uniformly chosen skeleton index in two copies with maximal conditional coupling. The maximal coordinate mismatch contracts by at least the factor 1-1/(2k) per step, by the row sum. Coordinate oscillation bounds for bounded centered functions and positivity of the averaged conditional projections imply its centered operator norm <=1-1/(2k) by the spectral theorem, then L2 density. Its Dirichlet form is the sum in (2) divided by k. No spatial-volume-uniform row bound is claimed before time blocking.
+
+## 2. Conditional segment single-link comparison by hybrid configurations
+
+Consider a proper contiguous segment of m complete raw time layers with fixed exterior. Its normalized conditional law pi on n=4Vm raw links has the ORIGINAL Wilson factors involving those variables (fixed exterior factors are constants). Order the free links by layer, and arbitrarily within each layer. At any prefix cut there are at most 12V original plaquettes containing free variables on both sides: only spatial faces of a partially processed layer (<=3V), the two adjacent temporal bonds (<=6V), and, if counted, an additional periodic seam bond (<=3V). Since the segment is proper and the exterior is fixed, terms with free variables only on one side cancel in the comparison below. The bound also covers short or wrapping segments by ordering from one endpoint along the cycle.
+
+Let X,Y be independent samples of pi. At a prefix cut form hybrids W=(Y_prefix,X_suffix), W'=(X_prefix,Y_suffix). This pair map preserves product Haar and is an involution. In comparing pi(X)pi(Y) and pi(W)pi(W'), each Wilson factor not crossing the cut cancels; each crossing factor changes the pair log weight by at most 4 beta. Consequently the hybrid pair law is bounded above by exp(48 beta V) pi tensor pi, at every exterior. This is a joint-density comparison at a cut, not a whole-volume density ratio.
+
+Replace the coordinates of X by those of Y one at a time. The difference of any f is the telescopic sum of its n coordinate replacements, so its squared modulus is at most n times the sum of squared replacement increments. Just before replacing coordinate i, the current field is W and the replacement value is W'_i for the corresponding prefix cut. Under pi tensor pi on W,W', this new value is distributed according to its one-coordinate marginal independently of W. Every one-link conditional of pi is a tilted Haar law with field norm <=6 beta (all other free coordinates and the external boundary fixed). Its normalized density is between exp(-12 beta) and exp(12 beta) relative to Haar. The same bounds hold for the marginal, by averaging. Hence the independent marginal replacement value can be compared from above to a draw from the exact conditional law given W outside i with likelihood factor <=exp(24 beta).
+
+For such an exact conditional refresh of W_i, the expected squared increment is precisely 2 E_pi Var(f|outside i). Combining the hybrid estimate and the replacement comparison and using Var_pi f=(1/2) E|f(X)-f(Y)|² yields
+    Var_pi(f) <= 4 V m exp[(48 V+24) beta]
+                  sum_(i free) E_pi Var_pi(f|outside i).             (3)
+This holds for all L2 functions and arbitrary fixed exteriors, by truncation, including invariant observables; complex functions follow using squared moduli. It has only a linear dependence on segment length outside the fixed cross-section exponential, rather than a density-ratio loss exponential in the segment length. The one-coordinate conditional in (3), when all fixed exteriors are subsequently integrated, is exactly the original full single-link conditional.
+
+## 3. Lift the skeleton and bridges to the full original law
+
+For an arbitrary full function f put g=E[f|all skeleton layers]. Conditional on the skeleton, the bridges are independent. Product variance tensorization and total variance give
+    Var(f) <= sum_bridges E Var(f|outside bridge)+Var(g).
+The conditional variance notation always refers to the actual original measure. For each skeleton index i, define its raw time star to be the proper open segment from its previous skeleton layer to its next skeleton layer, excluding the two endpoints. It includes the central skeleton layer and both adjacent bridges. At fixed other skeleton layers, the raw star variables are independent of all remaining bridges: this follows from the actual nearest-neighbor factorization, even though the law of the skeleton itself does not factor. Consequently the Jensen and conditional variance argument of Stage176, applied to this whole-layer star, proves
+    E Var(g|skeleton outside i) <= E Var(f|outside star i).
+Namely fix the other skeleton layers, integrate the independent remaining bridges, take variance of the conditional mean in the central skeleton layer, and bound it by the averaged variance over the complete star. This comparison incurs no likelihood-ratio loss.
+
+Apply (2). Every bridge has length <2B, and every star has length <4B, so (3) bounds each block conditional variance by at most C_loc=16 V B exp[(48V+24)beta] times the sum of its raw-link conditional variances. Every raw coordinate belongs to at most one bridge and at most two stars (a skeleton-layer coordinate belongs to its own star alone). These counts hold also at the cyclic seam and with nonuniform final spacing. Thus
+    Var_mu(f) <= 5 C_loc sum_(all raw e) E_mu Var_mu(f|outside e).
+The actual rate-one single-link heatbath sum therefore has the lower
+    gamma_full >= [80 V B exp((48V+24)beta)]^-1.         (4)
+No factor depending on N occurs. All N>=3B are covered, not just multiples of B. This is an actual all-beta fixed-spatial-volume heatbath estimate on the full raw probability, including its gauge-invariant restriction. It does not need any assumed spectral gap of the physical transfer.
+
+## 4. Consequence for Stage176's exact retained measure
+
+For compatible b and spatial periods, and N divisible by four as in Stage176, take the UNCONDITIONED staggered deleted set F. If a function is measurable in the remaining R variables, its deleted-site conditional variances vanish, and its raw retained-site conditional variance averaged over the full outside is at most the corresponding conditional variance given only the retained outside, by the tower property. Its full variance equals its retained-marginal variance. Therefore
+    gamma_retained >= gamma_full
+                  >= [80 V B exp((48V+24)beta)]^-1.     (5)
+This holds at each finite beta uniformly over all sufficiently large N divisible by four at the given spatial volume. The assumed fixed-spatial time-uniform hypothesis in Stage176 has now been verified with this explicit constant, even at weak bare coupling. In particular (5) may be substituted into that stage to obtain an explicit finite-spatial-volume physical lower, though the direct transfer minorization of Stage28 is already much sharper for this purpose. No improvement of previously known physical finite-volume gaps is claimed.
+
+The volume dependence is decisive: B itself grows at least on the scale exp(6 beta V) for the sufficient construction used here, and the factor exp((48V+24)beta) also depends on V. Hence (5) is NOT a positive lower independent of the spatial volume, and does not certify the necessary order a² in Stage176 along a continuum/thermodynamic trajectory. The failure is of this lower-bound method, not an upper bound on the actual gap. No inference that the true gap vanishes is justified. The local vacuum projection or the temporal skeleton cannot replace the still missing collective spatial estimate.
+
+## 5. Research status
+
+This stage verifies a concrete part of Stage176's hypothesis: the long-time limit at any fixed spatial lattice can be taken with a positive retained heatbath lower, without an exponential cost in the full four-dimensional volume or in the chosen bridge LENGTH. It does not remove the exponential cost in the spatial cross-section. That remaining cost must not be hidden in a constant labeled uniform. A new spatially resolved mixing mechanism or a different collective estimate is needed. The finite-size/overlap criteria and their weak-coupling limitations of Stages93–100 remain relevant; merely applying the present fixed-cross-section estimate to growing physical boxes does not meet their hypotheses. All six global Stage153 gates remain open. No uniform weak-coupling physical gap, independent cutoff law, continuum reconstruction, all-group extension, novelty claim or formal proof verification. Independent analytic review required.
+
+## 6. Implementation
+
+continuum-cylinder-heatbath.mjs provides an outward dyadic certificate: put g=ceil(12 beta V), h=ceil(log2(max(1,48 beta V))) (rounded outward via an integer ceiling). Taking B=1+(h+1)2^g also satisfies delta_B<=1/4 by (1) and exp(-x)<=2^-floor(x). Bound B<=2^[g+ceil(log2(h+2))] and exp(-(48V+24)beta)>=2^-ceil((96V+48)beta). The certified retained-gap lower exponent is ceil(log2(80V))+g+ceil(log2(h+2))+ceil((96V+48)beta). Large exponents are kept symbolic, not truncated in the lower-bound direction. Small tests verify the cyclic bridge/star multiplicity and hybrid-weight algebra on finite binary samples. These are arithmetic and combinatorial diagnostics, not numerical Wilson integrals or an independent verification of the analytic proof.
