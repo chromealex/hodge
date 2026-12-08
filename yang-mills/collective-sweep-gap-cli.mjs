@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {collective,strong,target,chainAudit,binaryTime} from "./collective-sweep-gap.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="gap"&&v.length===6)out=collective(Q(v[0],v[1]),v[2],v[3],Q(v[4],v[5]));
+else if(cmd==="strong"&&[4,5].includes(v.length))out=strong(Q(v[0],v[1]),Q(v[2],v[3]),v[4]??13n);
+else if(cmd==="target"&&[4,5].includes(v.length))out=target(Q(v[0],v[1]),Q(v[2],v[3]),v[4]??13n);
+else if(cmd==="binary"&&v.length===3)out=binaryTime(Q(v[0],v[1]),Number(v[2]));
+else if(cmd==="audit"&&!v.length)out=chainAudit();
+else throw Error("gap GAMMA_NUM GAMMA_DEN DEGREE COLORS A_NUM A_DEN | strong BETA_NUM BETA_DEN A_NUM A_DEN [COLORS] | target E_NUM E_DEN A_NUM A_DEN [COLORS] | binary R_NUM R_DEN N | audit");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));

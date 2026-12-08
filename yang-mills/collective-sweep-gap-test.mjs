@@ -1,0 +1,25 @@
+import {Q,cmp,pow,mul} from "./two-plaquettes.mjs";
+import {rat,nn,pos,unit,count,sum,sqrtLower,collective,strong,target,verifyStrong,diag,outer,projection,chainAudit,binaryTime} from "./collective-sweep-gap.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n);
+ T("sweep loss",()=>eq(collective(o,2n,2n,o).sweepLossLower,Q(1n,5n)));
+ T("reference lower",()=>eq(collective(o,2n,2n,o).parallelReferenceGapLower,Q(1n,40n)));
+ T("zero input gives zero",()=>eq(collective(z,14n,13n,o).physicalGapLower,z));
+ T("outward sqrt",()=>{const c=collective(o,14n,13n,o);return cmp(pow(c.susceptibilityDeficitLower,2),c.parallelReferenceGapLower)<=0&&c.susceptibilityDeficitLower[0]>0n});
+ T("square root improves linear",()=>{const c=collective(o,14n,13n,o);return cmp(c.physicalGapLower,c.linearPhysicalLower)>0});
+ T("scale inverse a",()=>eq(collective(o,2n,2n,Q(1n,10n)).physicalGapLower,mul(Q(10n),collective(o,2n,2n,o).physicalGapLower)));
+ T("strong interval zero beta",()=>eq(strong(z,o).gammaLower,o));
+ T("strong interval near endpoint",()=>strong(Q(2474n,10000n),o).actualStrongCouplingCertificate);
+ T("outside interval trivial",()=>!strong(Q(1n),o).actualStrongCouplingCertificate&&eq(strong(Q(1n),o).physicalGapLower,z));
+ T("strong replay",()=>{const c=strong(Q(1n,10n),o,13n);return verifyStrong(Q(1n,10n),o,13n,c)});
+ T("target scale",()=>{const c=target(o,Q(1n,1000n));return c.feasible&&eq(c.requiredCyclicGapLower,Q(2548n,249987n))});
+ T("target exactly inverts squared certificate",()=>{const a=Q(1n,1000n),t=target(o,a),c=collective(t.requiredCyclicGapLower,14n,13n,a);return eq(c.parallelReferenceGapLower,pow(a,2))});
+ T("impossible target",()=>!target(o,o).feasible);
+ T("exact noncommuting Gibbs projections",()=>chainAudit().verified);
+ T("independent temporal case",()=>{const c=binaryTime(z,10);return eq(c.conditionalBridgeEnergy,o)&&eq(c.finiteSusceptibility,o)});
+ T("binary bridge and susceptibility",()=>{const c=binaryTime(Q(1n,2n),16);return eq(c.conditionalBridgeEnergy,Q(3n,5n))&&eq(c.infiniteSusceptibility,Q(3n))});
+ T("finite time susceptibility increases",()=>cmp(binaryTime(Q(9n,10n),10).finiteSusceptibility,binaryTime(Q(9n,10n),20).finiteSusceptibility)<0);
+ T("slow binary requires squared scale",()=>{const c=binaryTime(Q(999n,1000n),2);return cmp(c.ratio,Q(1n,1000000n))<0});
+ T("tampering rejected",()=>{const c=strong(Q(1n,10n),o);c.fullYangMillsGapCertified=true;return !verifyStrong(Q(1n,10n),o,13n,c)});
+ T("invalid inputs",()=>[()=>collective(o,0n,2n,o),()=>collective(o,2n,2n,z),()=>strong(o,o,14n),()=>target(z,o),()=>binaryTime(o,2)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
