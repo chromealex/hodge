@@ -1,0 +1,215 @@
+{
+  "levels": [
+    {
+      "n": 34,
+      "p": 5,
+      "m": 1,
+      "q": 5,
+      "l": 19,
+      "level": 608,
+      "baseGenus": 1,
+      "index": 960,
+      "cusps": 16,
+      "genus": 73,
+      "newDimension": 71,
+      "trace": 0,
+      "pointCount": 20,
+      "degreeOfDegeneracy": 20,
+      "primeToPFactor": 4,
+      "oldNewIntersectionPPrimaryOrder": "625",
+      "retractionIdealExponent": 1
+    },
+    {
+      "n": 34,
+      "p": 5,
+      "m": 2,
+      "q": 25,
+      "l": 199,
+      "level": 6368,
+      "baseGenus": 1,
+      "index": 9600,
+      "cusps": 16,
+      "genus": 793,
+      "newDimension": 791,
+      "trace": 0,
+      "pointCount": 200,
+      "degreeOfDegeneracy": 200,
+      "primeToPFactor": 8,
+      "oldNewIntersectionPPrimaryOrder": "390625",
+      "retractionIdealExponent": 2
+    },
+    {
+      "n": 34,
+      "p": 5,
+      "m": 3,
+      "q": 125,
+      "l": 499,
+      "level": 15968,
+      "baseGenus": 1,
+      "index": 24000,
+      "cusps": 16,
+      "genus": 1993,
+      "newDimension": 1991,
+      "trace": 0,
+      "pointCount": 500,
+      "degreeOfDegeneracy": 500,
+      "primeToPFactor": 4,
+      "oldNewIntersectionPPrimaryOrder": "244140625",
+      "retractionIdealExponent": 3
+    },
+    {
+      "n": 34,
+      "p": 5,
+      "m": 4,
+      "q": 625,
+      "l": 4999,
+      "level": 159968,
+      "baseGenus": 1,
+      "index": 240000,
+      "cusps": 16,
+      "genus": 19993,
+      "newDimension": 19991,
+      "trace": 0,
+      "pointCount": 5000,
+      "degreeOfDegeneracy": 5000,
+      "primeToPFactor": 8,
+      "oldNewIntersectionPPrimaryOrder": "152587890625",
+      "retractionIdealExponent": 4
+    },
+    {
+      "n": 34,
+      "p": 5,
+      "m": 5,
+      "q": 3125,
+      "l": 49999,
+      "level": 1599968,
+      "baseGenus": 1,
+      "index": 2400000,
+      "cusps": 16,
+      "genus": 199993,
+      "newDimension": 199991,
+      "trace": 0,
+      "pointCount": 50000,
+      "degreeOfDegeneracy": 50000,
+      "primeToPFactor": 16,
+      "oldNewIntersectionPPrimaryOrder": "95367431640625",
+      "retractionIdealExponent": 5
+    }
+  ],
+  "otherPrimes": [
+    {
+      "n": 34,
+      "p": 13,
+      "m": 1,
+      "q": 13,
+      "l": 103,
+      "level": 3296,
+      "baseGenus": 1,
+      "index": 4992,
+      "cusps": 16,
+      "genus": 409,
+      "newDimension": 407,
+      "trace": 0,
+      "pointCount": 104,
+      "degreeOfDegeneracy": 104,
+      "primeToPFactor": 8,
+      "oldNewIntersectionPPrimaryOrder": "28561",
+      "retractionIdealExponent": 1
+    },
+    {
+      "n": 34,
+      "p": 13,
+      "m": 2,
+      "q": 169,
+      "l": 2027,
+      "level": 64864,
+      "baseGenus": 1,
+      "index": 97344,
+      "cusps": 16,
+      "genus": 8105,
+      "newDimension": 8103,
+      "trace": 0,
+      "pointCount": 2028,
+      "degreeOfDegeneracy": 2028,
+      "primeToPFactor": 12,
+      "oldNewIntersectionPPrimaryOrder": "815730721",
+      "retractionIdealExponent": 2
+    }
+  ],
+  "finiteField": {
+    "n": 34,
+    "l": 19,
+    "fieldSize": 361,
+    "curvePoints": 400,
+    "twistedModularCurvePoints": 400,
+    "torsion5": 25,
+    "cmPiTorsion": 5,
+    "curveChecks": 400,
+    "cmChecks": 400,
+    "dualChecks": 400,
+    "homChecks": 625,
+    "cmPiImages": [
+      {
+        "point": null,
+        "image": null
+      },
+      {
+        "point": [
+          4,
+          3,
+          7,
+          9
+        ],
+        "image": [
+          6,
+          11,
+          15,
+          13
+        ]
+      },
+      {
+        "point": [
+          4,
+          3,
+          12,
+          10
+        ],
+        "image": [
+          6,
+          11,
+          4,
+          6
+        ]
+      },
+      {
+        "point": [
+          15,
+          16,
+          10,
+          7
+        ],
+        "image": [
+          13,
+          8,
+          6,
+          15
+        ]
+      },
+      {
+        "point": [
+          15,
+          16,
+          9,
+          12
+        ],
+        "image": [
+          13,
+          8,
+          13,
+          4
+        ]
+      }
+    ]
+  },
+  "tests": "PASS"
+}
