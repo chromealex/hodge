@@ -1,0 +1,566 @@
+{
+  "status": "PASS",
+  "fields": [
+    {
+      "status": "PASS",
+      "slope": 1,
+      "radicand": 14,
+      "relationSha256": "6a3ffab679a94d75c5c75a15ae0dd827dc536fd061f4647a30b4bfdcc41a4e75",
+      "generators": 3418,
+      "relationCount": 3430,
+      "idealChecks": 14568,
+      "rank": 3418,
+      "unitBasis": [
+        0,
+        1,
+        2
+      ],
+      "unitCharacterRank": 3,
+      "steps": [
+        {
+          "p": 49477,
+          "before": 1116,
+          "after": 6,
+          "counts": [
+            3,
+            2,
+            2,
+            2,
+            2,
+            3
+          ],
+          "survivors": [
+            [
+              1,
+              1,
+              28
+            ],
+            [
+              1,
+              6,
+              12
+            ],
+            [
+              5,
+              2,
+              15
+            ],
+            [
+              5,
+              5,
+              28
+            ],
+            [
+              6,
+              1,
+              30
+            ],
+            [
+              6,
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "p": 62497,
+          "before": 6,
+          "after": 0,
+          "counts": [
+            1,
+            6,
+            3,
+            3,
+            6,
+            1
+          ],
+          "survivors": []
+        }
+      ],
+      "remaining": 0,
+      "remainingProfiles": []
+    },
+    {
+      "status": "PASS",
+      "slope": 2,
+      "radicand": 98,
+      "relationSha256": "ec30afc634060caea7c2a9f6e17e120fe97a0f89b52afae64b41955a2b48cff3",
+      "generators": 3453,
+      "relationCount": 3465,
+      "idealChecks": 14308,
+      "rank": 3453,
+      "unitBasis": [
+        0,
+        1,
+        2
+      ],
+      "unitCharacterRank": 3,
+      "steps": [
+        {
+          "p": 34721,
+          "before": 1116,
+          "after": 2,
+          "counts": [
+            1,
+            1,
+            2,
+            2,
+            1,
+            1
+          ],
+          "survivors": [
+            [
+              4,
+              3,
+              0
+            ],
+            [
+              4,
+              4,
+              2
+            ]
+          ]
+        },
+        {
+          "p": 39929,
+          "before": 2,
+          "after": 0,
+          "counts": [
+            4,
+            1,
+            4,
+            4,
+            1,
+            4
+          ],
+          "survivors": []
+        }
+      ],
+      "remaining": 0,
+      "remainingProfiles": []
+    },
+    {
+      "status": "PASS",
+      "slope": 3,
+      "radicand": 686,
+      "relationSha256": "4fb2451cf2a6af576b9c8dae03f63c82366a6e4b9a106bef54eff1829b29d63c",
+      "generators": 3348,
+      "relationCount": 3360,
+      "idealChecks": 13681,
+      "rank": 3348,
+      "unitBasis": [
+        0,
+        1,
+        2
+      ],
+      "unitCharacterRank": 3,
+      "steps": [
+        {
+          "p": 42967,
+          "before": 1116,
+          "after": 12,
+          "counts": [
+            2,
+            4,
+            3,
+            3,
+            4,
+            2
+          ],
+          "survivors": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              23
+            ],
+            [
+              1,
+              5,
+              16
+            ],
+            [
+              1,
+              5,
+              17
+            ],
+            [
+              2,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              18
+            ],
+            [
+              2,
+              4,
+              19
+            ],
+            [
+              2,
+              5,
+              19
+            ],
+            [
+              5,
+              1,
+              24
+            ],
+            [
+              5,
+              6,
+              19
+            ],
+            [
+              6,
+              3,
+              4
+            ],
+            [
+              6,
+              4,
+              30
+            ]
+          ]
+        },
+        {
+          "p": 49477,
+          "before": 12,
+          "after": 0,
+          "counts": [
+            4,
+            3,
+            2,
+            2,
+            3,
+            4
+          ],
+          "survivors": []
+        }
+      ],
+      "remaining": 0,
+      "remainingProfiles": []
+    },
+    {
+      "status": "PASS",
+      "slope": 4,
+      "radicand": 4802,
+      "relationSha256": "b8c4285f8cdea14923e306a393d211a7a546f2bcd76bbfd05cffc3cd9c1d88fb",
+      "generators": 3418,
+      "relationCount": 3430,
+      "idealChecks": 14498,
+      "rank": 3418,
+      "unitBasis": [
+        0,
+        1,
+        3
+      ],
+      "unitCharacterRank": 3,
+      "steps": [
+        {
+          "p": 36457,
+          "before": 1116,
+          "after": 2,
+          "counts": [
+            2,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "survivors": [
+            [
+              1,
+              1,
+              23
+            ],
+            [
+              1,
+              6,
+              4
+            ]
+          ]
+        },
+        {
+          "p": 47741,
+          "before": 2,
+          "after": 0,
+          "counts": [
+            5,
+            6,
+            3,
+            3,
+            6,
+            5
+          ],
+          "survivors": []
+        }
+      ],
+      "remaining": 0,
+      "remainingProfiles": []
+    },
+    {
+      "status": "PASS",
+      "slope": 5,
+      "radicand": 33614,
+      "relationSha256": "75a346b356c74973da24c481389880a2f939192a77d0c2c1f101efb1aa9e7fb7",
+      "generators": 3376,
+      "relationCount": 3388,
+      "idealChecks": 13765,
+      "rank": 3376,
+      "unitBasis": [
+        0,
+        1,
+        2
+      ],
+      "unitCharacterRank": 3,
+      "steps": [
+        {
+          "p": 42533,
+          "before": 1116,
+          "after": 1116,
+          "counts": [
+            2,
+            1,
+            4,
+            4,
+            1,
+            2
+          ],
+          "survivors": null
+        },
+        {
+          "p": 49477,
+          "before": 1116,
+          "after": 14,
+          "counts": [
+            3,
+            2,
+            5,
+            5,
+            2,
+            3
+          ],
+          "survivors": [
+            [
+              1,
+              1,
+              25
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              3,
+              3,
+              23
+            ],
+            [
+              3,
+              4,
+              23
+            ],
+            [
+              4,
+              1,
+              7
+            ],
+            [
+              4,
+              2,
+              28
+            ],
+            [
+              4,
+              5,
+              5
+            ],
+            [
+              4,
+              6,
+              9
+            ],
+            [
+              5,
+              3,
+              3
+            ],
+            [
+              5,
+              3,
+              30
+            ],
+            [
+              5,
+              4,
+              2
+            ],
+            [
+              5,
+              4,
+              18
+            ],
+            [
+              6,
+              3,
+              17
+            ],
+            [
+              6,
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "p": 75083,
+          "before": 14,
+          "after": 1,
+          "counts": [
+            3,
+            5,
+            5,
+            5,
+            5,
+            3
+          ],
+          "survivors": [
+            [
+              1,
+              1,
+              25
+            ]
+          ]
+        },
+        {
+          "p": 77687,
+          "before": 1,
+          "after": 1,
+          "counts": [
+            6,
+            5,
+            2,
+            2,
+            5,
+            6
+          ],
+          "survivors": [
+            [
+              1,
+              1,
+              25
+            ]
+          ]
+        },
+        {
+          "p": 98519,
+          "before": 1,
+          "after": 0,
+          "counts": [
+            6,
+            5,
+            6,
+            6,
+            5,
+            6
+          ],
+          "survivors": []
+        }
+      ],
+      "remaining": 0,
+      "remainingProfiles": []
+    },
+    {
+      "status": "PASS",
+      "slope": 6,
+      "radicand": 235298,
+      "relationSha256": "2de41cc3b8db12295f9978a55fc40a959a45639829112285a03294ca732211f0",
+      "generators": 3355,
+      "relationCount": 3367,
+      "idealChecks": 13241,
+      "rank": 3355,
+      "unitBasis": [
+        0,
+        1,
+        2
+      ],
+      "unitCharacterRank": 3,
+      "steps": [
+        {
+          "p": 41231,
+          "before": 1116,
+          "after": 4,
+          "counts": [
+            3,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "survivors": [
+            [
+              4,
+              1,
+              14
+            ],
+            [
+              4,
+              6,
+              22
+            ],
+            [
+              5,
+              1,
+              27
+            ],
+            [
+              5,
+              6,
+              14
+            ]
+          ]
+        },
+        {
+          "p": 46439,
+          "before": 4,
+          "after": 0,
+          "counts": [
+            3,
+            5,
+            2,
+            2,
+            5,
+            3
+          ],
+          "survivors": []
+        }
+      ],
+      "remaining": 0,
+      "remainingProfiles": []
+    }
+  ],
+  "newFields": 5,
+  "newIdealValuationChecks": 69493,
+  "newRelations": 17010,
+  "newIdealGenerators": 16950,
+  "previousF54ProfilesRemoved": 1855,
+  "remainingF54Profiles": 0,
+  "conditionalClosedWeightEightPairs": [
+    [
+      31,
+      7
+    ]
+  ],
+  "scope": "F37 own-characteristic singleton-support configuration, not the general Beal conjecture"
+}
