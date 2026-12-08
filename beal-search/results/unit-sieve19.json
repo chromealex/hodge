@@ -1,0 +1,359 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "name": "864a1",
+      "unit_dimension": 7,
+      "unit_classes": 823543,
+      "accepted_unit_classes": 7,
+      "branches": {
+        "regular": {
+          "local_candidates": 686,
+          "unit_candidates": 7,
+          "hits": [
+            {
+              "coefficients": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "character": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "branches": [
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "coefficients": [
+                4,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "character": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "branches": [
+                [
+                  0,
+                  0,
+                  5
+                ]
+              ]
+            },
+            {
+              "coefficients": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "character": [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "branches": [
+                [
+                  0,
+                  0,
+                  3
+                ]
+              ]
+            },
+            {
+              "coefficients": [
+                5,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "character": [
+                3,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "branches": [
+                [
+                  0,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "coefficients": [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "character": [
+                4,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "branches": [
+                [
+                  0,
+                  0,
+                  6
+                ]
+              ]
+            },
+            {
+              "coefficients": [
+                6,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "character": [
+                5,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "branches": [
+                [
+                  0,
+                  0,
+                  4
+                ]
+              ]
+            },
+            {
+              "coefficients": [
+                3,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "character": [
+                6,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "branches": [
+                [
+                  0,
+                  0,
+                  2
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "full_membership_checks": 823543
+    },
+    {
+      "name": "864b1",
+      "unit_dimension": 7,
+      "unit_classes": 823543,
+      "accepted_unit_classes": 1,
+      "branches": {
+        "regular": {
+          "local_candidates": 686,
+          "unit_candidates": 1,
+          "hits": [
+            {
+              "coefficients": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "character": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "branches": [
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "full_membership_checks": 823543
+    },
+    {
+      "name": "864c1",
+      "unit_dimension": 7,
+      "unit_classes": 823543,
+      "accepted_unit_classes": 1,
+      "branches": {
+        "regular": {
+          "local_candidates": 18816,
+          "unit_candidates": 1,
+          "hits": [
+            {
+              "coefficients": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "character": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "branches": [
+                "17"
+              ]
+            }
+          ]
+        },
+        "singular": {
+          "local_candidates": 5824,
+          "unit_candidates": 0,
+          "hits": []
+        }
+      },
+      "full_membership_checks": 823543
+    }
+  ],
+  "class_groups": "NOT_COMPUTED",
+  "scope": "Full ordinary unit classes; exhaustive for V7 only if Cl(K)[7] is trivial, otherwise covers principal ideal-class branch"
+}
