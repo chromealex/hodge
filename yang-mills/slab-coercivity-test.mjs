@@ -1,0 +1,25 @@
+import {Q,cmp,mul} from "./two-plaquettes.mjs";
+import {rat,nn,pos,count,ceilQ,ceilLog2,sum,shapeCheck,expBits,lowerDyadic,chain,graphBudget,spatialSlice,spacetime,slab,verifySpacetime,geometryAudit,binaryAudit} from "./slab-coercivity.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n),s=[2n,2n,2n];
+ T("zero coupling open",()=>eq(chain(z).conditionalGapLower,Q(1n,2048n)));
+ T("seam cost zero when independent",()=>eq(chain(z,true).conditionalGapLower,chain(z).conditionalGapLower));
+ T("periodic comparison exponent",()=>{const c=chain(o,true),d=chain(o);return c.totalExponent===d.totalExponent+d.marginExponent});
+ T("improved exponent",()=>{const c=chain(Q(8n));return c.baseExponent===expBits(Q(64n))&&c.totalExponent<expBits(Q(112n))});
+ T("symbolic massive bound",()=>chain(Q(100000n)).conditionalGapLower===null);
+ T("graph zero beta",()=>eq(graphBudget(z,10n,2n,4n).gapLower,Q(1n,10n)));
+ T("graph crossing costs",()=>graphBudget(o,10n,3n,4n).exponent>graphBudget(o,10n,2n,4n).exponent);
+ T("slice cap",()=>spatialSlice(o,s).cutwidthUpper===24n);
+ T("sorted extents",()=>spatialSlice(o,[10n,3n,2n]).sorted.join(",")==="2,3,10");
+ T("geometry even",()=>geometryAudit([4,4,4]).verified);
+ T("geometry extent two",()=>geometryAudit([2,2,2]).verified);
+ T("geometry rectangular",()=>geometryAudit([3,5,4]).verified);
+ T("geometry elongated",()=>geometryAudit([2,3,16]).verified);
+ T("fixed volume actual full heatbath",()=>{const c=spacetime(z,s);return eq(c.fullHeatbathGapLower,Q(1n,49152n))&&c.actualFiniteSpatialUniformTimeBound&&!c.uniformInSpatialVolume});
+ T("positive beta materialized",()=>{const c=spacetime(Q(1n,10n),s);return c.fullHeatbathGapLower[0]>0n&&verifySpacetime(Q(1n,10n),s,o,c)});
+ T("physical conversion squared",()=>{const c=spacetime(z,s),d=spacetime(z,s,Q(1n,10n));return eq(d.physicalGapSquaredLower,mul(Q(100n),c.physicalGapSquaredLower))});
+ T("strip independent of longitudinal length",()=>slab(Q(8n),3n).b[0]===24n);
+ T("exact hybrid replacement and seam",()=>binaryAudit().verified);
+ T("tampering rejected",()=>{const c=spacetime(z,s);c.uniformInSpatialVolume=true;return !verifySpacetime(z,s,o,c)});
+ T("invalid inputs",()=>[()=>chain(Q(-1n)),()=>chain(o,1),()=>graphBudget(o,0n,1n,1n),()=>spatialSlice(o,[1n,2n,2n]),()=>spacetime(o,s,z),()=>slab(o,-1n)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));

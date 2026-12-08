@@ -1,0 +1,12 @@
+import {Q} from "./two-plaquettes.mjs";
+import {chain,graphBudget,spatialSlice,spacetime,slab,geometryAudit,binaryAudit} from "./slab-coercivity.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="chain"&&v.length===3&&[0n,1n].includes(v[2]))out=chain(Q(v[0],v[1]),v[2]===1n);
+else if(cmd==="slab"&&v.length===4&&[0n,1n].includes(v[3]))out=slab(Q(v[0],v[1]),v[2],v[3]===1n);
+else if(cmd==="graph"&&v.length===5)out=graphBudget(Q(v[0],v[1]),v[2],v[3],v[4]);
+else if(cmd==="slice"&&v.length===5)out=spatialSlice(Q(v[0],v[1]),v.slice(2,5));
+else if(cmd==="spacetime"&&v.length===7)out=spacetime(Q(v[0],v[1]),v.slice(2,5),Q(v[5],v[6]));
+else if(cmd==="geometry"&&v.length===3)out=geometryAudit(v.map(Number));
+else if(cmd==="audit"&&!v.length)out=binaryAudit();
+else throw Error("chain B_NUM B_DEN PERIODIC(0/1) | slab BETA_NUM BETA_DEN CROSS_FACES PERIODIC(0/1) | graph BETA_NUM BETA_DEN M C D | slice BETA_NUM BETA_DEN L0 L1 L2 | spacetime BETA_NUM BETA_DEN L0 L1 L2 A_NUM A_DEN | geometry L0 L1 L2 | audit");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
