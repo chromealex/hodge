@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "primes": 44,
+  "profiles": 518448,
+  "targetTraceChecks": 176,
+  "ratioSets": 176,
+  "local13Checks": 48,
+  "profiles13": 48,
+  "mod169Checks": 624,
+  "fractionChecks": 124884,
+  "positiveControls": 27,
+  "knownJRejections": 3
+}
