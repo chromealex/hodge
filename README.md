@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–242)
+## Current result (stages 1–246)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -236,6 +236,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Spin Frobenius factors after arbitrary powers (stages 235–238):** new independent parabolic trace counts at split p=17,29 for z=1331/8 and replay of p=13,31 give reciprocal rank-four polynomials with distinct Newton root valuations 0,1,2,3. Each remains irreducible over Q after every positive Frobenius power. A real quadratic factor of any powered polynomial exists over a real coefficient field exactly when that field contains its real trace quadratic. The joint coefficient-field degrees are at least 8 and 4 for the two parameters, excluding rational or common real-quadratic compatible-system factors under the stated geometric/arithmetic hypotheses. This does not construct an arithmetic realization of hypothetical ordinary Hodge factors or exclude them. Exact audit PASS, no full regression or rank improvement. See [stage 238 proof](docs/handoff-stage238.md).
 
 - **CM tensor models and enlarged non-CM obstruction (stages 239–242):** a hypothetical simple quartic-CM spin Hodge structure is abstractly a rank-four common-embedding tensor of three H^1 factors of CM abelian surfaces, cut out by an explicit algebraic projector. Any algebraic comparison with the geometric spin summand contradicts the incompatible real Frobenius fields after all powers (conditional on prior geometric comparisons). For non-CM real multiplication, the Hodge group of W and any finite direct sum of weight-one structures is the full product, by incompatible adjoint weights; every level <=2 tensor object has trivial W-derived action. This strengthens the internal tensor obstruction, but does not transfer ordinary Hodge tensors to arithmetic realizations. No rank improvement; exact audit PASS, no full regression. See [stage 242 handoff](docs/handoff-stage242.md).
+
+- **Synthesis and exact reciprocal-pair relation lattice (stages 243–246):** record the minimal geometric and arithmetic dependency chain, review the November 25 revision of the Hodge-generic density preprint, classify ordinary Hodge groups conditional on absence of the invariant line (Sp4, principal SL2, or unitary), and prove dihedral splitting groups and exactly the reciprocal multiplicative relations for all powered witness spin quartics. Arithmetic symmetric cubes are excluded, not ordinary ones. The fixed-fiber ordinary-to-arithmetic bridge remains missing; no rank improvement, exact audit PASS, no full regression. See [stage 246 synthesis](docs/handoff-stage246.md).
 
 ## Reproduce
 
