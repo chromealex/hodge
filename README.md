@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–86)
+## Current result (stages 1–88)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -88,6 +88,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Bounded divisor complexity and geometric coniveau (stages 83–84):** for each fixed divisor degree, finite resolution stratification over Qbar and relative Gysin vanishing imply that the entire primitive invariant Gysin image of every integral normal divisor vanishes except at finitely many algebraic parameters. A nodal divisor with a nonzero projected image must have at least k+2 nodes for degree k. Conditional on the earlier arithmetic connected SO(5) certificates, all such projected Gysin images vanish at the two test fibers, even for complex divisors of arbitrary degree. Ordinary rational invariant Hodge rank remains unresolved; no effective exceptional list, new Hodge rank, or numerical tests are claimed. See [stage 84 proof](docs/handoff-stage84.md).
 
 - **Tensor algebraicity and fourth-power Hodge-group criterion (stages 85–86):** conditional on the fixed-fiber connected arithmetic SO(5) certificates, every even projected algebraic tensor on powers of the fourfold is a linear combination of algebraic pairing tensors. The entire odd sector is controlled by the determinant tensor, whose algebraicity remains open. Ordinary Betti Hodge group SO(5) is equivalent to algebraicity of all rational Hodge tensors in the fourth tensor power: a proper group gives a nonalgebraic projector onto its Lie algebra in the irreducible adjoint representation. A hypothetical rational Hodge vector already gives a nonalgebraic rank-one projector in the second tensor power. These are conditional reductions, not new Hodge rank or a proof of the missing projector algebraicity. No numerical experiment or regression. See [stage 86 proof](docs/handoff-stage86.md).
+
+- **Cubic Hodge-group criterion and rank-one descent (stages 87–88):** every proper connected reductive subgroup of SO(5) fixes a cubic tensor, by the odd-dimensional reducible case and the unique proper irreducible highest-weight-four SL2 case. Thus ordinary Hodge group SO(5) is equivalent to vanishing of rational cubic Hodge tensors, strengthening the fourth-power criterion. Under the earlier arithmetic hypothesis every projected cubic Hodge tensor is nonalgebraic if nonzero. Contraction of symmetric cubic tensors detects precisely the rational invariant vectors. The rank-one projector is absolute in the Betti–de Rham sense exactly when the original vector is weakly absolute; algebraic de Rham descent and rationality at conjugate embeddings are separated explicitly. Neither descent nor the stronger l-adic bridge is proved for the test fibers. No rank improvement or numerical regression. See [stage 88 proof](docs/handoff-stage88.md).
 
 ## Reproduce
 
