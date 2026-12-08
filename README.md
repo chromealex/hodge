@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–92)
+## Current result (stages 1–94)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -94,6 +94,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Functional transcendence and fixed-fiber period threshold (stages 89–90):** conditional on full geometric SO(5) monodromy, the real middle Hodge line continued as the intersection of the algebraic rank-three filtration and a flat three-plane has two algebraically independent projective coordinate ratios over C(t), by dominance of its monodromy orbit. This is not a special-value theorem. At any algebraic smooth fiber the normalized comparison period field has transcendence degree at most ten; a rational invariant Hodge vector forces degree at most eight, and a nonisotropic rational vector with algebraic de Rham realization forces degree at most six. No required special-value lower bound is proved, so no Hodge rank improvement. No numerical experiment or regression. See [stage 90 proof](docs/handoff-stage90.md).
 
 - **Projective spin periods and a holomorphic linear-independence criterion (stages 91–92):** conditional on the prior compatible Betti/de Rham spin comparison, the normalized Dwork period field equals the field of projective spin matrix entries by PGSp4=SO5, and the full spin field adds at most one transcendence degree. More narrowly, assuming only the rational polarized Hodge comparison, a nonzero rational invariant Hodge vector forces the four holomorphic spin period coordinates to span a space of dimension at most two over Qbar. Thus three Qbar-linearly independent holomorphic periods suffice for exclusion; no such lower bound is proved at the test fibers. The January 2026 revision of Kreutz–Shen–Vial does not directly cover the parabolic spin model. No Hodge rank improvement or numerical regression. See [stage 92 proof](docs/handoff-stage92.md).
+
+- **Real spin ratio criterion and functional independence (stages 93–94):** conditional on the real polarized spin Hodge comparison, split the holomorphic spin periods into two real conjugation-eigenspace ratios a,b in a dual symplectic chart. A rational invariant Hodge vector exists exactly when S=a-1/b and P=a/b are both rational; one ratio of degree greater than two also excludes it. Under connected geometric Sp4 monodromy these two combinations are algebraically independent as functions, by dominance of the projective period orbit. Neither functional independence nor the reviewed G-function literature proves irrationality at the two fixed algebraic parameters; the full June 2026 density preprint was inaccessible. No new Hodge rank or numerical regression. See [stage 94 proof](docs/handoff-stage94.md).
 
 ## Reproduce
 
