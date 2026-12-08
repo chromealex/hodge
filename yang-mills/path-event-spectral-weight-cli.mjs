@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {band,defect,center} from "./path-event-spectral-weight.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(s=>!/^\d+$/.test(s)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="band"&&v.length===7)out=band(Q(v[0],v[1]),Q(v[2],v[3]),v[4],Q(v[5],v[6]));
+else if(cmd==="defect"&&v.length===13)out=defect(Q(v[0],v[1]),Q(v[2],v[3]),Q(v[4],v[5]),Q(v[6],v[7]),Q(v[8],v[9]),v[10],Q(v[11],v[12]));
+else if(cmd==="center"&&v.length===10)out=center(Q(v[0],v[1]),v.slice(2,5),Number(v[5]),Q(v[6],v[7]),Q(v[8],v[9]));
+else throw Error("band P_NUM P_DEN A_NUM A_DEN B E_NUM E_DEN | defect BETA_NUM BETA_DEN ENT_NUM ENT_DEN W_NUM W_DEN X_NUM X_DEN A_NUM A_DEN B E_NUM E_DEN | center BETA_NUM BETA_DEN L0 L1 L2 AXIS A_NUM A_DEN E_NUM E_DEN");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
