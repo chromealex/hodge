@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–70)
+## Current result (stages 1–72)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -72,6 +72,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Interval spin projectors and exact lattice exclusion (stages 67–68):** both special-fiber interval projector computations succeeded, with positive normalized spin norms and entry widths below 2e-26 and 2e-33. Exact shortest-vector enumeration and simultaneous ratio subsets strengthen the coefficient-height exclusions to 108154972923175775666 and 2344749536442747173002883, respectively. Five new tests passed; the old two-ratio bounds were reproduced. The local interval replay used a compact transcription of the stage-36 functions rather than a byte-identical checkout; the new module and tests match their remote blobs. No unrestricted rationality result, new Hodge rank or conjecture proof is claimed. See [stage 68 handoff](docs/handoff-stage68.md).
 
 - **Exact conjugation and reduced real period kernel (stages 69–70):** complex conjugation in the transported Fermat-cycle basis is identified using the Picard–Lefschetz reflection at t=1. Exact cyclotomic residue identities leave four reflection candidates; rigorous rational bounds on the convergent vanishing-period series exclude three. For the upper-half-plane transport to the real fibers t>1, the unique real middle Hodge line satisfies c1=2c3 and c2=2c3-c4. A reduced three-coordinate interval kernel pipeline is implemented and checked on a rational control. The symbolic certificate passed in an isolated interpreter; the new special-fiber pipeline and full regression were not run. No improved numerical height or unrestricted rationality result is claimed. See [stage 70 handoff](docs/handoff-stage70.md).
+
+- **Higher-precision real period kernel (stages 71–72):** direct three-column continuation with fixed-point scale 10^180, Taylor order 420 and stronger gamma bounds yields finite coefficient-height exclusions 2517768513499204543224658084332361537432496250104813098857832 and 22957591558816716707950707000483781944639023951603104447352859487. The independent ratio interval widths are below 1.28e-91 and 1.92e-97. Both outputs overlap the stage-68 intervals; four new tests passed. The local interval backend is the compact stage-68 transcription, not a byte-identical checkout. Results rely on the earlier basis and conjugation arguments; no unrestricted rationality result or new Hodge rank. See [stage 72 handoff](docs/handoff-stage72.md) and [saved interval endpoints](docs/stage72-intervals.json).
 
 ## Reproduce
 
