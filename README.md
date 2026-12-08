@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–190)
+## Current result (stages 1–192)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -192,6 +192,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Full connected local arithmetic monodromy via cubic obstruction (stages 187–188):** conditional on stages 121–124, the only possible proper connected irreducible orthogonal subgroup is the Sym^4 SL2 image, which preserves a cubic. Four crystalline flags give 60 constraints on 35 symmetric trilinear coordinates. At p=11 the matrix has rank 35 mod 11; at p=5 it has 34 unit pivots and a nonzero residual pivot mod 25. This rules out the cubic and proves full connected local SO5 at both good ramified lifts, not an ordinary Betti-to-arithmetic comparison. Exact audit PASS, no full regression or rank improvement. See [stage 188 proof](docs/handoff-stage188.md).
 
 - **Maximal local period ideal and simultaneous line coordinates (stages 189–190):** conditional on full local SO5 from stage 188, Galois equivariance and density imply the normalized B_dR comparison matrix is generic over Qpbar on its determinant component, with transcendence degree 10. Every nonzero algebraic scalar pairing with a fixed nonzero etale vector is transcendental. The joint Betti-kernel/de Rham-image map to two projective planes is dominant and gives four algebraically independent local line ratios. A single complex residue-pairing zero would contradict the local result if transferred; no such transfer is proved. Exact illustrative audit PASS, no full regression or rank improvement. See [stage 190 proof](docs/handoff-stage190.md).
+
+- **Formal period independence and one-unipotent zero-transfer test (stages 191–192):** conditional on full local SO5 and standard Nori realization comparisons, the single-motive formal torsor component is the full isometry component, and its 25 matrix entries plus 1 are linearly independent. The fixed rational norm-preserving map U(d,p,q)=(d,p-2d,q+2p+8d) acts on the formal period subspace. At any hypothetical real Hodge double zero the top period of Uv (and every positive power) is strictly nonzero by the moment formula and alpha<-5. Thus preservation of this one scalar zero under U would suffice, but is not proved; formal group action does not imply stability of numerical evaluation kernels. No ordinary rank improvement or full regression; exact audit PASS. See [stage 192 proof](docs/handoff-stage192.md).
 
 ## Reproduce
 
