@@ -1,0 +1,257 @@
+{
+  "status": "PASS_EXACT_FINITE_CHECKS",
+  "pglOrder": 2184,
+  "pslOrder": 1092,
+  "lineStabilizer": 156,
+  "dimension": 12,
+  "pairingChecks": 2184,
+  "order13FixedDimension": 0,
+  "order7Modulo13": 12,
+  "endomorphismDimension": 1,
+  "models": [
+    {
+      "name": "864a1",
+      "local": [
+        {
+          "p": 2,
+          "ef": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        },
+        {
+          "p": 3,
+          "ef": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "p": 7,
+          "ef": [
+            [
+              1,
+              14
+            ]
+          ]
+        },
+        {
+          "p": 13,
+          "ef": [
+            [
+              14,
+              1
+            ]
+          ]
+        }
+      ],
+      "sPrimeCount": 8,
+      "sUnitDimension": 15,
+      "normRank": 3,
+      "normMissing": [
+        7
+      ],
+      "augmentationH1": 12,
+      "evaluationDimension": 8,
+      "evaluationCardinality": "5764801",
+      "brauerSupport": [
+        7,
+        13
+      ],
+      "brauerKernel": 1,
+      "H1DimensionRange": [
+        8,
+        9
+      ]
+    },
+    {
+      "name": "864b1",
+      "local": [
+        {
+          "p": 2,
+          "ef": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        },
+        {
+          "p": 3,
+          "ef": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "p": 7,
+          "ef": [
+            [
+              1,
+              14
+            ]
+          ]
+        },
+        {
+          "p": 13,
+          "ef": [
+            [
+              1,
+              1
+            ],
+            [
+              13,
+              1
+            ]
+          ]
+        }
+      ],
+      "sPrimeCount": 9,
+      "sUnitDimension": 16,
+      "normRank": 3,
+      "normMissing": [
+        7
+      ],
+      "augmentationH1": 13,
+      "evaluationDimension": 9,
+      "evaluationCardinality": "40353607",
+      "brauerSupport": [
+        7
+      ],
+      "brauerKernel": 0,
+      "H1DimensionRange": [
+        9,
+        9
+      ]
+    },
+    {
+      "name": "864c1",
+      "local": [
+        {
+          "p": 2,
+          "ef": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        },
+        {
+          "p": 3,
+          "ef": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "p": 7,
+          "ef": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "p": 13,
+          "ef": [
+            [
+              1,
+              1
+            ],
+            [
+              13,
+              1
+            ]
+          ]
+        }
+      ],
+      "sPrimeCount": 13,
+      "sUnitDimension": 20,
+      "normRank": 4,
+      "normMissing": [],
+      "augmentationH1": 16,
+      "evaluationDimension": 12,
+      "evaluationCardinality": "13841287201",
+      "brauerSupport": [],
+      "brauerKernel": 0,
+      "H1DimensionRange": [
+        12,
+        12
+      ]
+    }
+  ],
+  "scope": "Exact finite module and rank audit using certified upstream class-group bounds; not Selmer or rational point classification"
+}
