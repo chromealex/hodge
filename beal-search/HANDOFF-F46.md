@@ -1,0 +1,3 @@
+# HANDOFF-F46
+
+Handled all seven previously non-forced-good third characteristics with explicit placements absent/A/B/C and r^k coefficient when r|A. Power subgroups at29 rule out every bad placement; fixed witness sieve excludes r=29. For all seven, singleton R_r={31} and r|B impossible; r=37,61,73 require r|A and double support. Combined with F45 ten third primes excluded, twelve remain in 5..101. Exact surviving coefficient tuples in JSON. Still 551/552 directed pairs, no full signature excluded. Exact JS NTT audit and direct spot checks executed; standalone Node/Sage not run; BNF untouched.
