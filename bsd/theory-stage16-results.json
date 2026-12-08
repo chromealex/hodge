@@ -1,0 +1,347 @@
+{
+  "n": 34,
+  "level": 608,
+  "baseLevel": 32,
+  "ell": 19,
+  "field": "Q(i,sqrt(34))",
+  "rows": [
+    {
+      "coefficients": [
+        1,
+        0
+      ],
+      "coordinates": {
+        "X": [
+          "17",
+          "72"
+        ],
+        "YCoefficientOfSqrt34": [
+          "145",
+          "864"
+        ]
+      },
+      "examined": 3,
+      "witness": {
+        "l": 89,
+        "sqrt34": 37,
+        "sqrtMinusOne": 34,
+        "X": 88,
+        "Y": 23,
+        "j": 50,
+        "A": 9,
+        "B": 6,
+        "points": 96,
+        "trace": -6,
+        "discriminantMod19": 3,
+        "cycles": [
+          [
+            0,
+            18,
+            10,
+            11,
+            5,
+            13,
+            9,
+            2,
+            8,
+            3,
+            17,
+            4,
+            16,
+            12,
+            1,
+            14,
+            15,
+            7,
+            6,
+            19
+          ]
+        ],
+        "traceSquaredOverDetMod19": 13
+      },
+      "status": "IRREDUCIBLE"
+    },
+    {
+      "coefficients": [
+        0,
+        1
+      ],
+      "coordinates": {
+        "X": [
+          "225",
+          "136"
+        ],
+        "YCoefficientOfSqrt34": [
+          "5295",
+          "9248"
+        ]
+      },
+      "examined": 1,
+      "witness": {
+        "l": 29,
+        "sqrt34": 11,
+        "sqrtMinusOne": 12,
+        "X": 4,
+        "Y": 15,
+        "j": 15,
+        "A": 8,
+        "B": 15,
+        "points": 32,
+        "trace": -2,
+        "discriminantMod19": 2,
+        "cycles": [
+          [
+            0,
+            5,
+            3,
+            9,
+            4,
+            14,
+            15,
+            8,
+            11,
+            1,
+            10,
+            13,
+            6,
+            7,
+            17,
+            12,
+            18,
+            16,
+            2,
+            19
+          ]
+        ],
+        "traceSquaredOverDetMod19": 8
+      },
+      "status": "IRREDUCIBLE"
+    },
+    {
+      "coefficients": [
+        1,
+        1
+      ],
+      "coordinates": {
+        "X": [
+          "1377",
+          "1568"
+        ],
+        "YCoefficientOfSqrt34": [
+          "-30825",
+          "87808"
+        ]
+      },
+      "examined": 1,
+      "witness": {
+        "l": 29,
+        "sqrt34": 11,
+        "sqrtMinusOne": 12,
+        "X": 7,
+        "Y": 9,
+        "j": 16,
+        "A": 19,
+        "B": 3,
+        "points": 28,
+        "trace": 2,
+        "discriminantMod19": 2,
+        "cycles": [
+          [
+            0,
+            14,
+            16,
+            10,
+            15,
+            5,
+            4,
+            11,
+            8,
+            18,
+            9,
+            6,
+            13,
+            12,
+            2,
+            7,
+            1,
+            3,
+            17,
+            19
+          ]
+        ],
+        "traceSquaredOverDetMod19": 8
+      },
+      "status": "IRREDUCIBLE"
+    },
+    {
+      "coefficients": [
+        1,
+        -1
+      ],
+      "coordinates": {
+        "X": [
+          "907137",
+          "123008"
+        ],
+        "YCoefficientOfSqrt34": [
+          "217118055",
+          "61011968"
+        ]
+      },
+      "examined": 1,
+      "witness": {
+        "l": 29,
+        "sqrt34": 11,
+        "sqrtMinusOne": 12,
+        "X": 7,
+        "Y": 20,
+        "j": 18,
+        "A": 4,
+        "B": 22,
+        "points": 32,
+        "trace": -2,
+        "discriminantMod19": 2,
+        "cycles": [
+          [
+            0,
+            5,
+            3,
+            9,
+            4,
+            14,
+            15,
+            8,
+            11,
+            1,
+            10,
+            13,
+            6,
+            7,
+            17,
+            12,
+            18,
+            16,
+            2,
+            19
+          ]
+        ],
+        "traceSquaredOverDetMod19": 8
+      },
+      "status": "IRREDUCIBLE"
+    },
+    {
+      "coefficients": [
+        3,
+        3
+      ],
+      "coordinates": {
+        "X": [
+          "218606465838908787988393293086817",
+          "1056175276370322050679599306528"
+        ],
+        "YCoefficientOfSqrt34": [
+          "783953526528512637033818477453268628968123050775",
+          "1535037513745870996491903916897271604249275648"
+        ]
+      },
+      "examined": 1,
+      "witness": {
+        "l": 29,
+        "sqrt34": 11,
+        "sqrtMinusOne": 12,
+        "X": 16,
+        "Y": 10,
+        "j": 27,
+        "A": 18,
+        "B": 12,
+        "points": 28,
+        "trace": 2,
+        "discriminantMod19": 2,
+        "cycles": [
+          [
+            0,
+            14,
+            16,
+            10,
+            15,
+            5,
+            4,
+            11,
+            8,
+            18,
+            9,
+            6,
+            13,
+            12,
+            2,
+            7,
+            1,
+            3,
+            17,
+            19
+          ]
+        ],
+        "traceSquaredOverDetMod19": 8
+      },
+      "status": "IRREDUCIBLE"
+    },
+    {
+      "coefficients": [
+        4,
+        4
+      ],
+      "coordinates": {
+        "X": [
+          "1375319947195301906794429610908613316689984232180309603841",
+          "1149909921831176117462443136331658589076764347394160960000"
+        ],
+        "YCoefficientOfSqrt34": [
+          "-99376693993665703697577336827062114589766883628653719488128101838347625846042224848639",
+          "227371062048741868956046835712093841109155491467313138689706495487857667748428032000000"
+        ]
+      },
+      "examined": 1,
+      "witness": {
+        "l": 29,
+        "sqrt34": 11,
+        "sqrtMinusOne": 12,
+        "X": 1,
+        "Y": 11,
+        "j": 15,
+        "A": 8,
+        "B": 15,
+        "points": 32,
+        "trace": -2,
+        "discriminantMod19": 2,
+        "cycles": [
+          [
+            0,
+            5,
+            3,
+            9,
+            4,
+            14,
+            15,
+            8,
+            11,
+            1,
+            10,
+            13,
+            6,
+            7,
+            17,
+            12,
+            18,
+            16,
+            2,
+            19
+          ]
+        ],
+        "traceSquaredOverDetMod19": 8
+      },
+      "status": "IRREDUCIBLE"
+    }
+  ],
+  "certified": 6,
+  "tests": "PASS"
+}
