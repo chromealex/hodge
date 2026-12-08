@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–150)
+## Current result (stages 1–152)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -152,6 +152,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Signed Rodrigues integrals and rational differential reduction (stages 147–148):** beta Rodrigues polynomials annihilate the first n moments in each factor and give an all-orders uniform residual bound ((x/4)^n+x^(2n))/(1-x), including parameter jets by Cauchy. Coprimality of shifted moment factors gives an exact Bezout identity and reduces these residuals to rational linear forms in 1 and the original 25 reciprocal period jets. This is analytic smallness before clearing denominators; arithmetic height, independent evaluated rows, and the passage to the Wronskian triple are unproved. Exact finite audit PASS; no rank improvement or full regression. See [stage 148 proof](docs/handoff-stage148.md).
 
 - **Normalized Bezout operator denominators (stages 149–150):** the Rodrigues factor c_n gives an exact binomial cancellation at the negative Hermite nodes. In the integer-valued Newton basis, the normalized shifted operators U,V modulo epsilon^5 have all-order denominator clearing factors d_(6n)^9 and 6^(6n)*d_(36n)^14, respectively, where d_m=lcm(1,...,m). These exponential bounds precede differential reduction and do not control the final integer coefficient heights, independent evaluated rows, or integer-normalized residuals. Exact audit PASS, no full regression or pointwise rank improvement. See [stage 150 proof](docs/handoff-stage150.md).
+
+- **Divided derivative transport and final exponential clearing bound (stages 151–152):** the explicit Frobenius matrix H has determinant (1-x)^(-5/2). Its Taylor transport gives sufficient divided-derivative denominators 576*6^(6r)*d_(6r)^14*(b-a)^r at x=a/b. Propagation through the normalized Rodrigues–Bezout reduction, shifted tail and rational correction gives a common clearing integer 576*6^(36n)*d_(36n)^28*(b-a)^(5n)*a^n for the 26-value linear forms and their first theta derivatives. Qualitative exponential height follows, but the bound is too large to prove integer smallness and evaluated independence remains open. Exact transport audit PASS; no full regression or pointwise rank improvement. See [stage 152 proof](docs/handoff-stage152.md).
 
 ## Reproduce
 
