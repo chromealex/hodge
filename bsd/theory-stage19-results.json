@@ -1,0 +1,179 @@
+{
+  "jetControls": [
+    {
+      "p": 5,
+      "n": 1,
+      "e": 4,
+      "checked": 24,
+      "predicted": 24,
+      "ambiguous": 0,
+      "zeroModuloP": 0,
+      "certificate": {
+        "p": 5,
+        "d": 2,
+        "homogeneous": [
+          4,
+          2,
+          1
+        ],
+        "roots": [],
+        "allDirections": 6,
+        "anisotropic": true,
+        "maxPossibleTorsionConductorExponent": 0,
+        "onlyTrivialTorsionZeroPossible": true
+      }
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "e": 20,
+      "checked": 600,
+      "predicted": 600,
+      "ambiguous": 0,
+      "zeroModuloP": 0,
+      "certificate": {
+        "p": 5,
+        "d": 2,
+        "homogeneous": [
+          4,
+          2,
+          1
+        ],
+        "roots": [],
+        "allDirections": 6,
+        "anisotropic": true,
+        "maxPossibleTorsionConductorExponent": 0,
+        "onlyTrivialTorsionZeroPossible": true
+      }
+    },
+    {
+      "p": 13,
+      "n": 1,
+      "e": 12,
+      "checked": 168,
+      "predicted": 168,
+      "ambiguous": 0,
+      "zeroModuloP": 0,
+      "certificate": {
+        "p": 13,
+        "d": 2,
+        "homogeneous": [
+          12,
+          2,
+          1
+        ],
+        "roots": [],
+        "allDirections": 14,
+        "anisotropic": true,
+        "maxPossibleTorsionConductorExponent": 0,
+        "onlyTrivialTorsionZeroPossible": true
+      }
+    },
+    {
+      "p": 5,
+      "n": 1,
+      "e": 4,
+      "checked": 24,
+      "predicted": 16,
+      "ambiguous": 8,
+      "zeroModuloP": 8,
+      "certificate": {
+        "p": 5,
+        "d": 2,
+        "homogeneous": [
+          4,
+          0,
+          1
+        ],
+        "roots": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "allDirections": 6,
+        "anisotropic": false,
+        "maxPossibleTorsionConductorExponent": null,
+        "onlyTrivialTorsionZeroPossible": false
+      }
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "e": 20,
+      "checked": 600,
+      "predicted": 400,
+      "ambiguous": 200,
+      "zeroModuloP": 40,
+      "certificate": {
+        "p": 5,
+        "d": 2,
+        "homogeneous": [
+          4,
+          0,
+          1
+        ],
+        "roots": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "allDirections": 6,
+        "anisotropic": false,
+        "maxPossibleTorsionConductorExponent": null,
+        "onlyTrivialTorsionZeroPossible": false
+      }
+    }
+  ],
+  "flatControls": [
+    {
+      "p": 5,
+      "r": 1,
+      "groupOrder": 25,
+      "flatCharacters": 24,
+      "killed": 24,
+      "augmentation": 25,
+      "loss": 2
+    },
+    {
+      "p": 5,
+      "r": 2,
+      "groupOrder": 625,
+      "flatCharacters": 520,
+      "killed": 520,
+      "augmentation": 25,
+      "loss": 2
+    },
+    {
+      "p": 5,
+      "r": 3,
+      "groupOrder": 15625,
+      "flatCharacters": 12600,
+      "killed": 12600,
+      "augmentation": 25,
+      "loss": 2
+    },
+    {
+      "p": 13,
+      "r": 1,
+      "groupOrder": 169,
+      "flatCharacters": 168,
+      "killed": 168,
+      "augmentation": 169,
+      "loss": 2
+    }
+  ],
+  "valuationChecks": 1416,
+  "flatCharacterChecks": 13312,
+  "tests": "PASS",
+  "arithmeticInput": "synthetic series only; no actual two-variable CM Selmer annihilator supplied"
+}
