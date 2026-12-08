@@ -25,3 +25,9 @@ No statement of (B), or of any very-general Hodge-conjecture result for weighted
 2. Flatness of the triple family: hand proof in TRIPLE-FAMILIES.md; no machine check yet.
 3. Torus transport with weights: g in mu_d^6 maps X_{delta t} to X_t with delta = prod g_i^{w_i}; to be written as in paper 1, Lemma 6.3.
 4. Upper bound: Taylor criterion (now independent of Katz); its proof carries over verbatim to weighted monomials.
+
+## Update (assumptions 1, 2 closed by computation; paper2/check_triple.py)
+
+- Flatness: Singular over F_109 (d=9, 26 values of t, 31 branches) and F_181 (d=15, 26 t, 26 branches): regular sequence, degree 27 / 75, saturated.
+- Villaflor at d=9: K = -1/9^7 from plane self-intersection 57; geometric lengths mod 73 and 109 match the formula, including nontrivial plane.triple = 9 and triple.triple' = 243.
+- Decision (user, 2026-12-08): no standalone note; write paper 2 once the two-parameter sextic family reaches 672/672, combined with these pencils.
