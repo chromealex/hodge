@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {budget,level,matrixAudit} from "./relative-return-excursions.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(s=>!/^\d+$/.test(s)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="budget"&&v.length===8)out=budget(Q(v[0],v[1]),Q(v[2],v[3]),Q(v[4],v[5]),v[6],v[7]);
+else if(cmd==="level"&&v.length===4)out=level(Q(v[0],v[1]),Q(v[2],v[3]));
+else if(cmd==="diagnostic"&&v.length===0)out=matrixAudit();
+else throw Error("budget P_NUM P_DEN GAMMA_NUM GAMMA_DEN A_NUM A_DEN B N | level P_NUM P_DEN D_NUM D_DEN | diagnostic");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
