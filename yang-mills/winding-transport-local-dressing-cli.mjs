@@ -1,0 +1,10 @@
+import {constants,budget,fusion,incidence} from "./winding-transport-local-dressing.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(x=>!/^\d+$/.test(x)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="budget"&&v.length===8)out=budget(v[0],v[1],[v[2],v[3]],v[4],v[5],[v[6],v[7]]);
+else if(cmd==="constants"&&v.length===2)out=constants(...v);
+else if(cmd==="incidence"&&v.length===4)out=incidence(...v);
+else if(cmd==="fusion"&&!v.length)out=fusion();
+else throw Error("budget L AREA T_NUM T_DEN VERIFIED_LAMBDA VERIFIED_M KAPPA_NUM KAPPA_DEN | constants VERIFIED_LAMBDA VERIFIED_M | incidence SX SY JX JY | fusion");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
