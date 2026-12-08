@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "unitTests": 3196,
+  "localSplitFixtures": 180,
+  "integralBasisPatterns": 148,
+  "carryTests": 78788,
+  "finiteLocalFixtures": 30,
+  "example": {
+    "p": 5,
+    "q": 3,
+    "D": 242,
+    "b": 1,
+    "z": 1,
+    "a": 3,
+    "linearValuation": 4,
+    "cyclotomicValuation": 1
+  },
+  "results": [
+    {
+      "q": 3,
+      "unitResidues": 6,
+      "qPowerUnitResidues": 2,
+      "integralBasisPatterns": 2
+    },
+    {
+      "q": 5,
+      "unitResidues": 20,
+      "qPowerUnitResidues": 4,
+      "integralBasisPatterns": 4
+    },
+    {
+      "q": 7,
+      "unitResidues": 42,
+      "qPowerUnitResidues": 6,
+      "integralBasisPatterns": 6
+    },
+    {
+      "q": 11,
+      "unitResidues": 110,
+      "qPowerUnitResidues": 10,
+      "integralBasisPatterns": 10
+    },
+    {
+      "q": 13,
+      "unitResidues": 156,
+      "qPowerUnitResidues": 12,
+      "integralBasisPatterns": 12
+    },
+    {
+      "q": 17,
+      "unitResidues": 272,
+      "qPowerUnitResidues": 16,
+      "integralBasisPatterns": 16
+    },
+    {
+      "q": 19,
+      "unitResidues": 342,
+      "qPowerUnitResidues": 18,
+      "integralBasisPatterns": 18
+    },
+    {
+      "q": 23,
+      "unitResidues": 506,
+      "qPowerUnitResidues": 22,
+      "integralBasisPatterns": 22
+    },
+    {
+      "q": 29,
+      "unitResidues": 812,
+      "qPowerUnitResidues": 28,
+      "integralBasisPatterns": 28
+    },
+    {
+      "q": 31,
+      "unitResidues": 930,
+      "qPowerUnitResidues": 30,
+      "integralBasisPatterns": 30
+    }
+  ]
+}
