@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {plan,localBuffer,localTaylor,endpointAudit,exteriorObstruction} from "./local-positive-moments.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="plan"&&v.length>=4)out=plan(Q(v[0],v[1]),v.slice(4),v[2],v[3]);
+else if(cmd==="buffer"&&v.length>=3)out=localBuffer(Q(v[0],v[1]),v.slice(3),v[2]);
+else if(cmd==="taylor"&&v.length===6)out=localTaylor(Q(v[0],v[1]),v[2],v[3],v[4],v[5]);
+else if(cmd==="audit"&&(v.length===0||v.length===4))out=v.length?endpointAudit(Number(v[0]),Number(v[1]),Q(v[2],v[3])):endpointAudit();
+else if(cmd==="obstruction"&&v.length===2)out=exteriorObstruction(Q(...v));
+else throw Error("plan BETA_NUM BETA_DEN J LAG [COMPONENT_SIZES...] | buffer BETA_NUM BETA_DEN J [COMPONENT_SIZES...] | taylor BETA_NUM BETA_DEN LINKS N LAG J | audit [N LAG BOND_NUM BOND_DEN] | obstruction R_NUM R_DEN");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));

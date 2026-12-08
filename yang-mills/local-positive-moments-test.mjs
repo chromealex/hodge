@@ -1,0 +1,24 @@
+import {Q,cmp} from "./two-plaquettes.mjs";
+import {rat,nn,pos,count,ceilQ,ceilLog2,sum,geometry,localBuffer,localTaylor,relativeProduct,plan,verifyPlan,bond,law,endpointAudit,exteriorObstruction} from "./local-positive-moments.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n);
+ T("geometry counts touched components",()=>geometry([1n,2n,3n]).links===6n&&geometry([1n,2n,3n]).largest===3n);
+ T("no hidden variables",()=>localBuffer(o,[],4n).buffer===1n);
+ T("same component sizes same window",()=>localBuffer(o,[1n,1n],4n).buffer===localBuffer(o,[1n,1n],4n).buffer);
+ T("buffer grows logarithmically in component count",()=>{const a=localBuffer(o,[1n],4n),b=localBuffer(o,Array(16).fill(1n),4n);return b.marginExponent===a.marginExponent&&b.dampingBits-a.dampingBits===4n});
+ T("larger component costs more",()=>localBuffer(o,[2n],4n).marginExponent>localBuffer(o,[1n],4n).marginExponent);
+ T("symbolic large beta",()=>localBuffer(Q(10000n),[1n],4n).buffer===null);
+ T("local polynomial factor count",()=>localTaylor(o,2n,3n,4n,5n).terms===108n);
+ T("local polynomial cutoff",()=>localTaylor(Q(10n),2n,3n,4n,5n).firstOmittedDegree===160n);
+ T("no local factors",()=>localTaylor(o,0n,2n,1n,3n).terms===0n);
+ T("relative multiplication",()=>{const c=relativeProduct(3n,3n);return eq(c.lower,Q(49n,64n))&&eq(c.upper,Q(81n,64n))&&eq(c.relativeError,Q(17n,64n))});
+ T("plan replay",()=>{const c=plan(o,[1n,1n],4n,3n);return verifyPlan(o,[1n,1n],4n,3n,c)&&c.localPolynomial.terms>0n});
+ T("tampering rejected",()=>{const c=plan(o,[1n],4n,3n);c.fullYangMillsGapCertified=true;return !verifyPlan(o,[1n],4n,3n,c)});
+ T("inhomogeneous conditional comparison",()=>endpointAudit(4,2).verified);
+ T("longer core",()=>endpointAudit(3,5,Q(3n,2n)).verified);
+ T("one boundary step",()=>endpointAudit(1,1,Q(3n)).verified);
+ T("independent temporal bond",()=>eq(endpointAudit(3,2,o).observedRatioUpper,o));
+ T("actual endpoint ratio improves with buffer",()=>cmp(endpointAudit(8,2).observedRatioUpper,endpointAudit(1,2).observedRatioUpper)<0);
+ T("exact hidden reference may coexist with tiny deficit",()=>eq(exteriorObstruction(Q(999999n,1000000n)).fullDeficit,Q(1n,1000000n)));
+ T("invalid inputs",()=>[()=>localBuffer(z,[1n],1n),()=>localBuffer(o,[0n],1n),()=>localTaylor(o,1n,0n,1n,1n),()=>relativeProduct(0n,1n),()=>exteriorObstruction(o)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
