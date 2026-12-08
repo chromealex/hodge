@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–154)
+## Current result (stages 1–156)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -156,6 +156,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Divided derivative transport and final exponential clearing bound (stages 151–152):** the explicit Frobenius matrix H has determinant (1-x)^(-5/2). Its Taylor transport gives sufficient divided-derivative denominators 576*6^(6r)*d_(6r)^14*(b-a)^r at x=a/b. Propagation through the normalized Rodrigues–Bezout reduction, shifted tail and rational correction gives a common clearing integer 576*6^(36n)*d_(36n)^28*(b-a)^(5n)*a^n for the 26-value linear forms and their first theta derivatives. Qualitative exponential height follows, but the bound is too large to prove integer smallness and evaluated independence remains open. Exact transport audit PASS; no full regression or pointwise rank improvement. See [stage 152 proof](docs/handoff-stage152.md).
 
 - **Direct pole-shift telescoping (stages 153–154):** a descending partial-fraction recurrence reduces the signed Rodrigues remainders directly to a degree-four operator and rational boundary, avoiding high-order divided derivatives. Balanced factorial ratios and local Taylor weights give a sufficient clearing factor 6^(6n+5)*a^n*d_(6n)^15 at x=a/b, with an additional 6^5*(b-a) for first theta derivatives. This improves the previous bound substantially but does not establish arithmetic smallness, independent evaluated rows, or pointwise Hodge rank. Exact audit PASS; no full regression. See [stage 154 proof](docs/handoff-stage154.md).
+
+- **Sharp Rodrigues saddle rate and actual boundary denominator obstruction (stages 155–156):** the positive base residual has nth-root limit ((1-sqrt(1-x^(1/5)))/(1+sqrt(1-x^(1/5))))^5. The pole-shift boundary admits a binomial expression whose 2- and 3-adic valuations on n=1+6^m imply an actual denominator lower rate at least 6^6. At x=27/125 this overwhelms the exact analytic decay along that subsequence for every clearing integer of the specified representation; at x=8/1331 the lower bound is inconclusive. No general obstruction to other subsequences or constructions, evaluated independence, or rank improvement. Exact audit PASS; no full regression. See [stage 156 proof](docs/handoff-stage156.md).
 
 ## Reproduce
 
