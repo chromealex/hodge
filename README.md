@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–268)
+## Current result (stages 1–270)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -260,6 +260,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Normalized radical first-jet criterion (stages 265–266):** horizontality makes rho a valid local coordinate at the marked points, and the logarithmic slope H=d log|t|/d rho recovers the normalized plane up to a quadratic extension. The exact square test (sqrt(3)*sigma)^2=(kH+288rho)^2/(16*(kH^2+576rho H-288)) shows rational descent requires rational rho and H of degree <=2; a rational H also requires the indicated rational-square condition. No special-value degree lower bound or rank improvement; exact audit PASS. See [stage 266 handoff](docs/handoff-stage266.md).
 
 - **Fixed-shift auxiliary irrationality (stages 267–268):** Fischler–Rivoal's pointwise G-value theorem applies to the reciprocal hypergeometric f at both marked x. An exact shift recurrence reduces all shifted integration depths <=S to the n=1 tower plus five derivative values, giving a logarithmically growing dimension for that single tower and infinitely many irrational normalized auxiliary values at each point. No specified Hodge coefficient is proved irrational and no rank improvement follows. Exact recurrence audit PASS. See [stage 268 handoff](docs/handoff-stage268.md).
+
+- **Infinite-pole depth obstruction (stages 269–270):** the specialized auxiliary tower has genuine poles at every positive integer in its depth generating function. The actual beta-log Hodge moment generating function has noncanceling simple poles at l/6+n, and any nonzero candidate polynomial weighting preserves infinitely many poles. Hence neither tower admits an eventual polynomial-coefficient linear depth recurrence, including the even Hodge moments. This rules out that propagation mechanism, not rational Hodge descent itself. Exact audit PASS; no rank improvement. See [stage 270 handoff](docs/handoff-stage270.md).
 
 ## Reproduce
 
