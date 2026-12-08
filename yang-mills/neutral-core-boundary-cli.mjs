@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {budget,profileBudget,tangentAudit} from "./neutral-core-boundary.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(s=>!/^\d+$/.test(s)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="budget"&&v.length===7)out=budget(Q(v[0],v[1]),v.slice(2,5),Number(v[5]),v[6]);
+else if(cmd==="profile"&&v.length===8)out=profileBudget(v.slice(0,3),Number(v[3]),v[4],v[5],Q(v[6],v[7]));
+else if(cmd==="tangent"&&v.length===4)out=tangentAudit(Q(v[0],v[1]),Q(v[2],v[3]));
+else throw Error("budget BETA_NUM BETA_DEN L0 L1 L2 AXIS B | profile L0 L1 L2 AXIS B T EXCESS_NUM EXCESS_DEN | tangent DELTA_NUM DELTA_DEN Y_NUM Y_DEN");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
