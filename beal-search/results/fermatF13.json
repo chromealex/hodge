@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "primeBound": 199,
+  "signatures": [
+    [
+      3,
+      5,
+      7
+    ],
+    [
+      3,
+      5,
+      11
+    ],
+    [
+      3,
+      7,
+      13
+    ],
+    [
+      5,
+      7,
+      11
+    ],
+    [
+      3,
+      4,
+      13
+    ],
+    [
+      4,
+      5,
+      7
+    ]
+  ],
+  "primeSignatureCases": 264,
+  "ratiosChecked": 24804,
+  "twistWitnesses": 33072,
+  "traceChecks": 33072,
+  "nonCoprimeRatioFailures": 1802
+}
