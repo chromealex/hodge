@@ -327,6 +327,7 @@ Self-contained scripts that do not import the stage code:
 - [TRIPLE-FAMILIES.md](verification/TRIPLE-FAMILIES.md): new candidate complete cases, the pencils (9; 2,2,2,1,1,1) and (15; 4,4,4,1,1,1): persistent 72 and 144 classes, all covered by one explicit triple family.
 - [SYMMETRIC-FAMILIES.md](verification/SYMMETRIC-FAMILIES.md): bounds on persistent Hodge classes for sextic families with a diagonal symmetry group; cyclic symmetry gives none, and the 20 exact families with classes are all of join type.
 - [PERSISTENCE.md](verification/PERSISTENCE.md): elementary exact criterion for persistent Hodge classes of any monomial deformation of a Fermat hypersurface (Taylor expansion of periods). Replaces the Katz argument and settles the blocks marked unresolved.
+- [MULTI-FAMILIES.md](verification/MULTI-FAMILIES.md): Dwork families I, II, C extended to 2- and 3-parameter sextic families (covered 360/672 and 108/540).
 - [CYCLE-SPAN.md](verification/CYCLE-SPAN.md): families I, II, C reach exactly the 1170 persistent Fermat characters (90+720+360) and nothing else; type-C rank two re-derived over Q(t) at every smooth t.
 
     cd verification && python3 -m unittest -v
