@@ -1,0 +1,21 @@
+import {Q,add,sub,mul,div,cmp,pow,neg,min,max,serialize} from "./two-plaquettes.mjs";
+import {rat,nn,pos,unit,count,sum,tail,energyBand,fromRate,weightedBand,mixedBand,clusterBand,rowBridge,verifyWeighted,twoState,tiltedTwoState} from "./spectral-exceptional.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,S=[4n,4n,4n],b=Q(100000n),a=Q(1n,1000n),E=Q(1n);
+ T("path rate minus physical energy",()=>eq(fromRate(Q(10n),Q(1n,2n),Q(2n),2n).rateLower,Q(8n)));
+ T("trivial if band too high",()=>eq(fromRate(Q(1n),Q(1n),Q(2n)).upper,Q(1n)));
+ T("strict band exclusion arithmetic",()=>rowBridge(Q(1n,2n),Q(1n,10n),Q(3n,4n)).excludesBand);
+ T("equality not exclusion",()=>!rowBridge(Q(1n,2n),Q(1n,2n),Q(3n,4n)).excludesBand);
+ T("weighted actual band certificate",()=>{const c=weightedBand(b,S,Q(1n),Q(1n),a,E);return c.nontrivial&&c.actualWilsonBound&&verifyWeighted(b,S,Q(1n),Q(1n),a,E,1n,c)});
+ T("weighted threshold zero trivial",()=>eq(weightedBand(b,S,Q(1n),Q(0n),a,E).upper,Q(1n)));
+ T("physical time powers carry energy charge",()=>{const c=weightedBand(b,S,Q(1n),Q(1n),a,E,1000n);return eq(c.timeEnergy,Q(1n))});
+ T("mixed threshold sums",()=>{const c=mixedBand(b,S,[Q(1n),Q(1n),Q(0n)],a,E);const d=mixedBand(b,S,[Q(1n)],a,E);return eq(c.R,mul(Q(2n),d.R))});
+ T("cluster costs root union",()=>{const c=clusterBand(b,S,Q(1n),4n,a,E),d=clusterBand(b,S,Q(1n),4n,a,E,true);return cmp(c.rawRate,d.rawRate)>0&&d.nontrivial});
+ T("volume symbolic rooted",()=>clusterBand(b,[10n**20n,10n**20n,10n**20n],Q(1n),10n,a,E).nontrivial);
+ T("probability alone insufficient",()=>{const c=twoState(Q(1n,1000000n),Q(999999n,1000000n),20);return cmp(c.centeredMass,Q(99n,100n))>0&&cmp(c.stay,Q(99n,100n))>0});
+ T("rapid exit excludes concentration in toy",()=>{const c=twoState(Q(1n,100n),Q(1n,2n),3);return c.verified&&eq(c.history,mul(Q(1n,100n),pow(c.stay,2)))});
+ T("tilted moment comparison",()=>tiltedTwoState(Q(1n,10n),Q(3n,4n),Q(100n)).verified);
+ T("large exponent safe",()=>fromRate(Q(10n**30n),a,E).upper[0]>0n);
+ T("tampering rejected",()=>{const c=weightedBand(b,S,Q(1n),Q(1n),a,E);c.physicalGapCertified=true;return !verifyWeighted(b,S,Q(1n),Q(1n),a,E,1n,c)});
+ T("invalid inputs rejected",()=>[()=>fromRate(Q(-1n),a,E),()=>fromRate(Q(1n),Q(0n),E),()=>weightedBand(b,S,Q(-1n),Q(1n),a,E),()=>mixedBand(b,S,[Q(3n)],a,E),()=>clusterBand(b,S,Q(3n),1n,a,E),()=>clusterBand(b,S,Q(1n),193n,a,E),()=>rowBridge(Q(2n),Q(0n),Q(0n))].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
