@@ -1,0 +1,55 @@
+# BSD — anabelian lifting obstruction via Betts–Stix finiteness
+
+Follow-up to theory-stage30-anabelian-audit.md at 1ce23fcd. The purpose is to test a specific attempted escape from the abelian genus-one section problem: lift a locally geometric section to a punctured curve and use a ramified cover with smooth projective compactification of genus at least two. We obtain a general obstruction to a universal locally geometric lifting principle. This is a deduction from an existing finiteness theorem and elementary section/covering arguments, not a proof of rational origin of Kato's class, of Sha finiteness, or of BSD. No originality claim is made. No numerical experiment or machine-formalized proof was performed.
+
+## 1. Published input, and why the base must remain Q
+
+L. A. Betts and J. Stix, Galois sections and p-adic period mappings, Annals of Mathematics 201 (2025), 79–166, DOI 10.4007/annals.2025.201.1.2, https://annals.math.princeton.edu/2025/201-1/p02 . The published abstract and publication metadata were checked. Definition 1.1 and Theorem A of the author preprint https://arxiv.org/pdf/2204.13674 (page 1, PDF index 0) were read and visually inspected. A Selmer section here means a section whose local restrictions come from local points at every place. For a smooth projective geometrically connected curve Y of genus at least two over a number field containing no CM subfield, the set of possible local points induced by its Selmer sections is finite at every finite place.
+
+We use only that theorem, not a claim that every Selmer section comes from a rational point. In particular it applies over Q even when the elliptic curve in our problem has complex multiplication. It does NOT give the stated all-place finiteness over Q(i), since that base contains a CM subfield. All auxiliary hyperbolic curves below are over Q.
+
+N. Borne, M. Emsalem and J. Stix, Lifting Galois sections along torsors, Math. Nachr. 288 (2015), 1939–1951, DOI 10.1002/mana.201400251, https://arxiv.org/abs/1301.4429 . Abstract checked again. The theorem on complements of torsion packets lifts to a cuspidally central quotient. It does not assert a locally geometric lift to the full group. Nothing below contradicts that published result.
+
+## 2. A whole profinite family of locally geometric sections of a genus-one torsor
+
+Let C/Q be a smooth projective genus-one torsor under E/Q, and suppose rank E(Q)>0. Assume C has at least one Selmer section s_0; this is conditional on a nonzero divisible Sha element in the construction of the preceding note, but the following statement also applies to the actual curve C=E, where the origin supplies s_0. Let P in E(Q) have infinite order.
+
+Write G=Gal(Qbar/Q), T=lim_N E[N] for the full Tate module, and Pi=pi_1(C). The geometric fundamental group is abelian and canonically T. The section s_0 gives a split presentation of Pi as T semidirect G. A continuous cocycle c_P in Z^1(G,T) is obtained from a compatible system of N-division points of P; it represents the full Kummer class of P. For every a in Zhat=lim_N Z/N, the formula
+
+    s_a(g) = (a*c_P(g),g)
+
+in this split presentation defines another continuous section. Locally at a finite place v, choose x_v in C(Q_v) inducing the restriction of s_0. The compact p-adic Lie group E(Q_v) is profinite, so n -> nP extends continuously to Zhat -> E(Q_v); denote the extension by a -> aP. Naturality of the Kummer map and its finite-level reductions show that s_a at v is the section of x_v+aP, using compatible sign conventions for the action of T. Equivalently, both have the same Kummer cocycle class at every finite level, and the compatible comparison on T follows by compactness of the finite sets of conjugators (or the inverse-limit cohomology exact sequence, with the finite H^0 groups satisfying Mittag–Leffler). At the real place use the component group of E(R), of order at most two: the same Kummer comparison gives a point in the corresponding component. Multiplication by N on the identity component is surjective, so the component determines this local Kummer comparison. Thus all s_a are Selmer sections of C.
+
+Fix a finite place v. The image of a -> aP is the compact closure of ZP in E(Q_v), an infinite group, because P remains nontorsion under the injection E(Q)->E(Q_v). In fact it contains an open one-dimensional p-adic subgroup: a nonzero integer multiple of P belongs to a sufficiently small formal logarithm neighborhood, and its multiples have closure a nonzero Z_p-line under the local logarithm. In particular the localization of the s_a contains a p-adic open subset of C(Q_v). Each fiber of a -> x_v+aP in Zhat is either empty or a coset of a closed non-open subgroup, hence nowhere dense. These facts do not require any assertion about the global Mordell–Weil origin of s_0.
+
+## 3. Countable obstruction to lifting through projective hyperbolic geometry
+
+Fix a finite place v of Q. Consider every pair (Y,f) with Y/Q smooth projective geometrically connected of genus >=2 and f:Y->C a Q-morphism. It suffices to take one representative of each isomorphism class of pairs. There are only countably many such pairs, because varieties and morphisms of finite type over the countable field Q have finite algebraic descriptions. By Betts–Stix, for each Y the set loc_v(Sec_Sel(Y/Q)) is finite. Thus
+
+    B_v = union_(Y,f) f(loc_v(Sec_Sel(Y/Q)))
+
+is countable. If a section of C is the pushforward of a Selmer section of any such Y, its local point at v lies in B_v. This follows by functoriality and the injectivity of the point-Kummer map over the nonarchimedean local field (intersection of N E(Q_v) is zero).
+
+By section 2 the set of a in Zhat with loc_v(s_a) in B_v is a countable union of closed nowhere dense sets. The Baire category theorem for the compact metrizable group Zhat shows that its complement is dense and nonempty. For every a in that complement the Selmer section s_a has no Selmer lift through any smooth projective hyperbolic curve Y/Q mapping to C. This does not say that no section of C lifts, and does not rule out a lift that is not locally geometric.
+
+## 4. Consequence for any fixed punctured genus-one curve
+
+Let D be any nonempty finite reduced Q-divisor on C and U=C minus D. The assertion that every Selmer section of C whose local points avoid D has a locally geometric lift to the full pi_1(U) is false, under the assumptions of section 2. We prove this with the preceding countability argument.
+
+First refine the choice of a: for each finite place w exclude the finite subset D(Q_w) from the possible loc_w(s_a). Its inverse image under the translation map is nowhere dense, by section 2. There are countably many finite places, so together with the bad set of section 3 these are still a meagre set in Zhat. Choose a outside their union. At the real place, choose a point in the indicated connected component avoiding the finite set D(R); this is possible because each component of the smooth real genus-one curve is one-dimensional. The selected section has local representatives in U at every place.
+
+Suppose it admits a lift t:G->pi_1(U) which is itself locally geometric at all places, with actual points in U(Q_w). We show that this would give a projective hyperbolic Selmer lift of s_a, contrary to its selection.
+
+Write Delta=pi_1(U_Qbar). It is a finitely generated free profinite group of rank r+1, where r is the number of geometric punctures. Its inertia at a puncture contains a nonidentity element: for r>=2 one can choose an inertia loop among the free generators, and for r=1 the loop is the inverse commutator of the two surface generators, which is nontrivial in a finite nonabelian quotient. Choose a characteristic open subgroup K_0 of Delta omitting such an inertia element. This exists because Delta is profinite and finitely generated: first separate the element in a finite quotient, then intersect all open subgroups of index at most the index of its kernel. There are finitely many such subgroups, as each corresponds to a finite permutation representation and a finitely generated profinite group has only finitely many homomorphisms to a fixed finite group. The resulting subgroup is characteristic and still omits the element.
+
+The split presentation pi_1(U)=Delta semidirect t(G) makes H=K_0 semidirect t(G) an open subgroup of finite index surjecting to G. It defines a geometrically connected finite etale cover U'->U, and t lifts to a section of pi_1(U'). The geometric cover has nontrivial ramification at at least one puncture after compactifying (the omitted inertia element acts nontrivially in Delta/K_0). The smooth projective compactification Y/Q therefore has genus >=2 by Riemann–Hurwitz: the degree contribution from the genus-one target is zero and the ramification contribution is positive.
+
+At each place w, the restriction of t is conjugate to the section of some u_w in U(Q_w). Since the coset corresponding to H is fixed by t(G_w), the finite etale fiber of U' above u_w has a Q_w-point giving the lifted local section. More explicitly, after the conjugacy identifying t|G_w with the point section, that coset corresponds to a fixed geometric point of the fiber. Its point section in pi_1(U') has the same restricted conjugacy class as the lift. The pushforward to the compactification is consequently a Selmer section of Y. Its further pushforward to C along Y->C is s_a, contradicting section 3.
+
+We conclude that there are Selmer sections of C with local representatives away from all punctures that cannot lift to locally geometric sections of U. This is a strict obstruction to the proposed universal lifting principle. It already holds unconditionally for C=E with rank E(Q)>0, and conditionally for the nontrivial torsors of the prior note if their locally geometric section exists. We have not proved that the particular initial section s_0 of the prior note cannot lift, nor that it has no arbitrary non-locally-geometric lift. The result also says nothing about lifting to the cuspidally central quotient.
+
+## 5. Disposition
+
+The previous idea was to use the published central-quotient lift and then obtain a full locally geometric section of a punctured genus-one curve, to reduce to a hyperbolic section problem. The theorem in section 4 shows that the universal form of this proposed repair is impossible, not just missing from the literature. A selective construction using special arithmetic properties of a particular section is logically still possible, but no such property or construction has been established here.
+
+This is a negative feasibility result. It cannot exclude a copy of Q/Z in Sha(E/Q), because the same obstruction to general lifting occurs even on elliptic curves with rational points. It does not prove that the locally geometric sections of a nontrivial torsor are impossible. The key arithmetic statement and the restricted rank-two converse remain open. No new proof milestone is declared. The stop rule of theory-stage30.md remains in force: without independent new arithmetic input, further reformulations are not progress toward proving BSD.
