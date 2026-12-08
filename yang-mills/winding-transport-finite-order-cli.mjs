@@ -1,0 +1,11 @@
+import {local,recurrence,budget,cubicCenter,spectralRatioAudit,parityAudit} from "./winding-transport-finite-order.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(x=>!/^\d+$/.test(x)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="local"&&v.length===3)out=local(v[0],[v[1],v[2]]);
+else if(cmd==="recurrence"&&v.length>0&&v.length%2===0)out=recurrence(Array.from({length:v.length/2},(_,i)=>[v[2*i],v[2*i+1]]));
+else if(cmd==="cubic"&&v.length===3)out=cubicCenter(v[0],[v[1],v[2]]);
+else if(cmd==="budget3"&&v.length===12)out=budget(v[0],v[1],[v[2],v[3]],[[v[4],v[5]],[v[6],v[7]],[v[8],v[9]]],[v[10],v[11]],cubicCenter(v[0],[v[2],v[3]]));
+else if(cmd==="diagnostics"&&!v.length)out={ratios:spectralRatioAudit(),parity:parityAudit()};
+else throw Error("local J B_NUM B_DEN | recurrence B_NUM B_DEN ... | cubic L T_NUM T_DEN | budget3 L AREA T_NUM T_DEN C1_NUM C1_DEN C2_NUM C2_DEN C3_NUM C3_DEN B_NUM B_DEN | diagnostics");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
