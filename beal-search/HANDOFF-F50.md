@@ -1,0 +1,3 @@
+# HANDOFF-F50
+
+F44/F49 -> single symplectic X_E0(7) genus-three quartic, explicit Fisher covariants and exact j-map. Symbolic verification via Python/SymPy PASS. Uniform divisibility 2^59*31^44 | H and primitive coordinate height >=236904986126 in the raw model. Faltings gives non-effective finiteness of possible triples and third exponents under the exact F44 hypotheses, not their elimination. No new exclusions; 551/552 pairs, five bounded r, 35 tuples. No rank computation, no complete point set. Next: certified Jacobian rank/descent and rational point determination, then exact j filters; avoid raising auxiliary prime bounds without a new argument. Reproduce: python3 beal-search/verifyF50.py (requires SymPy). Mac BNF untouched.
