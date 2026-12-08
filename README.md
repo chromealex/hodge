@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–204)
+## Current result (stages 1–206)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -206,6 +206,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Polarization identities and the reduced logarithmic field (stages 201–202):** the inverse Gram matrix of the logarithmic basis gives d=-6b^2, g=3f^2/4-3b, h=-12bf, so the stage-200 field is Qbar(u,b,f). The necessary quartic collapses to 3W^2+(30+12alpha)W-(161+60alpha+24beta)=0 for W=(m^2+fm-b)/pi^2; its discriminant is 48 Q_*(1,alpha,beta). Joint geometric SO5 times additive logarithm monodromy proves functional independence of u,b,c,f,ell_0 over C(x), not pointwise independence. No degree lower bound at the marked values or rank improvement; exact audit PASS, no full regression. See [stage 202 proof](docs/handoff-stage202.md).
 
 - **Spinor chart and global differential behavior of W (stages 203–204):** an explicit Veronese chart of the maximal isotropic plane gives W=-2a and its second quadratic root W2=4tau/r. Rationality of the Hodge line is equivalent to rationality of their sum and product. Horizontality gives a'=-mu*r', 2tau'=r*a'-a*r', with r'>0 globally by second-jet independence; hence W_L>0 and W>5+8sqrt(3)/3 on the ordinary real interval. No arithmetic spin comparison, specialized degree lower bound or rank improvement; exact audit PASS. See [stage 204 proof](docs/handoff-stage204.md).
+
+- **Scalar spin ratios and nonlinear equation (stages 205–206):** using the previously verified Yang exterior-square operator, identify the stage-204 projective spinor chart with ratios of four scalar solutions via the common-factor line of the primitive wedge plane. W=-2*y1/y0 satisfies an explicit nonzero determinant differential equation of order at most seven over Q(x), with formal witness determinant 2625. Full projective symplectic monodromy implies infinite-dimensional span of branches and hence non-D-finiteness of W itself. No arithmetic normalization of the spin basis, special-value degree lower bound or rank improvement; exact audit PASS, no full regression. See [stage 206 proof](docs/handoff-stage206.md).
 
 ## Reproduce
 
