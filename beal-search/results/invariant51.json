@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "exactMatrixIdentities": 4,
+  "dimensionProfiles": 39,
+  "localDefect": 2,
+  "sufficientBaseSelmerDimension": 4,
+  "numericalBaseSelmerComputed": false,
+  "threshold": [
+    {
+      "baseSelmerDimension": 0,
+      "newUpperRankBound": 4,
+      "sufficient": true
+    },
+    {
+      "baseSelmerDimension": 1,
+      "newUpperRankBound": 6,
+      "sufficient": true
+    },
+    {
+      "baseSelmerDimension": 2,
+      "newUpperRankBound": 8,
+      "sufficient": true
+    },
+    {
+      "baseSelmerDimension": 3,
+      "newUpperRankBound": 10,
+      "sufficient": true
+    },
+    {
+      "baseSelmerDimension": 4,
+      "newUpperRankBound": 12,
+      "sufficient": true
+    },
+    {
+      "baseSelmerDimension": 5,
+      "newUpperRankBound": 14,
+      "sufficient": false
+    },
+    {
+      "baseSelmerDimension": 6,
+      "newUpperRankBound": 16,
+      "sufficient": false
+    },
+    {
+      "baseSelmerDimension": 7,
+      "newUpperRankBound": 18,
+      "sufficient": false
+    },
+    {
+      "baseSelmerDimension": 8,
+      "newUpperRankBound": 20,
+      "sufficient": false
+    },
+    {
+      "baseSelmerDimension": 9,
+      "newUpperRankBound": 22,
+      "sufficient": false
+    },
+    {
+      "baseSelmerDimension": 10,
+      "newUpperRankBound": 24,
+      "sufficient": false
+    },
+    {
+      "baseSelmerDimension": 11,
+      "newUpperRankBound": 26,
+      "sufficient": false
+    },
+    {
+      "baseSelmerDimension": 12,
+      "newUpperRankBound": 28,
+      "sufficient": false
+    }
+  ]
+}
