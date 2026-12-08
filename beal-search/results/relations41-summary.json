@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "scan": {
+    "coefficientBound": 4,
+    "dValues": [
+      1,
+      2
+    ],
+    "primeBound": 100000,
+    "testedPerModel": 12497
+  },
+  "models": {
+    "864a1": {
+      "accepted": 21,
+      "goodPrimeLabels": 21,
+      "stage39CandidateAppended": true,
+      "supportRank": 8,
+      "coefficientKernelDimension": 14,
+      "combinedRank": 9,
+      "ordinaryObstructionRank": 1,
+      "newObstructionRank": 0,
+      "fullOutputSha256": "7c8bf3b7aa0090ef296006c38282c178fb49fb70381ae5e627f3d86d5970f268"
+    },
+    "864b1": {
+      "accepted": 21,
+      "goodPrimeLabels": 18,
+      "stage39CandidateAppended": true,
+      "supportRank": 8,
+      "coefficientKernelDimension": 14,
+      "combinedRank": 9,
+      "ordinaryObstructionRank": 1,
+      "newObstructionRank": 0,
+      "fullOutputSha256": "4e3e9eb60845ec161684bd004840206331b5b6d7a21a8189a89248306079359a"
+    },
+    "864c1": {
+      "accepted": 23,
+      "goodPrimeLabels": 21,
+      "stage39CandidateAppended": true,
+      "supportRank": 11,
+      "coefficientKernelDimension": 13,
+      "combinedRank": 11,
+      "ordinaryObstructionRank": 0,
+      "newObstructionRank": 0,
+      "fullOutputSha256": "6bf4c03405ceb0a99945165951d3183d50bb46023c0a13a786ba20e50afff132"
+    }
+  },
+  "independentNormDeterminants": 65,
+  "dyadicPrecision": [
+    16,
+    18
+  ],
+  "triadicPrimaryPrecision": [
+    24,
+    30,
+    30
+  ],
+  "triadicReplayPrecision": [
+    28,
+    34,
+    34
+  ],
+  "classRankCertified": false,
+  "selmerTargetReached": false
+}
