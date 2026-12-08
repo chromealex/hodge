@@ -1,0 +1,5 @@
+import {Q,add,sub,mul,div,cmp,pow,min,max,serialize} from "./two-plaquettes.mjs";
+export function transferError(e,M){if(cmp(e,Q(0n))<0||cmp(M,Q(0n))<0)throw Error("nonnegative bounds required");return {squaredVectorError:e,squaredNormUpper:M,correlationErrorSquaredUpper:mul(Q(4n),mul(e,M)),scope:"both centered vectors have squared norm <=M; any positive transfer contraction"}}
+export function frameBudget(c,r,q){if([c,r,q].some(x=>cmp(x,Q(0n))<0||cmp(x,Q(1n))>0))throw Error("unit interval required");const lower=mul(c,r);return {coverageSquaredLower:c,lowBandTransferLower:r,compressedTransferUpper:q,excludesBand:cmp(lower,q)>0,requiredCompressionStrictUpper:lower,conditional:true,continuumCertified:false}}
+export function parityAudit(){return {centerEvenCurvature:true,adjointConnectionUnchanged:true,windingFundamentalTraceOdd:true,completePhysicalCoverage:false,scope:"exact seam center symmetry on periodic SU(2) lattice"}}
+export function gramError(e,M){return transferError(e,M)}

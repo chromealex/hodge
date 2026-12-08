@@ -1,0 +1,4 @@
+import {Q,cmp} from "./two-plaquettes.mjs";
+import {transferError,frameBudget,parityAudit,gramError} from "./curvature-observables.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++};T("zero error",()=>cmp(transferError(Q(0n),Q(1n)).correlationErrorSquaredUpper,Q(0n))===0);T("correlation error",()=>cmp(transferError(Q(1n,100n),Q(2n)).correlationErrorSquaredUpper,Q(2n,25n))===0);T("strict exclusion",()=>frameBudget(Q(1n,2n),Q(9n,10n),Q(2n,5n)).excludesBand);T("equality not exclusion",()=>!frameBudget(Q(1n,2n),Q(9n,10n),Q(9n,20n)).excludesBand);T("zero coverage",()=>!frameBudget(Q(0n),Q(1n),Q(0n)).excludesBand);T("center obstruction",()=>!parityAudit().completePhysicalCoverage);T("invalid coverage",()=>{try{frameBudget(Q(2n),Q(1n),Q(1n));return false}catch{return true}});T("negative error",()=>{try{transferError(Q(-1n),Q(1n));return false}catch{return true}});return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
