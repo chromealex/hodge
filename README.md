@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–290)
+## Current result (stages 1–292)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -282,6 +282,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Explicit Gauss–Manin connection and derivative denominators (stages 287–288):** coefficient rescalings and a sixfold residue derivative identity derive the reciprocal hypergeometric operator (removing a horizontal remainder by the historical geometric SO5 certificate). The normalized torus pole basis gives an explicit five-by-five logarithmic connection; integer polynomial matrices P_n reduce all Euler jets with exact pole order n at c=1 and sufficient evaluated denominators (b-a)^n for D=6c d/dc at c=a/b. No fixed-value nonvanishing, general numerator reduction or ordinary rank improvement. Exact audit PASS. See [stage 288 handoff](docs/handoff-stage288.md).
 
 - **All-order specialized Euler denominator savings (stages 289–290):** the scaled conifold connection is gauge-trivial modulo 7, giving content divisibility by 7^h(n), h(n)=floor(n/7)+1 when n mod 7>=2 and floor(n/7) otherwise, at both marked c. A word argument gives 3^(n-1) additional content at 8/1331; modulo 2 the content at 27/125 is odd at every positive order. The reduced common denominators divide 3^(2n+1)*7^(2n-h(n)) and 2^n*7^(2n-h(n)) respectively, with exact binary exponent n in the latter. No small evaluated linear forms, sharp divided-power result or rank improvement. Exact audit PASS. See [stage 290 handoff](docs/handoff-stage290.md).
+
+- **Divided-power local bounds and Taylor-transfer obstruction (stages 291–292):** the integral binomial conifold gauge gives v7(d_n)<=2n+sum_{j>=3}floor(n/7^j), and a determinant-15 lattice gives v3(d_n)<=3n+sum_{j>=2}floor(n/3^j)+1 at 8/1331. At 27/125 the exact binary exponent is 2n+v2(n!), also for the actual Taylor partial sums transferred to 8/1331. The exact complex matrix Taylor radius gives a reduced-denominator residual limsup root >=279496/35937>1, ruling out naive full-matrix Taylor transfer, not all auxiliary forms or subsequences. No ordinary rank improvement. Exact audit PASS. See [stage 292 handoff](docs/handoff-stage292.md).
 
 ## Reproduce
 
