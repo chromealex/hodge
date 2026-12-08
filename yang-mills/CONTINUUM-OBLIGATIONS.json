@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "stage": 153,
+  "scope": "SU(2) lattice; dependency audit, not independent proof verification",
+  "baseline": "6a579d7deb14cf52a4716929aea8c88c7d10dabe",
+  "claims": [
+    {
+      "id": "finite-transfer",
+      "status": "paper-derived",
+      "stages": [
+        1,
+        27
+      ],
+      "scope": "finite spatial isotropic Wilson physical transfer"
+    },
+    {
+      "id": "strong-isotropic",
+      "status": "paper-derived",
+      "stages": [
+        42,
+        43
+      ],
+      "scope": "small beta only"
+    },
+    {
+      "id": "strong-hamiltonian",
+      "status": "paper-derived",
+      "stages": [
+        43,
+        45,
+        148
+      ],
+      "scope": "continuous time at fixed spatial lattice, small spatial t"
+    },
+    {
+      "id": "exact-blocking",
+      "status": "paper-derived",
+      "stages": [
+        13,
+        16,
+        87
+      ],
+      "scope": "pushforward and small-Haar-norm map, not a transfer bridge"
+    },
+    {
+      "id": "scale",
+      "status": "open",
+      "stages": [
+        17,
+        33,
+        89,
+        90,
+        91,
+        92
+      ],
+      "scope": "nonperturbative physical scale independent of target gap"
+    },
+    {
+      "id": "rg-entrance",
+      "status": "open",
+      "stages": [
+        16,
+        17,
+        87,
+        88
+      ],
+      "scope": "actual asymptotically free input into controlled infrared class"
+    },
+    {
+      "id": "spectral-bridge",
+      "status": "open",
+      "stages": [
+        17,
+        37,
+        77,
+        92
+      ],
+      "scope": "full physical centered transfer at bounded physical time"
+    },
+    {
+      "id": "neutral-weak-gap",
+      "status": "open",
+      "stages": [
+        77,
+        92,
+        93,
+        94,
+        95
+      ],
+      "scope": "center-even excitations above vacuum"
+    },
+    {
+      "id": "winding",
+      "status": "paused",
+      "stages": [
+        123,
+        136,
+        148,
+        150,
+        151,
+        152
+      ],
+      "scope": "strong-spatial-coupling odd sector; open density not periodic equality"
+    },
+    {
+      "id": "continuum",
+      "status": "open",
+      "stages": [
+        17,
+        51,
+        92
+      ],
+      "scope": "nontrivial reconstructed four-dimensional QFT"
+    },
+    {
+      "id": "all-groups",
+      "status": "open",
+      "stages": [
+        92
+      ],
+      "scope": "any compact simple gauge group"
+    }
+  ],
+  "route": [
+    {
+      "id": "scale",
+      "requires": []
+    },
+    {
+      "id": "rg-entrance",
+      "requires": [
+        "scale"
+      ]
+    },
+    {
+      "id": "spectral-bridge",
+      "requires": [
+        "scale",
+        "rg-entrance"
+      ]
+    },
+    {
+      "id": "neutral-weak-gap",
+      "requires": [
+        "spectral-bridge"
+      ]
+    },
+    {
+      "id": "continuum",
+      "requires": [
+        "scale",
+        "neutral-weak-gap"
+      ]
+    },
+    {
+      "id": "all-groups",
+      "requires": [
+        "continuum"
+      ]
+    }
+  ],
+  "next": {
+    "stage": 154,
+    "target": "Formulate actual blocked-path full-spectrum bridge; separate entrance from retained and omitted contributions",
+    "acceptance": "A theorem with explicit assumptions, scales, quantifiers, and falsification criteria; no new unconditional weak-coupling claim"
+  },
+  "independentReviewCompleted": false,
+  "actualWeakCouplingGapCertified": false,
+  "continuumCertified": false,
+  "millenniumSolved": false
+}
