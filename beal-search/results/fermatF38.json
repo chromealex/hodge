@@ -1,0 +1,3974 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "p": 11,
+      "q": 5,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 13,
+      "q": 5,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 4,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 2,
+                  "reason": "non-Eisenstein sign"
+                },
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 13,
+      "q": 7,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 5,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 7,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 11,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 13,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 19,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 23,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 29,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 31,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 37,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 41,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 43,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 47,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 53,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 59,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 61,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 67,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 71,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 73,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 79,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 83,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 89,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 97,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "q": 101,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 19,
+      "q": 5,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 23,
+      "q": 5,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 4,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 2,
+                  "reason": "non-Eisenstein sign"
+                },
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                }
+              ]
+            },
+            {
+              "a2": 3,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 2,
+                  "reason": "non-Eisenstein sign"
+                },
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 2
+        }
+      ]
+    },
+    {
+      "p": 23,
+      "q": 11,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 29,
+      "q": 5,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 29,
+      "q": 7,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 5,
+      "remaining": true,
+      "legs": [
+        true,
+        true,
+        true
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 7,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 11,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 13,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 17,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 19,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 23,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 29,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 37,
+      "remaining": true,
+      "legs": [
+        true,
+        true,
+        true
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 41,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 43,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 47,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 53,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 59,
+      "remaining": true,
+      "legs": [
+        true,
+        true,
+        true
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 61,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 67,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 71,
+      "remaining": true,
+      "legs": [
+        true,
+        true,
+        true
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 73,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 79,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 83,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 89,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 97,
+      "remaining": true,
+      "legs": [
+        true,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "q": 101,
+      "remaining": true,
+      "legs": [
+        true,
+        true,
+        true
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 37,
+      "q": 19,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 41,
+      "q": 5,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 41,
+      "q": 7,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 43,
+      "q": 5,
+      "remaining": true,
+      "legs": [
+        true,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 4,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 2,
+                  "reason": "non-Eisenstein sign"
+                },
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 17,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 19,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 4,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 2,
+                  "reason": "non-Eisenstein sign"
+                },
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 17,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 19,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 43,
+      "q": 7,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 6,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 2,
+                  "reason": "non-Eisenstein sign"
+                },
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 17,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 19,
+                  "reason": "not scalar"
+                }
+              ]
+            },
+            {
+              "a2": 5,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 2,
+                  "reason": "non-Eisenstein sign"
+                },
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 13,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 17,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 19,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 2
+        }
+      ]
+    },
+    {
+      "p": 43,
+      "q": 11,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 47,
+      "q": 23,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 53,
+      "q": 13,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 59,
+      "q": 5,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 59,
+      "q": 29,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 61,
+      "q": 5,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 61,
+      "q": 31,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 67,
+      "q": 11,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 67,
+      "q": 17,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 71,
+      "q": 5,
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 4,
+              "dimension": 2,
+              "excluded": false,
+              "fail": [
+                {
+                  "l": 2,
+                  "reason": "non-Eisenstein sign"
+                },
+                {
+                  "l": 3,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 5,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 7,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 11,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 17,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 19,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 23,
+                  "reason": "not scalar"
+                },
+                {
+                  "l": 29,
+                  "reason": "not scalar"
+                }
+              ]
+            }
+          ],
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "p": 71,
+      "q": 7,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 73,
+      "q": 37,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 79,
+      "q": 5,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 79,
+      "q": 13,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 83,
+      "q": 7,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 83,
+      "q": 41,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 89,
+      "q": 5,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 89,
+      "q": 11,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 97,
+      "q": 7,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 101,
+      "q": 5,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            },
+            {
+              "a2": 2,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    },
+    {
+      "p": 101,
+      "q": 17,
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ],
+      "states": [
+        {
+          "leg": 0,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 1,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        },
+        {
+          "leg": 2,
+          "branches": [
+            {
+              "a2": 1,
+              "dimension": 2,
+              "excluded": true,
+              "fail": []
+            }
+          ],
+          "remaining": 0
+        }
+      ]
+    }
+  ],
+  "cross": 35635,
+  "operatorChecks": 95100,
+  "commChecks": 806772,
+  "sturmChecks": 1497,
+  "excluded": 52,
+  "excludedU2Only": 23,
+  "legExcluded": [
+    73,
+    75,
+    52
+  ],
+  "totalExcluded": 524,
+  "remainingPairs": 28,
+  "byLeg": [
+    545,
+    547,
+    524
+  ]
+}
