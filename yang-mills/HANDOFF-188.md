@@ -1,0 +1,10 @@
+# Stage 188 handoff
+
+Parent e72286437f0fa1c1ccc3c0f4ff810ea499a66870. Actual Stage183 posterior K=d pi_xi/d mu. Eigenfunction identity h=w F/lambda, F=int b e^(beta U.V), ratio max/min<=e^(2beta M), hence K<=e^(2beta M+2sqrt(beta M)|xi|). Exact xi=sqrt(beta)(U+V)+G gives exponential-linear moments. A=v.grad J has kernel sqrt(beta) v.(U-m) K, Hilbert-Schmidt => compact even neutral infinite-dimensional centered L2 (powers of squared elementary plaquette trace). Orthonormal sequence has ||Af||->0; unrestricted positive lower impossible even fixed cutoff; transfer expectation for such sequence tends to zero, no low-band counterexample. For ||f||=1 centered and <f,Pf>>=r, R>=2sqrt(beta M)+4sqrt(n/r), n=4M, conditional Gaussian tail <=p=r/16 at fixed endpoints, Jensen gives int outside |Jf|²<=p. Centering => int ball |Jf-c|²>=r-p/(1-p)>=7r/8 any c. Local grad bound |grad Jf|<=sqrt(beta M)e^(beta M+sqrt(beta M)|xi|), u=ceil(beta M), inner delta=2^-D, D=5u+ceil log2(4/r), variation <=sqrt(r)/4. Negative Stage187 radial flow Phi_t maps ball R into inner ball by T=S(1+R)(D+ceil log2 R), S=ceil sqrt M, R=2ceil sqrt u+4ceil sqrt ceil(n/r). Actual log density gradient on ball<=R+2u, displacement<=R, Jacobian>=e^(-4St) => pushforward upper e^(K+4St), K=R(R+2u). Minkowski along flow yields ||Af||²>=r/(4T²)e^(-K-4ST). Stage186 L0=34816, q log(e/q)<=2sqrt q => fixed-cutoff deficit lower [c(beta,M,1/2)/(2L0)]². Much weaker than Stage28, vanishes as sufficient bound with spatial volume, not physical counterexample or volume-uniform proof. Next avoid global radial collapse, seek actual collective physical-scale estimate. All global gates open; independent review needed.
+
+Tests 13/13 exact rational and integer diagnostics in JS isolate with identical emitted functions. Full Node runner and CLI not executed; no Wilson integral, actual spectral computation or independent verification.
+
+Run:
+    node yang-mills/continuum-radial-band-coercivity-test.mjs
+    node yang-mills/continuum-radial-band-coercivity-cli.mjs band 10 1 192 1 2
+    node yang-mills/run-all.mjs
