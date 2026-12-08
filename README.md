@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–216)
+## Current result (stages 1–218)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -218,6 +218,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Positive spin moments and exact scalar Padé decay (stages 213–214):** the Hadamard factors yield beta-product moments and a Stieltjes measure for R0 between u*d sigma and 2*d sigma, where sigma is arcsine. Positive Taylor tails give the earlier clearing obstruction on every infinite subsequence. Scalar [n-1/n] Padé is normal at every n; an extremal polynomial proof gives exact error rate ((1-sqrt(1-x))/(1+sqrt(1-x)))^2. Rational audits of actual reduced scalar approximants through n=8 give one residual below one at the first point and all others above one. No simultaneous normality, asymptotic arithmetic denominator law, special-value independence or rank improvement; exact audit PASS, no full regression. See [stage 214 proof](docs/handoff-stage214.md).
 
 - **Signed spin measures and local Chebyshev geometry (stages 215–216):** regular-singular cut bounds give common-support Stieltjes representations Rj=integral wj*d nu/(1-x*u) for j=0,1,2 with signed higher weights. Their masses vanish and the centered combination w2-(140/227)w1 has two vanishing moments and at least two sign changes. The beta model forces a nonzero leading infinity coefficient of R0; the relative weights have logarithmic leading polynomials v+a and v^2/2+a*v+b at u=exp(-v)->0. Confluent Vandermonde limits prove an extended complete Chebyshev property near zero for each fixed diagonal index, not global AT normality or effective uniform cutoffs. No arithmetic smallness or rank improvement; exact audit PASS, no full regression. See [stage 216 proof](docs/handoff-stage216.md).
+
+- **Conifold reflection and global signed-weight monotonicity (stages 217–218):** exact resonance cancellation gives a logarithm-free local Yang basis. The lifted reflection fixes two spinor lines and yields w2=C-ell*w1-ell^2/2 with C=(pi^2/2)*(5+8sqrt(3)/3), ell=log(6^6*u). The exterior-square/contact identities and positive beta cut imply U_v=Im M0/[2*(s-1)^(3/2)*(Im R0)^2]>0, U=ell+w1, s=1/u=exp(v). Hence w1_v>1 globally and w1 has exactly one sign change. The third Wronskian is (1+U')(1+2U')-U U'' and positive near both endpoints, with global interior sign and higher AT normality unresolved. No arithmetic smallness or rank improvement; exact audit PASS, no full regression. See [stage 218 proof](docs/handoff-stage218.md).
 
 ## Reproduce
 
