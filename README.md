@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–300)
+## Current result (stages 1–302)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -292,6 +292,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Right matrix Pade and exact residual diagnostic (stages 297–298):** normalized [n/1] rows of the optimal Mobius transfer are constructed by matrix inversion; all orders 1..30 are normal and defined at the target. Actual binary denominator exponents are larger than the Taylor partial sums in this range. The exact algebraic determinant of the transfer supplies a rigorous test certifying cleared max-norm residual >1 for all 30 computed rows, without numerical continuation. No all-order Pade smallness or rank theorem. Exact audit PASS. See [stage 298 handoff](docs/handoff-stage298.md).
 
 - **Diagonal matrix Pade and projective polarization (stages 299–300):** exact right [n/n] systems through n=6 and their actual evaluated denominators are tested. An explicit rational horizontal Gram matrix proves that exact polarization preservation by a rational transfer at the two endpoints is impossible by its nonsquare determinant ratio. After separating the known quadratic scalar, a rational triangular gauge and skew Cayley series give exactly projectively polarized rational approximants. No asymptotic smallness or Hodge rank improvement. Exact audit PASS. See [stage 300 handoff](docs/handoff-stage300.md).
+
+- **Projective binary radius and Cayley convergence boundary (stages 301–302):** removing the determinant scalar leaves n! times the projective coefficient congruent to I+R mod 2, giving exact binary radius 1/2 before and after the rational orthogonal gauge. The raw Cayley series has radius <=1/2 and cannot converge at w=1 over Q2; a convergent Cayley output sequence would have to limit on the exceptional divisor. Actual binary exponent 5 persists through order 18 only as a finite diagnostic. No complex convergence or ordinary rank improvement. Exact audit PASS. See [stage 302 handoff](docs/handoff-stage302.md).
 
 ## Reproduce
 
