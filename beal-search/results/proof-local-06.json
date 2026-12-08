@@ -1,0 +1,2103 @@
+{
+  "schema": 1,
+  "scope": "three distinct odd prime exponents <=31",
+  "signatures": 120,
+  "exceptional_prime_checks": 88,
+  "records": [
+    {
+      "signature": [
+        3,
+        5,
+        7
+      ],
+      "cutoff": 319,
+      "step": 210,
+      "checked": [
+        {
+          "p": 211,
+          "witness": [
+            1,
+            14,
+            32
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        5,
+        11
+      ],
+      "cutoff": 499,
+      "step": 330,
+      "checked": [
+        {
+          "p": 331,
+          "witness": [
+            1,
+            1,
+            62
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        5,
+        13
+      ],
+      "cutoff": 589,
+      "step": 390,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        5,
+        17
+      ],
+      "cutoff": 769,
+      "step": 510,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        5,
+        19
+      ],
+      "cutoff": 859,
+      "step": 570,
+      "checked": [
+        {
+          "p": 571,
+          "witness": [
+            1,
+            83,
+            8
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        5,
+        23
+      ],
+      "cutoff": 1039,
+      "step": 690,
+      "checked": [
+        {
+          "p": 691,
+          "witness": [
+            1,
+            29,
+            24
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        5,
+        29
+      ],
+      "cutoff": 1309,
+      "step": 870,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        5,
+        31
+      ],
+      "cutoff": 1399,
+      "step": 930,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        7,
+        11
+      ],
+      "cutoff": 697,
+      "step": 462,
+      "checked": [
+        {
+          "p": 463,
+          "witness": [
+            1,
+            6,
+            54
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        7,
+        13
+      ],
+      "cutoff": 823,
+      "step": 546,
+      "checked": [
+        {
+          "p": 547,
+          "witness": [
+            1,
+            12,
+            80
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        7,
+        17
+      ],
+      "cutoff": 1075,
+      "step": 714,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        7,
+        19
+      ],
+      "cutoff": 1201,
+      "step": 798,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        7,
+        23
+      ],
+      "cutoff": 1453,
+      "step": 966,
+      "checked": [
+        {
+          "p": 967,
+          "witness": [
+            1,
+            35,
+            9
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        7,
+        29
+      ],
+      "cutoff": 1831,
+      "step": 1218,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        7,
+        31
+      ],
+      "cutoff": 1957,
+      "step": 1302,
+      "checked": [
+        {
+          "p": 1303,
+          "witness": [
+            1,
+            77,
+            62
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        11,
+        13
+      ],
+      "cutoff": 1291,
+      "step": 858,
+      "checked": [
+        {
+          "p": 859,
+          "witness": [
+            1,
+            9,
+            15
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        11,
+        17
+      ],
+      "cutoff": 1687,
+      "step": 1122,
+      "checked": [
+        {
+          "p": 1123,
+          "witness": [
+            1,
+            26,
+            49
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        11,
+        19
+      ],
+      "cutoff": 1885,
+      "step": 1254,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        11,
+        23
+      ],
+      "cutoff": 2281,
+      "step": 1518,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        11,
+        29
+      ],
+      "cutoff": 2875,
+      "step": 1914,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        11,
+        31
+      ],
+      "cutoff": 3073,
+      "step": 2046,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        13,
+        17
+      ],
+      "cutoff": 1993,
+      "step": 1326,
+      "checked": [
+        {
+          "p": 1327,
+          "witness": [
+            1,
+            2,
+            21
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        13,
+        19
+      ],
+      "cutoff": 2227,
+      "step": 1482,
+      "checked": [
+        {
+          "p": 1483,
+          "witness": [
+            1,
+            15,
+            67
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        13,
+        23
+      ],
+      "cutoff": 2695,
+      "step": 1794,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        13,
+        29
+      ],
+      "cutoff": 3397,
+      "step": 2262,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        13,
+        31
+      ],
+      "cutoff": 3631,
+      "step": 2418,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        17,
+        19
+      ],
+      "cutoff": 2911,
+      "step": 1938,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        17,
+        23
+      ],
+      "cutoff": 3523,
+      "step": 2346,
+      "checked": [
+        {
+          "p": 2347,
+          "witness": [
+            1,
+            13,
+            214
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        17,
+        29
+      ],
+      "cutoff": 4441,
+      "step": 2958,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        17,
+        31
+      ],
+      "cutoff": 4747,
+      "step": 3162,
+      "checked": [
+        {
+          "p": 3163,
+          "witness": [
+            1,
+            17,
+            74
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        19,
+        23
+      ],
+      "cutoff": 3937,
+      "step": 2622,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        19,
+        29
+      ],
+      "cutoff": 4963,
+      "step": 3306,
+      "checked": [
+        {
+          "p": 3307,
+          "witness": [
+            1,
+            27,
+            96
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        19,
+        31
+      ],
+      "cutoff": 5305,
+      "step": 3534,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        23,
+        29
+      ],
+      "cutoff": 6007,
+      "step": 4002,
+      "checked": [
+        {
+          "p": 4003,
+          "witness": [
+            1,
+            8,
+            132
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        23,
+        31
+      ],
+      "cutoff": 6421,
+      "step": 4278,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        3,
+        29,
+        31
+      ],
+      "cutoff": 8095,
+      "step": 5394,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        7,
+        11
+      ],
+      "cutoff": 1929,
+      "step": 770,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        7,
+        13
+      ],
+      "cutoff": 2279,
+      "step": 910,
+      "checked": [
+        {
+          "p": 911,
+          "witness": [
+            1,
+            19,
+            173
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        7,
+        17
+      ],
+      "cutoff": 2979,
+      "step": 1190,
+      "checked": [
+        {
+          "p": 2381,
+          "witness": [
+            1,
+            6,
+            112
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        7,
+        19
+      ],
+      "cutoff": 3329,
+      "step": 1330,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        7,
+        23
+      ],
+      "cutoff": 4029,
+      "step": 1610,
+      "checked": [
+        {
+          "p": 3221,
+          "witness": [
+            1,
+            10,
+            8
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        7,
+        29
+      ],
+      "cutoff": 5079,
+      "step": 2030,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        7,
+        31
+      ],
+      "cutoff": 5429,
+      "step": 2170,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        11,
+        13
+      ],
+      "cutoff": 3579,
+      "step": 1430,
+      "checked": [
+        {
+          "p": 2861,
+          "witness": [
+            1,
+            17,
+            499
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        11,
+        17
+      ],
+      "cutoff": 4679,
+      "step": 1870,
+      "checked": [
+        {
+          "p": 1871,
+          "witness": [
+            1,
+            7,
+            265
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        11,
+        19
+      ],
+      "cutoff": 5229,
+      "step": 2090,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        11,
+        23
+      ],
+      "cutoff": 6329,
+      "step": 2530,
+      "checked": [
+        {
+          "p": 2531,
+          "witness": [
+            1,
+            21,
+            92
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        11,
+        29
+      ],
+      "cutoff": 7979,
+      "step": 3190,
+      "checked": [
+        {
+          "p": 3191,
+          "witness": [
+            1,
+            1,
+            67
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        11,
+        31
+      ],
+      "cutoff": 8529,
+      "step": 3410,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        13,
+        17
+      ],
+      "cutoff": 5529,
+      "step": 2210,
+      "checked": [
+        {
+          "p": 4421,
+          "witness": [
+            1,
+            4,
+            263
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        13,
+        19
+      ],
+      "cutoff": 6179,
+      "step": 2470,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        13,
+        23
+      ],
+      "cutoff": 7479,
+      "step": 2990,
+      "checked": [
+        {
+          "p": 5981,
+          "witness": [
+            1,
+            31,
+            357
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        13,
+        29
+      ],
+      "cutoff": 9429,
+      "step": 3770,
+      "checked": [
+        {
+          "p": 7541,
+          "witness": [
+            1,
+            16,
+            173
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        13,
+        31
+      ],
+      "cutoff": 10079,
+      "step": 4030,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        17,
+        19
+      ],
+      "cutoff": 8079,
+      "step": 3230,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        17,
+        23
+      ],
+      "cutoff": 9779,
+      "step": 3910,
+      "checked": [
+        {
+          "p": 3911,
+          "witness": [
+            1,
+            16,
+            524
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        17,
+        29
+      ],
+      "cutoff": 12329,
+      "step": 4930,
+      "checked": [
+        {
+          "p": 4931,
+          "witness": [
+            1,
+            17,
+            225
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        17,
+        31
+      ],
+      "cutoff": 13179,
+      "step": 5270,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        19,
+        23
+      ],
+      "cutoff": 10929,
+      "step": 4370,
+      "checked": [
+        {
+          "p": 8741,
+          "witness": [
+            1,
+            22,
+            313
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        19,
+        29
+      ],
+      "cutoff": 13779,
+      "step": 5510,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        19,
+        31
+      ],
+      "cutoff": 14729,
+      "step": 5890,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        23,
+        29
+      ],
+      "cutoff": 16679,
+      "step": 6670,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        23,
+        31
+      ],
+      "cutoff": 17829,
+      "step": 7130,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        5,
+        29,
+        31
+      ],
+      "cutoff": 22479,
+      "step": 8990,
+      "checked": [
+        {
+          "p": 17981,
+          "witness": [
+            1,
+            12,
+            95
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        11,
+        13
+      ],
+      "cutoff": 7011,
+      "step": 2002,
+      "checked": [
+        {
+          "p": 2003,
+          "witness": [
+            1,
+            9,
+            495
+          ]
+        },
+        {
+          "p": 6007,
+          "witness": [
+            1,
+            4,
+            415
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        11,
+        17
+      ],
+      "cutoff": 9167,
+      "step": 2618,
+      "checked": [
+        {
+          "p": 5237,
+          "witness": [
+            1,
+            13,
+            154
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        11,
+        19
+      ],
+      "cutoff": 10245,
+      "step": 2926,
+      "checked": [
+        {
+          "p": 2927,
+          "witness": [
+            1,
+            12,
+            83
+          ]
+        },
+        {
+          "p": 8779,
+          "witness": [
+            1,
+            28,
+            808
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        11,
+        23
+      ],
+      "cutoff": 12401,
+      "step": 3542,
+      "checked": [
+        {
+          "p": 10627,
+          "witness": [
+            1,
+            6,
+            507
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        11,
+        29
+      ],
+      "cutoff": 15635,
+      "step": 4466,
+      "checked": [
+        {
+          "p": 8933,
+          "witness": [
+            1,
+            6,
+            170
+          ]
+        },
+        {
+          "p": 13399,
+          "witness": [
+            1,
+            36,
+            248
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        11,
+        31
+      ],
+      "cutoff": 16713,
+      "step": 4774,
+      "checked": [
+        {
+          "p": 14323,
+          "witness": [
+            1,
+            1,
+            1190
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        13,
+        17
+      ],
+      "cutoff": 10833,
+      "step": 3094,
+      "checked": [
+        {
+          "p": 9283,
+          "witness": [
+            1,
+            18,
+            134
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        13,
+        19
+      ],
+      "cutoff": 12107,
+      "step": 3458,
+      "checked": [
+        {
+          "p": 6917,
+          "witness": [
+            1,
+            2,
+            57
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        13,
+        23
+      ],
+      "cutoff": 14655,
+      "step": 4186,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        13,
+        29
+      ],
+      "cutoff": 18477,
+      "step": 5278,
+      "checked": [
+        {
+          "p": 5279,
+          "witness": [
+            1,
+            22,
+            167
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        13,
+        31
+      ],
+      "cutoff": 19751,
+      "step": 5642,
+      "checked": [
+        {
+          "p": 16927,
+          "witness": [
+            1,
+            6,
+            277
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        17,
+        19
+      ],
+      "cutoff": 15831,
+      "step": 4522,
+      "checked": [
+        {
+          "p": 4523,
+          "witness": [
+            1,
+            31,
+            151
+          ]
+        },
+        {
+          "p": 13567,
+          "witness": [
+            1,
+            31,
+            1205
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        17,
+        23
+      ],
+      "cutoff": 19163,
+      "step": 5474,
+      "checked": [
+        {
+          "p": 10949,
+          "witness": [
+            1,
+            56,
+            13
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        17,
+        29
+      ],
+      "cutoff": 24161,
+      "step": 6902,
+      "checked": [
+        {
+          "p": 20707,
+          "witness": [
+            1,
+            26,
+            719
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        17,
+        31
+      ],
+      "cutoff": 25827,
+      "step": 7378,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        19,
+        23
+      ],
+      "cutoff": 21417,
+      "step": 6118,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        19,
+        29
+      ],
+      "cutoff": 27003,
+      "step": 7714,
+      "checked": [
+        {
+          "p": 23143,
+          "witness": [
+            1,
+            8,
+            1028
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        19,
+        31
+      ],
+      "cutoff": 28865,
+      "step": 8246,
+      "checked": [
+        {
+          "p": 16493,
+          "witness": [
+            1,
+            128,
+            876
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        23,
+        29
+      ],
+      "cutoff": 32687,
+      "step": 9338,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        23,
+        31
+      ],
+      "cutoff": 34941,
+      "step": 9982,
+      "checked": [
+        {
+          "p": 29947,
+          "witness": [
+            1,
+            26,
+            708
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        7,
+        29,
+        31
+      ],
+      "cutoff": 44055,
+      "step": 12586,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        11,
+        13,
+        17
+      ],
+      "cutoff": 26745,
+      "step": 4862,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        11,
+        13,
+        19
+      ],
+      "cutoff": 29891,
+      "step": 5434,
+      "checked": [
+        {
+          "p": 21737,
+          "witness": [
+            1,
+            56,
+            1179
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        11,
+        13,
+        23
+      ],
+      "cutoff": 36183,
+      "step": 6578,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        11,
+        13,
+        29
+      ],
+      "cutoff": 45621,
+      "step": 8294,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        11,
+        13,
+        31
+      ],
+      "cutoff": 48767,
+      "step": 8866,
+      "checked": [
+        {
+          "p": 8867,
+          "witness": [
+            1,
+            22,
+            43
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        11,
+        17,
+        19
+      ],
+      "cutoff": 39087,
+      "step": 7106,
+      "checked": [
+        {
+          "p": 21319,
+          "witness": [
+            1,
+            3,
+            156
+          ]
+        },
+        {
+          "p": 35531,
+          "witness": [
+            1,
+            15,
+            3724
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        11,
+        17,
+        23
+      ],
+      "cutoff": 47315,
+      "step": 8602,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        11,
+        17,
+        29
+      ],
+      "cutoff": 59657,
+      "step": 10846,
+      "checked": [
+        {
+          "p": 10847,
+          "witness": [
+            1,
+            3,
+            93
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        11,
+        17,
+        31
+      ],
+      "cutoff": 63771,
+      "step": 11594,
+      "checked": [
+        {
+          "p": 23189,
+          "witness": [
+            1,
+            78,
+            672
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        11,
+        19,
+        23
+      ],
+      "cutoff": 52881,
+      "step": 9614,
+      "checked": [
+        {
+          "p": 28843,
+          "witness": [
+            1,
+            14,
+            754
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        11,
+        19,
+        29
+      ],
+      "cutoff": 66675,
+      "step": 12122,
+      "checked": [
+        {
+          "p": 60611,
+          "witness": [
+            1,
+            45,
+            3004
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        11,
+        19,
+        31
+      ],
+      "cutoff": 71273,
+      "step": 12958,
+      "checked": [
+        {
+          "p": 12959,
+          "witness": [
+            1,
+            2,
+            915
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        11,
+        23,
+        29
+      ],
+      "cutoff": 80711,
+      "step": 14674,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        11,
+        23,
+        31
+      ],
+      "cutoff": 86277,
+      "step": 15686,
+      "checked": [
+        {
+          "p": 47059,
+          "witness": [
+            1,
+            17,
+            628
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        11,
+        29,
+        31
+      ],
+      "cutoff": 108783,
+      "step": 19778,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        13,
+        17,
+        19
+      ],
+      "cutoff": 54591,
+      "step": 8398,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        13,
+        17,
+        23
+      ],
+      "cutoff": 66083,
+      "step": 10166,
+      "checked": [
+        {
+          "p": 20333,
+          "witness": [
+            1,
+            17,
+            2350
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        13,
+        17,
+        29
+      ],
+      "cutoff": 83321,
+      "step": 12818,
+      "checked": [
+        {
+          "p": 64091,
+          "witness": [
+            1,
+            4,
+            48
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        13,
+        17,
+        31
+      ],
+      "cutoff": 89067,
+      "step": 13702,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        13,
+        19,
+        23
+      ],
+      "cutoff": 73857,
+      "step": 11362,
+      "checked": [],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        13,
+        19,
+        29
+      ],
+      "cutoff": 93123,
+      "step": 14326,
+      "checked": [
+        {
+          "p": 14327,
+          "witness": [
+            1,
+            37,
+            457
+          ]
+        },
+        {
+          "p": 42979,
+          "witness": [
+            1,
+            53,
+            1307
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        13,
+        19,
+        31
+      ],
+      "cutoff": 99545,
+      "step": 15314,
+      "checked": [
+        {
+          "p": 45943,
+          "witness": [
+            1,
+            52,
+            488
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        13,
+        23,
+        29
+      ],
+      "cutoff": 112727,
+      "step": 17342,
+      "checked": [
+        {
+          "p": 52027,
+          "witness": [
+            1,
+            2,
+            2989
+          ]
+        },
+        {
+          "p": 86711,
+          "witness": [
+            1,
+            42,
+            1818
+          ]
+        },
+        {
+          "p": 104053,
+          "witness": [
+            1,
+            10,
+            2318
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        13,
+        23,
+        31
+      ],
+      "cutoff": 120501,
+      "step": 18538,
+      "checked": [
+        {
+          "p": 18539,
+          "witness": [
+            1,
+            69,
+            1290
+          ]
+        },
+        {
+          "p": 111229,
+          "witness": [
+            1,
+            41,
+            2577
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        13,
+        29,
+        31
+      ],
+      "cutoff": 151935,
+      "step": 23374,
+      "checked": [
+        {
+          "p": 70123,
+          "witness": [
+            1,
+            21,
+            1229
+          ]
+        },
+        {
+          "p": 93497,
+          "witness": [
+            1,
+            43,
+            1251
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        17,
+        19,
+        23
+      ],
+      "cutoff": 126297,
+      "step": 14858,
+      "checked": [
+        {
+          "p": 29717,
+          "witness": [
+            1,
+            55,
+            1175
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        17,
+        19,
+        29
+      ],
+      "cutoff": 159243,
+      "step": 18734,
+      "checked": [
+        {
+          "p": 149873,
+          "witness": [
+            1,
+            45,
+            8209
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        17,
+        19,
+        31
+      ],
+      "cutoff": 170225,
+      "step": 20026,
+      "checked": [
+        {
+          "p": 120157,
+          "witness": [
+            1,
+            2,
+            678
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        17,
+        23,
+        29
+      ],
+      "cutoff": 192767,
+      "step": 22678,
+      "checked": [
+        {
+          "p": 22679,
+          "witness": [
+            1,
+            58,
+            1543
+          ]
+        },
+        {
+          "p": 136069,
+          "witness": [
+            1,
+            40,
+            6056
+          ]
+        },
+        {
+          "p": 158747,
+          "witness": [
+            1,
+            20,
+            6058
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        17,
+        23,
+        31
+      ],
+      "cutoff": 206061,
+      "step": 24242,
+      "checked": [
+        {
+          "p": 72727,
+          "witness": [
+            1,
+            19,
+            229
+          ]
+        },
+        {
+          "p": 193937,
+          "witness": [
+            1,
+            12,
+            5698
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        17,
+        29,
+        31
+      ],
+      "cutoff": 259815,
+      "step": 30566,
+      "checked": [
+        {
+          "p": 183397,
+          "witness": [
+            1,
+            12,
+            4492
+          ]
+        },
+        {
+          "p": 244529,
+          "witness": [
+            1,
+            1,
+            6764
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        19,
+        23,
+        29
+      ],
+      "cutoff": 240791,
+      "step": 25346,
+      "checked": [
+        {
+          "p": 76039,
+          "witness": [
+            1,
+            34,
+            1265
+          ]
+        },
+        {
+          "p": 152077,
+          "witness": [
+            1,
+            22,
+            6745
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        19,
+        23,
+        31
+      ],
+      "cutoff": 257397,
+      "step": 27094,
+      "checked": [
+        {
+          "p": 81283,
+          "witness": [
+            1,
+            33,
+            934
+          ]
+        },
+        {
+          "p": 108377,
+          "witness": [
+            1,
+            2,
+            5781
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        19,
+        29,
+        31
+      ],
+      "cutoff": 324543,
+      "step": 34162,
+      "checked": [
+        {
+          "p": 136649,
+          "witness": [
+            1,
+            44,
+            1719
+          ]
+        },
+        {
+          "p": 204973,
+          "witness": [
+            1,
+            2,
+            1162
+          ]
+        }
+      ],
+      "odd_unit_obstructions": []
+    },
+    {
+      "signature": [
+        23,
+        29,
+        31
+      ],
+      "cutoff": 475575,
+      "step": 41354,
+      "checked": [],
+      "odd_unit_obstructions": []
+    }
+  ]
+}

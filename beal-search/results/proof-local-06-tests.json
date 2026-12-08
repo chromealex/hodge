@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "signatures": 120,
+  "exceptional_prime_witnesses": 88,
+  "orientation_checks": 528,
+  "small_odd_prime_checks": 2880,
+  "prime_sieve_bound": 475575
+}
