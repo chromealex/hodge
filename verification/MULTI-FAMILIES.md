@@ -40,6 +40,9 @@ The candidates were found with `first_order.py`. It checks whether x^m lies in t
 
 ## Still open
 
-- 240 classes of the 2-parameter family still have no cycles. The remaining first-order-deformable role is C with x4, x5 in (a, b, c). It extends for s1 = 0 (numerically), but every ansatz tried so far fails once s1 != 0 (residual about 1e-3). Either a larger ansatz is needed, or these cycles are obstructed at second order, and then the classes need different cycles.
+- **240 classes of the 2-parameter family have no cycles yet.** These are proven persistent rational Hodge classes (PERSISTENCE.md), and none of the Dwork-type constructions realizes them:
+  - 192 + 24 of them arise at the Fermat point only from family II in roles that are **obstructed at first order** along x4^3x5^3 (first_order.py). In those roles x4 and x5 are not one of II's pairs.
+  - 24 arise only from family C with x4, x5 among (a, b, c). That role passes the first-order test, but `newton_ci.py`, run with all six equations fully general (about 400 free coefficients), shows an **obstruction at the mixed order s0*s1**: the residual stays at 1e-16 for s1 = 0 and grows linearly, about 5e-3 * s1, once s1 != 0. Family I passes the same test perfectly, as a control.
+  - So these 240 classes are a concrete test case. By the Hodge conjecture they must be algebraic on the very general member of a 2-parameter family, but they need cycles of a new kind: not complete intersections of the Dwork types, possibly combinations that deform only as a sum.
 - 432 classes of the 3-parameter family.
 - The flatness check for II2, II2b, C2, I3 and C3.
