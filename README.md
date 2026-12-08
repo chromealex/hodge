@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–114)
+## Current result (stages 1–116)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -116,6 +116,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Reduced Hodge-locus and algebraic arc descent (stages 111–112):** Saito–Schnell's reduced-component field-of-definition theorem does not directly cover nonreduced jets. The full normal graph has quadratic part affine in X and cubic part affine in Y with other coefficients polynomial in X. An actual algebraic arc in a k-defined reduced germ recovers X and Y whenever its tangent directions avoid the respective quadratic/cubic recovery-map zero loci. In particular a coordinate-axis tangent direction suffices, as does a k-defined smooth positive-dimensional diagonal-invariant reduced germ. No such germ or direction is established at the test fibers, and de Rham descent would still require an arithmetic bridge. No new rank, numerical experiment or regression. See [stage 112 proof](docs/handoff-stage112.md).
 
 - **Recovery-map tangent-cone obstructions (stages 113–114):** the quadratic normal map has 30 disjoint four-variable sums of squares; if X is transcendental and a reduced fixed-vector Hodge germ Z descends to Qbar, splitting the cubic critical equations into 40 disjoint triple products gives dim Z<=30 and excludes nonzero real tangent directions. The necessary Jacobian multiplication equations are P*w^2=0 in this case and w^3=0 if X is algebraic but Y transcendental. An explicit 15-dimensional linear avoidance space for the cubic map is checked by exact finite character arithmetic. Neither a suitable reduced germ nor its dimension or arithmetic bridge is established; no pointwise rank improvement or full regression. See [stage 114 proof](docs/handoff-stage114.md).
+
+- **Full-slice isolation of hypothetical rational invariant Hodge classes (stages 115–116):** conditional on the fixed-fiber connected arithmetic SO(5) certificate, any projected image of degree-four restriction from a smooth projective complex variety into the invariant block is zero or full, by spreading the morphism and comparison. Global invariant cycles of a nonconstant deformation curve have no holomorphic top-form image by local Torelli, so their projected image is zero. CDK curve selection then forces the fixed-vector ordinary rational Hodge locus to be isolated in the full 426-dimensional transverse slice. No Qbar-descent hypothesis on the locus is needed. If the vector exists, its natural Hodge scheme is nonreduced, Artinian, with length at least 121 using the previous tangent computation. This excludes the actual-arc route at the two test fibers, but does not exclude the vector, establish absoluteness, or solve the Hodge conjecture. No numerical experiment or regression. See [stage 116 proof](docs/handoff-stage116.md).
 
 ## Reproduce
 
