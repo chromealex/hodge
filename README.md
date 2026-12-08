@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–254)
+## Current result (stages 1–256)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -246,6 +246,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Fermat Gram matrix, differential dimension and exact radii (stages 251–252):** the 25 Euler-jet entries satisfy an explicit rational orthogonal Gram identity, so full geometric SO5 gives exact derivative-field transcendence degree 10, not just 7..25. The factorial formula yields common radii 2^-6, 3^-3 and 1 at primes >=5, and explicit sufficient Taylor clearing. The verified BBU Theorem 3.13 sharpens the conditional single-point Fermat sector to -log|z|>=C*(h(z)*log h(z))^(1/11) for sufficiently large h. Local convergence at the marked numerator primes supplies no transfer of the complex resultant. No numeric constants, fixed-fiber exclusion or rank improvement; exact audit PASS. See [stage 252 proof](docs/handoff-stage252.md).
 
 - **Generic period ideal (stages 253–254):** conditional on stage 251, the fifteen Gram equations generate the full generic polynomial relation ideal; the relative algebraic closure is exactly K(z,sqrt(1-z)). The oriented projection to isotropic pairs has three-dimensional unipotent geometric fibers. No specialized rank improvement. See [stage 254 proof](docs/handoff-stage254.md).
+
+- **Exterior-square degree-four obstruction (stages 255–256):** Bezout determinants in ten fixed Plucker G-functions halve the necessary relation degree from eight to four. Their generic graph fiber is the four-dimensional isotropic bivector cone; irreducible adjoint monodromy and cyclicity give derivative-field transcendence degree ten. The conditional Fermat-sector argument uses the new tuple, with unknown constants; no fixed-fiber specialization or rank improvement. Exact audit PASS. See [stage 256 handoff](docs/handoff-stage256.md).
 
 ## Reproduce
 
