@@ -45,3 +45,11 @@ None of the above has had external review.
 - Assumption 2: the regular-sequence arguments for families I, II, C were re-read and are correct (written out in Prop. 5.2 of the paper). Not formalized by machine.
 - Assumption 3 is no longer needed for the main proof: the paper uses the elementary Taylor-expansion argument (verification/PERSISTENCE.md) for the upper bound 1170 and keeps Katz only as a cross-check.
 - Explicit determinants at t = 0 factor completely; paper/check_paper.py verifies them.
+
+## Update 2 (closing assumptions 2, 4, 6)
+
+- Flatness (2): proof written in Prop. 5.2, plus saturation (CM of dim 3), so I(S) = (A1,A2,A3) as Villaflor's theorem needs. Machine check paper/check_flatness.py (Singular, F_1009, 61 values of t incl. 0, 200 branches): Krull dim 3, degrees 12/6/12, saturated.
+- Torus transport (4): Lemma 6.3 (pullback of the cover along t -> delta t, lift of the universal cover B~ -> T_g, flat algebraic section in P). Also fixed a gap in the old Prop. 6.4: the t = 0 classes lie in P because they extend to flat everywhere-algebraic sections, not merely because they are rational (2,2).
+- Very general step (6): Prop. 3.1 (b) written with analyticity via a local frame of F^3, identity theorem on B~, countability.
+- Prop. 3.1 (a) rewritten: real-class symmetry lambda_{6-a} = conj(lambda_a), Leray tubes for convergence, explicit Griffiths reduction factors.
+- Remaining assumption: Villaflor's theorem itself (published, used as a black box) and the computer verification. External review still needed.

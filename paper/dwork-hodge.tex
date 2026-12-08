@@ -1,7 +1,7 @@
 \documentclass[11pt]{amsart}
 \usepackage{amssymb,amsmath,amsthm}
 \usepackage[margin=1in]{geometry}
-\usepackage{hyperref}
+\usepackage[hidelinks]{hyperref}
 
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
@@ -157,38 +157,46 @@ Let $P\subset H^0(\widetilde B,\mathcal H)$ be the $\Q$-space of persistent clas
 \end{proposition}
 
 \begin{proof}
+We use two standard facts.
+(i) Cup product pairs $F^p$ with $F^{5-p}$ to zero and is nondegenerate, so for a real class $\lambda$: $\lambda\in H^{2,2}$ iff $\lambda\perp F^3H^4$ (then $\lambda\in F^2\cap\overline{F^2}$).
+(ii) $F^3H^4(X_t)$ is spanned by the residues of $\omega_{\beta,k}(t)=x^\beta\Omega/F_t^k$ with $k\in\{1,2\}$ and $\deg\beta=6k-6$ (Griffiths).
+
 \emph{(a), inclusion $\supseteq$.}
-The Hodge filtration is $W$-stable, so $F^p\cap E_a$ is a holomorphic subbundle of $E_a\otimes\mathcal O$; its rank is constant because the ranks of $F^p\cap E_{a'}$ are upper semicontinuous for every block $a'$ and add up to the constant rank of $F^p$.
-Hence a block that is pure at $t=0$ is of type $(2,2)$ at every point.
-The span of $\Pi$ is stable under complex conjugation and under $\operatorname{Gal}(\Q(\zeta_6)/\Q)$, which acts on characters by $a\mapsto\pm a$ (Lemma~\ref{lem:count}).
-So it is defined over $\Q$, and its rational points are persistent classes.
+The Hodge filtration is $W$-stable, so $F^p\cap E_a$ is a holomorphic subbundle of $E_a\otimes\mathcal O$: its rank is constant, because the ranks of $F^p\cap E_{a'}$ are upper semicontinuous for every block $a'$ and add up to the constant rank of $F^p$.
+Hence a block that is pure at $t=0$ is of type $(2,2)$ at every point of $\widetilde B$.
+Complex conjugation maps $V_a$ to $V_{6-a}$, and $\operatorname{Gal}(\Q(\zeta_6)/\Q)$ maps $V_a\subset H^4(X_0,\Q(\zeta_6))$ to $V_{\pm a}$; by Lemma~\ref{lem:count}, $\bigoplus_{a\in\Pi}V_a$ is stable under both, hence defined over $\Q$.
+Its rational points are persistent classes.
 
 \emph{(a), inclusion $\subseteq$.}
-Let $\lambda=\sum_{a\in\mathcal A}c_a\delta_a$ be a flat class near $t=0$, where $\delta_a$ is the flat continuation of a generator of $V_a$, viewed via Poincar\'e duality as a homology class.
-The class $\lambda$ is of type $(2,2)$ on $X_t$ if and only if it is orthogonal to $F^3H^4(X_t)$, which is spanned by residues of
+Let $\lambda$ be a rational class on $X_0$, continued flatly to a small disc $|t|<\rho$, and write $\lambda=\sum_{a\in\mathcal A}\lambda_a$ with $\lambda_a\in V_a$.
+Since $\lambda$ is real and $\overline{V_a}=V_{6-a}$, we have $\lambda_{6-a}=\overline{\lambda_a}$.
+Let $\delta$ be a $4$-cycle on $X_0$ and $\tau(\delta)\subset\PP^5\setminus X_0$ its Leray tube; for $|t|$ small the same tube avoids $X_t$ and represents the flat continuation of $\delta$.
+On $\tau(\delta)$ we have $|6t\,x_0\cdots x_5|<|F_0|$ for $|t|$ small, so
 \[
-\omega_{\beta,k}(t)=\frac{x^\beta\,\Omega}{F_t^k},\qquad k\in\{1,2\},\ \deg\beta=6k-6.
+\int_{\tau(\delta)}\frac{x^\beta\Omega}{F_t^k}=\sum_{r\ge0}\binom{k+r-1}{r}(6t)^r\int_{\tau(\delta)}\frac{x^{\beta+r\mathbf1}\Omega}{F_0^{k+r}},
 \]
-Write $m=x_0\cdots x_5$. For small $t$,
-\[
-\omega_{\beta,k}(t)=\sum_{r\ge0}\binom{k+r-1}{r}(6t)^r\,\frac{x^{\beta+r\mathbf1}\Omega}{F_0^{k+r}}.
-\]
-The integral of $x^\gamma\Omega/F_0^K$ over $\delta_a$ vanishes unless $\gamma+\mathbf1\equiv a\pmod 6$, by $G$-equivariance.
-If some $\gamma_i\equiv5\pmod 6$, the form is exact (Griffiths reduction produces $\partial_i x_i^{\gamma_i-5}$ with exponent $0$), so the integral is $0$.
-Otherwise, Griffiths reduction using $x_i^5=\tfrac16\partial_iF_0$ replaces $x^\gamma\Omega/F_0^K$ by a nonzero rational multiple of $x^{\gamma'}\Omega/F_0^{K'}$ with $\gamma'\equiv\gamma$, $0\le\gamma'_i\le4$; the multiplier is a product of factors $(\gamma_i-5)/(6(K-1))$, nonzero since $\gamma_i\not\equiv5$.
-The period of $x^{a-1}\Omega/F_0^{q+1}$ over $\delta_a$ is a nonzero product of Gamma values.
-Hence the coefficient of $t^r$ in $\int_\lambda\omega_{\beta,k}(t)$ is a nonzero multiple of the single coefficient $c_a$ with $a\equiv\beta+\mathbf1+r\mathbf1$, whenever this has no zero entry.
-If $\lambda$ is Hodge for all small $t$, all these coefficients vanish.
-As $\beta+\mathbf1$ runs over the characters with $\sum a_i\in\{6,12\}$ and $r$ over $\mathbb N$, we get $c_a=0$ for every $a$ whose block contains a character of type $(4,0)$ or $(3,1)$.
-If $\lambda$ is rational, $c_{6-a}=\overline{c_a}$ in a suitable normalization, so also $c_a=0$ when the block of $a$ contains a character of type $(1,3)$ or $(0,4)$.
-The remaining characters are exactly $\Pi$.
+a convergent power series in $t$.
+Now consider a single form $x^\gamma\Omega/F_0^K$ with $\deg\gamma=6K-6$.
+\begin{itemize}
+\item By $G$-equivariance its residue lies in $V_{\gamma+\mathbf1}$ (exponents mod $6$) if $\gamma+\mathbf 1$ has no entry $\equiv0$, and is $0$ otherwise.
+Indeed, Griffiths reduction with $x_i^5=\tfrac16\partial_iF_0$ gives, modulo exact forms,
+$x^\gamma\Omega/F_0^K\equiv\frac{\gamma_i-5}{6(K-1)}\,x^{\gamma-6e_i}\Omega/F_0^{K-1}$ whenever $\gamma_i\ge5$.
+Repeating, we reach either the factor $\gamma_i-5=0$ (when $\gamma_i\equiv5$), or a nonzero multiple of $x^{a-1}\Omega/F_0^{q+1}$ with $a\equiv\gamma+\mathbf1$, $1\le a_i\le5$, whose residue is a nonzero vector of $V_a$ (as $x^{a-1}\notin(x_0^5,\dots,x_5^5)$).
+\end{itemize}
+Pairing with $\lambda$, which pairs $V_a$ only with its $V_{6-a}$-component (equivalently, use the $G$-invariance of the cup product), the coefficient of $t^r$ in $\langle\lambda,\operatorname{res}\omega_{\beta,k}(t)\rangle$ equals a nonzero constant times $\langle\lambda_{6-a},v_a\rangle$, where $a\equiv\beta+\mathbf1+r\mathbf1$ and $v_a$ spans $V_a$, provided $a$ has no zero entry; the pairing $V_{6-a}\times V_a\to\C$ is perfect.
+If $\lambda$ is of type $(2,2)$ for all small $t$, all coefficients vanish, so $\lambda_{6-a}=0$ for every such $a$.
+As $\beta+\mathbf1$ runs over the characters with $\sum a_i\in\{6,12\}$ (types $(4,0)$ and $(3,1)$) and $r$ over $\mathbb N$, $a$ runs over all characters in blocks that contain a character of type $(4,0)$ or $(3,1)$.
+Hence $\lambda_b=0$ whenever the block of $6-b$ contains such a character, i.e.\ whenever the block of $b$ contains a character of type $(0,4)$ or $(1,3)$; by $\lambda_{6-b}=\overline{\lambda_b}$, also whenever the block of $b$ contains a character of type $(4,0)$ or $(3,1)$.
+So $\lambda_b\ne0$ only for $b\in\Pi$.
+Every $\lambda\in P$ is Hodge near $t=0$, which proves the inclusion.
 
 \emph{(b).}
-Let $\lambda$ be a flat rational class with $\lambda\notin P$.
-The locus $Z_\lambda\subset\widetilde B$ where $\lambda$ is of type $(2,2)$ is analytic.
-If it had nonempty interior, then, $\widetilde B$ being connected, $\lambda$ would be Hodge everywhere by analytic continuation, i.e.\ $\lambda\in P$.
-So $Z_\lambda$ is a proper analytic subset of a one-dimensional manifold, hence discrete and countable.
-There are countably many flat rational classes; let $E$ be the union of the images of the $Z_\lambda$ in $B$.
+Let $\lambda$ be a flat rational class on $\widetilde B$ with $\lambda\notin P$.
+By (i) and (ii), near any point the locus $Z_\lambda$ where $\lambda$ is of type $(2,2)$ is the common zero set of the holomorphic functions $s\mapsto\langle\lambda,\omega_j(s)\rangle$ for a local holomorphic frame $(\omega_j)$ of $F^3$; so $Z_\lambda$ is analytic.
+If $Z_\lambda$ had an interior point, these functions would vanish on an open set, hence, by the identity theorem along chains of discs in the connected surface $\widetilde B$, everywhere, and $\lambda\in P$.
+So $Z_\lambda$ is discrete, hence countable.
+There are countably many flat rational classes; let $E$ be the union of the images in $B$ of all $Z_\lambda$, $\lambda\notin P$.
+For $t\notin E$ and any lift $\tilde t$, a rational Hodge class at $\tilde t$ is the value of a flat class $\lambda$ with $\tilde t\in Z_\lambda$, so $\lambda\in P$.
 \end{proof}
 
 \begin{remark}[Cross-check via Katz]\label{rem:katz}
@@ -289,8 +297,10 @@ $A_2$ does not vanish identically on $\{A_3=0\}$: take $x_2=1$, all other variab
 \emph{Family C.}
 $r\neq0$, so $A_1$ and $A_2$ are rank-$3$ quadrics in disjoint variables; as before their zero set is integral, and $A_3(0,1,0,0,0,0)=1$.
 
-In each case the Koszul complex is a resolution on every fiber, with the same graded Betti numbers, so the Hilbert polynomial is constant and the family is flat.
-The fundamental class of a flat family of cycles is locally constant.
+In each case the Koszul complex of $(A_1,A_2,A_3)$ is a graded free resolution of $R/(A_1,A_2,A_3)$, $R=\C[x_0,\dots,x_5]$, with the same graded Betti numbers on every fiber, so the Hilbert polynomial is constant and the family is flat.
+Moreover $R/(A_1,A_2,A_3)$ is Cohen--Macaulay of dimension $3$, so $(A_1,A_2,A_3)$ has no component supported at the irrelevant ideal: it is saturated, i.e.\ it is the full homogeneous ideal $I(S)$ of the complete intersection scheme $S$, as required in Theorem~\ref{thm:VL}.
+Finally, the cycle class of the fibers of a flat proper family of subschemes of $\mathcal X\times_BT\to T$ is locally constant in $T$.
+(As an independent sanity check, \texttt{paper/check\_flatness.py} verifies with Singular, over $\mathbb F_{1009}$, for $61$ values of $t$ including $t=0$ and all $200$ parameter branches defined over $\mathbb F_{1009}$, that the ideals have Krull dimension $3$, degree $12$, $6$, $12$, and are saturated.)
 \end{proof}
 
 \section{The rank of the constructed classes}\label{sec:rank}
@@ -321,23 +331,29 @@ For $D_{\mathrm C}$ one finds $24$ monomials with multisets $\{1,1,3,4,4,5\}$ an
 Compare Lemma~\ref{lem:count}.
 \end{proof}
 
+\begin{lemma}\label{lem:transport}
+Let $\mathcal S\to T$ be one of the families of Proposition~\ref{prop:flat}, let $g\in G$, $\sigma\in S_6$, and put $\delta=\delta(g)$.
+Let $T_g=\{(t,\tau)\in B\times T:\tau\text{ lies over }\delta t\}$, the pullback of $T$ along the automorphism $m_\delta:t\mapsto\delta t$ of $B$.
+Then $T_g\to B$ is finite \'etale, $\{g\sigma S_\tau\}_{(t,\tau)\in T_g}$ is a flat family of surfaces with $g\sigma S_\tau\subset X_t$, and for every point $\tilde t_0\in\widetilde B$ and every point of $T_g$ over its image, there is a flat section $\Lambda$ of $\mathcal H$ over $\widetilde B$ whose value at every $\tilde t$ is the primitive part of the class of an algebraic surface on $X_t$, $t$ the image of $\tilde t$, and whose value at $\tilde t_0$ is $[g\sigma S_\tau]_\prim$.
+In particular $\Lambda\in P$.
+\end{lemma}
+\begin{proof}
+$m_\delta$ preserves $B$ since $\delta^6=1$, so $T_g\to B$ is finite \'etale.
+Permutations preserve $F_t$, and by \eqref{eq:twist} $g$ maps $X_{\delta t}$ onto $X_t$; so $g\sigma S_\tau\subset X_t$, and the family is the image of the flat family $\mathcal S\times_{B,m_\delta}B$ under the isomorphism $(x,t)\mapsto(g\sigma x,t)$ of total spaces over $B$, hence flat.
+Since $\widetilde B$ is simply connected, the covering $T_g\to B$ admits a lift $\widetilde B\to T_g$ through the given points.
+Composing, the classes of the fibers form a section of $\mathcal H$ over $\widetilde B$, locally constant by Proposition~\ref{prop:flat}; it is algebraic at every point, hence of type $(2,2)$ everywhere, hence in $P$.
+\end{proof}
+
 \begin{proposition}\label{prop:span}
 For every $t\in B$, the algebraic classes in $H^4_\prim(X_t,\Q)$ contain $P_t$.
 \end{proposition}
 \begin{proof}
-\emph{The fiber $t=0$.}
-Let $S$ be a member over $t=0$ of one of the families and $g\in G$, $\sigma\in S_6$.
-By \eqref{eq:twist}, $g\sigma S\subset X_0$ is again algebraic; its class is $g\sigma[S]$.
-Since $G$ acts on $V_a$ through pairwise distinct characters, the $\C$-span of $\{g\cdot v:g\in G\}$ contains each nonzero $V_a$-component of $v$.
-By Corollary~\ref{cor:fermat} and Proposition~\ref{prop:support}, the $\C$-span of the classes $g\sigma[S]_\prim$ contains $\bigoplus_{a\in\Pi}V_a=P_0\otimes\C$.
-All these classes are of type $(2,2)$ and rational, so by Proposition~\ref{prop:persistent}(a) they lie in $P_0$, and their $\Q$-span is $P_0$.
-
-\emph{Transport.}
-Let $t_1\in B$ and $\gamma$ a path in $B$ from $0$ to $t_1$.
-For a family $\mathcal S\to T$ and $g\in G$, the surfaces $g\,S_\tau$ with $\tau$ over $\delta(g)t$ lie in $X_t$ by \eqref{eq:twist}, and form a flat family over the pullback of $T$ along $t\mapsto\delta(g)t$, again finite \'etale over $B$.
-Lift $\gamma$ to this cover, starting at the chosen point over $0$.
-By Proposition~\ref{prop:flat}, the class at the endpoint is the parallel transport along $\gamma$ of the class at $0$, and it is algebraic on $X_{t_1}$.
-Parallel transport is a linear isomorphism and preserves $P$, so the algebraic classes on $X_{t_1}$ contain the transport of $P_0$, which is $P_{t_1}$.
+Fix a lift $\tilde 0\in\widetilde B$ of $t=0$.
+For a member $S$ over $t=0$ of one of the families and $g\in G$, $\sigma\in S_6$, Lemma~\ref{lem:transport} gives $\Lambda_{S,g,\sigma}\in P$ with value $[g\sigma S]_\prim=g\sigma[S]_\prim$ at $\tilde0$.
+Since $G$ acts on the $V_a$ through pairwise distinct characters, the $\C$-span of $\{g\cdot v:g\in G\}$ contains each nonzero $V_a$-component of $v$.
+By Corollary~\ref{cor:fermat} and Proposition~\ref{prop:support}, the $\C$-span of the values $g\sigma[S]_\prim$ contains $\bigoplus_{a\in\Pi}V_a=P_0\otimes\C$.
+So the $\Q$-span $L$ of the $\Lambda_{S,g,\sigma}$ is a subspace of $P$ with $L_{\tilde 0}=P_{\tilde0}$, hence $L=P$, as flat sections are determined by one value.
+At any $\tilde t\in\widetilde B$, $P_{\tilde t}=L_{\tilde t}$ is spanned by the values $\Lambda_{S,g,\sigma}(\tilde t)$, which are classes of algebraic surfaces on $X_t$ by Lemma~\ref{lem:transport}.
 \end{proof}
 
 \begin{remark}[Type C away from $t=0$]
@@ -375,6 +391,11 @@ The repository \url{https://github.com/chromealex/hodge} contains, in \texttt{ve
 \item \texttt{persistent\_census.py}: enumerates $\mathcal A$, the blocks, the counts of Lemma~\ref{lem:count}, and the Katz cross-check of Remark~\ref{rem:katz};
 \item \texttt{persistence.py}: the Taylor-expansion criterion of Proposition~\ref{prop:persistent};
 \item \texttt{cycle\_span.py}: the identities of Proposition~\ref{prop:identities} (at $t=0$ and with $t$ symbolic), the determinants and supports of Lemma~\ref{lem:dets} and Proposition~\ref{prop:support} (evaluating parameter branches modulo a prime ideal over $p=109$, where all parameter polynomials split; a coefficient nonzero modulo $p$ is nonzero in characteristic $0$), and the resultant of the type-C remark.
+\end{itemize}
+and in \texttt{paper/}:
+\begin{itemize}
+\item \texttt{check\_paper.py}: the factorizations of Lemma~\ref{lem:dets} and their character multisets;
+\item \texttt{check\_flatness.py}: the Singular check mentioned after Proposition~\ref{prop:flat}.
 \end{itemize}
 Each script runs in under a few minutes with Python~3 and SymPy.
 
