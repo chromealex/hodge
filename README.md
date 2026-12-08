@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–148)
+## Current result (stages 1–150)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -150,6 +150,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Sharp base-series denominator rate and positive integral obstruction (stages 145–146):** Legendre factorial valuations give the exact exponential rate M^3 of the minimal common denominators of the unperturbed scaled series (only polynomial savings from multinomial cancellation). A positive density lower bound and shifted Legendre minimal norms prove that every naturally cleared positive square integral of a nonzero integer polynomial P(aU) is bounded away from zero and grows exponentially with degree at a=8,27. This rules out merely replacing the Chebyshev polynomial, not reduced-denominator cancellation or general Padé/Apéry constructions. Exact finite audit PASS; no pointwise rank improvement or full regression. See [stage 146 proof](docs/handoff-stage146.md).
 
 - **Signed Rodrigues integrals and rational differential reduction (stages 147–148):** beta Rodrigues polynomials annihilate the first n moments in each factor and give an all-orders uniform residual bound ((x/4)^n+x^(2n))/(1-x), including parameter jets by Cauchy. Coprimality of shifted moment factors gives an exact Bezout identity and reduces these residuals to rational linear forms in 1 and the original 25 reciprocal period jets. This is analytic smallness before clearing denominators; arithmetic height, independent evaluated rows, and the passage to the Wronskian triple are unproved. Exact finite audit PASS; no rank improvement or full regression. See [stage 148 proof](docs/handoff-stage148.md).
+
+- **Normalized Bezout operator denominators (stages 149–150):** the Rodrigues factor c_n gives an exact binomial cancellation at the negative Hermite nodes. In the integer-valued Newton basis, the normalized shifted operators U,V modulo epsilon^5 have all-order denominator clearing factors d_(6n)^9 and 6^(6n)*d_(36n)^14, respectively, where d_m=lcm(1,...,m). These exponential bounds precede differential reduction and do not control the final integer coefficient heights, independent evaluated rows, or integer-normalized residuals. Exact audit PASS, no full regression or pointwise rank improvement. See [stage 150 proof](docs/handoff-stage150.md).
 
 ## Reproduce
 
