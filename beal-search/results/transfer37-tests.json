@@ -1,0 +1,206 @@
+{
+  "status": "PASS",
+  "groupIdentities": {
+    "groupElements": 8,
+    "projectedRegularModuleVectors": 16
+  },
+  "models": {
+    "864a1": {
+      "degree": 56,
+      "signature": [
+        4,
+        26
+      ],
+      "independencePrime": 5,
+      "irreducible": true,
+      "exactTransferIdentity": true,
+      "referenceBlocks": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          2,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          1
+        ]
+      ],
+      "higherPrecisionReplay": true,
+      "wrongModelRejections": 2,
+      "expectedDiscriminantExponents": [
+        84,
+        58,
+        54
+      ]
+    },
+    "864b1": {
+      "degree": 56,
+      "signature": [
+        4,
+        26
+      ],
+      "independencePrime": 5,
+      "irreducible": true,
+      "exactTransferIdentity": true,
+      "referenceBlocks": [
+        [
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "higherPrecisionReplay": true,
+      "wrongModelRejections": 2,
+      "expectedDiscriminantExponents": [
+        84,
+        58,
+        56
+      ]
+    },
+    "864c1": {
+      "degree": 56,
+      "signature": [
+        4,
+        26
+      ],
+      "independencePrime": 5,
+      "irreducible": true,
+      "exactTransferIdentity": true,
+      "referenceBlocks": [
+        [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "higherPrecisionReplay": true,
+      "wrongModelRejections": 2,
+      "expectedDiscriminantExponents": [
+        84,
+        58,
+        56
+      ]
+    }
+  },
+  "newObstructionRankLowerBound": 0,
+  "gpExecuted": false
+}
