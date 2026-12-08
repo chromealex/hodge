@@ -1,0 +1,271 @@
+{
+  "status": "PASS",
+  "orderDiscriminantExponents": [
+    84,
+    60,
+    54
+  ],
+  "orderDegree": 56,
+  "totalDirectTowerProductChecks": 4788,
+  "localMaximalityChecks": 9,
+  "models": {
+    "864a1": {
+      "orderIndexExponents": [
+        28,
+        22,
+        7
+      ],
+      "basisDenominator": 8424,
+      "maximalityRanks": [
+        56,
+        56,
+        56
+      ],
+      "nilradicalDimensions": [
+        42,
+        44,
+        54
+      ],
+      "saturationIndexSteps": {
+        "2": [
+          10,
+          10,
+          4,
+          4,
+          0
+        ],
+        "3": [
+          6,
+          8,
+          4,
+          2,
+          2,
+          0
+        ],
+        "13": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "orderCertificateSha256": "21d2fd04e2072cc83bafab813e87e26d963316a75b0f0d404f99598b105795da",
+      "LLLUnimodular": true,
+      "tested": 800,
+      "smoothCandidates": 8,
+      "smallestExactNorm": "733549729077504",
+      "largestExactNorm": "195829716069218105286725488932",
+      "localizedCandidates": 8,
+      "forcedZeroExclusions": [],
+      "supportRank": 8,
+      "coefficientKernelDimension": 22,
+      "combinedRank": 9,
+      "ordinaryObstructionRank": 1,
+      "newObstructionRank": 0,
+      "latticeCertificateSha256": "52d9b30d20f14cdc598ee01840735ae5d0629f2264576b096c0ff47c961fe02f",
+      "relationCertificateSha256": "ec214a891a5b98de0eb3686372247d76d4a5b2eb6021a0296b27ae026c2d45b6",
+      "triadicPrecision": [
+        24,
+        30,
+        30
+      ],
+      "triadicReplayPrecision": [
+        28,
+        34,
+        34
+      ]
+    },
+    "864b1": {
+      "orderIndexExponents": [
+        34,
+        22,
+        7
+      ],
+      "basisDenominator": 539136,
+      "maximalityRanks": [
+        56,
+        56,
+        56
+      ],
+      "nilradicalDimensions": [
+        42,
+        44,
+        50
+      ],
+      "saturationIndexSteps": {
+        "2": [
+          10,
+          10,
+          10,
+          4,
+          0
+        ],
+        "3": [
+          6,
+          8,
+          4,
+          2,
+          2,
+          0
+        ],
+        "13": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "orderCertificateSha256": "647a85deea00b0b1c78f2de9298ebea8c40fbbf4e188bb81f7313c3f91d10f68",
+      "LLLUnimodular": true,
+      "tested": 800,
+      "smoothCandidates": 3,
+      "smallestExactNorm": "6839663840364331008",
+      "largestExactNorm": "508477032475402373588407899456",
+      "localizedCandidates": 2,
+      "forcedZeroExclusions": [
+        {
+          "index": 2,
+          "witnessPrimePair": "[61,47,[[54,0],[1,0]],[[26,0]]]",
+          "signedValuation": -1,
+          "goodSupport": {
+            "[61,47,[[7,0],[1,0]],[[20,0]]]": -1,
+            "[61,47,[[54,0],[1,0]],[[26,0]]]": -1,
+            "[631,587,[[484,0],[1,0]],[[93,0]]]": -1,
+            "[3271,842,[[818,0],[1,0]],[[50,0]]]": 1,
+            "[6781,3854,[[37,0],[1,0]],[[2958,0]]]": -1,
+            "[40087,31334,[[32595,0],[1,0]],[[15453,0]]]": -1,
+            "[56527,49382,[[21822,0],[1,0]],[[23685,0]]]": -1
+          },
+          "normValuationChecks": [
+            [
+              61,
+              2
+            ],
+            [
+              631,
+              1
+            ],
+            [
+              3271,
+              1
+            ],
+            [
+              6781,
+              1
+            ],
+            [
+              40087,
+              1
+            ],
+            [
+              56527,
+              1
+            ]
+          ]
+        }
+      ],
+      "supportRank": 8,
+      "coefficientKernelDimension": 16,
+      "combinedRank": 9,
+      "ordinaryObstructionRank": 1,
+      "newObstructionRank": 0,
+      "latticeCertificateSha256": "7ae72875de24d355a170d7fa0a67a85016483553420ec5349bb7d4d0dedabefb",
+      "relationCertificateSha256": "120cfafb978ae274e5642b87fc62a8224dfa518c1a3379838f1bfbff6204768e",
+      "triadicPrecision": [
+        24,
+        30,
+        30
+      ],
+      "triadicReplayPrecision": [
+        28,
+        34,
+        34
+      ]
+    },
+    "864c1": {
+      "orderIndexExponents": [
+        34,
+        14,
+        7
+      ],
+      "basisDenominator": 19968,
+      "maximalityRanks": [
+        56,
+        56,
+        56
+      ],
+      "nilradicalDimensions": [
+        42,
+        44,
+        50
+      ],
+      "saturationIndexSteps": {
+        "2": [
+          10,
+          10,
+          10,
+          4,
+          0
+        ],
+        "3": [
+          6,
+          4,
+          4,
+          0
+        ],
+        "13": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "orderCertificateSha256": "ebe5b990b47bf0fefba1dee81d38a997fc67d6f05780323514ab086360dd86a8",
+      "LLLUnimodular": true,
+      "tested": 800,
+      "smoothCandidates": 17,
+      "smallestExactNorm": "6513207607296",
+      "largestExactNorm": "56419100014987828537937566416",
+      "localizedCandidates": 17,
+      "forcedZeroExclusions": [],
+      "supportRank": 18,
+      "coefficientKernelDimension": 23,
+      "combinedRank": 18,
+      "ordinaryObstructionRank": 0,
+      "newObstructionRank": 0,
+      "latticeCertificateSha256": "411c986ddaaa49137430f88209c9140dfe0946a0481e3f39c1e5248bb2b75dee",
+      "relationCertificateSha256": "d20c79bdbc79c9584acd1946b562ebd867e77f607d9f13fd4413ea3adb1d9b72",
+      "triadicPrecision": [
+        24,
+        30,
+        30
+      ],
+      "triadicReplayPrecision": [
+        28,
+        34,
+        34
+      ]
+    }
+  },
+  "LLLDiscovery": {
+    "limitPerModel": 800,
+    "primeBound": 100000,
+    "tested": 2400,
+    "smoothCandidates": 28,
+    "unitCandidates": 0,
+    "scope": "bounded numerical discovery followed by exact norm arithmetic"
+  },
+  "classGroupComputed": false,
+  "selmerTargetReached": false,
+  "orderVerificationSha256": "7acb95a788e2f4a900797904c7218d3259c5301cafde2349712ed1b7206c42a2"
+}
