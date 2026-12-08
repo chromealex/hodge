@@ -1,0 +1,12 @@
+import {Q} from "./two-plaquettes.mjs";
+import {tower,angleBudget,windowAngle,twoColor,singleFiber,schurAudit,binaryAngleAudit} from "./conditional-schur-tower.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="tower"&&v.length>=6&&v.length%2===0)out=tower(Array.from({length:(v.length-6)/2},(_,i)=>Q(v[6+2*i],v[7+2*i])),Q(v[0],v[1]),Q(v[2],v[3]),Q(v[4],v[5]));
+else if(cmd==="angle"&&v.length===6)out=angleBudget(Q(v[0],v[1]),Q(v[2],v[3]),Q(v[4],v[5]));
+else if(cmd==="window"&&v.length===4)out=windowAngle(Q(v[0],v[1]),v[2],v[3]);
+else if(cmd==="colors"&&v.length===8)out=twoColor(Q(v[0],v[1]),v[2],v[3],Q(v[4],v[5]),Q(v[6],v[7]));
+else if(cmd==="fiber"&&v.length===9)out=singleFiber(Q(v[0],v[1]),v[2],Q(v[3],v[4]),Q(v[5],v[6]),Q(v[7],v[8]));
+else if(cmd==="audit"&&!v.length)out=schurAudit();
+else if(cmd==="binary"&&v.length===2)out=binaryAngleAudit(Q(...v));
+else throw Error("tower G_NUM G_DEN A_NUM A_DEN E_NUM E_DEN [C_NUM C_DEN ...] | angle CA_NUM CA_DEN CB_NUM CB_DEN RHO_NUM RHO_DEN | window BETA_NUM BETA_DEN N MIXED | colors BETA_NUM BETA_DEN N MIXED A_NUM A_DEN E_NUM E_DEN | fiber BETA_NUM BETA_DEN M A_NUM A_DEN G_NUM G_DEN E_NUM E_DEN | audit | binary R_NUM R_DEN");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
