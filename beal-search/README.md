@@ -29,3 +29,7 @@ All recorded searches were performed in a Linux execution environment, not on a 
 ## Arbitrary precision (Stage 03)
 
 The optional `beal-big` backend uses Boost.Multiprecision. Build with `make big`, test with `make test-big` (Python 3.10+), and select it using `dispatch.py --big`. See [HANDOFF-03.md](HANDOFF-03.md) for reproduction, exact window semantics, limitations and measured results. `make test` still tests the dependency-free fixed-width backend and legacy dispatcher. The big backend is CPU-only.
+
+## Metal residue screening (Stage 04)
+
+Build the portable screened backend with `make test-screen`. On a real Mac with Xcode command line tools and Boost headers, run `bash run_metal_acceptance.sh /absolute/path/to/new-output-directory`. The default Metal mode audits every GPU mask against the CPU reference. See [HANDOFF-04.md](HANDOFF-04.md) for mode semantics, exact range clipping, measured Linux tests and hardware acceptance requirements.

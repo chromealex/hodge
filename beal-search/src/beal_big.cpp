@@ -82,10 +82,21 @@ struct Sieve {
     }
     bool pass(const Z& w)const {for(const auto& [p,ok]:extra)if(!ok[mod(w,p)])return false;return true;}
 };
+#ifdef BEAL_SCREEN
+#include "screen_search.hpp"
+#endif
 struct Options {
     Z n=1000000000000ULL, il=1, ih=0, ol=1, oh=0;
     Sig e={3,4,13};
     bool ordered=false, plain=false, nonprimitive=false, window=false;
+#ifdef BEAL_SCREEN
+#ifdef BEAL_METAL
+    std::string mode="audit";
+#else
+    std::string mode="cpu";
+#endif
+    bool required=false;
+#endif
 };
 void search(const Options& o,const Sig& e) {
     auto t=std::chrono::steady_clock::now();
@@ -98,14 +109,30 @@ void search(const Options& o,const Sig& e) {
     if(il>ih||ih>imax||ol>oh||oh>jmax)throw std::runtime_error("window outside exact base bounds");
     Sieve sieve(e[k],e[i],si,so,o.plain);
     Z width=ih-il+1;
+#ifndef BEAL_SCREEN
     std::vector<Z> powers;
     // Bound the cache by both entry count and estimated limb storage.
     if(width<=200000 && width*(64+boost::multiprecision::msb(o.n)/8)<=32*1024*1024) {
         auto n=width.convert_to<size_t>(); powers.reserve(n);
         for(size_t q=0;q<n;q++)powers.push_back(power(il+q,e[i]));
     }
+#endif
     Z rectangle=(oh-ol+1)*width,visits=0,range=0,filtered=0,coprime=0,checks=0;
     std::vector<Bases> hits;
+#ifdef BEAL_SCREEN
+    auto stats=screened_pairs(o.n,il,ih,ol,oh,e[i],e[j],si,so,sieve,o.mode,o.required,visits,range,
+        [&](const Z& a,const Z& b,const Z& w){
+            ++filtered;
+            if(!o.nonprimitive&&gcd(a,b)!=1)return;
+            ++coprime;Z c=root(w,e[k]);++checks;
+            if(power(c,e[k])!=w)return;
+            Bases bases{};bases[i]=b;bases[j]=a;bases[k]=c;
+            if(e[0]==e[1]&&bases[0]>bases[1])return;
+            if(!o.nonprimitive&&gcd(gcd(bases[0],bases[1]),bases[2])!=1)throw std::runtime_error("nonprimitive hit");
+            if(power(bases[0],e[0])+power(bases[1],e[1])!=power(bases[2],e[2]))throw std::runtime_error("invalid hit");
+            hits.push_back(std::move(bases));
+        });
+#else
     int offset=mod(il,sieve.m);
     for(Z a=ol;a<=oh;++a) {
         Z op=power(a,e[j]);
@@ -128,6 +155,7 @@ void search(const Options& o,const Sig& e) {
             }
         }
     }
+#endif
     double seconds=std::chrono::duration<double>(std::chrono::steady_clock::now()-t).count();
     std::cout<<"{\"arithmetic\":\"cpp_int\",\"signature\":["<<e[0]<<","<<e[1]<<","<<e[2]<<"],\"limit\":\""<<o.n
         <<"\",\"missing_index\":"<<k<<",\"inner_index\":"<<i<<",\"outer_index\":"<<j
@@ -136,7 +164,13 @@ void search(const Options& o,const Sig& e) {
     for(size_t q=0;q<sieve.extra.size();q++)std::cout<<(q?",":"")<<sieve.extra[q].first;
     std::cout<<"],\"pair_space\":\""<<rectangle<<"\",\"wheel_visits\":\""<<visits<<"\",\"in_range\":\""<<range
         <<"\",\"sieve_survivors\":\""<<filtered<<"\",\"gcd_survivors\":\""<<coprime<<"\",\"root_checks\":\""<<checks
-        <<"\",\"primitive_only\":"<<(o.nonprimitive?"false":"true")<<",\"seconds\":"<<seconds<<",\"hits\":[";
+        <<"\",\"primitive_only\":"<<(o.nonprimitive?"false":"true")<<",\"seconds\":"<<seconds;
+#ifdef BEAL_SCREEN
+    std::cout<<",\"screen\":{\"mode\":\""<<o.mode<<"\",\"batches\":"<<stats.batches
+        <<",\"gpu_batches\":"<<stats.gpu_batches<<",\"cpu_batches\":"<<stats.cpu_batches
+        <<",\"fallback\":"<<(stats.fallback?"true":"false")<<"}";
+#endif
+    std::cout<<",\"hits\":[";
     for(size_t q=0;q<hits.size();q++){const auto& b=hits[q];std::cout<<(q?",":"")<<"["<<b[0]<<","<<b[1]<<","<<b[2]<<"]";}
     std::cout<<"]}"<<std::endl;
 }
@@ -149,6 +183,10 @@ int main(int argc,char** argv) {
             else if(s=="--signature"){for(int& e:o.e){Z v=parse(arg());if(v<2||v>127)throw std::runtime_error("exponent must be 2..127");e=v.convert_to<int>();}}
             else if(s=="--ordered")o.ordered=true;
             else if(s=="--plain")o.plain=true;
+#ifdef BEAL_SCREEN
+            else if(s=="--gpu-mode")o.mode=arg();
+            else if(s=="--require-metal")o.required=true;
+#endif
             else if(s=="--allow-nonprimitive")o.nonprimitive=true;
             else if(s=="--inner-start"||s=="--inner-end"||s=="--outer-start"||s=="--outer-end") {
                 Z v=parse(arg());if(v<1)throw std::runtime_error("window endpoints must be positive");o.window=true;

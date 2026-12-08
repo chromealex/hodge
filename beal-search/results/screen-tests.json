@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "backend": "beal-screen",
+  "ordered_mode_comparisons": 448,
+  "gpu_batches": 0,
+  "cpu_batches": 244,
+  "positive_control_hits": 572,
+  "actual_metal": false
+}
