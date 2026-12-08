@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–82)
+## Current result (stages 1–84)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -84,6 +84,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Linear-cycle classification and divisor defects (stages 79–80):** independence of small sets of powers of linear forms and an elementary line-arrangement lemma prove that no plane lies on a nonzero Dwork parameter, while the Fermat fiber has exactly 3240 paired-coordinate planes. The relative scheme of planes is reduced and supported entirely at Fermat by its tangent calculation. For any smooth projective hypersurface fourfold in P^5, every surface lies in an integral normal ample threefold divisor, and the primitive algebraic subspace is the sum of the pushforward images of Cl(D)_Q/Pic(D)_Q. This is a constructive reduction to divisor-class defects, not a proof that ordinary Hodge classes lie in these images. No new period search, full regression, or unrestricted Hodge-rank result. See [stage 80 proof](docs/handoff-stage80.md).
 
 - **Divisor detection and relative vanishing (stages 81–82):** the fixed-fiber detection criterion reduces invariant Hodge algebraicity to nonzero pullback to a resolved ample threefold divisor, in agreement with the known Thomas/Totaro and normal-function reductions. Cyclicity of the five invariant residue derivatives proves that every smooth projective relative map from dimension at most three over a connected base dominating the Dwork pencil has zero projected Gysin image in the primitive invariant block. In particular all cancellation hyperplane sections x0=eta*x1 (eta^6=-1) at smooth nonzero t have zero projected contribution, via their isotrivial resolution after t=s^2. A nodal divisor detecting an invariant class must have a nonsurjective node-evaluation map in its defining linear system, by the analytic implicit function theorem and simultaneous resolution. This necessary condition is not sufficient. No existence of a detecting divisor, ordinary Hodge-rank improvement, or conjecture proof is claimed. No numerical experiments or regression runs. See [stage 82 proof](docs/handoff-stage82.md).
+
+- **Bounded divisor complexity and geometric coniveau (stages 83–84):** for each fixed divisor degree, finite resolution stratification over Qbar and relative Gysin vanishing imply that the entire primitive invariant Gysin image of every integral normal divisor vanishes except at finitely many algebraic parameters. A nodal divisor with a nonzero projected image must have at least k+2 nodes for degree k. Conditional on the earlier arithmetic connected SO(5) certificates, all such projected Gysin images vanish at the two test fibers, even for complex divisors of arbitrary degree. Ordinary rational invariant Hodge rank remains unresolved; no effective exceptional list, new Hodge rank, or numerical tests are claimed. See [stage 84 proof](docs/handoff-stage84.md).
 
 ## Reproduce
 
