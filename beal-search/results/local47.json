@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "model": "864b1",
+      "unitAtDegreeOne": 11,
+      "unitAtDegreeThirteen": 8
+    },
+    {
+      "model": "864c1",
+      "unitAtDegreeOne": 5,
+      "unitAtDegreeThirteen": 6
+    }
+  ],
+  "jValuations": [
+    3,
+    9,
+    9
+  ],
+  "localDefectAt13": 0,
+  "ramifiedAt2": false,
+  "numericalSelmerBoundComputed": false
+}
