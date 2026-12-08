@@ -15,7 +15,7 @@ Status: computer-verified identities and lower bounds on rank. Flatness of the n
 
 | family | parameters | persistent | covered | cycle families |
 | --- | --- | --- | --- | --- |
-| Fermat + s0 x4^3x5^3 + s1 x0..x5 (contains the Dwork pencil) | 2 | 672 | **432** | II2, II2b (Dwork family II), C2 (Dwork family C), I2s (family I, implicit) |
+| Fermat + s0 x4^3x5^3 + s1 x0..x5 (contains the Dwork pencil) | 2 | 672 | **528** | II2, II2b (Dwork family II), C2 (Dwork family C), I2s (family I, implicit), I-split (new) |
 | Fermat + s1 U^2 + s2 V^2 + s3 UV, U = x0x1x2, V = x3x4x5 | 3 | 540 | **108** | I3 (family I), C3 (family C) |
 
 No family reaches a character outside the persistent set, which is a consistency check.
@@ -40,7 +40,9 @@ The candidates were found with `first_order.py`. It checks whether x^m lies in t
 
 ## Still open
 
-- **240 classes of the 2-parameter family have no cycles yet.** These are proven persistent rational Hodge classes (PERSISTENCE.md), and none of the Dwork-type constructions realizes them:
+- **New family I-split covers 96 of the 240 (now 528/672).** `isplit_family.py`. All 240 missing classes are of triple type with x4 and x5 in different triples. Weighting the squares of x4, x5 in the triple quadrics, A1 = x0^2 + x1^2 + mu x4^2 and A2 = x2^2 + x3^2 + nu x5^2, leaves the remainder [3mu U^2 + s1 UV + 3nu V^2] + [(1-mu^3) x4^6 + s0 x4^3x5^3 + (1-nu^3) x5^6], a quadratic form in the cubics U, V, x4^3, x5^3. It factors (A3 B3, cubics) iff s1^2 = 36 mu nu and s0^2 = 4(1-mu^3)(1-nu^3): two equations, two unknowns, so the surface exists on the very general member. The identity is checked symbolically at the Fermat limit (mu = 0, nu = 1) and to 1e-50 at a random (s0, s1). Its 120 Fermat characters are all persistent and 96 of them are new. This is a different Fermat-limit surface (A1 = x0^2 + x1^2) from family I, which explains why family I itself is obstructed in this role while its classes still deform.
+- **144 classes of the 2-parameter family have no cycles yet** (types (1,1,4,4|3,5), (1,2,3,5|3,4), (1,3,3,5|2,4), (1,3,4,5|2,3), (2,2,5,5|1,3) up to S4 x swap). The text below describes the 240 before I-split.
+- **240 classes of the 2-parameter family had no cycles before I-split.** These are proven persistent rational Hodge classes (PERSISTENCE.md), and none of the Dwork-type constructions realizes them:
   - 192 + 24 of them arise at the Fermat point only from family II in roles that are **obstructed at first order** along x4^3x5^3 (first_order.py). In those roles x4 and x5 are not one of II's pairs.
   - 24 arise only from family C with x4, x5 among (a, b, c). That role passes the first-order test, but `newton_ci.py`, run with all six equations fully general (about 400 free coefficients), shows an **obstruction at the mixed order s0*s1**: the residual stays at 1e-16 for s1 = 0 and grows linearly, about 5e-3 * s1, once s1 != 0. Family I passes the same test perfectly, as a control.
   - So these 240 classes are a concrete test case. By the Hodge conjecture they must be algebraic on the very general member of a 2-parameter family, but they need cycles of a new kind: not complete intersections of the Dwork types, possibly combinations that deform only as a sum.

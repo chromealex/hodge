@@ -18,5 +18,13 @@ class MultiEngine(unittest.TestCase):
         self.assertEqual((n, set(vals), det), (4, {0}, 324))
 
 
+    def test_isplit_family(self):
+        import isplit_family as isf
+        self.assertTrue(isf.fermat_identity())
+        self.assertLess(isf.generic_residual(), 1e-40)
+        _, S, P = isf.coverage()
+        self.assertEqual((len(S), len(S & P)), (120, 120))
+
+
 if __name__ == '__main__':
     unittest.main()
