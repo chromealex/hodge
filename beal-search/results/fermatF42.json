@@ -1,0 +1,433 @@
+{
+  "identification": {
+    "results": [
+      {
+        "p": 43,
+        "q": 5,
+        "branches": [
+          {
+            "profile": 0,
+            "leg": 0,
+            "a2": 4,
+            "ts": [
+              {
+                "l": 5,
+                "vals": [
+                  {
+                    "t": 1,
+                    "dim": 2
+                  }
+                ]
+              },
+              {
+                "l": 43,
+                "vals": [
+                  {
+                    "t": 1,
+                    "dim": 2
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "profile": 1,
+            "leg": 2,
+            "a2": 4,
+            "ts": [
+              {
+                "l": 5,
+                "vals": [
+                  {
+                    "t": 1,
+                    "dim": 2
+                  }
+                ]
+              },
+              {
+                "l": 43,
+                "vals": [
+                  {
+                    "t": 1,
+                    "dim": 2
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "p": 43,
+        "q": 7,
+        "branches": [
+          {
+            "profile": 3,
+            "leg": 2,
+            "a2": 6,
+            "ts": [
+              {
+                "l": 7,
+                "vals": [
+                  {
+                    "t": 2,
+                    "dim": 2
+                  }
+                ]
+              },
+              {
+                "l": 43,
+                "vals": [
+                  {
+                    "t": 1,
+                    "dim": 2
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "profile": 3,
+            "leg": 2,
+            "a2": 5,
+            "ts": [
+              {
+                "l": 7,
+                "vals": [
+                  {
+                    "t": 2,
+                    "dim": 2
+                  }
+                ]
+              },
+              {
+                "l": 43,
+                "vals": [
+                  {
+                    "t": 1,
+                    "dim": 2
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "cross": 1357,
+    "operatorChecks": 3780,
+    "sturmChecks": 0,
+    "commChecks": 24400
+  },
+  "status": "PASS",
+  "results": [
+    {
+      "p": 43,
+      "q": 5,
+      "Fp": 0,
+      "F2": 3,
+      "groups": [
+        {
+          "profile": 0,
+          "leg": 0,
+          "a2": 4,
+          "aq": 1,
+          "Up": 1,
+          "ep": [
+            0
+          ],
+          "records": [
+            {
+              "id": 5,
+              "e": 1,
+              "t": 2,
+              "A": 3,
+              "C": 0,
+              "good": [
+                {
+                  "b": 1,
+                  "a": 23,
+                  "u": 3,
+                  "trace": -2,
+                  "ok": false
+                }
+              ],
+              "bad": [
+                false,
+                false,
+                false
+              ],
+              "descent": true,
+              "pass": false
+            }
+          ],
+          "remaining": []
+        },
+        {
+          "profile": 1,
+          "leg": 2,
+          "a2": 4,
+          "aq": 1,
+          "Up": 1,
+          "ep": [
+            0,
+            17,
+            21,
+            31
+          ],
+          "records": [
+            {
+              "id": 5,
+              "e": 1,
+              "t": 2,
+              "A": 0,
+              "C": 3,
+              "good": [
+                {
+                  "b": 2,
+                  "a": 7,
+                  "u": 2,
+                  "trace": 2,
+                  "ok": false
+                }
+              ],
+              "bad": [
+                false,
+                false,
+                true
+              ],
+              "descent": false,
+              "pass": true
+            }
+          ],
+          "remaining": [
+            5
+          ]
+        }
+      ],
+      "remaining": true,
+      "legs": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "p": 43,
+      "q": 7,
+      "Fp": 1,
+      "F2": 2,
+      "groups": [
+        {
+          "profile": 3,
+          "leg": 2,
+          "a2": 6,
+          "aq": 2,
+          "Up": 1,
+          "ep": [
+            1,
+            4,
+            5,
+            7,
+            10,
+            11,
+            15,
+            16,
+            20,
+            23,
+            27,
+            28,
+            32,
+            33,
+            36,
+            38,
+            39,
+            42
+          ],
+          "records": [
+            {
+              "id": 19,
+              "e": 3,
+              "t": 2,
+              "A": 2,
+              "C": 6,
+              "good": [
+                {
+                  "b": 2,
+                  "a": 11,
+                  "u": 4,
+                  "trace": -4,
+                  "ok": false
+                }
+              ],
+              "bad": [
+                false,
+                false,
+                false
+              ],
+              "descent": false,
+              "pass": false
+            },
+            {
+              "id": 30,
+              "e": 5,
+              "t": 1,
+              "A": 1,
+              "C": 3,
+              "good": [
+                {
+                  "b": 2,
+                  "a": 39,
+                  "u": 4,
+                  "trace": -4,
+                  "ok": false
+                }
+              ],
+              "bad": [
+                false,
+                false,
+                false
+              ],
+              "descent": false,
+              "pass": false
+            },
+            {
+              "id": 39,
+              "e": 6,
+              "t": 4,
+              "A": 4,
+              "C": 5,
+              "good": [
+                {
+                  "b": 2,
+                  "a": 4,
+                  "u": 4,
+                  "trace": -4,
+                  "ok": false
+                }
+              ],
+              "bad": [
+                false,
+                false,
+                false
+              ],
+              "descent": false,
+              "pass": false
+            }
+          ],
+          "remaining": []
+        },
+        {
+          "profile": 3,
+          "leg": 2,
+          "a2": 5,
+          "aq": 2,
+          "Up": 1,
+          "ep": [
+            1,
+            4,
+            5,
+            7,
+            10,
+            11,
+            15,
+            16,
+            20,
+            23,
+            27,
+            28,
+            32,
+            33,
+            36,
+            38,
+            39,
+            42
+          ],
+          "records": [
+            {
+              "id": 19,
+              "e": 3,
+              "t": 2,
+              "A": 2,
+              "C": 6,
+              "good": [
+                {
+                  "b": 2,
+                  "a": 11,
+                  "u": 4,
+                  "trace": -4,
+                  "ok": false
+                }
+              ],
+              "bad": [
+                false,
+                false,
+                false
+              ],
+              "descent": false,
+              "pass": false
+            },
+            {
+              "id": 30,
+              "e": 5,
+              "t": 1,
+              "A": 1,
+              "C": 3,
+              "good": [
+                {
+                  "b": 2,
+                  "a": 39,
+                  "u": 4,
+                  "trace": -4,
+                  "ok": false
+                }
+              ],
+              "bad": [
+                false,
+                false,
+                false
+              ],
+              "descent": false,
+              "pass": false
+            },
+            {
+              "id": 39,
+              "e": 6,
+              "t": 4,
+              "A": 4,
+              "C": 5,
+              "good": [
+                {
+                  "b": 2,
+                  "a": 4,
+                  "u": 4,
+                  "trace": -4,
+                  "ok": false
+                }
+              ],
+              "bad": [
+                false,
+                false,
+                false
+              ],
+              "descent": false,
+              "pass": false
+            }
+          ],
+          "remaining": []
+        }
+      ],
+      "remaining": false,
+      "legs": [
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "localChecks": 44,
+  "cosetChecks": 44,
+  "pointChecks": 52,
+  "totalExcluded": 549,
+  "remainingPairs": 3
+}
