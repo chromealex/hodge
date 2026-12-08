@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "normIdentities": 2,
+  "PBranchChecks": true,
+  "relativeNonsquareNorms": [
+    13,
+    2197
+  ],
+  "RMonicFactorTests": 56,
+  "splitFibres": 2,
+  "antiInvariantDivisorRank": 2,
+  "coefficientCombinationsChecked": 27,
+  "models": {
+    "864a1": {
+      "referenceValuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "candidateValuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "valuationImageSize": 1,
+      "ordinaryCoefficientCount": 9,
+      "ordinaryObstructionRank": 1
+    },
+    "864b1": {
+      "referenceValuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "candidateValuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "valuationImageSize": 1,
+      "ordinaryCoefficientCount": 9,
+      "ordinaryObstructionRank": 1
+    },
+    "864c1": {
+      "referenceValuations": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "candidateValuations": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "valuationImageSize": 9,
+      "ordinaryCoefficientCount": 1,
+      "ordinaryObstructionRank": 0
+    }
+  },
+  "scope": "Fixed universal divisor support only; not a bound for the full number-field unit group."
+}
