@@ -1,0 +1,10 @@
+# Stage 198 handoff
+
+Parent f1c0ea21fb181c128485a4e015da3c69f8a0ea9c. Actual Stage183 stationary raw pair b(U)b(V)e^(beta sum U.V), h invariant. For independent vertices A choose one outgoing edge at each as local free gauge section; Haar disintegrates product dg and quotient, each selected incident edge sees only one gauge factor. Given both section fields u,v, orientation pairs factor across x in A with normalized kernel exp(H_x dot (g_x^-1 k_x)), |H_x|<=6beta, Haar marginals. Translated central SU2 tilt has Stage24 singular values r_n(s), <=exp[-n(n+2)/(2s+2n+1)] and centered <=1/(1+3/(2s)). Thus theta=4beta/(1+4beta), D_n=n(n+2)/(12beta+2n+1). Conditional tensor norm then integrate quotient pair via CS with correct one-slice marginals: norm on independent label sector <=exp(-sum D_n); single vertex ker R_x norm<=theta. Local vertex Haar projections commute mutually and reduce P_raw, joint decomposition => all ker Pi norm<=theta without vertex count. All-vertex label sector exponent >=max(max D_n,sum D_n/7) by independent color (1/2 on even torus), vertex not link labels. Actual stationary latent bond process Markov Q=JJ*, via Stage191 separating-bond independence, P_raw=J*J; equivariance gives same charged bounds. Charged temporal correlations <=theta^|l| ||g||², susceptibility and absolute Fourier density <=(1+8beta)||g||². Nonphysical energy >=1/[a(1+4beta)], raw/latent band aE<1/(1+4beta) exactly invariant. Conditional divergence if a beta->0, not scale proof. Physical center-odd winding still local-gauge invariant; NO bound on gauge-invariant neutral sector. Next exact quotient-pair collective contraction, not further charged refinement. All global gates open; independent review needed incl Stage24.
+
+Tests 14/14 exact rational and geometry diagnostics in JS isolate with identical emitted functions. Full Node runner and CLI not executed; no Wilson integral, actual physical spectral computation or independent verification.
+
+Run:
+    node yang-mills/continuum-gauge-charge-decoupling-test.mjs
+    node yang-mills/continuum-gauge-charge-decoupling-cli.mjs 100 1 1 1000000 1 2 0 3
+    node yang-mills/run-all.mjs
