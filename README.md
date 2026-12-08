@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–132)
+## Current result (stages 1–134)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -134,6 +134,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Bombieri globality audit and local resultant obstruction (stages 129–130):** the theorem requires relations at all relevant convergence places and bounds heights rather than excluding a specified point. At p=5,11 the origin-series residues are A_j=1 and B_j=j; endpoint units and squarefree reduction of the coefficient polynomial imply local nonvanishing of the stage-128 resultant. Supports one or two cannot give local vanishing; three-term support has an exact norm-ratio condition with residue 1/4. Exact finite field checks PASS. These restrictions concern globality only, not the ordinary complex Hodge relation; no pointwise rank improvement or regression. See [stage 130 proof](docs/handoff-stage130.md).
 
 - **Complex sparse-support exclusion (stages 131–132):** independent outward-integer Taylor continuation of the five normalized solutions certifies all single values and pair minors nonzero at both test fibers. For either symmetric three-term support the gamma-free resultant would force a positive rational norm ratio to equal a complex minor ratio with strictly negative imaginary part. Thus all support sizes 1–3 are excluded without a coefficient-height bound, using the specified rational cycle basis and continuation path. Supports 4 and 5, and ordinary invariant Hodge rank, remain unresolved. Exact interval certificate PASS; no full regression. See [stage 132 proof](docs/handoff-stage132.md).
+
+- **Four-term Fourier exclusion at the physical gamma root (stages 133–134):** conjugation reduces support {0,1,3,4} to a real determinant of degree six in v=(128/9)*|q|^2. At q=t/R the elementary gamma lower bound and certified interval coefficients give positive determinant throughout v in [0,4/5] or [0,1/4], respectively. Thus every hypothetical rational invariant Hodge vector has full five-term Fourier support in the chosen basis. The determinant changes sign by v=1, so this is not universal nonvanishing of the four-term resultant for arbitrary conjugate-paired coefficients and roots. Full-support rationality and ordinary ranks remain open; exact interval PASS, no full regression. See [stage 134 proof](docs/handoff-stage134.md).
 
 ## Reproduce
 
