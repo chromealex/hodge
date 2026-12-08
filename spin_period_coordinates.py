@@ -124,5 +124,51 @@ def certificate():
             "unrestricted_invariant_hodge_rank":"unknown: 0 or 1"}
 
 
+def interval_projectors(ratios):
+    """Outward-rounded spin projectors from the stage-36 real line ratios."""
+    from fractions import Fraction
+    from invariant_periods import I
+    if len(ratios) != 5:
+        raise ValueError("five interval coordinates required")
+    def coeff(x):
+        return I(Fraction(str(x)))
+    def total(terms):
+        value = I(0)
+        for t in terms:
+            value = value+t
+        return value
+    d = total(coeff(H[i,j]/6)*ratios[i]*ratios[j]
+              for i in range(5) for j in range(5))
+    if d.lo <= 0:
+        raise ArithmeticError("positive spin norm not certified")
+    root = d.sqrt()
+    basis = [spin_endomorphism(sp.eye(5)[:,i]) for i in range(5)]
+    p = [[(I(int(i==j))+total(coeff(basis[k][i,j])*ratios[k]
+                             for k in range(5))/root).divint(2)
+          for j in range(4)] for i in range(4)]
+    q = [[I(int(i==j))-p[i][j] for j in range(4)] for i in range(4)]
+    return d,p,q
+
+
+def special_certificate():
+    from invariant_periods import FIBERS,SQUARES,SCALE,evaluate,line_ratios
+    out = []
+    for z,square in zip(FIBERS,SQUARES):
+        periods,majorant = evaluate(z,square)
+        pivot,ratios = line_ratios(periods)
+        d,p,q = interval_projectors(ratios)
+        enc = lambda a: [[[v.lo,v.hi] for v in row] for row in a]
+        out.append({"z":str(z),"scale":SCALE,"pivot":pivot,
+                    "max_majorant":majorant,"norm_scaled":[d.lo,d.hi],
+                    "projectors_scaled":[enc(p),enc(q)],
+                    "unrestricted_invariant_hodge_rank":"unknown: 0 or 1"})
+    return out
+
+
 if __name__ == "__main__":
-    print(json.dumps(certificate(),indent=2))
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--special",action="store_true",
+                        help="run existing certified period continuation and enclose both spin planes")
+    args = parser.parse_args()
+    print(json.dumps(special_certificate() if args.special else certificate(),indent=2))
