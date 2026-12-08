@@ -1,0 +1,455 @@
+{
+  "status": "PASS",
+  "bound": 1153,
+  "scope": "All primes of K outside 2,3,13 of norm <=1153; no global Selmer set",
+  "models": [
+    {
+      "name": "864a1",
+      "K_signature": [
+        2,
+        6
+      ],
+      "degree_one_places": 191,
+      "quadratic_places": 0,
+      "good_places_total": 191,
+      "point_count_sum": 100346,
+      "branch_points": 198,
+      "factor_checks": 496,
+      "restricted_places": [
+        {
+          "p": 11,
+          "v": 0,
+          "factors": [
+            [
+              1,
+              3,
+              6
+            ],
+            [
+              1,
+              7,
+              8
+            ],
+            [
+              1,
+              8,
+              3
+            ]
+          ],
+          "degrees": [
+            2,
+            2,
+            2
+          ],
+          "diagonal": 0,
+          "ambient": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "image": [
+            0,
+            3,
+            6
+          ],
+          "point_count": 12,
+          "branch_points": 0
+        },
+        {
+          "p": 11,
+          "v": 5,
+          "factors": [
+            [
+              1,
+              3,
+              6
+            ],
+            [
+              1,
+              7,
+              8
+            ],
+            [
+              1,
+              8,
+              3
+            ]
+          ],
+          "degrees": [
+            2,
+            2,
+            2
+          ],
+          "diagonal": 0,
+          "ambient": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "image": [
+            0,
+            3,
+            6
+          ],
+          "point_count": 12,
+          "branch_points": 0
+        }
+      ]
+    },
+    {
+      "name": "864b1",
+      "K_signature": [
+        2,
+        6
+      ],
+      "degree_one_places": 199,
+      "quadratic_places": 7,
+      "good_places_total": 206,
+      "point_count_sum": 110200,
+      "branch_points": 216,
+      "factor_checks": 473,
+      "restricted_places": [
+        {
+          "p": 5,
+          "v": 0,
+          "factors": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              0,
+              2,
+              4
+            ]
+          ],
+          "degrees": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "diagonal": 15,
+          "ambient": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "image": [
+            0,
+            3,
+            6
+          ],
+          "point_count": 9,
+          "branch_points": 3
+        },
+        {
+          "p": 5,
+          "v": 3,
+          "factors": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              3,
+              0,
+              4
+            ]
+          ],
+          "degrees": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "diagonal": 15,
+          "ambient": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "image": [
+            0,
+            3,
+            6
+          ],
+          "point_count": 9,
+          "branch_points": 3
+        }
+      ],
+      "quadratic_places_full_images": [
+        {
+          "p": 31,
+          "norm": 961,
+          "factor": [
+            1,
+            2,
+            10
+          ],
+          "degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "ambient": 16,
+          "image": 16,
+          "point_count": 1062
+        },
+        {
+          "p": 31,
+          "norm": 961,
+          "factor": [
+            1,
+            3,
+            11
+          ],
+          "degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "ambient": 16,
+          "image": 16,
+          "point_count": 1062
+        },
+        {
+          "p": 31,
+          "norm": 961,
+          "factor": [
+            1,
+            7,
+            29
+          ],
+          "degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "ambient": 16,
+          "image": 16,
+          "point_count": 1062
+        },
+        {
+          "p": 31,
+          "norm": 961,
+          "factor": [
+            1,
+            17,
+            12
+          ],
+          "degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "ambient": 16,
+          "image": 16,
+          "point_count": 1062
+        },
+        {
+          "p": 31,
+          "norm": 961,
+          "factor": [
+            1,
+            23,
+            10
+          ],
+          "degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "ambient": 16,
+          "image": 16,
+          "point_count": 1062
+        },
+        {
+          "p": 31,
+          "norm": 961,
+          "factor": [
+            1,
+            25,
+            11
+          ],
+          "degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "ambient": 16,
+          "image": 16,
+          "point_count": 1062
+        },
+        {
+          "p": 31,
+          "norm": 961,
+          "factor": [
+            1,
+            28,
+            29
+          ],
+          "degrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "ambient": 16,
+          "image": 16,
+          "point_count": 1062
+        }
+      ]
+    },
+    {
+      "name": "864c1",
+      "K_signature": [
+        2,
+        6
+      ],
+      "degree_one_places": 178,
+      "quadratic_places": 0,
+      "good_places_total": 178,
+      "point_count_sum": 94476,
+      "branch_points": 192,
+      "factor_checks": 464,
+      "restricted_places": [
+        {
+          "p": 5,
+          "v": 0,
+          "factors": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              0,
+              2,
+              4
+            ]
+          ],
+          "degrees": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "diagonal": 15,
+          "ambient": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "image": [
+            0,
+            3,
+            6
+          ],
+          "point_count": 9,
+          "branch_points": 3
+        },
+        {
+          "p": 5,
+          "v": 3,
+          "factors": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              3,
+              0,
+              4
+            ]
+          ],
+          "degrees": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "diagonal": 15,
+          "ambient": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "image": [
+            0,
+            3,
+            6
+          ],
+          "point_count": 9,
+          "branch_points": 3
+        }
+      ]
+    }
+  ],
+  "good_places_total": 575,
+  "point_count_sum": 305022,
+  "restricted_places": 6,
+  "full_certificate_sha256": "0b2f41be142dd0f873181d3eaf8a30897928feaf531cf8dc7f81f65fc1522d06",
+  "verification_sha256": "6dbedd35d277f887216a477977e82749b707365e4228172815d78c5605896ed3"
+}
