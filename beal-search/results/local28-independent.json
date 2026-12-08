@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "method": "exact Z[omega] arithmetic without truncating products",
+  "rank": 4,
+  "rref": [
+    [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+    ]
+  ],
+  "valuationProjectionRank": 1,
+  "minimumClassPrecisionMargin": 27,
+  "vrootResidual": 46,
+  "vrootDerivative": 0
+}
