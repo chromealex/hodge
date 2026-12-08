@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {localForm,band,collective,covarianceAudit,productAudit} from "./collective-variance-audit.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="local"&&v.length===5)out=localForm(Q(v[0],v[1]),v[2],v[3],v[4]);
+else if(cmd==="band"&&v.length===9)out=band(Q(v[0],v[1]),v[2],v[3],v[4],Q(v[5],v[6]),Q(v[7],v[8]));
+else if(cmd==="collective"&&v.length===11)out=collective(Q(v[0],v[1]),v[2],v[3],v[4],Q(v[5],v[6]),Q(v[7],v[8]),Q(v[9],v[10]));
+else if(cmd==="covariance"&&(v.length===0||v.length===3))out=v.length?covarianceAudit(Number(v[0]),Q(v[1],v[2])):covarianceAudit();
+else if(cmd==="product"&&v.length===6)out=productAudit(Q(v[0],v[1]),Q(v[2],v[3]),Number(v[4]),Number(v[5]));
+else throw Error("local BETA_NUM BETA_DEN LINKS MAX_COMPONENT M | band (local args) A_NUM A_DEN E_NUM E_DEN | collective (band args) G_NUM G_DEN | covariance [M BOND_NUM BOND_DEN] | product H_NUM H_DEN R_NUM R_DEN M SUM_LENGTH");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
