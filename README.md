@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–162)
+## Current result (stages 1–164)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -164,6 +164,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Direct divergence weights and global strict convexity (stages 159–160):** integration by parts transfers the first two theta derivatives to explicit rational beta-density weights, with integrable corner bounds. The earlier real-cycle/residue comparison excludes triple zeros of the even moment combinations throughout T>1; asymptotics and the stage-158 monotonicity imply strict convexity of T_4 as a function of T_2. Each fixed nonzero real coefficient triple has at most two zeros with multiplicity, and at most one double zero on the sheet. No rationality exclusion or rank improvement; exact algebra audit PASS, no full regression. See [stage 160 proof](docs/handoff-stage160.md).
 
 - **Nonalgebraic moment/dual curve and global rational-point bound (stages 161–162):** exact beta tilting gives the nonzero beyond-all-powers correction (140/81)*L^2*exp(-L) to the algebraic moment asymptote, proving nonalgebraicity without using monodromy density. Strict convexity transfers it to the dual Hodge coefficient curve. Endpoint Frobenius expansions establish global R_an,exp definability; Pila–Wilkie bounds rational coefficient pairs of height <=B by O_epsilon(B^epsilon), with no parameter-height bound or pointwise exclusion. Exact beta arithmetic PASS; no full regression or rank improvement. See [stage 162 proof](docs/handoff-stage162.md).
+
+- **Explicit real polarization and global height–norm comparison (stages 163–164):** the rational coefficient-space polarization is proportional by a positive rational scalar to Q_*=3*c2^2+30*c4*c2+6*c4*c0+59*c4^2. The conifold limits alpha=-5, beta=16/3 and cusp asymptotics imply the global bound Q_*>=3*d*H_proj and the comparison of primitive integral norm with d*H_proj and d^2*(1+log(1/x))^4, where d is the common projective denominator. This gives a lower growth bound near the cusp, not an upper bound on the unknown height at a rational parameter. Exact rational audit PASS; no full regression or rank improvement. See [stage 164 proof](docs/handoff-stage164.md).
 
 ## Reproduce
 
