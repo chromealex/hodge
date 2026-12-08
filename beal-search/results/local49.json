@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "j": -216,
+      "degreeAtVZero": 2,
+      "degreeAtVZeroOverKprime": 4
+    },
+    {
+      "j": -13824,
+      "degreeAtVZero": 2,
+      "degreeAtVZeroOverKprime": 4
+    },
+    {
+      "j": 1536,
+      "degreeAtVZero": 2,
+      "degreeAtVZeroOverKprime": 4
+    }
+  ],
+  "unresolvedLocalDegreePerModel": 4,
+  "defectUpperBound": 4,
+  "numericalSelmerBoundComputed": false
+}
