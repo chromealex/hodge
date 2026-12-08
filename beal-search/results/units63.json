@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "subgroups": [
+    {
+      "subgroup": [
+        0
+      ],
+      "relativeDegree": 8,
+      "containsZ": false,
+      "signedInvariantDimension": 2
+    },
+    {
+      "subgroup": [
+        0,
+        1
+      ],
+      "relativeDegree": 4,
+      "containsZ": false,
+      "signedInvariantDimension": 1
+    },
+    {
+      "subgroup": [
+        0,
+        2
+      ],
+      "relativeDegree": 4,
+      "containsZ": false,
+      "signedInvariantDimension": 1
+    },
+    {
+      "subgroup": [
+        0,
+        3
+      ],
+      "relativeDegree": 4,
+      "containsZ": true,
+      "signedInvariantDimension": 0
+    },
+    {
+      "subgroup": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "relativeDegree": 2,
+      "containsZ": true,
+      "signedInvariantDimension": 0
+    },
+    {
+      "subgroup": [
+        0,
+        4
+      ],
+      "relativeDegree": 4,
+      "containsZ": false,
+      "signedInvariantDimension": 1
+    },
+    {
+      "subgroup": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "relativeDegree": 2,
+      "containsZ": true,
+      "signedInvariantDimension": 0
+    },
+    {
+      "subgroup": [
+        0,
+        7
+      ],
+      "relativeDegree": 4,
+      "containsZ": false,
+      "signedInvariantDimension": 1
+    },
+    {
+      "subgroup": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "relativeDegree": 2,
+      "containsZ": true,
+      "signedInvariantDimension": 0
+    },
+    {
+      "subgroup": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "relativeDegree": 1,
+      "containsZ": true,
+      "signedInvariantDimension": 0
+    }
+  ],
+  "subgroupCount": 10,
+  "transferChecks": 66,
+  "minimumIntermediateRelativeDegree": 4,
+  "minimumAbsoluteDegree": 56,
+  "newGlobalClass": false
+}

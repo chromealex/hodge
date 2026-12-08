@@ -1,0 +1,3 @@
+# HANDOFF-63
+
+Intermediate-field transfer cannot obtain relative units from K or its quadratic intermediate extensions inside N/K: their fixed groups contain central Z, and the required summand is Z=-1. Smallest useful degree in this tower is 56; L and L' are the two reflection types. Exact unit transfers compose to squaring, hence are isomorphisms modulo cubes. Relative unit ranks both 14, not a proof of projected rank 14. Executed subgroup and transfer audit; no standalone Node or GP run. No new arithmetic classes or numerical rank, all cases open. Next pursue genuine relative arithmetic or compact ordinary principal relations, not smaller-field norm transfers. Mac BNF untouched.
