@@ -1,0 +1,469 @@
+{
+  "status": "PASS",
+  "symbolic": {
+    "relativeNorm": "-4*omega*R(v)",
+    "RAt1": 1,
+    "definingPolynomialChecks": 3,
+    "normSupport": [
+      2,
+      3
+    ]
+  },
+  "fullOutputSha256": "b0e66a7335579632a5a51ef7d3611971ccf8395c51c2bd357d635efa66c3fc05",
+  "byteIdenticalReplay": true,
+  "models": {
+    "864a1": {
+      "dyadicPrimary": [
+        {
+          "e": 4,
+          "squareStatus": "SQUARE",
+          "antiNormValuationMod3": 0,
+          "factorValuations": [
+            7,
+            4
+          ],
+          "errorLowerBound": 59
+        },
+        {
+          "e": 2,
+          "squareStatus": "NONSQUARE_UNIT",
+          "antiNormValuationMod3": 0
+        },
+        {
+          "e": 2,
+          "squareStatus": "NONSQUARE_UNIT",
+          "antiNormValuationMod3": 0
+        },
+        {
+          "e": 4,
+          "squareStatus": "SQUARE",
+          "antiNormValuationMod3": 0,
+          "factorValuations": [
+            7,
+            4
+          ],
+          "errorLowerBound": 55
+        },
+        {
+          "e": 2,
+          "squareStatus": "NONSQUARE_UNIT",
+          "antiNormValuationMod3": 0
+        }
+      ],
+      "triadicRows": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "triadicValuations": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "obstructionResiduals": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "ordinarySupportCertified": true,
+      "certifiedOrdinaryObstructionRankLowerBound": 1,
+      "higherPrecisionReplay": true
+    },
+    "864b1": {
+      "dyadicPrimary": [
+        {
+          "e": 4,
+          "squareStatus": "SQUARE",
+          "antiNormValuationMod3": 0,
+          "factorValuations": [
+            13,
+            4
+          ],
+          "errorLowerBound": 56
+        },
+        {
+          "e": 4,
+          "squareStatus": "SQUARE",
+          "antiNormValuationMod3": 0,
+          "factorValuations": [
+            13,
+            4
+          ],
+          "errorLowerBound": 56
+        },
+        {
+          "e": 2,
+          "squareStatus": "NONSQUARE_UNIT",
+          "antiNormValuationMod3": 0
+        },
+        {
+          "e": 2,
+          "squareStatus": "NONSQUARE_UNIT",
+          "antiNormValuationMod3": 0
+        },
+        {
+          "e": 2,
+          "squareStatus": "NONSQUARE_UNIT",
+          "antiNormValuationMod3": 0
+        }
+      ],
+      "triadicRows": [
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0,
+          1,
+          0,
+          2,
+          2
+        ]
+      ],
+      "triadicValuations": [
+        [
+          0,
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "obstructionResiduals": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      ],
+      "ordinarySupportCertified": true,
+      "certifiedOrdinaryObstructionRankLowerBound": 1,
+      "higherPrecisionReplay": true
+    },
+    "864c1": {
+      "dyadicPrimary": [
+        {
+          "e": 4,
+          "squareStatus": "SQUARE",
+          "antiNormValuationMod3": 0,
+          "factorValuations": [
+            13,
+            4
+          ],
+          "errorLowerBound": 58
+        },
+        {
+          "e": 2,
+          "squareStatus": "NONSQUARE_UNIT",
+          "antiNormValuationMod3": 0
+        },
+        {
+          "e": 4,
+          "squareStatus": "SQUARE",
+          "antiNormValuationMod3": 0,
+          "factorValuations": [
+            13,
+            4
+          ],
+          "errorLowerBound": 55
+        },
+        {
+          "e": 2,
+          "squareStatus": "NONSQUARE_UNIT",
+          "antiNormValuationMod3": 0
+        },
+        {
+          "e": 2,
+          "squareStatus": "NONSQUARE_UNIT",
+          "antiNormValuationMod3": 0
+        }
+      ],
+      "triadicRows": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          1,
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1
+        ]
+      ],
+      "triadicValuations": [
+        [
+          0,
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "obstructionResiduals": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ]
+      ],
+      "ordinarySupportCertified": false,
+      "certifiedOrdinaryObstructionRankLowerBound": 0,
+      "higherPrecisionReplay": true
+    }
+  },
+  "newCertifiedOrdinaryObstructions": 2,
+  "classRankCertified": false,
+  "selmerTargetReached": false
+}
