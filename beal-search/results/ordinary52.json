@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "model": "864a1",
+      "cohomology": 36,
+      "ordinary": 32,
+      "baseImage": 18,
+      "baseObstruction": 14,
+      "relaxedImage": 20,
+      "relaxedValuation": 1,
+      "relaxedOrdinaryImage": 19,
+      "relaxedObstruction": 13
+    },
+    {
+      "model": "864b1",
+      "cohomology": 36,
+      "ordinary": 32,
+      "baseImage": 18,
+      "baseObstruction": 14,
+      "relaxedImage": 20,
+      "relaxedValuation": 1,
+      "relaxedOrdinaryImage": 19,
+      "relaxedObstruction": 13
+    },
+    {
+      "model": "864c1",
+      "cohomology": 36,
+      "ordinary": 32,
+      "baseImage": 18,
+      "baseObstruction": 14,
+      "relaxedImage": 20,
+      "relaxedValuation": 1,
+      "relaxedOrdinaryImage": 19,
+      "relaxedObstruction": 13
+    }
+  ],
+  "dimensionProfiles": 210,
+  "baseThresholdOffset": 10,
+  "relaxedThresholdOffset": 9,
+  "originalThresholdOffset": 9,
+  "newNumericalObstructionRank": false,
+  "certifiedClassRank": false
+}

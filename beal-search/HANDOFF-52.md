@@ -1,0 +1,3 @@
+# HANDOFF-52
+
+Exact base and relaxed local conditions in alternate degree-56 Kummer field. Base Selmer is ordinary-supported; local ordinary obstruction dimension 14, sufficient rank >=10+c. Relaxed invariant group has local ordinary obstruction dimension 13 and at most one global valuation direction; rank >=9+c suffices, matching original PROOF-38 threshold. Current BNF in original L can supply the class term after certification by D4 transfer; mode 1 of proof_class25.gp does not save B or certify. Do not interrupt the ongoing Mac job. JS dimension audit executed (210 profiles); standalone Node and new arithmetic not run. Next compare actual local maps under D4 or prioritize original obstruction pipeline. No numerical rank or global exclusions.
