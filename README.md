@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–256)
+## Current result (stages 1–258)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -248,6 +248,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Generic period ideal (stages 253–254):** conditional on stage 251, the fifteen Gram equations generate the full generic polynomial relation ideal; the relative algebraic closure is exactly K(z,sqrt(1-z)). The oriented projection to isotropic pairs has three-dimensional unipotent geometric fibers. No specialized rank improvement. See [stage 254 proof](docs/handoff-stage254.md).
 
 - **Exterior-square degree-four obstruction (stages 255–256):** Bezout determinants in ten fixed Plucker G-functions halve the necessary relation degree from eight to four. Their generic graph fiber is the four-dimensional isotropic bivector cone; irreducible adjoint monodromy and cyclicity give derivative-field transcendence degree ten. The conditional Fermat-sector argument uses the new tuple, with unknown constants; no fixed-fiber specialization or rank improvement. Exact audit PASS. See [stage 256 handoff](docs/handoff-stage256.md).
+
+- **Spinor ruled-surface obstruction (stages 257–258):** an explicit rational Clifford model sends the candidate Hodge equations to an eigenline condition. The eigenplane orbit sweeps a ruled surface of degree <=4 in projective spinor space, yielding a nontrivial degree <=2 relation in the Plucker G-values over K(sqrt(Q_b)), with candidate-dependent rational norm Q_b. Over K the unconditional bound remains four. No pointwise exclusion or rank improvement; exact audit PASS. See [stage 258 handoff](docs/handoff-stage258.md).
 
 ## Reproduce
 
