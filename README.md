@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–270)
+## Current result (stages 1–272)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -262,6 +262,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Fixed-shift auxiliary irrationality (stages 267–268):** Fischler–Rivoal's pointwise G-value theorem applies to the reciprocal hypergeometric f at both marked x. An exact shift recurrence reduces all shifted integration depths <=S to the n=1 tower plus five derivative values, giving a logarithmically growing dimension for that single tower and infinitely many irrational normalized auxiliary values at each point. No specified Hodge coefficient is proved irrational and no rank improvement follows. Exact recurrence audit PASS. See [stage 268 handoff](docs/handoff-stage268.md).
 
 - **Infinite-pole depth obstruction (stages 269–270):** the specialized auxiliary tower has genuine poles at every positive integer in its depth generating function. The actual beta-log Hodge moment generating function has noncanceling simple poles at l/6+n, and any nonzero candidate polynomial weighting preserves infinitely many poles. Hence neither tower admits an eventual polynomial-coefficient linear depth recurrence, including the even Hodge moments. This rules out that propagation mechanism, not rational Hodge descent itself. Exact audit PASS; no rank improvement. See [stage 270 handoff](docs/handoff-stage270.md).
+
+- **Quantitative single-realization obstruction (stages 271–272):** conditional on the historical full connected arithmetic SO5 certificate at l=53, the compact orbit of every nonisotropic projective line is open of dimension four, with level-n ball masses O(53^(-4n)). Approaching the fixed three-dimensional candidate space has probability O(53^(-2n)); rational line approximations of height <=53^(alpha*n), alpha<4/5, occur only finitely often almost surely. Positive-measure subspace transport would suffice to exclude a Hodge line but is not proved. Exact finite audit PASS; no rank improvement. See [stage 272 handoff](docs/handoff-stage272.md).
 
 ## Reproduce
 
