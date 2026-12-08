@@ -32,5 +32,11 @@ class MultiEngine(unittest.TestCase):
         self.assertEqual((n, nnew, tot, len(rest)), (24, 240, 648, 24))
 
 
+    def test_explicit_roles(self):
+        import explicit_roles as er
+        self.assertTrue(er.check_b())
+        self.assertTrue(er.check_c())
+
+
 if __name__ == '__main__':
     unittest.main()

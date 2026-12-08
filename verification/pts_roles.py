@@ -8,8 +8,8 @@ all persistent. `roles()` lists them; together with II2, II2b, C2, I2s they reac
 The main block continues each of the 24 surfaces with newton_ci.run (all six polynomials fully
 general, Gauss-Newton) along a path through generic (s0, s1). All stay at residual 4e-16, while
 the obstructed C role (newton_ci.py) shows residual 1e-4 on the same kind of path.
-This is numerical evidence, not a proof: only the 4 roles of I-split itself have explicit
-formulas (isplit_family.py).
+Explicit formulas for all 24 roles: isplit_family.py (12 roles) and explicit_roles.py (roles b, c);
+the continuation here is an independent numerical cross-check.
 """
 import os, sys, io, contextlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
