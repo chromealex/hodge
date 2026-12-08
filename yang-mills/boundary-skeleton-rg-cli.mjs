@@ -1,0 +1,11 @@
+import {Q} from "./two-plaquettes.mjs";
+import {counts,budget,hierarchy,obstruction,geometryAudit,centerAudit} from "./boundary-skeleton-rg.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="counts"&&v.length===1)out=counts(v[0]);
+else if(cmd==="budget"&&v.length===4)out=budget(Q(v[0],v[1]),v[2],v[3]);
+else if(cmd==="geometry"&&v.length===5)out=geometryAudit(v.slice(0,4).map(Number),Number(v[4]));
+else if(cmd==="hierarchy"&&v.length===6)out=hierarchy(v.slice(0,4),v[4],v[5]);
+else if(cmd==="obstruction"&&v.length===5)out=obstruction(v.slice(0,4),v[4]);
+else if(cmd==="audit"&&!v.length)out={geometry:geometryAudit([4,4,4,4],2),center:centerAudit()};
+else throw Error("counts B | budget BETA_NUM BETA_DEN B J | geometry|obstruction L0 L1 L2 T B | hierarchy L0 L1 L2 T B BIG_B | audit");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));

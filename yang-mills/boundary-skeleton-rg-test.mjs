@@ -1,0 +1,22 @@
+import {Q,cmp} from "./two-plaquettes.mjs";
+import {count,shapeCheck,counts,budget,hierarchy,obstruction,lattice,geometryAudit,centerAudit} from "./boundary-skeleton-rg.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n);
+ T("b2 deleted",()=>counts(2n).deletedPerCell===8n);
+ T("b2 affected",()=>counts(2n).affectedFacesPerCell===24n);
+ T("b4 deleted",()=>counts(4n).deletedPerCell===432n);
+ T("b4 affected",()=>counts(4n).affectedFacesPerCell===864n);
+ T("boundary edge count",()=>counts(2n).boundaryEdgesPerClosedCell===208n);
+ T("retained fraction",()=>eq(counts(2n).retainedFraction,Q(7n,8n))&&eq(counts(4n).retainedFraction,Q(37n,64n)));
+ T("coarse paths fraction",()=>eq(counts(4n).coarsePathFraction,Q(1n,64n)));
+ T("local affected face budget",()=>counts(4n).localAffectedFacesUpper===1732n);
+ T("Taylor budget exact count improves",()=>{const c=budget(o,4n,16n);return c.singleLinkTaylorDegree<c.conservativeStage86Degree});
+ T("actual geometry b2",()=>geometryAudit([4,4,4,4],2).verified);
+ T("actual geometry b3",()=>geometryAudit([6,6,6,6],3).verified);
+ T("actual geometry rectangular",()=>geometryAudit([4,6,4,4],2).verified);
+ T("nested b2 to b4",()=>{const c=hierarchy([8n,8n,8n,8n],2n,4n);return c.smallCellsPerLarge===16n&&c.newDeleted===c.finalDeleted-c.previousDeleted&&c.newDeleted>0n});
+ T("coarse complement lower",()=>obstruction([4n,4n,4n,4n],2n).nonpathConnectedComponentLower===192n);
+ T("center exact path covariance",()=>centerAudit().verified);
+ T("nonpath retained loop",()=>geometryAudit([4,4,4,4],2).skeletonLoopWitness.coarsePathsUnchanged);
+ T("invalid",()=>[()=>counts(1n),()=>hierarchy([8n,8n,8n,8n],2n,3n),()=>geometryAudit([2,4,4,4],2),()=>obstruction([4n,5n,4n,4n],2n)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
