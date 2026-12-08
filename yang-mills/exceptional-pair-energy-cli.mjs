@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {goodAngle,probability,jointBudget,energyBudget,pairGeometry,fiberAudit,localizationAudit} from "./exceptional-pair-energy.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;
+if(cmd==="angle"&&v.length===4)out=goodAngle(Q(v[0],v[1]),Q(v[2],v[3]));
+else if(cmd==="probability"&&v.length===8)out=probability(Q(v[0],v[1]),Q(v[2],v[3]),v.slice(4));
+else if(cmd==="joint"&&v.length===9)out=jointBudget(Q(v[0],v[1]),Q(v[2],v[3]),v.slice(4,8),v[8]);
+else if(cmd==="geometry"&&v.length===1)out=pairGeometry(Number(v[0]));
+else if(cmd==="audit"&&!v.length)out={pair:pairGeometry(4),angles:goodAngle(Q(100n),Q(1n,2n)),probability:probability(Q(100000n),Q(1n),[4n,4n,4n,4n]),localization:localizationAudit(Q(1n,1000000n),Q(99n,100n))};
+else throw Error("angle BETA_NUM BETA_DEN D_NUM D_DEN | probability|joint BETA_NUM BETA_DEN D_NUM D_DEN L0 L1 L2 T [K_PAIRS] | geometry L | audit");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));

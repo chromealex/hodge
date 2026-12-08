@@ -1,0 +1,23 @@
+import {Q,cmp,mul,sub} from "./two-plaquettes.mjs";
+import {rat,nn,positive,count,sum,goodAngle,probability,jointBudget,energyBudget,pairGeometry,fiberAudit,localizationAudit,verify} from "./exceptional-pair-energy.mjs";
+function runTests(){let n=0;const T=(s,f)=>{if(!f())throw Error(s);n++},eq=(x,y)=>cmp(x,y)===0,o=Q(1n),z=Q(0n),s=[4n,4n,4n,4n];
+ T("good aligned angle",()=>eq(goodAngle(Q(100n),Q(1n,2n)).goodExteriorPairAngleUpper,Q(100n,347n)));
+ T("large beta limit",()=>cmp(goodAngle(Q(100000n),Q(1n,100n)).goodExteriorPairAngleUpper,Q(26n,100n))<0);
+ T("zero beta",()=>eq(goodAngle(z,o).goodExteriorPairAngleUpper,z));
+ T("bad angle invariant lower",()=>eq(goodAngle(Q(100n),o).uniformInvariantPairAngleLower,Q(197n,200n)));
+ T("probability conservative",()=>eq(probability(Q(8n),o,s).badPairProbabilityUpper,o));
+ T("rare exterior",()=>cmp(probability(Q(100000n),o,s).badPairProbabilityUpper,Q(1n,100n))<0);
+ T("witness threshold",()=>eq(probability(Q(8n),Q(1n,2n),s).witnessFaceDefectThreshold,Q(1n,10n)));
+ T("multiple witnesses",()=>jointBudget(Q(100000n),o,s,73n).distinctWitnessFacesLower===2n);
+ T("absolute penalty",()=>{const c=energyBudget(Q(8n),o,s,Q(3n),Q(2n));return eq(c.absoluteBadAnticommutatorPenaltyUpper,mul(sub(o,c.goodExteriorPairAngleUpper),Q(6n)))&&!c.relativePenaltyCertified});
+ T("zero oscillation",()=>eq(energyBudget(Q(8n),o,s,o,z).absoluteBadAnticommutatorPenaltyUpper,z));
+ T("paths L4",()=>pairGeometry(4).verified);
+ T("paths L5",()=>pairGeometry(5).verified);
+ T("paths L6",()=>pairGeometry(6).verified);
+ T("pair eigenfunction",()=>eq(fiberAudit(Q(3n,4n)).angleRequired,Q(3n,4n)));
+ T("rare probability cancels",()=>eq(localizationAudit(Q(1n,1000000000n),Q(99n,100n)).localizedRequiredAngle,Q(99n,100n)));
+ T("replay",()=>verify(Q(8n),o,s,probability(Q(8n),o,s)));
+ T("tampering",()=>{const c=probability(Q(8n),o,s);c.fullYangMillsGapCertified=true;return !verify(Q(8n),o,s,c)});
+ T("invalid",()=>[()=>goodAngle(o,z),()=>goodAngle(o,Q(3n)),()=>probability(o,o,s),()=>pairGeometry(3),()=>fiberAudit(o),()=>jointBudget(Q(8n),o,s,0n)].every(f=>{try{f();return false}catch{return true}}));
+ return {status:"PASS",passed:n}}
+console.log(JSON.stringify(runTests()));
