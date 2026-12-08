@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–230)
+## Current result (stages 1–234)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -230,6 +230,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Off-diagonal localization and scalar reduced-denominator obstruction (stages 225–226):** t=-x/(1-x) identifies localized type-II approximants with transformed off-diagonal Padé rows. The fixed diagonal degree recovered errors have explicit nonzero Mellin leading constants and root rate x/(1-x). Exact transformed moment valuations and adjacent-term comparison prove actual degree-one scalar reduced residual growth at 27/125 for all large N, and at 8/1331 on N=0 or 2 mod 3. Remaining residue class, higher degrees, joint scaling and special-value independence unresolved; no rank improvement. Exact audit PASS, no full regression. See [stage 226 proof](docs/handoff-stage226.md).
 
 - **Minimal proof audit and single-realization orbit obstruction (stages 227–230):** the two quotient/Chow-support arguments plus the invariant two-prime arithmetic exclusion reduce the marked-fiber Hodge conjecture to absence of the ordinary invariant Hodge line, independently of exact noninvariant ranks, spin comparisons and Padé. Exact polynomial and square-class replay from historical trace inputs proves incompatible complement classes; even preservation of a nonisotropic candidate line by powers of the two witness Frobenius operators is impossible. The single-l-adic orbit hits any countable family of lines only on a Haar-null meagre set, so positive-measure or nonmeagre rational transport would suffice, but is not proved for ordinary Hodge vectors. No rank improvement or external referee certification. Mainline switches back to geometric/arithmetic comparison rather than increasing Padé degrees. See [stage 230 audit](docs/handoff-stage230.md).
+
+- **Spin threefold boundary endomorphisms and correspondence defects (stages 231–234):** the two marked boundary E1 curves have CM by Q(i) and Q(sqrt(-2)); independent exact ordinary E2 reductions with incompatible Frobenius fields exclude CM on both sheets. The geometric comparison up to quadratic twist suffices to transfer the two-prime obstruction to self-adjoint endomorphisms and curve/divisor Gysin images, without the motivated comparison or full arithmetic group. Conditional algebraic self-adjoint dimension on H^3(Y) is 73; under the additional connected SO5 hypothesis the full correspondence-action algebra has dimension 137. Ordinary self-adjoint defect is 0,1,9 or 13 according to the hypothetical Hodge splitting and its boundary isogenies. Square-norm alternative is exactly the obstruction to the degree-four Hodge conjecture on some Y times an elliptic curve; nonsquare case is not settled by these products. No ordinary-to-etale bridge or rank improvement; exact audit PASS, no full regression. See [stage 234 proof](docs/handoff-stage234.md).
 
 ## Reproduce
 
