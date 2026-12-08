@@ -1,0 +1,12 @@
+import {Q} from "./two-plaquettes.mjs";
+import {censor,eventBudget,bandUnion,center,switchObstruction} from "./rare-set-censoring.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(s=>!/^\d+$/.test(s)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="gap"&&v.length===7)out=censor(Q(v[0],v[1]),Q(v[2],v[3]),Q(v[4],v[5]),v[6]);
+else if(cmd==="events"&&v.length===4)out=eventBudget(Q(v[0],v[1]),v[2],v[3]);
+else if(cmd==="band"&&v.length===7)out=bandUnion(Q(v[0],v[1]),Q(v[2],v[3]),Q(v[4],v[5]),v[6]);
+else if(cmd==="center"&&v.length===6)out=center(Q(v[0],v[1]),v.slice(2,5),Number(v[5]));
+else if(cmd==="obstruction"&&v.length===2)out=switchObstruction(Q(v[0],v[1]));
+else throw Error("gap P_NUM P_DEN GAMMA_NUM GAMMA_DEN A_NUM A_DEN B | events P_NUM P_DEN B H | band P_NUM P_DEN R_NUM R_DEN A_NUM A_DEN B | center BETA_NUM BETA_DEN L0 L1 L2 AXIS | obstruction P_NUM P_DEN");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
