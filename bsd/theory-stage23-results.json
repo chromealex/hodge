@@ -1,0 +1,102 @@
+{
+  "controlCurve": 1,
+  "targetCurve": 10011,
+  "p": 5,
+  "rootI": 57,
+  "orderFourPoint": {
+    "x": "i",
+    "y": "1-i"
+  },
+  "F1": [
+    "1/2",
+    "1/2"
+  ],
+  "independentDerivativeChecks": 17,
+  "weights": [
+    {
+      "k": 17,
+      "l": 0,
+      "normalizedDerivativeExact": [
+        "53635303636992/1",
+        "53635303636992/1"
+      ],
+      "normalizedDerivativeMod125": 36,
+      "controlE1KatzValueMod125": 94,
+      "target10011LocalTorsionDerivativeMod125": 96,
+      "derivativeDenominator5Valuations": [
+        0,
+        0
+      ],
+      "eulerProductDenominator5Valuations": [
+        18,
+        18
+      ]
+    },
+    {
+      "k": 13,
+      "l": 4,
+      "normalizedDerivativeExact": [
+        "29157888/1",
+        "29157888/1"
+      ],
+      "normalizedDerivativeMod125": 4,
+      "controlE1KatzValueMod125": 9,
+      "target10011LocalTorsionDerivativeMod125": 94,
+      "derivativeDenominator5Valuations": [
+        0,
+        0
+      ],
+      "eulerProductDenominator5Valuations": [
+        18,
+        18
+      ]
+    },
+    {
+      "k": 9,
+      "l": 8,
+      "normalizedDerivativeExact": [
+        "8/1",
+        "8/1"
+      ],
+      "normalizedDerivativeMod125": 89,
+      "controlE1KatzValueMod125": 99,
+      "target10011LocalTorsionDerivativeMod125": 29,
+      "derivativeDenominator5Valuations": [
+        0,
+        0
+      ],
+      "eulerProductDenominator5Valuations": [
+        18,
+        18
+      ]
+    }
+  ],
+  "targetConductor": {
+    "primeFactors": [
+      3,
+      47,
+      71
+    ],
+    "norm": 801760968,
+    "unitResidueClasses": 356106240,
+    "unitOrbits": 89026560,
+    "componentFrobeniusOrders": [
+      {
+        "p": 3,
+        "order": 8
+      },
+      {
+        "p": 47,
+        "order": 2208
+      },
+      {
+        "p": 71,
+        "order": 360
+      }
+    ],
+    "untwistedFrobeniusOrderAwayFrom2": 33120
+  },
+  "actualTargetFullKatzValuesComputed": 0,
+  "newRankEqualities": 0,
+  "tests": "PASS"
+}
