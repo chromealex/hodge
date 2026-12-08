@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–94)
+## Current result (stages 1–96)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -96,6 +96,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Projective spin periods and a holomorphic linear-independence criterion (stages 91–92):** conditional on the prior compatible Betti/de Rham spin comparison, the normalized Dwork period field equals the field of projective spin matrix entries by PGSp4=SO5, and the full spin field adds at most one transcendence degree. More narrowly, assuming only the rational polarized Hodge comparison, a nonzero rational invariant Hodge vector forces the four holomorphic spin period coordinates to span a space of dimension at most two over Qbar. Thus three Qbar-linearly independent holomorphic periods suffice for exclusion; no such lower bound is proved at the test fibers. The January 2026 revision of Kreutz–Shen–Vial does not directly cover the parabolic spin model. No Hodge rank improvement or numerical regression. See [stage 92 proof](docs/handoff-stage92.md).
 
 - **Real spin ratio criterion and functional independence (stages 93–94):** conditional on the real polarized spin Hodge comparison, split the holomorphic spin periods into two real conjugation-eigenspace ratios a,b in a dual symplectic chart. A rational invariant Hodge vector exists exactly when S=a-1/b and P=a/b are both rational; one ratio of degree greater than two also excludes it. Under connected geometric Sp4 monodromy these two combinations are algebraically independent as functions, by dominance of the projective period orbit. Neither functional independence nor the reviewed G-function literature proves irrationality at the two fixed algebraic parameters; the full June 2026 density preprint was inaccessible. No new Hodge rank or numerical regression. See [stage 94 proof](docs/handoff-stage94.md).
+
+- **Density-one family application (stages 95–96):** applying Theorem 6.6 of Baldi–Binyamini–Urbanik (arXiv:2606.08882 v1) to the smooth projective rational z-family gives vanishing ordinary invariant Hodge rank for density-one integer parameters and density-one indices of each fixed rational fractional linear sequence, using the stage-82 residue argument. Intersecting with the earlier arithmetic congruence classes preserves their density 55/17329; the normalized Mumford–Tate equality on the invariant block there is conditional on the previous monodromy certificates. The earlier noninvariant Chow proof would then give the rational Hodge conjecture on density-one integer fibers. The preprint theorem statement was checked in a text mirror, not its complete proof; neither original rational test parameter is individually certified. No numerical experiment or regression. See [stage 96 handoff](docs/handoff-stage96.md).
 
 ## Reproduce
 
