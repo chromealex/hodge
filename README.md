@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–124)
+## Current result (stages 1–126)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -126,6 +126,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Local crystalline obstruction at ramified Fermat lifts (stages 121–122):** at p=11 for z=1331/8 and p=5 for z=125/27, the ramified lift t has valuation 1/2 and good Fermat reduction. The convergent Picard–Fuchs Taylor comparison and t->-t symmetry cut the possible unramified Fil^0 vectors down to a line with h0/(t^4 h4)=1296 mod p. Pancratz–Tuitman's explicit diagonal Frobenius formula, checked with rigorous grouped-sum cutoff and exact rational arithmetic, yields incompatible normalized residues 2 vs 5 mod 11 and 1 vs 4 mod 5. Under the standard crystalline/Taylor comparison and previous residue inputs this excludes every potentially fixed vector of the corresponding local p-adic representation. No implication of ordinary Betti rationality to this local compatibility is known, so neither Hodge rank is resolved; no full cohomology-package or CI run. See [stage 122 proof](docs/handoff-stage122.md) and `node audit/stage122-local-crystalline.mjs`.
 
 - **Potential absolute local irreducibility (stages 123–124):** using the stage-122 crystalline/Taylor comparison, the conjugate filtrations at t and -t force any rank-two subobject into a plane whose odd line fails Frobenius stability (determinant 1 mod p at p=5 and 11). All ranks 1–4 are excluded by the rank-one calculation and orthogonal duality. The unramified Fil^0 line and F^2=1 also force the endomorphism division algebra to be Q_p, giving absolute irreducibility after every finite local extension. This supplies an alternative arithmetic input for stage 116, not a proof of local SO(5) or of ordinary Betti Hodge-line Galois stability. Exact finite certificate PASS; comparison inputs and pointwise Hodge question remain open to review; no full CI. See [stage 124 proof](docs/handoff-stage124.md).
+
+- **Rational-model weak absoluteness and restricted motivic fullness (stages 125–126):** the rational residue-functional chart on the z-model has coordinates [0:0:1:X:Y]. For a hypothetical rational invariant Hodge vector, weak Betti–de Rham absoluteness is equivalent to X,Y in Q and to unscaled Betti–de Rham absoluteness (all conjugates are signs by the norm). Algebraic nonrational coordinate pairs have exactly one conjugate (0,0) line. Algebraic de Rham descent would give a nonzero de Rham–Betti class with no motivated realization under the prior arithmetic exclusion; restricted Hom(1,M) fullness would exclude it, but remains conjectural. No bridge or special-value theorem proved, no pointwise rank improvement or regression. See [stage 126 proof and limitations](docs/handoff-stage126.md).
 
 ## Reproduce
 
