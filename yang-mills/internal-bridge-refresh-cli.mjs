@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {budget,bandBudget,geometryAudit} from "./internal-bridge-refresh.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(s=>!/^\d+$/.test(s)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="budget"&&v.length===5)out=budget(Q(v[0],v[1]),v[2],v[3],v[4]);
+else if(cmd==="geometry"&&v.length===2)out=geometryAudit(Number(v[0]),Number(v[1]));
+else if(cmd==="band"&&v.length===6)out=bandBudget(Q(v[0],v[1]),Q(v[2],v[3]),Q(v[4],v[5]));
+else throw Error("budget BETA_NUM BETA_DEN SELECTED_MIN PATH_COUNT GROUPS | geometry M P | band A_NUM A_DEN E_NUM E_DEN POST_NUM POST_DEN");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
