@@ -1,0 +1,11 @@
+import {cutBudget,domainBudget,excessBudget,orbitAudit,geometry} from "./temporal-sign-cut-integration.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(s=>!/^\d+$/.test(s)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="cut"&&v.length===5)out=cutBudget([v[0],v[1]],[v[2],v[3]],v[4]);
+else if(cmd==="domains"&&v.length===7)out=domainBudget([v[0],v[1]],[v[2],v[3]],v[4],v[5],v[6]);
+else if(cmd==="excess"&&v.length===6)out=excessBudget([v[0],v[1]],v[2],[v[3],v[4]],v[5]);
+else if(cmd==="geometry"&&v.length===3)out=geometry(v.map(Number));
+else if(cmd==="diagnostic"&&!v.length)out=orbitAudit();
+else throw Error("cut BETA_NUM BETA_DEN U_NUM U_DEN COUNT | domains BETA_NUM BETA_DEN KAPPA_NUM KAPPA_DEN M ROOTS B | excess BETA_NUM BETA_DEN V X_NUM X_DEN B | geometry L0 L1 L2 | diagnostic");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
