@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–100)
+## Current result (stages 1–102)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -102,6 +102,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Focused proof audit and independent reduction replay (stages 97–98):** a parity argument proves coverage of every nontrivial diagonal character without enumeration. The two quotient Chow identities and boundary factorization were reviewed for the Dwork pencil, including generic-point descent in the K3 argument. An independent dependency-free JS audit reproduces all six finite-field traces, three unique Frobenius quartics, absence of extra cyclotomic factors and complement square classes at 53 and 193. This checks the arithmetic input to the no-potential-invariant obstruction, not ordinary rational Hodge rank. The full monodromy calculation, historical rank census, spin comparison and latest density preprint proof were not independently audited; no full regression or CI run. See [stage 98 audit](docs/handoff-stage98.md) and `node audit/stage98-reductions.mjs`.
 
 - **Independent monodromy and dimension census (stages 99–100):** exact modular elimination verifies geometric Lie rank ten and the four short-root brackets; exhaustive division by monic degree-one and degree-two polynomials verifies irreducibility of the witness quartic modulo 53. Together with stage 98 these replay the finite witnesses for connected SO(5) under the historical period identification and standard comparison inputs. The independent character census recovers primitive dimension 2605, pure dimension 1170, and mixed middle capacity 581. The special-fiber rational ranks 1200 and 1290 were not independently recalculated; the reviewed spin fixed-part argument remains conditional on its geometric and differential-system inputs. No ordinary invariant Hodge-rank improvement or full CI run. See [stage 100 audit](docs/handoff-stage100.md) and `node audit/stage100-monodromy.mjs`.
+
+- **Independent special-cycle lower bounds and CM audit (stages 101–102):** checked the characteristic-zero binary identities and independently reconstructed the sparse Jacobian determinants modulo 79 and 103, giving orbit rank lower bounds 600 and 810, including 30 new mixed directions on each fiber. Verified the rational CM coordinate normalization and the level-five fixed-point witness of discriminant -120 from primary source page images; the other parameter is excluded by the reduced denominators of the verified rational CM table. Four ordinary elliptic reduction counts were independently replayed. The scalar period-system comparisons and historical 430 mixed-character arithmetic exclusions were not independently recomputed, so the special-fiber exact ranks remain conditional. No invariant Hodge rank improvement or full CI run. See [stage 102 audit](docs/handoff-stage102.md) and `node audit/stage102-special-ranks.mjs`.
 
 ## Reproduce
 
