@@ -1,0 +1,3 @@
+# HANDOFF-F18
+
+Proved a low-residual-conductor exclusion for 22 of 24 primes 5..101 when the even term of a primitive additive triple is divisible by 16. Explicit semistable normalization, strong Serre theorem, complete triangular level-2 cusp basis and exact common Hecke kernel sieve. Survivors 17,31 are not claimed impossible. Excludes simultaneous empty odd supports for signatures containing a tested excluded characteristic, not entire signatures. Actual JS audit and saved matrices; standalone Node/Sage not run. Next handle 2-adic valuation 3 or seek useful bounds on nonempty residual supports, not an unrestricted local trace scan. Mac BNF untouched.
