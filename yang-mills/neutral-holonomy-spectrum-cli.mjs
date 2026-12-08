@@ -1,0 +1,10 @@
+import {Q} from "./two-plaquettes.mjs";
+import {budget,intervals,maxCount} from "./neutral-holonomy-spectrum.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(s=>!/^\d+$/.test(s)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="intervals"&&v.length===1)out=intervals(Number(v[0]));
+else if(cmd==="budget"&&v.length===12)out=budget(Q(v[0],v[1]),v[2],v[3],Q(v[4],v[5]),Q(v[6],v[7]),Q(v[8],v[9]),Q(v[10],v[11]));
+else if(cmd==="count"&&v.length===13)out=maxCount(Q(v[0],v[1]),v[2],Q(v[3],v[4]),Q(v[5],v[6]),Q(v[7],v[8]),Q(v[9],v[10]),Q(v[11],v[12]));
+else throw Error("intervals M | budget BETA_NUM BETA_DEN L M LOWER_NUM LOWER_DEN UPPER_NUM UPPER_DEN BAD_NUM BAD_DEN Q_NUM Q_DEN | count BETA_NUM BETA_DEN L LOWER_NUM LOWER_DEN UPPER_NUM UPPER_DEN BAD_NUM BAD_DEN Q_NUM Q_DEN TARGET_NUM TARGET_DEN");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
