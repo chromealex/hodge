@@ -1,0 +1,3 @@
+import {Q} from "./two-plaquettes.mjs";
+import {certificate,geometry} from "./center-sector.mjs";
+const [cmd,...args]=process.argv.slice(2),v=args.map(BigInt);let out;if(cmd==="bound"&&v.length===8)out=certificate(Q(v[0],v[1]),Q(v[2],v[3]),v.slice(4,7),[0n,1n,2n].map(i=>Boolean(v[7]&(1n<<i))));else if(cmd==="geometry"&&v.length===3)out=geometry(v.map(Number));else throw Error("bound BETA_NUM BETA_DEN A_NUM A_DEN L0 L1 L2 PARITY_MASK | geometry L0 L1 L2");console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
