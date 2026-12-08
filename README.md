@@ -4,7 +4,7 @@ An independent experimental mathematics project investigating rational Hodge cla
 
 **Research prototype, not a proof of the Hodge conjecture.** We classify flat Hodge directions by exact character arithmetic, then construct algebraic cycles realizing them.
 
-## Current result (stages 1–212)
+## Current result (stages 1–214)
 
 - 1170 persistent primitive rational Hodge directions in the smooth sextic Dwork pencil.
 - Two explicit complete-intersection surface families whose symmetry orbits span 810 of those directions on smooth fibers.
@@ -214,6 +214,8 @@ An independent experimental mathematics project investigating rational Hodge cla
 - **Exact spin denominators and Taylor clearing obstruction (stages 209–210):** using the stage-58 Hadamard pullback and unique minimal p-adic valuations in Pfaff coefficients, prove den([x^n]R0)=2^(6n-2s2(n))*3^(6n-2s3(n)) for all n. Stage-208 identities give sufficient higher coefficient bounds 12*6^(6n)*lcm(1,...,6n)^(j+1), j=1,2,3. Exact Taylor radius one and termwise clearing imply scaled tail limsup rates at least 46656/1331 and 46656/125, both greater than one. This does not rule out actual Padé cancellations, a different subsequence or reduced whole-sum denominators. No pointwise independence or rank improvement; exact audit PASS, no full regression. See [stage 210 proof](docs/handoff-stage210.md).
 
 - **Simultaneous Hermite–Padé and primitive residual diagnostics (stages 211–212):** strict decreasing bad-prime valuations prove the reduced evaluated ordinary partial sums have exactly the final term valuations, extending the Taylor obstruction to whole-sum cancellation. Construct type-I forms for R0,R1,R2 with vanishing order >=3n+2 and prove functional nonidentity; exact normality for n=1,...,6. At both marked arguments rigorous outward intervals certify that all twelve primitive evaluated integer residuals exceed one in absolute value, even after actual content cancellation. First three evaluated rows independent at each point. Finite diagnostic only, no all-degree Padé obstruction or special-value theorem; no rank improvement. Exact audit PASS, no full regression. See [stage 212 proof](docs/handoff-stage212.md).
+
+- **Positive spin moments and exact scalar Padé decay (stages 213–214):** the Hadamard factors yield beta-product moments and a Stieltjes measure for R0 between u*d sigma and 2*d sigma, where sigma is arcsine. Positive Taylor tails give the earlier clearing obstruction on every infinite subsequence. Scalar [n-1/n] Padé is normal at every n; an extremal polynomial proof gives exact error rate ((1-sqrt(1-x))/(1+sqrt(1-x)))^2. Rational audits of actual reduced scalar approximants through n=8 give one residual below one at the first point and all others above one. No simultaneous normality, asymptotic arithmetic denominator law, special-value independence or rank improvement; exact audit PASS, no full regression. See [stage 214 proof](docs/handoff-stage214.md).
 
 ## Reproduce
 
