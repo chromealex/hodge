@@ -323,6 +323,7 @@ Self-contained scripts that do not import the stage code:
 - [PERSISTENT-CENSUS.md](verification/PERSISTENT-CENSUS.md): 1170 persistent primitive directions = pure (2,2) torus blocks; mixed blocks carry none (Katz hypergeometric irreducibility, no Kummer-induced mixed block).
 - [LITERATURE.md](verification/LITERATURE.md): literature check; no prior statement of the very-general Dwork case found (novelty not established).
 - [DWORK-TABLE.md](verification/DWORK-TABLE.md): `dwork_census.py`, the same census for any pencil sum x_i^d - d t x^W (surfaces and fourfolds, d <= 12 / 10); next target (7; 2,1,1,1,1,1) with 2100 persistent classes. Katz is applied with weights W != 1 as stated in his Thm 5.3; hypotheses for general W still need checking.
+- `cycle_engine.py`: generic engine for any family F_t = A1B1+A2B2+A3B3 on a Dwork pencil; reports which persistent Fermat characters the family covers (regression: sextic families I, II, C give 1170). Flatness of families is not checked.
 - [CYCLE-SPAN.md](verification/CYCLE-SPAN.md): families I, II, C reach exactly the 1170 persistent Fermat characters (90+720+360) and nothing else; type-C rank two re-derived over Q(t) at every smooth t.
 
     cd verification && python3 -m unittest -v

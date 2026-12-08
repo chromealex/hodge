@@ -1,0 +1,100 @@
+"""Generic cycle engine for Dwork pencils X_t: sum x_i^d - d t x^W = 0 in P^5.
+
+A family is a function tt -> (G, rels): G = [A1, B1, A2, B2, A3, B3] in the
+variables X = x0..x5 (and parameters), rels = {param: monic relation in param, tt}.
+The engine
+  1. checks F_t = A1 B1 + A2 B2 + A3 B3 modulo rels with t symbolic
+     (so the surfaces {A1=A2=A3=0} lie on every fiber, over the parameter cover);
+  2. computes Villaflor Loyola's class det Jac(A1,B1,A2,B2,A3,B3) at t = 0 in the
+     Fermat Jacobian ring C[x]/(x_i^(d-1)), over every branch of the parameters,
+     modulo a prime ideal over a prime p in which all relations split;
+  3. closes the resulting Fermat characters under the full torus mu_d^6 (each
+     g maps the member over delta t into X_t) and under the permutations fixing W;
+  4. compares with the persistent characters from dwork_census.census.
+A coefficient nonzero mod p is nonzero in characteristic 0, so 'covered' is a
+rigorous lower bound, assuming the families are flat (regular sequences on every
+smooth fiber), which this engine does NOT check.
+"""
+from collections import Counter
+from itertools import permutations, product
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from dwork_census import census
+from sympy import symbols, Matrix, Poly, expand, rem, isprime, Integer
+
+X = symbols('x0:6')
+t = symbols('t')
+
+
+def fermat_F(d, W, tt):
+    mono = 1
+    for v, w in zip(X, W):
+        mono *= v**w
+    return sum(v**d for v in X) - d*tt*mono
+
+
+def reduce_rel(ex, rels):
+    ex = expand(ex)
+    for v, rel in rels.items():
+        ex = rem(Poly(ex, v), Poly(rel, v)).as_expr()
+    return expand(ex)
+
+
+def check_identity(d, W, family):
+    G, rels = family(t)
+    return reduce_rel(fermat_F(d, W, t) - sum(G[2*i]*G[2*i+1] for i in range(3)), rels) == 0
+
+
+def _roots(poly, v, p):
+    return [z for z in range(p) if Poly(poly, v).eval(z) % p == 0]
+
+
+def _split_prime(rels, d, start=11):
+    p = start
+    while True:
+        p += 1
+        if not isprime(p) or (p - 1) % d:
+            continue
+        if all(len(_roots(rel, v, p)) == Poly(rel, v).degree() for v, rel in rels.items()):
+            return p
+
+
+def fermat_characters(d, family):
+    """Characters a = e + 1 in the support of the class at t = 0, over all branches."""
+    G, rels = family(Integer(0))
+    J = Poly(expand(Matrix([[g.diff(v) for v in X] for g in G]).det(method='berkowitz')), *X)
+    terms = [(e, c) for e, c in J.terms() if max(e) <= d - 2]
+    params = list(rels)
+    p = _split_prime(rels, d)
+    out = set()
+    for br in product(*[_roots(rels[v], v, p) for v in params]):
+        sub = dict(zip(params, br))
+        for e, c in terms:
+            val = int(Poly(c, *params).eval(sub)) if params else int(c)
+            if val % p:
+                out.add(tuple(x + 1 for x in e))
+    return out, p
+
+
+def symmetry_closure(chars, W):
+    perms = [s for s in permutations(range(6)) if all(W[s[i]] == W[i] for i in range(6))]
+    return {tuple(a[s[i]] for i in range(6)) for a in chars for s in perms}
+
+
+def run(d, W, families):
+    """families: dict name -> family. Returns a report dict."""
+    _, persistent = census(d, W)
+    persistent = set(persistent)
+    report, union = {}, set()
+    for name, fam in families.items():
+        assert check_identity(d, W, fam), f'{name}: F_t != sum A_i B_i'
+        chars, p = fermat_characters(d, fam)
+        S = symmetry_closure(chars, W)
+        assert all(sum(a) == 3*d for a in S)
+        report[name] = {'prime': p, 'characters': len(S), 'outside_persistent': len(S - persistent)}
+        union |= S
+    missing = persistent - union
+    report['total'] = {'persistent': len(persistent), 'covered': len(union & persistent),
+                       'outside_persistent': len(union - persistent),
+                       'missing_by_multiset': dict(Counter(tuple(sorted(a)) for a in missing))}
+    return report
