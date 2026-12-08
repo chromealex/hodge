@@ -1,0 +1,11 @@
+import {readFileSync} from 'node:fs';
+import {evaluate} from './proof-x13-map.mjs';
+import {decodeJ} from './proof-j13.mjs';
+const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8'));
+const old=read('./results/x13-10.json'),models=read('./results/x13-11-quartics.json');
+if(process.argv.length!==10)throw Error('usage: node proof-x13-map-run.mjs NAME x1 x2 x3 x4 x5 x6 x7');
+const name=process.argv[2],r=models.records.find(r=>r.name===name),o=old.records.find(r=>r.name===name);
+if(!r||!o)throw Error('unknown model');
+const v=evaluate(r,o,process.argv.slice(3).map(BigInt));
+if(v.status==='ON_CURVE')v.decoder=decodeJ(...v.j.map(BigInt));
+console.log(JSON.stringify(v,null,2));

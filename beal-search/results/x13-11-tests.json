@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "models": 3,
+  "printedCoefficientChecks": 36,
+  "exactHessianPairingChecks": 1764,
+  "projectiveScaleChecks": 9,
+  "offCurveRejections": 18
+}

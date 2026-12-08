@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "records": [
+    {
+      "name": "864a1",
+      "status": "ON_CURVE",
+      "Q": "1",
+      "c6": [
+        "-3",
+        "2"
+      ],
+      "j": [
+        "-216",
+        "1"
+      ],
+      "scaleChecks": 3
+    },
+    {
+      "name": "864b1",
+      "status": "ON_CURVE",
+      "Q": "1",
+      "c6": [
+        "-3",
+        "2"
+      ],
+      "j": [
+        "-13824",
+        "1"
+      ],
+      "scaleChecks": 3
+    },
+    {
+      "name": "864c1",
+      "status": "ON_CURVE",
+      "Q": "1",
+      "c6": [
+        "1",
+        "18"
+      ],
+      "j": [
+        "1536",
+        "1"
+      ],
+      "scaleChecks": 3
+    }
+  ]
+}
