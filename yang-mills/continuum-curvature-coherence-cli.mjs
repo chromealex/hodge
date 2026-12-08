@@ -1,0 +1,11 @@
+import {witness,smoothBudget,wilsonLocalEvent,rootsAudit,firstMomentObstruction} from "./continuum-curvature-coherence.mjs";
+const [cmd,...args]=process.argv.slice(2);
+if(args.some(x=>!/^\d+$/.test(x)))throw Error("nonnegative integer args");
+const v=args.map(BigInt);let out;
+if(cmd==="witness"&&v.length===3)out=witness(v[0],[v[1],v[2]]);
+else if(cmd==="smooth"&&v.length===1)out=smoothBudget(v[0]);
+else if(cmd==="wilson"&&v.length===3)out=wilsonLocalEvent(v[0],[v[1],v[2]]);
+else if(cmd==="roots"&&v.length===1)out=rootsAudit(v[0]);
+else if(cmd==="obstruction"&&v.length===4)out=firstMomentObstruction(v[0],v[1],[v[2],v[3]]);
+else throw Error("witness B K_NUM K_DEN | smooth B | wilson B BETA_NUM BETA_DEN | roots B | obstruction B P C_NUM C_DEN");
+console.log(JSON.stringify(out,(_,x)=>typeof x==="bigint"?String(x):x,2));
