@@ -1,0 +1,147 @@
+{
+  "curve": 3,
+  "p": 5,
+  "results": [
+    {
+      "precision": 125,
+      "extensionDegree": 8,
+      "crtPoints": 8,
+      "unitRotatedPoints": 32,
+      "distributionChecks": 3,
+      "weightedTraceChecks": 3,
+      "values": [
+        {
+          "k": 17,
+          "l": 0,
+          "trace": 39,
+          "V": 122,
+          "euler1": 1,
+          "euler2": 48
+        },
+        {
+          "k": 13,
+          "l": 4,
+          "trace": 92,
+          "V": 2,
+          "euler1": 1,
+          "euler2": 1
+        },
+        {
+          "k": 9,
+          "l": 8,
+          "trace": 87,
+          "V": 32,
+          "euler1": 1,
+          "euler2": 1
+        }
+      ],
+      "orbit": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unweightedDistributionMatched": true
+    },
+    {
+      "precision": 625,
+      "extensionDegree": 8,
+      "crtPoints": 8,
+      "unitRotatedPoints": 32,
+      "distributionChecks": 3,
+      "weightedTraceChecks": 3,
+      "values": [
+        {
+          "k": 17,
+          "l": 0,
+          "trace": 539,
+          "V": 372,
+          "euler1": 1,
+          "euler2": 548
+        },
+        {
+          "k": 13,
+          "l": 4,
+          "trace": 592,
+          "V": 252,
+          "euler1": 1,
+          "euler2": 1
+        },
+        {
+          "k": 9,
+          "l": 8,
+          "trace": 87,
+          "V": 32,
+          "euler1": 1,
+          "euler2": 1
+        }
+      ],
+      "orbit": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unweightedDistributionMatched": true
+    }
+  ],
+  "actualTarget10011KatzValuesComputed": 0,
+  "newRankEqualities": 0,
+  "tests": "PASS"
+}
