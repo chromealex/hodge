@@ -1,7 +1,7 @@
 import json,itertools,sys
 from derive33cubic import construct
 
-def audit(bits=30,depth=3,localizer=None):
+def audit(bits=30,depth=3,localizer=None,hilbert_hook=None):
  m=3**bits; big=m*9; dg=construct(bits+7); g=dg['uniformizerPolynomial']; assert dg['precision']>=bits+2
  z=(0,0); o=(1,0); w=(0,1)
  def aa(a,b,mod=m):return ((a[0]+b[0])%mod,(a[1]+b[1])%mod)
@@ -143,6 +143,8 @@ def audit(bits=30,depth=3,localizer=None):
  s,sv=sqrt(mul(delta,sub(scale(omega,3),one)));assert s is not None
  sResidualBound=min(sv,6*bits-12);assert sResidualBound>2*val(s)
  sBound=sResidualBound-val(s)
+ if hilbert_hook is not None:
+  return hilbert_hook(one=one,zero=Z,rho=rho,omega=omega,add=add,sub=sub,mul=mul,powe=powe,base_scale=base_scale,char=char,val=val,lead=lead,unitcols=unitcols,bound=6*bits-18)
  if localizer is not None:
   return localizer(v,omega,s,one,Z,n,mul,add,sub,char,val,sBound,6,10)
  def curve(x):

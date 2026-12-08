@@ -1,7 +1,7 @@
 import json,itertools,sys
 from derive35sextic import construct
 
-def audit(bits=30,depth=3,localizer=None):
+def audit(bits=30,depth=3,localizer=None,hilbert_hook=None):
  m=3**bits; dg=construct(bits+7); g=dg['uniformizerPolynomial']; assert dg['precision']>=bits+2
  # -3/pi^6 has residue 1/(g[0]/3), a nonsquare in F_3.
  assert (g[0]//3)%3==2
@@ -141,6 +141,8 @@ def audit(bits=30,depth=3,localizer=None):
  sResidualBound=min(sv,omegaBound+6,6*bits-12)
  assert sResidualBound>2*val(s)
  sBound=sResidualBound-val(s)
+ if hilbert_hook is not None:
+  return hilbert_hook(one=one,zero=Z,rho=rho,omega=omega,add=add,sub=sub,mul=mul,powe=powe,base_scale=base_scale,char=char,val=val,lead=lead,unitcols=unitcols,bound=6*bits-18)
  if localizer is not None:
   return localizer(v,omega,s,one,Z,n,mul,add,sub,char,val,min(sBound,omegaBound,6*bits-12),6,10)
  def curve(x):

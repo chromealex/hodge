@@ -1,7 +1,7 @@
 import json,itertools,sys
 from derive33sextic import construct
 
-def audit(bits=30,depth=3,localizer=None):
+def audit(bits=30,depth=3,localizer=None,hilbert_hook=None):
  m=3**bits; dg=construct(bits+7); g=dg['uniformizerPolynomial']; assert dg['precision']>=bits+2
  z=(0,0); o=(1,0); w=(0,1)
  def aa(a,b,mod=m):return ((a[0]+b[0])%mod,(a[1]+b[1])%mod)
@@ -141,6 +141,8 @@ def audit(bits=30,depth=3,localizer=None):
   assert all(b==0 for a,b in ss)
   sr=min(sv,omegaBound+6,6*bits-12);assert sr>2*val(ss)
   roots_data.append((ss,sv,sr-val(ss)))
+ if hilbert_hook is not None:
+  return hilbert_hook(one=one,zero=Z,rho=rho,omega=omega,add=add,sub=sub,mul=mul,powe=powe,base_scale=base_scale,char=char,val=val,lead=lead,unitcols=unitcols,bound=6*bits-18)
  if localizer is not None:
   parts=[localizer(v,oo,ss,one,Z,n,mul,add,sub,char,val,min(sb,omegaBound,6*bits-12),6,10) for oo,(ss,sv,sb) in zip(omegas,roots_data)]
   # The image of k*/k*^3 inside the auxiliary unramified field.
