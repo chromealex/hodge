@@ -1,0 +1,101 @@
+{
+  "normProjectors": [
+    {
+      "name": "splitNormalizer",
+      "conjugateSubgroups": 91,
+      "integerScale": "91",
+      "integerTraceMoments": [
+        "6552",
+        "596232",
+        "54257112",
+        "4937397192"
+      ],
+      "projectorTrace": 72,
+      "squareNorm": "0",
+      "crossTrace": "0"
+    },
+    {
+      "name": "nonsplitNormalizer",
+      "conjugateSubgroups": 78,
+      "integerScale": "91",
+      "integerTraceMoments": [
+        "6552",
+        "596232",
+        "54257112",
+        "4937397192"
+      ],
+      "projectorTrace": 72,
+      "squareNorm": "0",
+      "crossTrace": "0"
+    }
+  ],
+  "status": "PASS",
+  "groupOrder": 1092,
+  "homologyDimension": 100,
+  "unipotentSubgroups": 14,
+  "unipotentInvariantDimensions": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "integerTraceMoments": [
+    "728",
+    "18928",
+    "492128",
+    "12795328"
+  ],
+  "projectorTrace": 28,
+  "projectorSquareNorm": "0",
+  "abelianDimensions": [
+    14,
+    36
+  ],
+  "quotients": [
+    {
+      "name": "unipotent",
+      "order": 13,
+      "genus": 2,
+      "B14Dimension": 2,
+      "C36Dimension": 0
+    },
+    {
+      "name": "splitCartan",
+      "order": 6,
+      "genus": 8,
+      "B14Dimension": 2,
+      "C36Dimension": 6
+    },
+    {
+      "name": "splitNormalizer",
+      "order": 12,
+      "genus": 3,
+      "B14Dimension": 0,
+      "C36Dimension": 3
+    },
+    {
+      "name": "nonsplitCartan",
+      "order": 7,
+      "genus": 8,
+      "B14Dimension": 2,
+      "C36Dimension": 6
+    },
+    {
+      "name": "nonsplitNormalizer",
+      "order": 14,
+      "genus": 3,
+      "B14Dimension": 0,
+      "C36Dimension": 3
+    }
+  ]
+}
