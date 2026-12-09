@@ -3111,3 +3111,28 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR75 — Universal Dickson quotients and mixed reflection obstruction
 
 **Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** For q<pr and a compatible AR74 class, h/mu is not a qth power by the translation norm. The natural reflection requires a degree-q extension; two genus-(q-1)/2 universal Dickson quotient equations have coefficients independent of cores and nu, with maps descending to the degree-q field F'. Actual rectangle points give quotient x of exact degree q over F. Classical dihedral quotient and isogeny theory credited. No universal rank estimate, actual compatible class or arithmetic points computed. See PROOF-AR75.md.
+
+
+## Candidate AR76 — Hypergeometric periods and equivariant mixed-twist detection
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** Explicit Picard-Fuchs equation for AR75's rank-two sectors; exact character-sector Frobenius trace formula and uniform nonvanishing via reduction modulo (1-xi). Labelled traces distinguish Kummer twists; ordinary traces modulo q do not. For fixed cores Chebotarev and AR74 identify distinct mixed classes via finitely many separating labelled trace tests. Classical hypergeometric and trace theory credited. No actual compatible class, global trace constraint or rational points determined; no Beal proof. See PROOF-AR76.md.
+
+
+## Candidate AR77 — Exact tame relative discriminant and variable-field barrier
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** For the universal degree-q point field, outside p,r,q, relative field discriminant norm exponent is exactly zero or (p-1)(r-1)(q-1), according as q divides v_ell(C^r-A^p) or not. This reformulates the required exponent condition, not a new contradiction. Universal joint degree-q points with the required rational scale and local singular equation exist infinitely often in varying, wrongly ramified fields; explicit (10,3),(3,5,11) example verified. Classical Kummer, Dickson and Chebotarev credited. No actual compatible twist or Beal solution. See PROOF-AR77.md.
+
+
+## Candidate AR78 — Universal wild relative discriminant and Kummer-sector conductors
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** Exact singular degree-q point-field discriminant at q via universal polynomial gcd weights; (3,5,11) gives exponent330 for all common scalars, independently checked by direct cyclotomic powers. Kummer conductor over cyclotomic local field 2 or0; tame good rank-two sector conductor 2 or0. Classical different, conductor and base-change theory credited. No universal motive inertia computation at q or functional equation obstruction, no Beal proof. See PROOF-AR78.md.
+
+
+## Candidate AR79 — Two-cluster wild inertia and scalar-sensitive sector conductors
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** At q two odd clusters give compact-type tails and an explicit labelled inertia decomposition; each sector has conductor 2+m depending on the two branch Kummer classes. Universal gcd weights at (3,5,11) separate lambda=7 from other scalars by q-primary conductor norm. Standard hyperelliptic cluster theory and local conductor theory credited. No global L-function, epsilon factor or contradiction, no Beal proof. See PROOF-AR79.md.
+
+
+## Candidate AR80 — Dual-sector root-number cancellation and neutral-tensor barrier
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** Reflection/cup product gives normalized untwisted sector determinant one; order-q Kummer twist yields det ratio chi^(2j). Opposite sectors are dual, so paired local root numbers multiply to one. Full Jacobian root numbers are +1 at every place of E=L(mu_q) and every further extension; odd cyclotomic degree local fields also covered. Projective, adjoint and neutral tensors lose the twist; explicit conductor-one/two local Gauss sums evaluated symbolically. Classical duality and local constants credited. No actual global L-function, new family exclusion or Beal proof. See PROOF-AR80.md.
