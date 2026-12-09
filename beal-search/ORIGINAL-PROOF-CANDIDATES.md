@@ -3136,3 +3136,49 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR80 — Dual-sector root-number cancellation and neutral-tensor barrier
 
 **Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** Reflection/cup product gives normalized untwisted sector determinant one; order-q Kummer twist yields det ratio chi^(2j). Opposite sectors are dual, so paired local root numbers multiply to one. Full Jacobian root numbers are +1 at every place of E=L(mu_q) and every further extension; odd cyclotomic degree local fields also covered. Projective, adjoint and neutral tensors lose the twist; explicit conductor-one/two local Gauss sums evaluated symbolically. Classical duality and local constants credited. No actual global L-function, new family exclusion or Beal proof. See PROOF-AR80.md.
+
+
+## Candidate AR81 — Actual rational-form sieve and persistent imprimitive projective class
+
+**Status: PRIORITY UNRESOLVED; CORRECTION TO AR69; NO FULL EXCLUSION.** Actual 122 Cremona rational forms tested: all 22 level1350 and 96/100 level10800 excluded; four j4 survivors. Exact cubic identity (X-2)^3=-3epsilon yields an imprimitive signed rational coefficient solution whose four quadratic-twist forms survive all relaxed signed good-prime trace/unit tests. Hence AR69 four-zero certificate is impossible for that sieve, and nonrational forms remain untested. Direct mod11 sector/Frey identification fails in D5 r5 (trivial residual semisimplification of sector, nontrivial Frey fourth-power trace at67); no necessary identification or new Beal exclusion claimed. Classical modularity, point counts and twist theory credited. See PROOF-AR81.md.
+
+
+## Candidate AR82 — Local inertia and ordinary reduction restrictions
+
+**Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ONLY.** For the four rational AR81 candidates, 5-adic semistability defect splits candidates by r mod3; a 2-adic 3-division Newton polygon forces v2(A)=1 and c odd in this branch. Ordinary reduction at11 eliminates supersingular j4 rows, leaving t=2 or63 mod121; full local scale congruences enumerated. Freitas–Kraus criteria force compatible symplectic type at2,3,5, not a contradiction. No nonrational forms computed or complete exclusion. See PROOF-AR82.md.
+
+## Candidate AR83 — Full residual image and prime-support density bounds
+
+**Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ON RATIONAL BRANCH ONLY.** The mod11 image of E*: y²=x³−30x+65 is GL2(F11), using exact projective orders12 and5 at7 and23 and Dickson classification. Its torsion field is disjoint from the S3 splitting field of X³−5. Prime divisors of A,c in the rational residual branch must satisfy trace-zero or nonsplit-Cartan conditions according to l mod3; those of B must fix a cubic root and have residual eigenvalue ±1. Chebotarev gives necessary-set densities 727/2640 and 113/900 respectively; their supported integers have density zero, not emptiness. Exact matrix enumeration PASS. Classical tools credited; application priority not established. No nonrational forms eliminated or complete family closure. See PROOF-AR83.md.
+
+## Candidate AR84 — Independent Kummer and residual prime-support conditions
+
+**Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ON RATIONAL BRANCH ONLY.** The three conjugate epsilon units span the irreducible rank-two S3 module modulo eleventh powers. Their Kummer extension of degree 121 is disjoint over K(mu11) from the SL2(F11) residual extension. Conjugate-ratio constraints on prime divisors yield a joint Chebotarev set of density 27699/106480 for A,c and 2351/19800 for B; exact enumeration PASS (joint group size 9,583,200). Every cyclotomic residue still occurs in both sets. Standard Kummer, group and Chebotarev tools credited; application priority not established, no complete family closure. See PROOF-AR84.md.
+
+## Candidate AR85 — Galois quotient obstruction and minimal cubic genus-five descent
+
+**Status: PRIORITY UNRESOLVED; GEOMETRIC REDUCTION, NO COMPLETE EXCLUSION.** Rank-two Kummer conjugation forces every nontrivial Galois-stable geometric subgroup of Aut(T) over Q or a quadratic extension to contain the diagonal group, hence its quotient has genus zero. Over E=Q(cuberoot5) an explicit free order-eleven quotient gives the genus-five curve 1+3Y²=4epsilon^(-1)U^11; rational points of T satisfy N(U)=1 and epsilon U in Q* E*^3. The known imprimitive witness [10:5:4] maps to U=1, Y=−(X+2)/(X−2), proving the target is not empty. Exact Python fixtures PASS. Classical Fermat automorphisms and descent credited; no comprehensive priority audit, no Jacobian rank or rational-point classification, no nonrational form exclusion. See PROOF-AR85.md.
+
+## Candidate AR86 — Torsion-free genus-five Jacobian and exact denominator support
+
+**Status: PRIORITY UNRESOLVED; UNCONDITIONAL TORSION AND LOWER RANK FOR C/E, CONDITIONAL BEAL APPLICATION.** Exact reduction orders 371294 and 1419858 bound torsion by 22; the irreducible degree-11 polynomial excludes 2-torsion and the order-11 action at23 gives #J(F23)=1 mod11. Hence J(E)_tors=0 and the known point gives rank>=1. For a hypothetical primitive solution the negative valuations of U are exactly -2v_l(B) at a unique degree-one prime above each l|B, so integral U forces B=1. Rational U=1 is excluded by the coefficient ratios and primitivity. Exact standalone Python verifier PASS. Magma Selmer driver prepared but NOT RUN; upper rank unknown. Classical torsion method credited, no complete exclusion, no nonrational forms eliminated. See PROOF-AR86.md.
+
+## Candidate AR87 — Uniform cube B exclusion and nonzero degree-eleven descent class
+
+**Status: PRIORITY UNRESOLVED; RESTRICTED RATIONAL BRANCH EXCLUSION AND EXACT NONDIVISIBILITY.** Keeping the actual norm difference in the AR81 signed trace sieve gives B mod13 in {4,6,7,9}, disjoint from all cubes; mod31 distinguishes the two charts. Hence B=1 and every cube B are excluded, so no integral U can arise from a primitive solution in the rational branch. For the genus-five Jacobian the classical cyclotomic descent rank identity and absence of phi-kernel over E(mu11) give rank J(E)=dim J(E(mu11))/phi J(E(mu11). The known P class has local evaluation residue35 at67 with 35^6=25, proving nondivisibility by phi. Python regression executed PASS. Magma driver prepared but NOT RUN; no upper rank bound or complete family closure. Classical descent credited; novelty of specific application not established. See PROOF-AR87.md.
+
+## Candidate AR88 — Sextic class number one and exact rational phi descent image
+
+**Status: PRIORITY UNRESOLVED; EXACT RATIONAL IMAGE, NOT RANK ONE.** Elementary Minkowski certificate proves h(K)=1 for K=Q(cuberoot5,sqrt(-3)); normalized evaluation has all finite valuations divisible by 11, including bad primes and nonintegral points. The norm-unit kernel over K has dimension one, attained by P. Hence J(E)/(J(E) cap phi J(F0)) has dimension one, whereas rank J(E) can be larger (cyclotomic lattice counterexample). Full descent bound is 15+dim Cl(F1)[11]^-; class term unknown. All rational trace-curve points have the same normalized evaluation class as P, so this descent cannot alone distinguish primitive solutions. Python exact fixtures actually executed PASS. Classical ingredients credited; scientific priority not established, no complete exclusion. See PROOF-AR88.md.
+
+## Candidate AR89 — Cyclotomic filtration and nonconstant second-descent certificate
+
+**Status: PRIORITY UNRESOLVED; EXACT FILTRATION AND LOCAL NONCONSTANCY ONLY.** The ten rational layers M_i/M_(i+1) identify with chi^(-i) components of the first evaluation image over E(mu11). Their dimensions sum to rank; the first is 1 and the second <=2+c_1, with unknown 11-class component. At 11551 the Jacobian order has 11-adic valuation 3; explicit trace-curve point Q passes the first descent and relaxed trace test, yet Cantor arithmetic gives phi R=(x²,3166) nonzero and phi² R=0 for the 11-primary projection of [Q-P]. This proves genuine local second-layer information, not a global point or exclusion. Classical methods credited; no global Selmer computation or numerical upper rank bound. See PROOF-AR89.md.
+
+## Candidate AR90 — Degree-30 class-group transfer and normalized second-layer local obstruction
+
+**Status: PRIORITY UNRESOLVED; EXACT TRANSFER AND LOCAL COMPATIBILITY, NO NEW EXCLUSION.** Since Q(mu33) has class number one, the 11-class group of F1 is standard-isotypic for S3; s-s^(-1) identifies the minus components with Cl(F0)[11] of degree 30, character by character. The abelian unit line for chi^(-1) has explicit generator u=product_j ((1-zeta3*zeta11^j)/(1-zeta3^(-1)*zeta11^j))^j. Exact Cantor arithmetic gives normalized second local log 1 at11551, equal to log(u^8). Thus the AR89 witness is compatible with the global virtual-unit space, not necessarily the actual Selmer image. Python verifier executed PASS; degree-30 class group and Selmer not computed, GP driver NOT RUN. Classical ingredients credited; scientific priority not established. See PROOF-AR90.md.
+
+## Candidate AR91 — Exact local phi image and three global exclusions
+
+**Status: PRIORITY UNRESOLVED; PROVED LOCAL IMAGE AND CONDITIONAL-NUMERICAL RANK IMPROVEMENT.** At the degree-one prime over 11, epsilon/4 is an eleventh power and J(Q11(mu11))/phi has dimension 5. Evaluations of five explicit points at depths 6..10 span the entire image, of cyclotomic weights 6,7,8,9,0. Global abelian cyclotomic units of weights 1,3,5 have nonzero leading local coefficients 4,2,3 times (1+2*zeta3) and are excluded by the local condition. Hence rank J(E)<=12+dim Cl(F0)[11], three below AR90; the chi^(-1) weight remains admissible. Exact Python verifier executed PASS. Class group and full Selmer group not computed. No comprehensive novelty audit; classical local index and descent tools credited. See PROOF-AR91.md.
