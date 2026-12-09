@@ -6,7 +6,7 @@ exec(_s.split('bad=0;')[0])
 exec('def blocks_of'+_s.split('def blocks_of')[1].split('T=dict(')[0])
 cov={}
 for i in range(4):
-    for Sw,c in pickle.load(open(f'/tmp/rv/qs_cov_{i}.pkl','rb')): cov[' '.join(sorted(Sw))]=set(map(tuple,c))
+    for Sw,c in pickle.load(open(f'/tmp/rv/qs4_cov_{i}.pkl','rb')): cov[' '.join(sorted(Sw))]=set(map(tuple,c))
 T=dict(P=0,QS=0,JQ=0,J3Q=0,fJQ=0,fJ3Q=0,fQ=0)
 for (P0,Q0,J0,new0,JQ0,S) in rows:
     key=' '.join(sorted(S)); C=cov[key]

@@ -115,4 +115,4 @@ for (P0,Q0,Sw) in rows_in:
     print('comp',len(out),len(P),Q,P0,Q0,int(Q==len(P)),flush=True)
     if len(P)!=P0 or Q!=Q0: mism+=1; print('MISMATCH',' '.join(Sw),P0,len(P),Q0,Q,flush=True)
 print('total |P|',totP,'QS',totQ,'mismatching components',mism,flush=True)
-import pickle; pickle.dump([(o[0],sorted(o[5])) for o in out],open(f'/tmp/rv/qs_cov_{CI}.pkl','wb'))
+import pickle; pickle.dump([(o[0],sorted(o[5])) for o in out],open(f'/tmp/rv/qs6_cov_{CI}.pkl','wb'))
