@@ -6697,3 +6697,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## Inert Weber relative index and all-level class quotient
 
 **Status:** extend explicit Weber/Rubin–Gras comparison to good inert primes, resolving p-primary roots-of-unity denominator using Stark annihilator; exact faithful length one at p=3,7,11 with independent finite-field witnesses (previously covered primes). Higher-division strict quotient formula extends to inert case. No uniform bound across p, no new prime beyond prior coverage, no full BSD. Classical theory and known level-one rank connection; specialized application novelty unverified. [Proof and handoff](theory-heat-weber-inert-component.md).
+
+
+---
+
+## Norm-compatible twisted class quotient and local defect
+
+**Status:** exact norm control Q_k/p^j Q_k=Q_j, compact scalar specialization and bounded local defect extension, for all good odd p; exact point kernel transitions through p^3 at eight already covered primes PASS. No new primary vanishing or uniform rank bound. Classical fine Selmer and norm-control ingredients; specialized derivation novelty unverified. [Proof and handoff](theory-heat-weber-norm-control.md).
