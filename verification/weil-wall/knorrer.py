@@ -63,5 +63,7 @@ def knorrer(W, G):
     Z = {tuple(list(e) + [0] * (k - 2)): v for e, v in Bp.items()}
     for i in range(k - 2):
         e = [0] * (len(X) + k - 2); e[len(X) + i] = 2; Z[tuple(e)] = 1
+    global last_Z
+    last_Z = (Z, names, Wz)
     sd = sing_dim([ptxt(Z, names)], names)
     return ('KN', Wz, sum(Wz) - 6, sd)
