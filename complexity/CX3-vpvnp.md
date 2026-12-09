@@ -1,6 +1,6 @@
 # CX-3. Аудит Lean-доказательства «VP ≠ VNP over every field» (Anthropic, github anthropics/formal-math, vp-vnp)
 
-Статус: формулировка проверена (2026-12-09); сборка на маке — см. раздел «Сборка».
+Статус: ВЫПОЛНЕН (2026-12-09). Сборка прошла, аксиомы стандартные, формулировка соответствует стандартным VP/VNP. Не выполнено: Comparator + nanoda (требуют Linux).
 
 ## Структура
 - `Statement.lean` импортирует только Mathlib и содержит все определения и утверждения.
@@ -30,7 +30,25 @@
 от характеристики p, но не от поля — как и заявлено; (3) это НЕ решает P vs NP (булевы схемы не затронуты).
 
 ## Сборка
-(заполняется по результатам сборки на маке)
+- Коммит anthropics/formal-math 6bb031d7ecd6f25331359cd20e5d4333f389da9b; Lean 4.33.1, Lake 5.0.0, mathlib 0df444a360ea; Mac Studio arm64.
+- `lake exe cache get` 6 мин 36 с; `lake build`: «Build completed successfully (9032 jobs)», 27 мин 45 с.
+- sorry только в Challenge.lean (5 шт., как и задумано). grep по native_decide, implemented_by, @[extern], axiom, unsafe,
+  opaque, run_cmd, #eval, elab, macro_rules, initialize, addDecl, set_option debug/trust — пусто.
+- `#print axioms` для mainTheorem, mainTheoremApprox, separation, separationClosure, permanent_over_real:
+  только [propext, Classical.choice, Quot.sound].
+- `#check`: типы Solution-теорем дословно равны Statement.MainTheorem / MainTheoremApprox / Separation /
+  SeparationClosure и формулировке permanent_over_real — те же, что в Challenge.lean. `#print` развёрнутых
+  определений совпадает с исходным текстом Statement.lean.
+- В Statement/Challenge/Solution нет instance и notation; есть только `attribute [instance] Family.fin` (Fintype переменных).
+- Comparator и второе ядро nanoda не запускались: скрипт использует песочницу landrun (только Linux), Go на маке нет.
+  Ручная сверка #check выше частично заменяет Comparator.
+- Замечание: переменные семейств лежат в `Type` (universe 0), поле — в `Type u`. Для смысла VP/VNP это не важно.
+
+## Вердикт
+Теорема «VP ≠ VNP над любым полем» в формулировке Statement.lean формально доказана в Lean (ядро Lean, стандартные
+аксиомы), а формулировка соответствует классическим определениям Valiant. Это алгебраический аналог; P vs NP не затронут.
+Остаточные риски: ошибка в самом ядре Lean (повторная проверка nanoda не запускалась нами) и наша ручная сверка
+определений (выше).
 
 ## Чего этот аудит не даёт
 Ядро Lean проверяет, что доказательство корректно для написанной формулировки. Мы проверили, что формулировка
