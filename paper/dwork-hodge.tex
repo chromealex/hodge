@@ -21,7 +21,7 @@
 \newcommand{\Alg}{\operatorname{Alg}}
 \newcommand{\prim}{\mathrm{prim}}
 
-\title{Hodge classes on monomial deformations of Fermat fourfolds: the Dwork pencil and beyond}
+\title[Hodge classes on monomial deformations of Fermat fourfolds]{Hodge classes on monomial deformations of Fermat fourfolds: the Dwork pencil and beyond}
 \author{Aleksandr Silaev}
 \address{Zillion Whales LLC}
 \date{December 2026}
@@ -714,6 +714,7 @@ By Proposition~\ref{prop:mpersistent}(b), for $s$ outside a countable union of p
 
 \appendix
 \section{Computer verification}\label{app:code}
+\begingroup\sloppy
 
 The repository \url{https://github.com/chromealex/hodge} contains, in \texttt{verification/}:
 \begin{itemize}
@@ -731,6 +732,7 @@ and in \texttt{paper/} and \texttt{paper2/}:
 \item \texttt{check\_quotient.py}: the alternative quotient argument mentioned there.
 \end{itemize}
 Each script runs in under a few minutes with Python~3 and SymPy (and Singular where stated).
+\endgroup
 
 \begin{thebibliography}{99}
 \bibitem{Aoki} N.~Aoki, \emph{Simple factors of the Jacobian of a Fermat curve and the Picard number of a product of Fermat curves}, Amer.\ J.\ Math.\ \textbf{113} (1991); and N.~Aoki, T.~Shioda, \emph{Generators of the N\'eron--Severi group of a Fermat surface}, Progr.\ Math.\ \textbf{35} (1983).
