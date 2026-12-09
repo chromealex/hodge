@@ -3071,3 +3071,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR67 — Two-level modular reduction for core 5
 
 **Status: PRIORITY UNRESOLVED; MODULAR SIEVE NOT EXECUTED.** The enlarged coefficient equation A³+B^11=d Z³ for d=5,25 gives an irreducible Frey mod11 representation and exact lowered level 1350 or10800 after a quadratic sign choice. Exact trace sets and newspace dimensions computed; GP common-prime sieve prepared. Classical Frey, Tate, isogeny and level-lowering results credited. No completed family exclusion, no Beal proof. See PROOF-AR67.md.
+
+
+## Candidate AR68 — CM boundary obstruction and simultaneous Hecke bounds
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** Corrects AR67 all-form objective: two genuine CM boundary forms at level10800 survive the relaxed trace test. Conditional on residual CM and 11 not dividing B, every prime divisor of B is +/-1 mod33; combining with AR66 excludes unit class j=10 for r=5 in that branch only. Exact projective trace filter and rational Hecke characteristic-polynomial upper-bound method implemented; GP unexecuted. Classical CM and Hecke theory credited. See PROOF-AR68.md.
