@@ -40,8 +40,11 @@ Subgroups are handled through annihilators L^⊥ ⊂ (Z/d)^n (Euclid over Z, wor
 | 4 | 8 | 39 | 27625 | open |
 | 4 | 9 | 3 | 2020 | open |
 | 4 | 10 | 18 | 38490 | open |
-| 6 | 3 | 9 | | open in general (cubic sixfolds) — to check |
-| 6 | 4 | 183 | | open in general |
+| 4 | 11 | **0** | — | — |
+| 6 | 3 | 9 | 418 | open in general (cubic sixfolds: only partial results, e.g. Movasati–Villaflor arXiv 1902.00831) |
+| 6 | 4 | 183 | 52419 | open in general |
+| 6 | 5 | 9 | 9904 | open in general |
+| 4 | 12; 6 | 6, 7 | | | running on the Mac |
 
 Lists: `components_d{d}_n{n}.pkl` (S as exponent vectors, |S|, |P|); logs `run_d{d}_n{n}.log`.
 
@@ -88,6 +91,34 @@ Per-component tables: `coverage_d{d}_n6.txt`.
 - nonic fourfolds: HC holds for the very general member of all 3 monomial Hodge-locus components through Fermat;
 - septic and endecic fourfolds: no Hodge-locus component through Fermat is smooth there with S = T1 (the statement is vacuous; non-smooth/non-monomial loci such as joins exist);
 - d = 8: 31 of 39, d = 10: 11 of 18 components fully covered (F ∪ J ∪ PQ).
+
+### Sixfolds (J only; F needs Conte–Murre and is fourfold-only; PQ would need HC on a fourfold D)
+
+| d | components | classes | J | fully covered |
+|---|---|---|---|---|
+| 3 | 9 | 418 | 258 | 3 |
+| 4 | 183 | 52419 | 31523 | 61 |
+| 5 | 9 | 9904 | 4000 | 2 |
+
+Fermat input here: Ran/Shioda (d prime or 4, all dimensions). Tables: `coverage_d{d}_n8.txt`.
+
+## 3b. Theorem G1 (all d with Fermat HC, every even dimension) — `binary_blocks_check.py`
+
+**Statement.** Let d be a degree for which HC holds for the Fermat varieties X_d^m (all m): d ≤ 20 (Shioda), d prime or 4
+(Ran, Shioda), d = p² (Aoki). Let X_s = {f_1(x_0,x_1) + ... + f_k(x_{2k−2},x_{2k−1}) + Σ_{i≥2k} x_i^d = 0} with binary forms f_i
+of degree d varying independently near x^d + y^d. Then every Hodge class of the very general member is algebraic,
+in every even dimension n − 2.
+
+**Proof.** Same as JOIN-BLOCKS.md with two changes: every block piece is a point or a curve piece H^1 of
+C_i = {f_i(x, y) = z^d}, so the J test always passes; and the constant part is algebraic because at the Fermat point
+it is the image of the Fermat class (algebraic by the theorems cited) under the inductive correspondences, which are
+invertible up to a nonzero factor; isotriviality of the fixed abelian part carries this to every s. ∎
+
+Numerical check (all persistent classes pass J): d = 4..10 fourfolds and d = 4, 5, 6 sixfolds, k = 1..n/2
+(`binary_blocks_check.txt`). For k = n/2 and d ≥ 7 the persistent classes are exactly the (d−1)^{n/2} characters with
+a_{2b} + a_{2b+1} = d. For prime d ≥ 7 these join loci are not S = T1 components (README §2), so G1 is the right
+statement there: HC for the very general member of the binary-join locus of septic, endecic, ... (d ≤ 20 or prime) varieties.
+Novelty: an extension of Shioda's method; it may well be known to experts.
 
 ## 4. Known results (honest)
 

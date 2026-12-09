@@ -19,3 +19,11 @@
 ## AG-5. Consequences
 - HC for the very general member of all 3 smooth monomial (S = T1) components through Fermat of nonic fourfolds; none of this kind for d = 7, 11.
 - J input made precise: Shioda's theorem 'HC for X_m^n for all n if m <= 20' (Math. Ann. 245, 1979; Thm 2.7 of arXiv 2101.04739), Aoki for m = p^2.
+
+## AG-6. Generalized pair quotient for even d (coverage_pq.py)
+- **Check:** invariants x_i x_j, x_i^k + x_j^k of the dihedral group of order 2k... (k = d/2), x_i^d + x_j^d = p² − 2w^k;
+  the sign condition a_i ≠ a_j; single slots a_q = k; the αβ = R step is literally the d = 6 argument with weights (k, k, 2, 1...).
+
+## AG-7. Theorem G1: binary joins, all d with Fermat HC, all even dimensions (README §3b)
+- **Check:** that J's hypotheses hold automatically for binary blocks; the inversion of the Shioda–Katsura correspondence
+  on the relevant isotypic part; the use of Ran/Shioda/Aoki for the Fermat input.

@@ -18,6 +18,8 @@ from components import Setting
 
 def covered_F(st, S, Pidx):
     d, n = st.d, st.n
+    if n != 6:                      # Conte-Murre is a fourfold statement
+        return np.zeros(len(Pidx), bool)
     base = [reduce(gcd, [d] + [m[j] for m in S]) for j in range(n)]
     A = st.C[Pidx]
     r = np.gcd(A, np.array(base)[None, :])
