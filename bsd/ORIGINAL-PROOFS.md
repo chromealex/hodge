@@ -6795,3 +6795,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-08 — certified auxiliary twist and nonzero higher Heegner height
 
 **Status:** exact interval central value of -15 twist of cubic CM form, sign +1, nonzero base-change derivative with Heegner hypothesis. Zhang's published higher-cycle theorem supplies nonzero height class in its modular Kuga-Sato setting. No actual transport to E^3, integral generator, common rational zeta element, new Sha closure or BSD proof. Certificate novelty unverified. [Proof and handoff](theory-string-08-heegner-auxiliary-twist.md).
+
+
+---
+
+## BSD-STRING-09 — CM trace descent and the missing modular correspondence
+
+**Status:** BDP conditional Tate bridge verified, one nonzero correspondence over a number field would descend to Q by two CM traces and split W off h(Y) using Kimura only on W. Necessary dominance over both threefolds; actual cycle and higher Heegner height/AJ transport not established. Exact matrix checks PASS; no new Sha closure. Prior art acknowledged, specialized deductions novelty unverified. [Proof and handoff](theory-string-09-cm-correspondence-descent.md).

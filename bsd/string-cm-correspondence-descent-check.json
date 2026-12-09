@@ -1,0 +1,49 @@
+{
+  "status": "PASS_EXACT_CM_DESCENT_MODEL",
+  "checks": 262197,
+  "rows": [
+    {
+      "p": 3,
+      "centralizer": 9,
+      "nonzero": 8,
+      "tracePairDetectsAll": true
+    },
+    {
+      "p": 5,
+      "centralizer": 25,
+      "nonzero": 24,
+      "tracePairDetectsAll": true
+    },
+    {
+      "p": 7,
+      "centralizer": 49,
+      "nonzero": 48,
+      "tracePairDetectsAll": true
+    },
+    {
+      "p": 11,
+      "centralizer": 121,
+      "nonzero": 120,
+      "tracePairDetectsAll": true
+    },
+    {
+      "p": 13,
+      "centralizer": 169,
+      "nonzero": 168,
+      "tracePairDetectsAll": true
+    },
+    {
+      "p": 17,
+      "centralizer": 289,
+      "nonzero": 288,
+      "tracePairDetectsAll": true
+    },
+    {
+      "p": 19,
+      "centralizer": 361,
+      "nonzero": 360,
+      "tracePairDetectsAll": true
+    }
+  ],
+  "scope": "Finite matrix identities, not evidence that the required Chow cycle exists."
+}
