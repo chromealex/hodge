@@ -88,7 +88,7 @@ static void gen_m(int j,int rem,int prev){
 }
 int main(int argc,char**argv){
   D=atoi(argv[1]);K=atoi(argv[2]);p=atoll(argv[3]);shard=atoi(argv[4]);nshard=atoi(argv[5]);countonly=argc>6 && !strcmp(argv[6],"c"); if(argc>6 && strcmp(argv[6],"c")) only=argv[6];
-  maxsol=(ll)p*p*4;
+  maxsol=(ll)p*p*4; if(getenv("MAXSOL")) maxsol=atoll(getenv("MAXSOL"));
   H=calloc(p,sizeof(ll)); HP=calloc(p,sizeof(ll));
   targ[0]=inv(pw(10,6)); targ[1]=md(-inv(pw(8,6))); targ[2]=md(-inv(pw(80,3)*pw(6,6)%p)); conif=inv(pw(6,6));
   int cur[6]; gen_vecs(0,D,cur);
