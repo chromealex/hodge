@@ -1,0 +1,85 @@
+{
+  "status": "PASS_HEISENBERG_AND_WEIL_OBSTRUCTION",
+  "checks": 106699,
+  "model": [
+    {
+      "p": 3,
+      "unipotentElements": 27
+    },
+    {
+      "p": 5,
+      "unipotentElements": 125
+    },
+    {
+      "p": 7,
+      "unipotentElements": 343
+    },
+    {
+      "p": 11,
+      "unipotentElements": 1331
+    }
+  ],
+  "weilOuterCandidates": 63,
+  "traceFourCoefficients": [
+    [
+      4,
+      8
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      4,
+      10
+    ]
+  ],
+  "small": [
+    {
+      "p": 5,
+      "matches": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          6
+        ]
+      ]
+    },
+    {
+      "p": 7,
+      "matches": [
+        [
+          -3,
+          6
+        ]
+      ]
+    },
+    {
+      "p": 11,
+      "matches": []
+    },
+    {
+      "p": 13,
+      "matches": []
+    },
+    {
+      "p": 17,
+      "matches": []
+    },
+    {
+      "p": 19,
+      "matches": []
+    },
+    {
+      "p": 23,
+      "matches": []
+    },
+    {
+      "p": 29,
+      "matches": []
+    }
+  ]
+}

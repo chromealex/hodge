@@ -6725,3 +6725,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## Affine class quotient: exact discriminants and normal-generation obstruction
 
 **Status:** hypothetical faithful rank r gives affine degree q^r subfield with exact discriminant and local splitting; fixed inertia profiles and normal generation alone cannot bound r. Abstract exact finite-field checks PASS, no actual rank-three field constructed or excluded. No new primary vanishing, no uniform rank bound. Classical inputs and earlier affine discriminant note acknowledged; specialized deduction novelty unverified. [Proof and handoff](theory-heat-weber-affine-ramification.md).
+
+
+---
+
+## Strict symplectic residual lifts and explicit abelian-surface obstruction
+
+**Status:** strict classes admit normalized GSp4 residual representations with finite-flat local module at p; pure abelian-surface realization with good reduction at 3 impossible for p>=11 already by Weil bounds, even for known point classes. Exact algebra/Weil tests PASS. No global class-rank bound or new primary closure. Classical cohomology and local theory; specialized construction priority unverified. [Proof and handoff](theory-heat-symplectic-strict-lift.md).
