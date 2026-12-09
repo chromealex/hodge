@@ -30,34 +30,38 @@ def block_options(rest):
     return out
 
 def cover(P, n):
-    P = set(P); proj = {}
-    def projection(U):
-        if U not in proj:
-            proj[U] = {tuple(a[k] for k in U) for a in P}
-        return proj[U]
-    covered = set(); used = {}
-    def rec(rest, U, T, labels):
+    """characters are encoded as ints sum a_k 4^k; projections onto a variable set U are cached by the bitmask of U"""
+    PA = np.array(sorted(P), dtype=np.int64); W = 4 ** np.arange(n, dtype=np.int64)
+    Pcodes = set(int(x) for x in PA @ W)
+    proj = {}
+    def projection(mask):
+        if mask not in proj:
+            sel = np.array([(mask >> k) & 1 for k in range(n)], dtype=np.int64)
+            proj[mask] = set(int(x) for x in np.unique(PA @ (W * sel)))
+        return proj[mask]
+    covered = set(); used = {}; designs = []
+    def rec(rest, mask, T, labels, des=()):
         if not rest:
-            S = set()
-            for t in T:
-                a = [0] * n
-                for k, v in zip(U, t): a[k] = v
-                S.add(tuple(a))
-            if S <= P:
-                new = S - covered
+            if all(t in Pcodes for t in T):
+                new = set(T) - covered
                 if new:
-                    key = ''.join(sorted(labels)); used[key] = used.get(key, 0) + 1
-                covered.update(S)
+                    key = '+'.join(sorted(labels)); used[key] = used.get(key, 0) + 1; designs.append(des)
+                covered.update(T)
             return
         for vs, sup, lab in block_options(rest):
-            U2 = U + vs
-            T2 = [t + s for t in T for s in sup]
-            pr = projection(tuple(U2))
-            # projection pruning: order of U2 matters for tuple; build with sorted index map
+            m2 = mask
+            for v in vs: m2 |= 1 << v
+            sc = [sum(a * 4 ** v for a, v in zip(sp_, vs)) for sp_ in sup]
+            T2 = [t + c for t in T for c in sc]
+            pr = projection(m2)
             if all(t in pr for t in T2):
-                rec([v for v in rest if v not in vs], U2, T2, labels + [lab])
-    rec(list(range(n)), (), [()], [])
+                rec([v for v in rest if v not in vs], m2, T2, labels + [lab], des + ((vs, lab),))
+    rec(list(range(n)), 0, [0], [])
+    cover.last_designs = designs
     return covered, used
+
+def cover_designs(P, n):
+    cover(P, n); return cover.last_designs
 
 if __name__ == '__main__':
     n = int(sys.argv[1]); d = 4; st = Setting(d, n)
