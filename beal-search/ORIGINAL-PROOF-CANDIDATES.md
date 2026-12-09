@@ -3076,3 +3076,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR68 — CM boundary obstruction and simultaneous Hecke bounds
 
 **Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** Corrects AR67 all-form objective: two genuine CM boundary forms at level10800 survive the relaxed trace test. Conditional on residual CM and 11 not dividing B, every prime divisor of B is +/-1 mod33; combining with AR66 excludes unit class j=10 for r=5 in that branch only. Exact projective trace filter and rational Hecke characteristic-polynomial upper-bound method implemented; GP unexecuted. Classical CM and Hecke theory credited. See PROOF-AR68.md.
+
+
+## Candidate AR69 — Joint cubic-unit and modular trace exclusion of CM candidates
+
+**Status: PRIORITY UNRESOLVED; CONDITIONAL ON AR63/66.** Exact mod67 Frey traces restrict both CM residual candidates to the rational or pure-radical boundary classes, where the global unit character forces j=0. Thus the CM branch is excluded for all r in the D5 scope, not just r5. Joint fixed-j trace filters at67,199,1123 and exact simultaneous Hecke zero-test script prepared; actual newforms not computed. No full family or Beal proof yet. Classical inputs credited. See PROOF-AR69.md.
