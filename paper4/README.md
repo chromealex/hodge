@@ -9,3 +9,4 @@
 - Novelty: methods known (Vial, Laterveer, Shioda–Katsura, Buskin/Huybrechts/Varesco); statements not found in a search (2026-12-09).
 - 2026-12-09 later: new Section "Twisted transpositions on block pieces" (Lemma CM = WW-1, Theorem PFT = WW-2/WW-3, reviewer-verified main 5b2cf29); sextic table extended with CI (2134645, 34; SR-12 reviewed) and unions 2686051/499, 2740143/590 (Mac, computed once; PFT sample of 40 comps reproduced). Residual 53628 reduced to CH_1 of Fano quotients (WW-4, unreviewed, stated as remark only).
 - 2026-12-09 evening: Section 8 (Theorem wq: LV/KN/CU/DC/FC = WW-5..7, reviewer-verified incl. sample recompute 105/105) -> sextic atlas 2788287/2793771, 730/771; residual 5484 classes, 41 comps.
+- Proposition FH (WW-8, reviewer: logic correct, count 1912 not recomputed) -> 2790199/2793771, 743/771; residual 3572 classes, 28 comps.

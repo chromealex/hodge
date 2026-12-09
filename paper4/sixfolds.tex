@@ -38,7 +38,7 @@ components and also work for other even degrees: (B) quotients that are quadric-
 theorem and Laterveer's criterion); (C) joins of quartic K3 surfaces (Shioda--Katsura, with Buskin, Huybrechts and
 Varesco); (D) two ``quadric slots'', which reduce the invariant middle cohomology to a Fano fourfold and Bloch--Srinivas.
 For sextic sixfolds these mechanisms, complete intersections, twisted transpositions and weighted Fano quotients of block pieces cover
-$2788287$ of the $2793771$ persistent classes, all classes on $730$ of $771$ components.
+$2790199$ of the $2793771$ persistent classes, all classes on $743$ of $771$ components.
 The methods are known; the contribution is their application and the complete bookkeeping.
 \end{abstract}
 \maketitle
@@ -119,7 +119,7 @@ For quartic sixfolds, Theorems B and D together with the Shioda--Katsura criteri
 cover $52095$ of the $52419$ persistent classes and all classes on $178$ of the $183$ components; the remaining $324$
 classes in $5$ components lie in components where the whole of $X$ is one block. For sextic sixfolds they cover $2584679$ of $2793771$ persistent classes, all classes on $460$ of $771$
 components; adding complete intersections, twisted transpositions on block pieces (Theorem~\ref{thm:pft}) and weighted
-Fano quotients of the pieces (Theorem~\ref{thm:wq}) gives $2788287$ classes and $730$ components (\S\ref{sec:atlas}). All block pieces of the remaining classes are rigid CM
+Fano quotients of the pieces (Theorem~\ref{thm:wq}) gives $2790199$ classes and $743$ components (\S\ref{sec:atlas}). All block pieces of the remaining classes are rigid CM
 structures (Lemma~\ref{lem:cm}), not deforming Hodge structures of Weil type.
 
 Theorem B is a direct application of Vial's fibration theorem. Theorem D reduces the middle cohomology of a quotient to
@@ -559,6 +559,28 @@ Theorem~\ref{thm:pft} (separation of characters by conjugate groups, CM pieces f
 extends the result to every smooth member.
 \end{proof}
 
+\begin{proposition}[criterion FH]\label{prop:fh}
+Suppose $Y$ has $a$ coordinates of weight $1$, with $(a,m)=(2,5)$ or $(3,6)$, and the other weights in $\{2,3,4\}$. As in
+(FC), $Y\setminus\{x=0\}$ is isomorphic to an open subset of a family $T\to\PP^{a-1}$ of cubic fourfolds (in a weighted
+projective space). Let $\Gamma$ be the group of diagonal symmetries acting trivially on the base. If $T$ and $Y$ are
+quasi-smooth and neither $b$ nor $-b$ restricted to $\Gamma$ is the character of $H^{3,1}\oplus H^{1,3}$ of the fibre, then
+$H^5(Y)_{\pm b}\subset N^2$ for $m=5$, and the Hodge classes in $H^6(Y)_{\pm b}$ are algebraic for $m=6$.
+\end{proposition}
+\begin{proof}
+Over the complement of the discriminant $D$, the $\pm b$-part $\Lambda$ of $R^4f_*\Q$ consists of Hodge classes, hence has
+finite monodromy (definite polarisation), and by the Hodge conjecture for cubic fourfolds (Zucker \cite{Zucker}) it is
+spanned, after a finite base change $\bar S\to\PP^{a-1}$, by classes of relative cycles $\Xi_j$. By the Leray spectral
+sequence a class of $T$ in the $\pm b$-part restricts on $f^{-1}(\PP^{a-1}\setminus D)$ to an element of
+the image of $H^{a-1}(\bar S)\otimes\Lambda$, i.e.\ to $\sum\Xi_{j*}\beta_j$ with $\beta_j$ classes of $H^1$ of a curve ($m=5$),
+resp.\ divisor classes (Hodge classes, $m=6$, Lefschetz $(1,1)$ after semisimplicity). The difference is supported on
+$f^{-1}(D)$ and comes from resolutions of its components. These are fibred over $D$ (or are single fibres) with general
+fibre unirational or birational to $E\times\PP^3$, so $\CH_0$ of their resolutions is supported in dimension $\le2$ (the
+singular fibres lie in the divisorial part of the decomposition of the diagonal), and Bloch--Srinivas gives coniveau
+$\ge1$ there, i.e.\ $N^2$ on $T$ for $m=5$ and algebraicity of Hodge classes for $m=6$. The transfer from $T$ to $Y$ is as
+in (FC). The character of $H^{3,1}$ of the fibre is read off from the $\Gamma$-equivariant Hilbert series of its Jacobian
+ring.
+\end{proof}
+
 \begin{remark}
 The conditions (quasi-smoothness of $Y$ and $Z$, well-formedness, smoothness of $\bar Y$ and $T$) are open and were
 checked by Singular for random coefficients modulo $10009$ (several seeds) and again modulo $32003$; an independent
@@ -616,7 +638,8 @@ J $\cup$ QS $\cup$ JF $\cup$ complete intersections & 2686051 & 499\\
 $\cup$ PFT (Theorem~\ref{thm:pft}) & 2740143 & 590\\
 $\cup$ LV, KN, CU (Theorem~\ref{thm:wq}) & 2778411 & 700\\
 $\cup$ DC & 2787015 & 719\\
-$\cup$ FC & \textbf{2788287} & \textbf{730}\\
+$\cup$ FC & 2788287 & 730\\
+$\cup$ FH (Proposition~\ref{prop:fh}) & \textbf{2790199} & \textbf{743}\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -636,12 +659,14 @@ $311$ components not closed by the other criteria. PFT was run on the remaining 
 implementation reproduced it exactly on a sample of $40$ components ($5816$ of $13152$ classes), but the full run was
 not repeated.
 
-The steps of Theorem~\ref{thm:wq} were run on the classes left by PFT ($53628$); the totals were computed once.
+The steps of Theorem~\ref{thm:wq} and Proposition~\ref{prop:fh} were run on the classes left by PFT ($53628$); the
+totals were computed once, with a repetition modulo $32003$; the FH count ($1912$ classes) was not recomputed
+independently.
 
-\emph{The remaining $5484$ classes} ($41$ components) have pieces whose quotient $Y$ is a double cover of $\PP^5$ or
-$\PP^6$ branched along a hyperplane and a cubic that is not covered by (DC), a five-dimensional piece fibred in cubic
-fourfolds, or a Calabi--Yau $Z$ in (LV). By Lemma~\ref{lem:cm} these pieces are still rigid CM structures; what is
-missing is coniveau $2$ for explicit quotients, i.e.\ information on $\CH_1$. We do not settle these cases.
+\emph{The remaining $3572$ classes} ($28$ components) have pieces whose quotient is a double cover of $\PP^5$ or $\PP^6$
+not covered by (DC), a family of cubic threefolds or surfaces for which no character condition as in FH holds, or a
+Calabi--Yau $Z$ in (LV). By Lemma~\ref{lem:cm} these pieces are still rigid CM structures; what is missing is coniveau
+$2$ for explicit quotients. We do not settle these cases.
 
 Of the classes not covered by J $\cup$ QS, $11454$ admit two single slots with $D$ a sextic fourfold ($K_D=0$); applying the
 fourfold criteria to $D$ could add some of them (not done). The Hodge-level test of \S\ref{sec:atlas} is passed by
@@ -677,6 +702,7 @@ degree). Computations: \texttt{verification/fano6}, \texttt{verification/derived
 \bibitem{SK} T. Shioda, T. Katsura, On Fermat varieties, T\^ohoku Math. J. 31 (1979) 97--115.
 \bibitem{Varesco} M. Varesco, Hodge similarities, algebraic classes, and Kuga--Satake varieties, arXiv:2304.02519.
 \bibitem{Vial} C. Vial, Algebraic cycles and fibrations, Doc. Math. 18 (2013) 1521--1553; arXiv:1203.2650.
+\bibitem{Zucker} S. Zucker, The Hodge conjecture for cubic fourfolds, Compositio Math. 34 (1977) 199--209.
 \bibitem{Zhang} Q. Zhang, Rational connectedness of log $\mathbb Q$-Fano varieties, J. reine angew. Math. 590 (2006) 131--142.
 \bibitem{Voisin} C. Voisin, The generalized Hodge and Bloch conjectures are equivalent for general complete intersections II, J. Math. Sci. Univ. Tokyo 22 (2015).
 \end{thebibliography}
