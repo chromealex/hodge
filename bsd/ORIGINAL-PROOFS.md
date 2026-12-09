@@ -6880,3 +6880,9 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-ARITH-22 — all-weight specialization and finite coefficient ideals
 
 **Status:** conditional on Jaswal's preprint inputs; actual PDF (6.2)–(6.5), Lemma 6.2 and Proposition 6.4 checked. The proof of Theorem 1.2 works for every positive j divisible by p^(a-1). Three normalized values recover b2,b3,b4 mod p^4; any nonzero residue forces inert primary Sha vanishing, without assuming finiteness. Direct four weighted torsion coefficients and a general finite coefficient-ideal test obtained; dependence on p persists. Actual local script PASS (108 Vandermonde checks and 14641 formal coefficient models, 120 model rescues); zero actual critical values or new primary closures. Priority unverified, deep source inputs not independently proved. Uniform nonvanishing remains open. [Proof and handoff](theory-arith-22-multiweight-coefficient-ideal.md).
+
+---
+
+## BSD-ARITH-23 — supersingular Frobenius blocks and exact differential order
+
+**Status:** unconditional curve-ring lemma at inert p>=7: delta^p divisible by p, B=delta^p/p modulo p satisfies B(f^p g)=f^p B(g)-(delta f)^p g. Integral ordinary divided powers delta^(pl)/(pl)! reduce to (-1)^l B^l/l!, whose algebraic differential order is exactly pl for 1<=l<p. Thus a bounded-order ordinary differential operator cannot replace these blocks on all functions. No identification with the regularized Kronecker coefficients W_l(p), no uniform noncancellation theorem. Actual exact curve-ring replay PASS (656/656 at eight primes). Classical restricted Lie background, specialized priority unverified; direct Jaswal PDF unavailable this turn. No actual critical values or new Sha closures. [Proof and handoff](theory-arith-23-frobenius-operator.md).
