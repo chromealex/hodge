@@ -6862,3 +6862,9 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-19 — noncross infinity placement and exact cubic resultants
 
 **Status:** excludes the dominant path when neither modular infinity point lies on both shared smooth conics. Residual triangle parity reduces to four transverse common points, and harmonic tangent/marked-fiber constraints give 162 pairs of cubic equations. Every exact rational resultant is nonzero at l=7 with degrees preserved, proving generic nonvanishing. Local Python replay PASS (162/162; STRING-18 rechecked). Cross-conic cases remain open. Standard geometry and resultant tools, specialized priority unverified; no new literature search, no successful correspondence or Sha closure. [Proof and handoff](theory-string-19-noncross-resultant-obstruction.md).
+
+---
+
+## BSD-STRING-20 — cross-conic path exclusion and closure of degree-two ansatz
+
+**Status:** all remaining infinity placements in the distinct-pencil path excluded by local parity, complete-quadrangle incidence and Bézout. Together with STRING-12–19 this excludes dominant x-only rational lifts with all three reduced plane degrees at most two, not arbitrary correspondences or higher-degree maps. Exact placement audit PASS (25 ordered placements, two local parity rows); STRING-19 resultants independently replayed (162/162 nonzero, degrees preserved). Standard geometry; specialized priority unverified, no referee review, no new literature search. No nonzero CM cycle or Sha closure. Recommend ending the restricted degree-escalation route. [Proof and handoff](theory-string-20-cross-conic-path-obstruction.md).
