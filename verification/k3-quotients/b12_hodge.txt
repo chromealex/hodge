@@ -1,0 +1,8 @@
+612
+triple sums [((15, 21), 180), ((18, 18), 252), ((21, 15), 180)]
+first-triple multisets 10
+h^{4,0..0,4} of invariant part (3, 7, 65, 7, 3) classes 108 e.g. (1, 5, 9, 3, 7, 11)
+h^{4,0..0,4} of invariant part (4, 55, 177, 55, 4) classes 504 e.g. (1, 4, 10, 3, 7, 11)
+S3xS3: h^{p,q} of invariant part (0, 0, 3, 0, 0) classes 108 e.g. (1, 5, 9, 3, 7, 11)
+S3xS3: h^{p,q} of invariant part (0, 0, 7, 0, 0) classes 504 e.g. (1, 4, 10, 3, 7, 11)
+P 612 FS 0 FT 612

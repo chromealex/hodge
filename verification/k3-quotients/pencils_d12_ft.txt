@@ -1,0 +1,13 @@
+12 (9, 1, 1, 1, 0, 0) P 1092 old 948 FT 1092 old|FT 1092 open 0 37s
+12 (8, 2, 1, 1, 0, 0) P 1068 old 940 FT 1068 old|FT 1068 open 0 30s
+12 (6, 3, 1, 1, 1, 0) P 702 old 654 FT 702 old|FT 702 open 0 12s
+12 (6, 2, 2, 2, 0, 0) P 3612 old 3324 FT 3612 old|FT 3612 open 0 47s
+12 (6, 2, 2, 1, 1, 0) P 794 old 682 FT 794 old|FT 794 open 0 6s
+12 (5, 4, 2, 1, 0, 0) P 348 old 284 FT 248 old|FT 348 open 0 0s
+12 (5, 3, 1, 1, 1, 1) P 1536 old 1464 FT 1536 old|FT 1536 open 0 10s
+12 (5, 2, 2, 1, 1, 1) P 1308 old 1272 FT 1308 old|FT 1308 open 0 11s
+12 (4, 4, 2, 1, 1, 0) P 790 old 694 FT 790 old|FT 790 open 0 6s
+12 (4, 3, 2, 1, 1, 1) P 978 old 768 FT 978 old|FT 978 open 0 3s
+12 (4, 2, 2, 2, 1, 1) P 1884 old 1572 FT 1884 old|FT 1884 open 0 24s
+12 (3, 3, 3, 1, 1, 1) P 1584 old 720 FT 1584 old|FT 1584 open 0 71s
+12 (3, 3, 2, 2, 1, 1) P 1060 old 916 FT 1060 old|FT 1060 open 0 44s
