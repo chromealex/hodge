@@ -3111,3 +3111,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR75 — Universal Dickson quotients and mixed reflection obstruction
 
 **Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** For q<pr and a compatible AR74 class, h/mu is not a qth power by the translation norm. The natural reflection requires a degree-q extension; two genus-(q-1)/2 universal Dickson quotient equations have coefficients independent of cores and nu, with maps descending to the degree-q field F'. Actual rectangle points give quotient x of exact degree q over F. Classical dihedral quotient and isogeny theory credited. No universal rank estimate, actual compatible class or arithmetic points computed. See PROOF-AR75.md.
+
+
+## Candidate AR76 — Hypergeometric periods and equivariant mixed-twist detection
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** Explicit Picard-Fuchs equation for AR75's rank-two sectors; exact character-sector Frobenius trace formula and uniform nonvanishing via reduction modulo (1-xi). Labelled traces distinguish Kummer twists; ordinary traces modulo q do not. For fixed cores Chebotarev and AR74 identify distinct mixed classes via finitely many separating labelled trace tests. Classical hypergeometric and trace theory credited. No actual compatible class, global trace constraint or rational points determined; no Beal proof. See PROOF-AR76.md.
