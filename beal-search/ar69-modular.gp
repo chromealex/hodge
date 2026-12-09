@@ -79,7 +79,7 @@ ar69run(extra=0) = {
       ar67assert(matsize(Ts[i])==[n,n],"matrix shape");
       for(j=1,i-1,ar67assert(Ts[i]*Ts[j]==Ts[j]*Ts[i],"noncommuting operators"))
     );
-    r=ar69filter(N,4,Ts,qs,sets4);listput(results,r);print("AR69_CASE_COMPLETE ",r);
+    r=ar69filter(N,4,Ts,qs,sets4);if(N==10800,ar67assert(r[4]>0,"AR81: impossible zero: four persistent rational eigencharacters"));listput(results,r);print("AR69_CASE_COMPLETE ",r);
     r=ar69filter(N,10,Ts,qs,sets10);listput(results,r);print("AR69_CASE_COMPLETE ",r)
   );
   r=Vec(results);
