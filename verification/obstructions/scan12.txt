@@ -1,0 +1,56 @@
+12 (10, 2, 0, 0, 0, 0) |P| 11745 F 6795 PQ 3337 FS 10222 J 11745 covered 11745 open 0 deficit(d-n-R) of open: {} 20s
+12 (10, 1, 1, 0, 0, 0) |P| 2954 F 1130 PQ 1226 FS 2162 J 2954 covered 2954 open 0 deficit(d-n-R) of open: {} 4s
+12 (9, 3, 0, 0, 0, 0) |P| 16161 F 10101 PQ 4329 FS 14146 J 16161 covered 16161 open 0 deficit(d-n-R) of open: {} 32s
+12 (9, 2, 1, 0, 0, 0) |P| 511 F 427 PQ 49 FS 420 J 511 covered 511 open 0 deficit(d-n-R) of open: {} 0s
+12 (9, 1, 1, 1, 0, 0) |P| 1092 F 300 PQ 144 FS 708 J 660 covered 948 open 144 deficit(d-n-R) of open: {1: 144} 1s
+12 (8, 4, 0, 0, 0, 0) |P| 16809 F 12063 PQ 4241 FS 15310 J 16809 covered 16809 open 0 deficit(d-n-R) of open: {} 38s
+12 (8, 3, 1, 0, 0, 0) |P| 438 F 366 PQ 42 FS 432 J 438 covered 438 open 0 deficit(d-n-R) of open: {} 0s
+12 (8, 2, 2, 0, 0, 0) |P| 4722 F 3330 PQ 1698 FS 4650 J 4722 covered 4722 open 0 deficit(d-n-R) of open: {} 9s
+12 (8, 2, 1, 1, 0, 0) |P| 1068 F 436 PQ 332 FS 748 J 484 covered 940 open 128 deficit(d-n-R) of open: {1: 128} 0s
+12 (8, 1, 1, 1, 1, 0) |P| 1008 F 336 PQ 720 FS 1008 J 0 covered 1008 open 0 deficit(d-n-R) of open: {} 4s
+12 (7, 5, 0, 0, 0, 0) |P| 7073 F 2651 PQ 2057 FS 4752 J 7073 covered 7073 open 0 deficit(d-n-R) of open: {} 6s
+12 (7, 4, 1, 0, 0, 0) |P| 876 F 732 PQ 84 FS 720 J 876 covered 876 open 0 deficit(d-n-R) of open: {} 0s
+12 (7, 3, 2, 0, 0, 0) |P| 511 F 427 PQ 49 FS 420 J 511 covered 511 open 0 deficit(d-n-R) of open: {} 0s
+12 (7, 3, 1, 1, 0, 0) |P| 308 F 84 PQ 56 FS 196 J 308 covered 308 open 0 deficit(d-n-R) of open: {} 0s
+12 (7, 2, 2, 1, 0, 0) |P| 682 F 186 PQ 110 FS 434 J 682 covered 682 open 0 deficit(d-n-R) of open: {} 0s
+12 (7, 2, 1, 1, 1, 0) |P| 414 F 0 PQ 372 FS 414 J 0 covered 414 open 0 deficit(d-n-R) of open: {} 0s
+12 (7, 1, 1, 1, 1, 1) |P| 4560 F 0 PQ 3720 FS 4560 J 0 covered 4560 open 0 deficit(d-n-R) of open: {} 31s
+12 (6, 6, 0, 0, 0, 0) |P| 25985 F 19337 PQ 15361 FS 25408 J 25985 covered 25985 open 0 deficit(d-n-R) of open: {} 191s
+12 (6, 5, 1, 0, 0, 0) |P| 1331 F 1199 PQ 851 FS 1320 J 1331 covered 1331 open 0 deficit(d-n-R) of open: {} 1s
+12 (6, 4, 2, 0, 0, 0) |P| 3567 F 3135 PQ 1335 FS 3450 J 3567 covered 3567 open 0 deficit(d-n-R) of open: {} 3s
+12 (6, 4, 1, 1, 0, 0) |P| 850 F 674 PQ 498 FS 802 J 462 covered 850 open 0 deficit(d-n-R) of open: {} 1s
+12 (6, 3, 3, 0, 0, 0) |P| 7679 F 6191 PQ 3635 FS 7054 J 7679 covered 7679 open 0 deficit(d-n-R) of open: {} 15s
+12 (6, 3, 2, 1, 0, 0) |P| 465 F 441 PQ 175 FS 442 J 231 covered 465 open 0 deficit(d-n-R) of open: {} 0s
+12 (6, 3, 1, 1, 1, 0) |P| 702 F 426 PQ 300 FS 654 J 0 covered 654 open 48 deficit(d-n-R) of open: {1: 48} 1s
+12 (6, 2, 2, 2, 0, 0) |P| 3612 F 2292 PQ 1608 FS 3276 J 1452 covered 3324 open 288 deficit(d-n-R) of open: {0: 192, 1: 96} 8s
+12 (6, 2, 2, 1, 1, 0) |P| 794 F 506 PQ 474 FS 682 J 0 covered 682 open 112 deficit(d-n-R) of open: {1: 112} 1s
+12 (6, 2, 1, 1, 1, 1) |P| 1704 F 0 PQ 1428 FS 1704 J 0 covered 1704 open 0 deficit(d-n-R) of open: {} 6s
+12 (5, 5, 2, 0, 0, 0) |P| 2954 F 1130 PQ 1226 FS 2162 J 2954 covered 2954 open 0 deficit(d-n-R) of open: {} 3s
+12 (5, 5, 1, 1, 0, 0) |P| 1532 F 180 PQ 700 FS 644 J 1276 covered 1532 open 0 deficit(d-n-R) of open: {} 1s
+12 (5, 4, 3, 0, 0, 0) |P| 438 F 366 PQ 42 FS 432 J 438 covered 438 open 0 deficit(d-n-R) of open: {} 0s
+12 (5, 4, 2, 1, 0, 0) |P| 348 F 164 PQ 20 FS 184 J 220 covered 284 open 64 deficit(d-n-R) of open: {0: 64} 0s
+12 (5, 4, 1, 1, 1, 0) |P| 252 F 156 PQ 120 FS 252 J 0 covered 252 open 0 deficit(d-n-R) of open: {} 0s
+12 (5, 3, 3, 1, 0, 0) |P| 546 F 254 PQ 146 FS 546 J 418 covered 546 open 0 deficit(d-n-R) of open: {} 0s
+12 (5, 3, 2, 2, 0, 0) |P| 370 F 174 PQ 46 FS 370 J 242 covered 370 open 0 deficit(d-n-R) of open: {} 0s
+12 (5, 3, 2, 1, 1, 0) |P| 140 F 92 PQ 44 FS 140 J 0 covered 140 open 0 deficit(d-n-R) of open: {} 0s
+12 (5, 3, 1, 1, 1, 1) |P| 1536 F 0 PQ 264 FS 1464 J 0 covered 1464 open 72 deficit(d-n-R) of open: {1: 72} 2s
+12 (5, 2, 2, 2, 1, 0) |P| 330 F 186 PQ 120 FS 330 J 0 covered 330 open 0 deficit(d-n-R) of open: {} 0s
+12 (5, 2, 2, 1, 1, 1) |P| 1308 F 0 PQ 240 FS 1272 J 0 covered 1272 open 36 deficit(d-n-R) of open: {1: 36} 1s
+12 (4, 4, 4, 0, 0, 0) |P| 12732 F 9672 PQ 4506 FS 12300 J 12732 covered 12732 open 0 deficit(d-n-R) of open: {} 73s
+12 (4, 4, 3, 1, 0, 0) |P| 614 F 502 PQ 58 FS 614 J 374 covered 614 open 0 deficit(d-n-R) of open: {} 0s
+12 (4, 4, 2, 2, 0, 0) |P| 3562 F 2210 PQ 1302 FS 3250 J 1562 covered 3562 open 0 deficit(d-n-R) of open: {} 5s
+12 (4, 4, 2, 1, 1, 0) |P| 790 F 454 PQ 292 FS 662 J 0 covered 694 open 96 deficit(d-n-R) of open: {1: 96} 1s
+12 (4, 4, 1, 1, 1, 1) |P| 2076 F 0 PQ 1308 FS 2076 J 0 covered 2076 open 0 deficit(d-n-R) of open: {} 16s
+12 (4, 3, 3, 2, 0, 0) |P| 1150 F 854 PQ 290 FS 1102 J 682 covered 1150 open 0 deficit(d-n-R) of open: {} 1s
+12 (4, 3, 3, 1, 1, 0) |P| 372 F 332 PQ 204 FS 372 J 0 covered 372 open 0 deficit(d-n-R) of open: {} 0s
+12 (4, 3, 2, 2, 1, 0) |P| 268 F 268 PQ 68 FS 268 J 0 covered 268 open 0 deficit(d-n-R) of open: {} 0s
+12 (4, 3, 2, 1, 1, 1) |P| 978 F 0 PQ 0 FS 768 J 0 covered 768 open 210 deficit(d-n-R) of open: {1: 114, 0: 96} 0s
+12 (4, 2, 2, 2, 2, 0) |P| 3180 F 2148 PQ 1632 FS 3180 J 0 covered 3180 open 0 deficit(d-n-R) of open: {} 11s
+12 (4, 2, 2, 2, 1, 1) |P| 1884 F 0 PQ 600 FS 1380 J 0 covered 1572 open 312 deficit(d-n-R) of open: {1: 312} 2s
+12 (3, 3, 3, 3, 0, 0) |P| 8994 F 4650 PQ 3786 FS 8850 J 3762 covered 8994 open 0 deficit(d-n-R) of open: {} 62s
+12 (3, 3, 3, 2, 1, 0) |P| 348 F 348 PQ 114 FS 348 J 0 covered 348 open 0 deficit(d-n-R) of open: {} 0s
+12 (3, 3, 3, 1, 1, 1) |P| 1584 F 0 PQ 432 FS 720 J 0 covered 720 open 864 deficit(d-n-R) of open: {0: 864} 5s
+12 (3, 3, 2, 2, 2, 0) |P| 1098 F 834 PQ 600 FS 1098 J 0 covered 1098 open 0 deficit(d-n-R) of open: {} 3s
+12 (3, 3, 2, 2, 1, 1) |P| 1060 F 0 PQ 432 FS 772 J 0 covered 916 open 144 deficit(d-n-R) of open: {0: 144} 1s
+12 (3, 2, 2, 2, 2, 1) |P| 1092 F 0 PQ 408 FS 1092 J 0 covered 1092 open 0 deficit(d-n-R) of open: {} 3s
+12 (2, 2, 2, 2, 2, 2) TIMEOUT

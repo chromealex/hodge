@@ -1,0 +1,27 @@
+10 (8, 2, 0, 0, 0, 0) |P| 3249 F 1449 PQ 1737 FS 2892 J 3249 covered 3249 open 0 deficit(d-n-R) of open: {} 7s
+10 (8, 1, 1, 0, 0, 0) |P| 392 F 200 PQ 392 FS 392 J 392 covered 392 open 0 deficit(d-n-R) of open: {} 1s
+10 (7, 3, 0, 0, 0, 0) |P| 3249 F 1305 PQ 1737 FS 2700 J 3249 covered 3249 open 0 deficit(d-n-R) of open: {} 6s
+10 (6, 4, 0, 0, 0, 0) |P| 3249 F 1449 PQ 1737 FS 2892 J 3249 covered 3249 open 0 deficit(d-n-R) of open: {} 7s
+10 (6, 2, 2, 0, 0, 0) |P| 1652 F 884 PQ 548 FS 1652 J 1652 covered 1652 open 0 deficit(d-n-R) of open: {} 3s
+10 (6, 2, 1, 1, 0, 0) |P| 480 F 96 PQ 160 FS 224 J 288 covered 416 open 64 deficit(d-n-R) of open: {0: 64} 0s
+10 (6, 1, 1, 1, 1, 0) |P| 480 F 0 PQ 336 FS 480 J 0 covered 480 open 0 deficit(d-n-R) of open: {} 2s
+10 (5, 5, 0, 0, 0, 0) |P| 10161 F 7089 PQ 8241 FS 9872 J 10161 covered 10161 open 0 deficit(d-n-R) of open: {} 64s
+10 (5, 4, 1, 0, 0, 0) |P| 441 F 441 PQ 441 FS 432 J 441 covered 441 open 0 deficit(d-n-R) of open: {} 0s
+10 (5, 3, 2, 0, 0, 0) |P| 441 F 441 PQ 441 FS 432 J 441 covered 441 open 0 deficit(d-n-R) of open: {} 0s
+10 (5, 3, 1, 1, 0, 0) |P| 276 F 196 PQ 148 FS 276 J 180 covered 276 open 0 deficit(d-n-R) of open: {} 0s
+10 (5, 2, 2, 1, 0, 0) |P| 276 F 276 PQ 148 FS 276 J 180 covered 276 open 0 deficit(d-n-R) of open: {} 0s
+10 (5, 2, 1, 1, 1, 0) |P| 276 F 276 PQ 204 FS 276 J 0 covered 276 open 0 deficit(d-n-R) of open: {} 0s
+10 (5, 1, 1, 1, 1, 1) |P| 1200 F 0 PQ 960 FS 1200 J 0 covered 1200 open 0 deficit(d-n-R) of open: {} 20s
+10 (4, 4, 2, 0, 0, 0) |P| 1652 F 884 PQ 548 FS 1652 J 1652 covered 1652 open 0 deficit(d-n-R) of open: {} 3s
+10 (4, 4, 1, 1, 0, 0) |P| 624 F 112 PQ 304 FS 560 J 432 covered 624 open 0 deficit(d-n-R) of open: {} 1s
+10 (4, 3, 3, 0, 0, 0) |P| 392 F 200 PQ 392 FS 392 J 392 covered 392 open 0 deficit(d-n-R) of open: {} 1s
+10 (4, 2, 2, 2, 0, 0) |P| 1932 F 588 PQ 492 FS 1884 J 972 covered 1932 open 0 deficit(d-n-R) of open: {} 3s
+10 (4, 2, 2, 1, 1, 0) |P| 496 F 192 PQ 240 FS 368 J 0 covered 432 open 64 deficit(d-n-R) of open: {0: 64} 0s
+10 (4, 2, 1, 1, 1, 1) |P| 984 F 0 PQ 312 FS 960 J 0 covered 984 open 0 deficit(d-n-R) of open: {} 2s
+10 (3, 3, 2, 2, 0, 0) |P| 624 F 112 PQ 304 FS 560 J 432 covered 624 open 0 deficit(d-n-R) of open: {} 1s
+10 (3, 3, 2, 1, 1, 0) |P| 144 F 64 PQ 144 FS 80 J 0 covered 144 open 0 deficit(d-n-R) of open: {} 0s
+10 (3, 3, 1, 1, 1, 1) |P| 768 F 0 PQ 384 FS 768 J 0 covered 768 open 0 deficit(d-n-R) of open: {} 4s
+10 (3, 2, 2, 2, 1, 0) |P| 120 F 72 PQ 0 FS 120 J 0 covered 120 open 0 deficit(d-n-R) of open: {} 0s
+10 (3, 2, 2, 1, 1, 1) |P| 504 F 0 PQ 0 FS 504 J 0 covered 504 open 0 deficit(d-n-R) of open: {} 1s
+10 (2, 2, 2, 2, 2, 0) |P| 2880 F 1320 PQ 1920 FS 2880 J 0 covered 2880 open 0 deficit(d-n-R) of open: {} 48s
+10 (2, 2, 2, 2, 1, 1) |P| 2040 F 0 PQ 1344 FS 2040 J 0 covered 2040 open 0 deficit(d-n-R) of open: {} 14s
