@@ -5088,3 +5088,16 @@ Source check 2026-12-09: Katherine E. Stange, Division polynomials for arbitrary
 
 Files: this note, heat-tame-integral-modulus-check.mjs, ORIGINAL-PROOFS.md. Exact checker function executed in connector runtime; full repository suite not run. Next concrete task: explain why Delta_q has full good odd conductor divisibility, possibly via an integral identity on the norm-q quaternion data and rational-point kernel products, rather than assuming it. The fixed q compatibility alone does not impose any nonzero rational global invariant as q varies. The preprint's actual-theta identification and the comparison across all q are still not proved here. No new unconditional primary Sha certificate, no closure of bad 17 and no proof of Sha finiteness or BSD.
 
+
+---
+
+## HEAT-046. Rank 2: candidate global objects, p-free identity (T), census q<300000
+
+**Status:** Literature audit + reduction + census. No new theorem. Finiteness of Sha for a rank-2 curve over Q remains open.
+
+**Origin:** [theory-heat-rank2-global-objects.md](theory-heat-rank2-global-objects.md); scripts heat-c34-full-modulus-check.mjs, heat-c34-prime-power-check.mjs.
+
+- Audit: Kolyvagin/W. Zhang/Kim 2609.15328 (finiteness ⟺ derived Heegner points, with the auxiliary prime l depending on p), Castella 2204.09608 (generalised Kato class kappa_p, p-adic), Banwait 2609.08431 and Chang–Xiao 2611.38422 (unit criterion, fails at p | Reg_p), Coates–Liang–Sujatha (corank bound only), Darmon/BDP/diagonal cycles (rank-1 objects). All of them work one prime p at a time. Rank 2 with finite Sha over number fields is known only when L splits into two simple zeros (base change); for an irreducible double zero over Q it is open.
+- p-free target: (T_q) (34/q)S_q + N_q j_q^2 ≡ 0 mod n_q (n_q = odd part of q-1, prime to 17 N_q). (T_q) for all q ⟹ Sha(E34)[p]=0 for all p ∉ {2,3,17}, via the audited preprint Thms 1.1 and 8.2. With Sha[2]=0 and the 3-primary certificate, Sha(E34) is finite ⟸ (T) for all q plus finiteness of Sha[17^inf].
+- Census: (T_q) holds for **all 12,926** primes q ≡ 1 mod 4 below 300000 (0 failures; largest modulus 74983). C ≡ 1/2 mod p^2 for p ≤ 100, mod p^3 for p ≤ 13, mod p^4 for p=3,5. Strong evidence that C is the reduction of the single rational number 1/2 (Banwait Q3). Not a proof.
+- Proving (T) is a tame rank-2 Gross–Zagier formula (integral Mazur–Tate refined conjecture at level q). No known method.
