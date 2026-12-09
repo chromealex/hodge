@@ -91,6 +91,8 @@ What we computed (`second_order_class.py`, floating point, c_j = i (1 + 4 sqrt(-
 Not yet proved: the reduced dimension of HL(lambda_fake) at X0. A bound dim <= 393 (codim >= 33) would settle that fake
 linear cycles do not give a component of codimension < 32 through X0.
 
+**Update:** see `GAP-20-31.md`: exact second order shows codim C2 >= 32 (>= 37, >= 39 for some types) for all tested fake classes.
+
 ## 6. Census of two-plane classes (`census_two_planes.py`)
 
 lambda = [P1] + s [P2] with P1 fixed and P2 any of the other 3239 Fermat planes, s in {1, -1, 2} (11 min, exact mod p):
