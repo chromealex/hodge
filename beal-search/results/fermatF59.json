@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "absoluteNorms": 30,
+  "partialNorms": 180,
+  "rootFixtures": 60,
+  "uniqueRootPairs": 1945,
+  "exceptionalFixtures": 60,
+  "compatibilityFixtures": 197006,
+  "scope": "algebraic identities; not proof of uniform Beal obstruction"
+}
