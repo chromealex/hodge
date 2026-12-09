@@ -1,0 +1,6 @@
+COMP 21110000 | classes 576 {'closed:PFT': 576}
+COMP 31100000 12200000 00021110 | classes 192 {'closed:PFT': 192}
+COMP 21110000 10001111 | classes 864 {'closed:LV': 864}
+COMP 21110000 00002111 | classes 144 {'closed:PFT': 144}
+COMP 11111000 11000111 | classes 1008 {'closed:LV': 1008}
+TOTAL {'closed:PFT': 912, 'closed:LV': 1872} 
