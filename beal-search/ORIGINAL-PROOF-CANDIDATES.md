@@ -3066,3 +3066,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR66 — Singular quadratic localization and fifteen trace twists
 
 **Status: PRIORITY UNRESOLVED; depends on AR63 computational proof.** In AR65's restricted infinite signatures, exclude 11|B via the quadratic local factor and hence force 11 not dividing ABC. Exact mod121/67 filters reduce remaining nonzero unit classes to ten in the D2/4 field, three for D3, two for D5, hence at most fifteen smooth plane trace twists independent of r. Classical descent and twisting credited. Rational points not determined; no full signature or Beal proof. See PROOF-AR66.md.
+
+
+## Candidate AR67 — Two-level modular reduction for core 5
+
+**Status: PRIORITY UNRESOLVED; MODULAR SIEVE NOT EXECUTED.** The enlarged coefficient equation A³+B^11=d Z³ for d=5,25 gives an irreducible Frey mod11 representation and exact lowered level 1350 or10800 after a quadratic sign choice. Exact trace sets and newspace dimensions computed; GP common-prime sieve prepared. Classical Frey, Tate, isogeny and level-lowering results credited. No completed family exclusion, no Beal proof. See PROOF-AR67.md.
