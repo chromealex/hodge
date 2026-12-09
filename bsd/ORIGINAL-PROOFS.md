@@ -6690,3 +6690,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## Higher division-field class quotient and local Weber obstruction
 
 **Status:** uniform in k for each good split p, with explicit point-local condition; all-level twisted class quotient splits abstractly into compulsory cyclic factor plus Sha[p^k] when t_p=0. Exact local witnesses 5,13,29,61 PASS; inherited primary certificates imply all-level cyclic quotients there, no new prime closed. Virtual-unit reflection shows primitive global character units can be locally p-th powers even when point localization is onto. Known level-one relation in De–Majumdar–Mondal; other ingredients classical, specialized higher-level deduction priority unverified. No uniform bound across p. [Proof and handoff](theory-heat-weber-higher-class-quotient.md).
+
+
+---
+
+## Inert Weber relative index and all-level class quotient
+
+**Status:** extend explicit Weber/Rubin–Gras comparison to good inert primes, resolving p-primary roots-of-unity denominator using Stark annihilator; exact faithful length one at p=3,7,11 with independent finite-field witnesses (previously covered primes). Higher-division strict quotient formula extends to inert case. No uniform bound across p, no new prime beyond prior coverage, no full BSD. Classical theory and known level-one rank connection; specialized application novelty unverified. [Proof and handoff](theory-heat-weber-inert-component.md).

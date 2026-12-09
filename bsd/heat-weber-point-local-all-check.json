@@ -1,0 +1,130 @@
+[
+  {
+    "p": 3,
+    "points": 4,
+    "formalParametersDivP": [
+      2,
+      2
+    ],
+    "delta": 1,
+    "unramifiedKummerKernelBasis": [
+      [
+        2,
+        1
+      ]
+    ],
+    "allLevelLocalSurjectivity": true
+  },
+  {
+    "p": 5,
+    "points": 8,
+    "formalParametersDivP": [
+      1,
+      1
+    ],
+    "delta": 1,
+    "unramifiedKummerKernelBasis": [
+      [
+        1,
+        4
+      ]
+    ],
+    "allLevelLocalSurjectivity": true
+  },
+  {
+    "p": 7,
+    "points": 8,
+    "formalParametersDivP": [
+      5,
+      1
+    ],
+    "delta": 1,
+    "unramifiedKummerKernelBasis": [
+      [
+        1,
+        2
+      ]
+    ],
+    "allLevelLocalSurjectivity": true
+  },
+  {
+    "p": 11,
+    "points": 12,
+    "formalParametersDivP": [
+      9,
+      7
+    ],
+    "delta": 1,
+    "unramifiedKummerKernelBasis": [
+      [
+        7,
+        2
+      ]
+    ],
+    "allLevelLocalSurjectivity": true
+  },
+  {
+    "p": 13,
+    "points": 20,
+    "formalParametersDivP": [
+      5,
+      0
+    ],
+    "delta": 1,
+    "unramifiedKummerKernelBasis": [
+      [
+        0,
+        8
+      ]
+    ],
+    "allLevelLocalSurjectivity": true
+  },
+  {
+    "p": 19,
+    "points": 20,
+    "formalParametersDivP": [
+      4,
+      5
+    ],
+    "delta": 1,
+    "unramifiedKummerKernelBasis": [
+      [
+        5,
+        15
+      ]
+    ],
+    "allLevelLocalSurjectivity": true
+  },
+  {
+    "p": 29,
+    "points": 40,
+    "formalParametersDivP": [
+      14,
+      20
+    ],
+    "delta": 1,
+    "unramifiedKummerKernelBasis": [
+      [
+        20,
+        15
+      ]
+    ],
+    "allLevelLocalSurjectivity": true
+  },
+  {
+    "p": 61,
+    "points": 72,
+    "formalParametersDivP": [
+      11,
+      51
+    ],
+    "delta": 1,
+    "unramifiedKummerKernelBasis": [
+      [
+        51,
+        50
+      ]
+    ],
+    "allLevelLocalSurjectivity": true
+  }
+]
