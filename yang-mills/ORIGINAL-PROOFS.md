@@ -5568,3 +5568,2059 @@ Step 4 (continuum). By Challenge.lean, `C^j_F(t) -> C_F(t)` as `j -> infinity` f
 5. **Literature.** "Uniform spectral gap of a local reversible dynamics ⇒ exponential decay of correlations" is classical for lattice spin systems (Martinelli, Lectures on Glauber dynamics for discrete spin models, Saint-Flour 1997; Stroock–Zegarlinski 1992), usually with `L^infinity` norms. The `L^2` coupling form of Lemma 1, its use with physical-size blocks, and Steps 3–4 (exact lattice spectral step removing UV prefactors, landing on the Sussman limit) are the assembled increment here. The external "one cube estimate" preprint (Bhattacharjee et al., unaudited) states a related sufficient criterion; we did not compare the exact hypotheses.
 
 Status: implication proved here (PROOF REVIEW OPEN). Hypothesis (BP) for SU(2) along the tuned trajectory: OPEN, and it is the remaining core problem.
+
+
+---
+
+# BP-03 — fixed-boundary non-Abelian commutator conditional variance
+
+Baseline 3575aa2df220f74ab0cf0f199defee6465d63f57, 2026-12-09. Follow BP-01-02-GAUSSIAN-CONTROL.md. We isolate an exact gauge-invariant local non-Abelian response in the original four-dimensional Wilson measure with fixed rectangle boundary, and obtain an extensive block Dirichlet form lower for a separated family. This differs from PROOF-257.md in that the two holonomies share a single resampled edge, their ordered product is fixed, and the variance lower is uniform in the remaining single-link tilt after factoring out the fixed boundary amplitude. The collective covariance upper and full physical BP remain open. No mass gap.
+
+## 1. Statement
+
+Use the original untwisted four-dimensional isotropic periodic SU(2) Wilson law mu on side N divisible by four, beta>=8, normalized fundamental trace. Assume the inherited PROOF-53 entropy parameter B=1+(6+2/N^4)log 2+log(beta/8)/N is bounded by B0. This holds along beta=O(log N) with beta diverging. The lower estimates below do not need B0; upper moments use it.
+
+Choose two adjacent coplanar elementary plaquettes sharing a positive edge e from x to y. Orient their based holonomies P,Q at x so that P=A U_e^(-1), Q=U_e B, where A is the three-edge outer path from x to y and B the other three-edge outer path from y to x. Then C=PQ=AB is the outer rectangle holonomy, independent of U_e. Reversal of orientation leaves each scalar Wilson trace unchanged. Define
+    J=|PQ-QP|^2,   O=beta^2 J.
+Here unit quaternions use the real Euclidean norm. This is a genuine gauge-invariant center-even scalar of the original links: both based products are conjugated by the same root gauge. It vanishes identically for commuting group elements, hence in U(1).
+
+Let E_e be conditional expectation given all links except e. There are absolute constants c1,c2>0 (the upper constant may depend on B0) such that
+    c1 <= E_mu Var(O | outside e) <= Var_mu(O) <= c2.       (1)
+More precisely at every fixed exterior, writing b=Im C,
+    Var(J | outside e) >= c |b|^4/(1+beta)^2.              (2)
+For a family of the same two-face rectangles at roots on the four-spaced coordinate grid, with their shared edges as private links, write O_i for their observables and f=sum_i a_i (O_i-E_mu O_i). Then for the exact translated n-cube block Dirichlet form of the main BP target, n integer 1<=n<=N,
+    D_n(f):=n^(-4) sum_B E_mu Var(f | outside B)
+              >= c1 sum_i |a_i|^2.                        (3)
+This is not a bound proportional to Var_mu(f) for arbitrary coefficients: the unconditional collective covariance Gram is not controlled in operator norm.
+
+## 2. Exact fixed-product identity
+
+Write P=p0+v and C=c0+b. Since Q=P^(-1) C,
+    PQ=C,   QP=P^(-1) C P.
+Multiplying their difference by P on the left preserves its norm, and PC-CP=2 v cross b as imaginary quaternion. Therefore
+    J=4 |v cross b|^2.
+If b!=0, this is 4 |b|^2 |Pi P|^2, with Pi the rank-two real orthogonal projection in R^4 onto the imaginary plane perpendicular to b. If b=0 both sides of (2) vanish. This identity exhibits variation of a noncommutative split even though its boundary product is held fixed. No expansion of the group product or curvature is used.
+
+Condition on all links except e. Every incident Wilson trace is linear in the quaternion U_e (inversion is also real linear). Consequently its conditional law, and the orthogonally transformed law of P=A U_e^(-1), has density exp(H m dot q)/Z(H) with H<=6 beta, |m|=1 (choose any m if H=0). This is the exact original one-link tilted Haar law, even at frustrated exteriors.
+
+## 3. Uniform angular variance for every rank-two projection
+
+For any unit mode m and rank-two orthogonal projection Pi in R^4, write the tilted quaternion q=t m+sqrt(1-t^2) xi, with t=q dot m. Conditional on t, xi is uniform on the unit S^2 in m-perpendicular, because the tilted density depends on t alone. Let M denote the compression of Pi to that three-dimensional space. It has an eigenvalue 0 and an eigenvalue 1: the kernel and range of Pi are two-dimensional, and each intersects the three-dimensional space in at least one dimension. The third eigenvalue a lies in [0,1]. For uniform xi on S^2, the usual second/fourth moments E xi_i^2=1/3, E xi_i^4=1/5, E xi_i^2 xi_j^2=1/15 yield
+    Var(xi^T M xi) = (2/15)[1+a^2-(1+a)^2/3] >=1/15.
+The linear and centered quadratic parts of
+    |Pi q|^2=t^2 |Pi m|^2
+           +2 t sqrt(1-t^2) <Pi m,xi>
+           +(1-t^2) xi^T M xi
+are uncorrelated at fixed t by the sign symmetry of xi. Thus conditional variance given t is at least (1-t^2)^2/15.
+
+We use only the inherited density upper D_beta=16(1+6 beta)^(3/2) for tilted Haar with H<=6 beta (FROZEN-COVARIANT-DIFFUSION.md). For any axis m and 0<delta<=1/2, the two spherical caps sqrt(1-(q dot m)^2)<delta have total Haar probability <=4 delta^3. Indeed their perpendicular three-coordinate chart is a ball of radius delta on each hemisphere, with Haar density 1/(2 pi^2 sqrt(1-|z|^2)), bounded there, so the claimed deliberately loose constant follows by ball volume. Choose delta=(8 D_beta)^(-1/3)<=1/2. The tilted probability of the two caps is at most 1/2. Therefore E (1-t^2)^2>=delta^4/2>=c/(1+beta)^2. Taking the expected angular variance proves
+    Var(|Pi q|^2) >= c/(1+beta)^2.
+This bound is uniform in the mode, tilt and projection, including the case of arbitrary exterior alignment. With the exact identity of section 2 it proves (2).
+
+## 4. Actual boundary-amplitude lower and matching upper
+
+For the outer rectangle C choose any one of its six distinct outer edges e' (different from e). The rectangle product contains that quaternion exactly once or its inverse. Condition on all other original links, including e. Again the conditional law of C is an orthogonal image of a single tilted Haar variable with field at most 6 beta. The same two-cap argument now with axis equal to the real unit I gives
+    E_mu |Im C|^4 >= c/(1+beta)^2
+uniformly in volume. No independence of C and the free-edge tilt is needed: the lower (2) is pointwise in the exterior and its boundary amplitude is measured by this separate integration. Hence
+    E_mu Var(J | outside e)>=c/(1+beta)^4.
+Multiplication by beta^4 gives the lower in (1), since beta>=8.
+
+For the matching upper write d_P=1-Re P, d_Q=1-Re Q. Direct quaternion multiplication also gives J=4 |Im P cross Im Q|^2 <=16 d_P d_Q. PROOF-53.md section 1 implies uniformly bounded fourth moments of beta d_p under B<=B0: integrate the single-face tail exp[-(7/32)(beta d_p-768 B0/7)_+]. Cauchy-Schwarz therefore gives
+    E_mu O^2 <=256 E_mu[(beta d_P)^2(beta d_Q)^2] <=C(B0).
+This proves (1) by total variance. No weak-field Gaussian approximation or assumption of independent plaquettes is made. The natural variance scale beta^-4 for J is matched after averaging, rather than a bound only on a worst exterior.
+
+## 5. Extensive block conditional variance
+
+For definiteness choose e_i in positive direction 1 at each root x with all four coordinates multiples of four, with the two adjacent (1,2) faces lying above and below that edge in direction 2. Their six outer edges and shared edge are within x_1 offsets [0,1], x_2 offsets [-1,1], and fixed other coordinates. Distinct such rectangles have disjoint link sets and the private edges cannot occur together in an elementary plaquette (parallel links sharing one face must have starting positions separated by a single transverse unit). The same properties hold periodically at N divisible by four, N>=4.
+
+For each translated half-open n^4 cube B of positive link bases, let I_B be the indices with e_i in B. Reveal all original links except those private edges. The revealed sigma algebra contains outside B. The remaining variables are conditionally independent tilted Haar because each original face contains at most one free edge. Each O_i for i in I_B depends only on its own free edge given the revealed variables; the other O_i are measurable. Thus conditional variance of the complex or real linear combination f given these revealed variables is exactly the sum of |a_i|^2 times the individual conditional variances. Conditioning on the full complement of just e_i would give the same one-edge conditional law, since no other free edge occurs in any incident plaquette or in O_i. By the law of total variance and (1),
+    E Var(f | outside B) >= c1 sum_(i in I_B) |a_i|^2.
+Each private edge is contained in exactly n^4 translated cubes by periodic translation, including wrapping cubes. Summing and dividing by n^4 proves (3). The proof needs neither a simultaneous good exterior nor an independence assumption on the actual unconditioned O_i.
+
+The diagonal conditional response lower controls the coefficient Euclidean norm, not the physical variance of f. In fact (1) and Cauchy-Schwarz give only Var f<=C M sum |a_i|^2 for M roots without a collective covariance estimate; this loses volume. Even if an actual uniform covariance Gram upper were proved on this family, that would give BP only on its linear span, not on all gauge-invariant functions. There are many other local and nonlocal physical observables. The free three-color Gaussian model can also have nonzero cross-square polynomial observables with local innovations while its collective singlet BP gap vanishes; having a nonzero commutator probe is not by itself a gap mechanism. In the actual U(1) group the exact observable J is identically zero. These distinctions are essential.
+
+## 6. Handoff and next target
+
+The precise BP-03 local mechanism is a variance of a noncommutative factorization with boundary product fixed. Equation (3) is an actual original-measure block Dirichlet lower on a specified extensive family, not a proof of BP-03 in an all-function or collective sense. Next test whether fixed-boundary responses of such probes can control their predictable/exterior components at physical scales; a meaningful advance must control the full covariance or construct a genuine comparison covering all physical functions. Do not iterate independent local probe estimates as progress on the infrared gap. The earlier Stage257 already exposed the distinction between innovations and the unscreened Gram; that issue is not resolved here. No BP-04 through BP-07, historical gate closure or continuum quantum mass gap.
+
+Prior art: the quaternion commutator and exact ordered face multiplication are elementary group identities; tilted Haar is the classical von Mises–Fisher law, see Hillen et al., Moments of von Mises and Fisher distributions and applications, DOI 10.3934/mbe.2017038, and First and Second Moments of Spherical Distributions That Are Relevant for Biological Applications, DOI 10.3390/axioms14100743 (public abstracts/excerpts inspected). General angular-moment formula and conditional variance arguments are standard. Internal PROOF-241.md and PROOF-257.md contain related commutator/determinant probes and local innovation Grams with different private-edge geometry. Candidate increment is the fixed-boundary factorization variance (2) and its actual averaged scale and block lower. No exhaustive novelty audit or independent correctness review.
+
+Diagnostics: 1000 deterministic quaternion product checks of J=4|Im P cross Im C|^2 with Q=P^(-1)C, maximum discrepancy 2.67e-15; 101 scalar angular variance checks over a=0,.01,...,1, minimum 1/15. All passed. These are local algebra diagnostics, not the full Wilson simulation, complete BP theorem validation, or repository suite. No executable files changed. Preserve candidate derivation in ORIGINAL-PROOFS.md; no new numbered continuum milestone.
+
+
+---
+
+# BP-03 collective filter: uniform local covariance and block response can coexist with a vanishing singlet gap
+
+Baseline c9ee2f886e5650f0e9aa7d1ac8384380848378bf, 2026-12-09. Follow BP-01-02-GAUSSIAN-CONTROL.md and BP-03-FIXED-BOUNDARY-COMMUTATOR.md. We explicitly test the proposed next step of bounding the unconditional covariance Gram of the separated commutator observables. The complete desired Gram and block-Dirichlet estimates on that span hold in a massless three-color Gaussian control. In addition, uniform covariance synthesis holds for arbitrary centered L2 functions of fixed local curvature sets in this control; localized singlet slow probes have asymptotically vanishing overlap with the indicated commutator span. This is a negative filter for a restricted-family strategy, not an interacting SU(2) estimate or a mass-gap result. The actual BP-03 shared-edge Wilson estimate remains valid subject to independent review.
+
+## 1. Setting and normalization
+
+Use the zero-flux noncompact Maxwell curvature law of BP-01-02: H=im d in the real face cochains on the four-dimensional periodic side-N lattice, all norms unweighted Euclidean sums, with potentials modulo ker d. Take three independent copies, rescaled by sqrt(beta), so the random curvature F is a standard Gaussian vector in H^3. This is the free linearized three-color model with global SO(3) color symmetry, not the nonlinear local SU(2) gauge theory. Exterior conditioning on a link-base set B is the quotient-exterior conditioning of BP-01-02: its retained Gaussian subspace is the orthogonal complement of H_B=d L_B in each color. Here L_B comprises edge cochains supported in B. Let P_B denote projection onto H_B in H, and let D_n denote the translation-summed block Dirichlet form normalized by n^(-4).
+
+We use an oriented face pair with common edge, as in the actual Wilson BP-03 note. For the Gaussian control write P and Q for its two oriented face curvature vectors in R^3 (choose signs so the common-edge variations are opposite). Define
+    O=4 |P cross Q|^2.
+This is the polynomial analogue of beta^2 |PQ-QP|^2 in the actual quaternion model. It is invariant under global color rotations and under the removed linearized gauge freedoms. It is NOT a group commutator in an Abelian group; this distinction is necessary because cross products of distinct free colors can be nonzero even when no non-Abelian interaction is present.
+
+## 2. A covariance synthesis bound for arbitrary local functions
+
+Let S_i be translates of a fixed finite set of positive face coordinates, with multiplicity of overlap at most m0. Allow finitely many fixed shapes by taking the smallest of the constants below. Take N sufficiently large that the shape and the incident-edge geometry have no periodic identifications beyond their fixed open-lattice geometry. Let I_i denote the orthogonal coordinate projection onto the face set S_i (in the ambient face cochains). Write Pi_H for projection onto H, K_i=ran(Pi_H I_i), and R_i for the orthogonal projection in H onto K_i. The sigma algebra of F restricted to S_i is generated by the Gaussian linear forms in K_i^3: a coordinate evaluation against delta_p is exactly the form against Pi_H delta_p.
+
+The nonzero eigenvalues of the local covariance matrix I_i Pi_H I_i restricted to the support are bounded below by a positive constant kappa depending only on the fixed shape. To see this, for an ambient face vector q supported on S_i,
+    ||Pi_H q||^2 >= ||d* q||^2 / 16.
+Indeed d* annihilates H-perpendicular, and ||d||^2<=16 by the Fourier forward-difference formula of BP-01-02 (four directions, each squared difference <=4). The local matrix for d* on vectors supported in S_i is a fixed finite incidence matrix up to translations, so its least positive squared singular value has a strictly positive lower independent of N. The kernel of that local matrix is exactly the kernel of Pi_H on the supported vectors. The claimed positive bound follows; for a shape with no nonconstant Gaussian coordinates the corresponding centered local space is zero and can be omitted.
+
+By the singular-value decomposition of the map from supported face vectors to H,
+    R_i <= kappa^(-1) Pi_H I_i Pi_H,
+hence
+    sum_i R_i <= (m0/kappa) I_H.                    (1)
+Also, for any h in H,
+    ||R_i h||^2 <= kappa^(-1) ||I_i h||^2.           (2)
+Both statements hold on H^3 with the direct sums of the projections and coordinate maps.
+
+On each positive Gaussian Hermite chaos of degree k, conditional expectation onto the sigma algebra of F in S_i is the symmetric tensor restriction of R_i^(tensor k), with the three-color direct sum understood. This is the same exact Gaussian chaos identity as in BP-01-02: choose orthogonal coordinates adapted to the local Gaussian subspace. On the full tensor product R_i^(tensor k)<=R_i tensor I^(tensor(k-1)), so (1) gives a uniform bound m0/kappa on the sum of those conditional expectation projections on every positive chaos. Constants are omitted throughout this bound. Orthogonal summation over k proves
+    sum_i || E[g | F_(S_i)] ||_2^2 <= (m0/kappa) ||g||_2^2
+for every centered L2 function g. By duality, for arbitrary centered local L2 functions g_i measurable in F_(S_i),
+    ||sum_i g_i||_2^2 <= (m0/kappa) sum_i ||g_i||_2^2. (3)
+Indeed pair the sum with a unit centered g, replace g in each pairing by its local conditional expectation, and apply Cauchy-Schwarz over i. No polynomial restriction, pointwise covariance decay assumption, or gap of the full Gaussian block sampler is needed. This is a covariance synthesis bound for a fixed-scale local dictionary, not a lower frame bound on the physical Hilbert space.
+
+For the disjoint two-face rectangle shapes below one can take kappa=1/16, m0=1: for any q supported on the two faces, an outer edge unique to each face has d* q component equal, up to sign, to the corresponding face coefficient. Therefore ||d* q||^2>=||q||^2. This argument also verifies that the two local face coordinates are nonsingular.
+
+## 3. Exact Gaussian analogue of fixed-boundary commutator response
+
+Use the separated rectangle family and private shared edges e_i of BP-03-FIXED-BOUNDARY-COMMUTATOR.md, with roots separated by four in the periodic positive-link-base grid. Assume N divisible by four. A rectangle has two distinct faces; rectangles have disjoint face and link supports, and the private edges do not share a face. Denote the local observable by O_i=4 |P_i cross Q_i|^2.
+
+For a fixed rectangle, the unit one-edge curvature direction is h_e=d delta_e/sqrt(6) (six incident faces in four dimensions), and the quotient-exterior conditional projection for the private edge is the projection onto its span in each color. Given the exterior, the conditional curvature is its fixed exterior component plus three independent standard normals times h_e. Thus with sigma=1/sqrt(6) one may write
+    P=x+sigma xi,  Q=C-P,
+where xi is standard Gaussian in R^3, x and the boundary sum C=P+Q are exterior-measurable. The sign of xi can absorb the shared orientation sign. Consequently O=4 |P cross C|^2. For C!=0 let R be the rank-two projection on C-perpendicular. For standard Gaussian xi the exact variance formula is
+    Var(|R(x+sigma xi)|^2)=4 sigma^4+4 sigma^2 |R x|^2
+        >=4 sigma^4.
+The centered linear and quadratic terms have zero covariance by Gaussian sign symmetry; the two projected independent normal coordinates have squared variances 2 each. It follows that
+    Var(O | outside e) >=64 sigma^4 |C|^4=(16/9)|C|^4.
+The inequality holds also for C=0.
+
+For each color the unconditional C is a centered Gaussian of variance v>=1/6. Indeed the linear form associated to the oriented sum of the two faces has inner product of magnitude 1/sqrt(6) with the unit vector d delta_(e')/sqrt(6) for an outer edge e' unique to one of the two faces. Its projection onto H has norm at least that magnitude. The colors are independent, so E|C|^4=15 v^2>=15/36. Hence
+    E Var(O | outside e) >=20/27.                   (4)
+No conditioning of a curvature coordinate on all other curvature coordinates is substituted for the quotient-exterior link update.
+
+The unconditional variance of O is bounded by an absolute constant: each component of P and Q has variance at most one, the three colors of each vector are independent, and
+    E O^2 <=16 E |P|^4 |Q|^4
+            <=16 sqrt(E|P|^8 E|Q|^8) <=16*945.
+The last bound uses the fourth moment of a chi-square variable of dimension three, 3*5*7*9=945. No independence of P and Q is required.
+
+For every block B retain only the private edges e_i it contains as free coordinates, conditioning on the quotient exterior of this smaller set. The corresponding curvature subspace is the span of their mutually orthogonal directions h_(e_i) in each color, since the incident face sets are disjoint. The conditional Gaussian variables for those edges are independent, and each rectangle observable depends on just its own private coordinate. Hence for any coefficients a_i and f=sum_i a_i (O_i-E O_i), conditional variance and the nested projection inequality give
+    E Var(f | outside B) >= (20/27) sum_(i:e_i in B) |a_i|^2.
+Each private edge lies in exactly n^4 translated n-cubes. Thus
+    (20/27) sum |a_i|^2 <= D_n(f).                  (5)
+Conditioning on the union of all private edges likewise gives Var(f)>=(20/27) sum |a_i|^2. Finally the uniform local synthesis bound (3), with kappa=1/16, gives
+    Var(f) <= 16*16*945 sum |a_i|^2.                 (6)
+All constants are independent of N, n and the rescaling beta. Therefore the exact desired covariance-Gram upper for this local probe family, as well as a positive uniform block Poincare bound on its linear span, coexist with the vanishing all-function singlet gap of BP-01-02. This does not refute a proof on that family for the actual Wilson theory; it refutes treating such a proof alone as evidence for a specifically non-Abelian mass mechanism.
+
+## 4. Localized slow singlets, not only global Fourier modes
+
+We strengthen the previous Gaussian benchmark by constructing slow functions supported in a box of growing side R. Take integers R sufficiently large, 2<=n<=R, and N>=4(R+2). Use a coordinate lift for a box in the torus. Fix a nonzero C^2 bump b on the real line supported in [0,1] with nonzero derivative somewhere; for instance b(t)=t^3(1-t)^3 inside [0,1] and zero outside. Define the real potential
+    A_2(x)=prod_(j=1)^4 b(x_j/R),  A_i(x)=0 for i!=2,
+and h_R=dA/||dA||. It is supported within the chosen R-box enlarged by one lattice step, and belongs to H. Riemann sums and uniform convergence of the rescaled finite differences to b' give
+    c_b R <= ||dA|| <= C_b R
+for sufficiently large R. Explicitly the norm squared is three times the product of the one-dimensional squared difference sum (asymptotic to R^(-1) integral |b'|^2) and three squared bump sums (each asymptotic to R integral b^2). Bounded first and second derivatives therefore imply
+    max_(x,i,j) |(h_R)_ij(x)| <= C/R^2,
+    max_(x,i,j,k) |(h_R)_ij(x+e_k)-(h_R)_ij(x)| <= C/R^3.
+For the diagnostic one may use the C^(1,1) polynomial t^2(1-t)^2 instead; its bounded weak second derivative suffices for the same elementary finite-difference inequalities. The proof uses the stated C^2 choice.
+
+For any u in H_B for an n-cube B, each face component has zero sum on the entire torus by telescoping the exact differential, and support contained in B union B-e_i union B-e_j for component ij. This union has at most 3 n^4 positions, contained in the local coordinate lift of a box of side n+1 even if B wraps. Subtract the value of the corresponding h_R component at one reference vertex of that box; the constant term pairs to zero. The remaining amplitude is bounded by C n/R^3 by the finite-difference estimate above (using at most four coordinate paths). Cauchy-Schwarz over the six face components gives
+    ||P_B h_R||^2 <= C n^6/R^6.
+If the affected face support of B does not intersect the support of h_R, this projection is zero by orthogonality. There are at most C(R+n+3)^4 <= C' R^4 translated cubes that can intersect that support. Thus
+    n^(-4) sum_B ||P_B h_R||^2 <= C (n/R)^2.
+
+Now define the centered unit-variance singlet
+    f_R=(sum_(a=1)^3 (<h_R,F^a>^2-1))/sqrt(6).
+This is a quadratic function of curvature data supported in the same R+2 box, not a global Fourier-mode test. Using the exact conditional variance formula of BP-01-02, with p_B=||P_B h_R||^2, yields
+    D_n(f_R)=n^(-4) sum_B (2p_B-p_B^2)
+                  <= C (n/R)^2.                     (7)
+Thus restricting the test functions to ones supported in a single box does not eliminate the massless obstruction if the allowed supports include arbitrarily large physical boxes (for example R<=N/4 with the above harmless margins). We do not identify this with every particular local-cyclic criterion without checking its exact support conventions. For fixed R a the estimate does not by itself force a vanishing quotient as a->0 at fixed physical n a. The relevant degeneration is R/n->infinity.
+
+## 5. Quantified invisibility of the localized singlet to the commutator dictionary
+
+For each separated two-face set S_i define p_i=||R_i h_R||^2. Equations (1)-(2) and the uniform amplitude bound yield
+    sum_i p_i <=16,   max_i p_i <= C/R^4.
+For the three-color singlet the centered conditional expectation onto F_(S_i) has squared norm exactly p_i^2, as in BP-01-02 (replace the exterior projection there by the local first-chaos projection R_i). Hence
+    sum_i || E[f_R | F_(S_i)] ||_2^2 <= C/R^4.
+Cauchy-Schwarz shows for arbitrary centered local g_i measurable in F_(S_i) that
+    |< f_R, sum_i g_i >| <= C R^(-2) (sum_i ||g_i||_2^2)^(1/2).
+In particular with g_i=a_i(O_i-E O_i), the uniform local variance upper and the unconditional lower Var(f)>=(20/27)sum_i |a_i|^2 from section 3 give
+    |< f_R, f >| <= C R^(-2)||f||_2
+for all f in the separated commutator span. Orthogonal projection of f_R onto that span has norm at most C R^(-2), even when all rectangles in the full periodic volume are included. This is an explicit quantitative failure of a lower observation frame for these local probes on the slow neutral sector. It is not a statement that every arbitrary local dictionary has a uniform lower coefficient bound, or a proof of invisibility for the actual interacting SU(2) theory.
+
+## 6. Research decision and scope
+
+The proposed next step of bounding the covariance Gram on the separated BP-03 family is insufficient as a gap mechanism: sections 2-3 prove the corresponding entire Gram upper and uniform restricted BP in a massless control, while sections 4-5 supply localized slow singlets nearly orthogonal to that family. The actual compact Wilson commutator vanishes identically in U(1); nevertheless the same resampling mechanism for its free three-color polynomial analogue cannot eliminate the long-wavelength neutral sector. Nonzero local response, global color invariance and bounded collective covariance of fixed local probes are not enough.
+
+Retain the actual Wilson BP-03 local variance result. Do not spend further stages establishing only its fixed-family static covariance as the main target. To pass the strengthened filter, an interacting argument must provide a volume-uniform lower frame/coverage of the low-Dirichlet physical sector by block-scale observables, or a genuine all-function multiscale conditional variance comparison that uses non-Abelian interactions. In particular a frozen adjoint Laplacian or a Gaussian local covariance bound cannot be substituted for it. No such input is proved here. The result is a control and negative test, not completion of collective BP-03, BP-04, or any of the historical six continuum gates. No interacting quantum mass gap.
+
+Prior art: the Gaussian Gibbs sampler gap and blocking are classical (Y. Amit, Ann. Statist. 24 (1996), 122–140, DOI 10.1214/aos/1033066202; G. O. Roberts and S. K. Sahu, JRSS B 59 (1997), 291–317, DOI 10.1111/1467-9868.00070; abstracts read in this stage). Gaussian chaos and covariance matrix projection arguments are standard tools. Candidate technical control is their explicit combination for this curvature dictionary and the quantitative localized slow-singlet separation. No exhaustive prior-art search or claim of originality. Independent analytic review remains open.
+
+Diagnostics: 5 finite-difference bump checks at R=8,12,16,24,32 using the C^(1,1) diagnostic bump, checking the rescaled amplitude and difference bounds, and 25 scalar noncentral squared Gaussian variance identity checks, maximum residual about 1.01e-13. These are checks of elementary ingredients, not direct evaluations of the full covariance Gram or a simulation of the actual Wilson measure. No executable files changed and no full repository suite run. Archive this negative control with explicit scope in ORIGINAL-PROOFS.md; no numbered continuum milestone.
+
+
+---
+
+# BP-03 — exact center/quotient decomposition and a conditional topological obstruction
+
+Baseline 0ba63611982c4300e25022f3b85b76f66fd39d2b, 2026-12-09. Follow BP-03-GAUSSIAN-COLLECTIVE-FILTER.md. Test an all-function two-level variance approach based on the exact SU(2) -> SO(3) quotient, rather than a fixed dictionary of local probes. We show that the frozen-quotient center block form cannot uniformly control even the actual physical conditional residual on the tuned trajectory. This rules out a particular order of elimination by a conditional center Poincare estimate. It is not a failure of the original full Wilson block inequality, since full block updates also change the quotient. It does not cover the center-even subspace or a coupled two-level method. No mass gap.
+
+## 1. Exact conditional center law
+
+Use the original untwisted four-dimensional isotropic periodic SU(2) Wilson law mu on side N even, N>=4, with weight exp(beta sum_p Re U_p), beta>0. Positive links are indexed by their bases and directions. Let V_e=Ad U_e in SO(3). Choose a measurable SU(2) lift L_e(V_e) and write U_e=s_e L_e, s_e in {+1,-1}. Normalized Haar disintegrates as SO(3) Haar times uniform signs: for each quotient element the two lifts are equiprobable by center invariance. Applying this independently on raw links gives the exact conditional law of all signs at fixed V:
+
+    pi_V(s) proportional to exp(beta sum_p r_p(V) (d s)_p),
+    r_p(V)=Re L_p(V),    (d s)_p=product_(e in boundary p) s_e.
+
+Here inverses have no effect on a central sign; d is the cellular coboundary written multiplicatively. All statements are independent of changing lifts (relabel the signs). This is the standard center/quotient formulation, with the exact plaquette constraints automatically enforced by using link signs. The conditional law is invariant under ordinary Z2 vertex gauges and under multiplication by every closed sign cochain, including a nontrivial seam cocycle that reverses a winding sign.
+
+Fix 0<t<1. Call a quotient field aligned if lifts can be chosen with r_p>=t on every plaquette. Equivalently, all |r_p|>=t and the cochain of negative lift-plaquette signs is a coboundary. This latter condition is essential: a large absolute trace alone is insufficient on a frustrated background. For an aligned V use such lifts. Let F denote the event that the sign cochain is flat, i.e. (d s)_p=+1 on every face. The following estimates hold uniformly for every such V, with no assertion that aligned backgrounds are typical.
+
+## 2. Low-temperature estimate in the exact conditional law
+
+Put D(s)={p:(d s)_p=-1}. Every such defect cochain is exact, hence closed. Under four-dimensional cellular duality its support is a union of dual plaquettes with even incidence at every dual edge. In particular every connected component under adjacency by a common dual edge is itself an even-incidence surface. A nonempty component contains at least six dual plaquettes: pick one face; each of its four edges requires at least one other face, and distinct faces share at most one edge on the stipulated torus, giving at least five faces. Every closed dual surface has even cardinality for even N. To see the parity, in additive F2 notation use the dual link cochain a_i(x)=sum_(j<i) x_j mod 2. It is periodic because N is even, and its coboundary equals 1 on every elementary dual face. Pairing this exact cochain with the closed dual surface gives zero, so its cardinality is even. This proves the claimed minimum, without needing each component to be individually a boundary.
+
+For every allowed exact defect set D the number of sign preimages is the same |ker d|, by the homomorphism property. Thus after dividing the conditional partition function by the contribution of D=empty, its value is
+    Z'=sum_(D exact) exp[-2 beta sum_(p in D) r_p],
+including a term 1 for the empty set. Each connected component S of D has activity bounded above by exp(-2 beta t |S|). There are 6 N^4 dual faces and the face adjacency graph has maximum degree at most 20, since four edges each belong to six faces. Connected subsets of size k containing a specified face number at most 20^(2(k-1)): choose a deterministic spanning tree and a traversal of length 2(k-1) starting there, which records all visited vertices. Summing over roots overcounts harmlessly.
+
+Ignore all compatibility and exactness restrictions on the component collections to upper-bound Z' by the product over all nonempty connected face sets S of size >=6 of (1+exp(-2 beta t |S|)). Taking logs gives
+    0<=log Z'<= 6 N^4 sum_(k>=6) 20^(2(k-1)) exp(-2 beta t k)
+              <= C N^4 exp(-12 beta t)               (1)
+when 400 exp(-2 beta t)<=1/2, with an absolute C. In particular
+    p(V):=pi_V(F^c)=1-1/Z'<=log Z'<=C N^4 exp(-12 beta t).
+This is an elementary finite-volume upper, potentially vacuous if the right side is large. It does not assume independent plaquettes or apply the small-surface estimate to the actual unconditional SO(3) marginal.
+
+## 3. Topological witness for the frozen-quotient block sampler
+
+Fix one positive winding loop in direction 1, W(s)=product of s_e on that loop. A seam cochain in direction 1 is closed and reverses W, so E_pi W=0 and Var_pi W=1 exactly, at every aligned field (indeed for arbitrary coefficients r_p). It is invariant under Z2 vertex gauges.
+
+For a half-open translated n^4 cube B of positive link bases with 1<=n<N, sample s and s' independently conditionally on their identical outside-B signs, with stationary marginal pi_V. If both are flat, then s/s' is closed and equals +1 on the exterior. There exists a parallel direction-1 winding loop entirely outside B: choose a value of coordinate 2 outside the block's cyclic coordinate-2 interval. The ratio has winding sign +1 along that loop and hence also along the original loop, since a closed sign cochain has identical products on homologous winding loops. One can verify the homology assertion by multiplying the elementary plaquette constraints in the strip between parallel loops. Therefore W(s)=W(s') if both are flat. The conditional variance formula yields
+    E_pi Var_pi(W | signs outside B)
+      = (1/2) E |W(s)-W(s')|^2
+      <=2 Pr(s or s' nonflat)<=4 p(V).
+There are N^4 block translations. The optimal frozen-quotient constant, with the same n^(-4) normalization as the original BP, therefore obeys
+    omega_center(V;n,N)
+       <=4 (N/n)^4 p(V)
+       <=C (N/n)^4 N^4 exp(-12 beta t).             (2)
+This is a variational upper on the full center gauge-invariant sign sector, using a center-odd winding observable. It is not a bound for the center-even subspace; winding signs are invariant under local gauges but transform under the global one-form center symmetries.
+
+At beta=(kappa+o(1))log N, kappa=11/(3 pi^2), any fixed t>1/(3 kappa) makes N^4 exp(-12 beta t) tend to zero. For t=.95 the exponent is 4-12 t kappa approximately -.235225. For any sequence n/N bounded below by a positive constant and n<N the bound tends to zero. Thus even when the ratio of physical box sizes is held fixed, the frozen-quotient constant cannot be bounded below uniformly in the cutoff on aligned backgrounds. We use the conventional normalized Wilson trace coupling; the assumption about tuning is explicit, not derived here. The restriction even N poses no obstacle to this conditional counterexample along such a sequence.
+
+## 4. An actual Wilson residual counterexample, not merely a measure-zero exterior
+
+Write V=(Ad U_e)_e, H=sigma(V), and define the actual center-only block form
+    D_n^cent(f)=n^(-4) sum_B E_mu Var_mu(f | V, original U outside B).
+Consider the following open set of quotient fields: there exists a lift of every link within a sufficiently small chord cap about I, say radius min((1-t)/16,1/(8N)). Require this for all links and take its saturation under all SO(3) vertex gauges. Call the resulting measurable open set A. It has strictly positive quotient probability at every finite N,beta since the original density is strictly positive relative to product Haar. There is no lower bound asserted on that probability as N grows. For a field in A choose the corresponding lifts, including vertex gauge copies if needed. Telescoping the four face factors and the N winding factors shows r_p>=t on all faces and the real trace of the chosen lifted winding loop is strictly positive. These properties survive common vertex gauge rotations (lift the quotient vertex gauges to SU(2)); hence A satisfies the alignment assumption. All sign configurations above A have nonzero real winding trace.
+
+Define a globally gauge-invariant bounded physical function on the actual original compact links
+    f(U)=1_(V in A) sign(Re U_wind),
+using zero at a vanishing trace if needed. On A its sign equals W(s) in the aligned lift coordinates, and off A f=0. The sign of a Wilson loop trace is gauge invariant at its root. The quotient event is gauge invariant by construction, and multiplying by a closed sign seam leaves V and A unchanged while reversing the loop trace. Hence
+    E[f|V]=0,    Var_mu(f)=mu(V in A)>0.
+Conditioning on V and outside-B U is exactly the same as fixing V and outside-B signs in any chosen lift. Apply section 3 pointwise on A and use zero variance off A:
+    D_n^cent(f) <= C (N/n)^4 N^4 exp(-12 beta t) ||f||_2^2.   (3)
+Thus no volume/cutoff-uniform comparison
+    E_mu Var(f|V) <= C0 D_n^cent(f)
+can hold for ALL original gauge-invariant L2 functions along the indicated trajectory. This conclusion integrates against the true Wilson measure, not a law supported on one prescribed exterior. The rare-event localization is legitimate for an all-function inequality: normalization cancels the positive probability of A exactly. There is no typicality conclusion for A.
+
+## 5. What is and is not ruled out
+
+The original block form is
+    D_n(f)=n^(-4) sum_B E_mu Var(f | original U outside B).
+The frozen-quotient form is smaller than D_n by nested conditional expectation. Equation (3) therefore does not upper-bound D_n(f). Full block updates can change V and leave A, and the term lost in freezing V may be decisive. In particular the center-fibre residual inequality with D_n on the right, instead of D_n^cent, is NOT disproved. The conditional witness is also nonlocal (winds around the whole box) and center-odd, so it is not a counterexample to a local-cyclic criterion restricted to bounded-support or center-even probes. The same center mechanism can occur in Abelian theories with a Z2 subgroup; it is not a non-Abelian origin of the gap.
+
+There is a useful exact all-function variance identity behind the distinction. For each B let O_B=sigma(U outside B), C_B=sigma(V, U outside B). Then O_B subset C_B and
+    D_n(f)=D_n^cent(f)
+          + n^(-4) sum_B ||E[f|C_B]-E[f|O_B]||_2^2.
+Both terms are nonnegative, by orthogonal conditional projections. The missing second term is the exact place where quotient changes enter, including their coupling to center-odd functions. It is not equal in general to the block form of E[f|V] on the quotient marginal. Treating them as equal, or assuming a uniform frozen center inequality first, loses the required coupled response. The formula is standard total variance, not a new gap estimate.
+
+A possible next step is a coupled decomposition using updates of V and the signs in the same block, or focusing on the original local-cyclic observable class with an explicit quantum bridge, instead of requiring a uniform conditional mixing constant for all sign fibres. Center variables may be useful for spin-foam/representation reorganizations, but this negative result supplies no positive collective BP. Do not iterate center-only barrier estimates as progress on the mass gap. BP-03 collective, BP-04 through BP-07, original BP and the six historical continuum gates remain open.
+
+## 6. Literature and diagnostics
+
+The SO(3) x Z2 decomposition and the global periodic constraints are established, e.g. A. Alexandru and R. W. Haymaker, Vortices in SO(3) x Z(2) simulations, arXiv:hep-lat/0009012, and Vortices and monopole distributions in Z(2) x SO(3) lattice gauge theory, Nucl. Phys. B Proc. Suppl. 94 (2001), 543-545, DOI 10.1016/S0920-5632(01)00862-3. Low-temperature topological ground-state degeneracy of Z2 gauge theory is classical; see Yokomizo, Teotonio-Sobrinho and Barata, Phys. Rev. D 75, 125009 (2007), DOI 10.1103/PhysRevD.75.125009. Public abstracts/indexed excerpts consulted, not a full priority audit. No originality claim for the quotient decomposition, low-temperature expansion, topological obstruction, or elementary total variance. Candidate technical negative increment: the explicit tuned block constant (2), and its actual gauge-invariant L2 residual realization (3) with positive-probability localization and precise distinction from full-block energy. Independent proof review and exact prior-art comparison remain open.
+
+JS diagnostics: 150740 parity, incidence and parallel-loop existence checks at N=4,8,12, and numerical check of the exponent at t=.95. These test geometry and scalar arithmetic, not simulation of the original measure or estimation of typical quotient fields. No executable files changed or full repository suite run. Archive full candidate negative derivation in ORIGINAL-PROOFS.md. No numbered continuum milestone or gate closure.
+
+
+---
+
+# BP-03 — local neutral sector and quantitative quotient recovery
+
+Baseline 5a063a06c630a53e0042de97827259fb2170174a, 2026-12-09. Follow BP-03-CENTER-FIBRE-OBSTRUCTION.md. The global center-odd counterexample in that note does not automatically obstruct local center-neutral probes. Here we prove a recovery estimate on the actual original Wilson measure for regular local observables given only the local SO(3) links, and quantify its error in the original normalized block form. This does not give a collective block gap, nor recovery of arbitrary normalized L2 functions at fixed physical support.
+
+## 1. Setting and exact local identification
+
+Use the original periodic four-dimensional isotropic SU(2) Wilson law mu on side N divisible by four, beta>=8. Assume the PROOF-18/19 entropy parameter B=1+(6+2/N^4)log 2+log(beta/8)/N is bounded by B0. This holds on the logarithmically tuned sequence. Inherit the single-face bad-defect bound of PROOF-19 section 3, at defect threshold d=1:
+
+    mu(Re U_p<=0) <= exp[-(7 beta/8-96 B)_+]
+                     <= exp(96 B0-7 beta/8).                 (1)
+
+The last upper may exceed one. The single-face use of the ceiling in PROOF-19 is important: no extra factor 1/4 is needed. No independent proof of the inherited reflection-positive estimates is claimed.
+
+Let C be an embedded closed coordinate cube with R unit steps in each direction, 1<=R<N; its vertex coordinates are 0,...,R in a coordinate lift, and we use only edges and elementary faces internal to that open-boundary cubical complex (no seam identifications within the complex). To avoid ambiguity at R=N-1 we take R<=N-2. Let V_C=(Ad U_e) for those edges. A local physical observable f is a measurable function of these edges invariant under the original vertex SU(2) gauges. All gauge transformations on the cube extend to the periodic lattice by arbitrary choices outside the cube.
+
+Write G_C={Re U_p>0 for every internal face p of C}. If two original local link assignments U,U' have identical V_C and both belong to G_C, then U'_e=s_e U_e with signs s_e in Z2. On each face, Re U'_p=(d s)_p Re U_p, so d s=1 on every internal face. A closed sign cochain on the ordinary cube is exact. Explicitly define g_x by multiplying signs along a root-to-x coordinate path. Products do not depend on path because any two such paths differ by elementary square interchanges and cancellation of opposite steps, or by filling their closed difference with elementary faces of the cube. One may use the monotone coordinate paths and commute the last extra step to its proper coordinate position to check each edge. Thus s_e=g_x g_y for e=(x,y); multiplying U by these vertex center gauges produces U'. Consequently f(U)=f(U').
+
+This is local lifting uniqueness for positive traces, not a claim of global flatness. The same proof shows that for arbitrary local fields, the pair consisting of V_C and the signs of all local plaquette traces determines every local gauge-invariant observable, up to measure-zero zero traces. Indeed equality of trace signs suffices for d s=1. The zero-trace events have zero measure by conditioning on any one face edge and using its absolutely continuous tilted Haar law. The local sign data are necessary in general; no assumption that all quotient configurations admit all-positive lifts is made.
+
+Every gauge-invariant observable supported in C is also center-neutral under global closed Z2 link multiplications: their restriction to C is exact, regardless of curvature. Thus the previous nonlocal center-odd winding witness cannot be realized by these functions. This is the familiar local/topological distinction of center symmetry.
+
+## 2. Actual Wilson recovery bound
+
+There are exactly M_R=6 R^2 (R+1)^2 internal elementary faces, at most 24 R^4 for R>=1. Let p_C=mu(G_C^c). A union bound using (1) gives
+
+    p_C <= min(1,M_R exp(96 B0-7 beta/8)).              (2)
+
+Define the local quotient proxy g=E_mu[f|V_C]. This is a local gauge-invariant function of the quotient links: joint gauge invariance gives equivariance of conditional expectations, and averaging a representative over the compact vertex gauge group gives an invariant representative if necessary. The law of V_C need not be a Wilson SO(3) law or have any simple density.
+
+Disintegrate the actual local U_C law over V_C, and sample X,X' conditionally independently given this quotient. Each has the original local marginal. By the conditional variance identity for real or complex functions,
+
+    ||f-g||_2^2 = (1/2) E |f(X)-f(X')|^2.
+
+On the event that both belong to G_C the difference is zero by section 1. The complementary event has probability <=2p_C, with no conditional independence of plaquettes assumed. For bounded f this proves
+
+    ||f-g||_2^2 <=4 ||f||_infty^2 p_C
+                <=96 exp(96 B0) ||f||_infty^2 R^4 exp(-7 beta/8).  (3)
+
+More generally for p>2, Holder and Minkowski give
+
+    ||f-g||_2 <= sqrt(2) ||f||_p min(1,2p_C)^(1/2-1/p).  (4)
+
+Also E g=E f and ||g||_p<=||f||_p. These bounds require a control on the observable norms. They are unconditional estimates for the actual original Wilson law, including its nontrivial center constraints; they do not impose an arbitrary fixed exterior alignment or assert a uniform conditional probability of G_C.
+
+For beta=(kappa+o(1))log N, kappa=11/(3 pi^2), and R=O(N^alpha), (2) tends to zero if
+
+    alpha < 7 kappa/32 = 77/(96 pi^2) = approximately 0.081268.
+
+For a fixed p>2 and bounded Lp family, (4) then gives vanishing L2 recovery error. This is a lattice-mesoscopic region that shrinks in physical size on the usual tuning. In particular no recovery statement for R proportional to N follows. If observable norms grow, their growth must be charged explicitly to (3) or (4).
+
+## 3. Stability of the original block form under local recovery
+
+Let D_n(h)=n^(-4) sum_B ||(I-E_B)h||_2^2 be the original normalized translated n-cube form, where E_B conditions on all original links outside B, using the positive-link-base membership. This notation does NOT refer to a quotient-only sampler.
+
+Both f and g depend only on links within C. Therefore h=f-g is measurable in the exterior for every block whose positive-link bases do not intersect those of C. The number of potentially intersecting translated blocks is at most min(N,n+R)^4: in each coordinate the bases of C lie in an interval of R+1 consecutive vertices, and an n-position cyclic interval can intersect it for at most min(N,n+R) translations. Counting all vertices rather than actual edges only increases this bound. Since each I-E_B is an orthogonal projection,
+
+    D_n(f-g) <= (1+R/n)^4 ||f-g||_2^2.
+
+The square root of D_n is the norm of the direct-sum linear map h -> (n^(-2)(I-E_B)h)_B, so the triangle inequality gives
+
+    |sqrt(D_n(f))-sqrt(D_n(g))|
+        <= (1+R/n)^2 ||f-g||_2.                      (5)
+
+The orthogonal projection identity also gives
+
+    Var(f)=Var(g)+||f-g||_2^2.                       (6)
+
+In particular, for centered unit L2 probes with a bounded Lp norm, a support side R<=C n and R in the mesoscopic regime above, both their variance and square-root block energy are approximated by those of their local quotient proxy. No sum over all N^4 blocks is lost in the error. This is a positive local observation comparison, but not a lower bound on D_n(g).
+
+Caution: if one defines the natural quotient-only block form D_n^V(g)=n^(-4) sum_B E Var(g|V outside B) for a function of V, the original outside-U sigma algebra contains outside-V. Thus D_n(g)<=D_n^V(g), not the direction that would lift a lower Poincare bound for the quotient marginal to the original form. The exact difference consists of the squared norms of the differences of those two conditional means. Control of that difference would require an actual comparison of conditional laws. It is not furnished by (3), which is local and involves the observable rather than the entire exterior. In particular replacing the coupled dynamics by the marginal SO(3) sampler at this stage is unjustified.
+
+## 4. Why the norm condition cannot be dropped even in the local neutral sector
+
+Fix one elementary plaquette p inside C and put X=sgn(Re U_p), ignoring its measure-zero zeros. Define the local centered residual f_0=X-E[X|V_C]. This is invariant under vertex gauges and global closed center flips. It has strictly positive variance at every finite N,beta. Indeed at each quotient configuration outside a null set there is positive conditional probability for each sign assignment on the cube, since the finite Wilson marginal density on the local link product relative to Haar is everywhere strictly positive (integrate the strictly positive continuous global density), and Haar disintegrates into equiprobable lifts. Flipping one edge of p while holding the quotient fixed changes X, so neither value has conditional probability zero. Therefore E Var(X|V_C)>0.
+
+After dividing by ||f_0||_2, this is a local unit-variance physical function with E[f_0|V_C]=0. Its relative quotient recovery error is exactly one, independent of beta. There is no contradiction with (3)-(4): its normalized Lp norms need not stay bounded as beta grows. Thus one cannot obtain an all-function relative variance approximation by simply deleting the discrete center information, even after excluding winding observables. This counterexample concerns local recovery, not slow dynamics or failure of BP. It also shows why the proposed all-function multilevel closure cannot follow from a mere absolute estimate of rare defects.
+
+## 5. Decision and next acceptance condition
+
+We have separated the global center-odd witness from local neutral observables and obtained a quantitative original-measure mesoscopic recovery and block-energy comparison for regular probes. The center/quotient decomposition is standard, and this result also has no distinctly non-Abelian gap-generating content: a corresponding central lifting argument works for suitable Abelian covering groups. It is an auxiliary reduction, not a passage of the strengthened U(1) mass-gap filter. The remaining targets are a coupled comparison of the actual block conditional means, recovery or a different treatment of rare normalized functions, a block-scale estimate with a genuinely non-Abelian ingredient, and control at fixed physical support. None is proved. We must not treat a small absolute probability of bad plaquettes as a uniform functional inequality. Nor can an independently established lower bound for the SO(3) marginal block form be substituted for an original Wilson BP without the missing direction of comparison.
+
+BP-03 collective, BP-04 through BP-07 and all six historical continuum gates remain open. Do not iterate local center estimates as main-proof progress. A useful next test is a coupled SU(2) block variance mechanism on the original conditional kernel, retaining the non-Abelian variables and covering the actual slow physical sector.
+
+## 6. Prior art and diagnostics
+
+The quotient/plaquette-sign description is established, e.g. Alexandru and Haymaker, Vortices in SO(3) x Z(2) simulations, arXiv:hep-lat/0009012, and Vortices and monopole distributions in Z(2) x SO(3) lattice gauge theory, arXiv:hep-lat/0009013. The public abstracts were checked on 2026-12-09; no complete specialist comparison was made. Local cochain exactness and conditional variance identities are elementary. Candidate technical increment is the actual-Wilson local recovery and original block-form stability (3)-(6), with explicit tuned support restriction and the normalized neutral counterexample. No claim of scientific novelty or independent correctness review.
+
+Diagnostics in JS: 79,768 cochain reconstruction and face incidence checks at R=1,2,3,4,6,8 using exact sign coboundaries; 1,984 cyclic interval intersection counts at N=4,8,12,16,24,32; scalar computation of the exponent 77/(96 pi^2). These are geometry/arithmetic checks only, not a proof review, Wilson simulation, or full repository suite. No executable files changed. Preserve the candidate technical result and limitation in ORIGINAL-PROOFS.md without incrementing the continuum progress ledger.
+
+
+---
+
+# BP-03 — sharp overlapping-slab Gaussian control and conditional physical angle
+
+Baseline f51b7b573e59fef23b879f936b083495794d5ba2, 2026-12-09. Follow BP-03-LOCAL-QUOTIENT-RECOVERY.md. Complete the interrupted overlapping-block calculation. We prove sharp-order two-slab gap estimates including the free color-singlet sector and specify the conditional maximal-correlation estimate needed for an interacting all-function argument. The latter is not proved for the original SU(2) Wilson law. This is a control calculation and a conditional reduction, not a physical mass-gap advance.
+
+## 1. Statement
+
+Use the zero-flux noncompact Gaussian curvature law on H=im d of BP-01-02-GAUSSIAN-CONTROL.md, with its quotient-exterior conditioning on link bases. Rescale curvature to standard Gaussian in H. Take N even, N>=8, and integer 1<=s<=floor(N/4). Write j=x_1 in 0,...,N-1. Let A include all positive links with j in [0,N/2+s), and B include those with j in [N/2,N) union [0,s). Both extend through all three transverse coordinates. Their union is the full torus and their overlap consists of two slabs of width s.
+
+Let E_A,E_B denote conditional expectations on the corresponding exteriors, and let
+    D_pair(f)=||f-E_A f||_2^2+||f-E_B f||_2^2.
+This two-update normalization is intentional. For the translated-cube BP normalization see BP-01-02. Let omega_pair denote the infimum of D_pair(f)/Var(f) over nonconstant Gaussian L2 functions. Then
+    (s+1)/(20 N) <= omega_pair <= 4(s+1)/N.          (1)
+For three independent curvature colors the globally SO(3)-invariant sector has gap between omega_pair and 2 omega_pair. These are statements about the specified Gaussian control, not compact Wilson SU(2).
+
+## 2. Lower: a stable decomposition with energy localized on the overlap
+
+For F in H choose its minimum Euclidean norm potential a satisfying da=F (a perpendicular to ker d). Fourier diagonalization, as in BP-01-02, gives
+    ||a||^2 <= N^2/16 ||F||^2,
+    sum_i ||partial_i a||^2=||F||^2.
+Here partial_i are forward periodic differences, and the zero Fourier mode of a is removed. Regard a as a function of j with values in the Hilbert space of the other coordinates and four edge components. At some j0 its squared slice norm is at most ||a||^2/N. Telescoping along the cycle and Cauchy-Schwarz imply
+    max_j ||a(j)||^2 <= 2||a||^2/N + 2N||partial_1 a||^2
+                      <= (17/8) N ||F||^2.         (2)
+No pointwise-in-transverse-coordinate bound is claimed.
+
+Define chi(j)=(j+1)/(s+1) for 0<=j<s, chi=1 for s<=j<N/2, chi=1-(j-N/2+1)/(s+1) for N/2<=j<N/2+s, and chi=0 otherwise. Its support is in A and the support of 1-chi is in B. There are exactly 2(s+1) nonzero forward differences (including seams), each of absolute value 1/(s+1). Split a=chi a+(1-chi)a, and F=F_A+F_B by applying d. These two curvatures lie in H_A=d L_A and H_B=d L_B.
+
+The product rule for a positive 1i face is
+    d(chi a)_(1i)(x)=chi(j) F_(1i)(x)
+                      +[chi(j+1)-chi(j)] a_i(x+e_1).
+Other face orientations have only the first term. For 1-chi the extra term has opposite sign. Squaring with |u+v|^2<=2|u|^2+2|v|^2, using chi^2+(1-chi)^2<=1 and (2), gives
+    ||F_A||^2+||F_B||^2
+        <= 2||F||^2+4 sum_j |partial_1 chi(j)|^2 ||a(j+1)||^2
+        <= (2+17 N/(s+1)) ||F||^2
+        <= 20 N/(s+1) ||F||^2.
+If P_A,P_B project onto H_A,H_B in H, orthogonality and Cauchy-Schwarz applied to <F,F_A+F_B> yield
+    ||P_A F||^2+||P_B F||^2 >= (s+1)/(20 N) ||F||^2.
+As in BP-01-02, the first-chaos Dirichlet operator is P_A+P_B. On positive Gaussian chaos k the exterior projections are Q_A^(tensor k),Q_B^(tensor k), with Q_i=I-P_i. Since I-Q_i^(tensor k)>=P_i tensor I^(tensor(k-1)), the same lower holds on every centered Gaussian L2 function. Conversely first chaos attains the minimal eigenvalue of P_A+P_B. This proves the lower in (1).
+
+## 3. Upper: two exterior fluxes with large negative covariance
+
+Set l=N/2-s-1>0. Choose the 12-face cochain e_A whose only nonzero component is 1 on bases j=N/2+s,...,N-2 (all transverse coordinates), and e_B with the corresponding component on j=s,...,N/2-2. Every boundary edge of these respective faces has its base outside A or outside B, because both j and j+1 lie in that exterior interval. Thus <e_A,da>=0 for any a supported in A, and similarly for B. Their projections h_A,h_B onto H lie in H_A-perpendicular and H_B-perpendicular respectively.
+
+For a face cochain depending only on j in component 12, projection onto H just subtracts the mean in j. Indeed all zero-mean arrays in that component are forward differences of periodic direction-2 potentials depending only on j, while the constant component is orthogonal to im d. Therefore h_A and h_B are the corresponding disjoint interval indicators minus l/N, with
+    ||h_A||^2=||h_B||^2=N^3 l (1-l/N),
+    <h_A,h_B>=-N^3 l^2/N.
+Normalize h_A,h_B to unit vectors u,v; their correlation is -r=-l/(N-l). On h=(u-v)/sqrt(2+2r) the sum of exterior projection quadratic forms is at least
+    ||Q_A h||^2+||Q_B h||^2 >= |<u,h>|^2+|<v,h>|^2=1+r.
+Hence the first-chaos quotient of P_A+P_B is at most 1-r=2(s+1)/(N/2+s+1)<=4(s+1)/N. Together with section 2 this proves (1).
+
+For three independent colors the unrestricted gap is unchanged (the first-chaos operator is the direct sum of three copies). If h is a unit minimizing first-chaos vector, the centered unit-variance singlet sum_a(X_a^2-1)/sqrt(6), with X_a=<h,F^a>, has conditional variance for update i equal to 2 p_i-p_i^2, p_i=||P_i h||^2. This is the identity proved in BP-01-02. Thus its pair quotient is at most twice omega_pair. Restriction to singlets cannot decrease the gap. This proves the asserted singlet bounds.
+
+In particular overlap s proportional to N gives a nonvanishing two-slab gap even though the translated fixed-physical-size cube gap vanishes as the physical volume grows. Thin relative overlap makes the pair gap vanish linearly. One successful macroscopic subdivision is not evidence of mass generation. The proof does not identify this periodic pair geometry with a particular recursive cube decomposition under arbitrary boundary conditions.
+
+## 4. Exact conditional two-block comparison for the original Wilson measure
+
+Now use the actual finite periodic SU(2) Wilson probability mu, with no Gaussian replacement. For arbitrary deterministic link sets A,B put C=A union B and write E_D for conditional expectation given U outside D. Let P=E_C, Q_A=E_A, Q_B=E_B. All are orthogonal L2 projections, and P is nested in Q_A,Q_B. At finite beta the strictly positive continuous Wilson density is equivalent to product Haar. The intersection of the two exterior measurable subspaces equals the exterior-C subspace modulo null sets: for product Haar this follows by integrating the independent exclusive coordinates, and equivalence transfers the equality. Thus ran Q_A intersect ran Q_B=ran P. The same intersection equality holds on the gauge-invariant subspace, which is preserved by these projections because the exterior link observations are gauge equivariant.
+
+On the centered relative subspace ker P define the cosine
+    r=||(Q_A-P)(Q_B-P)||.
+One may take the operator norm restricted to globally gauge-invariant L2, or use the stronger raw norm. If r<1, the elementary two-projection bound yields for every function in the chosen space
+    (1-r) ||f-P f||^2
+         <= ||f-Q_A f||^2+||f-Q_B f||^2.             (3)
+For a direct proof on ker P, for u in ran(Q_A-P), v in ran(Q_B-P) one has |<u,v>|<=r||u||||v||. The map (u,v)->u+v from their Hilbert direct sum consequently has norm squared <=1+r. Its adjoint is the pair of projections, so their sum has operator upper <=1+r. Subtract from 2I and apply to f-Pf. No independence of the actual block interiors or small-field hypothesis is invoked.
+
+In raw L2 the norm r is precisely the essential supremum over exterior-C data z of the conditional maximal correlation between the two exclusive link sets A minus B and B minus A after integrating A intersect B. To justify this, disintegrate mu over z. Relative exterior projections act fiberwise as the conditional expectations onto functions of the respective exclusive variables with the conditional constants removed. Each conditional measure has a positive density relative to product Haar, obtained by normalizing the actual finite Wilson factors with the exterior fixed. For the upper norm use the pointwise bound on each centered fiber and integrate. For the reverse equality use countable dense collections of bounded continuous functions of the exclusive variables (compact metrizable product group). Subtract their conditional means, normalize by conditional norms when nonzero, and localize the resulting pair of functions on the measurable sets of exterior data where their correlation exceeds a chosen threshold. Density and a countable union show that these witnesses attain the essential supremum arbitrarily closely. This is a statement on raw L2. The physical norm may be smaller: arbitrary witnesses selected in a fixed exterior need not be gauge invariant. We do not equate the raw essential supremum with the restricted physical one.
+
+Even on physical L2, localization by a gauge-invariant exterior event commutes with both updates. Thus if a physical witness has a poor conditional ratio on a positive-probability invariant exterior event, its normalized localization has the same poor ratio, regardless of the probability of the event. A typical-exterior bound alone is not an all-function estimate. This does not construct an interacting bad-exterior witness for (3).
+
+## 5. Recursive budget and the actual open step
+
+Inequality (3) is a useful exact all-function conditional comparison, but is standard projection geometry. If a parent conditional variance is recursively bounded by the sum of two child variances via (3), a depth-k binary refinement gives a coefficient at most the product of the inverse factors (1-r_j) along its levels, bounding each level by its worst factor. This elementary iteration follows by substitution; geometric multiplicity/normalization of overlapping leaves is a separate cost. A sufficient way to prevent divergence of the angle factor is a bound sum_j r_j<infinity with sup_j r_j<1, since -log(1-r_j)<=r_j/(1-sup_j r_j). A constant r_j<1 at every level is not enough for this product argument. The Gaussian control (1) shows directly that a one-level bounded gap at proportional overlap is compatible with a vanishing final cube gap. One must not assume a summable physical angle bound merely from the existence of the individual pair gaps.
+
+The actual missing input is a quantitative estimate of the conditional correlation of the exclusive physical data after integrating the intervening overlap in the interacting Wilson law, at the relevant physical scales and with a justified cumulative comparison. No such estimate has been obtained here. In particular neither an auxiliary frozen adjoint Laplacian nor the local commutator dictionary supplies it. We have not proved any new collective interacting SU(2) inequality or closed BP-03, BP-04 through BP-07, or any of the historical six continuum gates. Keep the Gaussian calculation as a strengthened filter, not evidence for the desired mass gap. Next target: an original-measure non-Abelian mechanism that bounds the physical angle beyond this Gaussian benchmark, rather than a further reformulation of (3).
+
+## 6. Prior art and diagnostics
+
+Two-projection geometry and Friedrichs angles are classical; see A. Bottcher and I. M. Spitkovsky, A gentle guide to the basics of two projections theory, Linear Algebra Appl. 432 (2010), 1412-1459, especially Example 3.10 (public indexed excerpt inspected). Gaussian Gibbs sampler gap and additive Schwarz stable decomposition are established tools, as in BP-01-02. No originality claim is made for (3), maximal correlation, or recursive substitution. The explicit two-sided discrete curvature-slab estimate and singlet version are archived as auxiliary candidate control calculations with priority and independent correctness review open. No exhaustive literature search or independent verification.
+
+JS diagnostics: 5636 coordinate support and ramp checks over N=8,12,16,24,32,64,128 and all 1<=s<=floor(N/4); also the two disjoint indicator correlation and upper-bound constants at each pair. The measured ratio of 1-r to (s+1)/N lay between 2.2857 and 3.8788. These test the explicit scalar ingredients, not the full multidimensional spectrum, an actual Wilson ensemble or independent proof verification. No executable files changed or full repository suite run. Archive the candidate control, not a new numbered continuum milestone.
+
+
+---
+
+# BP-03 — non-Abelian anchor density on the full block low-energy space
+
+Baseline a8b28539c8374cce5597d40e1317433f358d488a, 2026-12-09. Follow BP-03-OVERLAPPING-BLOCK-ANGLE-FILTER.md. We have not proved the interacting conditional angle across a physical overlap. Instead we address a concrete prerequisite of a typical-field argument: excluding concentration of arbitrary low-block-energy physical functions on configurations lacking the natural-scale noncommuting plaquette fluctuations. We transfer the inherited exact tilted-Haar small-ball estimate of PROOF-242 to the actual four-dimensional Wilson block form. We also show that the particular rare localized center-fibre witness constructed earlier has LARGE full coupled block energy. This is an all-function estimate for specified events, not a collective gap theorem.
+
+## 1. Original measure and block conventions
+
+Use the original isotropic periodic SU(2) Wilson law mu on side N divisible by four, N>=4, beta>=0, with weight proportional to exp(beta sum_p Re U_p) relative to product Haar. Positive links are indexed by their base and direction. An update cube B of side b consists of the links with bases in a translated half-open b^4 vertex cube, including all four directions. Define
+    E_B f = E_mu[f | U outside B],
+    D_n(f) = n^(-4) sum_(translated n-cubes C) ||f-E_C f||_2^2.
+This is the actual full conditional SU(2) update, not a frozen quotient or auxiliary color sampler. All estimates below hold on raw L2 and hence also on the physical gauge-invariant subspace, which the forms and event multiplications preserve. No uniform bound on the physical angle or assumption of the desired BP is used.
+
+## 2. Conditional natural-scale noncommuting pair events
+
+Put M=1+6 beta. The inherited PROOF-242.md section 2 proves for every tilted Haar quaternion with field length <=6 beta and every real two-plane E in R^4,
+    Pr(|Proj_E q|<=a) <= min(1,1200 M a^2).
+We explicitly reuse this result, rather than claim a new tilted-distribution theorem. Its proof uses the disk projection density and elementary circle integral bounds. It holds for arbitrary orientations of the external field, including frustrated fields, and needs independent review as part of the inherited derivation.
+
+Choose a root o and the two positive based plaquette holonomies A_o and B_o in planes (1,2) and (1,3). Leave free the positive direction-1 links at o+e_2 and o+e_3 respectively. They are distinct parallel edges whose transverse displacement is e_2-e_3; they share no original elementary face. Each anchor contains exactly its own private edge and no other private edge. With all remaining original links fixed, both holonomies are therefore independent tilted Haar quaternions with fields of magnitude <=6 beta (left/right multiplication and inversion are orthogonal transformations). This is an exact conditional property of the original 4D Gibbs density, without a ground-state window or independence approximation.
+
+Let u=Im A_o, v=Im B_o. Define the invariant noncommutativity amplitude
+    J_o=M |u cross v|=(M/2)|A_o B_o-B_o A_o|.
+For t>0, the event J_o<=t implies either |u|<=sqrt(t/M) or the norm of the projection of v onto the imaginary plane perpendicular to u is <=sqrt(t/M). Bound the first event by projection of u onto any fixed imaginary two-plane; condition on u for the second and use the exact independence of the second quaternion. The inherited projection estimate gives
+    Pr(J_o<=t | all nonprivate links) <= min(1,2400 t).       (1)
+At u=0 the first event already covers the exceptional case. This uses the natural product scale M^(-1), rather than the older full-Haar-density estimate at scale M^(-3/2). No uniform lower on an individual holonomy angle is assumed. The projection lemma and the noncommutativity identity are not new; the use of (1) for the actual four-dimensional block low-energy space below is the intended increment.
+
+## 3. Uniform probability of a whole anchor-poor block
+
+Fix a translated b-cube B, 4<=b<=N. In its coordinate lift put roots at offsets (4i_1,...,4i_4), i_j=0,...,floor(b/4)-1. There are k=floor(b/4)^4 roots. The anchors are internal to the cube, including all their private link bases. Distinct roots differ by at least four periodically in some coordinate; the private parallel edges at different roots cannot share a face, and no selected anchor contains another root's private link. Thus reveal all original links except the 2k private links. Given them, all free quaternions and in particular the root pairs are independent tilted Haar. This statement remains true at b=N with the periodic seam, because the first and last selected roots in each coordinate are at least four steps apart across the seam.
+
+Fix t0=1/38400. By (1) the probability of J_o<=t0 at any root is at most 1/16 at every revealed exterior. Call D_B the event that at least ceil(k/2) roots in this prescribed collection have J_o<=t0. A union bound over subsets of roots and conditional product independence give
+    Pr(D_B | all nonprivate links)
+       <= 2^k (1/16)^(ceil(k/2)) <= 2^(-k)=:p_b.
+Since the revealed variables include the exterior of B, conditional averaging gives the actual uniform bound
+    E_B 1_(D_B) <= p_b.                              (2)
+In particular it holds conditional on the exterior of every larger cube C containing B in link bases. No independence of markers on different translated blocks, or of unconditioned plaquettes, is asserted. The event is gauge invariant and center-neutral because the two based holonomies transform by a common conjugation and are contractible. In U(1) the genuine group commutator is identically zero, so (1)-(2) cannot hold with a positive threshold in that theory.
+
+## 4. All-function event-weight bounds from the original full block form
+
+For any f in L2(mu), real or complex, and every C containing B, equation (2) gives
+    ||1_(D_B) E_C f||_2^2
+       = E[ |E_C f|^2 E_C 1_(D_B)] <= p_b ||E_C f||_2^2.
+The triangle inequality and projection contraction therefore imply
+    ||1_(D_B) f||_2 <= sqrt(p_b)||f||_2+||f-E_C f||_2.
+For b<=n<=N there are at least (n-b+1)^4 translated n-cubes containing B: take each coordinate start from the b-cube start minus 0,...,n-b. Periodicity gives distinct starts, even at n=N, and the inclusion remains valid. Average the last estimate over those C and use Cauchy-Schwarz, with the original normalization of D_n, to obtain
+    ||1_(D_B) f||_2
+       <= sqrt(p_b)||f||_2 + [n/(n-b+1)]^2 sqrt(D_n(f)).     (3)
+For n>=2b the bracket squared is at most 4. The estimate requires no upper Lp or sup-norm assumption on f, unlike the local quotient-recovery estimate. It is an absolute event-weight bound with a full-block energy correction.
+
+For a second, collective version take D_C of section 3 for each translated n-cube, n>=4, and define the random fraction
+    a(U)=N^(-4) sum_C 1_(D_C)(U),   0<=a<=1.
+Use the triangle inequality in the direct sum of the N^4 L2 spaces with normalized counting measure on the cubes, and (2) at each C, to get
+    (E_mu[a |f|^2])^(1/2)
+        <= sqrt(p_n)||f||_2 + (n/N)^2 sqrt(D_n(f)).         (4)
+Here the left side means the square root of the expectation of the product a(U)|f(U)|^2, not a conditional expectation. No union bound over all cubes appears. As a result any f supported on {a>=eta}, eta>p_n, satisfies
+    D_n(f) >= (N/n)^4 (sqrt(eta)-sqrt(p_n))^2 ||f||_2^2.
+This is a genuine lower for ALL such original-measure functions.
+
+One may express (3)-(4) in spectral terms. At each finite volume the normalized block generator L_n=n^(-4) sum_C (I-E_C) is a bounded positive selfadjoint operator, with form D_n, preserving the invariant sector. For its spectral projection P_epsilon=1_[0,epsilon](L_n), (3) implies
+    ||1_(D_B) P_epsilon||^2
+         <= min(1,(sqrt(p_b)+4 sqrt(epsilon))^2) for n>=2b.
+Similarly (4) and Markov's inequality give
+    ||1_(a>=eta) P_epsilon||^2
+         <= min(1, (sqrt(p_n)+(n/N)^2 sqrt(epsilon))^2/eta).
+These include the constants and the entire low-energy subspace; they are not statements about a guessed individual eigenfunction or a finite family of probes. This is a block-generator band, NOT the quantum physical transfer band of the earlier stationary-path proofs. No relation between the two bands is assumed. The bounds show that hypothetical slow block modes cannot be concentrated on the specified locally near-commuting sets at natural scale. They do not prove that the slow modes do not exist.
+
+## 5. The previous frozen-center rare witness is not slow for full blocks
+
+Recall the actual quotient event A of BP-03-CENTER-FIBRE-OBSTRUCTION.md section 4. It was the gauge saturation of the quotient fields admitting lifts of all links within delta=min((1-t)/16,1/(8N)) of I, with fixed t=.95. Its probability is positive at every finite volume. The earlier witness f=1_A sign(Re U_wind) has vanishing conditional mean given the full quotient and small FROZEN-center block energy on logarithmic tuning.
+
+On A, every original plaquette is a conjugate of one of the chosen lift products up to a center sign. Its imaginary norm is at most the chord distance of that lift product from I, hence at most 4 delta<=1/(2N), by the telescoping unit-quaternion product inequality. In particular every anchor pair satisfies
+    J_o <= M/(4 N^2).
+Along beta=O(log N) this is <=t0 for all sufficiently large N. Thus A is contained in D_C for EVERY translated n-cube C with n>=4. By (2), E_C 1_A<=p_n at every C, uniformly conditional on its exterior.
+
+For every f supported on A, conditional Cauchy-Schwarz gives
+    |E_C f|^2=|E_C(1_A f)|^2
+        <= E_C 1_A E_C |f|^2,
+so ||E_C f||_2^2<=p_n ||f||_2^2. By orthogonality the stronger support-specific estimate is therefore
+    D_n(f) >= (N/n)^4 (1-p_n) ||f||_2^2.             (5)
+In particular for the centered earlier winding witness the full block Rayleigh quotient is at least (N/n)^4(1-p_n), despite the small frozen-center quotient. This proves that the PARTICULAR localized counterexample is cured by coupled updates, without assuming the quotient event is typical or introducing a lower bound on its probability. It neither proves that all center-odd functions have a gap nor eliminates other topological slow functions. The construction was already nonlocal; the new estimate addresses its full block energy, not its quantum transfer energy.
+
+## 6. Research decision and limitations
+
+Equations (2)-(5) are actual original-Wilson bounds at logarithmic tuning, and (3)-(5) cover arbitrary normalized L2 functions in their stated event/energy sense. They provide a tool for checking exceptional configurations and resolve the status of the earlier particular center-localized witness under full updates. They do not bound conditional maximal correlation between the exclusive fields of the overlapping-block decomposition. In particular the event that noncommuting anchors are present does not imply a positive collective gap, or even a good conditional angle, and the bounds on state weights are not relative bounds on an arbitrarily small conditional energy concentrated at bad exteriors. A proof of an angle estimate on good events and a compatible all-function exceptional-energy estimate, or another truly collective mechanism, is still needed. The free three-color Gaussian comparison also has nonparallel local curvature vectors; the present theorem's genuine group commutator is absent in U(1), but that alone does not pass the stronger massless-singlet sufficiency filter. Microscopic noncommutativity does not by itself prove a finite physical mass.
+
+Do not infer a uniform bound for the full physical block gap, or assert BP-03 collective completion, BP-04, or any of the six historical continuum gates. No mass gap. This result is an incremental event-control tool rather than the requested final non-Abelian mechanism.
+
+## 7. Literature, diagnostics, handoff
+
+The tilted Haar law is the von Mises–Fisher distribution (general density and normalization: https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.vonmises_fisher.html ; related general spherical density treatment https://pmc.ncbi.nlm.nih.gov/articles/PMC7514149/ ; inspected web excerpts). The actual projection bound is inherited from PROOF-242.md section 2, its natural-scale determinant conditioning from that same proof, and the pair private-link geometry is related to FROZEN-COVARIANT-DIFFUSION.md. The new derivation applies those ingredients to the full 4D block form; it is not a new projection theorem or a new general spectral compression technique. Conditional Cauchy-Schwarz, union counting and orthogonal projection are standard. No exhaustive novelty audit or independent correctness review.
+
+Diagnostics in JS: 26,477,568 face-incidence checks and 11,666 anchor checks for representative cube sizes on N=4,8,12,16,24,32; 1,088 cyclic interval containment checks; 128 binomial-tail comparisons for k=1,...,128. All passed. These are geometry/scalar checks only, not a numerical Wilson integration, computation of block spectrum, or independent analytic proof verification. No executable files changed or full repository suite run. Preserve this derivation as a candidate technical increment in ORIGINAL-PROOFS.md with priority/review open; no numbered continuum milestone.
+
+
+---
+
+# BP-03 — relative exceptional block energy from commuting separated updates
+
+Baseline 0f63c5e709ca3d16d10ea9bca12ec1d7621684d5, 2026-12-09. Follow BP-03-LOW-BLOCK-ENERGY-NONABELIAN-ANCHORS.md. The previous note controlled the weight of anchor-poor events for low-energy functions, but a small weight of f does not bound the fraction of its Dirichlet energy on such events. Here we obtain a relative estimate for the actual original block energy on configurations with a positive fraction of anchor-poor blocks, including spatially varying neighborhoods of the updated block. The estimate uses commuting separated conditional expectations and the square of the full block generator. It does not control exceptional energy at an immediately adjacent single boundary, prove the interacting conditional angle, or establish BP.
+
+## 1. Setting
+
+Use the original periodic four-dimensional SU(2) Wilson law mu on side N divisible by four, beta>=0. Let 4<=n<=N. For each translated half-open n^4 cube C of positive link bases set
+    E_C=E_mu[ . | original links outside C],
+    Q_C=I-E_C,
+    L_n=n^(-4) sum_C Q_C,
+    D_n(f)=<f,L_n f>=n^(-4) sum_C ||Q_C f||_2^2.
+All these operators act in actual L2(mu), not a gauge-fixed or Gaussian reference model. Gauge-invariant functions form a reducing subspace. The operator is bounded and nonnegative at each finite volume; we make no assumption on a positive lower bound for its nonzero spectrum.
+
+For each translated n-cube R define D_R as the anchor-poor event in BP-03-LOW-BLOCK-ENERGY-NONABELIAN-ANCHORS.md section 3: at least half the separated based plaquette pairs have the scaled imaginary cross-product norm <=1/38400. Inherit the actual uniform conditional estimate
+    E_R 1_(D_R) <= p_n=2^(-floor(n/4)^4).
+The event is measurable in the block, gauge invariant and center-neutral. The small-ball proof is inherited, not repeated. The general estimate below works equally for any events with this conditional bound. In particular it does not depend on unconditional independence of markers on different cubes.
+
+## 2. Separated updates commute exactly
+
+Call two cubes C,R separated when the infinity-metric distance of their positive-link base sets is greater than one, with periodic distances. This sufficient condition ensures their link sets are disjoint and no original plaquette has links in both sets: the bases of all links of a single plaquette lie within one unit in every coordinate.
+
+Conditional on all links outside C union R, the original finite Wilson Gibbs density factors into the two normalized conditional densities on C and R. Each plaquette factor depends on at most one of the two sets, the product Haar measure factors, and all factors are strictly positive. Consequently E_C E_R=E_R E_C=E_(C union R), by integrating the independent conditional variables in either order. Thus Q_C,Q_R commute. For every f,
+    ||Q_R Q_C f||^2 = <Q_C f,Q_R f> >=0             (1)
+on separated pairs. For complex f the right side is real by the commuting orthogonal projection identity. We use this conditional factorization only for separated blocks. It does not assert independence of their marginal laws.
+
+For each C the number of nonseparated R, including C, is at most
+    d_n=min(N,2n+1)^4 <=81 n^4.
+Indeed the relative start in each cyclic coordinate must lie in an interval of 2n+1 consecutive residues for two n-position intervals to approach within distance one. This count also applies when that interval covers the entire cycle.
+
+Let h_C=Q_C f. The exact ordered double sum of all pairings is
+    sum_(C,R) Re <h_C,h_R> = ||sum_C h_C||^2
+                         = n^8 ||L_n f||^2.
+The sum over nonseparated pairs is bounded below by -d_n sum_C ||h_C||^2, using Re<u,v> >=-(||u||^2+||v||^2)/2 and the symmetric incidence bound. All separated pairings are nonnegative by (1). Hence
+    sum_(C,R separated) ||Q_R Q_C f||^2
+          <= n^8 ||L_n f||^2 + d_n n^4 D_n(f).      (2)
+This is the useful collective gain. An independent Cauchy-Schwarz bound on each separated pair would lose the number of pairs. No spectral gap of L_n is used in (2).
+
+## 3. Relative energy on bad-block neighborhoods
+
+Let W be any nonempty deterministic set of distinct translations on the periodic torus, K=|W|. For each C define a_C(U) = (1/K) sum_(z in W) 1_(D_(C+z))(U). This is the fraction of bad markers among the prescribed neighboring cubes; a_C depends on C, need not be exterior-C measurable, and may include C itself. Define the weighted original energy
+    A_W(f)=n^(-4) sum_C integral a_C(U) |Q_C f(U)|^2 dmu(U).
+The claim for every f in L2(mu) is
+    sqrt(A_W(f)) <= sqrt(p_n D_n(f))
+          + sqrt((n^4/K)||L_n f||^2+(2 d_n/K)D_n(f)).  (3)
+
+Proof: for a separated pair (C,R), with R=C+z for z in W, write h_C=E_R h_C+Q_R h_C. The first term satisfies
+    ||1_(D_R) E_R h_C||^2
+        = E[|E_R h_C|^2 E_R 1_(D_R)] <= p_n ||h_C||^2.
+The second term after event multiplication has norm <=||Q_R Q_C f||. For a nonseparated pair use the trivial bound ||1_(D_R) h_C||<=||h_C||, assigning no contribution to the first term. Apply the triangle inequality in the direct sum indexed by (C,z), with counting weight n^(-4)/K. The first term of the squared norm is bounded by p_n D_n(f). The second squared norm is bounded by
+    (n^(-4)/K) [sum_(chosen separated pairs) ||Q_R Q_C f||^2
+                + sum_(chosen nonseparated pairs) ||h_C||^2].
+All chosen separated pairs are distinct and their energies are nonnegative, so enlarge to all such pairs and apply (2). The number of chosen nonseparated pairs for each C is <=d_n, giving (3). This establishes an estimate on the energy density of arbitrary functions, not only on their squared state density.
+
+In particular let P_epsilon=1_[0,epsilon](L_n) on the full raw or invariant space. For f in ran P_epsilon, spectral calculus gives ||L_n f||^2<=epsilon D_n(f). Therefore
+    A_W(f) <= [sqrt(p_n)+sqrt((n^4/K)(epsilon+162))]^2 D_n(f).    (4)
+It also holds for any individual f satisfying that spectral moment inequality, without a band assumption. The constant 162 comes only from the conservative neighbor count; no improvement of it is asserted as physical progress.
+
+For arbitrary eta>0 let H_C={a_C>=eta}. The weighted exceptional energy then obeys
+    n^(-4) sum_C ||1_(H_C) Q_C f||^2
+       <= (1/eta)[sqrt(p_n)+sqrt((n^4/K)(epsilon+162))]^2 D_n(f)    (5)
+on the band. This is a relative estimate even as D_n(f) tends to zero; in particular constants cause no issue because their energy is zero. It does not assume bounded higher moments of f or of its block differences.
+
+If W is the whole torus then K=N^4 and a_C is the same global bad-block fraction for all C. If W is an m^4 cube of translations with n<=m<=N then K=m^4 and the bound is local on the larger m-neighborhood of each updated cube. At fixed epsilon, growing n and m/n tending to infinity make the coefficient in (4) tend to zero uniformly in beta and N. More quantitatively, for any target relative error and fixed eta>0 one may first take n large enough for p_n to be small, then choose m/n sufficiently large independently of the cutoff (provided that the torus fits this neighborhood). With a fixed ratio m/n this gives a constant error, not necessarily vanishing at refinement. At m comparable to n the crude bound may be entirely vacuous.
+
+## 4. What this does for the conditional-angle problem
+
+The earlier two-projection inequality in BP-03-OVERLAPPING-BLOCK-ANGLE-FILTER.md involves conditional parent residuals, not just the state f. Localization of f on a rare event does not establish a relative bound for those residuals. The present estimate supplies such a relative bound, averaged over translated blocks, for the precise events H_C above and for low spectral bands of the SAME normalized generator L_n.
+
+For example, suppose a future conditional two-child estimate for a parent C proves
+    ||1_(H_C^c) Q_C f||^2 <= K0 (||Q_A f||^2+||Q_B f||^2)
+with child updates A,B contained in C. If H_C is an exterior-C exceptional event on which the good-angle estimate is not required, and is contained in the set where a_C>=eta, then summing (5) could absorb the discarded parent energy on the low band when its coefficient is <1. This is merely a conditional use of (5). We have NOT proved such a good-angle estimate, or that its exceptional set is described by these markers. In fact typical conditional-angle proofs would need to control precisely the adjacent interface, whereas our relative coefficient becomes small only upon averaging sufficiently many separated blocks. The marker neighborhood can include remote blocks whose fluctuations may have no bearing on the angle. A rare bad configuration at one immediate boundary is not excluded by (5). Also the low band of one scale is not automatically a low band of a different generator; recursive use would need a separate comparison.
+
+The abstract commuting-projection argument works for many local Gibbs models; its only non-Abelian input here is the genuine group-commutator conditional rarity p_n inherited from the preceding proof. In an Abelian group the anchor-poor event is certain, so that particular small p_n input fails. But free three-color Gaussian models can also possess abundant local nonparallel curvature vectors; the present relative energy bound alone cannot be a sufficient mass-gap mechanism. No uniform conditional correlation estimate r(A,B), complete interacting block inequality, BP-03 collective completion, BP-04 through BP-07, or historical continuum gate closure is claimed. It remains an open problem to turn noncommuting fluctuations into suppression of transmission of physical information across an overlapping interface.
+
+## 5. Prior art, diagnostics and handoff
+
+The general locality of conditional Gibbs updates and commuting-projection identities are standard. Related literature on local projection sums and products includes Anshu, Arad and Vidick, Simple proof of the detectability lemma and spectral gap amplification, Phys. Rev. B 93, 205142 (2016), DOI 10.1103/PhysRevB.93.205142, arXiv:1602.01210 (publisher abstract inspected). Its gap amplification results assume a gap and are not invoked here to prove one. The candidate technical increment is (2)-(5) for the actual Wilson block generator and the inherited non-Abelian events, especially the relative energy bound rather than the earlier state-weight bound. No claim that these projection estimates are fundamentally new or that the exact application is absent from literature; independent proof and priority review open.
+
+Diagnostics in JS: 180 numerical inequalities in small interacting one-dimensional binary Gibbs measures (N=6,8, update sizes 1,2, three couplings, five deterministic functions, three translation sets), checking the general weighted-energy estimate with one-dimensional normalization; maximum squared separated-projection commutation residual 1.20e-32. Another 92 cyclic neighbor-count checks over N=8,12,16,24,32 and all n<=N verified min(N,2n+1). These checks concern finite-dimensional algebra/geometry, not Wilson simulations or a computation of its spectral gap. No executable files changed or full repository suite run. Record the candidate derivation in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+Next acceptance target: establish a genuinely interacting conditional-angle estimate for the immediate physical overlap, or an all-function replacement for it whose exceptional sets can actually be controlled by the relative energy budget. Do not iterate remote bad-fraction estimates in place of that missing mechanism.
+
+
+---
+
+# BP-03 — rare internal overlap defects can be removed at multiplicative angle cost
+
+Baseline fdaee4a7e8da76a582242eb044a27c645cc13b01, 2026-12-09. Follow BP-03-RELATIVE-EXCEPTIONAL-BLOCK-ENERGY.md. Instead of another spatially averaged energy estimate, work on the immediate overlapping interface. There is an exact all-function conditional-angle comparison when the exceptional event lives INSIDE the overlap and is uniformly rare conditional on every exterior of that overlap. The result avoids the low-spectrum restriction and large neighborhood of the previous note. It does not remove exceptional parent exteriors, prove decay of the interacting angle, or close the continuum gap.
+
+## 1. Conditional good-overlap measure
+
+In the original finite periodic SU(2) Wilson law mu, take deterministic link sets A,B, C=A union B, and write X=U_(A minus B), Y=U_(B minus A), W=U_(A intersect B), Z=U_(outside C). Let G be a gauge-invariant event in W, with
+    a(X,Y,Z)=Pr_mu(G | X,Y,Z) in [1-p,1],   0<=p<1.       (1)
+Let nu=mu(. | G). In each parent exterior z the joint marginal law of the two exclusive variables changes by exactly
+    d nu_z^(X,Y) / d mu_z^(X,Y) = a(X,Y,z)/q(z),
+    q(z)=E_mu[a | Z=z] in [1-p,1].                        (2)
+The analogous global joint marginal on (X,Y,Z) changes by a/q, q=Pr_mu(G). In particular all these marginal laws are equivalent. The full law on W need not be equivalent; indeed G may remove a positive mass. We do NOT invoke a full-density comparison on the original link configuration space.
+
+## 2. Multiplicative comparison of the actual two-block gap
+
+For an arbitrary joint law lambda of X,Y with nontrivial exclusive spaces, let r(lambda) be their maximal correlation (the norm of the product of centered exterior projections). The two-update conditional gap g(lambda)=1-r(lambda) has the variational representation
+    g(lambda)=inf_(u(X),v(Y)) Var_lambda(u-v) /
+                    (Var_lambda(u)+Var_lambda(v)),        (3)
+where the denominator is positive. All functions are square integrable; real functions suffice. Indeed after centering, the numerator equals the denominator minus 2 Cov(u,v). The bound 2|Cov|<=r(Var u+Var v) proves one direction. For the other use nearly maximizing correlations and rescale both variances to one, changing one sign if necessary. If only one centered exclusive space is nonzero, g=1. If both are zero, the pair acts as 2I on the centered overlap space; this degenerate case is unchanged as regards the exterior spaces and is not included in (3).
+
+For every square-integrable h(X,Y), variance is the infimum over constants c of E|h-c|^2. Therefore (2) implies
+    (1-p)/q(z) Var_mu_z(h) <= Var_nu_z(h)
+                              <= 1/q(z) Var_mu_z(h).       (4)
+The common q(z) cancels in the ratio (3). Taking infima over the identical marginal L2 classes gives, for almost every z,
+    (1-p) g(mu_z) <= g(nu_z) <= g(mu_z)/(1-p).             (5)
+Equivalently the original conditional two-block gap is at least (1-p) times the good-overlap gap. The comparison is relative even when either gap tends to zero; there is no additive error floor. It holds without a bound on the magnitude of the functions.
+
+The same proof compares the GLOBAL relative two-update gap, on raw L2 or on the gauge-invariant subspace, without equating a physical norm to the raw essential supremum. Replace u,v by functions u(X,Z),v(Y,Z) in the chosen space and replace each variance in (3) by V_lambda(h)=E_lambda Var_lambda(h|Z). The identity V_lambda(h)=inf_w(Z) E_lambda|h-w|^2 yields (4) with global q instead of q(z), using (2)'s global version. For invariant h the conditional expectation is invariant by gauge equivariance; G invariant ensures both laws and their conditional projections preserve the invariant subspace. Equivalence of the XYZ marginal preserves the exterior function classes and their intersection (the Z-measurable functions, since the original law is equivalent to product Haar). The centered exterior projections on ker E_C have maximal correlation r, and the synthesis-map argument of BP-03-OVERLAPPING-BLOCK-ANGLE-FILTER.md gives the exact pair gap 1-r whenever at least one centered exterior space is nonzero: the norm of their projection sum is 1+r by taking near-maximal normalized pairs, with upper bound by Cauchy-Schwarz. Subtract from 2I. If both spaces vanish, the pair form is 2 times the relative variance instead. Thus (5) holds for the relative physical two-block gap as well (whenever the relative space is nontrivial). This compares infima, not the energy of the same arbitrary overlap-dependent function before and after conditioning.
+
+## 3. Application to the actual immediate Wilson overlap
+
+Suppose W contains the positive links of a translated b-cube, b>=4. Use the private links and k=floor(b/4)^4 separated based plaquette pairs of BP-03-LOW-BLOCK-ENERGY-NONABELIAN-ANCHORS.md. Put M=1+6 beta, J_o=M|Im A_o cross Im B_o| and t0=1/38400. The inherited small-ball bound and conditional private-link independence give, uniformly in ALL nonprivate links, probability <=2^(-k) that at least half the pairs have J_o<=t0. Since the exterior of W consists entirely of nonprivate links, conditional averaging gives (1) for G=the complement of this bad event, with p=2^(-k), uniformly in beta, volume and the exclusive fields X,Y,Z. The event is internal to W and gauge invariant. This is the actual original Wilson law, not a surrogate.
+
+The same construction works for separated private-link pairs in a rectangular overlap when all their anchor links lie in W and no private links share a face. In particular no remote block averaging is necessary: one cube in the immediate interface suffices for (5). For b=8,12,16 the values of k are 16,81,256 respectively. If the overlap is thinner than the required internal geometry this estimate need not be useful. In a recursive argument, the accumulated multiplicative comparison cost is bounded if sum_j p_j is finite and sup_j p_j<1; this controls ONLY the extra trimming cost, not the original angle or the geometric multiplicities.
+
+When W separates X from Y in the original interaction graph (no plaquette contains a link in both exclusive sets), the good law retains the conditional independence X independent Y given (W,Z), because G is a function of W. Thus a possible next mechanism is to bound the actual conditional channel X -> W -> Y under nu_z. Standard conditional-expectation contraction gives r(X,Y)<=r(X,W) r(W,Y) under that law. This is only an upper bound and neither factor is presently controlled uniformly. No such independence is asserted for arbitrary overlapping sets that fail the separator condition.
+
+## 4. Falsification test and remaining obstruction
+
+Equation (5) has a converse: an arbitrarily small original gap cannot be made uniformly positive by deleting events with the stated uniformly small conditional probability. The gap of the good law must also tend to zero in that situation. Thus merely having noncommuting anchors on the retained configurations cannot prove the desired angle estimate.
+
+An explicit separator countermodel: take W to include a uniform sign S and independent quaternion-pair marker variables. Given S, take independent X,Y which each equal S with probability 1-delta and -S with probability delta, 0<delta<1/2. Then X,Y are centered signs, their unique nonconstant correlation is (1-2 delta)^2, and the two-update gap is 4 delta(1-delta), tending to zero. Any good event of positive probability involving only the independent marker variables leaves that gap exactly unchanged. Marker variables can have genuine SU(2) noncommutativity (e.g. independent Haar pairs), or be chosen always noncommuting. This is a counterexample to an inference from marker abundance alone, NOT a Wilson counterexample. A proof must connect marker geometry to the actual transmission channel, rather than count marker density.
+
+This removes a specific technical obstruction for conditioning on rare INTERNAL overlap defects. It does not bound the good-overlap physical angle, handle rare bad parent exterior Z, control the discarded original parent residual energy pointwise, or compare quantum and block-generator spectra. The raw conditional angle can still have bad exterior fibers. No BP-03 collective completion, BP-04 through BP-07, historical continuum gate, or Yang-Mills mass gap is claimed. Next acceptance target: show quantitative contraction of the actual exclusive-data transmission through a good internal overlap with non-Abelian dynamics, beyond the massless Gaussian and independent-marker controls. A constant single-level angle without summable scale control is insufficient.
+
+## 5. Prior art and checks
+
+Maximal correlation/two-projection identities are classical; see Qian Qin, Analysis of two-component Gibbs samplers using the theory of two projections, Ann. Appl. Probab. 34 (2024), 4310–4341, DOI 10.1214/24-AAP2066 (indexed abstract inspected); and Convergence properties of the Gibbs sampler for perturbations of Gaussians, DOI 10.1214/aos/1033066202 (indexed excerpt inspected). The variance comparison is an elementary bounded-density perturbation argument of the usual comparison type, not a new general spectral theorem. The candidate increment is the immediate Wilson overlap marginal application of the inherited uniform non-Abelian rarity, including its two-sided relative-gap formulation and its explicit limitation. Novelty and independent correctness review are open; do not claim priority.
+
+Diagnostics: 512 deterministic positive binary joint distributions and acceptance arrays with p in {1/2,1/4,1/16,1/256}; checked (5) using the exact binary correlation formula numerically. All passed, minimum slack 0.0006235580838964971. Four independent-marker binary marginal controls checked 1-r=2 epsilon for symmetric off-diagonal weights epsilon, maximum error 5.55e-17. These diagnostics test only the scalar comparison, not Wilson simulation or a spectral computation for the gauge theory. No executable files changed and no full repository suite run. Archive this as a candidate technical increment in ORIGINAL-PROOFS.md; no proof-progress counter increment.
+
+
+---
+
+# BP-03 — adjacent raw boundary channels approach unit correlation; physical shell reduction
+
+Baseline 0a966a6f47e5a7677047ad746c9c6fd479f55b35, 2026-12-09. Follow BP-03-GOOD-OVERLAP-ANGLE-COMPARISON.md. Test the proposed maximal-correlation product through a good internal overlap. We prove an actual volume-uniform weak-coupling obstruction for both RAW adjacent channel factors, including after the good-overlap conditioning. Then isolate the central shell-to-shell physical channel exactly. This is a negative result and a route correction, not an interacting physical gap estimate.
+
+## 1. Uniform weak-coupling plaquette estimate without perturbation theory
+
+On the ordinary periodic N^4 SU(2) lattice, write L=4N^4, P=6N^4, S=sum_p(1-Re U_p), and Z(beta)=integral exp(-beta S) dHaar. All quaternion norms are Euclidean. For beta>=1 put t=beta^(-1/2). A normalized Haar unit quaternion lies within chord distance t of I with probability at least t^3/16: in angular coordinates, integrate (2/pi) sin^2(theta) from 0 to t and use sin(theta)>=2 theta/pi there. The lower coefficient 8/(3 pi^3) exceeds 1/16.
+
+If all links lie in these balls, each plaquette satisfies |U_p-I|<=4t by telescoping the four unit-quaternion factors, including inverses. Thus S<=8 P/beta using 1-Re q=|q-I|^2/2. Product Haar yields
+    -log Z(beta) <= 8P+L(log 16+(3/2)log beta).
+The function F(beta)=-log Z(beta) is concave, with F(0)=0, F'=E_beta S and F''=-Var_beta S. Consequently beta E_beta S<=F(beta). Translation and hypercubic symmetry give for every individual elementary plaquette
+    E_mu(1-Re U_p) <= d(beta):=(8+(2/3)log 16+log beta)/beta.     (1)
+The estimate is deliberately crude but uniform in N and tends to zero as beta diverges. No low-temperature expansion, independence of interacting links or continuum trajectory is needed.
+
+For ANY gauge-invariant event G of probability at least 1-p, p<1, put nu=mu(.|G). Nonnegativity of the defect yields, for each fixed face,
+    E_nu(1-Re U_p) <= d(beta)/(1-p).                           (2)
+This uses the original unconditional symmetry only in (1); G need not preserve translations. In particular it applies to the actual internal good-overlap events of the preceding note. Even if a sharper plaquette estimate is available, (1) suffices for the obstruction.
+
+## 2. Two open paths witness near-unit raw correlation
+
+Take the periodic slab geometry of BP-03-OVERLAPPING-BLOCK-ANGLE-FILTER.md, N even >=8, 1<=s<=floor(N/4), with no parent exterior. The exclusive sets X and Y consist of all links with bases respectively at j=x_1 in [s,N/2) and [N/2+s,N). The overlap W consists of the two remaining strips [0,s), [N/2,N/2+s). No plaquette contains both an X and a Y link; every face's bases are in at most two successive slices.
+
+At j=N/2-1 pick any positive 12-face, with its four edge variables
+    a=U_1(x), b=U_2(x+e_1), c=U_1(x+e_2), d=U_2(x).
+Here a,c,d belong to X, and b belongs to W. Define two open parallel transports from x+e_1 to x+e_1+e_2:
+    H_X=a^(-1) d c,    H_W=b.
+They transform by the same left and right endpoint gauge rotations. Each has exactly Haar marginal under mu and under any invariant nu: rotate the starting vertex independently, leaving the distinct ending vertex fixed; marginal invariance under all left translations characterizes Haar. In particular their four real quaternion components are centered with variance 1/4.
+
+The identity
+    H_X dot H_W = Re(H_X^(-1) H_W)=Re(a b c^(-1) d^(-1))
+follows by cyclicity of the real quaternion trace. For some coordinate i, the correlation of the unit-variance functions 2(H_X)_i and 2(H_W)_i is at least E_nu Re U_p, since the four correlations sum to four times that expectation. These functions are admissible for RAW maximal correlation r_nu(X,W). Combining with (2) gives
+    r_nu(X,W) >= max(0,1-d(beta)/(1-p)).                       (3)
+At the periodic seam j=N-1 exactly the same geometry has a,c,d in Y and b in W, yielding the identical bound for r_nu(W,Y). Hence
+    1 >= r_nu(X,W) r_nu(W,Y)
+      >= [max(0,1-d(beta)/(1-p))]^2.                           (4)
+For p bounded away from 1, the product tends to ONE as beta tends to infinity, uniformly in N and in the overlap width s. This holds for good internal overlap events from the preceding note whenever their geometric hypotheses apply. It also holds with G the full space.
+
+The two-factor raw data-processing upper bound on r_nu(X,Y) therefore cannot give a uniform strict contraction at weak coupling. It may still yield a small beta-dependent decrement and (4) does NOT preclude a long product with many interfaces. It is not a lower bound on r_nu(X,Y) itself. The witnesses are gauge-variant open paths; their physical projections vanish, so (3) does not imply any physical maximal correlation lower bound. This distinction is essential. There is no contradiction with a positive physical mass gap. The near-flat mechanism is also present in Abelian theories.
+
+## 3. Exact reduction to the two physical boundary shells
+
+For arbitrary deterministic exclusive sets X,Y and overlap W, let Z denote remaining links, and require no plaquette meets both X and Y. Define S_X as the W links belonging to any plaquette meeting X, and similarly S_Y. We use symbols for both link sets and their observed variables. The Wilson density factors as
+    f_X(X,S_X,Z) f_Y(Y,S_Y,Z) f_W(W,Z)
+relative to product Haar in the corresponding variables. Allocate all plaquettes involving X to the first factor, those involving Y to the second, and the rest to the third. Multiplication by any internal event 1_G(W) changes only the third factor. For almost every (W,Z) under nu=mu(.|G), the conditional law of X and Y is a product; the conditional X law depends on W only through S_X, and the Y law only through S_Y. Consequently for integrable u(X,Z),v(Y,Z),
+    E_nu[u v | W,Z]=u_bar(S_X,Z) v_bar(S_Y,Z),
+    u_bar=E_nu[u|S_X,Z], v_bar=E_nu[v|S_Y,Z].                 (5)
+This holds for the original measure as well, and for arbitrary positive-probability internal G, without a rarity requirement. For slab width s>=2 the facing shells are disjoint: each crossing plaquette has bases only in two adjacent slices, so S_X and S_Y lie in opposite boundary slices within each strip. They may share vertices, which is not an independence statement.
+
+Define the relative physical correlation r_phys(D,E;Z) using globally gauge-invariant functions of (D,Z) and (E,Z) with zero conditional expectation given Z and unit global L2 norms, taking the supremum of absolute pairings. When a centered space is zero set the correlation to zero. Because all link-set observations are equivariant and the measure is invariant, conditional expectations preserve physical invariance (this statement uses global relative spaces, not a possibly symmetry-breaking fixed exterior). For invariant relative-centered u,v the shell images in (5) remain invariant and relative-centered. Taking expectations gives the genuine physical-channel inequality
+    r_phys(X,Y;Z)
+        <= r_phys(X,S_X;Z) r_phys(S_X,S_Y;Z)
+                              r_phys(S_Y,Y;Z)
+        <= r_phys(S_X,S_Y;Z).                                (6)
+For the first inequality, ||u_bar||<=r_phys(X,S_X;Z)||u|| by duality within the centered invariant shell subspace, and similarly for v; apply the shell correlation bound to (5). The raw version follows identically. The same proof gives the exact equality of each adjacent correlation r_phys(X,W;Z)=r_phys(X,S_X;Z), and the analogous Y equality: the conditional image of u on W,Z already lies on S_X,Z, and the shell subspace is contained in the W subspace. This equality holds also for the raw correlation. No raw/physical norm identification is made.
+
+This isolates the central channel spanning the full overlap thickness. One need not contract the almost deterministic raw adjacent open-path channels. For invariant functions the shell observables may equivalently be regarded as functions on the compact gauge-orbit quotient of the observed links including Z (compact gauge group acting continuously, invariant conditional expectations). In particular open-path components do not by themselves define physical shell functions. No claim is made that the quotient variables are independent, that a fixed local loop list spans them uniformly, or that G retains the Markov property for arbitrary finer subdivisions of W.
+
+## 4. Decision and next acceptance test
+
+The previous two-factor raw approach is quantitatively obstructed. The exact physical shell reduction (6) tells us where to look for an interacting mechanism: propagation of gauge-invariant boundary information across a finite-thickness region, not the strength of the almost deterministic adjacent raw constraints. A local marker count cannot bound this central norm, as shown by the independent-marker model in the previous note. Nor does (6) by itself improve the original physical correlation. A useful next test is a genuine bound on the central physical channel for the original Wilson overlap with the appropriate scale dependence; if a character or transfer representation is used, it must control the full physical operator norm, not just individual open-line insertions or selected characters. A fixed-scale bound must be accompanied by summable multiscale control. No BP-03 collective completion, BP-04 through BP-07, historical continuum gate or mass gap is claimed.
+
+## 5. Prior art and checks
+
+Gauge averaging for open paths is standard (Elitzur's theorem; see Mean Field Approaches to Lattice Gauge Theories: A Review, Entropy 27 (2025), 250, https://doi.org/10.3390/e27030250, section 4.3, indexed excerpt inspected). The HGR maximal correlation and its conditional expectation formulation are classical; see Anantharam, Gohari, Kamath, Nair, On Maximal Correlation, Hypercontractivity, and the Data Processing Inequality studied by Erkip and Cover, https://arxiv.org/abs/1304.6133, abstract inspected. Local Gibbs factorization and the elementary pressure concavity estimate are standard tools. The candidate negative increment is their explicit volume-uniform application to the exact raw two-factor overlap route, including the good-overlap conditioning, and the separation of the physical central shell problem. No claim of novelty of data processing, gauge averaging, or the Gibbs Markov property. Independent correctness and priority review open.
+
+Diagnostics: 5636 cyclic slice geometry checks for N=8,12,16,24,32,64,128 and all allowed s; 1024 deterministic unit-quaternion four-edge identity checks, maximum absolute error 4.44e-16; checked Haar ball coefficient 8/(3 pi^3)>1/16. These are geometry and algebra checks, not samples from the Wilson ensemble or numerical verification of its physical spectrum. No executable files changed or full repository suite run. Archive the precise negative result in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+
+---
+
+# BP-03 — finite periodic physical channel, spectral witness and thermal-diagonal obstruction
+
+Baseline d8ab3c1ffd98732eb70a4462f731d341b542f524, 2026-12-09. Follow BP-03-RAW-BOUNDARY-CHANNEL-OBSTRUCTION.md. The stationary central physical slice channel is exactly a ground-state transfer gap in another language. We derive an explicit finite-period spectral witness, a two-sided relative-gap comparison accounting for the return arc, and a product-chain obstruction to assuming a uniform thermal diagonal estimate from a spectral gap. This is a quantitative route audit, not a proof of the required infrared contraction.
+
+## 1. Exact physical transfer on the periodic Wilson cylinder
+
+Fix a finite periodic three-dimensional spatial lattice and beta>0. The fourth direction has T slices, with periodic boundary. Integrate every temporal link. The spatial-slice variables then have a nearest-neighbor periodic density formed from the physical Wilson kernel K(x,y), where x,y are the spatial link configurations modulo spatial gauge transformations. More explicitly the kernel is the product of half-spatial plaquette factors at each endpoint times the Haar integral over temporal links of the mixed-plaquette factors. The temporal link variables in distinct time steps are disjoint, and the spatial plaquette factors are counted once on multiplying the kernels. The integral is invariant under separate spatial gauge transformations of the two arguments, so it descends to the compact orbit space with reference measure the pushforward of product Haar. The physical transfer is selfadjoint and nonnegative by the standard Wilson transfer construction (Osterwalder–Seiler). Its kernel is continuous and strictly positive on the compact space. It has a simple top eigenvalue lambda_0>0 and continuous strictly positive normalized ground state psi_0; these follow from positivity improvement for the compact operator. These are finite-cutoff facts; no uniform bound on the ground-state minimum is assumed.
+
+Use the Doob ground-state transform
+    pi(dx)=psi_0(x)^2 Haar_quotient(dx),
+    k_1(x,y)=K(x,y)/(lambda_0 psi_0(x) psi_0(y)).
+The symmetric kernel defines a reversible Markov operator P on L2(pi), with nonnegative spectrum, top eigenvalue 1 and centered norm l=lambda_1/lambda_0<1 (if the centered operator is zero set l=0). Denote its powers' kernels by k_j. Mercer expansion on this compact full-support space, or the positive-operator kernel factorization, gives positive semidefinite kernels k_j-1 for j>=1. Their diagonals are finite at each fixed cutoff. Normalizing the top eigenvalue and telescoping the psi_0 factors in the original cyclic density gives exactly the periodic law proportional to prod_i k_1(x_i,x_(i+1)) prod_i pi(dx_i).
+
+For the infinite-time stationary path, the joint law of slices s steps apart is pi(dx) pi(dy) k_s(x,y). The maximal correlation of arbitrary physical slice functions equals ||P^s|| on the centered space, namely l^s. With lattice spacing a, this is exp(-a s m_a) where m_a=-log(l)/a. This identity is standard reversible-chain spectral theory, not a new gap estimate. The finite-period law is NOT this stationary law.
+
+## 2. Finite-period spectral witness without replacing the return arc
+
+Let s,t>=1 and T=s+t. The exact two-slice probability law of the original periodic Wilson measure is
+    J_(s,t)(dx,dy) = k_s(x,y) k_t(x,y) pi(dx) pi(dy)/Z_T,
+    Z_T=Tr P^T = integral k_T(x,x) pi(dx).
+The two marginals coincide and equal pi_T(dx)=k_T(x,x) pi(dx)/Z_T. In particular both joint and marginal depend on the return arc of length t. Define M_T=sup_x k_T(x,x)>=1 and r_(s,t)=maximal correlation under J_(s,t).
+
+Claim:
+    r_(s,t) >= l^s/M_T.                                  (1)
+By interchanging s,t one can replace l^s by max(l^s,l^t). If l=0 the bound is trivial. Otherwise take a real centered normalized eigenfunction h for l, and c=E_pi_T h. The kernel k_s(k_t-1) is positive semidefinite by the Schur product theorem, since k_s and k_t-1 are positive semidefinite. This holds for continuous kernels, and hence their integral quadratic forms are nonnegative (approximation by finite sums or Mercer). Therefore
+    Z_T Cov_J(h(x),h(y))
+      = integral (h(x)-c)(h(y)-c) k_s(x,y)k_t(x,y) pi(dx)pi(dy)
+      >= <h-c,P^s(h-c)>_pi
+      = l^s+c^2.
+On the other hand
+    Z_T Var_pi_T(h) = integral (h-c)^2 k_T(x,x) pi(dx)
+      <= integral h^2 k_T(x,x) pi(dx) <= M_T.
+The first upper uses minimization over constants with the actual pi_T weight. The resulting correlation of the same eigenfunction at both ends proves (1). In fact the sharper denominator integral h^2 k_T pi suffices. No bounded-eigenfunction norm estimate, small-field localization or infinite-time limit is used in this witness.
+
+The Schur argument also shows that the two-slice covariance is nonnegative for identical real centered probes: the joint kernel is positive semidefinite. The witness estimates the full physical-slice correlation from below; it does not prove a desired upper bound. Any upper bound r_(s,t)<=q implies the finite-cutoff necessary condition l^s<=q M_T.
+
+## 3. Multiplicative return-arc comparison
+
+Put delta_j=sup_x(k_j(x,x)-1). Kernel positivity gives |k_j(x,y)-1|<=delta_j by the two-point Cauchy-Schwarz inequality for k_j-1. For j>=2,
+    delta_j <= l^(j-2) delta_2,                         (2)
+by nonnegative spectral expansion (or P restricted to the centered space). All constants here may depend on the cutoff, spatial volume, and beta. When delta_t<1, the periodic joint law differs from the stationary s-step pair law by the density k_t/Z_T, bounded above and below by (1+delta_t)/Z_T and (1-delta_t)/Z_T. Apply the variance-ratio characterization from BP-03-GOOD-OVERLAP-ANGLE-COMPARISON.md to the two observed slices. With g_per=1-r_(s,t), g_stat=1-l^s:
+    [(1-delta_t)/(1+delta_t)] g_stat <= g_per
+        <= [(1+delta_t)/(1-delta_t)] g_stat.           (3)
+This is a relative comparison of gaps; its error does not have to be smaller than g_stat itself. But delta_t must be controlled independently to use it toward a gap theorem. For fixed cutoff and spatial volume, l<1 is already known and (2) makes (3) converge to equality as t increases. This does not justify exchanging that limit with beta tending to infinity or increasing spatial volume. In particular using (2) with an assumed physical mass is circular for proving that mass.
+
+## 4. How it applies to the actual physical shells and internal trimming
+
+In the two-strip geometry of the previous note, take one strip with spatial-slice indices j=N/2,...,N/2+s0-1, s0>=2. The two facing shells contain all transverse spatial links at the first and last of these slices, respectively: every such link is on a plaquette in the 1i plane crossing the corresponding exclusive boundary. Thus the raw-independent, gauge-invariant shell classes include all physical functions of those full spatial slices. In the untrimmed periodic Wilson law the shell correlation is at least r_(s0-1,N-s0+1), to which (1) applies. This is a lower bound and does not equate the larger shell spaces to single-slice spaces. It does not involve a parent exterior; a fixed exterior introduces additional conditions not considered here.
+
+If the good event G is constructed using separated private-link pairs strictly between these two observed slices, so that neither observed slice contains a private link, the inherited conditional rarity bound gives Pr(G|both slices)>=1-p. One can choose an internal cube if the strip is sufficiently thick. The two-slice marginal density changes by a factor a(x,y)/Pr(G) with 1-p<=a<=1, just as in the previous overlap comparison. It follows that
+    1-r_good <= (1-r_(s,t))/(1-p),
+    r_good >= max(0,(l^s/M_T-p)/(1-p)).                (4)
+Here s is the number of steps between the observed slices, not the strip width. The good shell correlation is at least this good two-slice correlation. This argument requires the specified internal geometry; a good event depending on arbitrary observed private links does not automatically satisfy this comparison. No estimate of the original interacting correlation from above results.
+
+## 5. Countercontrol: a spectral gap does not bound the thermal diagonal uniformly in dimension
+
+Take m independent symmetric binary reversible chains with single-site stationary law uniform and nonconstant eigenvalue l in (0,1). The simultaneous product transition has centered norm l for every m. At a fixed period T the normalized diagonal of the product is exactly
+    M_T=(1+l^T)^m.
+This diverges exponentially with m although the centered spectral gap 1-l is fixed. Similarly delta_t=(1+l^t)^m-1. The periodic joint law itself factors into m independent binary pairs; by the product spectral decomposition of their conditional expectation operators, its maximal correlation equals the single-pair value, independent of m. Explicitly that value is (l^s+l^t)/(1+l^(s+t)), obtained by multiplying the two binary kernels. Hence the diagonal condition in (3) is sufficient, not necessary, and may be vastly too strong in a thermodynamic limit. This countercontrol is NOT a Wilson counterexample. It rules out a generic dimension-free diagonal bound deduced solely from a gap and prevents treating diagonal control as an automatic new mechanism.
+
+## 6. Research decision
+
+The one-strip stationary physical-channel route is exactly the transfer spectral problem. Finite-period return-arc control adds a genuine complication, not a shortcut. Equations (1)-(4) give finite-cutoff necessary tests and a precise conditional comparison. Do not iterate spectral reformulations or aim for a dimension-free pointwise thermal diagonal as the main target without an independent physical argument. A more promising next investigation is to seek a LOCAL relative comparison of periodic and stationary variance forms that can tensorize in the product control, and to test whether actual Wilson interactions permit such a comparison without assuming the sought gap. Alternatively find a genuinely new original-measure collective inequality that bounds the physical transfer Dirichlet form relative to variance rather than merely rewriting it. The present note does not prove either. No BP-03 completion, historical continuum gate closure, or mass gap.
+
+Prior art: K. Osterwalder and E. Seiler, Gauge field theories on a lattice, Ann. Phys. 110 (1978), DOI 10.1016/0003-4916(78)90039-8 (publisher abstract inspected); D. Aldous and J. Fill, Reversible Markov Chains and Random Walks on Graphs, section 4.4, Lemma 4.28, https://www.stat.berkeley.edu/~aldous/RWG/Book_Ralph/Ch4.S4.html (inspected). The ground-state transform, periodic trace representation, maximal correlation identity, Schur product and bounded-density variance comparison are standard. The candidate technical audit is the explicit finite-period witness (1), relative comparison (3)-(4) and dimension countercontrol in the BP shell geometry; no general originality or priority claim, independent review open.
+
+Diagnostics: 875 deterministic reversible two-state models with p in {.05,.2,.5,.75,.95}, l in {.01,.1,.4,.7,.95}, s=1..5, t=2..8. Checked (1) and (3) whenever delta_t<1; all passed. Minimum numerical slack for (1) 1.67e-17, for (3) zero. Maximum pair symmetry error 2.78e-17. Product diagonal log values at l=.5,T=4,m=10,100,1000 are approximately .606,6.062,60.625. Diagnostics check algebra on binary controls, not Wilson simulation or its gap. No executable files changed or full repository suite run. Archive this route audit in ORIGINAL-PROOFS.md as candidate technical/negative material without incrementing the proof-progress counter.
+
+
+---
+
+# BP-03 — a gapped positive transfer can have a nearly deterministic middle-layer bridge
+
+Baseline acfbd2859d3dd334e8fcbd53c70099a5b1e087f4, 2026-12-09. Follow BP-03-PERIODIC-PHYSICAL-CHANNEL-SPECTRAL-TEST.md. Test whether a conditional middle-slice update can replace the physical transfer Dirichlet form. There is an exact one-sided variance comparison, but the corresponding two-sided bridge can have a vanishing gap even when the transfer gap tends to one. The counterexample uses high-girth generalized hexagons; it is NOT a Wilson counterexample.
+
+## 1. Exact stationary transfer identities
+
+Use the reversible nonnegative ground-state-transformed physical Wilson transfer P and its stationary marginal pi from the preceding note. Consider its stationary three-slice chain X0,X1,X2. For every real L2(pi) function f put
+    D(f)=<f,(I-P)f>_pi,
+    A(f)=E Var(f(X1)|X0),
+    B(f)=E Var(f(X1)|X0,X2).
+Since E[f(X1)|X0]=Pf(X0), stationarity and selfadjointness give
+    A(f)=<f,(I-P^2)f>_pi.
+By spectral calculus on [0,1],
+    D(f)<=A(f)<=2D(f),    0<=B(f)<=A(f).              (1)
+The second inequality is total conditional variance. More precisely
+    A(f)-B(f)=E Var(E[f(X1)|X0,X2]|X0).
+For Wilson, the two-sided conditional spatial-slice density on orbit coordinates is proportional to K(X0,x) K(x,X2) relative to quotient Haar: the ground-state factors cancel. This is the actual integrated Wilson bridge, not an auxiliary frozen gauge model. In contrast the one-sided transition still contains the ground-state factor psi_0(x).
+
+A uniform lower on B relative to variance at the appropriate scale would suffice for a transfer gap via (1), but (1) does NOT prove that such a lower is necessary. We next show that even strictly positive, positive-definite finite transfer kernels cannot support a universal converse B>=c D, or a dimension-free bridge gap bound from a transfer gap.
+
+## 2. A high-girth reversible chain with nearly maximal transfer gap
+
+For each prime power q>=2 take a generalized hexagon of order (q,q). Its incidence graph is bipartite, regular of degree d=q+1, diameter 6 and girth 12; the number n of vertices on each side is (q^3+1)(q^2+q+1). Existence and parameters are classical (Exoo and Jajcay, Dynamic Cage Survey, Electronic Journal of Combinatorics 18 (2011), DS16, section 2.2.3, p.14, inspected page image). The state space is the point side, with uniform pi. Let R be normalized incidence from points to lines, and P=RR* the two-step simple random walk from points to points. Thus P is symmetric, stochastic and nonnegative as an operator. Write A_G for the adjacency matrix of the point graph, where distinct points sharing a line are adjacent. Girth excludes multiple common lines, giving
+    P=(d I+A_G)/d^2.
+
+For completeness the point graph has distance layers 0,1,2,3 and intersection array b=(q(q+1),q^2,q^2), c=(1,1,q+1). To see this, for an incidence distance 2i with i=1,2 there is exactly one shortest path from the root (otherwise a cycle of length at most 8). The unique preceding line has one preceding point and q-1 other points in the same layer. Each of the remaining q lines has q other points in the next layer: a shorter or equal-layer return would give a cycle of length at most 10. For distance 6 every incident line has distance 5 from the root by bipartiteness and diameter 6. Each such line has a unique preceding point at distance 4 (two paths of length 5 would yield a cycle of length at most 10); the q-1 remaining other points have distance 6. This gives c_3=q+1, a_3=q^2-1. Thus the quotient matrix, in row-by-layer convention, is
+    [0, q(q+1), 0, 0;
+     1, q-1, q^2, 0;
+     0, 1, q-1, q^2;
+     0, 0, q+1, q^2-1].
+Its characteristic roots are q(q+1),2q-1,-1,-q-1 by the tridiagonal determinant recurrence. They comprise the full adjacency spectrum: the distance matrices A_i are polynomials of degree i in A_G by the intersection recurrence, with a degree-four annihilating polynomial; the four-dimensional distance-layer restriction has all four distinct roots. Consequently the largest centered eigenvalue of P is
+    l_q=3q/(q+1)^2,
+and the transfer gap 1-l_q tends to ONE as q grows.
+
+## 3. Midpoint reconstruction defeats the two-sided variance
+
+Realize X0,X1,X2 by four consecutive simple random-walk edges on the incidence graph, with X1 the point after two edges. At each of the last three choices of edge, immediate backtracking has conditional probability 1/d. With probability at least 1-3/d the walk has no immediate reversal. By girth 12 such a four-edge walk is simple, is a geodesic, and is the unique four-edge path between its endpoints: any distinct competing path of length at most four would create a cycle of length at most eight. Hence on that event X1 is determined by X0,X2. The event that the endpoints have graph distance four is itself measurable in those endpoints and guarantees unique reconstruction.
+
+Choose f taking values +/-1 with counts as balanced as possible on the point set. Its variance is at least 1-1/n^2. Predict f(X1) by the unique midpoint value when the endpoints are distance four, and zero otherwise. The conditional expectation minimizes mean-square prediction error, so
+    B(f)<=3/d,
+    inf B(f)/Var_pi(f) <= 3/[d(1-1/n^2)] -> 0.          (2)
+In contrast D(f)>= (1-l_q) Var_pi(f). This is not a metastable small-transfer-gap phenomenon: the original gap tends to one.
+
+## 4. Strict positivity and positive definiteness do not cure the obstruction
+
+Let J be uniform resampling and eta=1/d. Put
+    P_eta=(1-2eta)P+eta I+eta J.
+For q>=2 this is symmetric stochastic, with every entry >=eta/n>0, and positive definite, with eigenvalues on the centered space at least eta. Its centered norm is exactly (1-2eta)l_q+eta, which still tends to zero. Sample each of its two transitions by independently choosing its mixture component. With probability at least 1-4eta both use P; conditional on this, the four-edge realization has no immediate reversal with probability at least 1-3/d. On their intersection the same midpoint predictor is exact. Elsewhere its squared error is at most 4 because f is +/-1 and the predictor lies in [-1,1]. Therefore
+    B_eta(f)/Var_pi(f) <= 4(4eta+3/d)/(1-1/n^2)
+                        =28/[d(1-1/n^2)] -> 0.          (3)
+Thus no universal positive constant c can satisfy B>=c D for strictly positive reversible positive-definite finite transfer matrices. Nor does a transfer gap bounded away from zero imply a dimension-free bridge gap. The construction uses finite geometry, not a local four-dimensional gauge action. It disproves only generic implications based on transfer positivity/reversibility, not a Wilson-specific comparison.
+
+## 5. Decision for the original Yang-Mills problem
+
+Equation (1) identifies the one-sided conditional form A as equivalent to D with absolute factors one and two, on the full physical function space. A bound A>=2 c a Var would imply D>=c a Var; a bound D>=c a Var implies A>=c a Var. But this is a target, not a new collective estimate. The two-sided Wilson bridge is attractive because psi_0 cancels; (2)-(3) show why this convenience can introduce a strictly stronger and generically false reverse comparison. An independent Wilson-specific conditional innovation estimate, or a genuinely collective estimate of the one-sided form accounting for the ground-state weight, is necessary if using this strategy. In particular neither positivity improvement, finite-volume reflection positivity, nor non-Abelian local fluctuations prove this comparison by themselves. A direct continuum separated-word estimate remains another route. No BP-03 completion, historical continuum gate closure or mass gap.
+
+Prior art: G. Exoo and R. Jajcay, Dynamic Cage Survey, Electronic Journal of Combinatorics 18 (2011), DS16, section 2.2.3, https://www.combinatorics.org/files/Surveys/ds16/ds16v2-2011.pdf (p.14 inspected). The generalized hexagon parameters, distance-regular spectrum, prediction-as-conditional-expectation, and elementary transfer identities are established tools. The candidate negative contribution is the use of unique midpoint reconstruction on these high-degree positive transfers, including the strictly positive perturbation, to disprove a generic bridge-gap comparison in the BP route. No exhaustive novelty audit or independent correctness review; priority not claimed.
+
+Diagnostics: 72 scalar/algebra checks for q=2,3,4,5,7,8,11,16,31,64,127,256: 48 exact BigInt checks of characteristic roots, 12 layer count identities and 12 perturbed transfer gap checks. All passed. These checks do not construct the full incidence graphs or compute a Wilson ensemble. No executable files changed or full repository suite run. Archive this negative result in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+
+---
+
+# BP-03 — ground-state-independent local conditional innovation and angular-cell refinement
+
+Baseline 37ab7d31614bc6c0988c24be7eb2b95c50f56348, 2026-12-09. Follow BP-03-TWO-SIDED-BRIDGE-GAP-OBSTRUCTION.md. Obtain an actual all-function comparison of the one-sided physical transfer form to spatial conditional variances, without a lower bound on the unknown ground-state density. A refinement retains a much better factor for small angular cells. This is a local comparison, not a collective infrared inequality.
+
+## 1. Temporal-gauge lift of the stationary physical pair
+
+Use the finite spatial SU(2) lattice, beta>=0, with m positive spatial links and product Haar dx. Set b(x)=exp[(beta/2) sum_(spatial p) Re U_p(x)], ignoring constants common to all configurations. The unprojected temporal-gauge kernel is
+    K_raw(x,y)=b(x)b(y) exp[beta sum_e x_e dot y_e].
+Here x_e,y_e are unit quaternions and x_e dot y_e=Re(x_e y_e^(-1)). The physical transfer is its restriction to spatially gauge-invariant functions: integrating the temporal links is equivalent to projecting by Haar spatial gauge averaging. K_raw commutes with simultaneous spatial gauge transformations, and its strictly positive continuous kernel has a unique positive normalized top eigenfunction psi. Uniqueness and gauge symmetry make psi gauge invariant, so this is also the top physical ground state. This finite-cutoff lifting is used for ONE stationary transition, not to discard the periodic time holonomy in a finite temporal circle.
+
+Put pi(dx)=psi(x)^2 dx and h(x)=b(x)psi(x). The stationary raw pair (X,Y) has joint density proportional to
+    h(x)h(y) exp[beta sum_e x_e dot y_e].               (1)
+Its two marginals are pi. For a physical f, E[f(Y)|X] is exactly the ground-state-transformed physical transfer P applied to f. Consequently A(f)=E Var(f(Y)|X)=<f,(I-P^2)f>_pi, and D<=A<=2D as in the preceding note. We may condition on additional raw link observations in (1), even though such observations need not be gauge invariant; the resulting averaged inequality applies in particular to every physical f. No identification of raw and physical maximal-correlation norms is required.
+
+## 2. Cross-ratio lemma
+
+Suppose a joint probability has positive density proportional to u(x)v(y)k(x,y) relative to a product of finite measures. Assume k is bounded above and below by positive constants, and its logarithmic cross-ratio has absolute value at most Delta:
+    |log k(x,y)+log k(x',y')-log k(x,y')-log k(x',y)| <= Delta.
+The one-sided positive weights can be arbitrary integrable weights. For any two conditional x distributions given y,y', their likelihood ratio has supremum/infimum <=exp(Delta), since all one-sided weights cancel. The same holds for the conditional y distributions given x,x'.
+
+For clarity, if a normalized likelihood ratio lies in [l,u], l<=1<=u, its total variation distance from the reference probability is at most (1-l)(u-1)/(u-l), by the chord bound on the convex positive-part function and the unit mean. Maximizing at fixed u/l<=R gives (sqrt(R)-1)/(sqrt(R)+1), attained at l=1/sqrt(R), u=sqrt(R). The degenerate constant ratio gives zero. Thus both conditional Markov kernels have Dobrushin total variation coefficient at most t=tanh(Delta/4). The alternating kernel on y, first sampling x|y and then y'|x, has oscillation contraction at most t^2, by the elementary total variation bound on expectations of bounded functions.
+
+This alternating kernel is the positive selfadjoint product of the conditional expectation map and its adjoint on the y marginal L2. It is compact: the bounded positive k gives bounded density of the joint relative to its two marginals (compare with normalized product of u and v), so the conditional expectation map is Hilbert-Schmidt. Every nonzero eigenfunction of the alternating kernel is essentially bounded since its kernel relative to the y marginal is bounded. An eigenfunction with nonzero centered eigenvalue is nonconstant and has positive essential oscillation, hence that eigenvalue is at most t^2. The same bound on the centered norm follows by the compact positive spectral theorem; if the centered operator is zero it is immediate. Therefore for all square-integrable g(y),
+    E Var(g(Y)|X) >= sech^2(Delta/4) Var(g(Y)).         (2)
+This argument also applies on measurable restrictions of the product variables with positive mass, and separately to real and imaginary parts. It is a standard type of likelihood-ratio/Dobrushin comparison, not a new general contraction theorem.
+
+## 3. Application to the actual Wilson pair
+
+Fix a nonempty spatial link set B of size k and reveal V=Y_(outside B). For each V the joint law of X and Y_B in (1) is of exactly the form in section 2, with interaction
+    k_B(x,y_B)=exp[beta sum_(e in B) x_e dot y_e].
+All factors involving V, spatial staples and psi are one-sided weights. The logarithmic cross-ratio is
+    beta sum_(e in B) (x_e-x'_e) dot (y_e-y'_e),
+whose absolute value is <=4 beta k, with no dependence on the remaining spatial volume. Applying (2) to f(V,Y_B) and integrating over V gives
+    A(f) >= E Var(f(Y)|X,V)
+         >= sech^2(beta k) E_pi Var(f|Y_(outside B))
+         = sech^2(beta k) D_B(f).                     (3)
+The first inequality is total conditional variance. In particular
+    D(f) >= (1/2) sech^2(beta k) D_B(f).
+This holds for all physical L2 functions with the actual ground state, not for a reference product prior. It requires no regularity or uniform bound on psi beyond the finite-cutoff construction. The comparison is useful for a fixed number of links, not a fixed physical cube whose number of links grows.
+
+Sharpness of the abstract input: on two binary signs with uniform base weights and interaction exp(beta x y), the centered correlation is tanh(beta), and (2) is equality. Tying k coordinates to a common sign gives the same model with beta replaced by k beta; positive approximations can approach it. These are control models, not the Wilson prior or physical counterexamples. A stronger exponent cannot be inferred merely from the cross-ratio range of an arbitrary pair.
+
+## 4. Angular-cell improvement without controlling the ground state
+
+For each e in B choose a finite measurable partition of SU(2) into cells of chord diameter at most d_e, where 0<d_e<=2. Such partitions exist by compactness, using a finite cover by small balls and resolving overlaps in a prescribed order. Let L_B(Y_B) record the cell labels. These partitions can be deterministic and need not be gauge equivariant; the comparison below holds on raw L2 and hence for physical f. Conditional on V and the labels, the difference |y_e-y'_e| is at most d_e. The cross-ratio estimate improves to Delta<=2 beta sum_e d_e. Repeating the conditional argument with the labels revealed yields the exact refinement
+    A(f) >= sech^2((beta/2) sum_(e in B) d_e)
+                E_pi Var(f|Y_(outside B), L_B(Y_B)). (4)
+All quantities are averaged with the actual stationary spatial marginal. In particular for fixed k and beta>=1, cells of diameter beta^(-1/2) give a comparison factor sech^2(k sqrt(beta)/2), instead of sech^2(k beta). For beta=O(log(1/a)) this loss is subpolynomial in a: its logarithm is -O_k(sqrt(log(1/a))). Cells of diameter beta^(-1) give the constant sech^2(k/2). No result that the cell conditional variance captures the full single-link variance with an absolute constant is implied. A function constant on these cells may have zero cell conditional variance even when it is not constant on the full slice. Multiple shifted cell covers or a local small-step spatial mixing estimate would be needed for a useful collective comparison.
+
+An additional symmetric restriction on X to cells of diameter c_e improves Delta further to beta sum_e c_e d_e and gives (2) after conditioning on BOTH labels, but then the right side is a conditional variance also given the past cell labels. Removing those labels from the right side is not justified: they can carry physical information. We do not use that double restriction as an improved marginal comparison.
+
+## 5. Infrared limitations and next target
+
+The desired lower A(f)>=c a Var_pi(f) on the full physical space still requires a collective mechanism. From (3) one may average D_B over any family of fixed-size blocks, but cannot sum the inequalities without a multiplicity cost. Indeed in an independent uniform product of m binary variables, the parity function has unit conditional variance under every individual coordinate update, while any conditional innovation A is at most its unit total variance. Thus no universal lower by a constant times the UNNORMALIZED sum of all single-coordinate variances can hold. This issue is present even at independent transfer beta=0. One needs a bounded collective form, a justified spectral truncation, or multiscale comparison, rather than a sum of local inequalities. The massless Gaussian singlet benchmark from BP-01-02 also rules out interpreting local mixing as an infrared gap.
+
+The mechanism in (3)-(4) uses the SU(2) temporal quaternion interaction and cancels the interacting one-sided spatial weights, but the abstract argument applies to Abelian bounded kernels as well; it is not yet a genuinely non-Abelian mass mechanism. It does eliminate the ground-state pointwise density as an extra prerequisite for these particular LOCAL estimates. Next target: a collective physical comparison of the stationary slice variance to a bounded angular-cell refresh form, with control at fixed physical scales and an ingredient that fails in the massless controls. Do not iterate the local comparison for larger k with exponential losses or claim that the required spatial marginal inequality has been proved. BP-03 remains open, no historical continuum gate closure or Yang-Mills mass gap.
+
+Prior art: M. Luescher, Construction of a Selfadjoint, Strictly Positive Transfer Matrix for Euclidean Lattice Gauge Theories, Commun. Math. Phys. 54 (1977), 283–292, DOI 10.1007/BF01614090 (DESY metadata/abstract inspected); S. N. Cohen and E. Fausti, Hyperbolic contractivity and the Hilbert metric on probability measures, arXiv:2309.02413 (abstract inspected), provides related sharp total variation versus Hilbert-metric bounds. Dobrushin coefficient and alternating conditional projection spectral arguments are established. The candidate technical application is (3)-(4) to the exact Wilson stationary physical pair with all spatial and ground-state weights canceled from the cross-ratio. No novelty certification, exhaustive search or independent correctness review.
+
+Diagnostics: 432 deterministic weighted finite quaternion-pair channels, checking the TV coefficients; 1296 conditional-variance inequalities for beta in {.01,.1,.4,1,2,4}, k=1,2,3 and 24 seeds (three test functions), minimum slack 8.38e-5. A further 1080 restricted angular-cell conditional-variance checks over beta in {.1,1,4,16,64} and k=1,2,3, minimum slack 2.69e-4. All passed. These finite controls use arbitrary weights, not a simulation of the actual Wilson ground state. No executable files changed or full repository suite run. Archive the candidate derivation in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+
+---
+
+# BP-03 — exact parallel angular-mask refresh dominated by physical transfer
+
+Baseline 2921bf8356f865ad6197c1bcff7b1789087da1e7, 2026-12-09. Follow BP-03-ONE-SIDED-LOCAL-CROSS-RATIO.md. Replace the exponentially small cross-ratio comparison for a large fixed set by an exact randomized simultaneous refresh form. The refresh is with respect to the actual weighted half-space prior, not independent product Haar or the stationary marginal conditioned on an independently selected subset. A positive mask density alone cannot yield its collective gap.
+
+## 1. Original stationary pair and positive splitting
+
+Use the raw temporal-gauge lift of the stationary physical Wilson pair from the preceding note:
+    dJ(x,y)=C^(-1) h(x)h(y) prod_e exp(beta x_e dot y_e) dx dy,
+    h=b psi_0, pi(dx)=psi_0(x)^2 dx.
+Here dx is product Haar on the m spatial SU(2) links, b contains half the spatial plaquette weight, and psi_0 is the actual positive ground state. The conditional expectation of an invariant f(Y) given X equals the physical Markov transfer applied to f. Put A(f)=E_J Var(f(Y)|X) and D(f)=<f,(I-P)f>_pi; D<=A<=2D. All statements below are at finite cutoff, and apply to raw functions for the lifted kernel as well.
+
+For each spatial link e choose a deterministic finite measurable partition of the quaternion sphere into cells of chord diameter at most d_e<=2. It may be the single whole-sphere cell. Write L_e(y_e) for the label, and for each nonempty cell l define
+    k_e(x_e,y_e)=exp(beta x_e dot y_e),
+    c_e(x_e,l)=inf_(v in cell l) exp(beta x_e dot v).
+The infimum is strictly positive and measurable in x_e (take the compact closure of the cell). Split k_e=c_e+(k_e-c_e) on that cell, and introduce M_e=1 for the constant part (erased link), M_e=0 for the remainder (active link). The augmented positive density is
+    C^(-1) h(x)h(y) prod_(e:M_e=1) c_e(x_e,L_e)
+                          prod_(e:M_e=0) [k_e(x_e,y_e)-c_e(x_e,L_e)].
+Summing M over all masks recovers J exactly. Conditional on X,Y the indicators are independent Bernoulli with
+    Pr(M_e=1|X,Y)=c_e(X_e,L_e(Y_e))/k_e(X_e,Y_e)
+                      >= exp(-beta d_e).                (1)
+The inequality follows from |X_e|=1 and the cell diameter. No spatial independence of X or Y is assumed. The construction is an asymmetric Edwards-Sokal type positive splitting adapted to the angular cells; general auxiliary-variable splitting is classical.
+
+If d_e<=d for all e and p=exp(-beta d), the conditional mask count stochastically dominates Binomial(m,p), by the standard independent uniform coupling conditional on X,Y. Hence E|M|>=mp and
+    Pr(|M|<mp/2 | X,Y)<=exp(-mp/8).                       (2)
+This is the ordinary multiplicative Chernoff bound and includes the case beta=0 (all links erased). It is uniform in the unknown ground state.
+
+## 2. Exact parallel refresh dominated by physical transfer
+
+Let O=(L(Y),M,Y_active), where the observation records all cell labels and all values of the active links. Given O, the original one-sided weights and split density factor into a function of X times a function of the erased Y coordinates:
+    h(X) prod_(e erased) c_e(X_e,L_e)
+         prod_(e active) [k_e(X_e,Y_e)-c_e(X_e,L_e)]
+    times
+    h(Y) prod_(e erased) 1_(Y_e in cell L_e).
+The fixed active Y coordinates are held throughout. This factorization establishes X independent of Y given O under the augmented measure. The conditional law of erased Y coordinates is precisely the h-weighted Haar law in the selected cells, with active coordinates held fixed. This is not a product law across the erased coordinates and not the pi-conditional law in general. It is well-defined for almost every O by disintegration; zero-density observations are irrelevant.
+
+Thus
+    E Var(f(Y)|X) >= E Var(f(Y)|X,O)
+                   = E Var(f(Y)|O) =: R(f).            (3)
+The first inequality is total conditional variance. Define a reversible positive Markov refresh H on pi: from Y sample O using its actual marginal conditional law given Y, then sample Y' from the law just described given O. The original pi marginal is preserved by construction, and
+    R(f)=<f,(I-H)f>_pi,   0<=I-H<=I.
+In particular
+    D(f)>=(1/2) R(f).                                 (4)
+This holds for every square-integrable physical f, regardless of gauge equivariance of the chosen labels. H need not itself preserve the physical subspace for deterministic non-equivariant partitions; we only use its quadratic form restricted to invariant functions. With the single whole-group cell the construction is equivariant under simultaneous spatial gauge transformations, and H preserves the physical subspace. Averages over multiple deterministic partitions remain bounded forms satisfying (3)-(4), by linearity of the inequality. There is NO external factor sech^2(beta k) for a mask with k erased links, and no summation multiplicity loss of an unbounded local form. The price is the changed refresh form and its actual distribution of masks and observed data.
+
+The prior h contains the actual unknown psi_0. Its pointwise value has not disappeared from the refresh. In particular (3) does not give a parallel independent-coordinate update of pi, and even a large number of erased links may leave a global collective variable predictable from the active links or the labels.
+
+## 3. Scale of the erased fraction and sharp product test
+
+For the single whole-group cell d=2, (1) gives p=exp(-2 beta). If beta=O(log(1/a)) this fraction can be polynomially small in a, and its expected COUNT need not grow on every trajectory. At the natural angular scale d=beta^(-1/2), beta>=1, p=exp(-sqrt(beta)), which is subpolynomial in a at logarithmic tuning. At d=beta^(-1), p=exp(-1) is a positive constant. The latter partitions constrain updates to very small cells and reveal all coarse angular labels; a single partition can have zero R for nonconstant label-measurable functions. Averaging over partitions is allowed, but a collective lower for that average still needs proof.
+
+In the special binary product control with uniform h and full cells, x_e,y_e are signs and k_e=exp(beta x_e y_e). The splitting c=exp(-beta) erases each coordinate with unconditional probability
+    p_bar=exp(-beta)/cosh(beta)=1-tanh(beta),
+independently over coordinates. Conditional on an erased coordinate, its Y sign is uniform. The induced H is exactly independent parallel sign refresh with rate p_bar. On products of sign characters of degree k it has eigenvalue (1-p_bar)^k. Its gap is p_bar, which equals the original transfer gap (the original transfer has eigenvalues tanh(beta)^k). Thus the parallel form can avoid the volume loss in product models, including all high-degree functions, unlike a sum of single-coordinate conditional variances. This is a control model and not a computation of the SU(2) spectral gap.
+
+## 4. Strict positive countercontrol for arbitrary interacting half-space weights
+
+The mask estimate by itself cannot imply a collective gap, even if all the temporal factors are the same bounded ferromagnetic binary interactions. Fix beta>0 and let the spatial state be m signs. Let h(y)=1 on the two constant configurations and h(y)=epsilon_m>0 otherwise, with h invariant under simultaneous sign reversal. Put epsilon_m=2^(-2m) exp(-3 beta m), and delta_m=(2^m-2)epsilon_m. Use the same joint formula h(x)h(y) exp(beta sum x_e y_e), normalizing it to probability.
+
+This yields a reversible strictly positive transition with nonnegative spectrum: the unweighted temporal factor is a tensor product of the positive two-by-two matrices with diagonal exp(beta) and off-diagonal exp(-beta); multiplying by positive endpoint weights and normalizing the marginal is a congruence. It is not a Wilson spatial prior.
+
+The two same-sign constant pairs alone have total unnormalized mass 2 exp(beta m). The opposite-sign constant pairs have weight 2 exp(-beta m), and the sum over pairs with at least one nonconstant endpoint is at most (4 delta_m+delta_m^2) exp(beta m), since every temporal factor product is at most exp(beta m). Hence the probability that at least one endpoint is nonconstant is at most 2 delta_m+delta_m^2/2. For the first-coordinate sign observable f, simultaneous sign symmetry gives mean zero and variance one. Its transfer form satisfies
+    D(f)=2 Pr(f(X)!=f(Y))
+        <= 2 exp(-2 beta m)+4 delta_m+delta_m^2 -> 0.
+By (3)-(4) also R(f)<=2D(f)->0. Nevertheless every coordinate is erased with conditional probability at least exp(-2 beta), and (2) gives a positive density of erased coordinates with probability approaching one. Thus neither positive density nor a concentration estimate for the parallel mask can control the variance of a collective sign variable. The remaining active data or the half-space prior can preserve global information.
+
+This is a rigorous counterexample to an inference for arbitrary positive endpoint weights, not a counterexample to the actual SU(2) Wilson prior. It shows what a Wilson-specific argument must rule out. A local marker or mask abundance statement, even simultaneous on an extensive set, is not sufficient.
+
+## 5. Handoff
+
+The new result is a bounded collective form (3) dominated by the actual physical transfer, with an extensive simultaneous update and explicit mask statistics. A sufficient next input would be a uniform physical lower R(f)>=c a Var_pi(f) (or the same lower for an average over overlapping partitions), using actual spatial interactions in h and the distribution of surviving data. Neither the ground-state prior nor the remaining physical long-wave modes are controlled by this note. Do not equate the mask count with variance capture. The argument works with Abelian bounded kernels as well, so it is not the independent non-Abelian mass mechanism. The full BP-03 and continuum gap remain open; no historical gate closure or stage-counter increment.
+
+Prior art: R. G. Edwards and A. D. Sokal, Generalization of the Fortuin-Kasteleyn-Swendsen-Wang representation and Monte Carlo algorithm, Phys. Rev. D 38 (1988), 2009, DOI 10.1103/PhysRevD.38.2009 (publisher abstract inspected). Positive auxiliary bond splittings, conditional expectation refresh kernels and the Chernoff bound are standard. The candidate technical application is the asymmetric angular-cell split of the actual ground-state Wilson pair, the bounded all-function parallel form, its quantitative scale and the arbitrary-prior countercontrol. No originality certification or independent correctness review.
+
+Diagnostics: 480 weighted finite quaternion-coordinate channels with m=1..4, 12 deterministic weight/function seeds, beta in {.1,.5,1,2,4}, and either antipodal signs or two nearby unit quaternions in a single cell. Explicit enumeration of all masks checked the exact original marginal, mask count lower and A>=R. Maximum relative reconstruction error 1.42e-15, minimum A-R slack 2.00e-6 and minimum erased-fraction slack 4.65e-5. These are finite control checks, not samples from the Wilson ground state. No executable files changed or full repository suite run. Archive the candidate derivation in ORIGINAL-PROOFS.md.
+
+
+---
+
+# BP-03 — natural-scale parallel angular refresh from temporal plaquette concentration
+
+Baseline b78841015b78e338a79caa6da524104035454156, 2026-12-09. Follow BP-03-PARALLEL-ANGULAR-MASK-REFRESH.md. Improve the previous worst-case mask density on beta^(-1/2) angular cells by using the actual joint Wilson defect bounds, not an arbitrary endpoint prior. This transfers inherited reflection-positive estimates to the stationary raw temporal-gauge pair. It proves concentration of extensive mask counts at the natural fluctuation scale, but not a lower of the collective refresh form relative to physical variance.
+
+## 1. Ground-state self-consistency and exact conditional mixture
+
+In the notation of the preceding note let b(x)=exp[(beta/2) sum_(spatial p) Re U_p(x)], C the integral operator with kernel exp(beta sum_e x_e dot y_e), psi the positive normalized raw ground state (gauge invariant), and h=b psi. Then the ground-state equation is exactly
+    lambda psi(y)=b(y) (C h)(y),
+    lambda h(y)=b(y)^2 (C h)(y).
+Also pi has density psi(y)^2=b(y)^2 (C h)(y)^2/lambda^2.
+
+Condition on all spatial links but one e under normalized h Haar. Introduce a latent slice x from the integral C h. The conditional law of y_e given x and the remaining y links is tilted Haar with field norm <=5 beta: four spatial plaquettes containing e, each linear in the quaternion, and one temporal dot product. For pi introduce two latent slices from the squared integral, yielding norm <=6 beta. The conditional laws under h or pi alone are therefore mixtures of tilted Haar with these bounds, without an estimate of psi. The same argument for a set of spatial links no two of which share a plaquette gives a mixture of product tilted Haar laws, not an unconditioned product law. In particular for single-link modifications y,y' the log ratios of h and pi are bounded in absolute value by 5 beta |y_e-y'_e| and 6 beta |y_e-y'_e| respectively: use the linear spatial factors and the pointwise ratio bound inside each positive integral. These observations exclude arbitrary prior weights with unbounded single-link log jumps at fixed beta, but are local regularity, not a collective gap or uniqueness statement. They do not turn the masked refresh into an independent-coordinate pi refresh.
+
+## 2. Temporal plaquette estimates on the actual stationary pair
+
+Use beta>=8 and periodic spatial extents L_i divisible by four. Take the temporal extent T through multiples of four to infinity at FIXED beta and spatial lattice. Inherit the mixed-threshold estimate of PROOF-53.md section 1 for the original unfixed four-dimensional Wilson measure with these extents:
+    Pr(e_p>=u_p for every p in A)
+      <= exp[-(7/32) sum_(p in A) (beta u_p-768 B_T/7)_+],
+    B_T=1+(6+2/V)log 2+(1/4) sum_(mu=0..3) (1/L_mu) log(beta/8),
+where e_p=1-Re U_p, L_0=T and V=T prod_i L_i. For thresholds >2 the event is empty. This is an inherited chessboard/partition estimate, not a conditional defect bound. We extend its stationary-slice use to one entire temporal strip as follows.
+
+For any bounded measurable function F of the vector of mixed-plaquette traces in a single time step, its insertion into the full periodic Wilson path integral is represented by a physical slice-to-slice insertion kernel K_F: integrate the temporal link variables in that step, include the spatial half-weights at both ends, and multiply by F. The remaining steps use the usual physical transfer K. The trace expectation is Tr(K_F K^(T-1))/Tr(K^T). The bound |K_F(x,y)|<=||F||_infty K(x,y) makes K_F a bounded Hilbert-Schmidt operator. At fixed cutoff the normalized physical transfer powers converge in trace norm to the unique vacuum projection (positive compact physical transfer; use the known finite-cutoff trace convergence from PROOF-27.md and PROOF-53.md). Hence the limit is <psi,K_F psi>/lambda. No estimate uniform in T or spatial extent is required for taking this first limit.
+
+To identify this scalar with the raw pair, use the temporal gauge change of variables on this SINGLE step: for temporal links g_v from the earlier vertices to the later vertices, replace each later spatial link by the transported link g_v y_e g_w^(-1) (orientation chosen consistently). Product Haar, spatial plaquette traces, and the invariant ground-state function are unchanged. Each mixed-plaquette real trace becomes x_e dot y_e in these transported coordinates; temporal Haar integration then contributes one. Thus the scalar is the expectation of F((x_e dot y_e)_e) under the exact raw pair
+    J(dx,dy)=const h(x)h(y) exp(beta sum_e x_e dot y_e) dx dy.
+This does NOT fix temporal gauge globally in the cyclic volume or discard the temporal holonomy. It is an identification of a single-step insertion after taking the ground-state scalar. The argument applies to bounded indicators, so for any deterministic set S of distinct spatial links and thresholds t_e>=0,
+    Pr_J(beta (1-X_e dot Y_e)>=t_e for all e in S)
+       <= exp[-(7/32) sum_e (t_e-768 B_infty/7)_+],    (1)
+    B_infty=1+6 log 2+(1/4) sum_i (1/L_i) log(beta/8).
+One can first take the finite-T limit of the displayed bound with the spatial volume and beta fixed. This is a joint orthant bound, not independence of the temporal defects.
+
+For the uniform conclusions below assume B_infty<=B0 for a common finite constant B0. This holds, for example, on spatial cubes with side tending to infinity and beta=O(log L_i) when all sides are comparable. It is not asserted on every conceivable weak-coupling/spatial-volume trajectory.
+
+## 3. Refined mask estimate on natural-scale cells
+
+Use the positive angular-cell splitting from the preceding note, on each link:
+    q_e(x,y)=Pr(M_e=1|x,y)
+       = inf_(v in cell(y_e)) exp[beta x_e dot(v-y_e)].
+For any unit quaternions x,y,v,
+    x dot(y-v)=(x-y) dot(y-v)+|y-v|^2/2
+                <= |x-y| |y-v|+|y-v|^2/2.
+A cell of chord diameter d therefore satisfies the exact pointwise improvement
+    q_e(x,y)>=exp[-beta(d |x_e-y_e|+d^2/2)].           (2)
+Unlike the worst-case exponent beta d, the first term now involves the actual temporal plaquette defect, since |x_e-y_e|^2=2(1-x_e dot y_e).
+
+Fix a deterministic nonempty S of m spatial links. Define
+    R0=768 B0/7+(128/7)(log 2+1),
+    c0=1/(sqrt(2 R0)+1),   d=c0/sqrt(beta).
+Call e bad when beta (1-X_e dot Y_e)>R0. By (1) any given subset of at least ceil(m/4) links is entirely bad with probability <=exp[-(7/32)(R0-768 B0/7) ceil(m/4)]. A union bound over at most 2^m subsets gives
+    Pr_J(number of bad links in S >= m/4) <= exp(-m).
+On the complementary event more than 3m/4 links satisfy |X_e-Y_e|<=sqrt(2 R0/beta). For each such link (2) gives
+    q_e>=exp[-c0 sqrt(2 R0)-c0^2/2] >= exp(-1),
+because c0 sqrt(2 R0)+c0^2/2<=1. Conditional on X,Y the masks are independent, by the exact positive splitting. On the good set the count of erased links among the good links stochastically dominates a binomial with at least 3m/4 trials and success probability exp(-1) (integer rounding by taking the actual number of good links). The multiplicative Chernoff inequality for half the mean gives the unconditional bound
+    Pr(|M intersect S| < (3/(8 e)) m)
+       <= exp(-m)+exp[-3m/(32 e)].                    (3)
+Here e in the denominators is Euler's number. This estimate holds on arbitrary deterministic link subsets, not only the entire spatial slice; no independence across subsets is inferred. It gives a positive fraction at the natural beta^(-1/2) scale, with a possibly very conservative but cutoff-independent c0. For B0=6, c0 is approximately .02623; this is not a claim that full diameter beta^(-1/2) gives the same constants. At beta>=8 the chosen cell diameter is less than two. If the threshold R0/beta exceeds 2 the bad event is empty, which only helps.
+
+The density result (3) and the bounded form comparison from the preceding note hold for the same actual augmented pair:
+    D(f)>=(1/2) A(f)>=(1/2) R_mask(f),
+    R_mask(f)=E Var(f(Y)|cell labels, M, Y_active).
+In the first inequality we use the nonnegative spectrum of the physical transfer. The conditional refresh on erased links uses h, not pi, with the cell labels fixed. Nothing in (3) establishes a lower of R_mask proportional to Var_pi(f). For example a function of the labels has zero R_mask for a fixed deterministic partition, whether or not many links are erased; if seeking physical observables this obstruction must be tested within the invariant subspace rather than assuming an arbitrary label function is physical. Averaging over shifted partitions is permitted at the form level, but no coercivity estimate of that average is proved. Also (3) is a probability under J and the auxiliary mask, not a relative energy bound for functions concentrated on atypical observations.
+
+## 4. Decision and limits
+
+This improves the previous mask-density estimate exp(-sqrt(beta)) at natural scale to a concentrated positive fraction, for the actual Wilson pair and under the stated B0 hypothesis. The ground-state equation also supplies exact local conditional mixtures without solving for the ground-state function. Neither the concentration estimate nor the mixture contains an independent mechanism controlling physical infrared variance. The geometric dot-product estimate also applies to unit-circle temporal factors, so a mechanism that only uses (2) and analogous local concentration would not distinguish the massless Abelian control. Do not iterate mask-count estimates as progress on the mass gap. Next acceptance target must bound the conditional variance captured by the actual collective refresh on long-wave physical modes (or exhibit a Wilson-specific obstruction), rather than improve its density. No BP-03 completion, historical continuum gate closure or Yang-Mills mass gap.
+
+Prior art: the underlying positive splitting is the classical Edwards-Sokal auxiliary-variable idea, as cited in BP-03-PARALLEL-ANGULAR-MASK-REFRESH.md. The Wilson joint defect estimate is inherited from PROOF-53.md, based on the earlier reflection-positive tile and partition estimates, whose independent correctness review remains open. The single-step insertion/ground-state limit uses the standard physical Wilson transfer construction. Chernoff and the elementary quaternion identity are standard. Candidate technical increment is the temporal-strip application of the inherited joint estimate combined with (2) to obtain the concentrated natural-scale mask density (3), together with the explicit conditional-mixture check. No independent novelty certification or exhaustive literature audit was undertaken in this stage.
+
+Diagnostics: 2048 deterministic quaternion triples checked the dot-product identity and its upper bound, maximum absolute identity error 9.99e-16; six scalar constant checks at B0=1,5,6,8,12,30 verified the threshold and cell-radius inequalities. These are algebra and constant checks, not Wilson simulations or validation of the inherited chessboard estimates. No executable files changed or full repository suite run. Archive the candidate derivation in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+
+---
+
+# BP-03 — full conditional mixing of long bare holonomies and physical low-band exclusion
+
+Baseline 91dbc3acb4eddb3a980064ec1c67a0b56412c563, 2026-12-09. Follow BP-03-NATURAL-SCALE-MASK-CONCENTRATION.md. Stop refining mask counts. Prove a relative all-function transfer estimate on a specified physical observable algebra using independent link innovations in the actual stationary Wilson triple. The mechanism is microscopic perimeter noise, not an interacting infrared mass mechanism. It is closely related to classical rigorous perimeter bounds and multihit integration.
+
+## 1. Actual stationary triple and separated private links
+
+Use the finite spatial SU(2) Wilson theory with spatial side lengths >=4, beta>=0. As in BP-03-ONE-SIDED-LOCAL-CROSS-RATIO.md, the raw temporal-gauge kernel is K(x,y)=b(x)b(y) exp(beta sum_e x_e dot y_e), b=exp((beta/2) sum_spatial plaquette real traces). Its positive ground state psi is gauge invariant and its eigenvalue lambda is the physical top eigenvalue. Let pi=psi^2 Haar and h=b psi. Let P be the ground-state Markov transform restricted to physical functions. The stationary raw three-slice chain (X,Y,Z) has density exactly
+    lambda^(-2) h(x) h(z) b(y)^2
+      exp[beta sum_e (x_e dot y_e + y_e dot z_e)]
+relative to product Haar. This follows by cancellation of the intermediate ground-state factor in the two successive Markov kernels. It is a stationary open path, not a temporal-gauge replacement of a periodic circle. Its one-sided conditional expectation on invariant f(Y) is the physical P f.
+
+Let gamma_1,...,gamma_m be deterministic closed spatial paths, and W_i(Y) their ordered SU(2) holonomies. Assume each path has a specified set B_i of at least k distinct underlying links that occur exactly once (possibly inverse) in that path and do not occur in any other path in the list. Assume no elementary spatial plaquette contains two distinct links of the union B. No assumption of independence of the full loop variables is made. For example a single edge-simple closed path of length L admits k>=ceil(L/13): each positive spatial link belongs to four spatial plaquettes, so its conflict graph with other links sharing a plaquette has degree at most 12, and greedy deletion gives an independent set. For multiple paths separated so no plaquette meets links of two paths, apply this selection separately. For general overlapping paths the required private sets may not exist.
+
+Reveal the sigma algebra G generated by X,Z and all Y links outside B. The remaining links are conditionally independent tilted Haar quaternions: their field vectors are sums of four spatial staples and two temporal unit quaternions, hence their norm H_e is <=6 beta, uniformly in the revealed configuration. The unknown ground-state factors are only at the two fixed endpoints X,Z. This is the actual stationary Wilson bridge, not an assumed independent reference measure or a conditional law of pi given its exterior alone.
+
+## 2. A uniform convolution mixing estimate on SU(2)
+
+Let p_H(q)=exp(H Re q)/Z(H) be the central density with respect to normalized Haar. A tilt in any direction is a left translate of this central density. For H>0 its convolution eigenvalue in the irreducible representation of dimension n=1,2,... is
+    a_n(H)=I_n(H)/I_1(H).
+Indeed the normalized character average is the integral of exp(H cos theta) sin(n theta) sin(theta) divided by n times the integral of exp(H cos theta) sin^2(theta). Using the cosine difference identity and the integer Bessel recurrence I_(n-1)-I_(n+1)=2n I_n/H gives the ratio. At H=0 all nontrivial eigenvalues vanish. Positivity and monotonicity of I_n in the positive integer order (Soni's inequality) imply that the centered Haar L2 convolution norm is a_2(H)=E_H Re q. For completeness, on the sphere the density in theta is proportional to exp(H cos theta) sin^2(theta). Integrate the derivative of exp(H cos theta) sin^3(theta) from 0 to pi:
+    3 E_H cos theta=H E_H sin^2(theta)<=2H(1-E_H cos theta).
+Consequently the centered norm is at most 2H/(2H+3), and for all H<=6 beta it is at most
+    r=4 beta/(4 beta+1)<1.                              (1)
+Translations, inversion and inserted fixed group elements preserve this centered norm, using Haar invariance and unitarity of translations. No alignment of the tilt directions is required.
+
+Also every such density has supremum at most D=32(1+6 beta)^(3/2). To see this, the Haar chord ball about the maximizing unit quaternion of radius t=(1+H)^(-1/2)<=1 has probability at least t^3/16: integrate the radial angular density (2/pi) sin^2(theta) up to t and use sin theta>=2 theta/pi there. The tilt loses at most H t^2/2<=1/2 on this ball. Normalize to bound the maximum by 16 exp(1/2)t^(-3)<32t^(-3). This holds for translations as well. Hence ||p-1||_2<=sqrt(D-1) for each density.
+
+For a product of k>=2 independent such quaternions, possibly with inversions and fixed interleaved factors, its density p_product satisfies
+    ||p_product-1||_infty <= (D-1) r^(k-2) =: delta.    (2)
+Absorb the fixed factors into translations of the independent variables, or regard them as unitary convolution by point masses. Convolve the first centered density with the intervening k-2 factors; its L2 norm contracts by r^(k-2). Convolve with the last centered density and use Cauchy-Schwarz in the Haar convolution integral to bound the supremum by the product of the L2 norms. Removing the constant from the last factor is valid because the first centered convolution integrates to zero. For beta=0 use uniform Haar directly (and interpret r^0=1 if needed). This is a relative pointwise density estimate, not merely a bound on a chosen Wilson trace.
+
+## 3. All-function physical comparison for specified long-loop algebras
+
+Under G in section 1 each W_i is the product of its independent private links with fixed interleaved factors. The W_i are conditionally independent because their private sets are disjoint and no private link occurs in another path. Their conditional Haar densities each satisfy (2). Therefore, for delta<1, the conditional joint density with respect to product Haar on SU(2)^m lies in [(1-delta)^m,(1+delta)^m]. Let
+    epsilon=(1+delta)^m-1.
+The lower bound is at least 1-epsilon by the binomial inequality (1+delta)^m+(1-delta)^m>=2. Assume epsilon<1. The unconditional joint marginal also lies in [1-epsilon,1+epsilon], by averaging G.
+
+For any square-integrable g on the product group which is invariant under the induced endpoint conjugations (in particular any function of the separate conjugacy classes), put f(Y)=g(W_1(Y),...,W_m(Y))-E_pi g(W). This is a centered physical function. The equivalence of the joint marginal and product Haar under the displayed bounds makes the L2 classes identical. Write g0=g-E_Haar g, sigma^2=Var_Haar(g), where Haar here means product Haar. The relative density bounds and the minimizing-constant formula for variance give
+    (1-epsilon) sigma^2 <= Var_pi(f) <= (1+epsilon) sigma^2.
+For every revealed G outside a null set,
+    |E[g0(W)|G]| <= epsilon sigma
+by integrating g0 against the density minus one and applying Cauchy-Schwarz. Centering this conditional mean in the actual probability space cannot increase its second moment, so
+    ||E[f(Y)|G]||_2 <= epsilon sigma.
+Since X is included in G, the tower property and conditional contraction prove the main estimate
+    ||P f||_pi <= epsilon/sqrt(1-epsilon) ||f||_pi.   (3)
+In particular, writing D(f)=<f,(I-P)f> and A(f)=E Var(f(Y)|X), we obtain
+    D(f) >= [1-epsilon/sqrt(1-epsilon)] Var_pi(f),
+    A(f) >= [1-epsilon^2/(1-epsilon)] Var_pi(f).       (4)
+When the coefficients are negative the trivial nonnegative bounds may be used. No assumption of low-frequency regularity or restriction to a finite set of representation characters is made. This is a relative all-function estimate on the specified algebra, not the full physical Hilbert space.
+
+There is also a direct physical low-band exclusion. Let E_tau be the spectral projection of P on [tau,1] intersected with the centered physical subspace, 0<tau<=1. Since P>=0,
+    ||E_tau f||_pi <= tau^(-1) ||Pf||_pi
+                   <= epsilon/(tau sqrt(1-epsilon)) ||f||_pi.     (5)
+For the Hamiltonian H_a=-log P/a (interpreted by spectral calculus on positive spectrum) a fixed bounded-energy band uses tau=exp(-a Emax). Equation (5) controls the projection of all normalized functions in the specified bare-loop algebra onto this band, without assuming any mass gap. In the case of zero eigenvalues the estimate for P spectral projection remains valid without defining log there.
+
+For a single edge-simple loop with L>=ell/a for fixed ell>0 and beta=O(log(1/a)) in fixed length units, k>=ceil(L/13), so delta tends to zero: log(D-1)=O(log(1+beta)), and r^(k-2)<=exp[-(k-2)/(4 beta+1)]. The same conclusion epsilon->0 holds for any polynomially growing m when each loop has such k and the private-set condition holds. Thus normalized functions of these long bare holonomies have vanishing low-band overlap along such a lattice trajectory, uniformly in their Haar-L2 shapes. This is an ultraviolet perimeter effect. It does NOT mean that every physical state at finite continuum energy has been excluded, nor does it bound the gap of P. A scalar multiplicative renormalization of an individual function does not change its normalized overlap; general continuum field words involve different collective constructions, including cancellations, short loops, overlapping paths and smearing. The present estimate supplies no density or completeness theorem for their vectors.
+
+## 4. Falsification and relation to prior art
+
+The same private-link convolution mechanism works on the unit circle: the Fourier coefficients of the cosine tilt are I_|n|(H)/I_0(H), with an analogous strict contraction and density smoothing. Thus it cannot distinguish a massless Abelian infrared theory. A successful mass argument cannot simply promote (4) to a full physical inequality, since the low-energy states may lie almost entirely outside these algebras. In particular a span of individually rapidly decorrelating algebras need not inherit a uniform lower without an independent stable decomposition/angle estimate; (3) does not bound arbitrary sums of observables with different overlapping private sets.
+
+Classical perimeter upper bounds are not new: B. Simon and L. G. Yaffe, Rigorous perimeter law upper bound on Wilson loops, Phys. Lett. B 115 (1982), 145–147, DOI 10.1016/0370-2693(82)90815-2 (abstract inspected); the standard multihit proof by integrating noncoincident plaquette edges and taking representation matrix norms is also documented in the literature. R. P. Soni, On an inequality for modified Bessel functions, J. Math. Phys. 44 (1965), 406–407, DOI 10.1002/sapm1965441406, gives the order monotonicity; related J. A. Cochran, DOI 10.1002/sapm1967461220. Peter–Weyl, character coefficients and Haar convolution inequalities are standard. The candidate technical extension here is a uniform pointwise conditional density estimate for full long holonomies of the actual stationary bridge, its relative all-function transfer bound (3), and the explicit physical spectral exclusion (5). No priority claim, exhaustive novelty audit or independent correctness review. The established bare perimeter divergence is distinguished from the physical mass gap.
+
+## 5. Diagnostics and next decision
+
+Numerical checks in Python/SciPy (scaled modified Bessel functions): 1300 coefficient checks across H=.01,.1,1,3,6,12,24,48,96,192,384,768,1536 and n=1..100, including monotonicity and the fundamental bound (minimum slack approximately 7.94e-7). 81 central identical-tilt convolution tests using truncated Peter–Weyl sum of dimensions n=2..512, beta=.1,1,2,4,8,16,32,64,128 and k=2,3,5,10,20,50,100,200,500: all checked sums below (2), maximum ratio approximately .01383. The latter are truncated positive sums, not certified infinite-sum numerical upper estimates; the analytic proof of (2) is independent of truncation. No actual Wilson simulation or full repository suite run. No executable files changed. Archive candidate derivation in ORIGINAL-PROOFS.md.
+
+The next acceptance target is to control the complementary physical modes rather than more bare-loop perimeter decay. In particular investigate collective observables that survive the ultraviolet limit, and use the explicit low-band exclusion to avoid treating long bare holonomy noise as evidence of mass. No BP-03 completion, historical continuum gate closure, or Yang–Mills mass gap.
+
+
+---
+
+# BP-03 — collective conditional score hierarchy for arbitrary physical low-energy states
+
+Baseline 16c93b4a6d3db472834ef8a73f895ec82168b014, 2026-12-09. Follow BP-03-BARE-HOLONOMY-CONDITIONAL-MIXING.md. Do not iterate bare-loop or mask-count estimates. Derive a volume-independent all-orders necessary response constraint on arbitrary low-energy physical functions in the actual stationary Wilson triple. It does not supply a lower bound for their variance or close BP-03. The exact conditional hierarchy is based on tensor-product score orthogonality and does not assume a covariance bound on the interacting vacuum.
+
+## 1. Conditional Wilson product law
+
+Use the stationary raw temporal-gauge lift of the physical transfer from BP-03-ONE-SIDED-LOCAL-CROSS-RATIO.md and BP-03-BARE-HOLONOMY-CONDITIONAL-MIXING.md. Let beta>0, spatial periods at least four, pi=psi_0^2 Haar, P the normalized nonnegative physical Markov transfer and D(f)=<f,(I-P)f>_pi. The stationary triple (X,Y,Z) has density proportional to
+    h(X)h(Z)b(Y)^2 exp[beta sum_e (X_e dot Y_e+Y_e dot Z_e)],
+where b contains half the spatial plaquette weight and h=b psi_0. This is the stationary open path, not a periodic temporal-gauge substitution.
+
+For a deterministic set I of spatial links with no common elementary plaquette, reveal G_I=(X,Z,Y_(outside I)). Conditional on G_I the Y_e for e in I are independent tilted Haar quaternions with probability density
+    p_e(q)=exp(F_e dot q)/Z_e,   |F_e|<=6 beta.
+There are four spatial staples and two fixed neighboring temporal link values. The conditional field F_e is G_I-measurable. The ground-state factors are at the revealed endpoints. Let
+    B_I(f)=E Var(f(Y)|G_I),    A(f)=<f,(I-P^2)f>_pi.
+By conditional variance minimization, since X is included in G_I,
+    B_I(f)<=A(f)<=2D(f)                                    (1)
+on the physical space. This repeats the conditional bridge form, not a claim that it has a gap.
+
+## 2. Exact one-link score covariance
+
+Identify SU(2) with unit quaternions. For a fixed imaginary quaternion v use the tangent derivative
+    L_v f(q)=d/dt f(exp(tv)q)|_(t=0).
+This convention has speed |v| on the unit sphere; no generator-normalization factor is suppressed. Haar invariance gives integration by parts on the compact group. For the tilt p_F with H=|F|, put
+    s_v(q)=L_v log p_F(q)=F dot (v q).
+We have
+    E_F s_v=0,
+    E_F s_v^2 = -E_F L_v s_v = |v|^2 E_F(F dot q).
+The first identity is the integral of a Haar derivative. The second follows by applying it to p_F s_v and using v^2=-|v|^2. By polarization the full three-dimensional score covariance in an orthonormal imaginary basis is exactly
+    E_F s_i s_j = c(F) delta_ij,
+    c(F)=F dot E_F q in [0,H].                         (2)
+In particular this is O(beta), not O(beta^2), even at a frustrated exterior or H=0. When H>0, c(F)>0: F dot q has a distribution symmetric at zero under Haar and strictly positive tilted mean at positive H. In that case the three functions s_i/sqrt(c(F)) are centered and orthonormal in the conditional L2 space. At H=0 all scores vanish. This is a Haar integration-by-parts identity for a von Mises-Fisher density, not a new general Fisher-information theorem.
+
+## 3. All-order conditional tensor response with no volume loss
+
+For every nonempty subset S of I and each index assignment alpha in {1,2,3}^S, let L_(S,alpha)=prod_(e in S) L_(e,alpha_e). These derivatives commute because they act on DISTINCT links. The tensor nabla_S f is their collection, with squared norm the sum over alpha. For smooth f on the compact spatial configuration space, repeated conditional integration by parts gives
+    E[L_(S,alpha) f(Y)|G_I]
+      =(-1)^|S| E[f(Y) prod_(e in S) s_(e,alpha_e)(Y_e)|G_I].   (3)
+Each integration is legitimate in its own link, with the other conditional scores constant in that variable. At fixed G_I all nonzero normalized products
+    prod_(e in S) s_(e,alpha_e)/sqrt(c(F_e))
+over different nonempty subsets and index assignments form an orthonormal family in the conditional product measure. Distinct subsets are orthogonal because an unmatched coordinate has centered score; for equal subsets orthogonality is (2) in each coordinate. Every product is centered. Bessel's inequality gives the exact pointwise conditional estimate
+    sum_(nonempty S subset I, c(F_e)>0 for all e in S)
+       ||E[nabla_S f|G_I]||^2 / prod_(e in S) c(F_e)
+       <= Var(f(Y)|G_I).                               (4)
+When any c(F_e)=0 the corresponding response in (3) vanishes, and those terms can simply be omitted in (4). Since c(F_e)<=6 beta, replacing each denominator by (6 beta)^|S| weakens the bound and allows ALL nonempty subsets. After averaging and using (1) we obtain
+    sum_(nonempty S subset I) (6 beta)^(-|S|)
+            E ||E[nabla_S f(Y)|G_I]||^2 <= B_I(f)<=A(f).  (5)
+For arbitrary L2 functions the right side of (3) defines the weak conditional response without differentiability. The score tensors are bounded at fixed beta and number of links, and the same Bessel proof yields (4)-(5). For complex f use complex Hilbert space Bessel or real/imaginary parts. No independence of the full stationary slice is assumed.
+
+Equivalently the collective response operator is a contraction from the conditional centered innovation into a Euclidean tensor coefficient space, integrated over the actual exterior. This covers arbitrary G_I-dependent coefficient tensors by duality, not only deterministic linear combinations. For physical f, under simultaneous gauge transformations the derivative indices at each link's starting vertex rotate by its adjoint SO(3) action, because exp(tv) is conjugated by the source gauge. The reveal sigma algebra is equivariant, the conditional tensor expectations transform accordingly, and their Euclidean squared norms are invariant. We use raw conditional integration, not an identification of raw and physical spectra.
+
+The relation to PROOF-257.md is precise: that note bounds the response of a fixed nonlinear composite family by its conditional Gram and averages innovations back to physical space. Here (5) holds on arbitrary physical functions and for all multilinear orders on separated links at once, with normalized derivative coefficients and no assumed Gram of their unconditional curvature observables. It remains a conditional response estimate.
+
+## 4. Consequence for the entire physical low band
+
+The spatial link conflict graph, adjacent when two distinct links belong to a common elementary spatial plaquette, has degree at most twelve: four incident plaquettes, each with at most three other links. A greedy coloring partitions all spatial links into at most thirteen deterministic sets I_c as above. Let E_tau be the physical spectral projection of P onto [tau,1], with constants removed. For f in ran E_tau,
+    A(f)<= (1-tau^2)||f||^2.
+Summing (5) over these sets gives
+    sum_c sum_(nonempty S subset I_c) (6 beta)^(-|S|)
+          E ||E[nabla_S f|G_(I_c)]||^2
+       <= 13(1-tau^2)||f||^2.                          (6)
+For a physical energy band H_a<=E with H_a=-log P/a, tau=exp(-aE), the right side is at most 26 a E ||f||^2. In particular for every fixed positive integer d,
+    sum_c sum_(S subset I_c, |S|=d)
+          E ||E[nabla_S f|G_(I_c)]||^2
+       <= 26 (6 beta)^d a E ||f||^2.                   (7)
+At beta=O(log(1/a)) and fixed d,E this tends to zero uniformly in the spatial volume. Thus every normalized low-energy physical state, if present, must have vanishing total averaged mixed response of each fixed order over all these disjoint color classes. The statement includes the single-link averaged derivative responses at order one. It does not bound the ordinary gradient norm E||nabla f||^2, since conditioning can cancel derivatives, nor mixed subsets containing links in different classes. It does not exclude the existence of the band. The entire sum of normalized orders in (6) is controlled without bounding the number of subsets individually.
+
+## 5. Exact blind direction and non-Abelian limitation
+
+The orthonormal family in (4) is not complete in the conditional product L2 space. Already for one tilted link with F=H m, H>0, |m|=1, let g(q)=m dot q-E_F(m dot q). It has strictly positive variance because p_F is positive on the whole sphere. Its averaged derivative in EVERY imaginary direction vanishes:
+    E_F L_v g = m dot (v E_F q)=0,
+as E_F q is a real multiple of m by rotations fixing the mode, and v m is perpendicular to m. For a product conditional law a function of one such radial coordinate has all the score responses in (4) equal to zero. At H=0 the scores are identically zero. This disproves a generic reverse conditional estimate of variance by this score hierarchy, even before a many-link limit. The blind example depends on the conditional field, so it is a fiber counterexample, not an exhibited global slow physical Wilson function.
+
+The noncommutativity of different imaginary generators on ONE link does not by itself cure the blindness: with the left-multiplication tangent convention L_v above, [L_u,L_v]=-L_[u,v], and the quaternion algebra has [u,v]=2 u cross v. An averaged same-link commutator is thus already a first-order response. The sign of this relation follows from composing the pullbacks f(exp(tv)q). Derivatives in different links commute exactly. The elementary score argument also has a unit-circle version, with the single imaginary direction and H bound. Hence it is not a genuinely independent non-Abelian infrared coercivity mechanism.
+
+The precise remaining task is to bound the complementary physical modes that are invisible to the conditional score span. This would require using the interacting change of conditional field axes across overlapping observations, or another independent collective estimate; fiber completeness after adding arbitrary higher harmonics only restates the conditional variance (1), whose lower bound is not known. Do not claim that Lie brackets alone generate a quantitative gap. No uniform physical coercivity, BP-03 completion, historical continuum gate closure, or Yang-Mills mass gap.
+
+## 6. Prior art and diagnostics
+
+Orthogonal decomposition of functions of independent variables is classical Hoeffding/ANOVA; see the discussion in Il Idrissi et al., Hoeffding decomposition of functions of random dependent variables, J. Multivariate Analysis 208 (2025), 105444, DOI 10.1016/j.jmva.2025.105444 (indexed abstract inspected). The von Mises-Fisher family and related sphere integration identities are established; see Fischer, Gaunt and Swan, Stein's Method of Moments on the Sphere (indexed abstract inspected, https://dipot.ulb.ac.be/dspace/bitstream/2013/392560/3/2025BernoulliFGS.pdf). The full proof of (2)-(5) is elementary integration by parts and orthogonal tensor products; no claim of novelty of these tools. The candidate technical application is (5)-(7) for arbitrary actual Wilson physical states, with the full collective response across normalized multilinear orders and the explicit blind direction. No exhaustive priority audit or independent correctness review.
+
+Diagnostics run locally with Python/SciPy/NumPy: 15 tilted-Haar radial quadratures for H from 0 through 1536 comparing the Fisher identity H E cos(theta) with H^2 E sin^2(theta)/3 and, for H>0, the scaled Bessel ratio I_2/I_1; maximum relative error 1.17e-14. 100 deterministic finite independent product-frame checks, m=1..5 and 20 seeded draws each, verifying the tensor Bessel inequality for arbitrary centered functions with normalized score columns; minimum variance slack .018415. One exact integer quaternion left-multiplication matrix commutator check. All passed. These checks cover algebra and control measures, not a Wilson simulation or the actual physical spectral gap. No executable files changed or full repository suite run. Archive candidate derivation in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+
+---
+
+# BP-03 — varying conditional fields remove exact score blindness but not approximate blindness
+
+Baseline 55ae9093eafbc046a97087829591644e0e131573, 2026-12-09. Follow BP-03-COLLECTIVE-CONDITIONAL-SCORE-HIERARCHY.md. Resolve its proposed varying-axis test. On the actual finite stationary Wilson triple, the first-order conditional response of a single fixed function is injective modulo functions of the revealed spatial exterior, because the two temporal neighbors give an open natural-parameter set. On the full spatial link coloring the exact common kernel consists only of constants. We also construct actual physical high-representation functions with vanishing entire normalized score hierarchy and large transfer energy. Thus injectivity is not coercivity; no physical mass-gap estimate follows.
+
+## 1. Conditional field support in the original theory
+
+Use the stationary raw temporal-gauge triple (X,Y,Z), pi=psi^2 Haar, P the normalized nonnegative physical transfer, and a deterministic set I of spatial links no two of which share a plaquette, as in the preceding note. Assume beta>0 and spatial extents at least four. The finite-cutoff positive continuous joint density is equivalent to product Haar. In particular pi has a strictly positive continuous density on the compact spatial configuration space; no uniform lower as volume or beta grows is assumed.
+
+Write V=Y_(outside I). Conditional on G=(X,Z,V), the links q_e=Y_e, e in I, have independent tilted Haar laws with fields
+    F_e=beta (S_e(V)+X_e+Z_e),       |S_e(V)|<=4.
+Here each spatial staple is written in the real-quaternion convention for the linear trace in q_e. Since no two links of I meet a plaquette, S_e depends only on V. The temporal factors are the direct dot products of the raw lifted kernel. For almost every fixed V the law of (X,Z) has full support, indeed is equivalent to its product Haar reference. Thus the joint support of (F_e) contains the open product
+    U_V=prod_(e in I) {F: |F-beta S_e(V)|<2 beta}.
+To see this explicitly, the sum of two unit vectors in R^4 fills the closed ball of radius two: for any w with |w|<2 choose a vector u orthogonal to w of length sqrt(1-|w|^2/4), and take w/2+u and w/2-u. Every open neighborhood of any resulting field tuple has positive conditional probability by continuity and full support. This is a support statement, not a density lower uniform in beta or the exterior. Two temporal neighbors are important: one neighbor alone only gives a shifted sphere.
+
+## 2. Injectivity of the varying-axis first-order response
+
+For a fixed f in L2(pi), use equivalence to product Haar and Fubini to define f_V(q)=f(V,q) in L2(Haar^I) for almost every V. This is one fixed function of the selected links, not an arbitrary new function chosen for each conditional field. Define its entire real-analytic Laplace transform
+    T_V(F)=integral f_V(q) exp(sum_e F_e dot q_e) dHaar^I(q).
+Compact support and L1 integrability justify differentiation and Taylor expansion of every order, locally uniformly in F. The weak conditional derivative response of the preceding note is the negative of the conditional score pairing. For imaginary unit v on link e the unnormalized pairing is
+    R_(e,v)(F)=integral f_V(q) [F_e dot (v q_e)]
+                    exp(sum F_e dot q_e) dHaar^I(q).
+Left multiplication by v on R^4 is skew-symmetric, so this is the negative directional derivative of T_V in field direction v F_e on coordinate e. The normalized response differs only by a nonzero normalizing factor.
+
+Suppose all three first-order weak conditional responses on each e in I vanish in L2 of the actual exterior G. For almost every V their analytic numerators vanish on a full conditional-probability set of F. Continuity and the support of section 1 imply vanishing on U_V. Real-analytic continuation in R^(4|I|), which is connected, gives vanishing everywhere. Therefore T_V is invariant under F_e -> g F_e for each e and each unit quaternion g, by following the one-parameter rotations generated by the three imaginary basis elements. These rotations generate SU(2). The same invariance holds for independent rotations on every coordinate.
+
+For clarity the resulting uniqueness argument needs no inverse-transform regularity. Average T_V over these independent rotations. By Haar invariance and transitivity of left multiplication on the unit sphere, the average is exactly
+    (integral f_V dHaar^I) prod_e Z(|F_e|),
+where Z(H)=integral exp(H Re q) dHaar(q). Thus the Laplace transform of f_V minus its Haar mean vanishes for all F. Differentiating at zero shows that its integral against every coordinate polynomial is zero; real polynomials restricted to the compact product spheres are uniformly dense in continuous functions by Stone-Weierstrass. They are also dense in L2 of product Haar. Hence f_V is constant almost everywhere in q. Conversely, an exterior-measurable f has zero responses by the centered score identity.
+
+Consequently the kernel of the first-order response for a single color class I is exactly the functions measurable in V. Partition all links into at most thirteen classes as in the preceding note. If all their first-order responses vanish, then f is independent of every class modulo null sets. Product-Haar conditional projections onto the complements of disjoint classes commute, and their product is expectation onto the constants (successive integration of all coordinates). Equivalence of the finite-cutoff pi measure to Haar then implies f is constant pi-almost everywhere. This proof works in the raw function space and in particular on its physical invariant subspace. It does not assert that the conditional field distribution is uniform or that the analytic continuation is stable.
+
+## 3. Quantitative obstruction in the actual physical function space
+
+Let p be a fixed elementary spatial plaquette and W_p(Y) its ordered holonomy. Let chi_n be the real SU(2) irreducible character of dimension n>=3, so chi_n(q)=sin(n theta)/sin(theta), Re q=cos(theta). Define
+    f_n(Y)=chi_n(W_p(Y))-E_pi chi_n(W_p).
+This is a gauge-invariant physical function, center-even under winding seam flips since the plaquette is contractible. Under product spatial Haar, W_p is exactly Haar (integrate one of its four distinct links). Character orthogonality gives Haar mean zero and variance one. At fixed cutoff put m_pi=min_Y psi(Y)^2>0; the variance minimization formula gives
+    Var_pi(f_n)>=m_pi Var_Haar(chi_n(W_p))=m_pi.
+No volume-uniform lower is claimed.
+
+For every color class I, at most one of the four plaquette links belongs to I. All conditional tensor score responses of order >=2 vanish: at least one differentiated coordinate is not in the plaquette, its derivative is zero, or equivalently its centered independent score integrates to zero. First-order responses outside the plaquette also vanish. If e belongs to the plaquette and I, then conditional on G its holonomy is A q_e^(+/-1) B for fixed A,B. The following uniform estimate is independent of A,B and the actual field direction:
+    |E_F [chi_n(A q^(+/-1) B) s_v(q)]|
+       <= n H exp(H) H^(n-2)/(n-2)! ,  H=|F|<=6 beta, |v|=1.   (1)
+Indeed the degree n-1 SU(2) character (including its left/right translates and inversions) is orthogonal under Haar to restrictions of all coordinate polynomials of degree less than n-1. One proof: the quaternion entries are linear combinations of fundamental matrix coefficients; a product of d entries is a coefficient of a tensor power of d fundamental representations (conjugate fundamental is equivalent), whose largest spin is d/2. Peter-Weyl orthogonality excludes spin (n-1)/2 for d<n-1. The score is a linear polynomial F dot(v q). Expand exp(F dot q) through degree n-3. Every term after multiplication by the score has degree <=n-2, so the integral against the character is zero. The absolute Taylor remainder is bounded by exp(H) H^(n-2)/(n-2)!. Use |chi_n|<=n, |s_v|<=H, and Z(H)>=1 by Jensen and zero Haar mean of F dot q. The centering of f_n does not affect the score pairing. This proves (1), including H=0 by continuity.
+
+Define the full normalized hierarchy Q(f) as the sum over all color classes and all nonempty distinct-link subsets in equation (6) of the preceding note, without the low-band restriction. The three first-order directions on the four plaquette links give at most twelve terms. For the normalized physical function g_n=f_n/||f_n||_pi, (1) gives
+    Q(g_n) <= 12/[6 beta m_pi] *
+              [n (6 beta) exp(6 beta) (6 beta)^(n-2)/(n-2)!]^2
+           -> 0 as n->infinity at every fixed beta and finite lattice.   (2)
+In particular no positive constant c, even depending on that fixed beta and lattice, satisfies Q(f)>=c Var_pi(f) on ALL physical L2 functions. The exact kernel result does not imply a uniform positive lower on the centered unit sphere. Restricting to smooth functions does not help, since these character functions are smooth.
+
+This is NOT a sequence of slow physical states. In fact condition on the two neighboring slices and all spatial links but one plaquette link. Integrating the Taylor series without a score, all terms of degree <=n-2 vanish. The same argument gives the pointwise bound
+    |E[chi_n(W_p)|G]| <= n exp(6 beta) (6 beta)^(n-1)/(n-1)! =: b_n.
+Centering the conditional mean decreases its L2 norm; taking the conditional expectation onto X and using the physical Markov identity gives ||P g_n||<=b_n/sqrt(m_pi)->0. Thus D(g_n)=<g_n,(I-P)g_n>->1 and A(g_n)=1-||P g_n||^2->1. High-representation approximate score blindness occurs at the opposite end of the transfer spectrum. It does not disprove a coercivity statement restricted to low physical energies.
+
+## 4. Decision and exact remaining target
+
+The former one-fiber radial blind example is now resolved at the level of exact common kernel on a finite lattice. But the new physical countersequence shows that analyticity/completeness alone is not a quantitative mass mechanism. In particular replacing a missing collective inequality by an assertion of injectivity is invalid. The same argument with rotations on the circle and two independent unit-circle neighbors would also give an open field support and qualitative injectivity for U(1); this is not yet a specifically non-Abelian infrared theorem.
+
+A more precise next target is a low-band observability estimate for the actual conditional response operator, uniform in volume and refinement, exploiting P's filtering and the interactions rather than arbitrary high-representation control. For example, for E fixed an estimate Q(f)>=c a^alpha ||f||^2 on a centered band with alpha<1 would contradict the preceding hierarchy's Q(f)<=26 a E ||f||^2 for small a, and exclude that band. This is only a sufficient hypothetical estimate, not established here; such an estimate for every fixed E would be much stronger than a finite mass gap and should not be assumed. A bound Q(f)>=c a||f||^2 on a suitable centered low band would instead yield a finite energy lower c/26 there. At a fixed cutoff compactness of P makes a band bounded away from zero finite dimensional, so injectivity gives a positive minimum on its centered unit sphere if nonempty, but no scale or volume control follows from that elementary fact. No uniform coercivity, BP-03 completion, historical continuum gate closure or Yang-Mills mass gap.
+
+Prior art: completeness of a full exponential family on an open natural-parameter set is classical (Lehmann and Casella, Theory of Point Estimation, 2nd ed., 1998, Ch. 1 sec. 1.6 Thm 6.22; indexed StatLean documentation https://statlean.github.io/docs/StatLean/PointEstimation/Completeness/ExpFamily.html inspected). Standard SU(2) characters and Peter-Weyl orthogonality, see J.-B. Zuber, Invariances and Group Theory, Appendix E, indexed excerpt at https://www.phys.ens.fr/sites/default/files/2024-09/zuber_invariances_and_group_theory.pdf. The novelty candidate is their application to the actual varying Wilson triple field and the explicit physical high-representation obstruction for the complete normalized distinct-link score hierarchy. No general novelty or priority claim, exhaustive literature audit, or independent correctness review.
+
+Diagnostics actually run locally in Python: 624 scaled-Bessel coefficient checks for H in {.01,.1,1,3,6,12,24,48}, n=3..80. Compared n(n-1) I_n(H)/I_1(H), an upper on the translated character's conditional gradient magnitude from the representation generator norm, with (1); all passed, largest ratio .0825036372, minimum log slack 2.4949. Also 1024 seeded quaternion skew-symmetry identity checks, maximum absolute residual 5.33e-15. These are control algebra checks and not numerical verification of injectivity or the Wilson gap. No executable files changed or full repository suite run. Archive candidate derivation in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+
+---
+
+# BP-03 — volume-free weak spatial gradient estimate for the actual physical transfer
+
+Baseline dcbc886695242052639f5d7366c718568605f175, 2026-12-09. Follow BP-03-VARYING-SCORE-AXES-INJECTIVITY.md. The previous conditional score hierarchy is injective but not coercive at fixed cutoff. Instead of trying to invert analytic continuation, differentiate the actual stationary Markov transfer and exploit an integrated cancellation of the unknown ground-state Hessian. This gives a collective weak derivative estimate for the transferred function itself and a precise weighted divergence right-inverse criterion. The required right-inverse bound at physical scales is NOT established. No mass gap.
+
+## 1. Original finite-cutoff setting and geometry
+
+Use the stationary raw temporal-gauge lift of the Wilson pair as in BP-03-ONE-SIDED-LOCAL-CROSS-RATIO.md. The finite spatial lattice has all periods at least four, m positive spatial links, beta>0. Let M=SU(2)^m with product unit-S^3 Riemannian metric and normalized product Haar dx. Its Ricci tensor is 2 times the metric, independently of m. Write
+    b(x)=exp[(beta/2) sum_(spatial p) Re U_p(x)],
+    h=b psi, C h(x)=integral exp(beta sum_e x_e dot y_e) h(y) dy,
+    lambda psi=b C h, pi(dx)=psi(x)^2 dx.
+The finite-cutoff positive raw ground state psi is invariant and smooth, since the transfer kernel is smooth, compact and strictly positive. Its minimum is positive at fixed cutoff; no uniform bound is assumed. The actual stationary pair law and conditional transition are
+    J(dx,dy)=lambda^(-1) h(x)h(y) exp(beta sum_e x_e dot y_e) dx dy,
+    P f(x)=integral exp(beta sum_e x_e dot y_e) h(y) f(y) dy / (C h)(x).
+For physical invariant f the latter is precisely the physical Markov transfer. It is positive selfadjoint on physical L2(pi). Put A(f)=E_J Var(f(Y)|X)=||f||_pi^2-||P f||_pi^2. Work initially with real functions and vector fields; all quadratic estimates extend by complexification with Hermitian products. No temporal holonomy is discarded in a periodic integral; this is the stationary single-step lift.
+
+For any tangent vector u=(u_e) at x, the product geodesic rotates each link with constant speed |u_e|. For an elementary plaquette trace, the absolute second derivative along this geodesic is bounded by (sum_(e in p)|u_e|)^2: the second derivative on each quaternion factor has norm |u_e|^2 and the paired first derivatives contribute at most 2|u_e||u_j| by unit-quaternion multiplication. Inversions are isometries of the sphere. Hence the bound is at most 4 sum_(e in p)|u_e|^2. Every positive spatial link belongs to four spatial elementary plaquettes. This proves the pointwise Hessian estimate
+    |Hess log b(x)[u,u]| <= 8 beta |u|^2.               (1)
+It is an operator form bound, not a componentwise estimate summed with an uncontrolled dimension factor.
+
+## 2. Temporal score covariance and exact ground-state cancellation
+
+At fixed x set S_u(x,Y)=beta sum_e u_e(x) dot Y_e, with u_e a tangent vector in ambient R^4. Differentiating the normalized conditional law gives
+    u(Pf)(x)=Cov(f(Y),S_u(x,Y)|X=x).                   (2)
+For f in L2(pi) the fixed-cutoff smooth positive kernel justifies differentiation and yields smooth Pf; no smoothness of f is required. Differentiating log C h twice along the geodesic with initial tangent u gives the exact covariance identity
+    Var(S_u|X=x)
+       = Hess log(C h)(x)[u,u]
+            + beta sum_e |u_e|^2 E[x_e dot Y_e|X=x].
+The second derivative of x_e along its geodesic is -|u_e|^2 x_e. Since log(pi density)=l=2 log b+2 log C h-2 log lambda by the actual ground-state equation, this becomes
+    Var(S_u|X=x)
+       = (1/2) Hess l(x)[u,u] - Hess log b(x)[u,u]
+          + beta sum_e |u_e|^2 E[x_e dot Y_e|X=x].     (3)
+This is exact even for a field u(x) depending on the entire current slice: the Hessians are evaluated at its pointwise tangent vector, without differentiating u in (3). There is no assumption of uniform pointwise upper Hessian for the vacuum, which would generally be a much stronger requirement.
+
+## 3. Weighted divergence identity and volume-free weak gradient bound
+
+For a smooth real vector field u on M, let div_pi u=div u+grad l dot u. On the compact boundaryless product of spheres, weighted integration by parts gives
+    ||div_pi u||_pi^2
+       = integral [tr((nabla u)^2)+Ric(u,u)-Hess l(u,u)] d pi. (4)
+Here tr((nabla u)^2)=sum_ij (nabla_i u^j)(nabla_j u^i), not the generally larger squared Hilbert-Schmidt norm. To verify (4), write ||div_pi u||^2=-integral u dot grad(div_pi u) d pi. Commute the two covariant derivatives in grad(div u), producing the positive Ricci term, then integrate the derivative in the other index by parts. The term from differentiating the density cancels the term u^i(nabla_i u^j)(nabla_j l) from grad(u dot grad l). The remaining terms are the displayed trace and negative Hess l. This is the standard weighted divergence/Bochner identity. On the product sphere Ric(u,u)=2|u|^2.
+
+Substitute (4) into the integral of (3). Using (1), x_e dot Y_e<=1 and tr((nabla u)^2)<=|nabla u|_HS^2 proves
+    E_J Var(S_u|X) + (1/2)||div_pi u||_pi^2
+       <= (1/2)||nabla u||_pi^2 + (1+9 beta)||u||_pi^2.    (5)
+All derivative norms here use the product Riemannian metric and pi, not a product approximation to pi. In particular for every u the nonnegative quantity
+    B_beta(u)=(1/2)||nabla u||_pi^2+(1+9 beta)||u||_pi^2
+                                     -(1/2)||div_pi u||_pi^2
+majorizes the actual averaged score variance. For complex u apply (5) to its real and imaginary parts and sum; the conditional variance is defined with the absolute square. The constants are independent of the number of spatial links. This is an integrated estimate on arbitrary collective field-dependent directions, NOT a pointwise conditional covariance upper or a bound on ordinary gradient by transfer energy in L2.
+
+Integrate (2), and apply conditional and then global Cauchy-Schwarz, with complex conjugation on the test direction if needed:
+    |<grad P f,u>_pi|^2
+       = |E Cov(f(Y),S_u|X)|^2
+       <= A(f) E Var(S_u|X)
+       <= A(f) B_beta(u).                              (6)
+In particular dropping the nonpositive divergence term gives the volume-free weak gradient estimate with the weighted first-Sobolev norm of u. The test vector field can be arbitrary on the raw product manifold; restricting f to invariant functions is valid because P agrees with the physical transfer there. We do not identify raw and physical spectra.
+
+A useful special exact cancellation can be checked without vector-field curvature formula. If v is a fixed product of imaginary quaternion generators and V its left-multiplication tangent field, then V is Haar divergence free and its trajectories are product geodesics. For a real smooth scalar g and u=g V,
+    integral g^2 V^2 l d pi
+       = ||Vg||_pi^2 - ||Vg+g V l||_pi^2.
+Thus the sharper special case of (5) is
+    E g(X)^2 Var(S_V|X) + (1/2)||Vg+g V l||_pi^2
+       <= 9 beta |v|^2 ||g||_pi^2 + (1/2)||Vg||_pi^2. (7)
+Equivalently the Ricci contribution cancels the trace of the skew connection of V. This is a genuine control for weighted deterministic collective directions, even if the test scalar is concentrated in an atypical region. It is not a uniform pointwise conditional statement.
+
+## 4. Consequence for every low-energy physical state
+
+Let E_tau denote the physical spectral projection of P on [tau,1] with constants removed, 0<tau<=1. For f in ran E_tau use w=P^(-1)f on this band (a bounded inverse there). Then
+    A(w)<= (tau^(-2)-1)||f||_pi^2.
+By (6) and integration by parts,
+    |<f,div_pi u>_pi|^2
+       <= (tau^(-2)-1)||f||_pi^2 B_beta(u).              (8)
+In particular the dual norm of the actual weak gradient using test norm
+    ||u||_(1,beta)^2=(1/2)||nabla u||_pi^2
+                                  +(1+9 beta)||u||_pi^2
+is bounded in square by (tau^(-2)-1)||f||^2. For physical energy H_a=-log P/a<=E, tau=exp(-aE), so the coefficient is exp(2aE)-1=O(a E) at bounded E. This is a full collective weak spatial derivative estimate and does not rely on the first-order conditional score map's inversion. It applies to every vector in the band, not just individual eigenvectors. It does NOT control the ordinary L2 gradient norm or give a volume-uniform spatial Poincare inequality. The weight pi and test norm vary with the cutoff.
+
+## 5. Exact divergence right-inverse target; no assumption of it
+
+The estimate identifies a sufficient, independent spatial geometric target. Suppose for all centered physical g in a dense subspace there exist smooth real vector fields (or limits in the test norm) with div_pi u=g, such that
+    B_beta(u) <= K_a ||g||_pi^2                           (9)
+for K_a uniform in spatial volume. Approximate equality in divergence in L2 and the same limiting norm bound suffice. This is a hypothetical quantitative right-inverse estimate for the weighted divergence of the actual vacuum measure, NOT a consequence of (5). For complex g use the two real components.
+
+Then by (6) and integration by parts, for every centered physical f,
+    |<Pf,g>_pi|^2 <= K_a A(f)||g||_pi^2.
+Taking the supremum over normalized centered g gives ||Pf||^2 <= K_a (||f||^2-||Pf||^2), or
+    ||P||_centered <= sqrt(K_a/(1+K_a)).
+Thus K_a<=C/a with common C>0 at small a would yield the physical energy lower (1/(2a)) log(1+a/C), tending to 1/(2C). More directly, even a right-inverse construction only on a proposed low-energy band would bound that band's energy via (8). This criterion is a conditional implication, not a closed step toward the continuum.
+
+There is always a right inverse on smooth centered functions at a fixed finite cutoff by solving the weighted Poisson equation on the compact connected manifold, but estimates depend on pi; the fixed-volume argument gives no bound K_a<=C/a. For u=grad phi the cost involves the weighted Hessian norm of phi, and the unknown geometry of the stationary measure cannot be suppressed by treating it as Haar. In particular (5) is an UPPER bound on score variance, not an upper bound on the minimal right-inverse cost. The massless Gaussian controls already show why local derivative estimates cannot simply be turned into uniform spatial variance control. This proof uses only the local Hessian size of the Wilson plaquettes and the conditional exponential kernel; the product-sphere Ricci term appears with a positive sign in the cost, not a positive physical curvature lower capable of producing a mass. An analogous calculation is possible on U(1) with zero Ricci. No genuinely non-Abelian coercivity, no BP-03 completion, no historical continuum gate closure, no Yang-Mills mass gap. The next actual target is to construct a right inverse with physical-scale cost or a separate collective coercivity estimate; further local response refinements alone are not progress on that target.
+
+## 6. Prior art and diagnostics
+
+The differentiation of conditional expectations via conditional covariance is a standard statistical identity; related general formula in Dytso, Cardone and Zieder, Meta Derivative Identity for the Conditional Expectation (2023), https://digitalcommons.njit.edu/fac_pubs/1610/ (abstract inspected). The score/Hessian covariance relationship is classical; see Berkeley Stat 210A, Score Function and Fisher Information, https://stat210a.berkeley.edu/fall-2024/reader/score-fisher.html (section 4 inspected). The divergence identity is standard Riemannian integration by parts and is derived above. Candidate technical contribution is their combination with the actual Wilson ground-state equation, plaquette Hessian bound and integrated cancellation in (5)-(8), and the specified right-inverse test. No originality of the component identities, exhaustive literature audit, or independent correctness review is claimed.
+
+Diagnostics actually run in Python/NumPy/SciPy: 1024 seeded quaternion plaquette geodesic second-derivative checks, maximum ratio to the upper bound 0.798142. Another 126 weighted single-quaternion checks on the exactly integrable control h(x)=exp(alpha x_0), alpha in {-20,-5,-1,0,1,5,20}, beta in {.1,1,4,16,64,256}, three test polynomials g, using 256-point Gauss-Jacobi quadrature and scaled Bessel ratios. Define its self-consistent b by b^2=h/(C h) (not a Wilson spatial weight). Compared direct conditional score variance to the differentiated log C h expression, the special weighted integration identity and weighted score covariance, with maximum relative errors 9.80e-16, 9.69e-14 and 9.07e-13 respectively. Checked the resulting bound with this control's own Hessian bound on log b; minimum slack .106963. These are control algebra and quadrature checks, not a numerical verification of the full vector-field identity on a Wilson ensemble or its spectrum. No executable files changed or full repository suite run. Archive candidate derivation in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+
+---
+
+# BP-03 — elliptic transfer covariance metric and optimal weighted divergence inverse
+
+Baseline 6563efbb6b0e0aaa6ceff2ca88b91c206ca5f3e5, 2026-12-09. Follow BP-03-TRANSFER-WEAK-GRADIENT-BOUND.md. Construct the exact score-covariance metric on the actual Wilson stationary slice, prove a volume-independent pointwise positive lower bound and a stronger lower on directions with small temporal defects. Use this metric to construct the optimal weighted divergence inverse at fixed cutoff. Its required uniform physical-scale cost is NOT established. No continuum gate or mass gap.
+
+## 1. Conditional covariance of the actual transfer
+
+Use the finite stationary raw temporal-gauge lift of the Wilson pair and triple from the preceding notes, spatial periods at least four, beta>0. The configuration manifold M is the product of unit quaternion spheres, with product Riemannian metric. The vacuum measure pi=psi^2 Haar is smooth strictly positive at finite cutoff; P is the physical ground-state Markov transfer when restricted to invariant functions. Let
+    S_u(x,Y)=beta sum_e u_e dot Y_e,     u in T_x M,
+    C_beta(x)[u,u]=Var(S_u(x,Y)|X=x).
+The real symmetric covariance form defines an endomorphism of T_x M by the product metric. It is smooth, positive semidefinite and equivariant under the simultaneous spatial gauge group, as follows directly from the actual smooth positive stationary pair kernel. Complex directions are treated by Hermitian extension. We do not assume any uniform estimate of the ground-state density.
+
+## 2. Uniform ambient covariance lower for one tilted Haar quaternion
+
+For a tilt exp(F dot q)/Z(H) on the unit S^3, H=|F|, rotational invariance about m=F/H (H>0) gives two covariance eigenvalues: radial Var_H(t) for t=m dot q, and tangential E_H(1-t^2)/3. By integration by parts in the scalar density exp(H t) sqrt(1-t^2), the latter equals E_H(t)/H. At H=0 the covariance is I/4.
+
+We claim for every H>=0 that
+    Cov_H(q) >= [1/(30000 (1+H)^2)] I_4.                 (1)
+For 0<=H<=1 the tilt density relative to Haar is >=exp(-2), so the minimizing-constant formula for variance yields Cov_H>=exp(-2) I_4/4. For H>=1 use the scalar change z=H(1-t). The density on [0,2H] is proportional to exp(-z) sqrt(z(2-z/H)), with normalizer <=sqrt(2) Gamma(3/2)<2. On [1/8,1/4] the unnormalized density is at least 1/9, and on [3/4,1] it is at least 1/6. Consequently the probabilities of these intervals are at least 1/150 and 1/50 respectively. Their separation is at least 1/2. Using independent copies yields Var(z)>=1/30000, hence Var(t)>=1/(30000 H^2). This radial estimate is the scalar bound of PROOF-220.md section 2, reused here rather than claimed as new.
+
+For the tangential eigenvalue, r(H)=E_H t is increasing because r'(H)=Var_H(t), r(0)=0. Integrating the H<=1 lower gives r(1)>=exp(-2)/4. Thus r(H)/H>=exp(-2)/(4H) for H>=1, which implies (1). The bound is intentionally loose. It holds for arbitrary orientations, not just for small fluctuations about the identity.
+
+## 3. Actual collective pointwise covariance lower
+
+Color the spatial positive links into at most thirteen classes I_c, no two links of a class sharing a spatial plaquette (conflict degree at most twelve). For fixed X=x, reveal the later neighbor Z of Y and all Y links outside I_c. Conditional on these data and X, the Y_e for e in I_c are independent tilted Haar with field magnitudes <=6 beta (four spatial and two temporal terms), as in BP-03-COLLECTIVE-CONDITIONAL-SCORE-HIERARCHY.md. The other contributions to S_u are constants on this conditional fiber. For any deterministic tangent u at x, total variance and (1) imply
+    C_beta(x)[u,u] >= [beta^2/(30000(1+6 beta)^2)]
+                              sum_(e in I_c) |u_e|^2
+for EACH c. Averaging the class bounds yields
+    C_beta(x) >= kappa_beta I,
+    kappa_beta=beta^2/(390000(1+6 beta)^2).              (2)
+The conditional arguments hold almost everywhere; smoothness and full support of pi extend the bound to all x. There is no volume-dependent lower bound on the prior in (2). For beta>=1, kappa_beta>=1/19110000. No upper covariance bound independent of volume is inferred.
+
+There is a stronger defect-dependent lower. Write
+    d_e(x)=1-x_e dot E[Y_e|X=x].
+On the conditional fiber of a class, let the corresponding link conditional defect be d_e^G=1-x_e dot E[Y_e|G]. If d_e^G<=1/4, then H>0, r(H)>=3/4 and x_e dot m>=3/4. Since u_e is tangent at x_e, |m dot u_e|^2<= (1-(x_e dot m)^2)|u_e|^2 <=(1/2)|u_e|^2. The perpendicular part of u_e has squared length >=|u_e|^2/2. Its conditional variance is therefore at least (3/4)/(6 beta) times |u_e|^2/2, i.e. |u_e|^2/(16 beta). Markov's inequality and the tower property give Pr(d_e^G<=1/4|X=x)>=(1-4d_e(x))_+. Repeating conditional variance on a color class and averaging the class bounds proves
+    C_beta(x)[u,u] >= (beta/208)
+                         sum_e (1-4d_e(x))_+ |u_e|^2.   (3)
+This is a pointwise weighted lower, stronger than (2) in sufficiently aligned directions. It does NOT control arbitrary tangent fields concentrated on exceptional configurations. For comparison each diagonal block has trace at most 2 beta^2 d_e(x): the tangent component of Y_e at x_e has squared norm 1-(x_e dot Y_e)^2<=2(1-x_e dot Y_e), and subtracting the conditional mean can only reduce the trace. The inherited stationary temporal defect estimate from BP-03-NATURAL-SCALE-MASK-CONCENTRATION.md implies E_pi d_e=O(1/beta) along its bounded entropy-parameter regime. This makes the averaged diagonal upper and the deterministic-component version of (3) of order beta there; it does not bound the full collective covariance operator from above, because off-diagonal correlations may accumulate.
+
+## 4. Strong gradient inequality in the adaptive metric
+
+Differentiate the actual P as in the preceding note:
+    d(Pf)(x)[u]=Cov(f(Y),S_u(x,Y)|X=x).
+For complex f use the Hermitian covariance pairing. By conditional Cauchy-Schwarz, and taking the supremum over tangent directions (or selecting u=C_beta^(-1) grad Pf with the appropriate conjugation), obtain
+    |grad Pf(x)|_(C_beta^(-1))^2 <= Var(f(Y)|X=x).
+The inverse exists by (2). The bound extends from real to complex functions by adding real and imaginary parts. Thus the closed weighted diffusion form
+    E_C(g)=integral <grad g,C_beta^(-1) grad g> d pi
+satisfies the actual all-function comparison
+    E_C(Pf) <= ||f||_pi^2-||Pf||_pi^2.                 (4)
+At every finite cutoff the coefficient tensor is smooth and strictly elliptic: besides (2), a finite upper follows from bounded S_u on the compact product. No volume-uniform upper ellipticity constant is asserted. For every physical f in the spectral band P>=tau>0, invert P on that band to obtain
+    E_C(f) <= (tau^(-2)-1)||f||^2.                    (5)
+For H_a=-log P/a<=E this is at most (exp(2aE)-1)||f||^2. Unlike the preceding weak gradient estimate this controls a strong gradient norm, but the metric is itself interaction-dependent. In particular (2) bounds the inverse metric ABOVE rather than below. It would be a sign error to conclude from (4) and (2) an ordinary L2 gradient upper uniform in volume.
+
+## 5. Exact optimal divergence inverse and cost
+
+Let L_C=-div_pi(C_beta^(-1) grad) be the positive selfadjoint diffusion operator associated with E_C. At fixed cutoff this is the usual smooth weighted elliptic operator on a compact connected manifold, with compact resolvent and constants as its kernel. The coefficient tensor and pi are gauge equivariant, so the operator and its resolvent preserve invariant functions. Let lambda_C>0 be its first nonzero eigenvalue RESTRICTED to the physical invariant subspace. This number is finite-cutoff only.
+
+For a centered smooth physical g solve L_C phi=g with centered phi and set
+    u=-C_beta^(-1) grad phi.
+Then div_pi u=g, with u a smooth equivariant vector field, and
+    integral C_beta[u,u] d pi = <g,L_C^(-1)g>_pi.   (6)
+The construction extends to L2 data in the weak sense. It is the exact minimum of this quadratic cost over vector fields with the prescribed weighted divergence, including non-equivariant competitors. Indeed the difference w between any competitor and this u has div_pi w=0. Its cross term with u in the covariance metric is -<grad phi,w>_pi=0 by integration by parts, proving the minimizing property. The best common right-inverse cost in this metric on centered physical functions is exactly 1/lambda_C, by the spectral theorem. This uses the actual covariance, which is at most the B_beta upper bound of the preceding note; it does NOT give the same cost for B_beta.
+
+Equation (4), together with E_C(g)>=lambda_C Var_pi(g) on the physical space, yields
+    ||P||_centered <= (1+lambda_C)^(-1/2),
+    m_a >= (1/(2a)) log(1+lambda_C).                 (7)
+Equivalently (6) provides the required inverse cost if lambda_C>=c a for common c>0. This criterion does not assume the target transfer gap, but the uniform lower lambda_C>=c a remains UNPROVED. The distinction between constructing the inverse and controlling its norm is essential.
+
+A necessary spatial test for this route follows from (2). Denote by lambda_sp the physical gap of the ordinary weighted spatial diffusion -div_pi grad. Since C_beta^(-1)<=kappa_beta^(-1) I, its Rayleigh quotient comparison gives
+    lambda_C <= lambda_sp/kappa_beta.
+In particular lambda_C>=c a would require lambda_sp>=kappa_beta c a. A purely local bound on C_beta does not prove that condition. Nor does an ordinary spatial gap alone establish the stronger adaptive diffusion gap, without independent collective control of C_beta. On any centered transfer spectral band the variational consequence (5) also gives an upper on the corresponding ordered eigenvalues of L_C by min-max (when the band has finite dimension); this is not an independent lower bound.
+
+## 6. Handoff and limits
+
+The actual new ingredients are the collective pointwise lower of the transfer score covariance (2)-(3), the strong adaptive gradient comparison (4), and the precise optimal inverse construction using that elliptic metric. The previous unknown vacuum Hessian is no longer needed explicitly in the cost. The remaining unknown is the uniform collective Poincare constant of the adaptive physical measure. This is a different sufficient route from the original four-dimensional block Poincare criterion; no equivalence between their uniform constants has been shown. The local covariance bounds and the elliptic identities also have Abelian counterparts and cannot alone distinguish a massless model. A genuinely non-Abelian physical-scale coercivity estimate is still required. No claim of an independently controlled 1/a inverse cost, BP-03 completion, historical continuum gate closure, or Yang-Mills mass gap.
+
+Prior art: the radial estimate is inherited from PROOF-220.md. The general von Mises-Fisher covariance formula is classical, see First and Second Moments of Spherical Distributions That Are Relevant for Biological Applications, Axioms 14 (2025), 743, DOI 10.3390/axioms14100743 (Theorem 1 web excerpt inspected on 2026-12-09). The conditional score identity is inherited from the preceding note. Weighted elliptic Poisson equations, the minimizing divergence inverse and min-max are standard Hilbert space and elliptic tools. Candidate technical application is the actual volume-free Wilson covariance lower with its local temporal-defect refinement and the resulting adaptive metric comparison. No exhaustive novelty audit or independent correctness review.
+
+Diagnostics actually run in Python/SciPy/NumPy in this turn: 241 tilted-Haar radial and tangential covariance checks for H=0 and 240 geometrically spaced positive values from 0.0001 through 6000, using scaled Bessel ratios. The minimum over tested H of (1+H)^2 times the smaller covariance eigenvalue was .25, above the conservative 1/30000 bound. 120 seeded finite conditional covariance-metric Cauchy-Schwarz checks for random weighted score vectors and functions (20 states, four score coordinates) gave minimum slack .21952327836. These checks cover scalar covariance and the metric inequality on control distributions, not the actual Wilson ground-state diffusion or its spectral gap. No executable files changed or full repository suite run. Archive the candidate derivation in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+
+---
+
+# BP-03 — physical Fisher metric, exact orbit-stratum ranks and singularity obstruction
+
+Baseline 9e85610521efb3f055d18a882be4fd77ae41df08, 2026-12-09. Follow BP-03-TRANSFER-FISHER-METRIC-DIVERGENCE.md. Test whether removing pure gauge directions yields an independently controlled collective adaptive diffusion. The exact physical score has a smaller covariance than the raw score. We determine its rank on all orbit strata for the actual finite SU(2) Wilson transfer and show why the previous uniform raw ellipticity does not transfer to the physical score metric. We obtain a stronger pointwise physical gradient comparison but NOT its collective Poincare inequality. No BP completion or mass gap.
+
+## 1. Physical score instead of the raw temporal score
+
+Use the preceding note's actual stationary raw temporal-gauge pair, beta>0, on a connected periodic spatial lattice of periods at least four. Let M=(SU(2))^m, G the full vertex gauge group, q:M->M/G the orbit observation, and pi=psi^2 Haar the actual stationary slice measure. The raw conditional transition at x has density proportional to h(y) exp(beta sum_e x_e dot y_e), where h=b psi is smooth strictly positive and gauge invariant at finite cutoff. Write D(x)=(C h)(x) for the integral of the numerator; C is the product central convolution with exp(beta sum_e x_e dot y_e). All quantities in this note are finite-cutoff first.
+
+For u in T_x M the centered raw score is
+    s_u(x,Y)=beta sum_e u_e dot (Y_e-E[Y_e|X=x]).
+Its variance is C_beta(x)[u,u] from the preceding note. Introduce the observed score
+    s_phys,u(x,q(Y))=E[s_u(x,Y)|X=x,q(Y)]
+and the bilinear covariance F_beta(x)[u,v]=E[s_phys,u s_phys,v|X=x].
+The orbit law is invariant under gauge transformations of x, because the raw conditional law is simultaneously gauge equivariant and q(Y) is unchanged by them. More explicitly the pushforward transition has density relative to the pushforward of product Haar proportional to
+    h(y) integral_G exp(beta sum_e x_e dot (g y)_e) dg / D(x),
+with any representative y. It is smooth positive in x at fixed cutoff. Differentiating this integral identifies its logarithmic derivative with s_phys,u. Thus F_beta is its exact Fisher information tensor, not a choice of quotient coordinates.
+
+The law of total covariance gives
+    C_beta(x)[u,u]-F_beta(x)[u,u]
+        = E[Var(s_u(x,Y)|X=x,q(Y))|X=x] >=0.          (1)
+In particular F_beta<=C_beta as quadratic forms. F_beta annihilates the tangent space to the gauge orbit. The difference in (1) can also remove nongauge directions, as proved below. The raw score's pointwise ellipticity lower cannot be applied to F_beta. These are standard observed/complete score identities, used here with the actual physical projection.
+
+## 2. Kernel characterization by finite representation inversion
+
+For each x and u, F_beta(x)[u,u]=0 if and only if d(Pf)(x)[u]=0 for every physical f in L2(pi). The forward implication is conditional covariance differentiation. Conversely, the observed score is a bounded function of the orbit at fixed x and finite lattice, and one may use that function itself as a test f; the orbit transition has a strictly positive bounded density relative to the stationary orbit marginal. The conditional covariance then equals its variance.
+
+We prove the stronger characterization
+    ker F_beta(x) = intersection of ker d p(x)
+                       over invariant coordinate polynomials p.       (2)
+For this purpose C is strictly positive on every finite Peter-Weyl component: on one SU(2) factor its central eigenvalue in the irreducible representation of dimension n is a positive common normalization times I_n(beta)/I_1(beta), as in BP-03-BARE-HOLONOMY-CONDITIONAL-MIXING.md. These eigenvalues are positive for beta>0 by the positive Bessel power series. On the finite product their products are positive. Restrictions of coordinate polynomials have finite Peter-Weyl expansions (fundamental tensor powers). C commutes with the spatial gauge group, since each factor commutes with both translations. Thus for an invariant polynomial p, C^(-1)p exists in the same finite representation span and is invariant. The physical test f=(C^(-1)p)/h is smooth and in L2(pi), and the actual Markov formula gives Pf=p/D. If u is in ker F_beta, take p=1 to conclude dD[u]=0; then take all p to conclude dp[u]=0. For the converse it is enough to identify the common invariant polynomial differential kernel explicitly, as in section 3, and show that every smooth invariant function has differential zero on that kernel. No uniform bound on C^(-1), h or D is asserted; this is a pointwise kernel proof only.
+
+## 3. Exact ranks, including reducible configurations
+
+Choose a deterministic spanning tree of the connected spatial lattice and a root. Tree gauge fixing is a smooth change of variables: record the transports from the root to each non-root vertex, and the b=m-|vertices|+1 non-tree based loop holonomies. This is a diffeomorphism of the raw product group with SU(2)^(|vertices|-1) times SU(2)^b, with inverse given by the tree transports and the non-tree holonomies. The physical variables are the simultaneous-conjugation orbits of the b based quaternions q_i=(t_i,v_i). For SU(2), conjugation rotates all imaginary vectors v_i in R^3 by the same SO(3) rotation. The following invariant functions are coordinate polynomials on the original raw links:
+    t_i,   v_i dot v_j,   det(v_i,v_j,v_k).
+Inversions and path products are polynomial on unit quaternions. Every smooth invariant function in the raw links is independent of the tree transports and is a smooth simultaneously conjugation-invariant function of the q_i. This reduces the differential calculation to the b spheres.
+
+Case A: at least two v_i,v_j are linearly independent. Form the smooth local oriented orthonormal frame from v_i, the normalized component of v_j perpendicular to v_i, and their cross product. The components of every v_k in this frame are smooth functions of the scalar parts, dot products and triple determinants: lengths are determined by 1-t_i^2; the first two components use the dot products, and the third uses the triple determinant divided by the nonzero frame normalizer. If all polynomial differentials vanish along a tangent, then the scalar parts and these frame components have zero derivatives. Only a common infinitesimal rotation of the frame remains, precisely a simultaneous conjugation tangent. Conversely all invariants annihilate such tangents. The remaining gauge tree variables are also vertical. Thus the kernel in (2) is exactly the raw orbit tangent and
+    rank F_beta(x)=3b-3.                            (3)
+This is the principal orbit stratum. It has full product Haar and pi measure for b>=2, since having all imaginary vectors collinear is a lower-dimensional event. The spatial lattice in this note has b>=2.
+
+Case B: all v_i lie on one axis n and at least one is nonzero. The stabilizer contains all rotations about n. At this configuration the differential of every smooth invariant function vanishes on the transverse two-dimensional variations of each v_i (average the tangent over that stabilizer). The remaining tangent along the common-axis circle is one-dimensional per quaternion, including those equal to +/-I. Parameterize it by q_i=(cos theta_i,sin theta_i n). If sin theta_i !=0, dt_i determines dtheta_i. If sin theta_i=0, choose j with sin theta_j!=0; the differential of v_i dot v_j determines dtheta_i because cos theta_i=+/-1 and the term involving dv_j vanishes. Hence the displayed polynomials detect all b axial tangent components and no transverse ones. The rank in this case is exactly
+    rank F_beta(x)=b.                               (4)
+The common kernel includes the conjugation orbit and additional transverse directions. These transverse directions are not to be identified with pure gauge at this singular stratum.
+
+Case C: all q_i are central (+/-I). The stabilizer is the entire SU(2) conjugation group; every tangent on the b spheres is a copy of the adjoint three-dimensional representation. Averaging over the stabilizer annihilates all those tangent vectors. Thus every invariant differential vanishes and
+    F_beta(x)=0.                                   (5)
+This includes the identity link configuration and any flat connection with all based loop holonomies central. General flat connections with noncentral commuting holonomies are in case B, not case C.
+
+The preceding three calculations show that vanishing of the polynomial differentials implies vanishing of every smooth invariant differential, completing the converse of (2) via smoothness of Pf. They do not assume the orbit space is a smooth manifold at reducible points. All ranks are for the observed physical score on the raw tangent space (tree directions already contribute zero). No gauge fixing is used to change the measure or to estimate its Jacobian.
+
+## 4. Stronger physical gradient form and a pointwise comparison obstruction
+
+For invariant f and every tangent u, conditional differentiation gives
+    d(Pf)[u]=E[(f(Y)-Pf(x)) s_phys,u(x,q(Y))|X=x].
+Hence |d(Pf)[u]|^2<=Var(f(Y)|X=x) F_beta(x)[u,u]. This holds also for complex functions by the Hermitian pairing and the corresponding real/imaginary energy sum. The gradient of Pf belongs to the range of F_beta by section 2. Let F_beta^+ denote the Moore-Penrose inverse with zero on its kernel. The pointwise dual inequality, obtained by optimizing over u, is
+    <grad Pf,F_beta^+ grad Pf> <= Var(f(Y)|X=x).
+For any covector in the range of F_beta, the inverse quadratic form of F_beta is at least that of C_beta, since F_beta<=C_beta and the dual form is the supremum of 2<grad,u>-metric[u,u]. Thus
+    E_C(Pf) <= integral <grad Pf,F_beta^+ grad Pf> d pi <= A(f).     (6)
+The integral is meaningful for Pf even if F_beta^+ is unbounded on approach to singular strata. On invariant smooth functions the gradient annihilates the kernel at each x. No selfadjoint realization, form-domain characterization or uniform lower of the new possibly singular form is assumed. The low-band estimate follows as before by inverting P on P>=tau, with upper (tau^(-2)-1)||f||^2. The improvement in (6) is pointwise exact on physical output scores; it is not a collective lower.
+
+There is also a strict obstruction to bounding the two metrics by comparable pointwise constants. The raw C_beta has the positive lower kappa_beta from the preceding note, whereas F_beta is smooth and zero at an all-central configuration x0. Principal configurations approach x0, and F_beta tends to zero there in operator norm by smoothness. At each such principal x choose a raw unit vector orthogonal to the gauge orbit tangent, possible since 3b-3>0. Its C_beta cost is >=kappa_beta while its F_beta cost tends to zero. Consequently no finite constant K (even depending on the fixed lattice and beta) can bound C_beta[u,u]<=K F_beta[u,u] on ALL principal horizontal directions. By smoothness and positivity of the finite-cutoff density, the failure also holds for essential-uniform bounds. This is not a failure of the desired physical Poincare inequality: inverse metrics become large, not small, near the singular configurations. Neither can one replace F_beta by a uniformly elliptic quotient metric simply because the raw metric is uniformly elliptic.
+
+## 5. Decision
+
+Gauge-orbit geometry gives an exact rank classification and sharper physical score form but no uniform collective coercivity. The ranks are properties of the compact group action and of strict positivity of all finite representation coefficients, not a quantitative lower for a mass. The singular strata need not carry significant probability, and pointwise degeneration is not an argument for or against the actual transfer gap. The next acceptance target remains a collective lower for physical variance in the adaptive form, or another independent infrared estimate. In particular do not continue refining finite-cutoff rank or ellipticity without a physical-scale variance bound. The previous ordinary/adaptive diffusion criteria remain conditional. No BP-03 completion, historical continuum gate closure or Yang-Mills mass gap.
+
+Prior art: the observed-score conditional expectation and missing information decomposition are classical Fisher/Louis identities (see L. Mao, Missing Data: Foundations and Methods, section 2.5, https://lmaowisc.github.io/missing_data/chapter-2.html, indexed excerpt inspected). Tree gauge fixing, the simultaneous SO(3) invariants and finite Peter-Weyl inversion are standard constructions. Candidate technical increment is the exact observed Fisher kernel/rank classification for the actual physical Wilson conditional law, the stronger physical inequality (6), and the noncomparability of the raw and physical pointwise metrics. No claim of originality of the standard tools, exhaustive priority audit or independent review.
+
+Diagnostics actually run in Python/NumPy in this turn: 300 Jacobian rank checks of scalar, Gram and triple-product invariant polynomials on products of b=2,3,5,8,12 unit quaternions, at generic, common-axis and central configurations, 20 seeded draws each. Every computed rank matched (3)-(5); minimum nonzero sampled singular value 0.0026575097 (not a uniform bound). 150 seeded finite conditional-score controls checked (1) and the pseudoinverse dual variance inequality; maximum decomposition error 6.66e-16, minimum numerical slack -8.22e-15, consistent with floating-point rounding and the 1e-9 test tolerance. These checks verify control algebra, not the actual Wilson Fisher matrix or its spectrum. No executable files changed or full repository suite run. Archive candidate derivation in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+
+---
+
+# BP-03 — closed physical Fisher form and sharp massless singlet countercontrol
+
+Baseline abd34abd1c2b6c50ca606608117aa51ecfa55577, 2026-12-09. Follow BP-03-PHYSICAL-FISHER-RANK-AND-ORBIT-STRATA.md. Make its singular physical inverse Fisher form a legitimate closed operator at finite cutoff. Then test the proposed collective mechanism against an exactly soluble free three-color Gaussian transfer with the same global SO(3) orbit strata. Even the stronger observed-score metric has a vanishing physical-scale Poincare constant in that massless control. This is a route audit, not a proof of the interacting mass gap.
+
+## 1. Closed singular form for the actual Wilson transfer
+
+Use the finite SU(2) setting, pi, P, raw score metric C_beta and observed physical Fisher tensor F_beta of the preceding note. Assume beta>0 and spatial periods at least four. The principal stratum M_reg of the raw configuration manifold is open and of full pi measure. On it ker F_beta equals the gauge orbit tangent, and the rank is constant. The pseudoinverse F_beta^+ and the orthogonal projection onto its range are smooth on M_reg. At fixed cutoff C_beta is smooth positive definite on compact M and has finite largest eigenvalue bound K (no uniformity in beta or volume is asserted).
+
+Start with the invariant smooth functions of finite energy
+    E_F(f)=integral <grad f,F_beta^+ grad f> d pi.
+All gradients of invariant smooth functions are orthogonal to the gauge tangent on M_reg. Values on the null complement of M_reg do not affect the integral. The domain is dense in physical L2(pi): by the previous note the range of P is smooth and satisfies
+    E_F(Pf)<=||f||^2-||Pf||^2.
+Moreover P is injective for beta>0. To check this, write Pf=C(hf)/D with h,D strictly positive smooth at fixed cutoff. Multiplication by h and equivalence of pi and Haar are boundedly invertible there. The product convolution C has strictly positive eigenvalues on every finite Peter-Weyl component (each coefficient is a positive modified Bessel ratio), and these components span Haar L2. Hence Pf=0 implies f=0. Selfadjointness on the physical space then gives dense range. Constants belong to the initial form domain.
+
+The form is closable. Indeed if f_n tends to zero in L2(pi) and v_n=(F_beta^+)^(1/2) grad f_n is Cauchy in tangent L2(pi), let v be its limit. On each relatively compact open subset U of M_reg,
+    grad f_n=F_beta^(1/2) v_n -> F_beta^(1/2) v
+in local L2. The distributional gradient of the L2 limit zero vanishes by ordinary local integration by parts; pi is smooth strictly positive. Consequently F_beta^(1/2) v=0 on U. Each v_n lies in the range of F_beta on M_reg, so v lies there too, by applying the bounded measurable orthogonal projection onto the kernel. Thus v=0 on U. Exhaust the principal stratum and use its full measure to obtain v=0 globally. This establishes closability without assuming any regular coordinate system on the singular strata or a bounded pseudoinverse near them.
+
+Let the closure retain the notation E_F. The dual comparison from the preceding note gives on its initial domain
+    E_F(f)>=E_C(f)>=K^(-1) integral |grad f|^2 d pi.       (1)
+It extends to the closure by closedness of the ordinary weighted Sobolev gradient (or by taking the Cauchy sequence in the form norm). The form is closed, nonnegative and densely defined; its associated positive selfadjoint operator L_F acts on the physical Hilbert space. At fixed cutoff its form domain embeds compactly in L2 by (1), equivalence of the smooth density with Haar and the ordinary compact-manifold Rellich theorem. Consequently its resolvent is compact. Its kernel is precisely constants, since zero energy implies zero weak gradient on the full connected raw manifold by (1). In particular lambda_F>0 at fixed cutoff, the first centered physical eigenvalue. This is a Friedrichs-form construction, not a claim that every possible singular differential-operator extension coincides with it.
+
+The transfer inequality holds for the entire physical L2 range of P (already included in the initial domain):
+    E_F(Pf)<=||f||^2-||Pf||^2.
+It yields
+    ||P||_centered <= (1+lambda_F)^(-1/2).
+Also lambda_F>=lambda_C by (1) and the form-domain inclusion, with lambda_C the previous raw adaptive diffusion gap. The necessary new estimate remains lambda_F>=c a uniformly in volume and refinement. None of the compactness argument proves that inequality. In particular compactness at each fixed lattice is not compactness in a joint limit.
+
+## 2. A soluble orbit-space test with the same singularity
+
+Let x=(x_1,...,x_b) in (R^3)^b with independent standard normal vectors and stationary measure gamma. Choose 0<rho_j<1 and independent standard normal vectors z_j; the transition is
+    Y_j=rho_j x_j + sqrt(1-rho_j^2) z_j.
+This is the product reversible positive Gaussian Mehler transfer Q. The physical functions are those invariant under simultaneous SO(3) rotations of all b vectors. The orbit types include generic nonparallel vectors, collinear nonzero vectors and the all-zero configuration, with the same global rotation stabilizer types as in the tree-coordinate SU(2) analysis. This is a free comparison with global color symmetry, not full nonlinear local SU(2) invariance.
+
+Write s_j^2=1-rho_j^2. The full raw Gaussian conditional score covariance is the constant tensor with blocks rho_j^2/s_j^2 I_3, by differentiating the Gaussian conditional density. The observed Fisher tensor F is the covariance of the conditional score averaged over the outgoing rotation orbit, so F<=C as before. In particular F=0 at x=0: the conditional outgoing Gaussian is rotationally invariant there, and the conditional mean of every vector Y_j given the joint rotation orbit is zero. This singularity exists with arbitrarily small or large transfer gap. We do not infer its strength from rank alone.
+
+The range of F contains gradients of smooth invariant functions at every x. Indeed any invariant coordinate polynomial p is a finite Hermite sum, and Q has strictly positive eigenvalues on every Hermite component. Therefore Q^(-1)p exists as an invariant polynomial. The observed-score derivative identity for Q(Q^(-1)p)=p proves that ker F annihilates every invariant polynomial differential. At generic configurations the scalar products and triple products determine the vectors in a smooth frame formed by two nonparallel vectors, as in the preceding note. Their differential kernel is the rotation tangent. Thus the raw and physical inverse-metric comparisons apply to smooth invariant gradients almost everywhere (including b=1, for which the single squared radius detects the radial direction except at zero).
+
+## 3. Sharp-order collective adaptive Poincare gap in the Gaussian singlet sector
+
+Define lambda_F^G as the infimum of
+    integral <grad f,F^+ grad f> d gamma / Var_gamma(f)
+over nonconstant smooth invariant functions of finite energy. Put rho=max_j rho_j. The raw covariance comparison yields
+    integral <grad f,F^+ grad f> d gamma
+        >= (1-rho^2)/rho^2 integral |grad f|^2 d gamma.
+The centered invariant functions have no degree-one Hermite component: their linear coefficients would have to be fixed vectors of the common SO(3) action, which has no nonzero invariant vector on each copy of R^3. The Gaussian Hermite expansion and ordinary Gaussian Dirichlet form therefore give the improved singlet Poincare lower
+    integral |grad f|^2 d gamma >= 2 Var_gamma(f).
+Consequently lambda_F^G >= 2(1-rho^2)/rho^2.
+
+For the other direction take j attaining rho and f(x)=|x_j|^2-3. It is an invariant centered degree-two polynomial with Var f=6 and Qf=rho^2 f. The observed-score conditional Cauchy-Schwarz argument is valid in this Gaussian model for polynomial f (all the necessary Gaussian moments are finite). It gives pointwise
+    <grad Qf,F^+ grad Qf> <= Var(f(Y)|X).
+Averaging and using stationarity gives E_F(Qf)<= (1-rho^4)||f||^2. Hence f has finite energy and the Rayleigh quotient of f is at most rho^(-4)-1. Together:
+    2(1-rho^2)/rho^2 <= lambda_F^G <= rho^(-4)-1.        (2)
+These estimates are independent of b, and are asymptotically sharp with ratio of the two bounds (1+rho^2)/(2 rho^2) tending to one as rho increases to one. They do not use any uniform inverse Fisher ellipticity, and they control the stronger PHYSICAL observed-score metric, not merely the raw one.
+
+The transfer centered norm on the same singlet sector is exactly rho^2: the Mehler eigenvalues on product Hermite modes are products of rho_j raised to their degrees, no degree-one component is physical, and the centered invariant squared-radius polynomial attains rho^2. Thus in this example the adaptive gap shrinks on exactly the same order as the transfer gap, rather than producing a new infrared lower.
+
+For a concrete massless lattice control remove the zero Fourier mode, choose three independent colors of a free oscillator for each nonzero real spatial Fourier mode on a cubic periodic lattice, and normalize each oscillator's stationary Gaussian coordinate to unit variance. With spatial spacing a, side N in lattice units and physical side R=N a, take
+    omega(k)=(2/a) sqrt(sum_i sin^2(pi k_i/N)),
+    rho_k=exp(-a omega(k)).
+The smallest positive frequency is omega_min=(2/a) sin(pi/N); the physical singlet transfer gap is 2 omega_min. Equation (2) gives
+    2(exp(2a omega_min)-1) <= lambda_F^G
+                               <= exp(4a omega_min)-1.       (3)
+Thus lambda_F^G/a tends to 4 omega_min when a omega_min tends to zero in the relative sense, and in particular tends to zero if R tends to infinity with a bounded or decreasing. At fixed physical R the limiting coefficient is 8 pi/R, which has no positive lower uniform in R. This is an explicit massless control of the proposed uniform lambda_F/a estimate after removal of all degree-one color excitations. It does NOT identify the actual interacting Wilson transfer with this Gaussian model.
+
+## 4. Quantitative singularity for a single color triplet
+
+For b=1 the observed orbit is simply the outgoing radius. Fix x of length r and rho, and use mu=rho r/s with s=sqrt(1-rho^2). The observed variable Z=|Y|/s has the noncentral chi law in three dimensions. Its density at z>=0 is
+    p_mu(z)=sqrt(2/pi) z^2 exp(-(z^2+mu^2)/2) sinh(mu z)/(mu z)
+with continuous interpretation at mu=0. The score for mu is
+    t_mu(z)=z [coth(mu z)-1/(mu z)]-mu.
+This follows by differentiating the radial density, or integrating the conditional Gaussian angular law. The radial physical Fisher eigenvalue with respect to r is (rho/s)^2 J(mu), where J(mu)=E t_mu(Z)^2. The raw score gives J(mu)<=1. Observing Z^2 gives by conditional score covariance and its known moments E Z^2=3+mu^2, Var Z^2=6+4mu^2:
+    4mu^2/(6+4mu^2) <= J(mu) <= 1.
+Moreover J(mu)~(2/3) mu^2 as mu tends to zero. To justify the expansion, the angular function A(t)=coth(t)-1/t has A(t)/t->1/3 and is bounded between zero and t (differentiate the log angular moment-generating function; its second derivative is a variance of a variable in [-1,1]). Thus t_mu(z)/mu -> z^2/3-1 with absolute value <=z^2+1. For mu in a bounded neighborhood of zero the radial density is dominated by a constant times z^2 exp(-z^2/2+z), which is integrable against the resulting fourth-degree polynomial. Dominated convergence and the central chi-square moments give the asymptotic. Hence the radial Fisher eigenvalue vanishes quadratically:
+    F_rad(r) ~ 2 rho^4 r^2/(3 s^4).
+Its inverse is singular near the central orbit and yet (2) shows the collective physical gap can still tend to zero. The singularity strengthens the local radial penalty, but does not by itself control long wavelengths. No assumption about analogous quantitative degeneration constants on the interacting Wilson strata is made.
+
+## 5. Research decision, prior art, diagnostics
+
+The actual Wilson observed-score form now has a rigorous finite-cutoff operator realization and a fixed-cutoff compact resolvent. The free singlet comparison has the same global orbit-stratum structure and an exact central degeneracy, yet its physical adaptive gap is of massless order. Therefore orbit geometry and singular inverse metric alone cannot justify a uniform interacting Poincare constant. A next genuine input would be a collective Wilson-specific lower distinguishing it from (3), not a refinement of finite-cutoff rank, compactness or central singularity. No uniform lambda_F>=c a, BP-03 completion, historical continuum gate closure or Yang-Mills mass gap.
+
+Prior art: the Gaussian Mehler/Hermite spectrum is classical; see V. I. Bogachev, Ornstein–Uhlenbeck operators and semigroups, Russian Math. Surveys 73 (2018), 191–260, DOI 10.1070/RM9812 (indexed abstract inspected). The compact-manifold Sobolev/Rellich and closed quadratic form constructions are standard. The candidate technical application is the actual singular Wilson Fisher form realization and the sharp-order comparison (2)-(3) testing its collective gap on free color-singlet modes, including the radial control. This is not a novelty claim for Gaussian chaos or the observed-score identity. No exhaustive priority audit or independent correctness review.
+
+Diagnostics actually run in Python/SciPy in this turn: 80 numerical quadratures for J(mu) over geometrically spaced mu in [0.0001,30] checked both bounds above to tolerance 1e-10. Minimum lower-bound slack -2.58e-17 (roundoff), maximum J=.998888888889; at mu=.0001 the ratio to (2/3)mu^2 was .999999993333. Six evaluations of the analytic bounds (2) at rho=.1,.5,.9,.99,.999,.9999 checked their convergence in ratio toward one; at rho=.9999 the ratio was 1.000100015. These are scalar Gaussian controls, not Wilson simulations or numerical validation of the form closure. No executable files changed; full repository suite not run. Archive this technical/negative contribution without incrementing the proof-progress counter.
+
+
+---
+
+# SSC-01/02 — exact transfer interface and local non-Abelian recoupling contraction
+
+Baseline 5fde64548ffe3d6a4b23882cf6f66e2201350aea, 2026-12-09. Start String Spectral Contraction (SSC), a parallel research route on research/yang-mills. Preserve BP-03 and its open status. The exact character/spin-foam duality is established prior art; do not claim a new string duality. This note gives a precise spin-network transfer interface and a quantitative local contraction on the full equal-spin four-leg intertwiner channel space AFTER dephasing. It also exhibits an explicit phase-invariant sign obstruction to turning coherent singlet recouplings into nonnegative scalar amplitudes. Neither a dephased physical transfer nor a collective infrared inequality is established.
+
+## 1. SSC-01: interface to the actual Wilson transfer
+
+For the finite spatial graph use the orthonormal spin-network basis of gauge-invariant L2(product Haar), constructed from Peter-Weyl matrix coefficients and orthonormal invariant tensors at vertices. It includes all edge spins j_e=0,1/2,1,... and all allowed intertwiner multiplicities. Write n_e=2j_e, and d_e=n_e+1.
+
+Normalize the temporal convolution kernel by its one-edge constant Fourier coefficient:
+    k_beta(g)=exp(beta Re g)/Z_1(beta),
+    Z_1(beta)=2 I_1(beta)/beta,
+    k_beta(g)=sum_(j>=0) (2j+1) I_(2j+1)(beta)/I_1(beta) chi_j(g).
+The beta=0 case is the constant kernel. Character orthogonality and the positive Bessel series justify this expansion; at fixed beta its factorial tails make the character series absolutely and uniformly convergent. The repository already has characters.mjs with rational coefficient/tail enclosures, spin-networks.mjs with exact invariant multiplicities and Haar projectors, and spin-foam.mjs with support-component and fusion filtering. This is not a replacement of those tools.
+
+Let K be the product temporal convolution on spatial links. It is diagonal on the full physical spin-network basis, with eigenvalue
+    k_s=prod_e I_(n_e+1)(beta)/I_1(beta).
+Let M_b multiply by b(x)=exp[(beta/2) sum_(spatial p) Re U_p(x)]. Up to the positive scalar Z_1(beta)^number_of_spatial_links, the exact stationary physical transfer is
+    T=M_b K M_b.
+If B denotes the matrix of M_b in the full orthonormal spin-network basis, then T_(s,t)=sum_r B_(s,r) k_r B_(r,t). This is an operator identity at finite cutoff; the sum is absolutely convergent for fixed matrix elements by Cauchy-Schwarz, since M_b is bounded at fixed lattice. K is positive and compact for beta>0, and all its spin-network eigenvalues are positive. Positivity of T is operator positivity, NOT entrywise positivity in the spin-network basis.
+
+Expanding each spatial half-weight in characters and inserting the Haar projectors for all links yields the usual spin-foam contractions (representation labels on faces and intertwiners on edges/vertices, with boundary spin networks). A fundamental loop insertion changes each simple path edge label by n_e -> n_e +/- 1 when allowed and recouples the intertwiners; merely satisfying fusion inequalities does not determine the matrix elements. The exact representation and duality are standard: Oeckl and Pfeiffer, The dual of pure non-Abelian lattice gauge theory as a spin foam model, Nucl. Phys. B 598 (2001), 400–426, DOI 10.1016/S0550-3213(00)00770-7, https://arxiv.org/abs/hep-th/0008095 (abstract inspected). We do not assert an effective Nambu-Goto action, continuum string duality or an equivalence with a probabilistic gas of independent worldsheets.
+
+The normalized full transfer gap remains the target. No restriction to a fundamental-representation truncation, planar surfaces, a few glueball probes or a fixed center sector is allowed to stand for the full physical Hilbert space.
+
+## 2. SSC-02: equal-spin four-leg neutral intertwiner and recoupling
+
+Take V_j of dimension d=2j+1, j>0. Its invariant tensor space H_j=Inv(V_j^tensor4) has dimension d. Indeed V_j tensor V_j decomposes multiplicity-free into spins k=0,...,2j, and two such factors can form a singlet precisely when their intermediate spins agree. Each coupling scheme A=(12)(34), B=(13)(24) gives a full orthonormal singlet basis a_k,b_l, k,l=0,...,d-1, with phases immaterial for the following result. This is an actual allowable SU(2) invariant space used in spin-network/spin-foam contractions, not an isolated probability model assumed to be the original transfer.
+
+Write U_(k,l)=<a_k,b_l>, unitary, and R_(k,l)=|U_(k,l)|^2. R is doubly stochastic. Its first row is exactly
+    R_(0,l)=(2l+1)/d^2 = q_l.                         (1)
+Here is an elementary proof independent of phase conventions. The state a_0 is the product of the normalized singlets on pairs 12 and 34. Each single leg has reduced density I/d by irreducibility (or the explicit invariant tensor). The cross pair 13 therefore has reduced density I/d^2, because its two legs come from independent singlets. The probability of finding spin l on pair 13 is its subspace dimension (2l+1) divided by d^2. On the total singlet space the corresponding projection is the rank-one projector onto b_l. This proves (1). Equivalently the squared overlaps are
+    R_(k,l)=(2k+1)(2l+1) {j j k; j j l}^2
+in the usual Wigner 6j notation. The recoupling formula and zero-spin row are standard (NIST DLMF sections 34.4, 34.5, inspected web text).
+
+## 3. Quantitative local contraction without a spin-channel cutoff
+
+Use the uniform probability on d labels. For a real or complex vector v, with mean zero under this uniform law, let M=R^*R. It is a positive symmetric stochastic matrix. By (1),
+    M_(l,m) >= q_l q_m >= d^(-2) q_m.
+The quadratic form of I-M satisfies
+    <v,(I-M)v>_unif
+       = (1/(2d)) sum_(l,m) M_(l,m) |v_l-v_m|^2
+       >= (1/d) Var_q(v)
+       >= d^(-2) Var_unif(v).
+The final inequality uses q_l>=1/d^2 and the minimizing-constant representation of variance. Thus
+    ||R||_(centered) <= sqrt(1-d^(-2)).                (2)
+This is a nontrivial gap on the full d-dimensional channel-label space at every j>0, not just the spin-0/1 truncation. It deteriorates at worst polynomially with the external representation dimension. It does NOT prove a spin-independent lower for j tending to infinity. In the fundamental case d=2 the matrix is exactly
+    R=[[1/4,3/4],[3/4,1/4]],
+and the centered norm is 1/2, better than (2).
+
+The statement also has a basis-independent operator form. On End(H_j) with Hilbert-Schmidt inner product let E_A and E_B be the orthogonal projections that erase off-diagonal matrix elements in the a and b bases respectively. Their common range consists only of scalar multiples of I: a centered element in both ranges would have norm preserved by R, contradicting (2). The matrix of their mutual projection between the two diagonal subspaces is R (or its transpose, according to direction). On the traceless space,
+    ||E_A E_B|| <= sqrt(1-d^(-2)),
+    (I-E_A)+(I-E_B) >= [1-sqrt(1-d^(-2))] I
+                   >= (1/(2d^2)) I.                 (3)
+For the sum inequality, the synthesis map from the direct sum of the two centered diagonal subspaces to their Hilbert-Schmidt ambient space has norm squared <=1+r, r=||E_A E_B||; subtract the projection sum from 2I. This is the elementary two-projection inequality already used in BP-03. In a one-dimensional Abelian representation there is no internal traceless intertwiner space and no such nontrivial recoupling mixing mechanism.
+
+Equations (2)-(3) concern dephasing (conditional expectation on the operator algebra in different bases), not the coherent recoupling U on amplitudes, which is unitary and has norm one. The distinction is essential. The actual Wilson spin-foam contraction has not been shown to implement E_A or E_B, let alone to dominate their Dirichlet form after normalization by the true vacuum.
+
+## 4. A phase-invariant obstruction to positive scalar string recoupling
+
+For equal spin j let n=2j, d=n+1, and use the real invariant matrix J of the singlet, with J_(a,n-a)=(-1)^a for a=0,...,n, zero otherwise. Then JJ^T=I and J^T=(-1)^n J. Define the three unit pair-singlet tensors
+    A_(a,b,c,e)=J_ab J_ce/d,
+    B_(a,b,c,e)=J_ac J_be/d,
+    C_(a,b,c,e)=J_ae J_bc/d.
+Direct contraction using J orthogonality gives
+    <A,B>=1/d,   <B,C>=1/d,   <C,A>=(-1)^n/d.
+The cyclic overlap (equivalently the trace of the product of the three rank-one projectors) is
+    Tr(P_A P_B P_C)=(-1)^n/d^3.                       (4)
+It is invariant under independent phases of A,B,C. For half-odd-integer spin this number is negative; for j=1/2 it is -1/8. In particular no choices of phases make all three pairwise singlet overlaps nonnegative real. This is a local coherent sign obstruction in these prescribed pairing channels. It does NOT establish that every spin-foam representation has unavoidable sign problems in all possible bases/regroupings. Nor is the trace of this isolated product asserted to be the full amplitude of a Wilson lattice configuration. Positivity of the whole Wilson integral is entirely compatible with (4).
+
+The known literature on signs in non-Abelian spin-foam amplitudes already rules out naive blanket positivity; see the discussion in Positivity of relativistic spin network evaluations, Adv. Theor. Math. Phys. 6 (2002), 827–844, indexed concluding excerpt inspected. Our local cyclic calculation is an elementary diagnostic of why replacing recoupling amplitudes by their squares is a different dynamics. No novelty is claimed for the singlet tensor identity.
+
+## 5. SSC continuation and acceptance conditions
+
+SSC-01 representation interface: recorded, relying on established duality and existing project modules. SSC-02 local neutral equal-spin recoupling: quantitative contraction (2)-(3) and sign test (4) proved. Neither is a new numbered continuum gate. SSC-03 must establish an actual Wilson transfer comparison or controlled coherent resummation in which a nontrivial recoupling contraction survives. A candidate would be a relative quadratic-form comparison to a sum or bounded product of intertwiner dephasings, on the full vacuum complement, with verified treatment of amplitudes and signs, unequal incident spins, representation tails, vacuum normalization and spatially overlapping contractions. Such a comparison is NOT available here. Local recoupling cannot cover states encoded in edge labels alone or modes outside the equal-spin four-leg sector without additional argument. SSC-04 sign control and SSC-05 effective tension are open, as are SSC-06 full physical spectrum and SSC-07 continuum limit. BP-03 remains open. Do not equate confinement/string tension of external charges with the neutral mass gap.
+
+Prior art and originality: character duality, Peter-Weyl, Wigner recoupling and singlet overlaps are known. The candidate incremental estimate is the explicit all-channel polynomial contraction (2)-(3) as a local SSC diagnostic and its explicit coherent-sign limitation, not a claim of a novel SU(2) recoupling theorem or new string dual. No exhaustive novelty search or independent correctness review.
+
+Diagnostics actually executed in a local Python environment (fractions, SymPy, NumPy): 2869 exact rational recoupling entries for dimensions d=2..20; 209 exact row/column and zero-spin-row checks; 2869 exact entries of the rank-one lower for R^*R; 203 independent SymPy Wigner-6j comparisons for d=2..8; 19 exact singlet sign-cycle checks; 19 numerical SVD checks of (2). All passed. These checks cover isolated representation algebra, NOT a Wilson spin-foam sum, actual transfer spectral calculation or the full repository suite. Optional reproduction script ssc-recoupling-check.py requires numpy and sympy; no changes to the existing runner. Archive this candidate increment and its limitations in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+
+---
+
+# SSC-02/03 — exact negative recoupling edge, improved polynomial bound, and coherent permutation obstruction
+
+Baseline 81676be209f861334662f874350a3679c8110499, 2026-12-09. Follow SSC-01-02-RECOUPLING-CONTRACTION.md. Analyze the equal-spin four-leg dephased recoupling matrix beyond its zero-channel minorization. Prove its minimum eigenvalue is exactly -1/2 for all j>0, improve its rigorous squared singular gap from order d^-2 to at least order d^-4/3, and determine the exact commutant dimension of coherent leg permutations. A spin-independent positive-side bound and an actual Wilson transfer comparison remain OPEN. No continuum gate or mass gap.
+
+## 1. Pairing permutation symmetry and the exact negative spectral edge
+
+Put n=2j, d=n+1>=2 and H=Inv(V_j^tensor4). Use the three bases a_k,b_k,c_k associated to (12)(34), (13)(24), (14)(23), with intermediate spins k=0,...,n. Let D_A map a vector v in C^d to sum_k v_k |a_k><a_k| in End(H), and likewise D_B,D_C. These are isometries for the Euclidean vector norm and Hilbert-Schmidt operator norm. A leg permutation carries each basis projector to the basis projector with the same intermediate k in the permuted pairing. Permutations act transitively on the three unordered pairs of different pairings. Therefore all cross Gram matrices D_A*D_B, D_A*D_C, D_B*D_C are the SAME real matrix R with entries |<a_k,b_l>|^2 (up to transpose, which equals R because a transposition exchanges A and B). This also follows directly from 6j symmetries.
+
+Consequently
+    ||D_A v+D_B v+D_C v||_HS^2 = 3 <v,(I+2R)v>.
+This proves R >= -I/2. For equality let K_A=(J_1+J_2)^2 on H, and analogously K_B,K_C using pairs 13,14. On a total singlet the vector sum of all four angular momenta vanishes, and expansion gives
+    K_A+K_B+K_C=4j(j+1) I=n(n+2) I.
+Each K has eigenvalues k(k+1) in its own pairing basis. The Euclidean-centered vector
+    v_k=k(k+1)-n(n+2)/3
+is nonzero for d>=2, since sum_k k(k+1)/d=n(n+2)/3. The displayed Casimir sum implies D_A v+D_B v+D_C v=0. Applying D_A* gives Rv=-v/2. Hence
+    min spec(R)=-1/2 exactly for every d>=2.              (1)
+
+For d=4 the exact matrix is
+    R=(1/400) [[25,75,125,175],
+               [75,121,15,189],
+               [125,15,225,35],
+               [175,189,35,1]].
+Its characteristic polynomial is (x-1)(2x+1)(200x^2-86x-9)/400. The largest nonconstant positive eigenvalue is (43+sqrt(3649))/200 = .517034766... . Thus the tempting universal centered norm <=1/2 is FALSE, despite equality in many numerical examples. The positive eigenvalue problem cannot be discarded.
+
+## 2. A better analytic bound on the positive spectral side
+
+We use standard Wigner 6j column permutation symmetry and orthogonality (NIST DLMF 34.5.8 and 34.5.14, https://dlmf.nist.gov/34.5). In the symbol {j j k; j j l}, permute columns to put a pair j,j in the third column and apply the nonnegative square orthogonality sum over its top argument with bottom argument fixed. The single term with top argument j is at most one. This proves |6j|<=1/d for this equal-spin symbol, and therefore
+    0<=R_(k,l)<=(2k+1)(2l+1)/d^2.                      (2)
+Also R_(0,l)=q_l=(2l+1)/d^2 as proved in SSC-01/02.
+
+Let L=floor(d^(2/3)/2), allowing L=0. Split the indices into S={0,...,L-1} and H={L,...,d-1}; here H denotes an index set, not the intertwiner Hilbert space. From (2), each row sum of R_SS is at most (2L-1)L^2/d^2 <= 1/4 when L>=1. The symmetric nonnegative block therefore has Euclidean norm <=1/4; for L=0 the block is empty. Also ||R_SH||<=1 because R is a symmetric stochastic contraction, and L/d<=1/2.
+
+Take any nonconstant eigenvalue lambda of R and normalized Euclidean-centered eigenvector v. Put c=sum_l q_l v_l and w=v-c 1. Then ||w||^2=||v||^2+d|c|^2>=||v||^2, and
+    Rw=lambda w+(lambda-1)c 1.
+For lambda>=9/10, the restriction to S gives
+    (lambda-1/4)||w_S|| <= ||w_H||+(1-lambda)|c|sqrt(L).
+Since sum_l w_l=-dc,
+    |c|sqrt(L) <= (L/d)||w_S||+sqrt(L/d)||w_H||.
+Combining these estimates and L/d<=1/2 yields
+    (3/5)||w_S|| <= (11/10)||w_H||,
+so ||w_S||<=2||w_H||. Thus ||w_H||^2>=||w||^2/5>=||v||^2/5. Because w is centered under q,
+    Var_q(v)=sum_l q_l |w_l|^2 >= (2L+1)||v||^2/(5d^2).
+
+By the first-row contribution to R^*R, (R^2)_(l,m)>=q_l q_m. Its stochastic Dirichlet form in the Euclidean normalization is
+    <v,(I-R^2)v> = (1/2) sum_(l,m) (R^2)_(l,m)|v_l-v_m|^2
+                 >= Var_q(v).
+This proves 1-lambda^2>=(2L+1)/(5d^2) for lambda>=9/10. For every other nonconstant eigenvalue, (1) gives -1/2<=lambda<9/10, hence 1-lambda^2>=19/100, which also exceeds (2L+1)/(5d^2) for d>=2. The earlier uniform-in-channel finite-spin estimate 1-lambda^2>=d^-2 still applies. Overall
+    1-||R||_centered^2 >= max{d^-2,(2L+1)/(5d^2)}.       (3)
+In particular the new rigorous squared gap has an order d^-4/3 lower for large d, an improvement over the earlier d^-2 estimate. It is not a spin-independent contraction. The same two-dephasing Hilbert-Schmidt comparison as in SSC-01/02 yields a lower at least half the right side of (3) on traceless operators. No application of (3) to coherent amplitudes is justified by this argument.
+
+## 3. Exact relation to coherent averaging
+
+Permuting the four equal external legs gives a unitary representation of S4 on H. The double transposition (12)(34) acts as identity: on a_k each swap has parity (-1)^(n-k) and their product is +1. Conjugate double transpositions also act as identity, so the representation factors through S4/V4=S3, where V4 is the Klein four group. Let W_g denote this representation. Define the coherent-permutation conjugation average
+    T(X)=(1/6) sum_(g in S3) W_g X W_g*.
+It is the Hilbert-Schmidt orthogonal projection onto the commutant of the permutation representation. The stabilizer of pairing A acts trivially on D_A v since it only multiplies the channel vectors by phases. Thus
+    T D_A v=(D_A v+D_B v+D_C v)/3,
+    D_A* T D_A=(I+2R)/3.                              (4)
+In particular a positive eigenvalue of R corresponds to the overlap with the permutation-invariant operator sector. Equation (4) is another proof of R>=-I/2. It also distinguishes averaging conjugations from averaging squared recoupling amplitudes. Repeated coherent conjugations, even chosen randomly with all possible permutations, preserve every operator in the commutant.
+
+We compute the exact dimension of this preserved space. Let t be the trace of a transposition and c the trace of a three-cycle on H. Swap parity gives t=sum_(k=0)^n (-1)^(n-k), which is one when n is even and zero otherwise. To compute c, project V_j^tensor4 onto H by the SU(2) Haar projector. Taking its trace with a cyclic permutation of three legs gives
+    c=integral_SU(2) chi_j(g^3) chi_j(g) dg.
+On the maximal torus with eigenvalues z,z^-1, chi_j(g^3)=sum_(r=0)^n z^(3(n-2r)). For a symmetric Laurent polynomial, its coefficient of the irreducible character chi_j equals its weight coefficient at z^n minus its weight coefficient at z^(n+2), by the character weight strings. Haar orthogonality identifies that coefficient with c. Thus c=1 when n=0 mod 3, c=-1 when n=1 mod 3, and c=0 when n=2 mod 3.
+
+The trivial, sign and two-dimensional standard irreducible multiplicities of S3 follow from its elementary character table:
+    m_plus=(d+3t+2c)/6,
+    m_minus=(d-3t+2c)/6,
+    m_std=(d-c)/3.
+By Schur's lemma the complex dimension of the fixed operator algebra is
+    dim Fix(T)=m_plus^2+m_minus^2+m_std^2
+              =d^2/6+O(d).                          (5)
+For d=2 it is one, for d=3 it is two, for d=4 it is three. For every d>=3 it is greater than one: if m_std>=2 this is immediate; otherwise check d=3,4 (d>=5 gives m_std>=2). In particular there are nonzero traceless Hermitian operators fixed by every coherent leg permutation for all d>=3. They are exact blind modes of any channel built only from conjugations by those permutations. This does not rule out more general coherent Wilson interactions which change spin labels or supply non-permutation operations. It does rule out replacing the full transfer by a permutation twirl and expecting complete mixing merely from the three pairing bases. On a full spin network, any operation acting only inside fixed edge-label intertwiner spaces also leaves functions/operators of those labels intact. That separate obstruction persists even if a uniform local dephased gap were proved.
+
+## 4. Decision and next target
+
+The proved statements are local representation-algebra facts. The previous conjectured exact universal norm 1/2 is refuted. The stronger conjecture sup_d ||R||_centered<1 is not proved; sampled eigenvalues are much smaller than the rigorous bound, but finite sampling cannot resolve the limit. The group structure isolates the positive-side problem through (4), while (5) rules out coherent permutation averaging as a complete local mechanism for d>=3. SSC-03 must include actual label-changing Wilson interactions, retain signs and vacuum normalization, and establish a collective physical comparison; it cannot be marked closed by the dephased estimate. SSC-04 through SSC-07 and BP-03 remain open. No mass gap or continuum gate closure.
+
+Prior art: the recoupling coefficients, exchange parity, Casimir addition, 6j orthogonality and finite-group character decomposition are standard. Sources consulted: NIST DLMF 34.5.8 and 34.5.14 (https://dlmf.nist.gov/34.5); Groups for Physics, Angular momentum coupling and recoupling (https://groups.qft.org/learn/angular-momentum/); a discussion of intertwiner dynamics and S3 representations in Coarse graining of spin net models: dynamics of intertwiners, New J. Phys. 15 (2013) 103004, DOI 10.1088/1367-2630/15/10/103004. A targeted search did not establish the priority of the exact negative edge, improved bound (3), or fixed-algebra application (4)-(5); no originality claim or independent correctness review. Archive the candidate derivation and negative tests in ORIGINAL-PROOFS.md.
+
+Diagnostics actually run in Python (fractions, NumPy, SymPy), reproduced by ssc-permutation-check.py: d=2..40 inclusive. 22,139 exact rational entry-bound checks, 819 exact stochastic/symmetry row checks, 819 exact Casimir eigenvector component checks, 39 character and multiplicity checks including independent weight-count calculation, 39 numerical spectral checks, one exact d=4 characteristic polynomial check. All passed (23,856 counted checks, plus low-index row-sum checks). Examples: d=4 positive centered maximum .5170347662; d=8 .4660665744; d=20 .4202548093; d=40 .3998303206. Minimum eigenvalue equals -1/2 up to numerical rounding in every tested dimension. Fixed algebra dimensions at d=2,3,4,8,16,20,30,40 are 1,2,3,11,43,67,150,267. No full repository suite, Wilson ensemble or physical transfer eigenvalue computation was run. No numbered continuum stage increment.
+
+
+---
+
+# SSC-03 — coherent Wilson plaquette transitions: exact parity reachability and a cutoff-stable insertion bound
+
+Baseline 4c6368f48e2db87ef983da2bc34222fb3c38242b, 2026-12-09. Follow SSC-02-03-PERMUTATION-SPECTRUM-AND-COHERENT-OBSTRUCTION.md. Stop treating permutations or squared recoupling coefficients as the physical dynamics. Analyze the actual magnetic plaquette multiplication and full coherent Wilson transfer. We prove that every pair of edge-parity patterns in a common center-flux homology sector has a nonzero block of the actual transfer, and a volume-independent polynomial norm lower for a single plaquette insertion on a link-spin cutoff. These do not imply spectral mixing of spin-network amplitudes or a vacuum-normalized gap.
+
+## 1. Exact parity grading and elementary label changes
+
+Use the finite connected periodic cubic spatial lattice with extents >=4, SU(2) normalized Haar measure, physical Hilbert space H=L2(Haar)^gauge and beta>0. Write T=M_b K M_b, where K is normalized product temporal convolution and b=exp((beta/2) sum_p t_p), t_p=Re U_p=(1/2) fundamental trace. This is the actual physical Wilson transfer up to a common scalar as in SSC-01/02.
+
+Let E be the spatial links. For s in F_2^E, multiply link e by (-1)^(s_e), and write U_s for the resulting unitary pullback on H. These flips commute with the gauge action, so H splits orthogonally into simultaneous character subspaces H_eta with U_s f=(-1)^(s dot eta) f. Write Q_eta for the parity projection. On a spin-network basis eta_e is 2j_e mod 2. A vertex-centered gauge transformation by -I flips all incident edges; hence a nonzero physical parity subspace requires partial_1 eta=0. Conversely each mod-two cycle eta can be decomposed into edge-disjoint closed circuits, and the product of their fundamental traces is a nonzero physical polynomial of parity eta (it is positive at the identity). Thus the nonzero H_eta are exactly the mod-two cycles Z_1.
+
+Multiplication by t_p maps H_eta to H_(eta+partial_2 p) exactly, since a central flip multiplies t_p by (-1)^(s dot partial_2 p). In the Peter-Weyl expansion it changes each of its four edge spins by +/-1/2, by tensoring with the fundamental representation; not every formal combination has a nonzero matrix element. This is the actual coherent plaquette operator. Its spin-label action is standard, see Raychowdhury, Low energy spectrum of SU(2) lattice gauge theory, Eur. Phys. J. C 79 (2019), 235, DOI 10.1140/epjc/s10052-019-6753-0 (web abstract and plaquette discussion inspected). The existing spin-networks.mjs implements allowed label changes, not their full coherent amplitudes.
+
+## 2. Exact reachability by the actual spatial weight
+
+Put B_1=im partial_2, the group of mod-two plaquette boundaries. For delta in F_2^E define the parity component
+    b_delta(x)=2^(-|E|) sum_s (-1)^(s dot delta) b(s x).
+Expanding each exponential in its even and odd parts gives the exact finite identity
+    b_delta(x)=sum_(A subset of spatial plaquettes, partial_2 A=delta)
+                prod_(p in A) sinh(beta t_p(x)/2)
+                prod_(p notin A) cosh(beta t_p(x)/2).            (1)
+In particular b_delta=0 for delta not in B_1, and for every delta in B_1 it is a real analytic function with b_delta(identity)>0: at the identity all t_p=1 and every summand in the nonempty sum is positive. No claim is made that b_delta(x) is nonnegative for general x. A nonzero real analytic function on the connected compact product group has a Haar-null zero set (the standard local analytic zero-set theorem applied in charts). Therefore for every eta,zeta in Z_1 with eta+zeta in B_1,
+    Q_zeta M_b Q_eta f = b_(eta+zeta) f,  f in H_eta,            (2)
+is an injective map from H_eta to H_zeta with dense range. To see the dense range use its adjoint, multiplication by the same real function in the reverse direction, which is injective by the same null-set argument. The map need not have bounded inverse: a function may concentrate near the zeros of the multiplier.
+
+If eta+zeta is not a boundary the block is zero. This proves the exact reachability graph of the spatial weight on full parity sectors, not on individual spin-network labels. It preserves the homology class [eta] in H_1(T^3;F_2)=Z_1/B_1=F_2^3, giving eight center-electric-flux sectors on the three-torus. These are the standard center seam symmetry sectors. The true ground state is in the neutral sector because uniqueness and positivity of the original transfer ground state force invariance under the symmetries commuting with T. This does not imply a lower on either neutral or charged excited energies.
+
+## 3. No extra vanishing parity blocks of the full coherent transfer
+
+The temporal convolution K commutes with every U_s and with gauge averaging. Extend it to the full raw Haar space with the gauge projector, so that its physical action has a smooth integral kernel. Its parity restriction K_xi=Q_xi K Q_xi has a smooth positive-definite kernel (positive as a kernel in the Gram sense, not necessarily pointwise nonnegative), with
+    K_xi(identity,identity)>0 for every xi in Z_1.
+For the strict inequality, use the spin-network Peter-Weyl spectral expansion: all K eigenvalues at beta>0 are positive. Each parity cycle xi admits a physical polynomial with that parity and nonzero value at identity, by section 1. Its finite spin-network expansion therefore contains at least one eigenfunction with nonzero value there. The diagonal kernel is a sum of nonnegative terms k_r |S_r(identity)|^2, so is strictly positive. Mercer expansion, or subtraction of that finite positive kernel from the continuous positive operator and localization near identity, justifies the diagonal argument at fixed cutoff.
+
+Inserting the parity resolutions on both sides of K yields the exact kernel identity
+    (Q_zeta T Q_eta)(x,y)
+        = sum_(xi in Z_1) b_(zeta+xi)(x) K_xi(x,y) b_(eta+xi)(y).    (3)
+This is a finite sum over parity classes (not a representation cutoff); the actual K_xi retains its full representation content. At x=y=identity all summands in (3) are nonnegative by (1) and the diagonal positivity of K_xi. If eta+zeta belongs to B_1, the term xi=eta is strictly positive since both b_(eta+zeta)(identity) and b_0(identity) are positive. Thus the continuous block kernel is not identically zero, and its operator between the parity spaces is nonzero (an operator with continuous kernel and full-support measure is zero only if the kernel is zero everywhere). If the homology classes differ, each summand vanishes identically by (1).
+
+Consequently the full physical T has exactly the eight homology blocks as regards parity-diagonal scalar symmetries: if a bounded operator acts as scalar c_eta on H_eta, commutation with T is equivalent to c_eta being constant in each homology class. Indeed its commutator block is (c_zeta-c_eta) Q_zeta T Q_eta. This excludes extra conservation laws that are only functions of individual link parities. It DOES NOT classify the commutant inside each H_eta, show irreducibility on individual spin networks, or turn the coherent signed transfer into a classical chain. In particular positivity at a single configuration is not a lower of any normalized physical spectral gap.
+
+## 4. A quantitative insertion lower with no volume factor
+
+Let f be a physical Haar-L2 function whose Peter-Weyl label n=2j on ONE specified edge e of p is at most N, a nonnegative integer. No restriction is needed on other edges. Regard f as a conditional function of q=U_e on S^3 with all other links fixed. For almost every such exterior it lies in the span of spherical harmonics of degrees <=N; this is the single-link Peter-Weyl decomposition, with Laplace eigenvalues n(n+2) on the unit S^3. The trace t=t_p is a real linear coordinate of q up to a Haar-isometric orthogonal transformation (multiplication by fixed unit quaternions and possible inversion). Thus on the sphere
+    |grad t|^2=1-t^2,   Delta t=-3t,
+    div(t grad t)=1-4t^2.
+Integrate the last identity against |f|^2, with Haar integration by parts on that sphere and then over the exterior:
+    ||f||^2-4||t f||^2
+       = -2 Re integral t conjugate(f) grad t dot grad_e f.
+The absolute value of the right side is at most 2||t f|| ||grad_e f||. The spectral cutoff implies ||grad_e f||<=sqrt(N(N+2))||f|| (by the orthogonal spectral decomposition on this edge only). For f!=0 set r=||t f||/||f|| and D=sqrt(N(N+2)). We obtain 1<=4r^2+2D r, so
+    ||M_(t_p) f|| >= c_N ||f||,
+    c_N=1/(sqrt(N(N+2)+4)+sqrt(N(N+2))).                 (4)
+This is exact at N=0, where c_0=1/2, and c_N is of order 1/N as N grows. It is independent of beta, the number of links, the exterior and intertwiner multiplicity. For a fixed parity sector the entire output lies in the toggled parity sector, with the specified edge label <=N+1. If all links have labels <=N, the entire output has labels <=N+1. Importantly the bound is for the full output, NOT a projection back to cutoff N, where a transition can be lost. It gives a lower on the aggregate coherent amplitude norm, not on every matrix element. It does not discard signs.
+
+For the actual single-plaquette factor exp(beta t_p/2) in b, its parity-changing part is sinh(beta t_p/2). Since |sinh x|>=|x| for real x,
+    ||M_(sinh(beta t_p/2)) f|| >= (beta/2) c_N ||f||.    (5)
+This holds in Haar norm before vacuum normalization and without imposing an output representation cutoff. It is not a lower for a block of the complete transfer or for repeated normalized transitions: K, other plaquette factors and the unknown vacuum weight cannot be replaced by identities. In particular multiplying by a plaquette trace changes the norm rather than implementing a stochastic update on state labels.
+
+## 5. Decision and limits
+
+Equations (1)-(3) are exact coherent parity-sector reachability results for the actual Wilson transfer, stronger than mere existence of allowed Clebsch-Gordan transitions. Equation (4) quantifies an actual local label-changing multiplication without a volume factor, and (5) connects it to the spatial weight. They rule out treating parity-pattern conservation as the obstruction inside the neutral sector. They do not address amplitudes within a parity sector, relative spectral comparison after dividing by the vacuum eigenvalue, representation tails on the physical low-energy band, or the possibility of bottlenecks between sectors of similar parity. They are also not exclusively non-Abelian in mechanism: a parity projection and analogous band-limited multiplication estimate exist in an Abelian model. Thus no mass mechanism, effective tension, or continuum gap is inferred. The next acceptance target is a collective lower on coherent label-changing transitions relative to the actual vacuum, including the remaining intertwiner multiplicities. SSC-03 remains open; SSC-04 through SSC-07 and BP-03 remain open.
+
+Prior art: the spin-network transfer and duality are inherited from SSC-01/02 and Oeckl-Pfeiffer, arXiv:hep-th/0008095. The known magnetic plaquette action is cited in section 1. Standard center-electric flux sectors are reviewed in the introduction to arXiv:2612.00849, Glueball bound state and mass gap at weak coupling in SU(2) lattice gauge theory on R^2 x T^2 with 't Hooft flux (web text inspected, used only for the symmetry terminology, not its gap assertions). Parity Fourier projection, cellular homology, analytic zero sets and the spherical Laplacian calculation are standard. The candidate technical increment is the exact nonvanishing full coherent parity blocks via (3) and the all-function one-link cutoff insertion estimate (4). A targeted literature search did not establish priority; no originality certification or independent correctness review.
+
+Diagnostics actually run using Python/NumPy in this turn, reproduced by ssc-plaquette-parity-check.py: 3321 single-coordinate multiplication singular-value checks for N=0..80 and all angular blocks l=0..N of the S^3 harmonic decomposition (normalized Gegenbauer recurrence). Every singular value lower exceeded or equaled (4) within tolerance 1e-12; minimum ratio 1.0 at N=0. Five periodic cubic grid GF(2) rank checks on (2,2,2), (3,3,3), (4,4,4), (4,5,6), (5,5,5) and 1032 boundary-of-boundary checks on all their elementary faces. The smaller grids are geometry controls only; the analytic Wilson setup assumes extents >=4. No full repository suite, Wilson ensemble or actual full transfer numerical spectrum was run. Archive the candidate derivation in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+
+---
+
+# SSC-03 — vacuum-relative spectral-window spin tails and cutoff-free plaquette insertion
+
+Baseline 7afc5ba1afc314a5d17b4c42c1bb4d89296b55d0, 2026-12-09. Follow SSC-03-COHERENT-PLAQUETTE-PARITY-REACHABILITY.md. Prove an operator-norm representation tail for the full vacuum-relative low-energy window of the actual Wilson transfer, including simultaneous high-spin tails on separated links. This is obtained by positive polynomial approximation of the original kernel and not by a truncation of signed spin-foam amplitudes. Then remove the assumed one-link cutoff from the local plaquette insertion estimate on this window. Neither result proves collective contraction or a mass gap.
+
+## 1. Normalization and locality
+
+On the finite periodic spatial cubic lattice with side lengths >=4 let H_raw=L2(product normalized SU(2) Haar). Let T_raw=M_b K M_b be the actual temporal-gauge transfer lift, with b(x)=exp[(beta/2) sum_p Re U_p(x)] and K the product normalized temporal convolution, beta>0. Its smooth kernel t(x,y) is strictly positive and the operator is compact, selfadjoint and positive. Its unique positive ground state psi is gauge invariant by symmetry, so the top eigenvalue lambda_0 is also the physical top eigenvalue. Set A=T_raw/lambda_0. Then ||A||=1 on the RAW space and it restricts to the physical transfer with norm one there. This raw lift is a single stationary step, not a global temporal gauge replacement on a periodic time circle.
+
+Let E_tau be the physical spectral projection of A onto [tau,1], 0<tau<=1, including the vacuum unless explicitly removed; regard it as a projection on the raw space. Under the ground-state isometry f -> psi f, this is the physical window H_a<=-log(tau)/a. No lower bound on lambda_0 or psi is assumed.
+
+Fix a spatial link e. With all other x variables and y fixed, the dependence of t(x,y) on q=x_e is proportional to exp(F_e dot q) with |F_e|<=3 beta: four spatial plaquettes in b(x), each with coefficient beta/2, plus one temporal product with coefficient beta. For any deterministic link set S with no pair sharing an elementary spatial plaquette, the joint dependence on all its x_e is a product of such factors, with fields depending only on the fixed exterior and y. This is an exact property of the original Wilson kernel, not an independence statement under the stationary vacuum.
+
+## 2. Positive polynomial approximation with a relative Poisson tail
+
+For H=3 beta and z in [-H,H], define
+    p_N(z)=exp(-H) sum_(k=0)^N (z+H)^k/k!,
+    r_N(z)=exp(z)-p_N(z).
+The polynomial is nonnegative on this interval, and
+    0<=r_N(z)/exp(z)=Pr(Poisson(z+H)>N)
+                    <= delta_N:=Pr(Poisson(6 beta)>N).       (1)
+Monotonicity of the Poisson tail follows, for example, by adding an independent Poisson variable. For N+1>=6 beta the elementary exponential Markov bound gives
+    delta_N <= (6 e beta/(N+1))^(N+1).
+The approximation is pointwise relative, so normalization by the unknown top eigenvalue does not introduce an exponential volume factor.
+
+Let Q_(e,N) project onto spherical harmonics of degree n>N on link e (equivalently spin j=n/2>N/2); its complementary projection includes all coordinate polynomials of degree <=N restricted to S^3. For separated S, let Q_S=prod_(e in S) Q_(e,N). The projections commute, are gauge equivariant, and their product is an orthogonal projection. Expand each local exponential into p_N+r_N in the kernel of A. Applying Q_S in the x variables kills every term containing a polynomial factor on any e in S, because all other factors are independent of x_e. Only the product of remainders survives. Denote the corresponding positive integral kernel before projection by A_rem. By (1),
+    0<=A_rem(x,y)<=delta_N^|S| A(x,y).
+The pointwise inequality |A_rem g|<=delta_N^|S| A|g|, the raw norm ||A||=1, and orthogonal projection contraction therefore give
+    ||Q_S A|| <= delta_N^|S|.                         (2)
+Inverting A on ran E_tau yields the all-window bound
+    ||Q_S E_tau|| <= tau^(-1) delta_N^|S|.             (3)
+This also holds for S empty with the trivial projection bound. The factor tau^(-1) appears only once, not once per link. The proof does not estimate individual spin-network matrix elements, does not drop interference, and does not require the window to have any fixed dimension or be separated from other eigenvalues. All intertwiners are retained.
+
+For an arbitrary deterministic S, a conflict-graph coloring with at most thirteen colors (a link shares one of four spatial plaquettes with at most twelve other links) yields a separated subset of size at least ceil(|S|/13), so its tail is at most tau^(-1) delta_N^ceil(|S|/13) by inclusion of the commuting projections. In particular for a normalized window state g, simultaneous link-spin measurements on a separated set I satisfy
+    Pr(number of labels >N in I >=k) <= min(1, binom(|I|,k) tau^(-2) delta_N^(2k))
+by a union bound over subsets. This is a joint orthant bound, not independence of the spin labels.
+
+## 3. Global finite-box approximation and limitations
+
+If there are m spatial links and Pi_N=prod_e (I-Q_(e,N)), then I-Pi_N<=sum_e Q_(e,N) as commuting projections. Consequently
+    ||(I-Pi_N) E_tau|| <= min(1,sqrt(m) delta_N/tau).
+Also ||(I-Pi_N)A||<=sqrt(m) delta_N, and selfadjointness gives
+    ||A-Pi_N A Pi_N||<=2 sqrt(m) delta_N.                (4)
+The compressed operator is understood as extended by zero to the full space. Pi_N preserves physical invariance and the center-flux grading. At a fixed finite volume it has finite rank. The compact positive operator min-max principle bounds each ordered physical eigenvalue error (including multiplicities) by the right side of (4), with eigenvalues extended by zeros for the compressed operator. This compares to the full vacuum normalization lambda_0, not to an independently assumed approximate vacuum. If a desired error epsilon>0 is given, choosing N+1>=12 e beta and N+1>=log_2(2 sqrt(m)/epsilon) suffices for (4) <=epsilon by (1).
+
+At a logarithmically tuned beta=O(log(1/a)) and a fixed physical spatial box, m grows as O(a^-3); a cutoff N=O(log(1/a)) suffices for any chosen power-law accuracy by increasing the constant. This is a controlled representation truncation of the exact one-step transfer in a finite box. The size of the compressed Hilbert space is still enormous. The global error bound explicitly depends on m and does NOT give an operator-norm compression uniform on arbitrarily large tori with N fixed at each beta. In particular this is not a uniform thermodynamic spectral estimate. The local and separated-set estimates (2)-(3), in contrast, have no explicit ambient volume factor.
+
+## 4. Cutoff-free local insertion on the entire vacuum-relative window
+
+Differentiate the positive kernel in the output link e, using the product unit-S^3 metric. The preceding local field representation implies |grad_e A(x,y)|<=3 beta A(x,y). For g in ran E_tau let w=A^(-1)g on that window; differentiation under the smooth integral is valid at finite cutoff. The triangle inequality and pointwise kernel comparison imply
+    |grad_e g(x)|<=3 beta (A|w|)(x),
+    ||grad_e g||_Haar <= (3 beta/tau)||g||_Haar.         (5)
+This bounds the actual Haar wavefunction (psi times the vacuum-relative function), not the gradient of f alone in vacuum coordinates.
+
+Use the same elementary single-sphere integration identity as in the preceding SSC note for a fundamental plaquette trace t_p and any of its four links e:
+    ||g||^2-4||t_p g||^2
+       = -2 Re integral t_p conjugate(g) grad_e t_p dot grad_e g.
+The bound |grad_e t_p|<=1 and (5) give
+    ||t_p g|| >= [sqrt((3 beta/tau)^2+4)+3 beta/tau]^(-1) ||g||. (6)
+The ground-state isometry commutes with multiplication by t_p, so this is also a lower bound in the actual vacuum measure on the corresponding physical window. No a priori spin cutoff remains. Since |sinh x|>=|x|,
+    ||sinh(beta t_p/2) g|| >= (beta/2) times the coefficient in (6) times ||g||.
+For beta>=1 and tau>=1/2, this last coefficient is at least 1/28: use sqrt(D^2+4)<=D+2 and D=3 beta/tau<=6 beta. This is the norm of the parity-changing part of one spatial plaquette factor, acting on the incoming window, without projecting the outgoing state back into that window. It does NOT prove that the outgoing state remains low energy, or that its image under the normalized full transfer has a lower norm. The physical low-energy projection need not commute with individual link-parity projections. No such commutation is used.
+
+## 5. Decision and next acceptance test
+
+The new results (2)-(3) and (5)-(6) treat arbitrary coherent low-window states of the original transfer, with exact vacuum normalization. They allow representation tails to be controlled before using a spin cutoff and avoid an uncontrolled replacement of the true wavefunction by a band-limited ansatz. They do not prove any lower on the transfer gap, and do not give a collective transition estimate. In particular a nonzero norm of a local insertion is not a lower of its connected, vacuum-subtracted or low-band-projected component. The kernel approximation has Abelian counterparts and is not in itself the required non-Abelian infrared mechanism. Next target: a vacuum-relative collective inequality controlling coherent recoupling and label changes after projection to the relevant physical spectral window (or an explicit obstruction to that comparison), rather than merely refining cutoff bounds. SSC-03 remains open, SSC-04 through SSC-07 and BP-03 remain open. No historical continuum gate closure.
+
+Prior art: local electric representation truncation is an established research topic; Tong, Albert, McClean, Preskill and Su, Provably accurate simulation of gauge theories and bosonic systems, Quantum 6, 816 (2022), arXiv:2110.06942; Ciavarella, Hariprakash and Halimeh, Truncation uncertainties for accurate quantum simulations of lattice gauge theories, Quantum 10, 2216 (2026), DOI 10.22331/q-2026-09-24-2216; Liang, Low-energy spectral-window truncation for compact U(1) lattice gauge theory, arXiv:2611.14188 (2026). Abstracts/metadata inspected; the latter addresses a compact U(1) Hamiltonian, not the SU(2) Wilson transfer in this note. Positive exponential Taylor approximation, Poisson tails and the single-sphere identity are elementary. Candidate technical contribution is their combination in the actual vacuum-normalized Wilson kernel, giving the separated joint operator tail and cutoff-free insertion. No priority claim or independent correctness review.
+
+Diagnostics actually executed in this turn, reproduced by ssc-vacuum-spin-tail-check.py: 75 operator norm checks on a three-coordinate finite positive symmetric weighted control kernel with two separated coordinates, 5 beta values, 5 polynomial degrees and 3 link subsets; 2525 scalar relative Taylor tail checks. All 2600 passed with no numerical operator bound violation (minimum slack approximately 6.22e-16). This is a finite discrete scalar control of (1)-(2), not a Wilson integration, numerical verification of (6), or actual physical spectrum. The analytic proofs above are independent of the diagnostics. Existing full repository suite not run. Archive candidate derivation in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+
+---
+
+# SSC-03 — coherent high-spin insertion suppression in the physical low-energy window
+
+Baseline e0aa043e6d7223462b8765fc73e8e1488d5c3810, 2026-12-09. Follow SSC-03-VACUUM-RELATIVE-SPIN-TAILS.md. Test outgoing low-energy retention of coherent string insertions. Prove an operator-norm selection estimate for high representation insertions on the complete physical low-energy window, exploiting the actual separated joint spin tails. Show that unnormalized characters can retain a uniform full insertion norm while their low-window compression vanishes. This is a UV exclusion and a warning against interpreting total insertion strength as infrared transitions; it does not resolve fundamental-spin collective mixing.
+
+## 1. Setup and exact two-end selection rule
+
+Use the normalized raw and physical Wilson transfer A and its physical spectral projection E_tau on [tau,1] from the preceding note, beta>0, 0<tau<=1. E_tau includes the vacuum. Write L_e=I-Q_(e,N) for the Haar Peter-Weyl cutoff at label N=2j, and Q_e=Q_(e,N) for its high complement. Inherit
+    ||(prod_(e in B) Q_e) E_tau|| <= tau^(-1) delta^|B|,
+    delta=Pr(Poisson(6 beta)>N),                       (1)
+for each nonempty separated subset B, i.e. no pair sharing a spatial plaquette. For the empty subset the projection norm is at most 1. The proof of (1) uses the positive polynomial approximation of the original kernel and exact vacuum normalization; we do not reprove or independently certify it here.
+
+Let W be any bounded multiplication operator whose dependence on each selected link e in a separated set S lies entirely in the Peter-Weyl representation with label n_e>2N, with all other variables fixed. For example take a normalized character W_n=chi_n(U_gamma)/(n+1) of a closed loop gamma, with n=2j and chi_n the character of dimension n+1, and select links occurring exactly once (possibly inverse) in that loop. The dependence in each selected link is a linear combination of matrix coefficients of the single representation n. Assume W is gauge invariant when using it as a physical operator.
+
+The Clebsch-Gordan decomposition of the product of matrix coefficients with labels n_e,k contains only labels l with |n_e-k|<=l<=n_e+k and the appropriate parity. Thus if k<=N and n_e>2N, every output has l>N. In operator form
+    L_e W L_e=0,  or equivalently W L_e=Q_e W L_e.     (2)
+Inversion of a group variable replaces a representation by its dual, which is equivalent for SU(2); fixed interleaved factors do not affect (2). This rule is coherent, not a rule for squared amplitudes. Reference for the standard matrix-element multiplication rule: New basis for Hamiltonian SU(2) simulations, Phys. Rev. D 109 (2024), 074501, Eq. (58), DOI 10.1103/PhysRevD.109.074501, indexed excerpt inspected; and Exponential Improvements in the Simulation of Lattice Gauge Theories Using Near-Optimal Techniques, Eq. (11), indexed excerpt at https://escholarship.org/uc/item/95h7t9dc .
+
+## 2. Joint suppression inside the full spectral window
+
+For B subset S set
+    J_B=(prod_(e in B) Q_e)(prod_(e in S minus B) L_e).
+These orthogonal commuting-product projections sum to I. For every g,v in ran E_tau, equation (2) implies
+    <v,W J_B g>=<(prod_(e in S minus B) Q_e)v,W J_B g>.
+Indeed J_B has low input on the complement, so the entire output is high on each of those links. This statement remains true with the other variables arbitrary: the projections on different links commute, and multiplication's dependence on each selected link satisfies the exact one-link selection rule.
+
+Writing k=|S|>=1 and applying (1) to the two disjoint high sets in each term gives
+    |<v,Wg>| <= ||W|| sum_(B subset S)
+        ||Q_(S minus B) v|| ||J_B g||
+    <= ||W|| tau^(-2) (2 delta)^k ||v|| ||g||.          (3)
+For the empty factors use 1, which is no larger than tau^-1. A slightly sharper coefficient for k>=1 is delta^k[2/tau+(2^k-2)/tau^2], obtained by retaining that empty-factor convention. For k=1 this is 2 delta/tau. All sums here are over finitely many masks of edge labels, not absolute values of individual spin-foam amplitudes. No assumptions about the independence of link labels or the dimension of the spectral window are used.
+
+For a normalized character ||W_n||<=1, hence
+    ||E_tau W_n E_tau|| <= min(1,(2 delta)^k/tau^2).    (4)
+The unnormalized character has the additional factor n+1. For a simple loop of length L, a greedy coloring of the link conflict graph gives k>=ceil(L/13), as in BP-03-BARE-HOLONOMY-CONDITIONAL-MIXING.md. At fixed physical length and logarithmic coupling, choose N+1>=12 e beta and N=O(log(1/a)) (with a sufficiently large constant). The inherited Poisson bound makes delta<=2^(-N-1), so (4) tends rapidly to zero for a macroscopic loop. For a single plaquette k may be one; the bound then still tends to zero if N grows sufficiently. This requires HIGH inserted labels n>2N, not the fundamental Wilson loop. In a product of loop insertions, the hypothesis on the selected link's actual Fourier degree must be rechecked; fusion can create a low component if multiple insertions share a link. The result is not a statement about all strings.
+
+## 3. Full coherent insertion norm need not disappear
+
+The small compressed norm can coexist with a nonvanishing full norm on every incoming low-window state. We show this for one unnormalized character of a loop with at least one link occurring exactly once. Fix such a link e and let w=L_e g for g in the window. At almost every exterior w as a function of the selected quaternion belongs to the sphere harmonics of degrees <=N. Transform that variable by the orthogonal Haar isometry taking it to the full loop holonomy (left and right fixed multiplication and possibly inversion). The degree cutoff is preserved.
+
+Write the holonomy as (cos theta, sin theta omega), omega in S^2, 0<=theta<=pi. Let F(cos theta) be the normalized S^2 angular average of |w|^2 at the fixed exterior. This is a nonnegative polynomial in cos theta of degree <=2N: w is a restriction of a coordinate polynomial of degree <=N; odd total degrees of the imaginary angular components average to zero, while an even degree 2r yields a factor (1-cos^2 theta)^r. The assertion holds for complex w as well.
+
+The Haar radial measure is (2/pi) sin^2 theta dtheta, and chi_n=sin((n+1)theta)/sin theta. For n>=N,
+    integral |chi_n w|^2 dHaar
+       = (2/pi) integral_0^pi F(cos theta) sin^2((n+1)theta) dtheta
+       = (1/pi) integral_0^pi F(cos theta) dtheta
+       >= (1/2) integral |w|^2 dHaar.                 (5)
+The middle identity holds since F(cos theta) has a cosine expansion of degree <=2N, orthogonal to cos(2(n+1)theta). The last inequality uses F>=0 and sin^2 theta<=1. Integrate the exterior to get the same inequality in the full Haar space. Equation (5) is a uniform lower of the complete multiplication output, not of its compression back to a spin cutoff.
+
+For unit g in ran E_tau put eta=min(1,delta/tau). Then ||Q_e g||<=eta, ||w||>=sqrt(1-eta^2) and ||chi_n||_infty=n+1. The triangle inequality and (5) give
+    ||chi_n g|| >= [sqrt((1-eta^2)/2)-(n+1)eta]_+.      (6)
+For n>2N the one-link compression estimate gives
+    ||E_tau chi_n E_tau|| <= 2(n+1)delta/tau.           (7)
+More generally use (3) if the loop has multiple separated private links. Since the window projection is orthogonal, for unit g the squared norm OUTSIDE the window is at least the positive part of the square of the lower in (6) minus the square of the upper in (7).
+
+For example set n=2N+1, take N->infinity with N+1>=12 e beta, and assume tau bounded below. Then (6) is at least 1/sqrt(2)-o(1), while (7) tends to zero. This also applies to the actual vacuum g=psi. For the vacuum subtract its scalar insertion expectation c=<psi,chi_n psi>; since psi belongs to the window, |c| is bounded by (7). The centered insertion still has a nonvanishing full norm and a vanishing low-window projection (bounded by twice (7), or by (7) when projecting to the centered window). Its component outside the window is unchanged. For normalized characters the full lower is divided by n+1, but the ratio of the compressed upper to the unnormalized full lower still tends to zero. These statements exclude high-representation character insertions as a sufficient source of low-energy mixing. They are not a high physical energy lower for every eigenstate, nor do they show that fundamental or renormalized small-spin collective observables are blind.
+
+## 4. Decision and remaining SSC target
+
+The previous SSC insertion lower controlled the FULL norm and did not control the low-energy component. Equations (3)-(7) provide a rigorous counterexample to inferring retention from a full norm alone, within a specified family of actual coherent Wilson insertions along the original vacuum-normalized transfer. Large spin labels can be removed from candidate low-window transition mechanisms in this sense. This does not address the previously requested fundamental plaquette insertion after connected subtraction; its collective compressed matrix elements remain unknown. The next genuine target should be small-spin coherent fusion and splitting inside the vacuum-relative window, or a collective bound on the connected matrix elements that distinguishes interacting SU(2) from the free controls. Do not iterate high-spin cutoffs as a mass mechanism. SSC-03 through SSC-07 and BP-03 remain open, no historical continuum gate closure or mass gap.
+
+Prior art: Clebsch-Gordan multiplication and character orthogonality are standard; the representation-tail result is inherited from the preceding SSC note. The candidate technical extension is the separated two-end selection estimate (3) and its comparison with the full insertion lower (5)-(6) on actual Wilson low-window states. No priority claim, exhaustive novelty audit or independent correctness review.
+
+Diagnostics actually run in the current turn using Python/NumPy/SciPy, reproduced by ssc-low-window-insertion-check.py: 975 integer fusion-selection checks, 728 single-sphere quadratures on random complex band-limited radial functions (minimum squared norm ratio .52, maximum relative identity error 8.76e-14), and 192 finite synthetic complex operator mask checks of the separated suppression (maximum ratio to the upper bound .755083). All 1895 passed. These controls are not Wilson integrals or numerical estimates of its physical spectrum; the analytic argument is separate. Full repository suite not run. Archive candidate derivation in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+
+---
+
+# PHYS-1/2/3 — physics mechanisms translated into checkable statements
+
+Baseline 7afc5ba, 2026-12-09. Full statements and proofs: PHYSICS-PROOFS.md (canonical); survey and task list: PHYSICS-MECHANISMS-SURVEY.md (Russian). Archived here per the maintenance rule.
+
+- PHYS-1 (scale lemma). Under Theorem 3 of BLOCK-POINCARE-TO-IR.md, if a nontrivial connected reflected two-point function satisfies G_F(t_0) > 0 and M_F = t_0^{-1} log(G_F(0)/G_F(t_0)), then kappa/r <= M_F; hence if r < c_1/M_F then C >= 1/(e^2 z r M_F). Proof: the spectral step of Theorem 3 gives G_F(t) <= e^{-m_* t} G_F(0). Consequence: (BP) with C = O(1) must hold at blocks of the correlation scale; no weak-coupling argument at scales << 1/Lambda can give it. STANDARD / RELATED (contrapositive bookkeeping). PROOF REVIEW OPEN.
+- PHYS-2 (twist-eater rigidity). Anticommuting P, Q in SU(2) are orthonormal imaginary unit quaternions, form one conjugacy orbit, centralizer {±1}; flat SU(2) connections on T^2 with 't Hooft flux are a single gauge orbit; on R^2 x T^2_L the twisted adjoint Laplacian is >= (pi/L)^2, so the YM Hessian on the Coulomb slice is >= (pi/L)^2; U(1) and untwisted SU(2) have 2-dimensional flat moduli (massless modes). Matches Misumi's lattice omega_0(N) ~ pi/N. STANDARD (classical 't Hooft / van Baal); proof included. PROOF REVIEW OPEN.
+- PHYS-3 (Gribov–Zwanziger as Bakry–Émery curvature). For affine symmetric M(A) = M_0 + K(A) (Landau-gauge FP operator, finite truncation): Omega = {M >= 0} convex; phi = -log det M convex with D^2 phi[B,B] = ||M^{-1/2} K(B) M^{-1/2}||_HS^2, zero iff K(B) = 0 (always zero for U(1)), and blowing up at the horizon along directions with <v,K(B)v> != 0; Bakry–Émery on convex D inside Omega gives Poincaré 1/kappa if D^2(S+phi) >= kappa. Breaks: D^2 S_YM unbounded below; at A = 0 the FP curvature is O(g^2) k^2 with no IR mass; lattice links break affinity/convexity. CANDIDATE (formulation only) / PRIOR ART OPEN; PROOF REVIEW OPEN.
+- PHYS-R (remark, no proof): the U(1) filter is a statement about uniformity in the lattice spacing; 3D lattice U(1) is gapped at every beta but its continuum limit is a free photon.
+
+None of these proves (BP), (IR) or a gap on R^4. No continuum gate closed.
