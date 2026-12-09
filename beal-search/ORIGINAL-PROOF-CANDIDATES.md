@@ -1851,3 +1851,8 @@ If v_P(A+B)+v_P(q)<r the truncation can be removed. In particular this holds whe
 Actual web search 2026-12-09: generalized Fermat distinct prime exponents and prime-power sum; unit-group equations; LTE and dyadic valuations. Standard LTE formulas appear, e.g., in P. Pongsriiam, JIS 24 (2021), article 21.10.1, Lemma 2, https://cs.uwaterloo.ca/journals/JIS/VOL24/Pongsriiam/pong23.pdf ; related generalized Fermat research: S. Dahmen, Generalized Fermat equations with three distinct prime exponents (MPIM talk 2025), https://www.mpim-bonn.mpg.de/node/13952 . The elementary LTE deductions and group parametrization are standard; the combined explicit exponent-gap constraints in this branch are recorded as PRIORITY UNRESOLVED, not asserted original. The search did not establish priority; no independent review. This is a necessary-condition result, not a universal contradiction, a new unconditional solved signature, or a proof of Beal.
 
 Reproduce node beal-search/verifyAR24.mjs. Exact BigInt regression tests the full modular bijection, truncated valuation identities, and non-Beal controls with exponent 1. No positive numerical fixture of a primitive Beal counterexample is known or asserted. Mac BNF untouched.
+
+
+## AR25 priority audit — known-results-only stage
+
+See [PROOF-AR25.md](PROOF-AR25.md). No new original-proof candidate is claimed. The dyadic square-branch exclusions follow from Bennett–Skinner Theorem 8.4 and Cohn–Le's classification. The support-dependent height bound is an application of von Kanel Corollary 7.2; the uniform comparison is conditional on abc. These established results and elementary deductions are not to be presented as original. The distinct-odd-prime branch remains open.

@@ -1,0 +1,7 @@
+# HANDOFF-AR25
+
+Base df211cfcd95f5547dc72329617883e044e0490d8. Known literature closes the entire dyadic branch with at least one even odd-term exponent, in both orientations: Bennett–Skinner Theorem 8.4 (PDF printed p.48 inspected) exceptions square roots 13,71; Cohn–Le classification exceptions roots 5,7,11, only r=5 eligible, root 7 prime. Le source abstract and corroborating survey, full article not inspected. Correctly include r=2 exception outside Beal. AR23 then leaves two distinct odd prime labels for odd terms; r arbitrary >=3. R<=2H^(8/15). Unconditional von Kanel Corollary 7.2 gives log H<=(3/2)n(log n)^2+65, n=128R, integer r<3n bitLength(n)^2+130. Only effective for fixed/bounded R, not a uniform r bound. Conditional abc epsilon=1/2 gives H<=2^(15/2) C_(1/2)^5; not an unconditional or necessarily effective exclusion. No new original-proof candidate; dossier priority note explicitly separates known results. No universal contradiction, no Beal proof. Mac BNF untouched.
+
+Connector JS BigInt verifier executed as stored: {"status":"PASS","exceptions":5,"primeRoots":5,"oddLabels":492,"radicalBounds":1476,"integerBounds":8}. No separate Node/CAS; exceptional identities and arithmetic only, not proofs of literature theorems. Reproduce node beal-search/verifyAR25.mjs.
+
+Next AR26: focus on the remaining distinct odd prime exponents, seek a global support-independent restriction; do not claim fixed-support bounds solve unbounded support. No verified universal reduction to squares.
