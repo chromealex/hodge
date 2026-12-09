@@ -1,0 +1,7 @@
+# HANDOFF-AR07
+
+Base 4dd9d9bd010023703eeda4decf4d5279649d2278. Coprime q,r simultaneous unit congruences b^q=d, c^r=2d modulo x biject with w^(qr)=2^u*d, u=0 mod q, u=1 mod r. Exact CRT count product gcd(qr,phi(P^h)) when soluble. Exact integer root windows from m>0 and C^r<H; lift residues and check C^r-B^q=d and gcd(m,d)=1. If H<=x^max(q,r), at most product(e) candidate checks using larger-exponent side; at most one when gcd(qr,phi(x))=1. Bound is on candidate checks, not modular root extraction/factoring. No such bound asserted for all unbalanced inputs. No use of AR05 compressed d for genuine descent. Standard exponent reduction to odd primes or 4. Full candidate added to dossier, PRIORITY UNRESOLVED. Limited literature search, no independent review.
+
+Connector JS runtime executed verify() as stored, using BigInt: {"status":"PASS","local":8136,"soluble":3180,"pairCount":8136,"unique":1620,"global":2575,"positive":5,"balanced":2495,"oneCandidate":775,"perfectD":80,"synthetic":1,"actualChecks":119}. Synthetic positive controls allow d not a perfect power and/or exponent 2; not Beal outputs. No independent Node or CAS run. No new solved signatures and no proof of Beal. Mac BNF untouched.
+
+Next AR08: seek an actual global mechanism that forces a reconstructed candidate to satisfy equality or proves a global obstruction; in particular study how original x,y,H powers constrain the window candidate. Do not equate exact decision with a universal existence theorem. Reproduce node beal-search/verifyAR07.mjs.
