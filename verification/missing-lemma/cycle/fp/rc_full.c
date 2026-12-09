@@ -14,7 +14,7 @@ static int m[6]; static int sel[6];
 static int perms[720][6]; static int nperm;
 static ll *H, *HP; static ll targ[3], conif;
 static long ntypes=0, nscanned=0; static int shard,nshard,countonly;
-static ll maxsol;
+static ll maxsol; static char *only=NULL;
 static void gen_vecs(int j,int rem,int *cur){ if(j==K-1){cur[j]=rem; memcpy(vecs[nv++],cur,sizeof(int)*6); return;} for(int a=0;a<=rem;a++){cur[j]=a; gen_vecs(j+1,rem-a,cur);} }
 static int cmpvec(const int*a,const int*b){ for(int j=0;j<K;j++){ if(a[j]!=b[j]) return a[j]<b[j]?-1:1;} return 0; }
 static int cmpv(const void*a,const void*b){ return cmpvec((const int*)a,(const int*)b); }
@@ -64,7 +64,10 @@ static void check_type(){
     qsort(bb,6,sizeof(bb[0]),cmpv); int c=0; for(int i=0;i<6&&!c;i++) c=cmpvec(bb[i],b[i]); if(c<0) return; }
   ntypes++;
   if(countonly) return;
-  if((ntypes % nshard)!=shard) return;
+  if(only){ char buf[256]; int q=0; q+=sprintf(buf+q,"m="); for(int j=0;j<K;j++) q+=sprintf(buf+q,"%d",m[j]); q+=sprintf(buf+q," b=");
+    for(int i=0;i<6;i++){ for(int j=0;j<K;j++) q+=sprintf(buf+q,"%d",b[i][j]); if(i<5) q+=sprintf(buf+q,","); }
+    if(strcmp(buf,only)) return; }
+  else if((ntypes % nshard)!=shard) return;
   scan_type(b);
 }
 static void rec(int start,int left,int *rem){
@@ -84,7 +87,7 @@ static void gen_m(int j,int rem,int prev){
   for(int a=prev;a<=rem-(K-1-j)*a && a<=rem;a++){ m[j]=a; gen_m(j+1,rem-a,a); }
 }
 int main(int argc,char**argv){
-  D=atoi(argv[1]);K=atoi(argv[2]);p=atoll(argv[3]);shard=atoi(argv[4]);nshard=atoi(argv[5]);countonly=argc>6;
+  D=atoi(argv[1]);K=atoi(argv[2]);p=atoll(argv[3]);shard=atoi(argv[4]);nshard=atoi(argv[5]);countonly=argc>6 && !strcmp(argv[6],"c"); if(argc>6 && strcmp(argv[6],"c")) only=argv[6];
   maxsol=(ll)p*p*4;
   H=calloc(p,sizeof(ll)); HP=calloc(p,sizeof(ll));
   targ[0]=inv(pw(10,6)); targ[1]=md(-inv(pw(8,6))); targ[2]=md(-inv(pw(80,3)*pw(6,6)%p)); conif=inv(pw(6,6));
