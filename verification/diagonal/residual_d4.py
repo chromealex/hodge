@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.join(HERE, '..', 'atlas-general')); sys.path.insert(0
 import numpy as np
 from components import Setting
 from coverage_j import covered_J
-from coverage_qb import covered_QB
+from coverage_qs import covered_QB
 from level_test import bad_chars
 st = Setting(4, 8); B = bad_chars(st)
 D = pickle.load(open(os.path.join(HERE, '..', 'atlas-general', 'components_d4_n8.pkl'), 'rb'))

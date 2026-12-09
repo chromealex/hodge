@@ -8,7 +8,7 @@
   pseudo-reflections; that a non-reflection part of K cannot make X/K more Fano.
 - **Novelty:** elementary. Value: explains why no new fourfold classes come from this route.
 
-## DD-2. Proposition QB: two quadric slots reduce a sixfold quotient to a fourfold D; D Fano ⇒ HC (DIAGONAL.md §2)
+## DD-2. Proposition QS (two quadric slots; not the ≥4-slot QB of fano6): two quadric slots reduce a sixfold quotient to a fourfold D; D Fano ⇒ HC (DIAGONAL.md §2)
 - **Statement:** X_s ⊂ P^7 of even degree d = 2k with two disjoint slots (pair or single, as in coverage_pq.py), G the
   slot group (optionally × μ_{r_j} on base coordinates × extra pair slots). Y = X_s/G = {αβ = R}, H_6(Y) ≅ H_4(D) through
   cones, D = {R = 0}. If d < sum of base weights, D is (for very general s) a quasi-smooth klt Fano fourfold, hence RC, and
@@ -21,12 +21,14 @@
 - **Novelty:** each ingredient is classical; the reduction "sixfold → Fano fourfold by two quadric slots" not found in
   the literature in a quick search. Results below are new bookkeeping.
 
-## DD-3. Quartic sixfold atlas: J ∪ QB covers 50583/52419 classes, 162/183 components (coverage_d4_n8.txt)
-- **Statement:** HC holds for the very general member of 162 of the 183 monomial Hodge-locus components through the
-  Fermat quartic sixfold (S = T1 framework, ATL-1, PERSISTENCE), and for 50583 of 52419 persistent classes overall.
-- **Check:** rerun `python3 coverage_qb.py 4 8` (≈4 min); DD-2; J as reviewed for atlas-general.
-- **Before:** J alone gave 61/183 components (atlas-general/README); fano6 level test showed the Laterveer route is
-  not obstructed for most classes, but its CH_1 step was not done. QB avoids CH_1 entirely.
+## DD-3. Quartic sixfold atlas: J3 ∪ QS covers 51135/52419 classes, 169/183 components (union_d4.txt)
+- **Statement:** HC holds for the very general member of 169 of the 183 monomial Hodge-locus components through the
+  Fermat quartic sixfold (S = T1 framework, ATL-1, PERSISTENCE). J ∪ QS alone: 50583 / 162 (coverage_d4_n8.txt).
+- **Check:** rerun `python3 coverage_qs.py 4 8` and `python3 union_d4.py` (≈5 min each); DD-2; J, J3 as reviewed.
+- **Before:** J 61/183, J3 ∪ QB (paper4) 126/183. QS avoids CH_1 entirely.
 
-## DD-4. Sextic sixfold atlas (d = 6, 771 components)
-- Pending (Mac run). Same criterion; configurations with D a sextic fourfold (K_D = 0) are counted separately (`rec`).
+## DD-4. Sextic sixfold atlas (d = 6, 771 components): J ∪ QS = 2 308 867 / 2 793 771 classes, 271/771 components
+- **Statement:** HC for the very general member of 271 of 771 components (before: J ∪ QB 179).
+- **Check:** Mac run `coverage_qs.py 6 8 <pkl> i 20` (old name coverage_qb.py, commit e5fb1f5), parts in
+  /Volumes/KINGSTON/Hodge/diagonal-results/; D Fano needs at least one pair slot or a base reflection when d = 6
+  (two single slots give K_D = 0 and are excluded, counted as rec = 11 454).

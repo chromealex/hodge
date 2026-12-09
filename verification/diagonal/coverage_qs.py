@@ -1,4 +1,4 @@
-"""Quadric-slot reduction + decomposition of the diagonal (DIAGONAL.md, criterion QB), even d, any even dimension.
+"""Quadric-slot reduction + decomposition of the diagonal (DIAGONAL.md, criterion QS = two quadric slots; fano6 has a different, weaker "QB" with >= 4 single slots), even d, any even dimension.
 
 Slots as in atlas-general/coverage_pq.py: pair slot (i, j) with m_i = m_j for all m in S (dihedral reflection group,
 invariants w = x_i x_j of weight 2 and p = x_i^k + x_j^k of weight k = d/2), single slot q with exponents of x_q in S

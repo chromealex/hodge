@@ -1,8 +1,13 @@
 # Decomposition of the diagonal for our monomial families: what it gives, systematically
 
 Thread "Проверить разложение диагонали", 2026-12-09. Status: first pass, NOT independently reviewed.
-Files: `coverage_qb.py` (criterion QB), `coverage_d4_n8.txt` (quartic sixfolds), `residual_d4.py/.txt`,
-Mac results for d = 6 sixfolds in `/Volumes/KINGSTON/Hodge/diagonal-results/` (summary below when done). Dossier: PROOFS.md.
+Files: `coverage_qs.py` (criterion QS), `coverage_d4_n8.txt` (quartic sixfolds; produced under the old name
+coverage_qb.py), `residual_d4.py/.txt`, `union_d4.py/.txt` (J3 ∪ QS ∪ fano6-QB), Mac results for d = 6 in
+`/Volumes/KINGSTON/Hodge/diagonal-results/` (qb_d6_n8_part0..19.txt). Dossier: PROOFS.md.
+
+**Naming.** fano6/FANO6.md §5 has a criterion called QB (quadric bundle, ≥ 4 *single* slots, Vial fibrations +
+Laterveer, CH_1). The criterion here is different and stronger; it is called **QS (two quadric slots)**: it needs only two
+slots, single or pair, and replaces the CH_1 step by Bloch–Srinivas on a Fano fourfold D.
 
 ## 0. Summary
 
@@ -11,15 +16,16 @@ Mac results for d = 6 sixfolds in `/Volumes/KINGSTON/Hodge/diagonal-results/` (s
    is exactly criterion F (atlas-general) — Lemma Δ2 below. Non-uniruled quotients with small CH_0 would need Bloch's
    conjecture in dimension ≥ 3, which by Voisin is equivalent to the generalized Hodge conjecture (open). The fourfold
    atlases d ≤ 11 are closed anyway (Theorem A, TRANSPOSITION.md).
-2. **Sixfolds: a new working criterion (QB).** Laterveer's criterion (fano6) needs CH_1 information that we cannot get.
-   QB avoids CH_1: two "quadric slots" reduce H^6 of the quotient sixfold to H^4 of a fourfold D (cones, as in
+2. **Sixfolds: a new working criterion (QS).** Laterveer's criterion (fano6) needs CH_1 information that we cannot get.
+   QS avoids CH_1: two "quadric slots" reduce H^6 of the quotient sixfold to H^4 of a fourfold D (cones, as in
    PAIR-QUOTIENT.md), and when D is Fano its CH_0 is Q and Bloch–Srinivas gives HC for D. Only a Fano condition on D
    (a weight count) is needed.
-3. **Result, quartic sixfolds (d = 4, all 183 components of the sixfold atlas through Fermat):**
-   J ∪ QB covers **50583 / 52419** persistent classes and **162 / 183 components fully** (J alone: 31523 classes,
-   61 components). So HC holds for the very general member of 162 monomial Hodge-locus components of quartic sixfolds
-   (standing assumptions of the atlas: ATL-1 component criterion, PERSISTENCE).
-4. d = 6 sixfolds (771 components): running on the Mac. Odd d (5, 7): QB does not apply (no slots).
+3. **Quartic sixfolds (d = 4, 183 components):** J3 ∪ QS covers **51135 / 52419** classes and **169 / 183
+   components fully** (before: J3 ∪ QB 40365 / 126 in paper4; J alone 31523 / 61).
+4. **Sextic sixfolds (d = 6, 771 components, Mac):** J ∪ QS covers **2 308 867 / 2 793 771** classes (82.6 %) and
+   **271 / 771 components fully** (before: J ∪ QB 1 555 211 / 179).
+   So HC holds for the very general member of these components (standing assumptions of the atlas: ATL-1, PERSISTENCE).
+5. Odd d (5, 7): QS does not apply (no slots).
 
 ## 1. The tool: decomposition of the diagonal with a projector (standard)
 
@@ -54,14 +60,14 @@ Hu's trick (b) produces quotient varieties with CH_0 = Q that are not RC, but fo
 to (a). ∎  So beyond F, the decomposition of the diagonal can only help through **non-abelian** symmetry (Lemma R, FS:
 already used) or through **geometry of a different variety** (section 2).
 
-## 2. Sixfolds: criterion QB (quadric slots + Bloch–Srinivas on a Fano fourfold) — `coverage_qb.py`
+## 2. Sixfolds: criterion QS (two quadric slots + Bloch–Srinivas on a Fano fourfold) — `coverage_qs.py`
 
 Setting: X_s = {Σ x_i^d + Σ_{m∈S} s_m x^m = 0} ⊂ P^7, d = 2k even, slots as in coverage_pq.py:
 pair slot (i, j) with m_i = m_j for all m ∈ S (dihedral reflection group, invariants w = x_i x_j of weight 2 and
 p = x_i^k + x_j^k of weight k; x_i^d + x_j^d = p^2 − 2w^k), single slot q with exponents of x_q in {0, k}
 (μ_k, invariant p = x_q^k).
 
-**Proposition QB.** Take two disjoint slots, G their group (optionally times diagonal μ_{r_j} on other coordinates
+**Proposition QS.** Take two disjoint slots, G their group (optionally times diagonal μ_{r_j} on other coordinates
 and further disjoint pair slots). Then Y = X_s/G = {αβ = R} in a weighted projective space, R a weighted polynomial of
 degree d in the base coordinates (completing the square), and with D = {R = 0}:
 1. H_6(Y, Q) ≅ H_4(D, Q) via z ↦ cone over z (PAIR-QUOTIENT.md steps 1–2: Y ∖ {α = 0} ≅ C^6/μ_k has Borel–Moore
@@ -92,16 +98,31 @@ c a character of the quartic fourfold, Σb = Σc + 4: type shifts by one, a bije
 |---|---|---|
 | persistent classes | 52419 | 183 |
 | J (Shioda–Katsura pieces, atlas-general) | 31523 | 61 |
-| QB (this file) | 46368 | |
-| **J ∪ QB** | **50583** | **162** |
+| QS (this file) | 46368 | |
+| **J ∪ QS** | **50583** | **162** |
+| J3 (derived/) | 38451 | |
+| J3 ∪ QB (fano6, paper4) | 40365 | 126 |
+| **J3 ∪ QS** (`union_d4.txt`; adding fano6-QB changes nothing) | **51135** | **169** |
 
-All QB configurations for d = 4 are Fano (rec = 0). Remaining: 1836 classes in 21 components (`residual_d4.txt`):
+All QS configurations for d = 4 are Fano (rec = 0). Remaining after J ∪ QS: 1836 classes in 21 components (`residual_d4.txt`):
 120 are Hodge-level obstructed ((1,...,1) ∈ ⟨S, a⟩: no diagonal quotient of X_s through which they factor has small
-Chow groups), 1716 are not. Note: QB covers about 1670 of the 1790 classes that fano6 found obstructed for *diagonal*
+Chow groups), 1716 are not. Note: QS covers about 1670 of the 1790 classes that fano6 found obstructed for *diagonal*
 quotients; this is consistent, because those are reached only through pair slots, whose swaps are not diagonal
 (for single slots G ⊂ H_a and the obstruction would forbid it).
 
-### Sextic sixfolds (d = 6, n = 8, 771 components): running on the Mac, see section 5.
+### Sextic sixfolds (d = 6, n = 8, 771 components), Mac, 343 s on 20 cores
+
+| criterion | classes | components fully covered |
+|---|---|---|
+| persistent classes | 2 793 771 | 771 |
+| J | 1 531 471 | |
+| J ∪ QB (fano6) | 1 555 211 | 179 |
+| QS | 1 620 824 | |
+| **J ∪ QS** | **2 308 867** | **271** |
+
+`rec` = 11 454 uncovered classes have a configuration where D is a sextic fourfold (K_D = 0, two single slots);
+recursion into the fourfold criteria could add them. 393 of the 500 open components have rec = 0.
+J3 ∪ QS for d = 6 not computed (J3 is for quartics).
 
 ### Odd degree sixfolds (d = 3, 5, 7)
 No slots. d = 3: closed by the literature (fano6). d = 5, 7: only J; the diagonal route is blocked by Lemma Δ2 except
@@ -111,12 +132,14 @@ through non-abelian symmetry (future: sixfold version of FS needs HC on the quot
 
 - Lemma Δ1: standard (Bloch–Srinivas, Kahn–Sujatha, Vial). Lemma Δ2: elementary bookkeeping; useful as a
   "no-go" statement for our programme, not a theorem anyone would publish alone.
-- Proposition QB: each step is classical (Sebastiani–Thom / Shioda–Katsura cone structure, Bloch–Srinivas,
+- Proposition QS: each step is classical (Sebastiani–Thom / Shioda–Katsura cone structure, Bloch–Srinivas,
   Zhang's RC theorem); the combination "two quadric slots reduce a sixfold to a Fano fourfold" I have not seen stated.
   A quick literature search found no HC results for families of quartic sixfolds beyond Fermat (Shioda, Ran).
-- The counts (162/183 components of the quartic-sixfold atlas) are new bookkeeping on top of our atlas, conditional on
-  ATL-1 / PERSISTENCE and on review of QB (in particular the twisted-group separation, as for PQ).
+- The counts (169/183 quartic, 271/771 sextic sixfold components) are new bookkeeping on top of our atlas, conditional on
+  ATL-1 / PERSISTENCE and on review of QS (in particular the twisted-group separation, as for PQ).
 - Expected expert reaction: "correct and easy once the quotient is written down" — comparable to Lemma R.
 
-## 5. Mac run (d = 6 sixfolds)
-Pending.
+## 5. Next
+- recursion for `rec` (d = 6: D a sextic fourfold; apply F/FS/R/J to the D-family and the reduced character);
+- paper4 (sixfolds) should switch from QB to QS: the counts above replace 126/183 and 181/771 (needs review first);
+- the 120 level-obstructed quartic classes and the 393 sextic components with rec = 0 need non-diagonal ideas.
