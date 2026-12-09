@@ -1,0 +1,8 @@
+seeds: 723 4s
+after seeds: components 64  nonempty-P seeds failing the test 461 56s
+descent round: tested 6623 new components 42 total 106 289s
+descent round: tested 3662 new components 16 total 122 398s
+descent round: tested 1082 new components 1 total 123 428s
+descent round: tested 8 new components 0 total 123 432s
+components found 123  of which in the 72 (up to S6): 55  catalog components not found: 0
+dimension distribution: [(1, 4), (2, 10), (3, 18), (4, 19), (5, 14), (6, 18), (7, 15), (8, 8), (9, 4), (10, 7), (11, 2), (14, 3), (15, 1)]

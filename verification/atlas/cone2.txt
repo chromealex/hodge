@@ -1,0 +1,9 @@
+family 2: |T1| 106, distinct forms (edges) [((0, 1, 1, 1, 3, 0), (0, 3, 3, 0, 0, 0)), ((0, 1, 1, 3, 1, 0), (0, 3, 3, 0, 0, 0))], components of C2: 2, dims [105, 104]
+family 3: |T1| 91, distinct forms (edges) [((0, 0, 0, 1, 2, 3), (0, 1, 0, 4, 0, 1)), ((0, 0, 2, 0, 0, 4), (0, 1, 0, 4, 0, 1)), ((0, 1, 0, 4, 0, 1), (0, 3, 0, 1, 2, 0)), ((0, 1, 0, 4, 0, 1), (0, 4, 2, 0, 0, 0))], components of C2: 2, dims [90, 87]
+family 4: |T1| 106, distinct forms (edges) [((0, 0, 3, 3, 0, 0), (0, 1, 1, 1, 3, 0)), ((0, 0, 3, 3, 0, 0), (0, 3, 1, 1, 1, 0))], components of C2: 2, dims [105, 104]
+family 3 C2-component #1 (dim 87): res2 1.1e-14  res3 fixed 4.4e-01  free 1.8e-14  |R3| 6.5e+00
+family 3 C2-component #0 (dim 90): res2 1.4e-14  res3 fixed 1.3e-01  free 1.6e-14  |R3| 5.5e+00
+family 4 C2-component #1 (dim 104): res2 1.8e-14  res3 fixed 7.1e-01  free 2.2e-14  |R3| 1.7e+01
+family 2 C2-component #0 (dim 105): res2 2.8e-14  res3 fixed 1.6e-02  free 1.8e-14  |R3| 7.1e+00
+family 2 C2-component #1 (dim 104): res2 2.5e-14  res3 fixed 1.9e-01  free 2.7e-14  |R3| 1.4e+01
+family 4 C2-component #0 (dim 105): res2 2.1e-14  res3 fixed 1.9e-02  free 1.7e-14  |R3| 1.0e+01

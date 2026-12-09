@@ -1,0 +1,210 @@
+S6 classes: 55  duplicate catalog entries: 17
+   same component up to S6: [2, 25]
+   same component up to S6: [3, 11, 12, 24]
+   same component up to S6: [5, 58]
+   same component up to S6: [6, 33]
+   same component up to S6: [13, 47]
+   same component up to S6: [14, 57]
+   same component up to S6: [20, 71]
+   same component up to S6: [27, 28, 31, 48]
+   same component up to S6: [30, 34, 54]
+   same component up to S6: [36, 66]
+   same component up to S6: [49, 67]
+   same component up to S6: [50, 69]
+
+class-level containments 202 covering relations 114
+
+## classes: name | dim | |P| | covered | full | open | open & new | maximal? | S
+C00 | 1 | 1337 | 1337 | FULL | 0 | 0 |  | x4^3x5^3
+C01 | 1 | 1170 | 1170 | FULL | 0 | 0 |  | x0x1x2x3x4x5
+C02 | 1 | 1062 | 1044 |  | 18 | 0 |  | x3^2x4^2x5^2
+C03 | 1 | 708 | 636 |  | 72 | 0 |  | x1x2x3x4x5^2
+C04 | 2 | 1201 | 1201 | FULL | 0 | 0 |  | x4^4x5^2 + x4^2x5^4
+C05 | 2 | 1061 | 1061 | FULL | 0 | 0 |  | x2^3x3^3 + x4^3x5^3
+C06 | 2 | 888 | 864 |  | 24 | 0 |  | x1^2x2^2x3^2 + x4^3x5^3
+C07 | 2 | 846 | 828 |  | 18 | 0 |  | x0^2x1^2x2^2 + x3^2x4^2x5^2
+C08 | 2 | 672 | 672 | FULL | 0 | 0 |  | x0x1x2x3x4x5 + x4^3x5^3
+C09 | 2 | 654 | 654 | FULL | 0 | 0 |  | x2^2x3^2x4^2 + x2x3x4x5^3
+C10 | 2 | 646 | 486 |  | 160 | 0 |  | x2^3x3^3 + x2x3x4^2x5^2
+C11 | 2 | 454 | 422 |  | 32 | 0 |  | x2^2x3^2x5^2 + x4^3x5^3
+C12 | 2 | 360 | 360 | FULL | 0 | 0 | max | x0x1x2x3^2x5 + x4^3x5^3
+C13 | 2 | 332 | 284 |  | 48 | 48 |  | x1^2x2^2x5^2 + x3^2x4^2x5^2
+C14 | 3 | 1065 | 1065 | FULL | 0 | 0 |  | x4^4x5^2 + x4^3x5^3 + x4^2x5^4
+C15 | 3 | 959 | 959 | FULL | 0 | 0 |  | x2^3x3^3 + x4^4x5^2 + x4^2x5^4
+C16 | 3 | 810 | 654 |  | 156 | 0 |  | x1^2x2^2x3^2 + x4^4x5^2 + x4^2x5^4
+C17 | 3 | 724 | 616 |  | 108 | 0 |  | x3^3x4^3 + x3^2x4^2x5^2 + x3x4x5^4
+C18 | 3 | 661 | 661 | FULL | 0 | 0 |  | x3^3x4^3 + x3^3x5^3 + x4^3x5^3
+C19 | 3 | 630 | 630 | FULL | 0 | 0 |  | x0^2x1^2x2^2 + x0x1x2x3^3 + x4^3x5^3
+C20 | 3 | 622 | 462 |  | 160 | 96 |  | x0^3x1^3 + x0x1x2^2x3^2 + x4^3x5^3
+C21 | 3 | 540 | 540 | FULL | 0 | 0 |  | x0^2x1^2x2^2 + x0x1x2x3x4x5 + x3^2x4^2x5^2
+C22 | 3 | 376 | 208 |  | 168 | 40 |  | x1^3x2^3 + x1x2x3^2x4x5 + x4^3x5^3
+C23 | 3 | 324 | 324 | FULL | 0 | 0 |  | x0^2x1^2x2^2 + x0x1x2x5^3 + x3^2x4^2x5^2
+C24 | 3 | 324 | 244 |  | 80 | 0 |  | x0^2x1^2x2x3 + x2^3x3^3 + x2x3x4^2x5^2
+C25 | 3 | 300 | 148 |  | 152 | 56 |  | x0^3x1^3 + x0x1x2^2x5^2 + x3^2x4^2x5^2
+C26 | 3 | 250 | 190 |  | 60 | 60 | max | x1^3x2^3 + x1x2x3^2x5^2 + x4^3x5^3
+C27 | 3 | 196 | 196 | FULL | 0 | 0 | max | x0^2x1^2x5^2 + x0x1x2^3x5 + x3^2x4^2x5^2
+C28 | 3 | 188 | 140 |  | 48 | 48 | max | x0^3x5^3 + x0x1^2x2^2x5 + x3^2x4^2x5^2
+C29 | 4 | 869 | 869 | FULL | 0 | 0 |  | x2^4x3^2 + x2^2x3^4 + x4^4x5^2 + x4^2x5^4
+C30 | 4 | 616 | 528 |  | 88 | 0 |  | x1^3x2^3 + x1^2x2^2x3^2 + x1x2x3^4 + x4^3x5^3
+C31 | 4 | 612 | 480 |  | 132 | 0 |  | x0^2x1^2x2^2 + x3^3x4^3 + x3^2x4^2x5^2 + x3x4x5^4
+C32 | 4 | 606 | 444 |  | 162 | 162 | max | x0^2x1^2x2^2 + x0x1x2x3^3 + x4^4x5^2 + x4^2x5^4
+C33 | 4 | 598 | 380 |  | 218 | 182 |  | x0^3x1^3 + x0x1x2^2x3^2 + x4^4x5^2 + x4^2x5^4
+C34 | 4 | 491 | 437 |  | 54 | 0 |  | x3^4x4^2 + x3^3x5^3 + x3^2x4^4 + x3x4^2x5^3
+C35 | 4 | 456 | 360 |  | 96 | 48 |  | x2^3x3^3 + x2^2x3^2x4x5 + x2x3x4^2x5^2 + x4^3x5^3
+C36 | 4 | 420 | 372 |  | 48 | 48 | max | x0x1x2x3x4^2 + x0x1x2x3x5^2 + x4^4x5^2 + x4^2x5^4
+C37 | 4 | 336 | 224 |  | 112 | 64 |  | x2^2x3^2x4^2 + x2^2x3^2x5^2 + x4^4x5^2 + x4^2x5^4
+C38 | 4 | 300 | 300 | FULL | 0 | 0 | max | x1^2x2^2x3^2 + x1x2x3x4^3 + x1x2x3x5^3 + x4^3x5^3
+C39 | 4 | 194 | 170 |  | 24 | 24 | max | x1^3x4^3 + x1^3x5^3 + x1x2^2x3^2x5 + x4^3x5^3
+C40 | 5 | 560 | 366 |  | 194 | 0 |  | x1^3x2^3 + x1^2x2^2x3^2 + x1x2x3^4 + x4^4x5^2 + x4^2x5^4
+C41 | 5 | 420 | 312 |  | 108 | 0 |  | x0^2x1^2x2^2 + x3^4x4^2 + x3^3x5^3 + x3^2x4^4 + x3x4^2x5^3
+C42 | 5 | 419 | 351 |  | 68 | 0 |  | x1^4x2^2 + x1^3x3^3 + x1^2x2^4 + x1x2^2x3^3 + x4^3x5^3
+C43 | 5 | 280 | 268 |  | 12 | 12 | max | x2^3x3^3 + x2^2x3^2x5^2 + x2x3x4^3x5 + x2x3x5^4 + x4^3x5^3
+C44 | 6 | 464 | 328 |  | 136 | 136 | max | x0^3x1^3 + x0^2x1^2x2^2 + x0x1x2^4 + x3^3x4^3 + x3^2x4^2x5^2 + x3x4x5^4
+C45 | 6 | 381 | 235 |  | 146 | 42 |  | x1^4x2^2 + x1^3x3^3 + x1^2x2^4 + x1x2^2x3^3 + x4^4x5^2 + x4^2x5^4
+C46 | 6 | 232 | 184 |  | 48 | 48 | max | x0^3x1^3 + x0^2x1^2x2x3 + x0x1x2^2x3^2 + x0x1x4^2x5^2 + x2^3x3^3 + x2x3x4^2x5^2
+C47 | 6 | 216 | 216 | FULL | 0 | 0 | max | x0^2x1^2x2^2 + x0x1x2x3x4x5 + x0x1x2x5^3 + x3^3x4^3 + x3^2x4^2x5^2 + x3x4x5^4
+C48 | 6 | 200 | 88 |  | 112 | 112 | max | x0^3x1^3 + x0x1x2^2x3x4 + x0x1x2^2x5^2 + x3^3x4^3 + x3^2x4^2x5^2 + x3x4x5^4
+C49 | 7 | 336 | 282 |  | 54 | 54 | max | x3^4x4^2 + x3^4x5^2 + x3^2x4^4 + x3^2x4^2x5^2 + x3^2x5^4 + x4^4x5^2 + x4^2x5^4
+C50 | 7 | 320 | 218 |  | 102 | 102 | max | x0^4x1^2 + x0^3x2^3 + x0^2x1^4 + x0x1^2x2^3 + x3^3x4^3 + x3^2x4^2x5^2 + x3x4x5^4
+C51 | 7 | 228 | 228 | FULL | 0 | 0 | max | x3^4x4x5 + x3^3x4^3 + x3^3x5^3 + x3^2x4^2x5^2 + x3x4^4x5 + x3x4x5^4 + x4^3x5^3
+C52 | 7 | 171 | 163 |  | 8 | 8 | max | x2^4x3^2 + x2^3x4^3 + x2^3x5^3 + x2^2x3^4 + x2x3^2x4^3 + x2x3^2x5^3 + x4^3x5^3
+C53 | 8 | 221 | 143 |  | 78 | 78 | max | x0^4x1^2 + x0^3x2^3 + x0^2x1^4 + x0x1^2x2^3 + x3^4x4^2 + x3^3x5^3 + x3^2x4^4 + x3x4^2x5^3
+C54 | 11 | 188 | 132 |  | 56 | 56 | max | x0^4x1^2 + x0^3x1^3 + x0^2x1^4 + x2^3x3^3 + x2^2x3^2x4^2 + x2^2x3^2x5^2 + x2x3x4^4 + x2x3x4^2x5^2 + x2x3x5^4 + x4^4x5^2 + x4^2x5^4
+
+## Hasse (covering relations, smaller < bigger)
+C05 (dim 2) covers: C00(dim 1)
+C06 (dim 2) covers: C00(dim 1), C02(dim 1)
+C07 (dim 2) covers: C02(dim 1)
+C08 (dim 2) covers: C00(dim 1), C01(dim 1)
+C09 (dim 2) covers: C02(dim 1)
+C10 (dim 2) covers: C00(dim 1)
+C11 (dim 2) covers: C00(dim 1), C02(dim 1)
+C12 (dim 2) covers: C00(dim 1), C03(dim 1)
+C13 (dim 2) covers: C02(dim 1)
+C14 (dim 3) covers: C04(dim 2), C00(dim 1)
+C15 (dim 3) covers: C04(dim 2), C00(dim 1)
+C16 (dim 3) covers: C04(dim 2), C02(dim 1)
+C17 (dim 3) covers: C00(dim 1), C02(dim 1)
+C18 (dim 3) covers: C00(dim 1)
+C19 (dim 3) covers: C09(dim 2), C06(dim 2)
+C20 (dim 3) covers: C10(dim 2), C05(dim 2)
+C21 (dim 3) covers: C01(dim 1), C07(dim 2)
+C22 (dim 3) covers: C03(dim 1), C05(dim 2)
+C23 (dim 3) covers: C09(dim 2), C07(dim 2)
+C24 (dim 3) covers: C10(dim 2)
+C25 (dim 3) covers: C10(dim 2), C06(dim 2)
+C26 (dim 3) covers: C10(dim 2), C05(dim 2)
+C27 (dim 3) covers: C09(dim 2), C13(dim 2)
+C28 (dim 3) covers: C10(dim 2), C11(dim 2)
+C29 (dim 4) covers: C04(dim 2)
+C30 (dim 4) covers: C17(dim 3), C05(dim 2), C06(dim 2)
+C31 (dim 4) covers: C17(dim 3), C06(dim 2), C07(dim 2)
+C32 (dim 4) covers: C09(dim 2), C16(dim 3)
+C33 (dim 4) covers: C10(dim 2), C15(dim 3)
+C34 (dim 4) covers: C04(dim 2), C00(dim 1)
+C35 (dim 4) covers: C10(dim 2), C05(dim 2)
+C36 (dim 4) covers: C04(dim 2), C03(dim 1)
+C37 (dim 4) covers: C04(dim 2), C02(dim 1)
+C38 (dim 4) covers: C09(dim 2), C06(dim 2)
+C39 (dim 4) covers: C10(dim 2), C18(dim 3)
+C40 (dim 5) covers: C17(dim 3), C15(dim 3), C16(dim 3)
+C41 (dim 5) covers: C34(dim 4), C16(dim 3), C06(dim 2)
+C42 (dim 5) covers: C34(dim 4), C15(dim 3), C05(dim 2)
+C43 (dim 5) covers: C17(dim 3), C09(dim 2), C11(dim 2), C05(dim 2)
+C44 (dim 6) covers: C30(dim 4), C31(dim 4)
+C45 (dim 6) covers: C34(dim 4), C29(dim 4), C15(dim 3)
+C46 (dim 6) covers: C35(dim 4), C20(dim 3), C24(dim 3)
+C47 (dim 6) covers: C08(dim 2), C19(dim 3), C31(dim 4), C23(dim 3), C21(dim 3)
+C48 (dim 6) covers: C22(dim 3), C30(dim 4), C20(dim 3), C25(dim 3)
+C49 (dim 7) covers: C04(dim 2), C02(dim 1)
+C50 (dim 7) covers: C40(dim 5), C30(dim 4), C42(dim 5), C41(dim 5)
+C51 (dim 7) covers: C17(dim 3), C18(dim 3)
+C52 (dim 7) covers: C34(dim 4), C15(dim 3), C18(dim 3)
+C53 (dim 8) covers: C45(dim 6), C42(dim 5)
+C54 (dim 11) covers: C14(dim 3), C37(dim 4), C29(dim 4), C40(dim 5), C33(dim 4), C30(dim 4), C20(dim 3)
+
+## full components: sub-components and their new classes (relative to the full one)
+C00 (dim 1, |P| 1337): no sub-components
+C01 (dim 1, |P| 1170): no sub-components
+C04 (dim 2, |P| 1201): no sub-components
+C05 (dim 2, |P| 1061): C00: +276 new, all covered
+C08 (dim 2, |P| 672): C01: +498 new, all covered; C00: +665 new, all covered
+C09 (dim 2, |P| 654): C02: +408 new, 18 open
+C12 (dim 2, |P| 360): C00: +977 new, all covered; C03: +348 new, 72 open
+C14 (dim 3, |P| 1065): C00: +272 new, all covered; C04: +136 new, all covered
+C15 (dim 3, |P| 959): C00: +378 new, all covered; C04: +242 new, all covered
+C18 (dim 3, |P| 661): C00: +676 new, all covered
+C19 (dim 3, |P| 630): C00: +707 new, all covered; C02: +432 new, 18 open; C06: +258 new, 24 open; C09: +24 new, all covered
+C21 (dim 3, |P| 540): C01: +630 new, all covered; C02: +522 new, 18 open; C07: +306 new, 18 open
+C23 (dim 3, |P| 324): C02: +738 new, 18 open; C07: +522 new, 18 open; C09: +330 new, all covered
+C27 (dim 3, |P| 196): C02: +866 new, 18 open; C13: +136 new, 48 open; C09: +458 new, all covered
+C29 (dim 4, |P| 869): C04: +332 new, all covered
+C38 (dim 4, |P| 300): C00: +1037 new, all covered; C02: +762 new, 18 open; C06: +588 new, 24 open; C09: +354 new, all covered
+C47 (dim 6, |P| 216): C00: +1121 new, all covered; C02: +846 new, 18 open; C01: +954 new, all covered; C07: +630 new, 18 open; C09: +438 new, all covered; C06: +672 new, 24 open; C08: +456 new, all covered; C17: +508 new, 108 open; C19: +414 new, all covered; C23: +108 new, all covered; C21: +324 new, all covered; C31: +396 new, 132 open
+C51 (dim 7, |P| 228): C00: +1109 new, all covered; C02: +834 new, 18 open; C17: +496 new, 108 open; C18: +433 new, all covered
+
+## components with open NEW classes (minimal work list), up to S6
+C13 dim 2 |P| 332 open 48 of which new 48   up=['C27']
+C20 dim 3 |P| 622 open 160 of which new 96   up=['C46', 'C48', 'C54']
+C22 dim 3 |P| 376 open 168 of which new 40   up=['C48']
+C25 dim 3 |P| 300 open 152 of which new 56   up=['C48']
+C26 dim 3 |P| 250 open 60 of which new 60   up=[]
+C28 dim 3 |P| 188 open 48 of which new 48   up=[]
+C32 dim 4 |P| 606 open 162 of which new 162   up=[]
+C33 dim 4 |P| 598 open 218 of which new 182   up=['C54']
+C35 dim 4 |P| 456 open 96 of which new 48   up=['C46']
+C36 dim 4 |P| 420 open 48 of which new 48   up=[]
+C37 dim 4 |P| 336 open 112 of which new 64   up=['C54']
+C39 dim 4 |P| 194 open 24 of which new 24   up=[]
+C43 dim 5 |P| 280 open 12 of which new 12   up=[]
+C44 dim 6 |P| 464 open 136 of which new 136   up=[]
+C45 dim 6 |P| 381 open 146 of which new 42   up=['C53']
+C46 dim 6 |P| 232 open 48 of which new 48   up=[]
+C48 dim 6 |P| 200 open 112 of which new 112   up=[]
+C49 dim 7 |P| 336 open 54 of which new 54   up=[]
+C50 dim 7 |P| 320 open 102 of which new 102   up=[]
+C52 dim 7 |P| 171 open 8 of which new 8   up=[]
+C53 dim 8 |P| 221 open 78 of which new 78   up=[]
+C54 dim 11 |P| 188 open 56 of which new 56   up=[]
+total open new classes (one rep per S6 class): 1524   total open classes over classes: 3360
+
+## components whose open classes all come from bigger components
+C02 dim 1 open 18 -> carried by ['C06', 'C07', 'C11', 'C13', 'C16', 'C17', 'C25', 'C28', 'C30', 'C31', 'C37', 'C40', 'C41', 'C44', 'C49', 'C50', 'C54']
+C03 dim 1 open 72 -> carried by ['C22', 'C48']
+C06 dim 2 open 24 -> carried by ['C25', 'C30', 'C31', 'C41', 'C44', 'C50', 'C54']
+C07 dim 2 open 18 -> carried by ['C31', 'C44']
+C10 dim 2 open 160 -> carried by ['C20', 'C24', 'C25', 'C26', 'C28', 'C33', 'C35', 'C39', 'C46', 'C48', 'C54']
+C11 dim 2 open 32 -> carried by ['C28']
+C16 dim 3 open 156 -> carried by ['C32', 'C40', 'C41', 'C50', 'C54']
+C17 dim 3 open 108 -> carried by ['C30', 'C31', 'C40', 'C44', 'C48', 'C50', 'C54']
+C24 dim 3 open 80 -> carried by ['C46']
+C30 dim 4 open 88 -> carried by ['C44', 'C48', 'C50', 'C54']
+C31 dim 4 open 132 -> carried by ['C44']
+C34 dim 4 open 54 -> carried by ['C41', 'C42', 'C45', 'C50', 'C53']
+C40 dim 5 open 194 -> carried by ['C50', 'C54']
+C41 dim 5 open 108 -> carried by ['C50']
+C42 dim 5 open 68 -> carried by ['C50', 'C53']
+
+## open new classes that persist on a bigger catalog family (T1 > S, not a certified component)
+C13: 48 of 48 open new classes persist on some bigger catalog family (64 family-embeddings)
+C20: 32 of 96 open new classes persist on some bigger catalog family (8 family-embeddings)
+C22: 0 of 40 open new classes persist on some bigger catalog family (0 family-embeddings)
+C25: 8 of 56 open new classes persist on some bigger catalog family (4 family-embeddings)
+C26: 60 of 60 open new classes persist on some bigger catalog family (18 family-embeddings)
+C28: 0 of 48 open new classes persist on some bigger catalog family (0 family-embeddings)
+C32: 18 of 162 open new classes persist on some bigger catalog family (12 family-embeddings)
+C33: 86 of 182 open new classes persist on some bigger catalog family (16 family-embeddings)
+C35: 0 of 48 open new classes persist on some bigger catalog family (0 family-embeddings)
+C36: 48 of 48 open new classes persist on some bigger catalog family (48 family-embeddings)
+C37: 64 of 64 open new classes persist on some bigger catalog family (136 family-embeddings)
+C39: 0 of 24 open new classes persist on some bigger catalog family (0 family-embeddings)
+C43: 8 of 12 open new classes persist on some bigger catalog family (12 family-embeddings)
+C44: 0 of 136 open new classes persist on some bigger catalog family (0 family-embeddings)
+C45: 0 of 42 open new classes persist on some bigger catalog family (0 family-embeddings)
+C46: 0 of 48 open new classes persist on some bigger catalog family (0 family-embeddings)
+C48: 0 of 112 open new classes persist on some bigger catalog family (0 family-embeddings)
+C49: 0 of 54 open new classes persist on some bigger catalog family (0 family-embeddings)
+C50: 0 of 102 open new classes persist on some bigger catalog family (0 family-embeddings)
+C52: 8 of 8 open new classes persist on some bigger catalog family (24 family-embeddings)
+C53: 0 of 78 open new classes persist on some bigger catalog family (0 family-embeddings)
+C54: 0 of 56 open new classes persist on some bigger catalog family (0 family-embeddings)

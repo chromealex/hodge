@@ -1,0 +1,56 @@
+C00 dim  1: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, True)]
+C01 dim  1: (d, dmono, inP) over 15 pairings -> [(0, 0, False)]
+C02 dim  1: (d, dmono, inP) over 15 pairings -> [(0, 0, False)]
+C03 dim  1: (d, dmono, inP) over 15 pairings -> [(0, 0, False)]
+C04 dim  2: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (2, 2, True)]
+C05 dim  2: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False), (1, 1, False), (2, 2, True)]   NON-MONOMIAL
+C06 dim  2: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, False)]
+C07 dim  2: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False)]   NON-MONOMIAL
+C08 dim  2: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, False)]
+C09 dim  2: (d, dmono, inP) over 15 pairings -> [(0, 0, False)]
+C10 dim  2: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False), (1, 1, False)]   NON-MONOMIAL
+C11 dim  2: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, False)]
+C12 dim  2: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, False)]
+C13 dim  2: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False)]   NON-MONOMIAL
+C14 dim  3: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (3, 3, True)]
+C15 dim  3: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, False), (2, 2, False), (3, 3, True)]
+C16 dim  3: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (2, 2, False)]
+C17 dim  3: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, False)]
+C18 dim  3: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (2, 1, False)]   NON-MONOMIAL
+C19 dim  3: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, False)]
+C20 dim  3: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False), (1, 1, False), (2, 1, False), (2, 2, False)]   NON-MONOMIAL
+C21 dim  3: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (2, 0, False)]   NON-MONOMIAL
+C22 dim  3: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False), (1, 1, False), (2, 2, False)]   NON-MONOMIAL
+C23 dim  3: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False)]   NON-MONOMIAL
+C24 dim  3: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False), (1, 1, False), (2, 1, False)]   NON-MONOMIAL
+C25 dim  3: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False), (1, 1, False)]   NON-MONOMIAL
+C26 dim  3: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False), (1, 1, False), (2, 2, False)]   NON-MONOMIAL
+C27 dim  3: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False)]   NON-MONOMIAL
+C28 dim  3: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False), (1, 1, False), (2, 1, False)]   NON-MONOMIAL
+C29 dim  4: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (2, 0, False), (2, 2, False), (4, 4, True)]   NON-MONOMIAL
+C30 dim  4: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False), (1, 1, False), (2, 2, False)]   NON-MONOMIAL
+C31 dim  4: (d, dmono, inP) over 15 pairings -> [(1, 0, False), (1, 1, False)]   NON-MONOMIAL
+C32 dim  4: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (2, 2, False)]
+C33 dim  4: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, False), (3, 2, False), (3, 3, False)]   NON-MONOMIAL
+C34 dim  4: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, False), (2, 1, False), (3, 2, False)]   NON-MONOMIAL
+C35 dim  4: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, False), (2, 2, False), (3, 0, False)]   NON-MONOMIAL
+C36 dim  4: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (3, 2, False)]   NON-MONOMIAL
+C37 dim  4: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (2, 0, False), (3, 2, False)]   NON-MONOMIAL
+C38 dim  4: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (2, 1, False)]   NON-MONOMIAL
+C39 dim  4: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False), (2, 1, False)]   NON-MONOMIAL
+C40 dim  5: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, False), (3, 3, False)]
+C41 dim  5: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, False), (2, 1, False), (3, 2, False)]   NON-MONOMIAL
+C42 dim  5: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False), (1, 1, False), (2, 1, False), (2, 2, False), (3, 2, False), (4, 3, False)]   NON-MONOMIAL
+C43 dim  5: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, False), (2, 1, False), (3, 2, False)]   NON-MONOMIAL
+C44 dim  6: (d, dmono, inP) over 15 pairings -> [(1, 0, False), (2, 2, False), (3, 0, False)]   NON-MONOMIAL
+C45 dim  6: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, False), (2, 0, False), (2, 1, False), (3, 2, False), (3, 3, False), (4, 3, False), (5, 4, False)]   NON-MONOMIAL
+C46 dim  6: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (2, 2, False), (3, 1, False), (4, 0, False)]   NON-MONOMIAL
+C47 dim  6: (d, dmono, inP) over 15 pairings -> [(1, 1, False), (3, 0, False)]   NON-MONOMIAL
+C48 dim  6: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 1, False), (2, 1, False), (2, 2, False), (3, 0, False)]   NON-MONOMIAL
+C49 dim  7: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (5, 2, False)]   NON-MONOMIAL
+C50 dim  7: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False), (2, 2, False), (3, 2, False), (4, 3, False)]   NON-MONOMIAL
+C51 dim  7: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (4, 3, False)]   NON-MONOMIAL
+C52 dim  7: (d, dmono, inP) over 15 pairings -> [(1, 1, False), (3, 1, False), (4, 2, False), (6, 3, False)]   NON-MONOMIAL
+C53 dim  8: (d, dmono, inP) over 15 pairings -> [(0, 0, False), (1, 0, False), (2, 0, False), (2, 2, False), (3, 2, False), (4, 0, False), (4, 2, False), (4, 3, False), (5, 3, False), (6, 4, False)]   NON-MONOMIAL
+C54 dim 11: (d, dmono, inP) over 15 pairings -> [(1, 1, False), (3, 1, False), (6, 2, False), (8, 5, False), (9, 6, False)]   NON-MONOMIAL
+components with a non-monomial plane sub-locus direction: 38 of 55

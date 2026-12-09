@@ -1,0 +1,20 @@
+plane: |supp P_Pi| = 125 characters (with conjugates) 125
+  rank of G -> G P_Pi = 19  dim T(Z_[Pi]) mod GL = 407  (expected codim 19 -> 407)
+  monomials in the kernel = 57  |T1(supp)| (all supp characters Hodge) = 57
+  persistent characters of Phi_{T1(supp)}: 0
+single Galois pair {a, 6-a} (S6-orbit reps):  a | |T1| | dim T(Z_lambda) generic lambda | a persists on Phi_T1 | |P(T1)|
+   ((1, 1, 1, 5, 5, 5), 388, 388, False, 0)
+   ((1, 1, 2, 4, 5, 5), 362, 362, False, 0)
+   ((1, 1, 3, 3, 5, 5), 352, 352, False, 0)
+   ((1, 1, 3, 4, 4, 5), 336, 336, False, 0)
+   ((1, 1, 4, 4, 4, 4), 314, 314, False, 0)
+   ((1, 2, 2, 4, 4, 5), 318, 318, False, 0)
+   ((1, 2, 3, 3, 4, 5), 303, 304, False, 0)
+   ((1, 2, 3, 4, 4, 4), 275, 276, False, 0)
+   ((1, 3, 3, 3, 3, 5), 294, 304, False, 0)
+   ((1, 3, 3, 3, 4, 4), 265, 278, False, 0)
+   ((2, 2, 2, 4, 4, 4), 243, 244, False, 0)
+   ((2, 2, 3, 3, 4, 4), 231, 248, False, 0)
+   ((2, 3, 3, 3, 3, 4), 243, 304, False, 0)
+   ((3, 3, 3, 3, 3, 3), 285, 285, False, 0)
+pairs where generic lambda has bigger tangent than T1: 7 of 14
