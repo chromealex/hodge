@@ -71,6 +71,8 @@ The current tree contains 166 theory notes. This initial pass collects 16 select
 
 | HEAT-016 | Maximal CM subfield of marked Kummer tower and CM induction obstruction | Candidate application; CM characterization, induction and Katz theory known. Priority pending. |
 
+| HEAT-017 | Anisotropic initial form, two-variable torsion-character valuations and three-value test | Candidate specialized application; Katz height pencil and Monsky theory known. Priority pending. |
+
 ## Collected proof arguments
 
 The following are complete selected argument sections from the source notes, not just theorem summaries. References and assumptions outside a selected section remain available at the immutable source link. Historical statements about source checks or experiments refer to the original stages, not a new verification today.
@@ -2555,3 +2557,84 @@ A viable next direction, if pursuing this family, must either establish an appli
 - Proved the single-character induction obstruction for any finite CM inducing field and the p-ramification obstruction for the mixed Artin representation.
 - Exact finite group arithmetic replay in JavaScript: p=3,5,7,13 and N=1,2, 55,728 checks PASS of the scalar commutator image, determinant fibers, (-1,-1) lift in the row-swap model and translation commutator formula. The model uses a pure row swap; the proof also covers affine origins and conjugation scalars. p=3,7 are algebraic fixtures only, not CM-split applications. Tests do not verify a specific number field or analytic theorem. Full Node suite and independent formal proof checking not run.
 - Added HEAT-016 to ORIGINAL-PROOFS.md as candidate application, priority pending. No new claim for general CM characterization or Hecke induction.
+
+
+---
+
+## HEAT-017. Anisotropic initial form, two-variable torsion-character valuations and three-value test
+
+**Status:** Candidate application — priority pending. The height pencil itself and general torsion-zero theory are established; the specific all-level valuation and finite certificate are candidates.
+
+**Origin:** [theory-heat-katz-torsion-directions.md](theory-heat-katz-torsion-directions.md), from dcb31d0396c0f4e48682388b4b0c0e994165bf80.
+
+Continuation of HEAT-016 at dcb31d0396c0f4e48682388b4b0c0e994165bf80. Return to the original elliptic curve over K, not the non-CM marked division fields. This stage gives an all-level sufficient criterion for nonvanishing at finite-order characters of an integral two-variable measure, exact valuation and exceptional-direction counts, and a three-value certificate for the criterion. It is not a theorem transferring the order of the p-adic zero to the complex zero at the original curve.
+
+### 1. Scope and prior art
+
+Miquel Calonge Fabregat, Elliptic units, derived Heegner classes and the p-adic Birch and Swinnerton-Dyer quotient of CM elliptic curves of rank two, arXiv:2611.09192v1, submitted 2026-11-06, https://arxiv.org/html/2611.09192v1, actual HTML read on 2026-12-09 at Sections 2.1–2.3, 3.1–3.4, Lemmas 3.1 and 3.4, Theorem 3.5 and Corollary 3.6. In particular the standing assumptions in Section 2.1 are algebraic rank two and root number +1. Theorem 3.5 additionally assumes finite primary Sha over K; the exact scalar formula assumes det H nonzero. We use that theorem only under its stated assumptions. The quadratic height pencil itself is already known, attributed there to Perrin-Riou. The preprint still treats the comparison q_p=q_infinity as conjectural. We do not cite numerical agreement as a proof of it.
+
+P. Monsky, On p-adic power series, Math. Ann. 255 (1981), 217–227, DOI 10.1007/BF01450672, bibliographic page checked, https://scholarworks.brandeis.edu/esploro/outputs/journalArticle/On-p-adic-power-series/9924117679801921. The general finite-union-of-flats theorem for zeros on finite-order characters is established; a retrieved secondary text of Pontryagin duality for Iwasawa modules and abelian varieties, Theorem 3.2.5, states it. We do not rely on that theorem for the elementary local criterion below. A further recent note, Jannik Wappler, The quadratic term of the Katz measure and the p-adic BSD quotient for rank-two CM elliptic curves over Q, https://hexagonmath.org/2612.00723v1, dated 2026-12-07, abstract read, also treats the quadratic pencil and its normalization. The site labels the work primarily AI-generated; we do not use it as an established arithmetic theorem. Searches on two-variable Iwasawa power series, torsion zero sets, anisotropic initial forms and CM Katz measures found substantial established overlap. No exhaustive novelty or independent specialist audit. The candidate is the specialized exact valuation and direction count, all-level sufficient test and its three-critical-value implementation, not Katz interpolation, the height formula or Monsky's theorem. No PDF was analyzed as a document.
+
+Earlier project notes theory-rank-two-cyclotomic-coleman-limit.md and theory-rank-two-complex-cyclotomic-rigidity.md already treat the one-variable unit-quadratic case and its relative norm and rank stability. theory-rank-two-mixed-height-obstruction.md treats a distinct cubic pencil over an auxiliary imaginary quadratic field. This stage concerns finite characters of both directions of the original CM field, using a homogeneous form reduced on F_p-rational directions.
+
+### 2. Torsion-character valuation theorem
+
+Let p>=5, O a complete unramified coefficient DVR over Z_p (allow the ring of integers of the completed maximal unramified extension), with uniformizer p and residue field k containing F_p. Normalize v_p(p)=1. Let
+    F(X,Y) = Q(X,Y) + R(X,Y) in O[[X,Y]],
+    Q(X,Y)=A X^2+B XY+C Y^2, R in (X,Y)^3,
+where lower degree terms are EXACTLY zero and the reduction q of Q is not identically zero. Define
+    s = #{[a:b] in P^1(F_p): q(a,b)=0 in k}.
+A projective F_p-rational direction is required; when k is larger than F_p we do not assert anisotropy over all k.
+
+For n>=1 fix a primitive p^n-th root zeta and put pi=zeta-1, e_n=(p-1)p^(n-1). The cyclotomic polynomial Phi_(p^n)(1+Z) is Eisenstein at p, so pi is a uniformizer over O, v_p(pi)=1/e_n, with residue field k unchanged. Every pair of roots whose maximum order is p^n has a unique representation (zeta^a,zeta^b) for 0<=a,b<p^n with (a,b) not both divisible by p. By the binomial theorem,
+    (zeta^a-1)/pi = a mod pi, (zeta^b-1)/pi = b mod pi.
+All higher terms in R have valuation at least 3/e_n; the infinite sum converges since both arguments have positive valuation (the zero argument is allowed). Thus
+    F(zeta^a-1,zeta^b-1)/pi^2 = q(a mod p,b mod p) mod pi.    (1)
+It follows that, with v_p(0)=+infinity,
+    v_p(F(zeta^a-1,zeta^b-1))=2/e_n if q(a,b)!=0,
+    v_p(F(zeta^a-1,zeta^b-1))>=3/e_n if q(a,b)=0.
+The second case need not give an actual zero. In particular s=0 implies every nontrivial finite-order specialization is nonzero, at every level, with the displayed exact valuation. The proof does not extrapolate a finite enumeration and does not require the two roots to have the same order.
+
+There are p^(2n)-p^(2n-2) primitive pairs at level n. Each projective direction occurs (p-1)p^(2n-2) times, since it has p-1 nonzero vectors modulo p and each vector has p^(2n-2) lifts. Consequently the number certified to have exact valuation 2/e_n is
+    (p+1-s)(p-1)p^(2n-2),
+and the number with higher valuation or zero is s(p-1)p^(2n-2). For a nonzero binary quadratic form s is 0,1, or 2. These counts apply even if coefficients lie in k rather than F_p. If s=0, multiplying all the primitive evaluations gives a nonzero element of valuation exactly
+    2(p+1)p^(n-1).                                         (2)
+Equivalently each orbit under Gal(Frac(O)(zeta)/Frac(O)) has size e_n (at least one root is primitive), and the norm of its value has valuation 2. There are (p+1)p^(n-1) such orbits. This is the two-dimensional counterpart of the earlier one-variable primitive norm calculation, but does not determine the augmentation scalar or the real leading term. A common integral unit factor in F does not alter these valuations. If F=p^h G with G satisfying the hypotheses, add h to each valuation; merely dividing the quadratic part by p^h without proving divisibility of the entire series is invalid.
+
+The criterion s=0 is invariant under integral changes of basis of the pro-p group Z_p^2: their linear parts on the augmentation variables are matrices in GL_2(Z_p), inducing a bijection of projective F_p-rational directions. A unit multiple scales q by a nonzero residue. The statement concerns finite-order characters, not every analytic point of the two-dimensional open disk over C_p.
+
+### 3. A finite three-value certificate and the Katz pencil
+
+Choose u_1,u_2 topological generators of 1+p Z_p, so L_i=log_p(u_i)/p are units. Put M(a,b)=F(u_1^a-1,u_2^(-b)-1). At integral a,b,
+    M(a,b)/p^2 = Q(L_1 a,-L_2 b) mod p.
+This follows from log/exp modulo p^2 and the same degree-three remainder estimate, now at arguments in pZ_p. In particular use (a,b)=(1,0),(1,1),(2,1). Denote the three normalized residues by U,V,W_0, respectively. If the reduced transformed quadratic is A' a^2+B' ab+C' b^2, then exactly
+    A'=U, B'=W_0-3U-V, C'=2V+2U-W_0.                     (3)
+Indeed the three linear equations have coefficient rows (1,0,0),(1,1,1),(4,2,1) and determinant -1. Thus evaluations modulo p^3 suffice, provided the exact absence of degree-zero and degree-one terms is already established independently and the measure is integral. They cannot establish those exact vanishings by themselves. The diagonal linear coordinate change preserves s. For a scalar multiple of a quadratic over F_p one may test its discriminant, but in general it is enough to inspect its p+1 projective F_p directions.
+
+Apply this conditional recipe to the original E_D:y^2=x^3-D^2*x over Q with K=Q(i), rank two, positive root number, p>=5 good split. To match Calonge Fabregat's notation his fourth-power-free parameter is D^2 here, for positive squarefree D. His central branch is mu_psi=x*mu, and G(S,T) is the bounded integral series in Section 3.2, not the unshifted Katz branch. His variables u_1^a-1,u_2^(-b)-1 correspond to characters x^(a(p-1)) y^(-b(p-1)). The pro-p scalar characters give topological generators in the full split torsion image setting of our earlier notes; more generally take this coordinate normalization as a separate premise. His Theorem 3.5 gives the quadratic part of the arithmetic weight function
+    M_2(a,b)=Ctilde_p*((a-b)^2 det H-(a+b)^2 j^2),
+where H and j are his cyclotomic height matrix and alternating anticyclotomic entry, respectively. This formula, and the normalization of Ctilde_p by q_p, are published in the cited preprint, not results newly proved here. Keep its finite-primary-Sha, rank and det H hypotheses as appropriate. For a non-anomalous prime, H and j in the stated normalized form give det H_0=p^(-2)det H in Z_p and j_0=p^(-1)j in Z_p. If Ctilde_p is an O-unit (for example with the verified non-anomalous factors and q_p a unit in the source normalization), the reduction of M_2/p^2 is a nonzero scalar times
+    det(H_0) * (a-b)^2 - j_0^2 * (a+b)^2.
+Since 2 is invertible, this has no F_p-rational zero precisely when det H_0 mod p is a nonsquare nonzero element and j_0 is a unit. If either coefficient is zero its reduction has a zero direction, or is zero entirely. This is a sufficient arithmetic criterion for applying Section 2, not a proof of the required height residues for an arbitrary curve. The nonzero anticyclotomic height theorem cited in Section 2.3 of the preprint does not imply that its normalized residue is nonzero. The known rank-two examples with unit cyclotomic series do not by themselves establish the new two-variable criterion.
+
+The three points in (3) satisfy a>=b>=0, so the arithmetic weights k=a(p-1), l=b(p-1) are all in the range of Proposition 2.1 of the preprint. That formula expresses M(a,b) through the corresponding normalized critical Hecke values and the common period factors appropriate to each weight. In the source notation the weights of the three Hecke powers are p, 2p-1, and 3p-2. The factors must be included exactly, not removed independently; different weight period powers matter for the residue reconstruction. Thus three such values, evaluated with the stipulated normalization to mod p^3, certify the direction condition without constructing the entire measure. This is a concrete future computation, not a numerical claim here.
+
+### 4. Conditional consequence for towers and the remaining central problem
+
+Let K_infty/K be the compositum of the cyclotomic and anticyclotomic Z_p extensions. Suppose the actual central CM Katz branch satisfies the criterion of Section 2, and its finite-order interpolation at the characters in question expresses each evaluation as a finite scalar times the corresponding normalized complex central Hecke L-value. We state this interpolation hypothesis explicitly: the algebraic-weight formula in Section 2.2 alone is not a proof of all the finite-character conductor conventions. Check the primitive/imprimitive local factors and the branch before an application. Nonvanishing of the evaluation then implies nonvanishing of the corresponding central Hecke value, regardless of the scalar's nonzero valuation.
+
+Over any finite subextension L/K, Artin factorization of the Hasse-Weil L-function into the two CM Hecke characters twisted by the characters of Gal(L/K) then shows, if the same interpolation covers all those characters, that
+    ord_(s=1) L(E/L,s) = ord_(s=1) L(E/K,s).
+For the conjugate CM character the central values are conjugates of the corresponding values with conjugate finite-order twists; the set of finite characters is closed under conjugation of values. This is a relative analytic-rank stability statement, not an absolute rank certificate. It leaves the original untwisted central order unknown. In particular even complete stability of every finite layer does not force that order to be two over Q.
+
+There is also a separate arithmetic control issue. Suppose an actual torsion Selmer dual over Lambda=O[[X,Y]] has characteristic ideal (F). A sufficient additional module-theoretic condition is that, after inverting p, all associated primes have height one (equivalently no nonzero pseudo-null submodule for this finitely generated torsion module over the noetherian ring). Then its support is contained in the zero locus of F. At every finite nontrivial character where F is nonzero, the corresponding rational character specialization vanishes. Indeed support is the union of closed sets of associated primes, and every height-one associated prime occurs in the characteristic ideal. For this statement one may use a finite coefficient DVR or extend to a coefficient ring containing the character values. Together with a justified finite-layer control theorem and the analogous statement for the conjugate CM component, this would exclude growth in those character components. No such global control hypotheses are proved here. Characteristic ideals alone do not suffice in two variables: the pseudo-null module Lambda/(Phi_(p^n)(1+X),Y) has characteristic ideal (1) but a nonzero specialization at (zeta-1,0) after inverting p. Thus one cannot apply the one-variable control proof from the earlier repository notes without additional work.
+
+The original rank-two converse still needs independent control of L''(E,1). Neither the height criterion, the exact valuations, nor interpolation at all nontrivial finite characters differentiates the untwisted complex L-function with respect to s. This stage avoids repeating the Kummer obstruction or claiming a complex zero-transfer theorem.
+
+### 5. Checks and handoff
+
+- Proved the exact finite-character valuation and exceptional-direction count at every level, primitive norm valuations, and three-value reconstruction criterion.
+- Audited the actual November preprint's height formula and critical-value range. The conditional arithmetic application uses its hypotheses, not a proof of the preprint or of the complex/p-adic quotient conjecture.
+- The companion script independently builds (1+pi)^a in F_p[pi]/pi^3, substitutes four types of quadratic forms with additional cubic terms, and checks (1) and the counts for p=5,7,13 and n=1,2. For these odd p>=5, e_n>=4, so the truncated residue algebra used really is the quotient of the cyclotomic integer ring modulo pi^3. Executed 126,408 checks PASS in JavaScript. These are exact local algebraic checks, not evaluations of actual Katz measures. p=7 is an algebraic fixture only, not a split application over Q(i).
+- Register HEAT-017, candidate application, priority pending; established height and torsion-zero theory excluded from novelty. Full Node suite and independent formal proof checking not run; no new arithmetic height, critical Hecke value, Selmer group or complex derivative computed.
+- Next: use the three-value certificate on a known base curve with finite primary Sha, or independently compute j_0 and det H_0, then verify actual interpolation and control. This would give relative tower results, not the missing absolute complex rank converse. A useful complex breakthrough still requires a genuinely rank-sensitive bridge, and we must not advertise more equivalent reformulations as a proof of BSD.
