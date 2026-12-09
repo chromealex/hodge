@@ -3026,3 +3026,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR58 — Two-chart shallow scale certificate
 
 **Status: PRIORITY UNRESOLVED.** First-order mixed virtual-unit expansion reduces each valuation-one scale branch to a single residue vector. Elementary tame-prime Fermat quotient congruence removes 3|B and 5|B for fixed cores (2,3); no originality claim for that congruence. No actual shallow class computation yet; deep branch unresolved; no Beal proof. See PROOF-AR58.md.
+
+
+## Candidate AR59 — Full-factor global power descent and finite-local barrier
+
+**Status: PRIORITY UNRESOLVED.** Under certified trivial q-class group and injective unit localization, deep scale forces the actual factor cX-aY to be an integral global qth power, not only a mixed class. For p=3 obtains a restricted Fermat-curve locus over degree30 field. Explicit endpoint perturbations show finite ordinary local power checks cannot alone exclude deep branch. Classical virtual-unit sequence, Hensel and Faltings credited; no effective curve analysis, no new exclusion, no Beal proof. See PROOF-AR59.md.
