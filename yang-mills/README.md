@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-14-CONDITIONAL-SADDLE-COMPENSATION.md](QM-14-CONDITIONAL-SADDLE-COMPENSATION.md) exactly solves the one-link SU(2) Wilson conditional flow with frozen identity exterior. Its squared derivative moment is <=4 exp(12 beta-6s), whereas the QM-13 positive budget moment is >=2/(3 pi) exp(78s-12 beta-4). On logarithmic tuning and s=T/a^2 the former vanishes and the latter diverges. This is a restricted-flow obstruction, not a statement about the full coupled Gibbs flow. 180 checks PASS. Recommend returning primary effort to finite-box coercivity; no continuum gate closure.
+
 [QM-13-LOCAL-ADJOINT-CURVATURE-BUDGET.md](QM-13-LOCAL-ADJOINT-CURVATURE-BUDGET.md) replaces the global maximum in QM-12 by an output-tangent-weighted local curvature budget, obtains actual Wilson conditional-variance estimates for separated link sets without off-measure interpolation using the known one-link Poincare constant 1/3, and shows a single central defect defeats spatial-average replacement. 780 checks PASS; probabilistic budget and local gap remain open; no continuum gate closure.
 
 [QM-12-WILSON-FLOW-CURVATURE-LOCALITY.md](QM-12-WILSON-FLOW-CURVATURE-LOCALITY.md) gives a volume-independent curvature-budget Hessian and weighted tangent propagation estimate for the actual nonlinear Wilson gradient flow, with diffusive scaling conditional on curvature control, and a conditional Wilson block-variance bound along resampling interpolations. The exact all-negative central saddle amplifies tangents, and massless Gaussian controls retain normalized decay under smoothing. 434 sanity checks PASS; curvature moments and local gap remain open; no continuum gate closure.
