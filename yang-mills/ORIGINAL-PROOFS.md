@@ -7624,3 +7624,19 @@ Baseline 7afc5ba, 2026-12-09. Full statements and proofs: PHYSICS-PROOFS.md (can
 - PHYS-R (remark, no proof): the U(1) filter is a statement about uniformity in the lattice spacing; 3D lattice U(1) is gapped at every beta but its continuum limit is a free photon.
 
 None of these proves (BP), (IR) or a gap on R^4. No continuum gate closed.
+
+---
+
+# QM-0…QM-6 — Hamiltonian / quantum-mechanical route
+
+Baseline 95183a1, 2026-12-09. Full statements and proofs: HAMILTONIAN-QM-PROOFS.md (canonical); survey, verdicts and tasks: HAMILTONIAN-QM-ROUTE.md (Russian); numerical sanity check: knabe-lemma-test.py. Archived here per the maintenance rule.
+
+- QM-0 (commutation). Non-adjacent block conditional expectations of the Wilson measure commute (Markov property). STANDARD.
+- QM-1 (stochastic Hamiltonian). The block heat-bath generator is unitarily equivalent (f -> rho^{1/2} f) to a frustration-free quantum lattice Hamiltonian H_mu = sum_B Pi_B of local commuting-when-separated projections on ⊗ L^2(SU(2)), unique ground state rho^{1/2}; (BP) with constant C <=> gap(H_mu) >= 1/C. STANDARD (Rokhsar–Kivelson / stochastic form).
+- QM-2 (Knabe-type criterion, any D, O(1/n) threshold). For H = sum_x P_x on (Z/N)^D, projections commuting outside a finite symmetric offset set 𝒩, frustration-free: H^2 >= (gamma_n - theta_n) H with theta_n = sum_{v in 𝒩}(1 - prod_i(1 - |v_i|/n)) <= (1/n) sum ||v||_1. Proof: Knabe counting plus {P,Q} >= -(P+Q). STANDARD / RELATED (likely folklore). PROOF REVIEW OPEN.
+- QM-3 (finite-box criterion for BP). With BLOCK-POINCARE-TO-IR blocks (D=4, offsets ||v||_inf <= 2, theta_n <= 3000/n): a local block Poincaré inequality (LBP_n) with gap gamma > theta_n in one physical cube of side (n+1) ell/2, uniform in boundary conditions and lattice spacing, implies (BP) uniformly with C = 1/(gamma - theta_n), hence (IR) and a gap. CANDIDATE / PRIOR ART OPEN (application). PROOF REVIEW OPEN.
+- QM-4 (U(1) consistency). If (BP) fails (4D U(1) Coulomb phase), (LBP_n) with gamma > theta_n fails for every n. Contrapositive of QM-3.
+- QM-5 (remark). Kogut–Susskind strong-coupling gap (stages 45–47) = special case of Yarotsky CMP 2006; abelian-blind (same proof for compact U(1), Z_2); gap stability is local in the coupling. Route closed for the continuum.
+- QM-6 (remark). Lieb–Robinson for KS holds (Nachtergaele–Sims–Young); gives gap => clustering only. STANDARD.
+
+None of these proves (BP), (IR) or a gap on R^4. Open: (LBP_n) itself; QM-T1 (weighted windows, theta ~ c/n^2).
