@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-13-LOCAL-ADJOINT-CURVATURE-BUDGET.md](QM-13-LOCAL-ADJOINT-CURVATURE-BUDGET.md) replaces the global maximum in QM-12 by an output-tangent-weighted local curvature budget, obtains actual Wilson conditional-variance estimates for separated link sets without off-measure interpolation using the known one-link Poincare constant 1/3, and shows a single central defect defeats spatial-average replacement. 780 checks PASS; probabilistic budget and local gap remain open; no continuum gate closure.
+
 [QM-12-WILSON-FLOW-CURVATURE-LOCALITY.md](QM-12-WILSON-FLOW-CURVATURE-LOCALITY.md) gives a volume-independent curvature-budget Hessian and weighted tangent propagation estimate for the actual nonlinear Wilson gradient flow, with diffusive scaling conditional on curvature control, and a conditional Wilson block-variance bound along resampling interpolations. The exact all-negative central saddle amplifies tangents, and massless Gaussian controls retain normalized decay under smoothing. 434 sanity checks PASS; curvature moments and local gap remain open; no continuum gate closure.
 
 [QM-11-COARSE-SKELETON-HAAR-AND-LOW-ENERGY.md](QM-11-COARSE-SKELETON-HAAR-AND-LOW-ENERGY.md) proves actual unsmeared straight coarse-skeleton conditional product Haar convergence along logarithmic tuning, including overlapping and nested loop words as pushforwards. For normalized fine block states of energy h their coarse marginal TV is <=sqrt(h)+eps/2. Artificial coarse heat-bath gap is not a fine physical gap. 450 geometry/Q8 controls PASS; no continuum gate closure.
