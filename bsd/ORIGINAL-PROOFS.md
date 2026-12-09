@@ -6746,3 +6746,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-01 — arithmetic twisted charge lattice and rank defect
 
 **Status:** exact numerical K-theory image nZ⊕Z, minimal twisted-bundle rank n, Euler discriminant n² for each individual Sha class of order n; all geometric and local numerical charge lattices untwisted. Uses known Ramachandran–Rosenberg derived equivalence and Cassels period-index. Classical inputs; specialized charge-defect interpretation novelty unverified. Exact integer model checks PASS; no actual new Sha class, no uniform bound or BSD proof. [Proof and handoff](theory-string-01-arithmetic-brane-charges.md).
+
+
+---
+
+## BSD-STRING-02 — pairwise local charge defect and Cassels–Tate
+
+**Status:** exact minimized lcm of local twisted-bundle ranks equals order of CT value; unique concentrated lift has exact quotient period k; global numerical lattice index divisible by k*m. Classical Brauer–Manin and BHN inputs, specialized categorical deductions novelty unverified. Exact phase-model and published nonzero 571a1 fixture local replay PASS; no E34 pairing newly computed, no uniform bound or BSD proof. [Proof and handoff](theory-string-02-pairwise-charge-defect.md).

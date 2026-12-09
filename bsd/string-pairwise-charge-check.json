@@ -1,0 +1,48 @@
+{
+  "status": "PASS_LOCAL_PHASE_MODEL_AND_PUBLISHED_FIXTURE",
+  "checks": 90307,
+  "tuples": 90000,
+  "fixture": "Fisher 571a1, Example 3.4, not E34",
+  "oddWitnesses": [
+    {
+      "p": 3,
+      "x": "1",
+      "z": "0",
+      "y": "1",
+      "h": "2"
+    },
+    {
+      "p": 5,
+      "x": "0",
+      "z": "1",
+      "y": "1",
+      "h": "3"
+    },
+    {
+      "p": 7,
+      "x": "1",
+      "z": "1",
+      "y": "1",
+      "h": "5"
+    },
+    {
+      "p": 11,
+      "x": "3",
+      "z": "1",
+      "y": "3",
+      "h": "7"
+    },
+    {
+      "p": 571,
+      "x": "2",
+      "z": "1",
+      "y": "195",
+      "h": "547"
+    }
+  ],
+  "realG": "101",
+  "realH": "-27",
+  "twoAdicHOver4": "253",
+  "pairingOrder": 2,
+  "scope": "Checks local phase arithmetic using the published quartic and pairing formula, not a reconstruction of its Selmer descent."
+}
