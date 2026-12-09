@@ -204,3 +204,52 @@ def show(G, P=PRIMES[0]):
     s = f"{G.name}:  " + "  ".join(f"H^{k}: {h}" + (f"(+{h-l} exc)" if h != l else "") for k, h, l in rows)
     print(s, flush=True)
     return rows
+
+def subproduct_table(G, blocks, P=PRIMES[0]):
+    """blocks: list of coordinate lists, one per simple factor (isogeny factor) of A.
+    Returns rows (k, dim Hodge, dim of span of products of Hodge classes pulled back from PROPER sub-products).
+    The second number counts classes whose algebraicity follows from HC in dimension < dim A (Markman: dim <= 5)."""
+    n = G.n
+    full = {k: G.invariants(k, P) for k in range(0, n + 1, 2)}
+    gens = []  # (degree, vector) generators coming from proper sub-products
+    for r in range(1, len(blocks)):
+        for sub in itertools.combinations(range(len(blocks)), r):
+            mask = 0
+            for b in sub:
+                for c in blocks[b]: mask |= 1 << c
+            for k in range(2, n + 1, 2):
+                for v in full[k]:
+                    pass
+            # classes supported in the sub-product coordinates
+            for k in range(2, n + 1, 2):
+                basis_ok = [S for S in wedge_basis(n, k) if S & ~mask == 0]
+                # invariants restricted: recompute invariants among supported basis
+                sub_inv = [v for v in G_invariants_supported(G, k, mask, P)]
+                gens += [(k, v) for v in sub_inv]
+    rows = []
+    # build graded algebra spanned by products of generators
+    span = {0: [{0: 1}]}
+    for k in range(2, n + 1, 2):
+        vecs = [v for (d, v) in gens if d == k]
+        for d in range(2, k, 2):
+            for a in span.get(d, []):
+                for (e, b) in gens:
+                    if e == k - d: vecs.append(wedge(a, b))
+        r, piv = rank_mod(vecs, None, P)
+        span[k] = [dict(v) for v in piv.values()]
+        rows.append((k, len(full[k]), r))
+    return [(0, 1, 1)] + rows
+
+def G_invariants_supported(G, k, mask, P):
+    n = G.n
+    basis = [S for S in wedge_basis(n, k) if S & ~mask == 0
+             and all(sum(h[i] for i in range(n) if (S >> i) & 1) == 0 for h in G.cartan)]
+    imgs = []
+    for S in basis:
+        img = {}
+        for a, E in enumerate(G.raising):
+            for T, c in apply_matrix(E, {S: 1}, n).items():
+                img[(a, T)] = c
+        imgs.append(img)
+    ker = kernel_mod(imgs, len(basis), P)
+    return [{basis[i]: c for i, c in kv.items()} for kv in ker]
