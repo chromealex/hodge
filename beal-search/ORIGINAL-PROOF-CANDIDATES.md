@@ -3006,3 +3006,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR52 — Finite-logarithm mixed-support theorem in the q-unit branch
 
 **Status: PRIORITY UNRESOLVED.** Exact normalized Frobenius-defect polynomial including the singular q|B case; universal full mixed injection and ramification at every q prime for max(p,r)<q<pr, q not dividing AC; exact local break/rank criterion for all q>max(p,r). Classical finite logarithm and local field inputs credited. No unrestricted signature exclusion or Beal proof. See PROOF-AR52.md.
+
+
+## Candidate AR53 — Folded finite-log support bound and local-equation barrier
+
+**Status: PRIORITY UNRESOLVED.** CRT and rational numerator root bound extend forced mixed ramification to q<pr*((p-2)*(r-2)+1)/2 for q not dividing AC. Exact constant coefficient equals ordinary local qth-power condition; all residue ratios compatible with a q-adic solution. Classical finite log and elementary root bound credited. No global exclusion or Beal proof. See PROOF-AR53.md.
