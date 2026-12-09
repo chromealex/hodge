@@ -212,22 +212,29 @@ For $N=4$ the condition is $|J|\ge2$ (conic bundles over $\PP^3$) and the statem
 \end{remark}
 
 \section{Joins of quartic K3 surfaces}\label{sec:join}
-For a form $f$ in $k$ variables put $Y_f=\{f=0\}\subset\PP^{k-1}$ and $S_f=\{f+u^4=0\}\subset\PP^k$. Shioda--Katsura
-\cite{SK} (for arbitrary smooth $f,g$ see \cite{SKgen}): the blow-up of $X=\{f+g=0\}$ along $Y_f\sqcup Y_g$ is a
-quotient of a blow-up of $S_f\times S_g$ by $\mu_4$, and
-\[ H^{N}_{\rm prim}(X)\;\cong\;\bigl[H^{\bullet}(S_f)\otimes H^{\bullet}(S_g)\bigr]^{\mu_4}_{\deg N}\ \oplus\
-\bigl[H^{\bullet}_{\rm prim}(Y_f)\otimes H^{\bullet}_{\rm prim}(Y_g)\bigr](-1), \]
-both isomorphisms and their inverses being induced by algebraic correspondences.
+For a form $f$ in $k$ variables put $Y_f=\{f=0\}\subset\PP^{k-1}$ and $S_f=\{f+u^4=0\}\subset\PP^k$. The rational map
+$S_f\times S_g\dashrightarrow X=\{f+g=0\}$, $([x:u],[y:v])\mapsto[v\,x:\zeta u\,y]$ with $\zeta^4=-1$, is the quotient by
+the diagonal $\mu_4$ acting on $(u,v)$. Concretely (Shioda--Katsura \cite{SK}): the blow-up of $S_f\times S_g$ along
+$Y_f\times Y_g$ (embedded as $u=v=0$), divided by $\mu_4$, is isomorphic to the blow-up of $X$ along
+$Y_f\sqcup Y_g$ (embedded as $\{y=0\}$ and $\{x=0\}$). The blow-up formula and the decomposition of the Chow motive of a
+quotient give, with $\Q$-coefficients and with all maps and inverses induced by algebraic correspondences,
+\[ H^{6}_{\rm prim}(X)\;\cong\;\bigl[H^{3}(S_f)\otimes H^{3}(S_g)\bigr]^{\mu_4}\ \oplus\
+\bigl[H^{2}_{\rm prim}(Y_f)\otimes H^{2}_{\rm prim}(Y_g)\bigr](-1) \]
+modulo classes that are powers of the hyperplane class or products of such with algebraic classes.
+Dimension check: the $\mu_4$-eigenspaces of $H^3(S_f)$ have dimension $20$ each, and $3\cdot20\cdot20+21\cdot21=1641=
+h^6_{\rm prim}$ of a quartic sixfold $(1+266+1107+266+1)$.
 
 \begin{theorem}\label{thm:join}
 Theorem B holds.
 \end{theorem}
 \begin{proof}
 For $f,g$ quartics in four variables, $N=6$: the first summand is $[H^3(S_f)\otimes H^3(S_g)]^{\mu_4}$ with $S_f,S_g$
-smooth quartic threefolds. These are rationally connected, so by Bloch--Srinivas $H^3(S_f)$ is a direct summand, via
-algebraic correspondences, of $H^1(\tilde D_f)(-1)$ for a resolved surface $\tilde D_f$ (Liebermann's trick makes the
-inverse algebraic). A Hodge class in $H^3\otimes H^3$ lifts to one in $H^1(\tilde D_f)\otimes H^1(\tilde D_g)\subset
-H^2(\tilde D_f\times\tilde D_g)$, algebraic by Lefschetz $(1,1)$. In the second summand, $H^2_{\rm prim}=NS_{\rm prim}\oplus T$;
+smooth quartic threefolds. These are rationally connected, so by Bloch--Srinivas $H^3(S_f)$ admits algebraic
+correspondences $\psi\colon H^3(S_f)\to H^1(\tilde D_f)(-1)$, $\varphi$ back, with $\varphi\circ\psi=N\cdot\mathrm{id}$, for a
+resolved surface $\tilde D_f$. For a Hodge class $\gamma$ in $H^3\otimes H^3$,
+$\gamma=N^{-2}(\varphi\otimes\varphi)(\psi\otimes\psi)\gamma$, and $(\psi\otimes\psi)\gamma$ is a Hodge class in
+$H^1(\tilde D_f)\otimes H^1(\tilde D_g)\subset H^2(\tilde D_f\times\tilde D_g)$, algebraic by Lefschetz $(1,1)$. This works
+for every smooth $f,g$. In the second summand, $H^2_{\rm prim}=NS_{\rm prim}\oplus T$;
 $NS\otimes NS$ is algebraic, $NS\otimes T$ and $T\otimes NS$ contain no Hodge classes, and Hodge classes in
 $T(Y_f)\otimes T(Y_g)\cong\mathrm{Hom}_\Hdg(T(Y_f),T(Y_g))$ are algebraic by hypothesis. If $T(Y_f)\not\cong T(Y_g)$ the
 Hom is $0$ (both are irreducible). If they are Hodge isometric and $E=\mathrm{End}_\Hdg T$ is $\Q$ or CM, the Hom is spanned
@@ -300,7 +307,6 @@ sixfold. Computations: \texttt{verification/fano6} and \texttt{verification/deri
 \bibitem{Laterveer} R. Laterveer, Algebraic varieties with small Chow groups, J. Math. Kyoto Univ. 38 (1998) 673--694.
 \bibitem{Otw} A. Otwinowska, Remarques sur les groupes de Chow des hypersurfaces de petit degr\'e, C. R. Acad. Sci. Paris 329 (1999) 51--56.
 \bibitem{SK} T. Shioda, T. Katsura, On Fermat varieties, T\^ohoku Math. J. 31 (1979) 97--115.
-\bibitem{SKgen} Shioda--Katsura construction for arbitrary smooth summands, arXiv:2106.06117, Thm.~1.5.
 \bibitem{Varesco} M. Varesco, Hodge similarities, algebraic classes, and Kuga--Satake varieties, arXiv:2304.02519.
 \bibitem{Vial} C. Vial, Algebraic cycles and fibrations, Doc. Math. 18 (2013) 1521--1553; arXiv:1203.2650.
 \bibitem{Voisin} C. Voisin, The generalized Hodge and Bloch conjectures are equivalent for general complete intersections II, J. Math. Sci. Univ. Tokyo 22 (2015).
