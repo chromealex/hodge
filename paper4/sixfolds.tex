@@ -23,6 +23,7 @@
 \address{Zillion Whales LLC}
 \date{December 2026}
 \begin{document}
+\sloppy
 \begin{abstract}
 The Hodge conjecture for smooth quartic hypersurfaces $X\subset\PP^7$ is open: these sixfolds are Fano, but
 $h^{5,1}(X)=1$, and the known criteria in the middle degree (which need $\CH_1$ to be small) do not apply. We consider the
@@ -36,7 +37,9 @@ complete-intersection classes. Three geometric mechanisms give a second, indepen
 components and also work for other even degrees: (B) quotients that are quadric-threefold bundles (Vial's fibration
 theorem and Laterveer's criterion); (C) joins of quartic K3 surfaces (Shioda--Katsura, with Buskin, Huybrechts and
 Varesco); (D) two ``quadric slots'', which reduce the invariant middle cohomology to a Fano fourfold and Bloch--Srinivas.
-For sextic sixfolds (B)--(D) cover $2584679$ of the $2793771$ persistent classes, all classes on $460$ of $771$ components.
+For sextic sixfolds these mechanisms, complete intersections and twisted transpositions on block pieces cover
+$2740143$ of the $2793771$ persistent classes, all classes on $590$ of $771$ components; the rest reduces to $\CH_1$ of
+explicit Fano quotients.
 The methods are known; the contribution is their application and the complete bookkeeping.
 \end{abstract}
 \maketitle
@@ -116,7 +119,9 @@ general $s$, and the persistent ones on every smooth member.
 For quartic sixfolds, Theorems B and D together with the Shioda--Katsura criteria (Theorems~\ref{thm:j3}, \ref{thm:jf})
 cover $52095$ of the $52419$ persistent classes and all classes on $178$ of the $183$ components; the remaining $324$
 classes in $5$ components lie in components where the whole of $X$ is one block. For sextic sixfolds they cover $2584679$ of $2793771$ persistent classes, all classes on $460$ of $771$
-components (\S\ref{sec:atlas}).
+components; adding complete intersections and twisted transpositions on block pieces (Theorem~\ref{thm:pft}) gives
+$2740143$ classes and $590$ components (\S\ref{sec:atlas}). All block pieces of the remaining classes are rigid CM
+structures (Lemma~\ref{lem:cm}), not deforming Hodge structures of Weil type.
 
 Theorem B is a direct application of Vial's fibration theorem. Theorem D reduces the middle cohomology of a quotient to
 that of a Fano fourfold and needs no information on $\CH_1$; it covers most of what Theorem B covers and much more.
@@ -125,7 +130,7 @@ surfaces. We have not found these statements in the literature, but all are shor
 may be folklore. For odd $d$ Theorems B and D do not apply ($x_j^d$ is not a square of a monomial).
 
 \emph{Computations.} All counts were done by computer and recomputed with independent code; the scripts are in the
-repository \texttt{github.com/chromealex/hodge} (directories \texttt{verification/semiregularity/quartic6},
+repository \url{https://github.com/chromealex/hodge} (directories \texttt{verification/semiregularity/quartic6},
 \texttt{verification/fano6}, \texttt{verification/diagonal}, \texttt{verification/derived},
 \texttt{verification/k3-quotients}; independent recounts in \texttt{verification/proofs-review}).
 
@@ -434,7 +439,7 @@ projective cone over $D$; hence $z\mapsto\mathrm{cone}(z)$ is an isomorphism $H_
 homology manifold, so this is an isomorphism of pure Hodge structures (up to Tate twist).
 (2) $R$ at $s=0$ is of Fermat type in the weighted coordinates, so $D$ is quasi-smooth for very general $s$, with cyclic
 quotient singularities.
-(3) By adjunction $K_D=\mathcal O(d-\sum w)$, so $D$ is a klt Fano fourfold, rationally connected (Zhang), $\CH_0$ of a
+(3) By adjunction $K_D=\mathcal O(d-\sum w)$, so $D$ is a klt Fano fourfold, rationally connected (Zhang \cite{Zhang}), $\CH_0$ of a
 resolution $\tilde D$ is $\Q$, and every Hodge class of $H^4(\tilde D)$ is algebraic (Bloch--Srinivas). Hodge classes of
 $D$ lift to $\tilde D$ ($D$ is a rational homology manifold) and push forward; via (1) and the quotient map they give the
 invariant Hodge classes of $X_s$. The weight test is conservative for non-well-formed weights.
@@ -447,6 +452,67 @@ invariant characters are $b=(c,2,2)$ with $c$ a character of $D$, a bijection wi
 single slots give a sextic fourfold ($K_D=0$), which is excluded; one pair slot or one diagonal reflection on the base
 suffices. QS replaces the $\CH_1$-input of Theorem B by $\CH_0$ of a fourfold, which is why it reaches much further.
 Computations: \texttt{verification/diagonal}.
+\end{remark}
+
+\section{Twisted transpositions on block pieces}\label{sec:pft}
+For sextic sixfolds the criteria above leave pieces of dimension $3$ and $4$ on block varieties $V_B$ ($S_{f_B}$ or
+$Y_{f_B}$ as in \S\ref{sec:join}) whose diagonal quotients are not Fano. Here we combine the Fano-support argument of
+Theorem~\ref{thm:jf} with non-diagonal symmetries.
+
+\begin{lemma}[pure pieces are rigid CM structures]\label{lem:cm}
+Let $P_B$ be a block piece of a monomial family of degree $6$ all of whose characters have the same Hodge type $(p,q)$.
+Then the monodromy of $P_B$ over $U$ is finite, and $W_B=P_B+\overline{P_B}$ is, for every $s$, a Hodge structure of CM
+type with field $K=\Q(\sqrt{-3})$ (or $p=q$ and $W_B$ consists of Hodge classes), isomorphic to a direct sum of copies
+of a one-dimensional $K$-structure occurring in $H^{|p-q|}(E^{|p-q|})(-\min(p,q))$, $E$ the elliptic curve with $j=0$. In
+particular $W_B$ is constant on $U$ up to a finite base change.
+\end{lemma}
+\begin{proof}
+Finiteness of monodromy is Step~2 of the proof of Theorem~\ref{thm:j3}. The block group acts on $P_B$ by a character
+$\psi_B$ with values in $\mu_6$, so $W_B$ is a $K$-vector space with $K=\Q(\psi_B)\subset\Q(\sqrt{-3})$; if $\psi_B$ is real,
+$p=q$. Otherwise the Deligne torus acts on the $\psi_B$-part by the scalar $z^{-p}\bar z^{-q}$ and on the conjugate part by
+its conjugate, so the Mumford--Tate group lies in $\mathrm{Res}_{K/\Q}\mathbb G_m$ acting by scalars, and any $K$-basis
+splits $W_B$ into one-dimensional $K$-structures of the same type.
+\end{proof}
+
+Thus, in the cases below, no deforming Hodge structure of Weil type occurs: all pieces are constant, and what is needed
+is an algebraic correspondence realising them.
+
+\begin{theorem}[criterion PFT]\label{thm:pft}
+Let $a$ be a persistent character of a monomial family of degree $6$ in $\PP^7$ and suppose that every non-Fermat block
+piece of $a$ is of pure type and is either a point, a curve piece, a $2$-dimensional piece of type $(1,1)$, or a piece
+$P_B\subset H^m(V_B)$, $m\in\{3,4\}$ (of type $(2,2)$ if $m=4$), with the following property: for every character $b$ of
+$P_B$ there is a group $H_b$ of monomial automorphisms preserving every member of the block family, generated by
+transpositions within sets $U$ of coordinates with equal exponent columns and pairwise different $b_i$ and by diagonal
+elements, such that $H_b$ fixes the signed average
+$v_b=\sum_{\sigma}\operatorname{sgn}(\sigma)e_{\sigma b}$ and $V_B/H_b$ is a klt Fano variety. Then the classes of $a$ are
+algebraic on every smooth member of the family.
+\end{theorem}
+\begin{proof}
+(1) \emph{Pieces.} $V_B/H_b$ is klt Fano, hence rationally connected (Zhang \cite{Zhang}), so $\CH_0$ of a resolution is
+$\Q$ and, by Bloch--Srinivas applied to the $H_b$-invariant projector, $H^m(V_B)^{H_b}$ has coniveau $\ge1$: for $m=3$ it
+lies in $\Gamma_*H^1(C)(-1)$ for a smooth curve $C$ and an algebraic correspondence $\Gamma$, and for $m=4$ its Hodge
+classes come from $H^2$ of a resolved divisor and are algebraic by Lefschetz $(1,1)$. This holds on every smooth $V_B$.
+(2) \emph{Separation.} For a diagonal $t$ preserving the block family, $tH_bt^{-1}$ fixes
+$v_b^t=\sum_\sigma\operatorname{sgn}(\sigma)\psi_{\sigma b}(t)e_{\sigma b}$; the characters $\sigma b$ are pairwise different,
+so the span of the $v_b^t$ contains $e_b$. Hence all of $P_B$ lies in $N^1$ ($m=3$), resp.\ consists of algebraic
+classes ($m=4$).
+(3) \emph{Assembly.} By the Shioda--Katsura decomposition (Step~1 of Theorem~\ref{thm:j3}) $e_a$ lies, via algebraic
+correspondences with algebraic inverses, in a tensor product of block pieces and Fermat pieces. Even pieces consist of
+algebraic classes, so $e_a$ is a sum of products of algebraic classes with Hodge classes in the tensor product of the
+odd pieces and the Fermat pieces. Each odd piece is a direct summand of $\Gamma_*H^1(C)(-1)$, hence (semisimplicity) of
+$H^1$ of an abelian subvariety of $J(C)$, which by Lemma~\ref{lem:cm} is isogenous to a power of $E$; Fermat pieces of
+degree $6$ are of the same kind. The Hodge ring of $E^n$ is generated by divisors (Tate, Murasaki), so the lifted Hodge
+class is algebraic, and so is $e_a$. Neither genericity of $s$ nor information on the monodromy is used.
+\end{proof}
+
+\begin{remark}
+In practice $H_b$ is the group of monomial matrices that permute the coordinates within each $U$, act diagonally by
+$c_i\in(6/r'_U)\Z$ with $\sum_U c_i\in(6/q_U)\Z$ on $U$ and by $\mu_{r_j}$ on the other coordinates, where
+$r'_U=\gcd(6,b_i-b_j:i,j\in U)$, $q_U=\gcd(6,b_i,\text{exponents of }x_i:i\in U)$ and $r_j=\gcd(6,b_j,\text{exponents of }x_j)$.
+Hurwitz's formula gives $\pi^*K_{V_B/H_b}=\kappa(b)H$ with
+$\kappa(b)=6-N-\sum_U\bigl[r'_U\binom{|U|}2+(q_U-1)|U|\bigr]-\sum_{j\notin\cup U}(r_j-1)$, $N$ the number of coordinates of $V_B$,
+so the Fano condition is $\kappa(b)<0$. We checked this formula against a brute-force computation of the stabiliser,
+its pseudo-reflections and the invariant Hodge numbers in all $1176$ cases (block, character) that occur.
 \end{remark}
 
 \section{The quartic and sextic sixfold atlases}\label{sec:atlas}
@@ -492,7 +558,10 @@ J & 1531471 & --\\
 J $\cup$ QB & 1555211 & 179\\
 QS & 1620824 & 73\\
 J $\cup$ QS & 2308867 & 271\\
-J $\cup$ QS $\cup$ JF & \textbf{2584679} & \textbf{460}\\
+J $\cup$ QS $\cup$ JF & 2584679 & 460\\
+complete intersections alone & 2134645 & 34\\
+J $\cup$ QS $\cup$ JF $\cup$ complete intersections & 2686051 & 499\\
+$\cup$ PFT (Theorem~\ref{thm:pft}) & \textbf{2740143} & \textbf{590}\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -501,6 +570,24 @@ prime) on all $771$ components, with no discrepancy in $|P|$ or in the QS count;
 from these per-class results ($2308867$, $271$ components); adding Theorem B changes nothing. The JF column and the
 final union were recounted on all $771$ components with an independent implementation of JF (JF covers $2204161$ classes;
 no discrepancy with the original code), giving again $2584679$ classes and $460$ components.
+\emph{Complete intersections for $d=6$.} The argument of Theorem~\ref{thm:ci} applies verbatim (Kloosterman's theorem
+needs $\deg A_i\le5$). Blocks: pairs $\prod_{z\in T}(x_i-zx_j)$ with $T\subset\{z^6=-1\}$, $1\le|T|\le5$; quadruples
+AS1 ($y_0^2=\sqrt[3]2\,y_1y_2$, $y_1^3+y_2^3=\iota y_3^3$), AS2 ($y_0y_3=-y_1y_2$, $y_0^3+y_3^3=\iota(y_1^3+y_2^3)$) and a Hesse
+block ($y_0y_1y_2=c\,y_3^3$, $3c^2=-1$, $y_0^2+y_1^2+y_2^2=0$); and a six-variable block
+$y_0y_1y_2-\iota y_3y_4y_5$, $y_0^2+y_1^2+y_2^2$, $y_3^2+y_4^2+y_5^2$. Supports were computed with Villaflor Loyola's
+formula and checked to be products of the block supports. The count for complete intersections alone ($2134645$
+classes, $34$ components) was recomputed independently; the unions in the last two rows were computed once, on the
+$311$ components not closed by the other criteria. PFT was run on the remaining $107720$ classes; an independent
+implementation reproduced it exactly on a sample of $40$ components ($5816$ of $13152$ classes), but the full run was
+not repeated.
+
+\emph{The remaining $53628$ classes} ($181$ components) have a block piece of dimension $5$ (type $(3,2)$) or $6$ (type
+$(3,3)$). By Lemma~\ref{lem:cm} these pieces are again rigid CM structures, and the quotients $V_B/H_b$ of
+Theorem~\ref{thm:pft} are still klt Fano; but Fano only gives coniveau $1$, while these pieces need coniveau $2$. The
+argument of Theorem~\ref{thm:pft} goes through as soon as $\CH_1$ of a resolution of each quotient is universally
+$\Q$ (Laterveer's criterion), which reduces the rest of the sextic atlas to this question for explicit Fano quotients
+of sextic hypersurfaces; we do not settle it.
+
 Of the classes not covered by J $\cup$ QS, $11454$ admit two single slots with $D$ a sextic fourfold ($K_D=0$); applying the
 fourfold criteria to $D$ could add some of them (not done). The Hodge-level test of \S\ref{sec:atlas} is passed by
 $2388899$ classes.
@@ -535,6 +622,7 @@ degree). Computations: \texttt{verification/fano6}, \texttt{verification/derived
 \bibitem{SK} T. Shioda, T. Katsura, On Fermat varieties, T\^ohoku Math. J. 31 (1979) 97--115.
 \bibitem{Varesco} M. Varesco, Hodge similarities, algebraic classes, and Kuga--Satake varieties, arXiv:2304.02519.
 \bibitem{Vial} C. Vial, Algebraic cycles and fibrations, Doc. Math. 18 (2013) 1521--1553; arXiv:1203.2650.
+\bibitem{Zhang} Q. Zhang, Rational connectedness of log $\mathbb Q$-Fano varieties, J. reine angew. Math. 590 (2006) 131--142.
 \bibitem{Voisin} C. Voisin, The generalized Hodge and Bloch conjectures are equivalent for general complete intersections II, J. Math. Sci. Univ. Tokyo 22 (2015).
 \end{thebibliography}
 \end{document}

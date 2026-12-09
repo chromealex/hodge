@@ -7,3 +7,4 @@
 - Theorem C counts: verification/fano6/combined_d4.py (40365/52419, 126/183, 990 obstructed in the remainder). Recomputed in fano6 with own union code, but J3 mask is the derived thread's code: NOT independently recounted.
 - Pending: sextic sixfold (d=6, 771 components) QB counts from the Mac.
 - Novelty: methods known (Vial, Laterveer, Shioda–Katsura, Buskin/Huybrechts/Varesco); statements not found in a search (2026-12-09).
+- 2026-12-09 later: new Section "Twisted transpositions on block pieces" (Lemma CM = WW-1, Theorem PFT = WW-2/WW-3, reviewer-verified main 5b2cf29); sextic table extended with CI (2134645, 34; SR-12 reviewed) and unions 2686051/499, 2740143/590 (Mac, computed once; PFT sample of 40 comps reproduced). Residual 53628 reduced to CH_1 of Fano quotients (WW-4, unreviewed, stated as remark only).
