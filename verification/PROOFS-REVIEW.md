@@ -1811,6 +1811,28 @@ DC 30/30, FC 15/15).
 
 **Verdict:** no numerical errors. Two citation fixes (Table 2.10; Q(√129)). The attributions to GGKP App. A and 1/π² are unverified. Two novelty overclaims to soften.
 
+## WW-11 (weil-wall, CR: reduction by the cube coordinate, last component 16 classes), review 2026-12-09, main a0f00f3
+
+**Verdict: CORRECT.** Closes 771/771 sextic sixfold atlas components, modulo WW-9 (FP) and WW-3, which were reviewed earlier.
+
+- **Step 1** (completing the square, v' = x6^3 + L/2, X/μ3 ≅ Q ≅ X'/μ3): the identity is correct.
+  - The supports of F − L²/4 are {Fermat, x0²x1²x2², x0²x3²x4x5, x4³x5³}.
+  - *Text fix:* "X smooth ⇔ Q quasi-smooth" holds only as ⇒.
+  - The reason is the points with x6 = 0. There X is singular ⇔ F = ∂F = 0, while Q is singular ⇔ F = ∂F = 0 and L = 0.
+  - Q quasi-smooth ⇔ X' smooth is true. So X smooth ⇒ X' smooth, which is the only direction the argument needs.
+- **Step 2** (G_X-equivariance): correct.
+  - The monomials x4³x6³ and x5³x6³ force g4³ = g5³ = g6³ = ±1. So L, v and v' are multiplied by the same sign, and the lift to X' is diagonal (x6 ↦ ζx6, ζ³ = ε).
+  - The extra relations of G_X compared with G_{X'} are 3e4 + 3e6 and 3e5 + 3e6. In the slice a6 = 3 these give exactly the shift a ↦ a + 3e4 + 3e5.
+  - I checked independently that the set of 16 classes is closed under this shift, that a6 = 3 for all of them, and that a4, a5 ≠ 3.
+  - H⁶(X)^{μ3} = H⁶(Q) = H⁶(X')^{μ3} with Q coefficients. Pullback and pushforward of cycles along finite maps with Q coefficients are standard.
+- **Step 3: reproduced by my own code.** `proofs-review/weilwall_full_recount.py` (my FP, FH, LV, JW and quasi-smoothness checks, with Singular) on the input `ww11_sprime_input.txt.gz`:
+  - S' with the 16 classes: **16/16 closed, all via FP** (13 s).
+  - Control, the original 5-monomial component with the same classes: 0/16. This matches the old status of open.
+  - Also component 83 of the residual list: 96 classes, 80 closed (LV 64, FH 16), as claimed.
+- **Step 4:** correct, and simpler than written.
+  - FP + WW-3 give HC on *every* smooth X' in S', and X smooth ⇒ X' smooth. So for every c with (1 − c4²/4)(1 − c5²/4) ≠ 0 the transfer is direct, without "very general".
+  - The rest follows by specialization of a flat class, or directly, since X' stays smooth.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -1820,6 +1842,7 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-09: WW-11 (CR, last component) CORRECT; own run S-prime 16/16 FP, control 0/16; text fix (iff -> only =>) in step 1. Sextic sixfolds 771/771.
 - 2026-12-09: paper5 guillera-hodge: numerics and Euler factors confirmed (23/41); DPVZ Table 2.10/5.2 refined (#13 Q(√129)); GGKP only through the abstract (App. A and 1/π² not verified); novelty: soften "exactly" and "explicit".
 - 2026-12-09 ~20:10: weil-wall WW-8/9/10 выборочный пересчёт своим кодом: FH 52/52, FP 92/92 (принятые и отвергнутые), JW 24/24 — расхождений нет.
 - 2026-12-09 ~19:30: weil-wall WW-9 (FP), пучки по весу 2, WW-10 (JW): логика верна; счёт 770/771 не пересчитан.
