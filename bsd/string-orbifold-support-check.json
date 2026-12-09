@@ -1,0 +1,119 @@
+{
+  "status": "PASS_EXACT_SUPPORT_AND_ORBIT_MODEL",
+  "checks": 50219,
+  "rows": [
+    {
+      "support": 0,
+      "characters": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "norm": 4
+    },
+    {
+      "support": 1,
+      "characters": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "norm": 0
+    },
+    {
+      "support": 2,
+      "characters": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "norm": 0
+    },
+    {
+      "support": 3,
+      "characters": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "norm": 0
+    },
+    {
+      "support": 4,
+      "characters": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "norm": 0
+    },
+    {
+      "support": 5,
+      "characters": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "norm": 0
+    },
+    {
+      "support": 6,
+      "characters": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "norm": 0
+    },
+    {
+      "support": 7,
+      "characters": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "norm": 4
+    }
+  ],
+  "sectors": [
+    {
+      "coordinate": 1,
+      "stabilizerOrder": 2,
+      "labels": [
+        1,
+        -1
+      ],
+      "coverDegree": 2
+    },
+    {
+      "coordinate": 2,
+      "stabilizerOrder": 2,
+      "labels": [
+        1,
+        -1
+      ],
+      "coverDegree": 2
+    },
+    {
+      "coordinate": 3,
+      "stabilizerOrder": 2,
+      "labels": [
+        1,
+        -1
+      ],
+      "coverDegree": 2
+    }
+  ],
+  "upstairsInvariantExponentUpper": 2,
+  "quotientAndOrbifoldExponentUpper": 8,
+  "nonidentityInertiaComponents": 48,
+  "scope": "Abstract support-module and sign-orbit identities only; not computation of Br or Sha."
+}

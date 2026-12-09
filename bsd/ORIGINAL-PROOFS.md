@@ -6760,3 +6760,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-03 — even-sign Calabi–Yau quotient and explicit Brauer exponent
 
 **Status:** 64 kills Br(X)/Br_0(X) for a smooth projective model of E^3/(even sign changes); odd Sha classes cannot be realized by pullback from this model. Classical Picard/Kummer/transfer tools; conservative specialized exponent not claimed sharp or unprecedented. Exact sign-model checks PASS. No arithmetic tadpole identity or realization of arbitrary Sha classes proved; no new primary closure or BSD proof. [Proof and handoff](theory-string-03-calabi-yau-charge-obstruction.md).
+
+
+---
+
+## BSD-STRING-04 — integral Brauer support splitting and labelled orbifolds
+
+**Status:** exact involution identity and support splitting sharpen 64 to 8 for smooth even-sign quotient models, quotient stack and each nonidentity inertia component modulo its own constants. An explicit two-label etale cover retains odd twists via a retraction to E, hence does not bound their orders. Exact sign/orbit models PASS; no new Sha closure, no BSD proof. Classical inputs; specialized deductions novelty unverified. [Proof and handoff](theory-string-04-orbifold-support.md).
