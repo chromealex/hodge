@@ -1,0 +1,8 @@
+ring R=11941,(a,b,g,y0,y1,y2,y3),dp;
+ideal I=y0-a3,y1-b3,y2-g3,y3-423*a*b*g,a10+3191*b10+8749*g10;
+ideal J=eliminate(I,a*b*g);
+ring S=11941,(y0,y1,y2,y3),dp; ideal J=imap(R,J); J=std(J);
+"gens:"; size(J); J;
+"dim,deg:"; dim(J); mult(J);
+poly F=y0^10+y1^10+y2^10+y3^10; "F in J:"; reduce(F,J);
+quit;
