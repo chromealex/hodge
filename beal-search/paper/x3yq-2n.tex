@@ -15,14 +15,15 @@
 \newcommand{\F}{\mathbb{F}}
 \newcommand{\OO}{\mathcal{O}}
 
-\title{The equation $x^3+y^5=2^n$}
+\title{The equations $x^3+y^5=2^n$ and $x^3+y^7=2^n$}
 \author{Aleksandr Silaev}
 \address{Zillion Whales LLC}
 \date{DRAFT, \today}
 
 \begin{abstract}
-We prove that the equation $A^3+B^5=2^n$ has no solutions in coprime integers $A,B$ with $|A|,|B|>1$ and $n\ge 2$.
-Equivalently, the generalized Fermat equation of signature $(3,5,n)$ has no primitive solution whose third term is a power of two.
+We prove that the equations $A^3+B^5=2^n$ and $A^3+B^7=2^n$ have no solutions in coprime integers $A,B$ with $|A|,|B|>1$ and $n\ge 2$.
+Equivalently, the generalized Fermat equations of signatures $(3,5,n)$ and $(3,7,n)$ have no primitive solution whose third term is a power of two.
+We describe the proof for $(3,5)$; the case $(3,7)$ is parallel and is treated in Section~\ref{sec:seven}.
 The cases $3\mid n$ and $5\mid n$ follow from known results on signatures $(3,3,5)$ and $(5,5,3)$.
 For $\gcd(n,15)=1$ we combine a descent in the pure fields $\Q(\sqrt[3]{2})$ and $\Q(\sqrt[5]{2})$ with a sieve modulo $9$, $25$ and $29$.
 This reduces the problem to $n\equiv 1\pmod{15}$ and to rational points on the genus four curve $C:x^3+y^5=2$ that lie in the $2$-adic residue disc of the point at infinity.
@@ -48,11 +49,12 @@ Their unconditional nonexistence results do not apply when the term raised to th
 In this note we fix the third term to be a power of $2$ and let the exponent vary.
 
 \begin{theorem}\label{thm:main}
-There are no integers $A,B,n$ with $\gcd(A,B)=1$, $|A|>1$, $|B|>1$, $n\ge 2$ and
+Let $q\in\{5,7\}$. There are no integers $A,B,n$ with $\gcd(A,B)=1$, $|A|>1$, $|B|>1$, $n\ge 2$ and
 \[
-A^3+B^5=2^n.
+A^3+B^q=2^n.
 \]
 \end{theorem}
+Sections~\ref{sec:known}--\ref{sec:chabauty} prove the case $q=5$; Section~\ref{sec:seven} proves $q=7$.
 
 Signs are arbitrary, so the theorem also covers $A^3-B^5=\pm 2^n$.
 In the language of \eqref{eq:gfe} it says that no primitive solution of signature $(3,5,r)$, for any $r\ge 2$, has $z$ equal to a power of $2$ (up to sign), apart from the trivial $1+1=2$.
@@ -241,16 +243,64 @@ For $k\ge1$ the first is strictly the smallest, so the determinant has valuation
 Combine Section~\ref{sec:known}, Proposition~\ref{prop:reduce} and Proposition~\ref{prop:disc}.
 \end{proof}
 
+
+\section{The case $q=7$}\label{sec:seven}
+
+The argument is parallel; we record the data.
+
+\subsection*{Known cases}
+If $3\mid n$ we get $x^3+y^3=z^7$, excluded by \cite[Theorem~1.1]{BBF} (which covers all exponents $3\le p\le 10^9$).
+If $7\mid n$ we get $x^7+y^7=z^3$, excluded by Darmon--Merel \cite{DM}.
+
+\subsection*{Descent}
+Let $F_7=\Q(\psi)$, $\psi^7=2$. Then $\OO_{F_7}=\Z[\psi]$ (Eisenstein at $2$ and, after translation, at $7$), the Minkowski bound is $<92$, and the $21$ prime ideals of norm $\le 91$ are principal with explicit generators, so $h(F_7)=1$.
+The units $U_1=1+\psi-\psi^4$, $U_2=-1-\psi^4-\psi^5-\psi^6$, $U_3=-1+\psi-\psi^3-\psi^6$ have norm $\pm1$, and no nontrivial product $U_1^aU_2^bU_3^c$ is a cube modulo $9$, so they generate $\OO_{F_7}^\times$ modulo cubes; $\varepsilon=\theta-1$ generates $\OO_{F_3}^\times$ modulo seventh powers (test modulo $49$).
+Since $2^2\not\equiv1\pmod 9$ and $2^6\not\equiv1\pmod{49}$, we have $3\nmid B$ and $7\nmid A$ when $\gcd(n,21)=1$, and as before
+\[
+\theta^s-x=\varepsilon^e(\beta/2^k)^7,\qquad \psi^s-y=U_1^aU_2^bU_3^c(\gamma/2^k)^3,
+\]
+with $n=21k+s$, $x=A/2^{7k}$, $y=B/2^{3k}$ and $189$ labels.
+The sieve modulo $9$ and $49$ leaves only $s\in\{1,11\}$; for $s=11$ the only surviving cubic label $e=2$ is excluded modulo $43$, where $T^3-2$ splits completely.
+For $s=1$ the single surviving label $(1,1,2,0)$ is that of $(1,1)$.
+Hence $n=21k+1$ with $k\ge1$, and $(x,y)$ is a point of $C_7:x^3+y^7=2$ with $v_2(y^2/x)=k$.
+
+\subsection*{Rank}
+$C_7$ has genus $6$. The $(1-\zeta_3)$-descent uses $L=\Q(\zeta_3,\sqrt[7]2)$ of degree $14$, with $h(L)=1$ (certified), trivial $S$-class group for $S=\{2,3,7\}$, $\dim L(S,3)=12$ and a norm map of rank $5$.
+At the prime above $3$, $T^7-2$ has factors of degree $1$ and $6$, so the local image has dimension $1+6=7$.
+Note that points of degree $1$ and points over the unramified quadratic and cubic extensions of $K_3$ span only a $6$-dimensional subspace; the seventh direction comes from points over ramified extensions of $K_3$.
+With the full local image the Selmer bound is $2$, so $\operatorname{rank}J(C_7)(\Q)\le 2$.
+
+The identity
+\[
+(y^2+y+2)^3+y^7-2=(y^3+2y^2+2y+2)(y^4-y^3+3y^2+3y+3)
+\]
+gives a rational divisor $D'=R_1+\dots+R_4-4\infty$ supported on the points $(y^2+y+2,y)$ with $y$ a root of the quartic factor.
+The quartic is $\Phi_5$ modulo $2$, so these points have unit coordinates and lie in the residue disc of $\infty$.
+(The cubic factor is Eisenstein at $2$ and its points do not lie in that disc.)
+
+\subsection*{Chabauty}
+With $T=y^2/x$, $z=1/y$ one has $z=-T^3h$, $h=1+2T^{21}h^7$, and the holomorphic differentials $x^iy^j\,dx/y^6$ ($7i+3j\le 11$) become $T^{d-1}c_d(2T^{21})\,dT$ with $d\in\{1,2,4,5,8,11\}$ and $c_d(0)=\pm7$.
+Over $\Q_2(2^{1/21})$ the curve becomes $X^3+Y^7=1$ with good reduction.
+For $P=(1,1)-\infty$ and $D'$ one finds
+\[
+v_2(\log P)=(-2,-1,-2,0,-3,-3),\qquad v_2(\log D')=(2,0,0,2,-1,-1),
+\]
+and the minors satisfy $v_2(M_{12})=v_2(M_{14})=-2$, $v_2(M_{15})=0$, $v_2(M_{45})=2$.
+So $\operatorname{rank}J(C_7)(\Q)=2$.
+For a rational point $Q$ with $k=v_2(T(Q))\ge1$, the determinant on rows $(1,4,5)$ has terms of valuations $k+2$, $4k-2$, $5k-2$; the minimum is unique for every $k\ge1$ (it is $2$ for $k=1$ and $k+2$ for $k\ge2$).
+This contradiction proves Theorem~\ref{thm:main} for $q=7$.
+
 \section{Computations}\label{sec:comp}
 All scripts are in the repository \url{https://github.com/chromealex/hodge}, branches \texttt{feature/beal-search} (directory \texttt{beal-search}) and \texttt{main} (directory \texttt{verification/proofs-review}).
 \begin{itemize}
 \item Class numbers, units and the 45-label sieve: \texttt{verifyAR44.mjs}; independent re-implementation \texttt{beal\_ar42\_ar44\_sieve\_check.py}.
 \item Descent bound $\operatorname{rank}J(\Q)\le2$: \texttt{PROOF-AR40.md}, \texttt{PROOF-AR40-INDEPENDENT.md}; independent PARI checks \texttt{beal\_ar40\_descent\_check.py} and \texttt{dyadic37/desc37.py}.
 \item Logarithms and minors: \texttt{verifyAR43.mjs}; independent recomputation \texttt{beal\_ar43\_logs.py}.
+\item Case $q=7$: \texttt{verifyAR45.mjs} (class number, units, sieve) and \texttt{dyadic37/} (descent \texttt{desc37.py}, logarithms \texttt{logs37q.py}); independent re-implementations in \texttt{verification/proofs-review/}.
 \end{itemize}
 
 \section{Outlook}
-The same method reduces $A^3+B^7=2^n$ to a single twist $x^3+y^7=2$ of genus $6$; finishing it requires a rank bound and a second explicit divisor.
+The method applies to $A^3+B^q=2^n$ for other primes $q$: one needs the class group and units of $\Q(\sqrt[q]2)$, a sieve that isolates the twists, a $(1-\zeta_3)$-descent over $\Q(\zeta_3,\sqrt[q]2)$, and enough explicit divisors in the residue disc at infinity.
 
 \begin{thebibliography}{99}
 \bibitem{BBF} M.~A. Bennett, C.~Bruni, N.~Freitas, \emph{Sums of two cubes as twisted perfect powers, revisited}, Algebra Number Theory 12 (2018), 959--999.
