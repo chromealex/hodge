@@ -8,6 +8,8 @@ from close_pieces import piece_chars
 from linear_var import invariants
 from fibre_chars import coord_chars
 from fib_hodge import rref, canon, unc
+import os
+ALLW = os.environ.get('ALLW') == '1'
 def series(ws, chis, N, tmax, M2, M3, d):
     S = {(0, canon([0] * N, M2, M3)): 1}
     def add(c, chi, j): return canon([a + j * x for a, x in zip(unc(c), chi)], M2, M3)
@@ -27,14 +29,14 @@ def series(ws, chis, N, tmax, M2, M3, d):
     return S
 def fp_pairs(b, cols, gm, N):
     inv = invariants(b, cols); W = [w for w, _ in inv]; ch, cons = coord_chars(b, cols, N)
-    xs = [j for j in range(len(W)) if W[j] == 1]; m = N - 2
+    m = N - 2
     good = []
-    for i0 in xs:
-        for i1 in xs:
-            if i1 <= i0: continue
+    for i0 in range(len(W)):
+        for i1 in range(len(W)):
+            if i1 <= i0 or W[i0] != W[i1] or (W[i0] != 1 and not ALLW): continue
             gens = [list(mm) + [0] * (N - len(mm)) for mm in gm] + cons + [[1] * N] + [[p - q for p, q in zip(ch[i1], ch[i0])]]
             M2, M3 = rref(gens, 2), rref(gens, 3)
-            fw = [1] + [W[j] for j in range(len(W)) if j not in (i0, i1)]
+            fw = [W[i0]] + [W[j] for j in range(len(W)) if j not in (i0, i1)]
             fc = [ch[i0]] + [ch[j] for j in range(len(W)) if j not in (i0, i1)]
             n = len(fw) - 2; sw = sum(fw); tot = [sum(c[i] for c in fc) for i in range(N)]
             S = series(fw, fc, N, (n + 1) * 6 - sw, M2, M3, 6)
