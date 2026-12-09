@@ -3106,3 +3106,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR74 — Signed rectangle hyperelliptic descent and exact recovery
 
 **Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** Mixed signed rectangle yields norm-one Cayley model of genus q-1 over degree pr(p-1)(r-1)/4 field. With rational scale recovery and both marginal norm power tests it is equivalent to the actual global q-power condition. Injection into normal closure proved even when q divides its relative degree. Compatible mixed class with q<pr excludes zero-scale boundary points. Classical generalized Fermat and hyperelliptic descent credited; no novelty claimed for fixed-signature finiteness. GP model generator unexecuted, no compatible representative or rational points determined. See PROOF-AR74.md.
+
+
+## Candidate AR75 — Universal Dickson quotients and mixed reflection obstruction
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** For q<pr and a compatible AR74 class, h/mu is not a qth power by the translation norm. The natural reflection requires a degree-q extension; two genus-(q-1)/2 universal Dickson quotient equations have coefficients independent of cores and nu, with maps descending to the degree-q field F'. Actual rectangle points give quotient x of exact degree q over F. Classical dihedral quotient and isogeny theory credited. No universal rank estimate, actual compatible class or arithmetic points computed. See PROOF-AR75.md.
