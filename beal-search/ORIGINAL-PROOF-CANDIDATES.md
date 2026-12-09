@@ -3126,3 +3126,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR78 — Universal wild relative discriminant and Kummer-sector conductors
 
 **Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** Exact singular degree-q point-field discriminant at q via universal polynomial gcd weights; (3,5,11) gives exponent330 for all common scalars, independently checked by direct cyclotomic powers. Kummer conductor over cyclotomic local field 2 or0; tame good rank-two sector conductor 2 or0. Classical different, conductor and base-change theory credited. No universal motive inertia computation at q or functional equation obstruction, no Beal proof. See PROOF-AR78.md.
+
+
+## Candidate AR79 — Two-cluster wild inertia and scalar-sensitive sector conductors
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** At q two odd clusters give compact-type tails and an explicit labelled inertia decomposition; each sector has conductor 2+m depending on the two branch Kummer classes. Universal gcd weights at (3,5,11) separate lambda=7 from other scalars by q-primary conductor norm. Standard hyperelliptic cluster theory and local conductor theory credited. No global L-function, epsilon factor or contradiction, no Beal proof. See PROOF-AR79.md.
