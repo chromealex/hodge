@@ -1,0 +1,63 @@
+PARI stack size set to 4000000000 bytes, maximum size set to 4000002048
+symbol scale 2
+61 131 delta 2 Rm 1 Ri 2 ratio_m 2 ratio_i 1
+61 421 delta 1 Rm 3 Ri 4 ratio_m 2 ratio_i 4
+61 461 delta 1 Rm 3 Ri 4 ratio_m 2 ratio_i 4
+61 661 delta 4 Rm 2 Ri 4 ratio_m 2 ratio_i 1
+61 701 delta 0 Rm 0 Ri 0 ratio_m None ratio_i None
+61 751 delta 0 Rm 0 Ri 0 ratio_m None ratio_i None
+61 911 delta 0 Rm 0 Ri 0 ratio_m None ratio_i None
+61 1031 delta 0 Rm 0 Ri 0 ratio_m None ratio_i None
+61 1471 delta 1 Rm 3 Ri 4 ratio_m 2 ratio_i 4
+61 1571 delta 4 Rm 2 Ri 1 ratio_m 2 ratio_i 4
+61 1601 delta 1 Rm 3 Ri 4 ratio_m 2 ratio_i 4
+61 1861 delta 4 Rm 2 Ri 1 ratio_m 2 ratio_i 4
+61 2111 delta 4 Rm 2 Ri 3 ratio_m 2 ratio_i 3
+61 2221 delta 3 Rm 4 Ri 2 ratio_m 2 ratio_i 4
+61 2531 delta 4 Rm 2 Ri 4 ratio_m 2 ratio_i 1
+61 2731 delta 2 Rm 1 Ri 3 ratio_m 2 ratio_i 4
+61 2801 delta 2 Rm 1 Ri 4 ratio_m 2 ratio_i 3
+61 3181 delta 3 Rm 4 Ri 2 ratio_m 2 ratio_i 4
+61 3491 delta 2 Rm 1 Ri 1 ratio_m 2 ratio_i 2
+61 3571 delta 3 Rm 4 Ri 3 ratio_m 2 ratio_i 1
+61 3631 delta 4 Rm 2 Ri 2 ratio_m 2 ratio_i 2
+61 3701 delta 2 Rm 1 Ri 3 ratio_m 2 ratio_i 4
+61 4021 delta 3 Rm 4 Ri 2 ratio_m 2 ratio_i 4
+61 4091 delta 0 Rm 0 Ri 0 ratio_m None ratio_i None
+61 4481 delta 0 Rm 0 Ri 0 ratio_m None ratio_i None
+61 4561 delta 0 Rm 0 Ri 0 ratio_m None ratio_i None
+61 4691 delta 2 Rm 1 Ri 2 ratio_m 2 ratio_i 1
+61 4751 delta 1 Rm 3 Ri 3 ratio_m 2 ratio_i 2
+61 4861 delta 2 Rm 1 Ri 3 ratio_m 2 ratio_i 4
+61 5471 delta 0 Rm 0 Ri 0 ratio_m None ratio_i None
+61 6301 delta 1 Rm 3 Ri 1 ratio_m 2 ratio_i 1
+61 6491 delta 2 Rm 1 Ri 3 ratio_m 2 ratio_i 4
+61 6551 delta 2 Rm 1 Ri 3 ratio_m 2 ratio_i 4
+131 421 delta 4 Rm 2 Ri 2 ratio_m 2 ratio_i 2
+131 461 delta 4 Rm 2 Ri 2 ratio_m 2 ratio_i 2
+131 661 delta 1 Rm 3 Ri 2 ratio_m 2 ratio_i 3
+131 701 delta 3 Rm 4 Ri 3 ratio_m 2 ratio_i 1
+131 751 delta 4 Rm 2 Ri 2 ratio_m 2 ratio_i 2
+131 911 delta 3 Rm 4 Ri 4 ratio_m 2 ratio_i 2
+131 1031 delta 3 Rm 4 Ri 2 ratio_m 2 ratio_i 4
+131 1471 delta 1 Rm 3 Ri 3 ratio_m 2 ratio_i 2
+131 1571 delta 4 Rm 2 Ri 2 ratio_m 2 ratio_i 2
+131 1601 delta 0 Rm 0 Ri 0 ratio_m None ratio_i None
+131 1861 delta 0 Rm 0 Ri 0 ratio_m None ratio_i None
+131 2111 delta 4 Rm 2 Ri 1 ratio_m 2 ratio_i 4
+131 2221 delta 0 Rm 0 Ri 0 ratio_m None ratio_i None
+131 2531 delta 1 Rm 3 Ri 2 ratio_m 2 ratio_i 3
+131 2731 delta 0 Rm 0 Ri 0 ratio_m None ratio_i None
+131 2801 delta 3 Rm 4 Ri 2 ratio_m 2 ratio_i 4
+421 461 delta 3 Rm 4 Ri 1 ratio_m 2 ratio_i 3
+421 661 delta 2 Rm 1 Ri 1 ratio_m 2 ratio_i 2
+421 701 delta 4 Rm 2 Ri 1 ratio_m 2 ratio_i 4
+421 751 delta 2 Rm 1 Ri 4 ratio_m 2 ratio_i 3
+421 911 delta 4 Rm 2 Ri 3 ratio_m 2 ratio_i 3
+461 661 delta 0 Rm 0 Ri 0 ratio_m None ratio_i None
+461 701 delta 4 Rm 2 Ri 1 ratio_m 2 ratio_i 4
+461 751 delta 2 Rm 1 Ri 4 ratio_m 2 ratio_i 3
+N 433 p 5 pairs 57
+delta=0 & R=0: 13  delta=0,R!=0: 0  delta!=0,R=0: 0
+ratios m: Counter({2: 44})
+ratios inv: Counter({4: 19, 2: 10, 3: 8, 1: 7})

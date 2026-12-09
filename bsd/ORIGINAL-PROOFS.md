@@ -5591,3 +5591,17 @@ Files: bsd/heat-bad17-analytic-product.py, bsd/heat-bad17-unit-places-check.mjs,
 - Equivalence: the nonvanishing form (T^≠) for all p ⟺ Sha(E34)[p]=0 for all p ∉ {2,3,17}, i.e. the hard part of BSD. No weaker statement that still gives finiteness exists (all-or-nothing in q). (T) itself lies between finiteness and ETNC (Burns: Mazur–Tate refined ⟸ ETNC).
 - Proved special case (conditional on audited preprint): (T_q) mod p for **every q** and every prime 5≤p<26000, p≠17; hence Sha(E34)[p]=0 for these p (plus 583 primes up to 74,869). Census: 2C≡1 mod p in all rows, 0 exceptions. Extends the conditional bound p≤5000 of HEAT-041.
 - New lead: |θ_χ(τ_q)|^2 ∝ L(E,χ,1) and θ_1(τ_q)=0, so the Mazur–Tate element factors as Θ_q·Θ_q^ι. Then S_q ∝ -(first tame derivative of one CM theta value)^2. Layer 4 becomes a **rank-1-type** tame identity over Q(i) (a tame Coates–Wiles / Rubin formula linking DΘ_q to log V_q), in the spirit of the Rodriguez-Villegas–Zagier square roots of central values. Not yet tested.
+
+---
+
+## ML-001. Missing lemma for rank 2: Kurihara–Tate identity KMT2 (and KMT1 for CM); gap in HEAT-048
+
+**Status:** conjecture with numerical evidence + conditional reduction (proof sketch, Lemma C′ unchecked) + error report on HEAT-048. Details: [missing-lemma/README.md](missing-lemma/README.md). Not externally verified.
+
+- **KMT2 (candidate missing lemma).** E/Q rank 2, basis P1,P2; l1,l2 Kurihara primes for p (l ≡ 1, a_l ≡ 2 mod p, v_p(#E(F_l))=1). B_l(P,Q) = log t_p(m·P̄, Q̄) (Tate pairing, m = #E(F_l)/p). Then δ̃_{l1l2} ≡ u_E·[B1(P1,P1)B2(P2,P2)+B1(P2,P2)B2(P1,P1)−2B1(P1,P2)B2(P1,P2)] (mod p), with ONE u_E = c∞·Tam·#Sha/#tors² for all p. RHS = κ1κ2·det[α_{l_i}(P_j)]².
+- **KMT1 (single prime, E(F_l)[p^∞]=(Z/p)²; applies to CM E34).** Σ[a/l]^+log(a)² ≡ −2·c∞·Tam·#Sha/#tors² · (log e_p(mP1,mP2))²/m² (mod p), m = #E(F_l)/p².
+- **Numerics (own PARI code kmt2.py/kmt1.py):** KMT2 on 389a1, 433a1, 446d1, p = 3…13: ~400 pairs, 0 failures, 0 one-sided zeros, ratio constant in p and equal to the BSD number. KMT1 on 389a1, 433a1, 446d1, E34, p = 3…13: ~470 primes, 0 failures (normalisation 1/m² fitted on E34 at p=5,7, then confirmed as prediction on the other curves and primes).
+- **Conditional reduction:** KMT2 + Kim 2203.12159 (ord δ̃ = cork Sel, length Sel_div = ∂^(2)−∂^(∞)) + Lemma C′ (Chebotarev/Bashmakov, sketch) ⟹ Sha(E)[p^∞]=0 for all but finitely many p (non-CM rank 2 with known points).
+- **Error found in HEAT-048 §3:** its Lemma C (Kurihara pair with I, j, R12 ≢ 0 mod p) is impossible, since I·j = #E(F_l1)#E(F_l2) ≡ 0 mod p for Kurihara primes; at Kurihara pairs both sides of MT2_comp vanish mod p, so MT2_comp carries no information on δ̃ there and the HEAT-048 Proposition does not follow. KMT2 is the non-degenerate replacement.
+- **Bridges:** Tate–Milne trace-formula mechanism (cork Sel ≤ ord L for all ℓ at once) is the only known "all p at once" mechanism; KMT2's single constant u_E is its numerical substitute over Q. Yun–Zhang: no Sht² over Spec Z; only heuristic. BKS 2103.11535: BSD + generalized Perrin-Riou ⟹ MT, so KMT2 is (plausibly) a known-conjecture consequence; no proof for any curve.
+- **Novelty:** formula δ̃ ≡ u·det²(Tate pairing) not found in Kim, Castella–Sano, BKS, Alencar, Bohle (searched 2026-12-09); likely implied by MT/BKS formalism + Bertolini–Darmon derived heights. New: explicit computable form, census, corrected reduction. No priority claimed for the idea.

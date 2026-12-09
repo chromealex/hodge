@@ -1,0 +1,31 @@
+PARI stack size set to 4000000000 bytes, maximum size set to 4000002048
+symbol scale 1
+71 113 delta 3 Rm 6 Ri 2 ratio_m 4 ratio_i 5
+71 463 delta 3 Rm 6 Ri 5 ratio_m 4 ratio_i 2
+71 701 delta 1 Rm 2 Ri 1 ratio_m 4 ratio_i 1
+71 1093 delta 6 Rm 5 Ri 5 ratio_m 4 ratio_i 4
+71 1303 delta 4 Rm 1 Ri 6 ratio_m 4 ratio_i 3
+71 2423 delta 5 Rm 3 Ri 4 ratio_m 4 ratio_i 3
+71 2843 delta 3 Rm 6 Ri 6 ratio_m 4 ratio_i 4
+71 3767 delta 4 Rm 1 Ri 3 ratio_m 4 ratio_i 6
+71 4943 delta 4 Rm 1 Ri 3 ratio_m 4 ratio_i 6
+71 5153 delta 5 Rm 3 Ri 5 ratio_m 4 ratio_i 1
+71 5279 delta 6 Rm 5 Ri 4 ratio_m 4 ratio_i 5
+71 5741 delta 6 Rm 5 Ri 2 ratio_m 4 ratio_i 3
+71 5867 delta 2 Rm 4 Ri 6 ratio_m 4 ratio_i 5
+71 6343 delta 3 Rm 6 Ri 3 ratio_m 4 ratio_i 1
+71 6833 delta 0 Rm 0 Ri 0 ratio_m None ratio_i None
+71 7057 delta 2 Rm 4 Ri 4 ratio_m 4 ratio_i 4
+71 7589 delta 0 Rm 0 Ri 0 ratio_m None ratio_i None
+71 9157 delta 4 Rm 1 Ri 2 ratio_m 4 ratio_i 2
+71 9871 delta 3 Rm 6 Ri 5 ratio_m 4 ratio_i 2
+71 10781 delta 4 Rm 1 Ri 4 ratio_m 4 ratio_i 1
+71 11257 delta 4 Rm 1 Ri 6 ratio_m 4 ratio_i 3
+71 11383 delta 4 Rm 1 Ri 1 ratio_m 4 ratio_i 4
+71 11579 delta 1 Rm 2 Ri 1 ratio_m 4 ratio_i 1
+71 11593 delta 1 Rm 2 Ri 5 ratio_m 4 ratio_i 3
+71 11831 delta 3 Rm 6 Ri 3 ratio_m 4 ratio_i 1
+N 446 p 7 pairs 25
+delta=0 & R=0: 2  delta=0,R!=0: 0  delta!=0,R=0: 0
+ratios m: Counter({4: 23})
+ratios inv: Counter({1: 6, 3: 5, 4: 4, 5: 3, 2: 3, 6: 2})

@@ -1,0 +1,14 @@
+PARI stack size set to 4000000000 bytes, maximum size set to 4000002048
+symbol scale 1
+397 991 delta 1 Rm 6 Ri 4 ratio_m 2 ratio_i 3
+397 1321 delta 9 Rm 10 Ri 1 ratio_m 2 ratio_i 9
+397 2113 delta 3 Rm 7 Ri 4 ratio_m 2 ratio_i 9
+397 3389 delta 4 Rm 2 Ri 5 ratio_m 2 ratio_i 3
+397 3433 delta 7 Rm 9 Ri 3 ratio_m 2 ratio_i 6
+397 4643 delta 5 Rm 8 Ri 2 ratio_m 2 ratio_i 8
+397 5501 delta 10 Rm 5 Ri 5 ratio_m 2 ratio_i 2
+397 6029 delta 2 Rm 1 Ri 7 ratio_m 2 ratio_i 5
+N 389 p 11 pairs 8
+delta=0 & R=0: 0  delta=0,R!=0: 0  delta!=0,R=0: 0
+ratios m: Counter({2: 8})
+ratios inv: Counter({3: 2, 9: 2, 6: 1, 8: 1, 2: 1, 5: 1})

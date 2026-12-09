@@ -1,0 +1,6 @@
+PARI stack size set to 4000000000 bytes, maximum size set to 4000002048
+symbol scale 1 points [[2, 0], [1, 0]]
+15269 delta1 0 delta2 3 det 1 B [[8, 5], [3, 0]] ratio 3
+N 446 p 11 primes 1 delta1!=0: 0 asym B: 1
+delta2=0&det=0: 0 delta2=0,det!=0: 0 delta2!=0,det=0: 0
+ratios: Counter({3: 1})
