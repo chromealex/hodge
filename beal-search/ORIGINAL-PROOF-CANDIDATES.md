@@ -3016,3 +3016,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR54 — Degree-pr mixed virtual-unit regulator certificate
 
 **Status: PRIORITY UNRESOLVED.** Explicit mixed gamma, commuting norm projections, degree-pr simultaneous local defect/unit-image test and specific mixed ideal-class obstruction, with full mixed class representation over L on nonmembership. Classical virtual-unit exact sequence and Dirichlet theorem credited. Conditional candidate test only; no actual class groups computed, no signature excluded, no Beal proof. See PROOF-AR54.md.
+
+
+## Candidate AR55 — Fixed-core infinite-family congruence certificate
+
+**Status: PRIORITY UNRESOLVED.** Scale-invariant mixed virtual unit depends locally only on a/c mod q², enabling a single certified field computation to test infinite base families. Full virtual-unit image includes q-class lifts; local equation alone allows every eligible ratio after adjusting scale. Classical arithmetic inputs credited. GP implementation unexecuted, no actual family exclusion yet, no Beal proof. See PROOF-AR55.md.
