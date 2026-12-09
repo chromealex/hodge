@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-11-COARSE-SKELETON-HAAR-AND-LOW-ENERGY.md](QM-11-COARSE-SKELETON-HAAR-AND-LOW-ENERGY.md) proves actual unsmeared straight coarse-skeleton conditional product Haar convergence along logarithmic tuning, including overlapping and nested loop words as pushforwards. For normalized fine block states of energy h their coarse marginal TV is <=sqrt(h)+eps/2. Artificial coarse heat-bath gap is not a fine physical gap. 450 geometry/Q8 controls PASS; no continuum gate closure.
+
 [QM-10-GOOD-BOUNDARY-GAUSSIAN-OBSTRUCTION.md](QM-10-GOOD-BOUNDARY-GAUSSIAN-OBSTRUCTION.md) constructs actual QM-9 good boundary configurations approaching identity and gives a variational upper bound 8/n^2 for the local Wilson block gap in the ordered limit beta->infinity at fixed fine box, then b->infinity. This excludes a coupling-independent gap inference from microscopic witnesses, NOT the logarithmically tuned physical trajectory. 50 checks PASS; no continuum gate closure.
 
 [QM-9-NONABELIAN-BOUNDARY-WITNESSES.md](QM-9-NONABELIAN-BOUNDARY-WITNESSES.md) proves a uniform conditional SU(2) commutator small-ball bound at t=O(1/beta) and the QM-8 bad-energy estimate for a specified class of exterior events using n^3 actual Markov-blanket witness blocks. At n=50 and chosen threshold delta<=0.002496; the good-fibre local gap remains open. U(1) has identically trivial commutators. 2485 model/analytic sanity checks PASS; no continuum gate closure.
