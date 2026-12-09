@@ -1,0 +1,87 @@
+{
+  "status": "PASS_EXPLICIT_WEIGHT_SEPARATION",
+  "checks": 5862,
+  "rows": [
+    {
+      "rankBound": 0,
+      "orders": [
+        1
+      ],
+      "weightExceptionalPrimes": [
+        2,
+        3
+      ]
+    },
+    {
+      "rankBound": 1,
+      "orders": [
+        1,
+        2
+      ],
+      "weightExceptionalPrimes": [
+        2,
+        3
+      ]
+    },
+    {
+      "rankBound": 2,
+      "orders": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "weightExceptionalPrimes": [
+        2,
+        3,
+        5,
+        7,
+        13
+      ]
+    },
+    {
+      "rankBound": 3,
+      "orders": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "weightExceptionalPrimes": [
+        2,
+        3,
+        5,
+        7,
+        13
+      ]
+    },
+    {
+      "rankBound": 4,
+      "orders": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12
+      ],
+      "weightExceptionalPrimes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        41,
+        61,
+        73
+      ]
+    }
+  ],
+  "scope": "Weight separation only; Faltings–Zarhin exceptions for general abelian factors are not computed."
+}

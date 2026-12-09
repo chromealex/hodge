@@ -6732,3 +6732,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## Strict symplectic residual lifts and explicit abelian-surface obstruction
 
 **Status:** strict classes admit normalized GSp4 residual representations with finite-flat local module at p; pure abelian-surface realization with good reduction at 3 impossible for p>=11 already by Weil bounds, even for known point classes. Exact algebra/Weil tests PASS. No global class-rank bound or new primary closure. Classical cohomology and local theory; specialized construction priority unverified. [Proof and handoff](theory-heat-symplectic-strict-lift.md).
+
+
+---
+
+## Bounded mixed 1-motive subquotients and uniform point-Kummer restriction
+
+**Status:** uniform finite-exception theorem for bounded torsion-free Deligne 1-motives with fixed good-reduction support on abelian parts, allowing arbitrary subquotients; unconditional unrestricted-dimension result for split lattice/torus and powers of E. Only realizable extension classes shown to be point classes; universal realization remains unproved. Explicit weight checks PASS, full exceptional set not computed, no new primary closure. Faltings–Zarhin and standard Kummer theory prior art; specialized extraction novelty unverified. [Proof and handoff](theory-heat-mixed-one-motive-realization.md).
