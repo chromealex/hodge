@@ -11,7 +11,7 @@ from quadric_bundle import qb_mask
 st = Setting(6, 8)
 D = pickle.load(open(sys.argv[1], 'rb'))
 QS = {}
-for f in glob.glob(os.path.join(sys.argv[2], 'qs_cov_*.pkl')):
+for f in glob.glob(os.path.join(sys.argv[2], 'qs*cov_*.pkl')):
     for Sw, cov in pickle.load(open(f, 'rb')):
         QS[frozenset(Sw)] = set(tuple(c) for c in cov)
 index = {tuple(int(x) for x in a): i for i, a in enumerate(st.C)}
