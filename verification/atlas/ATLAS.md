@@ -41,6 +41,21 @@ Combining all the sources gives the catalog 48993/49081, 219/221 families:
 
 The two open families are not among the 72 components (they have T1 > S). For the 2 components with S != M, the coverage was recomputed on the saturated family Phi_S itself, and all 188 classes are covered there too. So **all 72 components are fully covered: the Hodge conjecture holds for the very general member of 72 special subvarieties (Hodge-locus components through Fermat) of the moduli of sextic fourfolds**, including the Dwork pencil and the 2- and 3-parameter families. This assumes the standing assumptions and the independent review of e16a1ff. The table below predates this update.
 
+## Completeness of the monomial part (`completeness.py`, 921d9fc)
+
+**Theorem (finite check).** The monomial components through Fermat are exactly 123 up to S6. Here a monomial component means a Hodge-locus component Z through the Fermat point that is smooth there and equals GL.Phi_S near Fermat for a monomial set S.
+
+**Proof.**
+1. For such Z, P = P(S) is the set of classes persistent on Z. Z is smooth with tangent span(S) + J_6, which equals T(HL(P)), so S = T1(P).
+2. P(S) depends only on L = <S> mod 6. So Z is determined by a subgroup L of G = {g in (Z/6)^6 : sum g = 0} with P(L) != {}, S(L) := T1(P(L)) and <S(L)> = L.
+3. Conversely, every such L gives a component, by the ATLAS criterion.
+4. G = H2 + H3 (CRT). There are 374 subspaces of H2 and 2664 of H3, and all pairs were enumerated: 112 s on 10 cores.
+5. The result is exactly the 123 components of STRUCTURE-C, with the same |P| for each. By |S|: 1:4, 2:10, 3:18, 4:19, 5:14, 6:18, 7:15, 8:8, 9:4, 10:7, 11:2, 14:3, 15:1.
+
+**Scope.** This does not cover:
+- monomial families at which the Hodge locus is singular at Fermat (T1 > S: possibly components of a reducible or curved locus, see the formal-curve runs);
+- non-monomial components, such as sextics containing a plane (STRUCTURE-C §4).
+
 ## Honest limits
 
 - These components are deep in the stratification: dimension 1–7 modulo GL, out of 426 moduli. The atlas also needs the large (top) components and every layer in between.
