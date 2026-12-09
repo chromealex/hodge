@@ -56,6 +56,40 @@ The two open families are not among the 72 components (they have T1 > S). For th
 - monomial families at which the Hodge locus is singular at Fermat (T1 > S: possibly components of a reducible or curved locus, see the formal-curve runs);
 - non-monomial components, such as sextics containing a plane (STRUCTURE-C §4).
 
+## Role-covered families: HC on every component through Fermat, known or not
+
+**Proposition.** Suppose P = P(M) is the union of the supports of roles. Each role is a Fermat CI surface Z_i with smooth Hodge locus (HL-SMOOTH.md) and support inside P. Let Z be any component of the Hodge locus HL(P) through Fermat: monomial, curved or non-reduced. Then the Hodge conjecture holds for the very general member of Z.
+
+**Proof.**
+1. Each lambda_i = [Z_i] lies in span(P), so it stays Hodge on Z. Since HL(lambda_i) is smooth and equals the CI locus N_i near Fermat, Z_i deforms over Z near Fermat.
+2. The torus mu_6^6 fixes P as a set of characters, so it permutes the components of HL(P) through Fermat. The torus images t.Z_i are again roles with smooth HL and the same support. The span of the t.lambda_i is the span of the supports, which is P.
+3. The very general member of Z has exactly P as its Hodge classes, because Z contains Phi_M near Fermat.
+
+So this needs neither the components nor their completeness. **20 catalog families satisfy it:** 2 smooth components (Dwork, 2-param), 17 with T1 > S (singular or curved locus, see FORMAL.md) and 1 inconsistent family. For the 17, this gives HC on the hidden components that FORMAL.md only detects numerically.
+
+| family | P | type |
+|---|---|---|
+| ((1, 1, 1, 1, 1, 1),) | 1170 | smooth |
+| ((0, 0, 0, 0, 2, 4), (0, 0, 0, 0, 4, 2), (1, 1, 1, 1, 1, 1)) | 360 | T1>S |
+| ((0, 0, 0, 0, 3, 3), (1, 1, 1, 1, 1, 1)) | 672 | smooth |
+| ((0, 0, 0, 1, 1, 4), (0, 0, 0, 2, 2, 2), (0, 0, 0, 3, 3, 0), (0, 0, 1, 1, 1, 3), (0, 0, 1, 2, 2, 1), (0, 0, 2, 0, 0, 4), (0, 0, 2, 1, 1, 2), (0, 0, 2, 2, 2, 0), (0, 0, 3, 0, 0, 3), (0, 0, 3, 1, 1, 1), (0, 0, 4, 0, 0, 2), (0, 0, 4, 1, 1, 0)) | 80 | T1>S |
+| ((0, 0, 0, 0, 3, 3), (0, 0, 0, 1, 1, 4), (0, 0, 0, 1, 4, 1), (0, 0, 0, 2, 2, 2), (0, 0, 0, 3, 0, 3), (0, 0, 0, 3, 3, 0), (0, 0, 0, 4, 1, 1), (0, 2, 2, 0, 1, 1), (0, 2, 2, 2, 0, 0)) | 24 | inconsistent |
+| ((0, 0, 0, 1, 1, 4), (0, 0, 0, 2, 2, 2), (0, 0, 0, 3, 3, 0), (1, 1, 1, 0, 1, 2), (1, 1, 1, 1, 2, 0)) | 48 | T1>S |
+| ((0, 0, 0, 1, 1, 4), (0, 0, 0, 2, 2, 2), (0, 0, 0, 3, 3, 0), (1, 1, 1, 0, 2, 1)) | 48 | T1>S |
+| ((0, 0, 0, 1, 1, 4), (0, 0, 0, 2, 2, 2), (0, 0, 0, 3, 3, 0), (1, 1, 1, 0, 3, 0), (1, 1, 1, 3, 0, 0), (2, 2, 2, 0, 0, 0)) | 96 | T1>S |
+| ((0, 0, 0, 1, 1, 4), (0, 0, 0, 2, 2, 2), (0, 0, 0, 3, 3, 0), (1, 2, 2, 0, 1, 0), (3, 0, 0, 0, 3, 0), (3, 0, 0, 3, 0, 0)) | 32 | T1>S |
+| ((0, 0, 0, 1, 2, 3), (0, 0, 0, 2, 4, 0), (0, 0, 0, 3, 0, 3), (0, 0, 0, 4, 2, 0), (1, 1, 1, 0, 1, 2)) | 48 | T1>S |
+| ((0, 0, 0, 1, 2, 3), (0, 0, 0, 2, 4, 0), (0, 0, 0, 3, 0, 3), (0, 0, 0, 4, 2, 0), (1, 1, 1, 1, 0, 2)) | 48 | T1>S |
+| ((0, 0, 0, 1, 2, 3), (0, 0, 0, 2, 4, 0), (0, 0, 0, 3, 0, 3), (0, 0, 0, 4, 2, 0), (1, 1, 1, 1, 1, 1)) | 48 | T1>S |
+| ((0, 0, 0, 0, 2, 4), (0, 0, 0, 0, 3, 3), (0, 0, 0, 0, 4, 2), (0, 0, 1, 1, 0, 4), (0, 0, 1, 1, 1, 3), (0, 0, 1, 1, 2, 2), (0, 0, 1, 1, 3, 1), (0, 0, 1, 1, 4, 0), (0, 0, 2, 2, 0, 2), (0, 0, 2, 2, 1, 1), (0, 0, 2, 2, 2, 0), (0, 0, 3, 3, 0, 0)) | 80 | T1>S |
+| ((0, 0, 1, 1, 1, 3), (0, 0, 2, 2, 2, 0), (0, 1, 1, 1, 1, 2), (0, 2, 0, 0, 0, 4), (0, 2, 1, 1, 1, 1), (0, 3, 0, 0, 0, 3), (0, 3, 1, 1, 1, 0), (0, 4, 0, 0, 0, 2)) | 78 | T1>S |
+| ((0, 0, 1, 1, 1, 3), (0, 0, 2, 2, 2, 0), (1, 2, 0, 0, 1, 2), (3, 0, 0, 0, 3, 0)) | 20 | T1>S |
+| ((0, 0, 1, 1, 2, 2), (0, 0, 3, 3, 0, 0), (1, 2, 1, 2, 0, 0), (3, 0, 0, 3, 0, 0), (3, 0, 3, 0, 0, 0)) | 28 | T1>S |
+| ((0, 0, 0, 0, 2, 4), (0, 0, 0, 0, 3, 3), (0, 0, 0, 0, 4, 2), (0, 1, 1, 1, 0, 3), (0, 1, 1, 1, 1, 2), (0, 1, 1, 1, 2, 1), (0, 1, 1, 1, 3, 0), (0, 2, 2, 2, 0, 0)) | 78 | T1>S |
+| ((0, 1, 1, 1, 1, 2), (1, 0, 1, 1, 1, 2), (2, 4, 0, 0, 0, 0), (3, 3, 0, 0, 0, 0), (4, 2, 0, 0, 0, 0)) | 108 | T1>S |
+| ((0, 1, 1, 1, 1, 2), (1, 1, 1, 1, 1, 1), (2, 0, 0, 0, 0, 4), (2, 1, 1, 1, 1, 0), (3, 0, 0, 0, 0, 3), (4, 0, 0, 0, 0, 2)) | 312 | T1>S |
+| ((0, 1, 1, 1, 1, 2), (1, 0, 0, 0, 1, 4), (1, 1, 1, 1, 2, 0), (2, 0, 0, 0, 2, 2), (3, 0, 0, 0, 3, 0)) | 48 | T1>S |
+
 ## Honest limits
 
 - These components are deep in the stratification: dimension 1–7 modulo GL, out of 426 moduli. The atlas also needs the large (top) components and every layer in between.

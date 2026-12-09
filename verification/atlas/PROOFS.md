@@ -16,3 +16,10 @@
 
 ## ATL-4. Second-order test detects obstructions (second_order.py)
 - **Status.** Numerical tool, not a proof. It is used only as a heuristic for the T1 > S families.
+
+## ATL-5. Role-covered P: HC on every Hodge-locus component through Fermat (ATLAS.md)
+- **Statement and proof.** See ATLAS.md. Ingredients: smooth HL of each CI type (hl_smooth / Kloosterman Thm 4.14), torus action on HL(P), and the persistent classes of Z being equal to P.
+- **What to check.**
+  - Step 3: the classes persistent on Z equal P(M). Z contains Phi_M, so they lie inside P(M); they contain P(M) by definition.
+  - The torus-image step on a non-monomial Z.
+- **Count.** 20 families.
