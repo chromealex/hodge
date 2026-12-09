@@ -5343,3 +5343,51 @@ Open questions recorded for the next step:
 - Q3. The only SU(2)-specific input is asymptotic freedom. Is there ANY inequality of the form "(running of `g` across scales) => (IR_K)" that is not equivalent to controlling the strong-coupling crossover of audit 230? We have none; this is the Clay problem itself.
 
 No (IR), no mass gap, no gate closure is claimed. No numerical tests were run (none are relevant to these statements).
+
+
+# Addendum (second pass, 2026-12-09): Euclidean Reeh-Schlieder (Theorem E), flat cut-off (Lemma A0 a), Q1 status
+
+Source: IR-WEAKEST-FORM.md sections 7-9. Theorem E: STANDARD / RELATED (assembled from OS II, spectrum-condition analyticity, Reeh-Schlieder; candidate increment = checking it against the exact Challenge.lean test spaces). Lemma A0(a): STANDARD. Q1: OPEN, negative/heuristic notes only. PROOF REVIEW OPEN for all. Corollary B1 is now unconditional relative to the external input.
+
+### 7. Theorem E — Euclidean Reeh–Schlieder for the Sussman test spaces (closes Q2)
+
+**Theorem E.** Let `S` be any family satisfying `WilsonOS.EuclideanAxioms` of Challenge.lean (no clustering needed; this covers the mixture `S` and every component `T xi`). Let `O = (a,b) × B` with `0 < a < b` and `B ⊂ R^3` a nonempty open ball. Let `W(O)` be the separated positive-time tensor words with all supports in `O`, plus the empty word (vacuum). Then `{psi_F : F in W(O)}` is dense in the OS Hilbert space `H` of `S`.
+
+*Inputs (standard, cited, not re-proved).*
+(I1) Osterwalder–Schrader II (CMP 42 (1975) 281, Theorem E→R): Schwinger distributions on the collision-flat space `^0S(R^{4n})` that satisfy E0' (`|S_n(f)| <= sigma_n |f|_{C n}`, `sigma_n <= alpha (n!)^beta`), Euclidean invariance E1, reflection positivity E2 and symmetry E3 are the Schwinger functions of a unique Wightman theory satisfying W0–W3 (clustering is not needed for this part). The reconstructed Wightman Hilbert space is the OS space `H`, the vacuum is `Omega`, and the field polynomial vectors are dense in `H`. Challenge.lean's `growth` is E0' with `sigma_n = c C^n (n!)^s` and seminorm order `k n`; `Flat` is exactly vanishing to infinite order on all coincidences; `euclidean`, `permutation`, `reflectionPositive` are E1–E3.
+(I2) Spectrum condition (Streater–Wightman, PCT, Spin and Statistics and All That, §3.3–3.4): for the Wightman field `phi` there is a vector-valued function `Psi_n(z_1,...,z_n)`, holomorphic in the forward tube `T_n = { z in C^{4n} : Im(z_{k} - z_{k+1}) in V_+ (k<n), Im z_n in V_+ }` (with the convention that `z_n` is the argument of the field acting first on `Omega`), whose boundary value as `Im z -> 0` inside the tube is `phi(x_1)...phi(x_n) Omega` in the sense of vector-valued tempered distributions.
+(I3) OS reconstruction formula (OS I §4 / OS II): for a positive-time test `F` whose support lies in the time-ordered region `t_1 > t_2 > ... > t_n > 0` (Challenge time coordinate = index 3), `psi_F = ∫ F(t, x) Psi_n((i t_1, x_1), ..., (i t_n, x_n)) dt dx`, the integrand being evaluated at Euclidean points, which lie in `T_n` (real spatial parts, imaginary times ordered and positive). This is the statement that Schwinger functions at ordered Euclidean points are the analytic continuation of the Wightman functions, applied with the reflected test `Theta G` on the left for every `G`; since such `psi_G` are dense, the vector identity follows.
+
+*Proof.* Let `chi in H` be orthogonal to all `psi_F`, `F in W(O)`. Fix `n >= 1` and define `h(z) = <chi, Psi_n(z)>`, holomorphic on `T_n`.
+
+Step 1 (vanishing at Euclidean points). Let `O^n_> = { (t,x) in O^n : b > t_1 > ... > t_n > a }`. Tensor products `f_1 ⊗ ... ⊗ f_n` with `f_k in C_c^infinity(O)` and pairwise disjoint time supports, ordered as above, are Separated positive-time words in `W(O)`, and their linear span is dense in `C_c^infinity(O^n_>)` (Stone–Weierstrass on products of disjoint time intervals times spatial boxes, then a partition of unity). By (I3), `∫ F(t,x) h((i t_1,x_1),...,(i t_n,x_n)) dt dx = <chi, psi_F> = 0` for all of them; `h` is continuous at these interior points of the tube, so `h((i t_k, x_k)_k) = 0` for all `(t,x) in O^n_>`.
+
+Step 2 (continuation in time). Fix `x = (x_1..x_n) in B^n`. The function `w -> g_x(w) = h((w_1,x_1),...,(w_n,x_n))`, `w in C^n`, is holomorphic on `D = { Im w_1 > Im w_2 > ... > Im w_n > 0 }` (the slice of `T_n` with real spatial parts: `Im z_k - Im z_{k+1} = (Im w_k - Im w_{k+1}, 0)` lies in `V_+` iff the time part is positive). `D` is a tube over an open convex cone, hence connected. By Step 1, `g_x` vanishes on `{ i t : t in (a,b)^n ordered }`, an open subset of the totally real subspace `i R^n` of `C^n`. A holomorphic function vanishing on a nonempty open subset of a maximal totally real subspace vanishes identically on the connected domain (expand in a power series at an interior point of that set: all coefficients are derivatives along `i R^n`, hence zero). So `g_x ≡ 0` on `D` for every `x in B^n`.
+
+Step 3 (boundary values). For `f in S(R^{4n})` with support in `(R × B)^n`, take the approach direction `eta = (eta_k)` with time components `eta_1 > ... > eta_n > 0` and zero spatial components; `eta` lies in the cone defining `T_n`. By (I2), `<chi, phi(f_1)...phi(f_n) Omega> = lim_{eps -> 0} ∫ f(s,x) h((s_k + i eps eta_k, x_k)_k) ds dx`, and the integrand vanishes identically by Step 2 because the spatial arguments lie in `B`. Hence `chi ⊥ phi(f_1)...phi(f_n) Omega` for all `f_k` supported in the timelike cylinder `Z = R × B`.
+
+Step 4 (Minkowski Reeh–Schlieder). `Z` is open and nonempty, so by the Reeh–Schlieder theorem (Streater–Wightman Thm 4-2; it uses only the spectrum condition, translation covariance and the cyclicity of `Omega` for the full polynomial algebra, all from (I1)–(I2)) the vectors `phi(f_1)...phi(f_n) Omega`, `supp f_k ⊂ Z`, together with `Omega`, are dense in `H`. Thus `chi = 0`. QED.
+
+**Consequence.** Corollary B1 holds without the ERS proviso: for the Sussman input, (IR) is equivalent to (IR_K) on one fixed physical box `K`, for any choice of `K = (a,b) × B_R`, `0 < a < b`, `R > 0`.
+
+### 8. Lemma A0 step (a) in full (cut-off of flat tests)
+
+**Claim.** Let `U ⊂ R^m` be open, `Z = R^m \ U`, and `f` a Schwartz function all of whose derivatives vanish on `Z`. Then there are `f_j in C_c^infinity(U)` with `f_j -> f` in every Schwartz seminorm.
+
+*Proof.* (i) Cut-off at infinity: with `theta in C_c^infinity`, `theta = 1` near 0, `f theta(·/R) -> f` in every Schwartz seminorm as `R -> infinity` (standard; derivatives of `theta(·/R)` are `O(R^{-1})` and supported where `|x| >= R`, where `f` decays faster than any power). So assume `supp f` compact; `f` is still flat on `Z`. If `Z` is empty there is nothing to do.
+(ii) Let `d(x) = dist(x, Z)` and `rho` a regularized distance (Stein, Singular Integrals, Ch. VI §2.1): smooth on `U`, `c_1 d <= rho <= c_2 d`, `|∂^alpha rho| <= B_alpha d^{1-|alpha|}`. Take `eta in C^infinity(R)`, `eta = 0` on `(-infinity, 1]`, `eta = 1` on `[2, infinity)`, and set `f_eps = f · eta(rho/eps)`, extended by 0 on `Z`. Then `f_eps in C_c^infinity(U)` (it vanishes where `rho < eps`, a neighbourhood of `Z` intersected with the compact support).
+(iii) Estimate. `f - f_eps = f (1 - eta(rho/eps))` is supported in `{ d <= 2 eps / c_1 }`. By the chain rule and the bounds on `rho`, on the set `{ eps <= rho <= 2 eps }` (where `d ≈ eps`), `|∂^beta (1 - eta(rho/eps))| <= C_beta eps^{-|beta|}`, and it vanishes elsewhere except where it equals 1 identically. For `x` with `d(x) = delta`, pick `z in Z` with `|x - z| = delta`; all derivatives of `f` vanish at `z`, so Taylor's formula of order `N` along the segment `[z, x]` gives `|∂^gamma f(x)| <= C_{gamma,N} delta^N` with `C_{gamma,N}` depending on `sup |∂^{gamma+kappa} f|`, `|kappa| = N`. By Leibniz, for each multi-index `beta` and each `N`, `sup |∂^beta (f - f_eps)| <= C (eps^N + sum_{gamma<beta} eps^N eps^{-|beta - gamma|}) -> 0` as `eps -> 0` (take `N > |beta|`). The polynomial weights are harmless on the fixed compact support. QED.
+
+With step (a) as stated, Lemma A0 (and so Theorem A) has a complete written proof modulo standard facts (Stone–Weierstrass / Fourier tensor approximation on boxes, Leibniz bound for seminorms of `reflectedProduct`).
+
+### 9. Q1 — is degree <= 2 enough? Status after the second pass
+
+**Not needed for the main chain.** Theorems A, B, E use the full word class (all degrees) and are complete. Q1 would only make the verification target smaller (degree-2 words in one box instead of all words in one box). The lattice side has to control all degrees in any case if Q1 is false.
+
+**What we can say.**
+1. Gaussian / generalized free theories: degree 1 already suffices (Fock energies are additive, so a gap on the one-particle space is a gap everywhere).
+2. Proposition C shows degree 1 is not enough in general.
+3. "Square mechanism". In every model of the form `Phi = sum_j a_j ⊗ b_j` on `H_X ⊗ H_Y` with `X` gapped (all dressed / tensor constructions, including the `Z_3`, `U(1)`-charged, pseudoscalar-with-epsilon-tensor variants we tried), the term `a_j(x) b_j(y)` occurs in `Phi(x) Phi(y)` with the `X`-vacuum coefficient `<a_j(x) a_j(y)>`, which is a positive-definite kernel and cannot vanish for all smearings. So any low `Y`-content of `b_j b_j` is seen at degree 2, and the attempted counterexamples collapse to degree 2. A real field cannot carry a charge that would make its own square neutral-free.
+4. A Lorentz selection rule (a pseudoscalar one-particle amplitude needs four independent 4-vectors, so `<p, 0^- | phi(x_1)...phi(x_k)|0>` vanishes for `k <= 3`) hides *one-particle* states from low degrees. In every Fock-type model, though, their two-particle states are reached at degree 2 by the square mechanism. A counterexample would need a non-Fock theory with low one-particle states and no low two-particle states, which clashes with the expected existence of scattering states.
+
+**Verdict.** Q1 remains OPEN in general. No counterexample is known; a positive answer would need a structural theorem about OS theories, which we do not have. It is recorded as a possible weakening, not an obstacle.
