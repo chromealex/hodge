@@ -46,7 +46,7 @@ Combining the four kernel values in (2)-(3),
 For the reference, use (1) on the two numerator diagonal values and use its upper on the off-diagonal values:
     D(b_(M,even)) >=
         [V_s(beta/2-2 C_beta)-6 log 2+2 log(1-epsilon)]_+.  (5)
-Here [x]_+=max(x,0). In particular for beta>=100 one has beta/2-2 C_beta>=beta/5: at beta=100 use log 100<5 and log 8<3, giving 2 C_beta<33 (the sharper log 8< 2.1 gives <31.2); to avoid the need for a sharper endpoint take beta>=128 instead, where log 128<5, log 8<3 gives 2 C_beta<33<3 beta/10, and the inequality persists since the derivative of (3/10)beta-2 C_beta is 3/10-3/beta>0. We use only the beta>=128 conclusion. Thus along beta->infinity, beta=O(log L) on cubic spatial tori, with epsilon<=1/2, the actual diameters grow at least of order beta V_s, in BOTH the exact and reference neutral-sector kernels.
+Here [x]_+=max(x,0). For beta>=128 one has beta/2-2 C_beta>=beta/5: at beta=128, log 128<5 and log 8<3 give 2 C_beta<33<3 beta/10, and the inequality persists since the derivative of (3/10)beta-2 C_beta is 3/10-3/beta>0. Thus along beta->infinity, beta=O(log L) on cubic spatial tori, with epsilon<=1/2, the actual diameters grow at least of order beta V_s, in BOTH the exact and reference neutral-sector kernels.
 
 ## 4. What this obstruction means and what it does not mean
 
