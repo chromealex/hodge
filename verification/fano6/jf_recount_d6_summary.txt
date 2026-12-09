@@ -1,0 +1,6 @@
+Independent recount of criterion JF and of the union J ∪ QS ∪ JF ∪ QB, sextic sixfolds (d=6, n=8, 771 components),
+2026-12-09, on the Mac (20 processes), repo at ccac42b; components_d6_n8.pkl sha256 matched SHA256SUMS.txt.
+QS per-class sets regenerated with the reviewer's proofs-review/qs_recount_d.py: |P| 2793771, QS 1620824, 0 mismatches (1241 s).
+fano6/jf_recount.py (own JF implementation, compared with k3-quotients/coverage_k3.covered_JK), summed over 20 parts (5 s):
+{'P': 2793771, 'J': 1531471, 'QS': 1620824, 'JF': 2204161, 'JF_ref': 2204161, 'JF_mismatch_comps': 0, 'union': 2584679, 'full': 460, 'missing_QS': 0}
+No 'JF MISMATCH' lines. Logs: Mac /Volumes/KINGSTON/Hodge/fano6-results/jf_recount_d6/.
