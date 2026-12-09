@@ -18,8 +18,14 @@ for q in ('AS1', 'AS2', 'H'):
     assert all(a[4:] == [3, 3, 3, 3] for a in su)
     QL[q] = [tuple(a[:4]) for a in su]
 # factorisation check against Singular for all quad+pair designs
+HL6 = [tuple(a[:6]) for a in S6['HH+P(3,)']]
+assert all(tuple(a[6:]) == (3, 3) for a in S6['HH+P(3,)'])
 for name, su in S6.items():
     parts = name.split('+')
+    if parts[0] == 'HH':
+        t = eval(parts[1][1:]); t = (t,) if isinstance(t, int) else t
+        assert {l + (b, 6 - b) for l in HL6 for b in t} == {tuple(a) for a in su}, name
+        continue
     if len(parts) == 3:
         q = parts[0]; t1 = eval(parts[1][1:]); t2 = eval(parts[2][1:])
         if isinstance(t1, int): t1 = (t1,)
@@ -95,6 +101,27 @@ def with_quads(P):
                     for v, x in zip(Rv, rr): a[v] = x
                     c.add(tuple(a))
     return c
+hh_arr = sorted({tuple(sorted(tuple(l[pi[k]] for k in range(6)) for l in HL6)) for pi in itertools.permutations(range(6))})
+def with_hh(P):
+    c = set()
+    for Hv in itertools.combinations(range(8), 6):
+        Rv = [v for v in range(8) if v not in Hv]
+        proj = {}
+        for a in P:
+            proj.setdefault(tuple(a[v] for v in Hv), set()).add(tuple(a[v] for v in Rv))
+        for L in hh_arr:
+            if not all(l in proj for l in L): continue
+            inter = set.intersection(*[proj[l] for l in L])
+            for t in PATS:
+                R = {(b, 6 - b) for b in t}
+                if R <= inter:
+                    for l in L:
+                        for rr in R:
+                            a = [0] * 8
+                            for v, x in zip(Hv, l): a[v] = x
+                            for v, x in zip(Rv, rr): a[v] = x
+                            c.add(tuple(a))
+    return c
 st = Setting(d, 8)
 D = pickle.load(open(os.path.join(H, '..', '..', 'atlas-general', 'components_d6_n8.pkl'), 'rb'))
 keys = list(D.keys())
@@ -102,7 +129,7 @@ def work(key):
     s, pp, S = D[key]
     Pidx, _ = st.P(S)
     P = {tuple(int(x) for x in st.C[i]) for i in Pidx}
-    c1 = pair_only(P); c2 = with_quads(P)
+    c1 = pair_only(P); c2 = with_quads(P) | with_hh(P)
     return (tuple(map(tuple, S)), len(P), len(c1), len(c1 | c2))
 if __name__ == '__main__':
     start = int(sys.argv[2]) if len(sys.argv) > 2 else 0

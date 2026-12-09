@@ -40,6 +40,15 @@ def quad_block(kind, vs):
         L0 = f"{y0}^2+{y1}^2+{y2}^2"
         U = f"({y0}^6+{y1}^6+{y2}^6-3*{y0}^2*{y1}^2*{y2}^2)/({L0})"
         return [(A1, f"3*({y0}*{y1}*{y2}+{c}*{y3}^3)"), (L0, U)]
+def hh_block(vs):
+    """6-variable Hesse block: u^3+v^3+w^3 = prod L_k + 3uvw with u=y0^2.. ; F6 = L(y0..2)*U + L(y3..5)*U' + 3(m^2 + m'^2),
+    m = y0y1y2, m' = y3y4y5; A1 = m - I m', A2 = L(y0..2), A3 = L(y3..5) (degrees 3, 2, 2)."""
+    y = list(map(X, vs))
+    m1 = f"{y[0]}*{y[1]}*{y[2]}"; m2 = f"{y[3]}*{y[4]}*{y[5]}"
+    L1 = f"{y[0]}^2+{y[1]}^2+{y[2]}^2"; L2 = f"{y[3]}^2+{y[4]}^2+{y[5]}^2"
+    U1 = f"({y[0]}^6+{y[1]}^6+{y[2]}^6-3*{y[0]}^2*{y[1]}^2*{y[2]}^2)/({L1})"
+    U2 = f"({y[3]}^6+{y[4]}^6+{y[5]}^6-3*{y[3]}^2*{y[4]}^2*{y[5]}^2)/({L2})"
+    return [(f"{m1}-{I}*{m2}", f"3*({m1}+{I}*{m2})"), (L1, U1), (L2, U2)]
 def script(eqs):
     As = ','.join(a for a, b in eqs); Bs = ','.join(b for a, b in eqs)
     chk = '+'.join(f"({a})*({b})" for a, b in eqs)
@@ -58,6 +67,8 @@ for qk, qv in quads:
         if quads.index((qk2, qv2)) < quads.index((qk, qv)): continue
         qv2s = tuple(v + 4 for v in qv2)
         designs[f"{qk}+{qk2}"] = quad_block(qk, qv) + quad_block(qk2, qv2s)
+for (pp, T) in PAIRS:
+    designs[f"HH+P{pp}"] = hh_block((0, 1, 2, 3, 4, 5)) + pair_block(6, 7, T)
 out = {}
 for name, eqs in designs.items():
     sres = subprocess.run(["Singular", "-q"], input=script(eqs), capture_output=True, text=True).stdout

@@ -29,11 +29,14 @@ for k, (s, p, S) in items[part::npart]:
         | covered_JK(st, S, Pidx, fano3=True, f4=True)[0]
     P = [tuple(int(x) for x in st.C[i]) for i in Pidx]
     Pset = set(P)
-    ci = C.pair_only(Pset) | C.with_quads(Pset)
+    ci = C.pair_only(Pset) | C.with_quads(Pset) | C.with_hh(Pset)
     cim = np.array([a in ci for a in P])
     un = old | cim
     tot['P'] += len(P); tot['old'] += int(old.sum()); tot['ci'] += int(cim.sum()); tot['union'] += int(un.sum())
     tot['full'] += bool(un.all()); tot['comps'] += 1; tot['residual'] += int((~un).sum())
+    if os.environ.get('DUMP'):
+        with open(os.environ['DUMP'] + f'_part{part}.txt', 'a') as fh:
+            fh.write(' '.join(''.join(map(str, m)) for m in S) + ' : ' + ' '.join(''.join(map(str, a)) for a, u in zip(P, un) if not u) + '\n')
     print('  |P|=%d old=%d ci=%d union=%d  %s' % (len(P), old.sum(), cim.sum(), un.sum(),
           ' '.join(''.join(map(str, m)) for m in S)), flush=True)
 print(f'part {part}/{npart}', tot, '%.0fs' % (time.time() - t0), flush=True)
