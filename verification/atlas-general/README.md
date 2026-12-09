@@ -44,7 +44,7 @@ Subgroups are handled through annihilators L^⊥ ⊂ (Z/d)^n (Euclid over Z, wor
 | 6 | 3 | 9 | 418 | open in general (cubic sixfolds: only partial results, e.g. Movasati–Villaflor arXiv 1902.00831) |
 | 6 | 4 | 183 | 52419 | open in general |
 | 6 | 5 | 9 | 9904 | open in general |
-| 4 | 12 | 180 | | open (coverage running) |
+| 4 | 12 | 180 | 477469 | open; F∪J∪PQ∪FS cover 471359, 151/180 components full (coverage_d12_n6_summary.txt) |
 | 6 | 6 | 771 | | open |
 | 6 | 7 | 4 | | open |
 
