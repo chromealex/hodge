@@ -6832,3 +6832,9 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-14 — arbitrary line-pencil obstruction and quadratic branch matching
 
 **Status:** no triple of rational reparameterizations of line pencils of any degree satisfies the generic Legendre square relation. At least four odd branch lines are required per pencil; if exactly four, their cross-ratio is constant by a genus-one isogeny to E34. Parity geometry contradicts this. A reduced genuinely quadratic pencil must have a smooth marked conic, so at least two such quadratics with a shared smooth marked conic are necessary in the degree-at-most-two ansatz. Exact determinant and five nonconstant ratio checks PASS. Standard ingredients, specialization priority unverified, no successful correspondence or Sha closure. [Proof and handoff](theory-string-14-quadratic-branch-matching.md).
+
+---
+
+## BSD-STRING-15 — two distinct quadratic pencils and a line-composed third
+
+**Status:** excludes two distinct genuinely quadratic pencils with a third line-composed function of arbitrary degree. Parity forces a unique common smooth conic and two harmonic quadruples on it. All four possible sizes of their intersection (0–3) lead to contradictions by chord incidence and modular cross-ratio. Equal-span and three-genuinely-quadratic cases remain open. Standard conic geometry prior art, specialized deduction priority unverified; no test suite executed, no successful correspondence or Sha closure. [Proof and handoff](theory-string-15-shared-conic-obstruction.md).
