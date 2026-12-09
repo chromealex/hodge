@@ -1,0 +1,9 @@
+  21110000                             residual  576  PFT  576
+  31100000 12200000 00021110           residual  192  PFT  192
+  21110000 10001111                    residual  864  PFT    0
+  21110000 00002111                    residual  144  PFT  144
+  11111000 11000111                    residual 1008  PFT    0
+classes 2784 PFT accepted 912
+1872 (False, (('hard', 6, 3),)) 11242334
+768 (True, (('PFT', 3, -3),)) 11241344
+144 (True, (('PFT', 3, -3), ('PFT', 3, -3))) 11244134
