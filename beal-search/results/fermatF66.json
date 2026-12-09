@@ -1,0 +1,333 @@
+{
+  "status": "PASS",
+  "rankChecks": 12,
+  "fixtureCount": 9,
+  "localChecks": 27,
+  "fixtures": [
+    {
+      "exps": [
+        17,
+        19,
+        23
+      ],
+      "extra": 1,
+      "baseDigits": [
+        123,
+        244
+      ],
+      "heightDigits": 4628,
+      "places": [
+        {
+          "prime": 7,
+          "target": 0,
+          "k": 17,
+          "precision": 35,
+          "smithGcdValuation": 476
+        },
+        {
+          "prime": 11,
+          "target": 1,
+          "k": 19,
+          "precision": 39,
+          "smithGcdValuation": 532
+        },
+        {
+          "prime": 13,
+          "target": 2,
+          "k": 23,
+          "precision": 47,
+          "smithGcdValuation": 644
+        }
+      ]
+    },
+    {
+      "exps": [
+        17,
+        19,
+        23
+      ],
+      "extra": 3,
+      "baseDigits": [
+        129,
+        256
+      ],
+      "heightDigits": 4864,
+      "places": [
+        {
+          "prime": 7,
+          "target": 0,
+          "k": 17,
+          "precision": 37,
+          "smithGcdValuation": 476
+        },
+        {
+          "prime": 11,
+          "target": 1,
+          "k": 19,
+          "precision": 41,
+          "smithGcdValuation": 532
+        },
+        {
+          "prime": 13,
+          "target": 2,
+          "k": 23,
+          "precision": 49,
+          "smithGcdValuation": 644
+        }
+      ]
+    },
+    {
+      "exps": [
+        17,
+        19,
+        23
+      ],
+      "extra": 7,
+      "baseDigits": [
+        141,
+        280
+      ],
+      "heightDigits": 5314,
+      "places": [
+        {
+          "prime": 7,
+          "target": 0,
+          "k": 17,
+          "precision": 41,
+          "smithGcdValuation": 476
+        },
+        {
+          "prime": 11,
+          "target": 1,
+          "k": 19,
+          "precision": 45,
+          "smithGcdValuation": 532
+        },
+        {
+          "prime": 13,
+          "target": 2,
+          "k": 23,
+          "precision": 53,
+          "smithGcdValuation": 644
+        }
+      ]
+    },
+    {
+      "exps": [
+        23,
+        29,
+        31
+      ],
+      "extra": 1,
+      "baseDigits": [
+        172,
+        342
+      ],
+      "heightDigits": 9902,
+      "places": [
+        {
+          "prime": 7,
+          "target": 0,
+          "k": 23,
+          "precision": 47,
+          "smithGcdValuation": 644
+        },
+        {
+          "prime": 11,
+          "target": 1,
+          "k": 29,
+          "precision": 59,
+          "smithGcdValuation": 812
+        },
+        {
+          "prime": 13,
+          "target": 2,
+          "k": 31,
+          "precision": 63,
+          "smithGcdValuation": 868
+        }
+      ]
+    },
+    {
+      "exps": [
+        23,
+        29,
+        31
+      ],
+      "extra": 3,
+      "baseDigits": [
+        178,
+        354
+      ],
+      "heightDigits": 10243,
+      "places": [
+        {
+          "prime": 7,
+          "target": 0,
+          "k": 23,
+          "precision": 49,
+          "smithGcdValuation": 644
+        },
+        {
+          "prime": 11,
+          "target": 1,
+          "k": 29,
+          "precision": 61,
+          "smithGcdValuation": 812
+        },
+        {
+          "prime": 13,
+          "target": 2,
+          "k": 31,
+          "precision": 65,
+          "smithGcdValuation": 868
+        }
+      ]
+    },
+    {
+      "exps": [
+        23,
+        29,
+        31
+      ],
+      "extra": 7,
+      "baseDigits": [
+        190,
+        378
+      ],
+      "heightDigits": 10942,
+      "places": [
+        {
+          "prime": 7,
+          "target": 0,
+          "k": 23,
+          "precision": 53,
+          "smithGcdValuation": 644
+        },
+        {
+          "prime": 11,
+          "target": 1,
+          "k": 29,
+          "precision": 65,
+          "smithGcdValuation": 812
+        },
+        {
+          "prime": 13,
+          "target": 2,
+          "k": 31,
+          "precision": 69,
+          "smithGcdValuation": 868
+        }
+      ]
+    },
+    {
+      "exps": [
+        37,
+        41,
+        43
+      ],
+      "extra": 1,
+      "baseDigits": [
+        247,
+        492
+      ],
+      "heightDigits": 20171,
+      "places": [
+        {
+          "prime": 7,
+          "target": 0,
+          "k": 37,
+          "precision": 75,
+          "smithGcdValuation": 1036
+        },
+        {
+          "prime": 11,
+          "target": 1,
+          "k": 41,
+          "precision": 83,
+          "smithGcdValuation": 1148
+        },
+        {
+          "prime": 13,
+          "target": 2,
+          "k": 43,
+          "precision": 87,
+          "smithGcdValuation": 1204
+        }
+      ]
+    },
+    {
+      "exps": [
+        37,
+        41,
+        43
+      ],
+      "extra": 3,
+      "baseDigits": [
+        254,
+        505
+      ],
+      "heightDigits": 20678,
+      "places": [
+        {
+          "prime": 7,
+          "target": 0,
+          "k": 37,
+          "precision": 77,
+          "smithGcdValuation": 1036
+        },
+        {
+          "prime": 11,
+          "target": 1,
+          "k": 41,
+          "precision": 85,
+          "smithGcdValuation": 1148
+        },
+        {
+          "prime": 13,
+          "target": 2,
+          "k": 43,
+          "precision": 89,
+          "smithGcdValuation": 1204
+        }
+      ]
+    },
+    {
+      "exps": [
+        37,
+        41,
+        43
+      ],
+      "extra": 7,
+      "baseDigits": [
+        265,
+        529
+      ],
+      "heightDigits": 21653,
+      "places": [
+        {
+          "prime": 7,
+          "target": 0,
+          "k": 37,
+          "precision": 81,
+          "smithGcdValuation": 1036
+        },
+        {
+          "prime": 11,
+          "target": 1,
+          "k": 41,
+          "precision": 89,
+          "smithGcdValuation": 1148
+        },
+        {
+          "prime": 13,
+          "target": 2,
+          "k": 43,
+          "precision": 93,
+          "smithGcdValuation": 1204
+        }
+      ]
+    }
+  ],
+  "scope": "exact additive global triples, two exact powers, third locally r-th power; no assertion of global third power"
+}
