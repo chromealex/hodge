@@ -2986,3 +2986,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR48 — Smaller-field character multiplicity and unit-generated obstruction to AR47 strategy
 
 **Status: PRIORITY UNRESOLVED.** Exact representation reduction and proof that the q-ramified-allowed ray condition is automatically realizable for fixed A,C,p and all sufficiently large q, independent of the Diophantine equation. Classical theory credited. See PROOF-AR48.md. No general Beal proof or new unrestricted exclusion.
+
+
+## Candidate AR49 — Mixed rectangle Kummer module and four-field character reduction
+
+**Status: PRIORITY UNRESOLVED.** Exact cross-factor identity, sufficient mixed nonpower criterion, character inclusion-exclusion, and unit-generated barrier in PROOF-AR49.md. No unrestricted signature exclusion or Beal proof. Classical inputs credited.
