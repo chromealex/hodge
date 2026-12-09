@@ -3121,3 +3121,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR77 — Exact tame relative discriminant and variable-field barrier
 
 **Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** For the universal degree-q point field, outside p,r,q, relative field discriminant norm exponent is exactly zero or (p-1)(r-1)(q-1), according as q divides v_ell(C^r-A^p) or not. This reformulates the required exponent condition, not a new contradiction. Universal joint degree-q points with the required rational scale and local singular equation exist infinitely often in varying, wrongly ramified fields; explicit (10,3),(3,5,11) example verified. Classical Kummer, Dickson and Chebotarev credited. No actual compatible twist or Beal solution. See PROOF-AR77.md.
+
+
+## Candidate AR78 — Universal wild relative discriminant and Kummer-sector conductors
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** Exact singular degree-q point-field discriminant at q via universal polynomial gcd weights; (3,5,11) gives exponent330 for all common scalars, independently checked by direct cyclotomic powers. Kummer conductor over cyclotomic local field 2 or0; tame good rank-two sector conductor 2 or0. Classical different, conductor and base-change theory credited. No universal motive inertia computation at q or functional equation obstruction, no Beal proof. See PROOF-AR78.md.
