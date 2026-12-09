@@ -1,0 +1,6 @@
+PARI stack size set to 4000000000 bytes, maximum size set to 4000006144
+n=13 s=1  deg L=26 disc=[-1, 1; 2, 24; 3, 13; 13, 26] Cl=[]
+primes of L over 3 (e,f): [[2, 1], [2, 3], [2, 3], [2, 3], [2, 3]]  S-class group 1
+dim L(S,3) = 21
+local cube-quotient dims at primes over 3: [4, 8, 8, 8, 8]
+rank of norm map: 5  rank loc3 on L(S,3): 20
