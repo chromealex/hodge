@@ -45,6 +45,14 @@ def check_identity(d, W, family):
     return reduce_rel(fermat_F(d, W, t) - sum(G[2*i]*G[2*i+1] for i in range(3)), rels) == 0
 
 
+def _modp(q, p):
+    """Rational number modulo p (the denominator must be prime to p)."""
+    from sympy import Rational
+    q = Rational(q)
+    assert q.q % p
+    return q.p * pow(q.q, p - 2, p) % p
+
+
 def _roots(poly, v, p):
     return [z for z in range(p) if Poly(poly, v).eval(z) % p == 0]
 
@@ -70,8 +78,8 @@ def fermat_characters(d, family):
     for br in product(*[_roots(rels[v], v, p) for v in params]):
         sub = dict(zip(params, br))
         for e, c in terms:
-            val = int(Poly(c, *params).eval(sub)) if params else int(c)
-            if val % p:
+            val = _modp(Poly(c, *params).eval(sub) if params else c, p)
+            if val:
                 out.add(tuple(x + 1 for x in e))
     return out, p
 

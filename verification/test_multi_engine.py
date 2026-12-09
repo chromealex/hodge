@@ -49,9 +49,18 @@ class MultiEngine(unittest.TestCase):
 
     def test_pair_quotient(self):
         import pair_quotient as pq
-        for monos, n in [([(1,)*6], 1170), (mf.MONOS_3, 432), (mf.MONOS_2, 384)]:
+        for monos, n in [([(1,)*6], 1170), (mf.MONOS_3, 468), (mf.MONOS_2, 384)]:
             P, cov = pq.covered(monos)
             self.assertEqual(len(cov & P), n)
+
+
+    def test_hl_smooth(self):
+        import hl_smooth as hs
+        fams = hs.all_types()
+        for n in ('I', 'C'):
+            p, out = hs.test(fams[n])
+            self.assertTrue(all(V == T for _, _, V, T in out))
+            self.assertTrue(all(dm == 3 for dm in hs.ci_check(fams[n])))
 
 
     def test_three_param_roles(self):

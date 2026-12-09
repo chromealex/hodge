@@ -2,7 +2,7 @@
 
 221 families with persistent classes; 49081 persistent classes in total. Pair criterion (proved) covers 17167. Together with candidate roles: 28415. Fully covered by criterion + candidates: 21 families.
 
-Candidate roles are not proofs: each must be shown to deform (explicit formula, IFT certificate or at least Newton continuation).
+**Update (HL-SMOOTH.md):** candidate roles are now proofs. The Hodge locus of every type is smooth at the Fermat point, with dim V = dim T. With the twisted pair criterion (24409) and all block types, the rigorous union is **39351 of 49081, and 56 of 221 families are fully covered** (`hl_smooth.py census`). The numbers below are from the older run.
 
 ## Newton continuation of candidates (newton_ci, generic line, all branches)
 
@@ -29,7 +29,7 @@ All 15 families whose candidates cover everything (besides the 6 covered by the 
 ## Full Newton run (all 215 families not closed by the criterion alone; user's Mac, 15 min)
 
 `newton_catalog.py all` with types I, II, C, PTS, LWC, LWD: **no candidate role failed** (bad = 0 in every family), so numerically covered = candidate coverage: 28415 of 49081.
-Control: the known obstructed C role of the 2-parameter family gives residual 5e-5 on the same test (threshold 1e-10), so the test does detect obstructions.
+Control: the C role (not persistent, only 8 of 24 characters in P, see HL-SMOOTH.md) of the 2-parameter family gives residual 5e-5 on the same test (threshold 1e-10), so the test does detect obstructions.
 
 ## Block types CC, CP, PP (block_types.py)
 

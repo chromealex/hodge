@@ -18,7 +18,7 @@ The Hodge numbers also match through Jac(alpha beta - R) = Jac(R). By the Lefsch
 |---|---|---|
 | Dwork pencil sum x^6 - 6t prod x | 1170 | **1170** with triple slots and twisted groups (1080 with pair slots only) |
 | Fermat + s0 x4^3x5^3 + s1 prod | 672 | 384 (all 672 by explicit cycles) |
-| Fermat + s1 U^2 + s2 V^2 + s3 UV | 540 | **432**; the other 180 by explicit cycles (I3, C3: 108, three_param_roles.py: 72), so **540/540** |
+| Fermat + s1 U^2 + s2 V^2 + s3 UV | 540 | **468** (40 random twists; 12 gave 432); the rest by explicit cycles (I3, C3: 108, three_param_roles.py: 72), so **540/540** |
 | families of symmetric_families.py with persistent classes | 221 | 15 fully covered |
 
 **Sign correction (found by the paper thread).** The swap x_i <-> x_j acts on Omega by -1. So for a_i = a_j the residue class is anti-invariant and its G-average vanishes; twisted swaps give the same sign. A pair slot therefore needs a_i = a_j mod 3 **and** a_i != a_j. The first version counted a_i = a_j too, and overstated Dwork (1170 instead of 1080) and the 2-parameter family (96 instead of 0).

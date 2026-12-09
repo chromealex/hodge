@@ -25,7 +25,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from itertools import combinations, permutations
 import numpy as np
 _rng = np.random.default_rng(1)
-TWISTS = [tuple([0]*6)] + [tuple(int(x) for x in _rng.integers(0, 6, 6)) for _ in range(12)]
+TWISTS = [tuple([0]*6)] + [tuple(int(x) for x in _rng.integers(0, 6, 6)) for _ in range(40)]
 from persistence import persistent_characters
 
 
