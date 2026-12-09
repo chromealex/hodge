@@ -1,0 +1,8 @@
+Full independent recount of criterion QS, sextic sixfolds (d=6, n=8, 771 components), 2026-12-09, on the Mac.
+Script: verification/proofs-review/qs_recount_d.py (reviewer's own code), DD=6, NTW=60, 20 parts; repo at 7d952bf.
+Input: concatenation of verification/diagonal/data/qb_d6_n8_part*.txt; components_d6_n8.pkl(.gz) sha256 matched SHA256SUMS.txt.
+Result: all 771 components; total |P| = 2793771, total QS = 1620824; mismatching components: 0 (no MISMATCH lines).
+QS alone covers 73 components fully. Runtime 1188 s on 20 processes; union_d6.py 21 s.
+union_d6.py (J ∪ QS(recount) ∪ QB):
+{'P': 2793771, 'J': 1531471, 'QS': 1620824, 'QB': 65124, 'J_QS': 2308867, 'J_QS_QB': 2308867, 'full_J_QS': 271, 'full_all': 271, 'missing': 0}
+Logs: Mac /Volumes/KINGSTON/Hodge/fano6-results/qs_recount_d6/.
