@@ -6177,3 +6177,71 @@ PDF-linked sources here were indexed excerpts only, not PDF documents opened for
 
 Consequently the attempted construction with modular Jacobians and fixed S cannot be treated as an established way of visualizing arbitrary classes; any nonzero primary class outside P_S would require either new ramification or a genuinely nonmodular auxiliary construction. The all-classes visibility hypothesis would itself give an almost-all-p support bound, and has not been proved. A fixed-level or bounded-S construction may still be useful if it can be proved by an independent arithmetic argument, but merely enlarging the level exponents is not such an argument. The global annihilator and finiteness remain open; the outstanding bad-17 computation was not restarted. This is an obstruction audit, not a positive milestone toward BSD.
 
+
+
+---
+
+## Arithmetic surface at 17 — explicit resolution and finite étale obstruction
+
+**Status:** scope audit and explicit special-case calculation; standard methods, novelty not established. No Sha bound.
+
+# BSD — arithmetic surface at 17: trivial finite étale covering theory and codimension-one Brauer invisibility
+
+Continuation of 55e5daede8edd7131c4383e152aca4be13487b70; integrated on 55e5daede8edd7131c4383e152aca4be13487b70. The objective is a global integer annihilator of Sha(E34/Q), not a new fixed-p certificate. The arithmetic-surface approach is audited here. Two elementary global obstructions are established: an explicit regular proper model of E34 has no nontrivial connected finite étale covers, and its odd-order Brauer classes restrict trivially to the fields of all proper closed integral subschemes. Neither statement bounds the Brauer group or proves the requested annihilator. The proof of the special fiber is explicit; the covering and Brauer arguments use standard theorems.
+
+## 1. Scope of the actual arithmetic-surface comparison
+
+Let E=E34:y^2=x^3-1156x and let X be a regular proper flat integral model over Spec Z, with the origin section. Existence of regular proper models of elliptic curves over Dedekind schemes is standard. Here we may take the model whose resolution at 17 is constructed in Section 2; any remaining singularities at 2 may be resolved without altering that local construction. There is no assumption of finiteness of Sha.
+
+Matthias Flach and Daniel Siebel, Special values of the Zeta function of an arithmetic surface, J. Inst. Math. Jussieu 21 (2022), 2043–2091, DOI 10.1017/S1474748021000104, publisher abstract https://www.cambridge.org/core/journals/journal-of-the-institute-of-mathematics-of-jussieu/article/special-values-of-the-zeta-function-of-an-arithmetic-surface/2788A8FDB1B045B777445671D6EF3785 retrieved. The actual preprint https://arxiv.org/pdf/1909.07465 was opened and PDF page indices 1 and 24 (printed pp.2 and 25) visually inspected on 2026-12-09. Its introduction explicitly uses finiteness of Br(X), equivalently finiteness of Sha of the generic Jacobian, as an assumption for the required finite generation. Its Proposition 5.1 relates the orders under finiteness, with the modified Brauer group at real places. For our model there is a section, so period and index factors are one. We do NOT invoke the conditional order formula to prove its own finiteness hypothesis. Over a totally imaginary field with a section the classical Grothendieck comparison identifies Br(X) and Sha(J); over Q the real-place modification is 2-primary. For the present argument we need only the finiteness equivalence from the introduction. No exact equality of unmodified groups at the real place is asserted.
+
+Qin, On the Brauer groups of fibrations II, https://arxiv.org/abs/2103.06910 (actual abstract read), extends the comparison to higher-dimensional arithmetic schemes up to finite groups. It is not a proof of finiteness in the arithmetic-surface case. Geisser, Tate's conjecture and the Tate–Shafarevich group over global function fields, JIMJ 20 (2021), 1001–1022, DOI 10.1017/S147474801900046X, publisher abstract https://www.cambridge.org/core/journals/journal-of-the-institute-of-mathematics-of-jussieu/article/abs/tates-conjecture-and-the-tateshafarevich-group-over-global-function-fields/62728EDC50679DF5D04BB54D77123B66 retrieved. Its base is a curve over a finite field, not Spec Z. It supplies no characteristic-zero absolute Frobenius or uniform integral determinant for the present problem.
+
+## 2. Resolve the 17-fiber explicitly
+
+Write t=17, so the affine Weierstrass equation over Z_17 is
+
+    y^2=x^3-4t^2 x.
+
+Its projective point at infinity is smooth. The special affine fiber y^2=x^3 has its unique singular point at (0,0). Blow up the closed point with ideal (t,x,y), taking the strict transform. In the t-chart x=tX, y=tY the equation is
+
+    Y^2=t(X^3-4X).
+
+The exceptional curve is Y=t=0, with coordinate X. The other chart x nonzero in the homogeneous blowup coordinates has t=xT, y=xY, giving
+
+    Y^2=x(1-4T^2),   t=xT.
+
+It displays the missing point of the exceptional projective line (T=0, X=infinity), and the strict transform of the original fiber at T=0. Near T=0 the coefficient 1-4T^2 is a unit. The relation expresses x in terms of Y,T; the local ring is regular, and the divisor of t is that of Y^2*T up to a unit. Thus the original fiber has one multiplicity-one strict component (the smooth rational normalization of the cusp), meeting the central multiplicity-two component transversely at a single point. The point at infinity of the original curve stays smooth. In the y-chart the equation is 1=y(X^3-4T^2 X), so the chart contributes no points of the exceptional divisor.
+
+In the t-chart the only unresolved points are (t,Y)=(0,0) with X^3-4X=0, i.e. X=0,2,-2. These are three distinct simple roots over F_17. At each, set z=X^3-4X, an étale local coordinate, so the equation becomes Y^2=t z. Blow up (t,z,Y). The t-chart has z=tZ, Y=tV and equation Z=V^2; the z-chart has t=zT, Y=zV and equation T=V^2, so t=zV^2; the Y-chart has t=YT, z=YZ and equation TZ=1. These charts are regular (in the z-chart at the intersection the two generators z,V are regular parameters); the exceptional divisor is the nonsingular plane conic Y^2=t z in the homogeneous direction coordinates. It is a projective line over the algebraic closure, of multiplicity one, and meets the old multiplicity-two central component at precisely one transverse point, as t=zV^2 shows. These three blowups are disjoint, and the three new curves meet neither each other nor the strict transform of the original cusp.
+
+Hence the reduced geometric fiber is five P^1 components with a star-shaped tree as dual graph: one central component, and four disjoint arms, each meeting it once. In the full fiber the multiplicities are 2 at the center and 1 on every arm. This is the familiar split I_0^* configuration, here obtained by the local equations rather than assumed from a table. The calculation concerns the selected regular proper model; it does not calculate a class group or the 17-primary component of Sha.
+
+## 3. No connected finite étale cover of degree greater than one
+
+First a reduced nodal curve over an algebraically closed field with all components projective lines and tree dual graph has trivial finite étale covering theory. Indeed each component has only trivial finite étale covers, by Riemann–Hurwitz for separable étale maps of smooth curves, also in positive characteristic. A finite étale cover of the union restricts to n disjoint copies of each component. At a node the fiber gives a bijection of these n sheets on the incident components. Choose labels at one component and propagate them along the edges of the tree. There is no cycle imposing a nontrivial permutation of the labels. For each label, the union of the corresponding closed lifted components is disjoint from all other labeled unions; since there are finitely many, each union is both open and closed. The finite étale map on each resulting piece has degree one, so is an isomorphism. Nilpotent thickenings do not change finite étale categories.
+
+Take R the strict henselization of Z_(17), with algebraically closed residue field. By Stacks Project Lemma 58.9.1, https://stacks.math.columbia.edu/tag/0A48 (actual text retrieved), restriction of finite étale covers of a proper scheme over a henselian local ring to its closed fiber is an equivalence. Section 2 therefore shows that every finite étale cover of X_R is trivial. In particular every finite étale cover Y->X restricts to a geometrically trivial cover of the generic elliptic curve E: after a chosen embedding of an algebraic closure of Q into an algebraically closed extension of Frac(R), its pullback is trivial, hence its geometric components have degree one already over Qbar. This uses invariance under algebraically closed field extension for proper schemes (Stacks Project Section 58.9, https://stacks.math.columbia.edu/tag/0BQC).
+
+By the exact geometric/arithmetic fundamental group sequence over a field (Stacks Project Lemma 58.14.3, https://stacks.math.columbia.edu/tag/0BTX, actual text retrieved), a geometrically trivial finite étale cover of E is pulled back from a finite étale Q-algebra. Pulling Y back along the origin section over Spec Z gives a finite étale Z-scheme whose generic fiber is precisely that same algebra. Minkowski's discriminant bound implies that the only connected finite étale cover of Spec Z is Spec Z. Thus the generic cover of E is a disjoint union of identity copies. Since X is normal, a finite étale cover with trivial generic cover is trivial (normalization in the generic algebra, or the surjection of the generic-point fundamental group in Stacks Project Section 58.11, https://stacks.math.columbia.edu/tag/0BQJ). This proves
+
+    pi_1^et(X)=1.
+
+No assertion is made that the geometric generic fiber itself is simply connected; it is an elliptic curve and is not. Nor do we invoke a smooth proper homotopy exact sequence for X->Spec Z: the special fiber is nonreduced. The henselian theorem and the section bypass that difficulty. This is a global statement for every finite degree, not only prime-to-17 covers. Any nonzero element of Br(X) cannot be killed by a finite étale surjective cover of X, because such a cover is a union of copies of X. The statement says nothing against general étale-local splittings of Azumaya algebras or ramified covers.
+
+## 4. All codimension-one evaluations miss odd-order Brauer classes
+
+Let D be a closed integral curve on X with generic field k(D), and normalize D. Excellence implies the normalization is finite. If D is horizontal, its normalization is finite over Spec Z (proper and quasi-finite since an integral one-dimensional scheme dominant over Spec Z has zero-dimensional closed fibers), hence Spec O_F for a number field F. Its Brauer group injects into Br(F), with all finite local invariants zero. Albert–Brauer–Hasse–Noether then implies Br(O_F) is killed by 2, the possible contributions being at real places. See Kedlaya, class field theory notes, Theorem 7.6.12, https://kskedlaya.org/cft/sec_brauer.html, actual text retrieved; the vanishing over henselian integer rings with finite residue field is the standard unramified Brauer computation. Therefore every odd-order class on X restricts to zero on the normalization of D and hence at k(D).
+
+If D is vertical, its normalization is a smooth proper integral curve over a finite field, allowing a finite constant-field extension. Its Brauer group is zero by the classical Brauer theorem for curves over finite fields (equivalently unramified global function-field Brauer classes have all local invariants zero). Thus every Brauer class restricts to zero at k(D). Closed points themselves have finite residue fields and trivial Brauer groups.
+
+Consequently, for the odd torsion subgroup, the entire collection of restriction maps at proper closed integral subschemes is identically zero. This statement is standard and applies more generally to regular proper arithmetic surfaces; it is not special to the CM curve. A vanishing computation on every special fiber or at every horizontal point cannot establish Br(X)=0 by this method. In particular the codimension-one **residue** description of unramified Brauer classes does not say that the restriction to those subvarieties detects a class: unramified residues vanish by definition, and the above evaluations vanish for independent reasons.
+
+## 5. Why this is not yet a global annihilator
+
+For a dominant generically finite morphism Y->X of integral schemes in characteristic-zero function fields, of generic degree d, restriction/corestriction in the Brauer groups of the function fields gives cor res=[d]. If a Brauer class on regular X is killed after pullback, injectivity into Br(Q(X)) implies it is killed by d. Therefore a construction of splitting alterations with uniformly bounded degree would provide a global annihilator (the lcm of all permitted degrees). But this is precisely the bound that cannot be presumed; in particular allowing finite étale covers of any degree cannot supply one for this X by Section 3.
+
+There is no proof here that Br(X) is finite. Trivial pi_1 does not in general imply trivial or finite H^2_et(G_m); the fundamental group governs finite locally constant torsors in degree one, not arbitrary Brauer classes. The Flach–Siebel special-value theorem starts with the missing finiteness assumption and cannot be invoked in reverse. No bounded-degree ramified splitting alteration, integral motivic annihilator, or new primary Sha bound was constructed. No tests or census were run. The separate bad-17 class-number certification was not rerun and remains pending its actual log.
+
+Next research question: find a genuinely integral comparison or a uniform bound on the complexity of ramified splitting correspondences without assuming the orders of the Brauer classes. No claim that such a construction exists. The calculations in Sections 2–4 are scope/obstruction results using established algebraic geometry; no priority or new positive milestone toward Sha finiteness is claimed. Do not count this as a proof of BSD.
+
