@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "primorialChecks": 1023,
+  "dyadicChecks": 10,
+  "triples": 1522,
+  "valuationChecks": 6756,
+  "thresholdChecks": 9132,
+  "inversionFixtures": 72,
+  "scope": "elementary consequences only; no computational verification of Pasten's analytic theorem"
+}
