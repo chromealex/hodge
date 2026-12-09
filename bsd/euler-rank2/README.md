@@ -1,5 +1,7 @@
 # HEAT-048. Эйлерова система для ранга 2: кандидат «система Мазура–Тейта + ручной Гросс–Загир второго порядка»
 
+> **Correction (subsequent audit):** Lemma C in §3 as stated is impossible: at two Kurihara primes p divides both N_i, hence p^2 divides I*j, so I and j cannot both be units modulo p. The claimed conditional implication by dividing by I modulo p is not established. See [the corrected local selection theorem and precision requirement](../theory-heat-kurihara-index-correction.md). Numerical checks below are historical data, not a repair of this proof.
+
 Дата: 2026-12-09. Ветка research/birch-swinnerton-dyer, папка bsd/euler-rank2/.
 Продолжает HEAT-045/046 (theory-heat-rank2-global-objects.md).
 
