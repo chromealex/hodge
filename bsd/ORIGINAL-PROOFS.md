@@ -5917,3 +5917,16 @@ It checks 12 finite-field configurations and every nonidentity point of their cy
 
 Handoff: no new heavy bad-17 job, no completion log available. For the non-CM conditional route the local auxiliary-prime existence and regulator unit condition are now established for the specified raw regulator. The remaining substantive input is the actual global comparison between modular symbols and the normalized Tate regulator (or a correctly signed comparison modulo p^3); neither local theory nor more finite tests supply it. For the original CM target E34, the global uniform-in-p problem and the exceptional 17 certificate remain open. No new unconditional primary component of Sha closed.
 
+
+---
+
+## HEAT-050. Local compensation at full-p-torsion primes: strict assessment
+
+**Status:** Correction + small lemma + numerical check. Not a path to finiteness. For the reviewer.
+
+**Origin:** [theory-heat-full-torsion-compensation.md](theory-heat-full-torsion-compensation.md); heat-full-torsion-theta-order-check.py.
+
+- The claim "local Tamagawa numbers at a full-p-torsion prime compensate the order of the quadratic coefficient" is false as stated: c_v=1 at good q over every extension. The correct local term is the norm index #E(F_q)/p (= p^2 at full torsion).
+- Lemma (proved): for E34 and an ordinary q, p | N_q ⟹ E[p] ⊂ E(F_q) (split p with q≡1 mod p, or inert p). So Jaswal's excluded q are exactly the full-torsion primes.
+- Numerics: at full-torsion q (p=5: 6 primes; p=13: 6 primes) the quaternion-model θ_q has I-adic order exactly 2 with a unit quadratic coefficient. So the compensation (in the corrected sense) does happen, and Jaswal's N_q-formula must be modified there.
+- Verdict: this gives a per-p Kurihara-type criterion (Sha[p]≠0 ⟹ the coefficient vanishes at all such q; all-or-nothing in q), with auxiliary q ≫ p^2. It does not give uniformity in p, hence no finiteness. If the hypothesis "cyclotomic quadratic coefficient ≠ 0" holds, Sha[p^∞]=0 already follows directly.
