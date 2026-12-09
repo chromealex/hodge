@@ -1,0 +1,9 @@
+# HANDOFF-AR36
+
+Base 022a9650031680321a6f447f3ff5f20bcf645d85. In AR35 p not dividing r, remove q not dividing T_p entirely: if b^q=R then relative norm to K is 1 (no q roots of unity in K); total ramification at 2 implies residue b^p=1. Thus residue b=eta uniquely (q!=p), lift modulo (u) using 2-group kernel. AR35 denominator/norm estimate gives contradiction for every distinct odd p,q. All ratios nonpower by affine two-transitivity. If p|B, Euler mod p² forces base-two Wieferich p; Hensel supplies t0 in Q_p, lambda splits into p primes in L/K, valuation vectors mod q are all-one minus p times distinct basis vectors, injective on augmentation. Ramified S-Selmer only. If p not dividing B ordinary Selmer module now unconditional; class alternative additionally requires q|h(Q(t)) (unramified away from 2,p gives q-power ideal already in pure subfield). Unit representation contains (p-1)/2 augmentation copies over algebraic closure; dimension argument cannot exclude it. Local ratios at 2 always local q powers. No general contradiction or Beal proof. Priority unresolved, actual limited literature search, no independent review.
+
+User log separately inspected: 23,392 lines, 11,301 tee Input/output error matches, last output still collecting 306 relations; no BNF_DONE, CLASS_NUMBER or bnfcertify marker. No certified class number from this snapshot. Mac process/disk untouched.
+
+Exact JS regression executed as stored: {"status":"PASS","normTorsion":49,"exceptional":3,"liftChecks":588,"wieferich":2,"nonWieferich":8,"eulerChecks":70,"valuationChecks":330,"unitDimensions":7,"affinePairs":330}. No separate Node/CAS. Reproduce node beal-search/verifyAR36.mjs.
+
+Next AR37: exploit the pure subfield unit obstruction using actual local q-adic or global height restrictions on epsilon in alpha_0=epsilon beta^q, not unit dimension. The class alternative now needs q|h(F) and q^(p-1)|h(L); do not conflate ordinary and ramified Selmer modules.
