@@ -6648,3 +6648,10 @@ Run the exact analytic script with node bsd/heat-bad17-analytic-exact.mjs, the u
 
 The all-prime problem remains unchanged. This stage advances an actual independent arithmetic certificate, but does not close even the 17-primary part yet. Global annihilator D_E and finiteness of Sha(E34/Q) remain unproved. No new prime beyond previous certificates, no new positive global theorem.
 
+
+
+---
+
+## Bad-17 discriminant descent and intermediate class number
+
+**Status:** unconditional h(M)=1 for the degree-16 subfield, inherited CM input; odd-character reduction. Conditional closure of 17 under GRH for a hypothetical degree-157216 unramified extension; unconditional zero-sum obstruction only for L. Exact rational arithmetic replay PASS. No global proof; priority not established. Classical Poitou–Weil/Kim–Miller formula; new specialized application not claimed unprecedented. Full proof, source audit and handoff: [theory-heat-bad17-discriminant-descent.md](theory-heat-bad17-discriminant-descent.md).
