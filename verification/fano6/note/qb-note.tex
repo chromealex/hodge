@@ -1,0 +1,165 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,amsmath,booktabs}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\CH}{\mathrm{CH}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\PP}{\mathbb{P}}
+\title{Quadric bundles and Hodge classes on monomial deformations\\ of Fermat varieties of even degree}
+\author{Aleksandr Silaev}
+\address{Zillion Whales LLC}
+\date{December 2026 --- working draft, not refereed}
+\begin{abstract}
+Let $X_s\subset\PP^{n-1}$ be a smooth member of a monomial deformation $\sum x_i^d+\sum_{m\in S}s_m x^m$ of the Fermat
+hypersurface of even degree $d$ and even dimension $N=n-2$. If at least $\max(2,N-2)$ coordinates $x_j$ occur in every
+monomial of $S$ with exponent $0$ or $d/2$, then the quotient of $X_s$ by $\mu_{d/2}$ acting on these coordinates is
+birational to a quadric bundle over a projective space of dimension $\le 3$. Combining Vial's fibration theorem with
+Laterveer's small-Chow-groups criterion, applied to the Chow motive cut out by the group projector, we show that every
+Hodge class of the invariant part of $H^N(X_s,\Q)$ is algebraic. The degree $d$ is arbitrary (Fano, Calabi--Yau or of
+general type). For the persistent classes of the monomial Hodge loci through the Fermat point this gives the Hodge
+conjecture for every smooth member. We tabulate what this covers in the monomial atlases of quartic and sextic
+sixfolds. The method is known; the point of the note is the application, which is the first mechanism in our project
+that works in dimension six without assuming the Hodge conjecture for some auxiliary fourfold.
+\end{abstract}
+\begin{document}
+\maketitle
+
+\section{Setting}
+Fix even $d=2h$, even $n\ge 6$, $N=n-2$, and a set $S$ of monomials of degree $d$ in $x_0,\dots,x_{n-1}$. Put
+$F_s=\sum_i x_i^d+\sum_{m\in S}s_m x^m$, $X_s=\{F_s=0\}\subset\PP^{n-1}$, and let $U\subset\mathbb{A}^{S}$ be the
+(connected, Zariski open) set of $s$ with $X_s$ smooth. A coordinate $j$ is \emph{even for $S$} if $m_j\in\{0,h\}$ for
+all $m\in S$. For a set $J$ of even coordinates let $K_J=\mu_h^J$ act by $x_j\mapsto\zeta_jx_j$ $(j\in J)$. It preserves
+every $X_s$, so $K_J$-isotypic parts of $H^N(X_s,\Q)$ form local systems over $U$ with constant Hodge numbers. At the Fermat
+point the eigenclass $e_a$ ($a\in\{1,\dots,d-1\}^n$, $\sum a\equiv0$) is $K_J$-invariant iff $a_j=h$ for $j\in J$.
+Let $Q_0(y)=\sum_{j\in J}y_j^2+\sum_{m=x_j^hx_k^h,\ j,k\in J}s_my_jy_k$.
+
+\section{The quadric bundle}
+\begin{lemma}\label{lem:bundle}
+Let $|J|=r$ and $y_j=x_j^h$. Then $Y=X_s/K_J$ is the hypersurface $G=0$ in $\PP(1^{n-r},h^r)$ with
+$G=Q_0(y)+L(x;y)+c(x)$, $L$ linear in $y$ with coefficients of degree $h$ in the remaining coordinates $x$, $\deg c=d$.
+Let $W\to\PP(1^{n-r},h^r)$ be the weighted blow-up of $\PP(h^r)=\{x=0\}$; $W\to B=\PP^{n-r-1}$ is a $\PP^r$-bundle with
+fibre $\PP(1,h^r)\cong\PP^r$ (coordinates $u=t^h$, $y$). The strict transform $\hat Y=\{Q_0(y)+uL_b(y)+u^2c_b=0\}$ is
+projective, maps birationally onto $Y$, and surjects onto $B$. If $\operatorname{rank}Q_0=r$, every closed fibre $\hat Y_b$
+is a quadric of rank $\ge r$ in $\PP^r$.
+\end{lemma}
+\begin{proof}
+$x_j^d=y_j^2$; a monomial of $S$ has $y$-degree $0$, $1$ or $2$, the last only for $x_j^hx_k^h$. The rank of the
+quadratic form $(y,u)\mapsto Q_0(y)+uL_b(y)+u^2c_b$ is at least $\operatorname{rank}Q_0$ at every $b$, including points where
+$L_b=c_b=0$ (then the fibre is the cone over $\{Q_0=0\}$ with vertex the $u$-point). Irreducible fibres of constant
+dimension over the irreducible $B$ give an irreducible $\hat Y$.
+\end{proof}
+
+\begin{lemma}\label{lem:quadric}
+Let $Q\subset\PP^r$ be a quadric whose form has rank $\rho\ge r$ (i.e.\ corank $\le 1$ in $r+1$ variables). Then
+$\CH_i(Q)_\Q=\Q$ for $0\le i<(r-1)/2$. In particular, if $r\ge\max(2,N-2)$ this holds for all $i\le l:=\max(0,(N-4)/2)$.
+\end{lemma}
+\begin{proof}
+If $\rho=r+1$, $Q$ is smooth of dimension $r-1$, cellular, $\CH_i=\Q$ for $i<(r-1)/2$. If $\rho=r$, $Q$ is a cone with
+vertex a point $v$ over a smooth quadric $Q'$ of dimension $r-2$, and $Q\setminus v$ is an $\mathbb{A}^1$-bundle over $Q'$.
+Localisation $\CH_i(v)\to\CH_i(Q)\to\CH_{i-1}(Q')\to0$ gives $\CH_0(Q)=\Q$ and $\CH_i(Q)_\Q\cong\CH_{i-1}(Q')_\Q=\Q$ for
+$1\le i$, $i-1<(r-2)/2$. Finally $l<(r-1)/2$ iff $r>N-3$ (and $0<(r-1)/2$ for $r\ge2$).
+\end{proof}
+
+\section{Main result}
+\begin{theorem}[Criterion QB]\label{thm:qb}
+Let $J$ be a set of even coordinates with $|J|\ge\max(2,N-2)$, and $s\in U$ with $\operatorname{rank}Q_0=|J|$. Then every
+Hodge class in $H^N(X_s,\Q)^{K_J}$ is algebraic.
+\end{theorem}
+\begin{proof}
+Put $l=\max(0,\lfloor (N-4)/2\rfloor)$, $p=\pi_K=|K|^{-1}\sum_{g\in K}\Gamma_g\in\CH^N(X\times X)_\Q$.
+
+\emph{(i) Chow groups of the quotient.} By Lemmas~\ref{lem:bundle}--\ref{lem:quadric} all closed fibres of
+$\hat Y\to B$ (over $\mathbb{C}$ and over a universal domain $\Omega$) have $\CH_i=\Q$ for $i\le l$, and $\dim B=n-1-|J|\le 3$.
+Vial's fibration theorem \cite[Thm.~6.10]{Vial} (projective surjective morphism to a quasi-projective base; no smoothness
+or flatness needed) gives: $\CH_i(\hat Y_\Omega)_\Q$ is supported on a closed subset of dimension $\le i+3$ for $i\le l$.
+Pushing forward along $\hat Y\to Y$ and using $\CH_i(Y)_\Q=\CH_i(X)_\Q^{K}=p_*\CH_i(X)_\Q$ \cite[Ex.~1.7.6]{Fulton}
+the same holds for $p_*\CH_i(X_\Omega)_\Q$, $i\le l$.
+
+\emph{(ii) Decomposition of the projector} (Laterveer's argument \cite{Laterveer}, written for $p$ instead of $\Delta$).
+Let $\eta$ be the generic point of $X$. Then $p|_{\eta\times X}=p_*(p|_{\eta\times X})\in p_*\CH_0(X_{k(X)})$, which is
+supported on some $Z_0$ with $\dim Z_0\le 3$ after embedding $k(X)\subset\Omega$. Bloch--Srinivas spreading gives
+$p=\Gamma_1+\Gamma_2$ with $\Gamma_1$ supported on $X\times Z_0$ and $\Gamma_2$ on $D_1\times X$, $\operatorname{codim}D_1\ge1$.
+Since $p=p\circ p=p\circ\Gamma_1+p\circ\Gamma_2$ and $p\circ\Gamma_2$ is still supported on $D_1\times X$, restrict
+$p\circ\Gamma_2$ to the generic point of a resolution $\tilde D_1$: it lies in $p_*\CH_1(X_{k(\tilde D_1)})$, supported on
+$Z_1$ with $\dim Z_1\le4$. Hence $p\circ\Gamma_2=\Gamma_3+\Gamma_4$ with $\Gamma_3$ supported on $\tilde D_1\times Z_1$ and
+$\Gamma_4$ on $D_2\times X$, $\operatorname{codim}D_2\ge 2$. Continue up to $i=l$: one obtains
+\[ p=\textstyle\sum_{i=0}^{l}\Gamma^{(i)}+R,\qquad \Gamma^{(i)}\subset \tilde D_i\times Z_i,\ \dim Z_i\le i+3,\quad
+R\subset D_{l+1}\times X,\ \operatorname{codim}D_{l+1}\ge l+1. \]
+
+\emph{(iii) Action on $H^N$.} Let $\alpha\in H^N(X,\Q)^K$ be a Hodge class, so $\alpha=p_*\alpha$. By (ii),
+$\alpha=\sum_i\Gamma^{(i)}_*\alpha+R_*\alpha$. The term $\Gamma^{(i)}_*\alpha$ factors through $H^N(\tilde Z_i)$ with
+$\dim\tilde Z_i\le i+3$; the term $R_*\alpha$ factors through $H^{N-2(l+1)}(\tilde D_{l+1})$ via restriction to
+$\tilde D_{l+1}$ and a correspondence. For $N=6$ ($l=1$): $H^6$ of a threefold is spanned by point classes; $H^6$ of a
+fourfold is dual to $H^2$ and its Hodge classes are algebraic by Lefschetz $(1,1)$ and hard Lefschetz; $R$ factors
+through $H^2(\tilde D_2)$, Lefschetz $(1,1)$ again. Each factorisation is a morphism of polarisable Hodge structures,
+so a Hodge class in the image lifts to a Hodge class, which is algebraic; hence $\alpha$ is algebraic. For general $N$
+the same bookkeeping is \cite[Thm.~7.1, case $n=3$]{Vial}, whose proof uses only the decomposition in (ii).
+\end{proof}
+
+\begin{remark}
+For $N=4$ the hypothesis is $|J|\ge 2$ (conic bundles over $\PP^3$) and the theorem reduces to Bloch--Srinivas. For
+$N=6$: $|J|\ge 4$, quadric threefold bundles over $\PP^{\le3}$. No condition on $d$ beyond evenness:
+$X_s$ may be Fano, Calabi--Yau or of general type.
+\end{remark}
+
+\section{Every smooth member}
+\begin{lemma}[spreading]\label{lem:spread}
+Let $\alpha$ be a flat section of $R^N\pi_*\Q$ over the universal cover $\tilde U$ that is Hodge at every point. If
+$\alpha_s$ is algebraic for $s$ in a non-empty open subset of $\tilde U$, then $\alpha_s$ is algebraic for every $s$.
+\end{lemma}
+\begin{proof}
+Components of the relative Hilbert scheme of $X_U/U$ are countably many and proper over $U$; their images are closed.
+Some component $C$ (or product of two, for $\Q$-combinations) whose cycle class equals $\alpha$ over an open set must
+dominate, hence surject onto $U$ (Baire). On connected $C$ the cycle class and the pull-back of $\alpha$ are flat
+sections that agree on an open set, hence everywhere.
+\end{proof}
+
+\begin{theorem}\label{thm:all}
+Let $a$ be a persistent character of the monomial family with $a_j=h$ for $j\in J$, $J$ as in Theorem~\ref{thm:qb}.
+Then the rational Hodge classes spanned by the Galois orbit of $e_a$ are algebraic on every smooth member $X_s$, $s\in U$.
+\end{theorem}
+\begin{proof}
+They are Hodge near the Fermat point, so on all of $\tilde U$ (the Hodge locus of a flat section is analytic). The
+set $\{\operatorname{rank}Q_0=|J|\}\cap U$ is open and non-empty (it contains the Fermat point). Apply
+Theorem~\ref{thm:qb} there and Lemma~\ref{lem:spread}.
+\end{proof}
+
+\section{Coverage}
+Persistent classes of the monomial Hodge-locus components through the Fermat point (atlas of
+\texttt{verification/atlas-general}); $J$ = Shioda--Katsura pieces, QB = Theorem~\ref{thm:qb}.
+
+\begin{center}
+\begin{tabular}{lrrrrrr}
+\toprule
+$(N,d)$ & components & classes & J & QB & QB$\setminus$J & full (J$\cup$QB)\\
+\midrule
+$(6,4)$ & 183 & 52419 & 31523 & 9114 & 2834 & 76\\
+$(6,6)$ & 771 & \multicolumn{5}{c}{computing}\\
+$(4,4)$ & 31 & 2112 & 1533 & 1153 & 189 & 22\\
+$(4,6)$ & 123 & 55428 & 39644 & 10054 & 1994 & 65\\
+$(4,8)$ & 39 & 27625 & 17119 & 9121 & 1344 & 15\\
+$(4,10)$ & 18 & 38490 & 28344 & 13794 & 1058 & 10\\
+\bottomrule
+\end{tabular}
+\end{center}
+For fourfolds these atlases are already closed by reflection quotients; the rows are a consistency check.
+For odd $d$ the method does not apply ($x_j^d$ is never a square of a monomial).
+
+\section{Limits}
+The quotient $X/K_J$ has Hodge level $\le 2$ in the middle degree; classes in or mixed with the $(N-1,1)$ part are out
+of reach (for quartic sixfolds: 1790 of 52419 atlas classes are obstructed for every diagonal quotient). The ingredients
+are due to Vial, Laterveer and Bloch--Srinivas; we have not found the application to Fermat-type quotients in the
+literature, but it may be folklore.
+
+\begin{thebibliography}{9}
+\bibitem{BS} S. Bloch, V. Srinivas, Remarks on correspondences and algebraic cycles, Amer. J. Math. 105 (1983).
+\bibitem{Fulton} W. Fulton, Intersection theory, Springer 1984.
+\bibitem{Laterveer} R. Laterveer, Algebraic varieties with small Chow groups, J. Math. Kyoto Univ. 38 (1998) 673--694.
+\bibitem{Vial} C. Vial, Algebraic cycles and fibrations, Doc. Math. 18 (2013); arXiv:1203.2650.
+\bibitem{Voisin} C. Voisin, The generalized Hodge and Bloch conjectures are equivalent for general complete
+intersections II, J. Math. Sci. Univ. Tokyo 22 (2015).
+\end{thebibliography}
+\end{document}

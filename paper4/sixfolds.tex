@@ -1,0 +1,308 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,amsmath,amsthm,booktabs}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{mainA}{Theorem A}
+\newtheorem*{mainB}{Theorem B}
+\newtheorem*{mainC}{Theorem C}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\CH}{\mathrm{CH}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Hdg}{\mathrm{Hdg}}
+\title{Quadric bundles, joins of K3 surfaces and the Hodge conjecture\\ for special hypersurfaces of dimension six}
+\author{Aleksandr Silaev}
+\address{Zillion Whales LLC}
+\date{December 2026. Draft, not externally reviewed.}
+\begin{document}
+\begin{abstract}
+For rationally connected sixfolds the Hodge conjecture is known in all degrees except the middle one, and there it is
+known essentially only when $\CH_1$ is small (cubic sixfolds, intersections of quadrics, Gushel--Mukai sixfolds). We give
+three sources of further examples among hypersurfaces $X\subset\PP^7$ that are not covered by these results.
+(A) If $d$ is even and $X=\{\sum x_i^d+\sum_{m\in S}s_mx^m=0\}$ has at least four coordinates that occur in $S$ only with
+exponent $0$ or $d/2$, the quotient of $X$ by the corresponding group $\mu_{d/2}^4$ is birational to a quadric-threefold
+bundle over $\PP^{\le3}$; Vial's fibration theorem and Laterveer's criterion, applied to the group projector, give the
+Hodge conjecture for the invariant part of $H^6(X)$. This works for every even $d$ (Fano, Calabi--Yau or general type)
+and, with $N-2$ coordinates, in every even dimension $N$.
+(B) For smooth quartics $f(x_0,\dots,x_3)$, $g(x_4,\dots,x_7)$ the Hodge conjecture for the quartic sixfold $f+g=0$ is
+equivalent to the algebraicity of Hodge classes in $T(Y_f)\otimes T(Y_g)$ for the quartic K3 surfaces $Y_f,Y_g$; by
+Buskin, Huybrechts and Varesco it holds unless the transcendental lattices are related by a Hodge similarity with
+non-square multiplier or have totally real multiplication of degree $>1$.
+(C) For the $183$ monomial Hodge-locus components of quartic sixfolds through the Fermat point these mechanisms, together
+with Shioda--Katsura pieces of level $\le1$, prove the Hodge conjecture for $40365$ of the $52419$ persistent Hodge classes
+($126$ components completely); we show that $990$ of the remaining classes cannot be reached by any diagonal quotient.
+The methods are known; the contribution is their application and the bookkeeping.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+Let $Y$ be a smooth projective rationally connected variety of dimension six. Lefschetz $(1,1)$ settles $H^2$ and $H^{10}$;
+Bloch--Srinivas \cite{BS} settles $H^4$ (the decomposition of the diagonal gives the Hodge conjecture for codimension-two
+cycles), hence $H^8$ by hard Lefschetz. The remaining case is $H^6$, where the decomposition of the diagonal only shows
+that $H^6(Y)$ comes from $H^4$ of a resolved divisor --- that is, from codimension-two classes on an arbitrary fivefold. In
+particular, being Fano gives nothing in the middle degree: the sextic sixfold in $\PP^7$ is Fano of index $2$ and the Hodge
+conjecture for it is open, as it is for quartic and quintic sixfolds.
+
+The known positive results in the middle degree all go through a criterion of Laterveer \cite{Laterveer}
+(see Vial \cite[Thm.~7.1]{Vial}): \emph{if $\CH_0(Y_\Omega)_\Q$ is supported on a threefold and $\CH_1(Y_\Omega)_\Q$ on a fourfold,
+$Y$ satisfies the Hodge conjecture.} The same decomposition shows that $H^6(Y)$ then has Hodge level $\le2$
+($h^{6,0}=h^{5,1}=0$). Examples: cubic sixfolds ($\CH_1=\Q$, Esnault--Levine--Viehweg \cite{ELV}, Otwinowska
+\cite{Otw}), complete intersections of two or three quadrics, Gushel--Mukai sixfolds ($\CH_1^{\rm hom}=0$,
+Bai \cite{Bai}; the generalised Hodge conjecture, Fu--Moonen \cite{FM}), and varieties fibred by quadrics, cubics or
+cellular varieties over bases of small dimension (Vial \cite[\S7]{Vial}). A quartic sixfold has $h^{5,1}=1$, so the
+criterion cannot apply to it directly.
+
+\subsection*{Results}
+Let $d=2h$ be even, $n=N+2$ with $N$ even, $S$ a set of monomials of degree $d$ in $x_0,\dots,x_{n-1}$,
+$X_s=\{\sum x_i^d+\sum_{m\in S}s_mx^m=0\}\subset\PP^{n-1}$, and $U$ the set of $s$ with $X_s$ smooth.
+A coordinate $j$ is \emph{even for $S$} if $m_j\in\{0,h\}$ for all $m\in S$.
+
+\begin{mainA}[Theorem~\ref{thm:qb}, Corollary~\ref{cor:all}]
+Let $J$ be a set of even coordinates with $|J|\ge\max(2,N-2)$ and $K=\mu_h^J$ acting on these coordinates. For every
+$s\in U$ with $\operatorname{rank}Q_0=|J|$ (an open set containing the Fermat point; $Q_0$ as in \S\ref{sec:bundle})
+every Hodge class in $H^N(X_s,\Q)^K$ is algebraic. The classes of $H^N(X_s,\Q)^K$ that are Hodge on all of $U$ are
+algebraic on every smooth member.
+\end{mainA}
+
+\begin{mainB}[Theorem~\ref{thm:join}]
+Let $f,g$ be quartic forms in four variables defining smooth K3 surfaces $Y_f,Y_g\subset\PP^3$, and $X=\{f(x_0..x_3)+g(x_4..x_7)=0\}$.
+If every Hodge class in $T(Y_f)\otimes T(Y_g)$ is algebraic on $Y_f\times Y_g$, the Hodge conjecture holds for $X$.
+This is the case if $T(Y_f)\not\cong T(Y_g)$ as Hodge structures, or if they are Hodge isometric and $\mathrm{End}_\Hdg T$
+is $\Q$ or a CM field.
+\end{mainB}
+
+\begin{mainC}[\S\ref{sec:atlas}]
+For the monomial Hodge-locus components of quartic sixfolds through the Fermat point, Theorems A, B and the level-one
+Shioda--Katsura criterion (Theorem~\ref{thm:j3}) prove the Hodge conjecture for $40365$ of the $52419$ persistent classes on
+the very general member of the corresponding component, and for all classes on $126$ of the $183$ components. Of the
+remaining $12054$ classes, $990$ lie in a $\mu$-isotypic part that contains $H^{5,1}$ for every diagonal quotient.
+\end{mainC}
+
+Theorem A is a direct application of Vial's fibration theorem; Theorem B combines the inductive structure of Shioda and
+Katsura with the algebraicity of Hodge isometries between K3 surfaces. We have not found either statement in the
+literature, but both are short consequences of known results and may be folklore. Their interest for us is that they
+are the first mechanism of our project that works in dimension six without assuming the Hodge conjecture for some
+auxiliary fourfold. For odd $d$ Theorem A does not apply ($x_j^d$ is not a square of a monomial).
+
+\section{Preliminaries}
+\subsection{Fibrations} \emph{Theorem (Vial \cite[Thm.~6.10]{Vial}).} Let $f\colon Z\to B$ be a projective surjective
+morphism of complex varieties, $B$ quasi-projective, such that $\CH_i(Z_b)_\Q=\Q$ for all $i\le l$ and all closed points
+$b\in B$. Then for $i\le l$, $\CH_i(Z)_\Q$ is supported on a closed subset of dimension $\le i+\dim B$. No smoothness or
+flatness is required, and the statement holds over a universal domain $\Omega$.
+
+\subsection{Finite quotients} For a finite group $K$ acting on a smooth projective $X$, $\CH_*(X/K)_\Q=\CH_*(X)^K_\Q
+=p_*\CH_*(X)_\Q$ with $p=|K|^{-1}\sum_{g}\Gamma_g$ \cite[Ex.~1.7.6]{Fulton}, and $H^*(X/K,\Q)=H^*(X,\Q)^K$.
+
+\subsection{Characters} At the Fermat point $H^N_{\rm prim}$ is spanned by eigenclasses $e_a$,
+$a\in\{1,\dots,d-1\}^n$, $\sum a_i\equiv0\pmod d$, of Hodge type $(N-q,q)$ with $q=\sum a_i/d-1$. The diagonal group
+$\{g\in(\Z/d)^n: g\cdot m\equiv0\ \forall m\in S\}$ acts on all $X_s$, with $g^*e_a=\zeta^{g\cdot a}e_a$; its isotypic
+parts are local systems over $U$ with constant Hodge numbers.
+
+\section{Quadric bundles}\label{sec:bundle}
+Let $J$ be a set of even coordinates, $r=|J|$, $K=K_J=\mu_h^J$ (acting by $x_j\mapsto\zeta_jx_j$, $j\in J$), and
+$Q_0(y)=\sum_{j\in J}y_j^2+\sum_{m=x_j^hx_k^h,\ j,k\in J}s_my_jy_k$.
+
+\begin{lemma}\label{lem:bundle}
+Let $|J|=r$ and $y_j=x_j^h$. Then $Y=X_s/K_J$ is the hypersurface $G=0$ in $\PP(1^{n-r},h^r)$ with
+$G=Q_0(y)+L(x;y)+c(x)$, $L$ linear in $y$ with coefficients of degree $h$ in the remaining coordinates $x$, $\deg c=d$.
+Let $W\to\PP(1^{n-r},h^r)$ be the weighted blow-up of $\PP(h^r)=\{x=0\}$; $W\to B=\PP^{n-r-1}$ is a $\PP^r$-bundle with
+fibre $\PP(1,h^r)\cong\PP^r$ (coordinates $u=t^h$, $y$). The strict transform $\hat Y=\{Q_0(y)+uL_b(y)+u^2c_b=0\}$ is
+projective, maps birationally onto $Y$, and surjects onto $B$. If $\operatorname{rank}Q_0=r$, every closed fibre $\hat Y_b$
+is a quadric of rank $\ge r$ in $\PP^r$.
+\end{lemma}
+\begin{proof}
+$x_j^d=y_j^2$; a monomial of $S$ has $y$-degree $0$, $1$ or $2$, the last only for $x_j^hx_k^h$. The rank of the
+quadratic form $(y,u)\mapsto Q_0(y)+uL_b(y)+u^2c_b$ is at least $\operatorname{rank}Q_0$ at every $b$, including points where
+$L_b=c_b=0$ (then the fibre is the cone over $\{Q_0=0\}$ with vertex the $u$-point). Irreducible fibres of constant
+dimension over the irreducible $B$ give an irreducible $\hat Y$.
+\end{proof}
+
+\begin{lemma}\label{lem:quadric}
+Let $Q\subset\PP^r$ be a quadric whose form has rank $\rho\ge r$ (i.e.\ corank $\le 1$ in $r+1$ variables). Then
+$\CH_i(Q)_\Q=\Q$ for $0\le i<(r-1)/2$. In particular, if $r\ge\max(2,N-2)$ this holds for all $i\le l:=\max(0,(N-4)/2)$.
+\end{lemma}
+\begin{proof}
+If $\rho=r+1$, $Q$ is smooth of dimension $r-1$, cellular, $\CH_i=\Q$ for $i<(r-1)/2$. If $\rho=r$, $Q$ is a cone with
+vertex a point $v$ over a smooth quadric $Q'$ of dimension $r-2$, and $Q\setminus v$ is an $\mathbb{A}^1$-bundle over $Q'$.
+Localisation $\CH_i(v)\to\CH_i(Q)\to\CH_{i-1}(Q')\to0$ gives $\CH_0(Q)=\Q$ and $\CH_i(Q)_\Q\cong\CH_{i-1}(Q')_\Q=\Q$ for
+$1\le i$, $i-1<(r-2)/2$. Finally $l<(r-1)/2$ iff $r>N-3$ (and $0<(r-1)/2$ for $r\ge2$).
+\end{proof}
+
+
+\begin{theorem}[Criterion QB]\label{thm:qb}
+Let $J$ be a set of even coordinates with $|J|\ge\max(2,N-2)$, and $s\in U$ with $\operatorname{rank}Q_0=|J|$. Then every
+Hodge class in $H^N(X_s,\Q)^{K_J}$ is algebraic.
+\end{theorem}
+\begin{proof}
+Put $l=\max(0,\lfloor (N-4)/2\rfloor)$, $p=\pi_K=|K|^{-1}\sum_{g\in K}\Gamma_g\in\CH^N(X\times X)_\Q$.
+
+\emph{(i) Chow groups of the quotient.} By Lemmas~\ref{lem:bundle}--\ref{lem:quadric} all closed fibres of
+$\hat Y\to B$ (over $\mathbb{C}$ and over a universal domain $\Omega$) have $\CH_i=\Q$ for $i\le l$, and $\dim B=n-1-|J|\le 3$.
+Vial's fibration theorem \cite[Thm.~6.10]{Vial} (projective surjective morphism to a quasi-projective base; no smoothness
+or flatness needed) gives: $\CH_i(\hat Y_\Omega)_\Q$ is supported on a closed subset of dimension $\le i+3$ for $i\le l$.
+Pushing forward along $\hat Y\to Y$ and using $\CH_i(Y)_\Q=\CH_i(X)_\Q^{K}=p_*\CH_i(X)_\Q$ \cite[Ex.~1.7.6]{Fulton}
+the same holds for $p_*\CH_i(X_\Omega)_\Q$, $i\le l$.
+
+\emph{(ii) Decomposition of the projector} (Laterveer's argument \cite{Laterveer}, written for $p$ instead of $\Delta$).
+Let $\eta$ be the generic point of $X$. Then $p|_{\eta\times X}=p_*(p|_{\eta\times X})\in p_*\CH_0(X_{k(X)})$, which is
+supported on some $Z_0$ with $\dim Z_0\le 3$ after embedding $k(X)\subset\Omega$. Bloch--Srinivas spreading gives
+$p=\Gamma_1+\Gamma_2$ with $\Gamma_1$ supported on $X\times Z_0$ and $\Gamma_2$ on $D_1\times X$, $\operatorname{codim}D_1\ge1$.
+Since $p=p\circ p=p\circ\Gamma_1+p\circ\Gamma_2$ and $p\circ\Gamma_2$ is still supported on $D_1\times X$, restrict
+$p\circ\Gamma_2$ to the generic point of a resolution $\tilde D_1$: it lies in $p_*\CH_1(X_{k(\tilde D_1)})$, supported on
+$Z_1$ with $\dim Z_1\le4$. Hence $p\circ\Gamma_2=\Gamma_3+\Gamma_4$ with $\Gamma_3$ supported on $\tilde D_1\times Z_1$ and
+$\Gamma_4$ on $D_2\times X$, $\operatorname{codim}D_2\ge 2$. Continue up to $i=l$: one obtains
+\[ p=\textstyle\sum_{i=0}^{l}\Gamma^{(i)}+R,\qquad \Gamma^{(i)}\subset \tilde D_i\times Z_i,\ \dim Z_i\le i+3,\quad
+R\subset D_{l+1}\times X,\ \operatorname{codim}D_{l+1}\ge l+1. \]
+
+\emph{(iii) Action on $H^N$.} Let $\alpha\in H^N(X,\Q)^K$ be a Hodge class, so $\alpha=p_*\alpha$. By (ii),
+$\alpha=\sum_i\Gamma^{(i)}_*\alpha+R_*\alpha$. The term $\Gamma^{(i)}_*\alpha$ factors through $H^N(\tilde Z_i)$ with
+$\dim\tilde Z_i\le i+3$; the term $R_*\alpha$ factors through $H^{N-2(l+1)}(\tilde D_{l+1})$ via restriction to
+$\tilde D_{l+1}$ and a correspondence. For $N=6$ ($l=1$): $H^6$ of a threefold is spanned by point classes; $H^6$ of a
+fourfold is dual to $H^2$ and its Hodge classes are algebraic by Lefschetz $(1,1)$ and hard Lefschetz; $R$ factors
+through $H^2(\tilde D_2)$, Lefschetz $(1,1)$ again. Each factorisation is a morphism of polarisable Hodge structures,
+so a Hodge class in the image lifts to a Hodge class, which is algebraic; hence $\alpha$ is algebraic. For general $N$
+the same bookkeeping is \cite[Thm.~7.1, case $n=3$]{Vial}, whose proof uses only the decomposition in (ii).
+\end{proof}
+
+\begin{remark}
+For $N=4$ the hypothesis is $|J|\ge 2$ (conic bundles over $\PP^3$) and the theorem reduces to Bloch--Srinivas. For
+$N=6$: $|J|\ge 4$, quadric threefold bundles over $\PP^{\le3}$. No condition on $d$ beyond evenness:
+$X_s$ may be Fano, Calabi--Yau or of general type.
+\end{remark}
+
+\begin{lemma}[spreading]\label{lem:spread}
+Let $\alpha$ be a flat section of $R^N\pi_*\Q$ over the universal cover $\tilde U$ that is Hodge at every point. If
+$\alpha_s$ is algebraic for $s$ in a non-empty open subset of $\tilde U$, then $\alpha_s$ is algebraic for every $s$.
+\end{lemma}
+\begin{proof}
+Components of the relative Hilbert scheme of $X_U/U$ are countably many and proper over $U$; their images are closed.
+Some component $C$ (or product of two, for $\Q$-combinations) whose cycle class equals $\alpha$ over an open set must
+dominate, hence surject onto $U$ (Baire). On connected $C$ the cycle class and the pull-back of $\alpha$ are flat
+sections that agree on an open set, hence everywhere.
+\end{proof}
+
+
+
+
+\begin{corollary}\label{cor:all}
+Let $a$ be a persistent character (the $\Q$-span of its Galois orbit is Hodge for all $s$ near the Fermat point) with
+$a_j=h$ for $j\in J$, $J$ as in Theorem~\ref{thm:qb}. Then these classes are algebraic on every smooth $X_s$.
+\end{corollary}
+\begin{proof}
+The Hodge locus of a flat section is analytic, so the classes are Hodge on the universal cover $\tilde U$. The set
+$\{\operatorname{rank}Q_0=|J|\}\cap U$ is open and contains the Fermat point; apply Theorem~\ref{thm:qb} there and
+Lemma~\ref{lem:spread}.
+\end{proof}
+
+\begin{remark}[Hodge level]
+An invariant character $b$ has $b_j=h$ on $J$, so $\sum b\ge |J|h+(n-|J|)$; for $N=6$, $d=4$ this is $\ge12>8$, so
+$H^6(X_s)^K$ has no $(5,1)$-part, as Laterveer's criterion requires. For quartic sixfolds the $(5,1)$-part is the single
+character $(1,\dots,1)$, and a diagonal quotient kills it iff $(1,\dots,1)\notin\langle S,a\rangle$.
+\end{remark}
+
+\begin{remark}
+For $N=4$ the condition is $|J|\ge2$ (conic bundles over $\PP^3$) and the statement reduces to Bloch--Srinivas.
+\end{remark}
+
+\section{Joins of quartic K3 surfaces}\label{sec:join}
+For a form $f$ in $k$ variables put $Y_f=\{f=0\}\subset\PP^{k-1}$ and $S_f=\{f+u^4=0\}\subset\PP^k$. Shioda--Katsura
+\cite{SK} (for arbitrary smooth $f,g$ see \cite{SKgen}): the blow-up of $X=\{f+g=0\}$ along $Y_f\sqcup Y_g$ is a
+quotient of a blow-up of $S_f\times S_g$ by $\mu_4$, and
+\[ H^{N}_{\rm prim}(X)\;\cong\;\bigl[H^{\bullet}(S_f)\otimes H^{\bullet}(S_g)\bigr]^{\mu_4}_{\deg N}\ \oplus\
+\bigl[H^{\bullet}_{\rm prim}(Y_f)\otimes H^{\bullet}_{\rm prim}(Y_g)\bigr](-1), \]
+both isomorphisms and their inverses being induced by algebraic correspondences.
+
+\begin{theorem}\label{thm:join}
+Theorem B holds.
+\end{theorem}
+\begin{proof}
+For $f,g$ quartics in four variables, $N=6$: the first summand is $[H^3(S_f)\otimes H^3(S_g)]^{\mu_4}$ with $S_f,S_g$
+smooth quartic threefolds. These are rationally connected, so by Bloch--Srinivas $H^3(S_f)$ is a direct summand, via
+algebraic correspondences, of $H^1(\tilde D_f)(-1)$ for a resolved surface $\tilde D_f$ (Liebermann's trick makes the
+inverse algebraic). A Hodge class in $H^3\otimes H^3$ lifts to one in $H^1(\tilde D_f)\otimes H^1(\tilde D_g)\subset
+H^2(\tilde D_f\times\tilde D_g)$, algebraic by Lefschetz $(1,1)$. In the second summand, $H^2_{\rm prim}=NS_{\rm prim}\oplus T$;
+$NS\otimes NS$ is algebraic, $NS\otimes T$ and $T\otimes NS$ contain no Hodge classes, and Hodge classes in
+$T(Y_f)\otimes T(Y_g)\cong\mathrm{Hom}_\Hdg(T(Y_f),T(Y_g))$ are algebraic by hypothesis. If $T(Y_f)\not\cong T(Y_g)$ the
+Hom is $0$ (both are irreducible). If they are Hodge isometric and $E=\mathrm{End}_\Hdg T$ is $\Q$ or CM, the Hom is spanned
+by Hodge isometries (Varesco \cite[\S0.2]{Varesco}), which are algebraic (Buskin \cite{Buskin}, Huybrechts \cite{Huy}).
+\end{proof}
+
+\begin{remark}
+The open cases are Hodge similarities with non-square multiplier and totally real $E\ne\Q$; for the latter Varesco
+proves algebraicity conditionally on Kuga--Satake. The family of such $X$ has dimension $38$ inside the $266$-dimensional
+moduli of quartic sixfolds. The same argument with level-one pieces gives:
+\end{remark}
+
+\begin{theorem}[level-one Shioda--Katsura pieces]\label{thm:j3}
+Let $d\le4$ and let $a$ be a persistent character of a monomial family with independent coefficients. Suppose that for
+every non-Fermat block $B$ (connected component of the support graph of $S$) the Shioda--Katsura piece of $a$ is a point,
+$H^1$ of a curve, a $2$-dimensional piece of type $(1,1)$, or $H^3_\chi$ of a smooth threefold of degree $\le4$ in
+$\PP^4$, of constant type on the coset of the block group. Then the classes of $a$ are algebraic on the very general
+member.
+\end{theorem}
+\begin{proof}[Sketch]
+As in the proof of Theorem B, each block piece is a direct summand of $H^1$ of a curve or a resolved surface (twisted),
+via algebraic correspondences; constancy of the type makes the Hermitian form definite on the eigenspace, so the piece has
+finite monodromy and is constant after a finite base change. Its value at the Fermat point is of CM type by $\Q(i)$
+($d=4$) or $\Q(\zeta_3)$ ($d=3$), so the class corresponds to a Hodge class on an abelian variety isogenous to a power
+of an elliptic curve with CM, tensored with divisor classes; such classes are generated by divisors.
+\end{proof}
+
+\section{The quartic sixfold atlas}\label{sec:atlas}
+The monomial components of the Hodge locus through the Fermat point (smooth there with tangent space spanned by monomials)
+are enumerated by a closure operator on subgroups of $(\Z/d)^n$ (companion paper on monomial atlases). For $(N,d)=(6,4)$
+there are $183$ components up to permutation, with $52419$ persistent classes in total.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+criterion & classes & components fully covered\\
+\midrule
+Shioda--Katsura pieces of dim $\le 2$ (J) & 31523 & 61\\
+Theorem~\ref{thm:j3} (J3) & 38451 & 119\\
+Theorem A (QB) & 9114 & --\\
+J $\cup$ QB & 34357 & 76\\
+J3 $\cup$ QB & \textbf{40365} & \textbf{126}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\emph{Obstruction.} For a persistent $a$ and the largest diagonal group $H_a$ fixing $e_a$, the invariant characters are
+those in the subgroup $\langle S,a\rangle$. If $(1,\dots,1)\in\langle S,a\rangle$, every diagonal quotient through which $a$
+passes has $h^{5,1}\ne0$, so Laterveer's criterion cannot apply to it. This happens for $1790$ classes, of which $800$ are
+covered by Theorem~\ref{thm:j3} and $990$ are not.
+
+\emph{Other degrees.} For sextic sixfolds ($d=6$, $771$ components) the QB count is in progress. For quintic sixfolds Theorem A
+does not apply; of $9904$ persistent classes, $6352$ pass the Hodge-level test and $4000$ are covered by J. For cubic
+sixfolds all $418$ classes are algebraic on every member, since the Hodge conjecture holds for all cubic sixfolds
+(Laterveer, with $\CH_1=\Q$).
+
+\section{Scope}
+Theorem A never reaches classes that interact with the $(N-1,1)$-part, and Theorem B reduces to the open Hodge
+conjecture for products of K3 surfaces in the remaining cases. Neither touches the general quartic, quintic or sextic
+sixfold. Computations: \texttt{verification/fano6} and \texttt{verification/derived} in the repository.
+
+\begin{thebibliography}{99}
+\bibitem{Bai} C. Bai, Some motivic properties of Gushel--Mukai sixfolds, arXiv:2201.11175.
+\bibitem{BS} S. Bloch, V. Srinivas, Remarks on correspondences and algebraic cycles, Amer. J. Math. 105 (1983) 1235--1253.
+\bibitem{Buskin} N. Buskin, Every rational Hodge isometry between two K3 surfaces is algebraic, J. reine angew. Math. 755 (2019).
+\bibitem{ELV} H. Esnault, M. Levine, E. Viehweg, Chow groups of projective varieties of very small degree, Duke Math. J. 87 (1997).
+\bibitem{FM} L. Fu, B. Moonen, Algebraic cycles on Gushel--Mukai varieties, \'Epijournal G\'eom. Alg\'ebrique.
+\bibitem{Fulton} W. Fulton, Intersection theory, Springer 1984.
+\bibitem{Huy} D. Huybrechts, Motives of isogenous K3 surfaces, Comment. Math. Helv. 94 (2019).
+\bibitem{Laterveer} R. Laterveer, Algebraic varieties with small Chow groups, J. Math. Kyoto Univ. 38 (1998) 673--694.
+\bibitem{Otw} A. Otwinowska, Remarques sur les groupes de Chow des hypersurfaces de petit degr\'e, C. R. Acad. Sci. Paris 329 (1999) 51--56.
+\bibitem{SK} T. Shioda, T. Katsura, On Fermat varieties, T\^ohoku Math. J. 31 (1979) 97--115.
+\bibitem{SKgen} Shioda--Katsura construction for arbitrary smooth summands, arXiv:2106.06117, Thm.~1.5.
+\bibitem{Varesco} M. Varesco, Hodge similarities, algebraic classes, and Kuga--Satake varieties, arXiv:2304.02519.
+\bibitem{Vial} C. Vial, Algebraic cycles and fibrations, Doc. Math. 18 (2013) 1521--1553; arXiv:1203.2650.
+\bibitem{Voisin} C. Voisin, The generalized Hodge and Bloch conjectures are equivalent for general complete intersections II, J. Math. Sci. Univ. Tokyo 22 (2015).
+\end{thebibliography}
+\end{document}
