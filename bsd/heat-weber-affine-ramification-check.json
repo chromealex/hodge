@@ -1,0 +1,231 @@
+{
+  "status": "PASS_EXACT_AFFINE_MODEL",
+  "checks": 3482,
+  "cases": [
+    {
+      "p": 5,
+      "residueDegree": 1,
+      "classRank": 3,
+      "affineDegreeOverK": 125,
+      "normalClosureDegreeOverK": 500,
+      "conductorSums": [
+        10,
+        2,
+        3
+      ],
+      "absoluteDiscriminantExponents": {
+        "two": 560,
+        "seventeen": 124,
+        "p": 93
+      },
+      "rootDiscriminantApprox": 35.045051045860774,
+      "local": [
+        {
+          "order": 2,
+          "orbits": {
+            "1": 1,
+            "2": 62
+          }
+        },
+        {
+          "order": 4,
+          "orbits": {
+            "1": 1,
+            "4": 31
+          }
+        }
+      ],
+      "translationOrbits": {
+        "5": 25
+      }
+    },
+    {
+      "p": 13,
+      "residueDegree": 1,
+      "classRank": 2,
+      "affineDegreeOverK": 169,
+      "normalClosureDegreeOverK": 2028,
+      "conductorSums": [
+        30,
+        6,
+        11
+      ],
+      "absoluteDiscriminantExponents": {
+        "two": 758,
+        "seventeen": 168,
+        "p": 154
+      },
+      "rootDiscriminantApprox": 62.26031828948184,
+      "local": [
+        {
+          "order": 2,
+          "orbits": {
+            "1": 1,
+            "2": 84
+          }
+        },
+        {
+          "order": 3,
+          "orbits": {
+            "1": 1,
+            "3": 56
+          }
+        },
+        {
+          "order": 4,
+          "orbits": {
+            "1": 1,
+            "4": 42
+          }
+        },
+        {
+          "order": 6,
+          "orbits": {
+            "1": 1,
+            "6": 28
+          }
+        },
+        {
+          "order": 12,
+          "orbits": {
+            "1": 1,
+            "12": 14
+          }
+        }
+      ],
+      "translationOrbits": {
+        "13": 13
+      }
+    },
+    {
+      "p": 3,
+      "residueDegree": 2,
+      "classRank": 3,
+      "affineDegreeOverK": 729,
+      "normalClosureDegreeOverK": 5832,
+      "conductorSums": [
+        20,
+        4,
+        7
+      ],
+      "absoluteDiscriminantExponents": {
+        "two": 3278,
+        "seventeen": 728,
+        "p": 1274
+      },
+      "rootDiscriminantApprox": 51.06111260489031,
+      "local": [
+        {
+          "order": 2,
+          "orbits": {
+            "1": 1,
+            "2": 364
+          }
+        },
+        {
+          "order": 4,
+          "orbits": {
+            "1": 1,
+            "4": 182
+          }
+        },
+        {
+          "order": 8,
+          "orbits": {
+            "1": 1,
+            "8": 91
+          }
+        }
+      ],
+      "translationOrbits": {
+        "3": 243
+      }
+    },
+    {
+      "p": 7,
+      "residueDegree": 2,
+      "classRank": 2,
+      "affineDegreeOverK": 2401,
+      "normalClosureDegreeOverK": 115248,
+      "conductorSums": [
+        120,
+        24,
+        47
+      ],
+      "absoluteDiscriminantExponents": {
+        "two": 10802,
+        "seventeen": 2400,
+        "p": 4700
+      },
+      "rootDiscriminantApprox": 131.60614840101488,
+      "local": [
+        {
+          "order": 2,
+          "orbits": {
+            "1": 1,
+            "2": 1200
+          }
+        },
+        {
+          "order": 3,
+          "orbits": {
+            "1": 1,
+            "3": 800
+          }
+        },
+        {
+          "order": 4,
+          "orbits": {
+            "1": 1,
+            "4": 600
+          }
+        },
+        {
+          "order": 6,
+          "orbits": {
+            "1": 1,
+            "6": 400
+          }
+        },
+        {
+          "order": 8,
+          "orbits": {
+            "1": 1,
+            "8": 300
+          }
+        },
+        {
+          "order": 12,
+          "orbits": {
+            "1": 1,
+            "12": 200
+          }
+        },
+        {
+          "order": 16,
+          "orbits": {
+            "1": 1,
+            "16": 150
+          }
+        },
+        {
+          "order": 24,
+          "orbits": {
+            "1": 1,
+            "24": 100
+          }
+        },
+        {
+          "order": 48,
+          "orbits": {
+            "1": 1,
+            "48": 50
+          }
+        }
+      ],
+      "translationOrbits": {
+        "7": 343
+      }
+    }
+  ]
+}

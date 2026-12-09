@@ -6718,3 +6718,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## Minimal Weber derivative criterion, split/inert correlation and negative point screen
 
 **Status:** exact minimal-index characterization using published BSS higher Fitting theorem; split Kummer/class independence versus inert perfect pairing, conditional positive density at actual rank d. Exact p=3 point-Frobenius positive and negative witnesses; negative ell=59 predicts derivative zero (not directly replayed). No new primary closure, no uniform rank bound. Classical inputs; specialized deductions novelty unverified. [Proof and handoff](theory-heat-weber-minimal-derivative.md).
+
+
+---
+
+## Affine class quotient: exact discriminants and normal-generation obstruction
+
+**Status:** hypothetical faithful rank r gives affine degree q^r subfield with exact discriminant and local splitting; fixed inertia profiles and normal generation alone cannot bound r. Abstract exact finite-field checks PASS, no actual rank-three field constructed or excluded. No new primary vanishing, no uniform rank bound. Classical inputs and earlier affine discriminant note acknowledged; specialized deduction novelty unverified. [Proof and handoff](theory-heat-weber-affine-ramification.md).
