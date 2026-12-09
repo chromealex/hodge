@@ -3101,3 +3101,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR73 — Chebotarev detecting sets and full-support compatibility barrier
 
 **Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** For fixed cores with nonempty affine compatible family not containing zero, construct simultaneous detecting primes by Kummer duality and Chebotarev; possible scales have density zero. Cyclotomic scalar-action argument gives split primes in arbitrary unit progressions modulo q^k, permitting infinitely many full-support AR72 test-passing prime-scale pairs if a core profile is compatible. This is a conditional barrier, not actual Beal solutions or a concrete compatible field, and does not disprove a universal core-only separator. Classical Kummer and Chebotarev credited. No actual ray/Chebotarev field computations. See PROOF-AR73.md.
+
+
+## Candidate AR74 — Signed rectangle hyperelliptic descent and exact recovery
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** Mixed signed rectangle yields norm-one Cayley model of genus q-1 over degree pr(p-1)(r-1)/4 field. With rational scale recovery and both marginal norm power tests it is equivalent to the actual global q-power condition. Injection into normal closure proved even when q divides its relative degree. Compatible mixed class with q<pr excludes zero-scale boundary points. Classical generalized Fermat and hyperelliptic descent credited; no novelty claimed for fixed-signature finiteness. GP model generator unexecuted, no compatible representative or rational points determined. See PROOF-AR74.md.
