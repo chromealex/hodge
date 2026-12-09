@@ -119,6 +119,8 @@ The current tree contains 166 theory notes. This initial pass collects 16 select
 
 | HEAT-040 | Independent exact norm-five base-case replay of Jaswal Appendix A; autocorrelation audit | Verification of existing lemma, no priority claimed; global Hermitian-square normalization remains unverified. |
 
+| HEAT-041 | Theorem 8.2 and Burungale-Flach audit; C_(34,p)=1/2 for all good p<=5000 conditional only on audited preprint Thms 1.1(i), 8.2; Sha[p^inf]=0 unconditionally for p<=2000; conditional reduction of finiteness of Sha(E34) | Audit + standard reduction. Prior art: Banwait arXiv:2609.08431 (same ordinary criterion, other CM curves). Finiteness for almost all p remains open. |
+
 ## Collected proof arguments
 
 The following are complete selected argument sections from the source notes, not just theorem summaries. References and assumptions outside a selected section remain available at the immutable source link. Historical statements about source checks or experiments refer to the original stages, not a new verification today.
@@ -4579,3 +4581,19 @@ The remaining analytic normalization in Theorem 8.2 includes Section 7's Hermiti
 The standalone Python companion was executed with SymPy in the current calculation environment. PASS: exact field irreducibility, CM kernel and order, normalized Miller values, the simplified identities (2), 24 generator-line cases and six quaternion signs. No numerical evaluation, PARI/GP, or heavy additional job on the user's Mac was required. Run it with python3 bsd/heat-tame-quaternion-base-check.py in a Python environment with SymPy. The full repository suite, complete proof of Section 7, full independent referee audit, and proof-assistant verification have not been performed.
 
 The new task is an independently checked derivation or audit of the actual Hermitian-square normalization in Section 7; not another census. HEAT-040 is a verification of an existing paper's finite base case and a source audit, not a potentially original general theorem. Register it with that explicit status. The previous HEAT-037 bad-prime calculation remains pending its unconditional certification log. General BSD, full base Sha finiteness, and the universal scalar are open.
+
+---
+
+## HEAT-041. Remaining preprint inputs, C_(34,p)=1/2 up to 5000, finiteness reduction
+
+**Status:** Source audit + standard reduction. No priority claimed. Prior art: Banwait, arXiv:2609.08431.
+
+**Origin:** [theory-heat-finiteness-reduction.md](theory-heat-finiteness-reduction.md).
+
+- Theorem 8.2 (Jaswal App. A) was read in full. No error was found. It was confirmed numerically end to end: M_2 from the actual L-values agrees with the quaternion formula at 10 pairs (p,q).
+- Burungale-Flach Prop. 4.1 is used correctly. There are 4 gaps in exposition and citations, and no errors.
+- With exact j_q and S_q from HEAT-033/036: C_(34,p)=1/2 for every good p<=5000 (and 23 primes near 1e5). This is conditional only on preprint Thms 1.1(i) and 8.2, which we audited but which are not refereed.
+- Unconditional Sha(E34/Q)[p^inf]=0 is extended to all good p<=2000 (300 primes).
+- Reduction: finiteness of Sha(E34) is equivalent to [Sha[17^inf] finite] + [ord L_p=2 at every good p] + [v_p(c2)=v_p(Reg_gamma) for almost all p].
+- "lambda_p=2 for almost all p" is heuristically false, because the expected number of p dividing the regulator grows like log log x. Example: p=61.
+- The concrete uniform route is to prove that C_(34,p) is the reduction of one rational number (Tan's refined Mazur-Tate conjecture). This is open.
