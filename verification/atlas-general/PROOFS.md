@@ -1,0 +1,20 @@
+# Possibly new proofs (thread "atlas-general", 2026-12-09), for the independent reviewer
+
+## AG-1. Lemma C: the closure operator c(L) = <T1(P(L))> is monotone and extensive (README §1)
+- **Check:** antitonicity of P and T1; the extensivity argument (a + m is a non-middle character of the coset a + L);
+  that excluding x_i^d, x_i^{d-1}x_j from T1 does not break it (monomials of S are never of those types).
+
+## AG-2. Completeness of the BFS for every (d, n) (README §1, components.py)
+- **Statement:** monomial components through Fermat = closed L with P(L) ≠ ∅; all are reached by "add a monomial, close".
+- **Check:** the chain argument; the implementation of L^⊥ over Z/d for composite d (perp()); agreement 123 = 123 at (6,6).
+
+## AG-3. Generalized Fano quotient F for degree-d fourfolds (coverage_f.py)
+- **Statement:** if Σ_j (r_j − 1) > d − n, H-invariant Hodge classes are algebraic on every smooth member.
+- **Check:** Hurwitz with several reflection subgroups; klt Fano ⇒ rationally connected; Conte–Murre on a resolution.
+
+## AG-4. Generalized join pieces J with Shioda instead of E^N (coverage_j.py)
+- **Check:** the step "constant part algebraic at Fermat because the Fermat class a is algebraic (Shioda d < 21) and
+  the inductive correspondences can be inverted up to a nonzero factor"; the (1,1)-surface piece contraction step.
+
+## AG-5. Consequences
+- HC for the very general member of all 3 monomial components through Fermat of nonic fourfolds; none exist for d = 7.
