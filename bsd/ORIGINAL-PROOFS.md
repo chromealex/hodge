@@ -6874,3 +6874,9 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-ARITH-21 — analytic weight continuation and four-value certificate at inert primes
 
 **Status:** deduction from Jaswal's 9 December 2026 preprint, Theorem 1.2 and equations (6.2)–(6.5), not independent validation of its deep inputs. Restricted analytic weight continuation with falling-factorial tail bounds yields b0=b1=0 and, if b2 is nonzero, finiteness of the entire inert p-primary Sha with log_p order <= v_p(b2)-2. The normalized four-critical-value combination (11 V4 - 56 V3 + 114 V2 - 104 V1)/24 recovers b2 mod p^4 for every inert p>=7; a nonzero residue forces vanishing. Exact polynomial and valuation model PASS (78+8770), no actual V_j evaluated and no new primary closed. Uniform nonvanishing across p and split-prime half remain open. Classical analytic ingredients, specialized priority unverified. [Proof and handoff](theory-arith-21-inert-weight-certificate.md).
+
+---
+
+## BSD-ARITH-22 — all-weight specialization and finite coefficient ideals
+
+**Status:** conditional on Jaswal's preprint inputs; actual PDF (6.2)–(6.5), Lemma 6.2 and Proposition 6.4 checked. The proof of Theorem 1.2 works for every positive j divisible by p^(a-1). Three normalized values recover b2,b3,b4 mod p^4; any nonzero residue forces inert primary Sha vanishing, without assuming finiteness. Direct four weighted torsion coefficients and a general finite coefficient-ideal test obtained; dependence on p persists. Actual local script PASS (108 Vandermonde checks and 14641 formal coefficient models, 120 model rescues); zero actual critical values or new primary closures. Priority unverified, deep source inputs not independently proved. Uniform nonvanishing remains open. [Proof and handoff](theory-arith-22-multiweight-coefficient-ideal.md).
