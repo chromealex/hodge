@@ -3091,3 +3091,23 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR71 — Coupled singular affine profile and mixed nonpower
 
 **Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ONLY.** A single degree-pr root ideal has the two marginal ideals as norms. The entire singular local log, including the exceptional normalized component, is a universal affine profile with one shared scalar. The mixed class is nonzero for q<pr without requiring q>max(p,r); a third independent class/regulator defect follows, together with a common-scalar image test. Refines AR49/52/54/70, no claim of novelty of standard projectors or Selmer sequence. No universal global incompatibility, no new family closure or Beal proof. See PROOF-AR71.md.
+
+
+## Candidate AR72 — Split-support affine ray obstruction
+
+**Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ONLY.** The full common factor splits locally at all primes over AC. Exact ray quotient kernel characterizes simultaneous global virtual-unit compatibility with these splitting conditions, including q-class lifts. Folded harmonic recurrence and explicit two-principal-ideal certificate for fixed cores implemented. Classical ray exact sequence and CRT credited. GP unexecuted, no actual new ray groups, no new full family closure or Beal proof. See PROOF-AR72.md.
+
+
+## Candidate AR73 — Chebotarev detecting sets and full-support compatibility barrier
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** For fixed cores with nonempty affine compatible family not containing zero, construct simultaneous detecting primes by Kummer duality and Chebotarev; possible scales have density zero. Cyclotomic scalar-action argument gives split primes in arbitrary unit progressions modulo q^k, permitting infinitely many full-support AR72 test-passing prime-scale pairs if a core profile is compatible. This is a conditional barrier, not actual Beal solutions or a concrete compatible field, and does not disprove a universal core-only separator. Classical Kummer and Chebotarev credited. No actual ray/Chebotarev field computations. See PROOF-AR73.md.
+
+
+## Candidate AR74 — Signed rectangle hyperelliptic descent and exact recovery
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** Mixed signed rectangle yields norm-one Cayley model of genus q-1 over degree pr(p-1)(r-1)/4 field. With rational scale recovery and both marginal norm power tests it is equivalent to the actual global q-power condition. Injection into normal closure proved even when q divides its relative degree. Compatible mixed class with q<pr excludes zero-scale boundary points. Classical generalized Fermat and hyperelliptic descent credited; no novelty claimed for fixed-signature finiteness. GP model generator unexecuted, no compatible representative or rational points determined. See PROOF-AR74.md.
+
+
+## Candidate AR75 — Universal Dickson quotients and mixed reflection obstruction
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** For q<pr and a compatible AR74 class, h/mu is not a qth power by the translation norm. The natural reflection requires a degree-q extension; two genus-(q-1)/2 universal Dickson quotient equations have coefficients independent of cores and nu, with maps descending to the degree-q field F'. Actual rectangle points give quotient x of exact degree q over F. Classical dihedral quotient and isogeny theory credited. No universal rank estimate, actual compatible class or arithmetic points computed. See PROOF-AR75.md.
