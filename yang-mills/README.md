@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-18-ADJOINT-HOLONOMY-COERCIVITY.md](QM-18-ADJOINT-HOLONOMY-COERCIVITY.md) proves a conditional Wilson SU(2) two-holonomy adjoint small-ball bound and a high-probability all-field finite-torus lower for the bare adjoint covariant Laplacian of order 1/(1+beta+sqrt(log volume)). At fixed finite beta its infinite-volume spectral bottom is nevertheless zero almost surely by rare nearly flat cubes. This auxiliary orbit-metric estimate does NOT control the physical singlet Hamiltonian or block angle. 818 actually executed deterministic/control checks PASS; no continuum gate closure.
+
 [QM-17-NORMALIZED-SEPARATOR-OVERLAP.md](QM-17-NORMALIZED-SEPARATOR-OVERLAP.md) gives the sharp arbitrary-product-tilt two-wing angle bound through the normalized half-cylinder Gram overlap, with exact finite-cutoff spectral-tail separation. A strictly positive reversible two-state control has stationary gap 1/2 yet fixed rare-endpoint bridge correlation tending to one. The actual periodic-transverse Wilson cylinder is not a cubical DLR good-fibre bound. 428 finite control checks PASS; no continuum gate closure.
 
 [QM-16-DEFECT-ABSORBING-BISECTION.md](QM-16-DEFECT-ABSORBING-BISECTION.md) gives an explicit conditional finite-box gap criterion with no lower bound on bad intermediate fibres, using refreshable exterior witnesses that may overlap the split node. Var <= C h+(sqrt(A Var)+sqrt(B h))^2, so A<1 yields a quantitative positive gap. QM-9 supplies actual SU(2) witness probabilities for the indicated geometry; good-angle margins, root input and exceeding the QM-8 threshold remain unproved. 840 finite model checks PASS; no continuum gate closure.
