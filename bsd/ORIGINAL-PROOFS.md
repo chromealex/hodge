@@ -5578,3 +5578,16 @@ The unit data are not yet available in the current environment. No regulator int
 
 Files: bsd/heat-bad17-analytic-product.py, bsd/heat-bad17-unit-places-check.mjs, this note, ORIGINAL-PROOFS.md. If the user's existing GP process returns CERTIFICATION_RESULT 1, use HEAT-037 directly: it avoids this alternative path. Otherwise obtain exact independent units (e.g. from bnfinit with units, which only supplies a candidate subgroup, not unconditional fullness) and the field model; certify their integrality, nonzero regulator interval, and either 17-saturation or the weaker determinant criterion above. The deposited unit files were inaccessible; a local PARI installation was not available. No full repository suite run, no new primary component closed, no claim of worldwide originality, no proof of Sha finiteness or BSD. The concurrent branch's other Euler-system candidate is preserved, not certified by this calculation.
 
+---
+
+## HEAT-049. Anatomy of (T): elementary layers, equivalence with the hard part, C_p=1/2 for all p<26000
+
+**Status:** Lemma proved (finite check + bijection); equivalence analysis; conditional extension. No proof of finiteness.
+
+**Origin:** [theory-heat-T-anatomy.md](theory-heat-T-anatomy.md); heat-T-symmetry-check.mjs, heat-T-zeroth-moment-check.py, heat-T-coverage-p26000.json.
+
+- (T) has four layers: (1) θ_q ∈ I (Σc=0: from Thm 8.2 + L(E,1)=0; checked as an integer identity for every n≡1 mod 4 up to 1200, composite n included); (2) θ_q ∈ I^2 away from 2: **proved**; (3) q-independence of the ratio: Jaswal Thm 1.1(i); (4) the value C_p=1/2.
+- Lemma A (proved for all q): c_q(1/x) = c_q(x) = c_q(-x). Conjugation by k and by i are bijections on norm-q normal forms, and the weight w is invariant (exhaustive check of all 78,336 invertible residues mod 17). Corollary: the first moment vanishes mod (q-1)/2.
+- Equivalence: the nonvanishing form (T^≠) for all p ⟺ Sha(E34)[p]=0 for all p ∉ {2,3,17}, i.e. the hard part of BSD. No weaker statement that still gives finiteness exists (all-or-nothing in q). (T) itself lies between finiteness and ETNC (Burns: Mazur–Tate refined ⟸ ETNC).
+- Proved special case (conditional on audited preprint): (T_q) mod p for **every q** and every prime 5≤p<26000, p≠17; hence Sha(E34)[p]=0 for these p (plus 583 primes up to 74,869). Census: 2C≡1 mod p in all rows, 0 exceptions. Extends the conditional bound p≤5000 of HEAT-041.
+- New lead: |θ_χ(τ_q)|^2 ∝ L(E,χ,1) and θ_1(τ_q)=0, so the Mazur–Tate element factors as Θ_q·Θ_q^ι. Then S_q ∝ -(first tame derivative of one CM theta value)^2. Layer 4 becomes a **rank-1-type** tame identity over Q(i) (a tame Coates–Wiles / Rubin formula linking DΘ_q to log V_q), in the spirit of the Rodriguez-Villegas–Zagier square roots of central values. Not yet tested.
