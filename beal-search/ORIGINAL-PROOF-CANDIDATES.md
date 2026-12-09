@@ -2966,3 +2966,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR44 — Sign-independent dyadic (3,5) exclusion and shortened dependency chain
 
 **Status: PRIORITY UNRESOLVED / INDEPENDENT REVIEW REQUIRED.** All three dyadic orientations follow using known repeated-exponent theorems and sign-independent simultaneous descent on 45 labels with the AR40 rank certificate. Known literature distinguished from our specialized argument. Full proof in PROOF-AR44.md. No claim of general Beal proof.
+
+
+## Candidate AR45 — Signed simultaneous descent for dyadic (3,7)
+
+**Status: PRIORITY UNRESOLVED.** Specific exact class/unit certificate and joint residue reduction to one genus-six twist in PROOF-AR45.md; classical tools credited. Remaining s=1 unresolved; no claim of general Beal proof.
