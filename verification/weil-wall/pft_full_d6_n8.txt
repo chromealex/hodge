@@ -1,0 +1,9 @@
+# Mac run (2026-12-09, main 816e526, 4 min 55 s): run_full.sh on all 311 open sextic-sixfold components, residual 107720
+components with residual 272 fully closed by PFT 91 | classes 107720 accepted 54092
+41276 (True, (('PFT', 3),)) ('22200000 00040101 00033000 00020202 00013101 00000303', '13515225')
+26840 (False, (('hard', 6),)) ('30000003 21111000 10000221', '11345244')
+26788 (False, (('hard', 5),)) ('22200000 20021100 00003300 00000033', '12423525')
+6960 (True, (('PFT', 3), ('PFT', 3))) ('30030000 22200000 00002220 00000033', '12441435')
+5856 (True, (('PFT', 4),)) ('30300000 11111100 03030000 00003300', '11353515')
+# count_cases: 1176 distinct (block, character) cases; pft_sanity: cases 1176 flagged 0
+# union logs: residual sum 107720, P 901516, 311 components (matches run2 / 1bfa952)
