@@ -1,0 +1,50 @@
+# PROOF-AR67 — A two-level modular reduction for the D=5 core
+
+## Statement and status
+
+Let A,B,c be positive integers, let r>=5 be a prime distinct from 11, and suppose A^3+B^11=(5c^3)^r is primitive (the three bases pairwise coprime). Write r=3k+s, s=1 or 2, d=5^s and Z=5^k c^r. Then A^3+B^11=d Z^3, with A,B,Z pairwise coprime and 5 not dividing AB. We prove that any such solution supplies a weight-two normalized cuspidal newform of trivial character and level exactly 1350 if B is even or exactly 10800 if B is odd, together with a prime of its coefficient field above 11 satisfying the explicit congruences below. The same proof applies to the enlarged coefficient equation with these coprimality hypotheses. This is a new finite modular reduction in the project, NOT a completed exclusion: the modular-form sieve has not been run in GP. No dependence on AR63 is needed for this reduction.
+
+## 1. Frey curve and irreducibility
+
+Use E: y^2=x^3+a4*x+a6 with a4=-3dAZ and a6=d(dZ^3+A^3). This is the rational twisted version of the usual (3,3,p) Frey construction. Direct expansion gives c4=144dAZ, Delta=-432d^2(dZ^3-A^3)^2=-432d^2 B^22, and j=-6912d A^3 Z^3/B^22. The equation and A,B nonzero make Delta nonzero. We allow a quadratic twist by tau=1 or -1; the short coefficients become a4 and tau*a6 and c4, Delta, j are unchanged. The sign tau will be chosen at 2 only.
+
+First 3 cannot divide B: if it did, A,Z would be 3-units and dZ^3=A^3 mod9; unit cubes modulo9 are +/-1, whereas d=5 or25 is neither +/-1 modulo9. Hence v3(j)=3+3v3(A)+3v3(Z)>0. The complete list of rational j-invariants with a rational cyclic 11-isogeny is -121,-32768,-24729001. Each is a 3-unit. Thus neither E nor its quadratic twist has a rational 11-isogeny, and the mod11 representation is irreducible. This uses the classical rational-point result on X0(11), not a new classification. See Lawson–Wuthrich, Vanishing of some Galois cohomology groups for elliptic curves, p.7 (primary PDF visually checked), https://warwick.ac.uk/fac/sci/maths/people/staff/david_loeffler/jhc70/lawsonwuthrich.pdf.
+
+## 2. Exact conductor at 2
+
+If B is odd, exactly one of A,Z is even. Then a4 is even and a6 odd. Choose tau so that tau*a6=3 mod4. Translate y=y'+1. The generalized Weierstrass coefficients a1,a2,a3,a4,a6' are all even, with a3=2 and a6'=tau*a6-1=2 mod4. Tate's type-II step applies and the model is minimal; v2(Delta)=4, so Ogg's formula gives conductor exponent 4.
+
+If B is even, A,Z are odd, and dZ^3=A^3 mod 2^22. In Z_2 define w=A^2/Z, so w^2=dAZ and w^3=dA^3 modulo 64, and d(dZ^3+A^3)=2w^3 modulo64. Choose tau so tau*w=3 mod4 and choose an odd integer x0 congruent to tau*w mod64. The substitution x=4x'+x0, y=8y'+4x' in the tau-twisted equation yields
+ a1'=1, a2'=(3x0-1)/4, a3'=0,
+ a4'=(a4+3x0^2)/16, a6'=(tau*a6+a4*x0+x0^3)/64.
+All coefficients are integral by the congruences just stated. In particular tau*a6+a4*x0+x0^3=2(tau*w)^3-3(tau*w)^3+(tau*w)^3=0 mod64. The transformed c4 equals c4/16=9dAZ, a 2-unit, so the model is minimal and multiplicative. The minimal discriminant valuation is 22v2(B)-8>0 and is not divisible by11. The conductor exponent is 1, and this prime is retained after level lowering. The single sign tau selected here is also the sign used at all other primes; their following conclusions hold for either sign.
+
+## 3. Exact conductor at 3 and 5
+
+At 3, v3(Delta)=3 since 3 does not divide B or d. The coefficients a4 are divisible by3. Translate x=x'+x0 with x0=-tau*a6 mod3, choosing any integer representative. Then all non-leading generalized Weierstrass coefficients are divisible by3. We show the translated constant term has valuation exactly1. If A,Z are both units, the fact dZ^3-A^3 is nonzero modulo3 implies dZ^3+A^3=0 modulo3, so we may take x0=0. Unit cubes modulo9 are +/-1, and d is not +/-1 modulo9, so dZ^3+A^3 is nonzero modulo9. If one of A,Z is divisible by3, a4 is zero modulo9 and tau*a6 modulo9 is a signed d or d^2. Neither d nor d^2 is +/-1 modulo9 for d=5,25. Therefore adding x0^3=+/-1 modulo9 cannot make the translated constant zero modulo9. In all cases Tate's type-II step applies, giving conductor exponent 3 by Ogg's formula.
+
+At 5, B is a unit, v5(Delta)=2s=2 or4, and v5(c4)>=s. The model is minimal because a nonminimal integral model would lose at least12 in its discriminant valuation. The reduction is additive, not multiplicative, since c4 is nonunit. For residue characteristic >=5 additive reduction has conductor exponent2. These assertions are unchanged by tau. Standard local references: T. and V. Dokchitser, A remark on Tate's algorithm and Kodaira types, Acta Arithmetica 160 (2013), 95–100, DOI 10.4064/aa160-1-6, pp.95–97 (type-II criterion); LMFDB reviewed conductor knowl, https://www.lmfdb.org/knowledge/show/ec.conductor; Ogg's formula as recalled in the standard Tate algorithm.
+
+## 4. Level lowering
+
+At every prime l outside {2,3,5}, either l does not divide B (good reduction), or l divides B and is prime to A,Z,d, so c4 is a unit and the model is minimal multiplicative with discriminant valuation 22v_l(B). All these multiplicative primes disappear in Ribet's level-lowering formula for the irreducible mod11 representation. In particular at the residual prime11 the representation has weight-two finite-flat condition: good reduction if 11 does not divide B, or semistable multiplicative reduction with 11 dividing the valuation of the Tate parameter otherwise (the standard finite-flat criterion for the Tate curve, with the possible unramified quadratic twist). The latter prime is removed by the version of the theorem allowing q=p in the finite-flat semistable case. We use modularity over Q and the standard weight-two level-lowering theorem with N_p=N_E/product of primes q||N_E with p|v_q(Delta_min); see D. Mocanu, Diophantine Problems using the Modular Approach, PhD thesis, 2024, Theorem 27, p.26 (visually checked), https://wrap.warwick.ac.uk/id/eprint/190610/1/WRAP_Theses_Mocanu_2024.pdf. If one uses a version restricted to good reduction at11, the same reduction holds in AR66's 11-unit branch, with AR65–66 needed for the other branches.
+
+The retained exponents are exactly (1,3,2) or (4,3,2) at (2,3,5). Thus N=1350 or10800 according to B parity. The nebentypus is trivial. No assumptions on r other than those used in converting the original equation were used. This does not yet rule out any newform.
+
+## 5. Exact trace constraints and common-prime sieve
+
+For an auxiliary prime l not dividing 2*3*5*11, enumerate (a,z) in F_l^2 other than (0,0); retain pairs for which w=d*z^3-a^3 is an eleventh power, including zero. These conditions follow from primitivity and the equation. For w nonzero, count the points of the smooth curve with short coefficients -3d*a*z,d(d*z^3+a^3). Its trace is the negative of the sum of quadratic characters of x^3+a4*x+a6 over F_l. Allow both signs of the trace to cover the unknown global quadratic twist by -1; this is a safe overapproximation. For w zero, a,z are nonzero and the elliptic curve has multiplicative reduction; the trace congruence on the lower-level newform allows +/- (l+1). Include those values modulo11.
+
+Exact enumeration for d=5 and25 gives identical allowed sets at the ten tested primes. In particular:
+ l=7: {1,3,5,6,8,10};
+ l=13: {2,3,5,6,8,9};
+ l=17: {0,2,3,4,5,6,7,8,9};
+ l=19: {1,3,4,5,6,7,8,10};
+ l=23: {0,2,3,4,5,6,7,8,9}.
+At 29,31,37,41,43 the sets are the whole F11. The necessary congruences must hold at the SAME prime ideal over11 of the coefficient field of the form. Separate norms at different primes are not sufficient to establish simultaneous compatibility. To exclude a form, it is enough that one trace has no reduction in its allowed set (test its monic integral minimal polynomial modulo11). For all forms surviving this first filter, compute the coefficient field with nfinit, enumerate primes over11 with idealprimedec, and test the allowed reductions at each prime using nfmodpr. A form is eliminated only when every prime above11 fails a necessary congruence. A surviving prime is not proof of an actual solution.
+
+For the newspace dimension sanity check, use genus(X0(N))=1+index/12-cusps/2-e2/4-e3/3 and invert the oldform divisor multiplicities tau(n), whose convolution inverse takes values 1,-2,1 on prime powers of exponent 0,1,2 and zero for higher exponent. This gives full cusp dimensions 235,2053 and newspace dimensions 26,152. The GP script requires the sum of orbit degrees returned by mfeigenbasis to equal the expected newspace dimension. If all orbits at both levels are rigorously excluded, the preceding modular reduction proves the full enlarged coefficient equation impossible under its stated coprimality assumptions, and hence the D=5 family (independently of AR63). If any orbit remains, more work is needed. No exclusion is asserted before obtaining that computation.
+
+## 6. Reproduction and limits
+
+verifyAR67.mjs executes exact integer invariant, local residue, trace-enumeration and modular-dimension calculations. These were evaluated in this session; no newform arithmetic was executed. ar67-modular.gp implements the exact sieve using the official PARI modular-form and number-field functions, documented at https://pari.math.u-bordeaux.fr/dochtml/ref-stable/Modular_forms.html and https://pari.math.u-bordeaux.fr/dochtml/ref/General_number_fields.html. GP is not installed here, so the GP implementation is untested at runtime. Run ar67run() and require both AR67_LEVEL_COMPLETE records and AR67_COMPLETE before drawing conclusions. A GP error or incomplete log is not a certificate. No class-number computation is required. Classical Frey construction, isogeny classification, local reduction and modularity/level lowering credited; see also N. Freitas, On the Fermat-type equation x^3+y^3=z^p, Comment. Math. Helv. 91 (2016), 295–304, for the unweighted signature. The particular coefficient specialization and two-level calculation have unresolved novelty; no comprehensive priority audit or peer review. No completed new family exclusion or general Beal proof at this stage.
