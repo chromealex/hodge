@@ -44,7 +44,9 @@ Subgroups are handled through annihilators L^⊥ ⊂ (Z/d)^n (Euclid over Z, wor
 | 6 | 3 | 9 | 418 | open in general (cubic sixfolds: only partial results, e.g. Movasati–Villaflor arXiv 1902.00831) |
 | 6 | 4 | 183 | 52419 | open in general |
 | 6 | 5 | 9 | 9904 | open in general |
-| 4 | 12; 6 | 6, 7 | | | running on the Mac |
+| 4 | 12 | 180 | | open (coverage running) |
+| 6 | 6 | 771 | | open |
+| 6 | 7 | 4 | | open |
 
 Lists: `components_d{d}_n{n}.pkl` (S as exponent vectors, |S|, |P|); logs `run_d{d}_n{n}.log`.
 
