@@ -6814,3 +6814,9 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-11 — explicit common cover and square-class trace criterion
 
 **Status:** explicit degree-eight common cover with ample generic image in E34³ and q≥5 satisfies STRING-10 but has zero volume-form trace. For any dominant coordinate pullback, the trace on an integral component is nonzero exactly when g(u1)g(u2)g(u3) is a square in k(Y); this is a rational lift to the even-sign quotient. Nonzero f-projected trace still requires verification. Exact sign model PASS (16 subspaces, 128 character checks, 18 sample parity witnesses). Standard Kummer inputs; novelty of specialization unverified, no successful correspondence, no new Sha closure. [Proof and handoff](theory-string-11-square-class-trace.md).
+
+---
+
+## BSD-STRING-12 — rank-two square classes and modular parity
+
+**Status:** any dominant coordinate-pullback solution must have three distinct nonzero square classes in k(Y), hence cover degree exactly four; no coordinate may factor through the modular base (Kummer holomorphic 2-form and monodromy obstruction). For x-only rational functions the product must have the square class of m(x1)m(x2) over the rational modular quotient. Separated-coordinate and basic elliptic addition ansatz excluded. Standard tools; specialized novelty unverified; no actual successful correspondence, no new Sha closure. [Proof and handoff](theory-string-12-rank-two-square-classes.md).
