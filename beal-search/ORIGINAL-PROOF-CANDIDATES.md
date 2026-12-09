@@ -3141,3 +3141,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR81 — Actual rational-form sieve and persistent imprimitive projective class
 
 **Status: PRIORITY UNRESOLVED; CORRECTION TO AR69; NO FULL EXCLUSION.** Actual 122 Cremona rational forms tested: all 22 level1350 and 96/100 level10800 excluded; four j4 survivors. Exact cubic identity (X-2)^3=-3epsilon yields an imprimitive signed rational coefficient solution whose four quadratic-twist forms survive all relaxed signed good-prime trace/unit tests. Hence AR69 four-zero certificate is impossible for that sieve, and nonrational forms remain untested. Direct mod11 sector/Frey identification fails in D5 r5 (trivial residual semisimplification of sector, nontrivial Frey fourth-power trace at67); no necessary identification or new Beal exclusion claimed. Classical modularity, point counts and twist theory credited. See PROOF-AR81.md.
+
+
+## Candidate AR82 — Local inertia and ordinary reduction restrictions
+
+**Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ONLY.** For the four rational AR81 candidates, 5-adic semistability defect splits candidates by r mod3; a 2-adic 3-division Newton polygon forces v2(A)=1 and c odd in this branch. Ordinary reduction at11 eliminates supersingular j4 rows, leaving t=2 or63 mod121; full local scale congruences enumerated. Freitas–Kraus criteria force compatible symplectic type at2,3,5, not a contradiction. No nonrational forms computed or complete exclusion. See PROOF-AR82.md.
