@@ -4855,3 +4855,10 @@ The twisted-torus holonomy relation and twist-eater constructions are classical,
 Diagnostics: 30 numerical quadratures for two scalar Gaussian means +-d, d=.01,.05,.1,.25,.5,1 and mixture weights .1,.25,.5,.75,.9, checking joint chi-square divergence against exp(4d^2)-1. All passed, maximal ratio <=.250. The first attempted script had a JS unary-minus/exponent syntax error before any calculation; corrected and reran. The diagnostics are scalar examples, not Wilson simulations or analytic verification of the full theorem. No executable files changed; full repository tests not run.
 
 Next research decision: pause the unproved saddle-posterior approach unless it supplies both actual conditional physical-time entrance and retention of a specified nontrivial physical observation. The preceding orbit-response obstruction already excludes a Ward-only solution. A direct IR-slab, fixed-cube or collective effective-law route with a genuine spectral estimate remains preferable to additional auxiliary relaxation refinements. No numbered stage or historical continuum gate closure; strict infrared inequality and mass gap remain open.
+
+
+---
+
+## Review correction — 2026-12-09, after cabd54c8
+
+STANDARD / RELATED: The uniqueness of the corrected-flat SU(2) magnetic orbit in TWISTED-FIBRE-REGULAR-OBSERVATION-LOSS.md section 1 is the standard irreducible twist-eater / holonomy fact; see the earlier cited twisted-torus sources. It is not a candidate original theorem. Local exponential relaxation is standard in a nondegenerate transverse Morse setting. The explicit basin estimate and conditional noisy-observation estimate are at most auxiliary candidate technical results, not advances on the 4D quantum mass gap. Pause the classical fibre route. The cube-defect quadratic ascent in FOUR-DIMENSIONAL-CUBE-DEFECT-PROPAGATION.md is classified STANDARD / RELATED (Sussman–Alpöge programme and subsequent 4D work). The conditional finite-periodic insertion bounds are preserved in that note pending prior-art review; no new candidate originality entry or proof milestone is asserted. All six historical gates remain open.
