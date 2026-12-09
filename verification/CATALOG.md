@@ -4,6 +4,28 @@
 
 Candidate roles are not proofs: each must be shown to deform (explicit formula, IFT certificate or at least Newton continuation).
 
+## Newton continuation of candidates (newton_ci, generic line, all branches)
+
+All 15 families whose candidates cover everything (besides the 6 covered by the pair criterion alone) continue with residual < 1e-10 on every role. So **21 of 221 families are fully covered**: 6 proved by the criterion, 15 numerically. Among the 15, the 2- and 3-parameter families are proved with explicit cycles (MULTI-FAMILIES.md), and Dwork by criterion plus family I.
+
+```
+((1, 1, 1, 1, 1, 1),) persistent 1170 criterion 1080 numerically covered 1170 roles ok 5 bad 0 (3s)
+((0, 0, 0, 0, 2, 4), (1, 1, 1, 1, 1, 1)) persistent 360 criterion 120 numerically covered 360 roles ok 18 bad 0 (20s)
+((0, 0, 0, 0, 3, 3), (0, 1, 1, 1, 0, 3)) persistent 300 criterion 204 numerically covered 300 roles ok 5 bad 0 (5s)
+((0, 0, 0, 0, 3, 3), (1, 1, 1, 1, 1, 1)) persistent 672 criterion 0 numerically covered 672 roles ok 41 bad 0 (105s)
+((0, 0, 0, 1, 1, 4), (1, 1, 1, 0, 1, 2)) persistent 48 criterion 0 numerically covered 48 roles ok 3 bad 0 (4s)
+((0, 0, 0, 1, 1, 4), (1, 1, 1, 0, 2, 1)) persistent 48 criterion 0 numerically covered 48 roles ok 3 bad 0 (4s)
+((0, 0, 0, 1, 1, 4), (1, 1, 1, 0, 3, 0)) persistent 96 criterion 0 numerically covered 96 roles ok 5 bad 0 (5s)
+((0, 0, 0, 1, 2, 3), (1, 1, 1, 0, 1, 2)) persistent 48 criterion 0 numerically covered 48 roles ok 3 bad 0 (4s)
+((0, 0, 0, 1, 2, 3), (1, 1, 1, 1, 0, 2)) persistent 48 criterion 0 numerically covered 48 roles ok 3 bad 0 (4s)
+((0, 0, 0, 1, 2, 3), (1, 1, 1, 1, 1, 1)) persistent 48 criterion 0 numerically covered 48 roles ok 3 bad 0 (4s)
+((0, 0, 0, 2, 2, 2), (1, 1, 1, 1, 1, 1)) persistent 540 criterion 360 numerically covered 540 roles ok 11 bad 0 (16s)
+((0, 0, 1, 1, 1, 3), (0, 3, 1, 1, 1, 0)) persistent 300 criterion 204 numerically covered 300 roles ok 5 bad 0 (6s)
+((0, 0, 1, 1, 1, 3), (1, 1, 0, 0, 1, 3)) persistent 88 criterion 64 numerically covered 88 roles ok 2 bad 0 (2s)
+((0, 1, 1, 1, 1, 2), (1, 1, 1, 1, 1, 1)) persistent 312 criterion 0 numerically covered 312 roles ok 15 bad 0 (40s)
+((0, 1, 1, 1, 1, 2), (1, 1, 1, 1, 2, 0)) persistent 48 criterion 0 numerically covered 48 roles ok 3 bad 0 (4s)
+```
+
 | generating monomials | #monomials | persistent | pair criterion | candidate roles | union |
 |---|---|---|---|---|---|
 | ((1, 1, 1, 1, 1, 1),) | 1 | 1170 | 1080 | 1170 | 1170 |
