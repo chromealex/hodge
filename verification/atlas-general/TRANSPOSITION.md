@@ -27,10 +27,19 @@ No cycle is constructed, and no Villaflor formula, smoothness of a Hodge locus, 
 
 ## General degree (fourfolds): criterion FS
 
-For degree d the same argument with a group H = ∏ S_{T'} × ∏ μ_{r_j} (permutations of equal-column coordinate sets T'
-on which a has distinct entries, diagonal reflections elsewhere) gives π^*K_{X/H} = (d − 6 − Σ C(|T'|,2) − Σ(r_j − 1))H.
+For degree d the same argument with a group H = ∏ (μ_r ≀ S_{T'}) × ∏ μ_{r_j} (permutations of equal-column coordinate
+sets T' on which a has distinct entries, together with diagonal μ_r on T' where r divides the exponents and the a_i;
+diagonal reflections elsewhere) gives, by Hurwitz over all reflection hyperplanes (x_i = 0 of order r, x_i = z x_j of
+order 2), π^*K_{X/H} = (d − 6 − Σ_{T'} [(r−1)|T'| + r·C(|T'|,2)] − Σ_j (r_j − 1))·H.
 If this is negative X/H is klt Fano and the same transfer works; characters are separated by an exact rank test over
 twisted conjugates t H t^{-1} (coverage_fs.py). For d = 6 FS reduces exactly to Lemma R (47084 = 47084 classes on the atlas).
+
+## Theorem A (fourfolds, all degrees 6 ≤ d ≤ 11)
+
+For every d ∈ {6, 7, 8, 9, 10, 11}, the Hodge conjecture holds for the very general member of every Hodge-locus
+component through the Fermat point of degree-d fourfolds that is smooth there with monomial tangent space (S = T1).
+(For d = 7, 11 there are none.) For d ≤ 5 HC is known for all smooth fourfolds. Inputs: ATL-1 (component criterion),
+PERSISTENCE, Lemma R / FS, F, J (Fermat HC: Shioda d ≤ 20), PQ; finite computations in this folder. d = 12 is running.
 
 ## Consequences (fourfolds; with F, J, PQ of README.md)
 
@@ -40,7 +49,7 @@ twisted conjugates t H t^{-1} (coverage_fs.py). For d = 6 FS reduces exactly to 
 | 7 | 0 | — |
 | 8 | 39 | **39** (27625 / 27625) |
 | 9 | 3 | **3** (2020 / 2020) |
-| 10 | 18 | 15 (open: 422200, 550000+004222, 550000+222211+000055) |
+| 10 | 18 | **18** (38490 / 38490; needs the wreath products μ_r ≀ S_m) |
 | 11 | 0 | — |
 
 - The two open catalog families of fano-quotients/README.md (80 and 208 classes) are covered by Lemma R alone,

@@ -2,9 +2,10 @@
 
 Coordinates i, j with m_i = m_j for every monomial of S can be permuted: S_T acts on every member X_s.
 For a character a choose, for each class T of equal columns, a subset T' on which a has distinct entries, and for the
-remaining coordinates j the diagonal mu_{r_j}, r_j = gcd(d, a_j, exponents of x_j). H = prod S_{T'} x prod mu_{r_j}.
+remaining coordinates j the diagonal mu_{r_j}, r_j = gcd(d, a_j, exponents of x_j). H = prod (mu_r wr S_{T'}) x prod mu_{r_j},
+with r = gcd of the r_i and a_i over T' (wreath product G(r,1,|T'|): reflections x_i = 0 of order r and x_i = z x_j, z^r = 1, of order 2).
 Ramification in codimension 1: transposition hyperplanes x_i = x_j (index 2) and x_j = 0 (index r_j), so
-    pi^* K_{X/H} = (d - n - sum C(|T'|,2) - sum (r_j - 1)) H.
+    pi^* K_{X/H} = (d - n - sum [(r-1)|T'| + r C(|T'|,2)] - sum (r_j - 1)) H.
 If this is negative, X/H is klt Fano, rationally connected, its resolution is uniruled and HC holds there (Conte-Murre);
 H-invariant Hodge classes of X_s are algebraic. The H-average of e_a is sum_sigma sgn(sigma) e_{sigma a} (transpositions
 act on Omega by -1). Twisted groups t H t^-1 (t in mu_d^n) act on X_s as well (X_s/(tHt^-1) = X_{t^-1 s}/H), and
@@ -46,7 +47,11 @@ def covered_FS(st, S, Pidx, ntw=12):
             opts.append(subs)
         for choice in itertools.product(*opts):
             used = set(i for U in choice for i in U)
-            score = sum(comb(len(U), 2) for U in choice) + sum(gcd(base_r[j], a[j]) - 1 for j in range(n) if j not in used)
+            score = sum(gcd(base_r[j], a[j]) - 1 for j in range(n) if j not in used)
+            for U in choice:
+                if U:   # wreath product mu_r wr S_U: |U| diagonal reflections of order r, r*C(|U|,2) of order 2
+                    r = reduce(gcd, [base_r[i] for i in U] + [a[i] for i in U])
+                    score += (r - 1) * len(U) + r * comb(len(U), 2)
             if score <= d - n or not any(choice):
                 continue
             perms = []

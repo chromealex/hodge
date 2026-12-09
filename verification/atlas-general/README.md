@@ -128,7 +128,8 @@ work: Movasati–Villaflor on periods of join cycles (arXiv 2312.17222).
 
 Quotients of X_s by permutations of coordinates with equal columns in S (and diagonal reflections) are Fano when
 the ramification beats d − 6. For d = 6 one transposition suffices (Lemma R). With F ∪ J ∪ PQ ∪ FS:
-**d = 6: 123/123 components (55428 classes), d = 8: 39/39, d = 9: 3/3, d = 10: 15/18**; catalog 221/221.
+**d = 6: 123/123 components (55428 classes), d = 8: 39/39, d = 9: 3/3, d = 10: 18/18** (wreath products μ_r ≀ S_m
+needed for 3 components of d = 10); catalog 221/221. Theorem A in TRANSPOSITION.md.
 Lemma R alone covers the Dwork pencil (1170), the 2-parameter (672) and 3-parameter (540) families.
 
 ## 4. Known results (honest)
