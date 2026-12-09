@@ -64,7 +64,7 @@ The primitive rational Hodge classes form a space of dimension $72$ for $d=9$ an
 \end{theorem}
 
 The family of Theorem~\ref{thm:A} contains the Dwork pencil ($s_0=0$, $s_1=-6t$), but Theorem~\ref{thm:A} does not imply the main theorem of \cite{Paper1}, nor conversely: the extra parameter destroys $498$ of the $1170$ classes, and the remaining $672$ need new cycles.
-Of the eight families of surfaces used (Section~\ref{sec:two}), three extend the Dwork constructions of \cite{Paper1}, two are given only implicitly and certified by the implicit function theorem, and one is attached to the $27$ lines of a cubic surface determined by $s$.
+Of the eight families of surfaces used (Section~\ref{sec:two}), three extend the Dwork constructions of \cite{Paper1}, two (I$_{2s}$ and the cubic-lines family) are given implicitly and certified by the implicit function theorem, and one is attached to the $27$ lines of a cubic surface determined by $s$.
 
 The method has three steps, each of which applies to any family of the form $F_0+\sum_js_jx^{m_j}$ with $F_0$ Fermat.
 \begin{enumerate}
@@ -115,7 +115,7 @@ For $\lambda=\sum\lambda_a$ rational and flat near $s=0$, and $\omega_{\beta,k}(
 \]
 By Griffiths reduction with $x_i^{d-1}=\frac1d\partial_iF_0$, each term on the right is a nonzero multiple of the residue of $x^{a-1}\Omega/F_0^{q+1}$, $a\equiv\beta+\mathbf1+\sum r_jm_j$, if $a$ has no zero entry, and is $0$ otherwise.
 Pairing with $\lambda$ isolates $\lambda_{-a}$.
-As $r$ ranges over $\Z_{\ge0}^J$, $\sum r_jm_j$ ranges over all of $M$, and $\beta+\mathbf 1$ over the characters of types $(4,0)$, $(3,1)$.
+As $r$ ranges over $\Z_{\ge0}^J$, $\sum r_jm_j$ ranges over all of $M$, and $\beta+\mathbf 1$ over the characters of types $(4,0)$, $(3,1)$; so the characters $a$ obtained include all characters in cosets containing a character of type $(4,0)$ or $(3,1)$.
 So if $\lambda$ is Hodge near $s=0$, then $\lambda_b=0$ whenever the coset of $-b$ contains a character of type $(4,0)$ or $(3,1)$; with $\lambda_{-b}=\overline{\lambda_b}$ this kills every $b$ in a non-pure coset.
 Rationality gives $\lambda_{u\cdot b}=\sigma_u(\lambda_b)$ for the Galois automorphism $\sigma_u$ of $\Q(\zeta_d)$, so $\lambda_b=0$ unless $b\in\Pi$.
 Conversely, each $W$-isotypic piece, for $W=\{g\in G:g^{m_j}=1\ \forall j\}$, is a sub-local system whose Hodge numbers are constant; a pure coset is exactly such a piece of constant type $(2,2)$, and the span of $\Pi$ is defined over $\Q$.
@@ -137,7 +137,7 @@ We use Villaflor Loyola's theorem as in \cite[\S4]{Paper1}: if $X=\{F=0\}$ is sm
 At the Fermat point the Jacobian ideal is $(x_i^{d-1})$, so the component of $[Z]_\prim$ in $V_a$ is nonzero iff the monomial $x^{a-1}$ occurs in the determinant.
 
 \begin{remark}[Independent test]\label{rem:VLtest}
-With the Carlson--Griffiths description of the cup product of residues, the formula predicts $S\cdot S'=\deg S\deg S'/d+K_d\,c(S,S')$, with $c$ the socle coefficient of the product of the two determinants and a universal $K_d$, fixed by the self-intersection $d^2-3d+3$ of a plane: $K_6=-6^{-7}$, $K_9=-9^{-7}$.
+With the Carlson--Griffiths description of the cup product of residues, the formula predicts $S\cdot S'=\deg S\deg S'/d+K_d\,c(S,S')$, with $c$ the socle coefficient of the product of the two determinants and a universal $K_d$, fixed by the self-intersection $d^2-3d+3$ of a plane ($21$ for $d=6$, $57$ for $d=9$): $K_6=-6^{-7}$, $K_9=-9^{-7}$.
 For $d=6$ we compared this with Singular intersection lengths (modulo two primes) for torus and permutation translates of planes and of the Fermat limits of all surface types used here (Dwork types I, II, C of \cite{Paper1}, the I-split limit and the cubic-lines surfaces of Section~\ref{sec:two}): $58$ properly intersecting pairs, with cases $c\neq0$ for every surface type, all agree.
 For $d=9$ the same test on planes and the triple surface of Section~\ref{sec:weighted} agrees in all cases, including $c\ne0$ cases with $S\cdot S'=9$ and $243$.
 \end{remark}
@@ -150,7 +150,7 @@ Throughout, $F_s$ is as in Theorem~\ref{thm:A}, $Q(u,v,w)=u^2+v^2+w^2-uv-vw-wu$,
 Each family below consists of forms $A_i,B_i$ whose coefficients are algebraic functions of $s$ on a finite cover of a dense open set.
 
 \begin{lemma}\label{lem:existence}
-Let $\mathcal V\subset\C^2\times\C^N$ be an algebraic set of pairs $(s,\theta)$ such that $F_s=\sum A_i(\theta)B_i(\theta)$, where $A_i(\theta),B_i(\theta)$ are forms depending polynomially on $\theta$.
+Let $\mathcal V\subset\C^2\times\C^N$ be an algebraic set of pairs $(s,\theta)$ such that $F_s=\sum A_i(\theta)B_i(\theta)$, where the coefficients of the forms $A_i(\theta),B_i(\theta)$ are regular functions on $\mathcal V$.
 Suppose that at a point $(0,\theta_0)\in\mathcal V$ the projection $\mathcal V\to\C^2$ is \'etale and $A_1(\theta_0),A_2(\theta_0),A_3(\theta_0)$ is a regular sequence, and let $Z_0=\{A_i(\theta_0)=0\}\subset X_0$.
 Then there is a dense Zariski-open $U\subset B$ such that for every $s\in U$ and every path $\gamma$ in $B$ from $0$ to $s$, the parallel transport of $[Z_0]$ along $\gamma$ is the class of a complete intersection surface $\{A_i(\theta)=0\}\subset X_s$ with $(s,\theta)\in\mathcal V$.
 \end{lemma}
@@ -171,7 +171,7 @@ By Kloosterman \cite[Lemma~4.12, Thm.~4.14]{Kl} (see also \cite{Dan}), if a smoo
 So if $[Z]_\prim$ is persistent, the whole family $X_s$ lies in this Hodge locus near $s=0$, and $Z$ deforms locally to complete intersections $Z_s\subset X_s$ whose classes are the parallel transports of $[Z]$; algebraicity on very general members then follows as in Section~\ref{sec:proofs}.
 In particular, once the support of $[Z]_\prim$ is known to lie in $\Pi$, no implicit-function computation is needed.
 We still give the Jacobian determinants, as an independent check.
-For the I-split limit, where $A_1$ is reducible, we rely only on Lemma~\ref{lem:existence}, since we have not checked that Kloosterman's argument covers reducible complete intersections.
+Where $A_1$ or $A_2$ is reducible (the I-split limit and its roles, and the cubic-lines surfaces), we use Lemma~\ref{lem:existence} instead.
 \end{remark}
 
 \subsection{The families}
@@ -189,23 +189,56 @@ With $(x,y,z,a,b,c)=(x_0,\dots,x_5)$ arranged so that $x_4,x_5\in\{y,z\}$, $t=-s
 
 \emph{I$_{2s}$ (implicit, $x_4,x_5$ in one triple).}
 $A_1=x_0^2+x_1^2+x_2^2$, $A_2=x_3^2+q_0(x_4^2+x_5^2)+q_1x_4x_5$, $A_3=U-\lambda V-w\,x_3(x_4^2+x_5^2)$, $U=x_0x_1x_2$, $V=x_3x_4x_5$.
-The condition $F_s\in(A_1,A_2,A_3)$ is four polynomial equations in $(q_0,q_1,w,\lambda)$; at $s=0$ the point $(1,0,0,i)$ solves them with Jacobian determinant $324$.
+Put $B_1=Q(x_0^2,x_1^2,x_2^2)$ and $B_3=3U+(s_1+3\lambda)V+3w\,x_3(x_4^2+x_5^2)$, so that $F_s-A_1B_1-A_3B_3$ no longer involves $x_0,x_1,x_2$.
+Dividing it by $A_2$, which is monic of degree $2$ in $x_3$, gives a quotient $B_2$ and a remainder of degree $\le1$ in $x_3$; the surface exists iff the remainder vanishes.
+Its seven coefficients are polynomials in $(s,q_0,q_1,w,\lambda)$, of which only four are distinct (the others coincide because of the symmetry $x_4\leftrightarrow x_5$).
+At $s=0$ the point $(q_0,q_1,w,\lambda)=(1,0,0,i)$ solves them, and their Jacobian with respect to $(q_0,q_1,w,\lambda)$ there has determinant $\pm324$ (the sign depends on the order of the equations), so the projection to $s$ is \'etale.
 
-\emph{I-split ($x_4,x_5$ in different triples).}
-$A_1=x_0^2+x_1^2+\mu x_4^2$, $A_2=x_2^2+x_3^2+\nu x_5^2$. With $U=x_0x_1x_4$, $V=x_2x_3x_5$ the remainder $F_s-A_1B_1-A_2B_2$ is the quadratic form
+\emph{The I-split limit and its roles.}
+At $s=0$ consider the complete intersection
 \[
-3\mu U^2+s_1UV+3\nu V^2+(1-\mu^3)x_4^6+s_0x_4^3x_5^3+(1-\nu^3)x_5^6
+Z=\{x_i^2+x_j^2=0,\ x_k^2+x_l^2+x_m^2=0,\ x_n^3+\varepsilon\,x_kx_lx_m=0\},
 \]
-in the cubics $U,V,x_4^3,x_5^3$. It is a product $A_3B_3$ of two cubics iff $s_1^2=36\mu\nu$ and $s_0^2=4(1-\mu^3)(1-\nu^3)$. At $s=0$ the branch $\mu=0,\nu=1$ gives $A_1=x_0^2+x_1^2$, $A_2=x_2^2+x_3^2+x_5^2$, $A_3=x_4^3+\varepsilon x_2x_3x_5$.
+determined by an assignment of the six coordinates to a \emph{pair} $\{i,j\}$, a \emph{triple} $\{k,l,m\}$ and a \emph{single} $n$; it lies on $X_0$ because $(x_i^2+x_j^2)\,Q(x_i^2,x_j^2,0)=x_i^6+x_j^6$, $(x_k^2+x_l^2+x_m^2)Q(x_k^2,x_l^2,x_m^2)=x_k^6+x_l^6+x_m^6-3(x_kx_lx_m)^2$ and $x_n^6+3(x_kx_lx_m)^2=(x_n^3+\varepsilon x_kx_lx_m)(x_n^3-\varepsilon x_kx_lx_m)$.
+We call such an assignment a \emph{role}, and sort roles by the positions of $x_4,x_5$.
+The support computation gives:
 
-\emph{Roles b and c of the I-split limit.}
+\begin{center}
+\begin{tabular}{lccc}
+positions of $x_4,x_5$ & roles & family & new characters\\\hline
+triple and single & $12$ & I-split & $96$\\
+pair and single & $8$ & role b & $96$\\
+both in the pair & $4$ & role c & $24$\\
+pair and triple, or both in the triple & $36$ & --- (support not in $\Pi$) & ---
+\end{tabular}
+\end{center}
+
+The $24$ roles in the first three rows have support in $\Pi$, and each deforms in one of the following families.
+In each, $\theta$ consists of the displayed parameters, the coefficients are regular functions on $\mathcal V$, and the projection to $s$ is \'etale at the Fermat limit.
+
+\emph{I-split ($x_4$ single, $x_5$ in the triple).}
+Let $\theta=(\sigma_1,\sigma_2,\kappa_1,\kappa_2)$ with $\kappa_j^2=1-\sigma_j^6$, and $s_0=2\kappa_1\kappa_2$, $s_1=6\sigma_1\sigma_2$.
+With $U=x_0x_1x_4$, $V=x_2x_3x_5$,
+\[
+\begin{aligned}
+A_1&=x_0^2+x_1^2+\sigma_1^2x_4^2, & B_1&=Q(x_0^2,x_1^2,\sigma_1^2x_4^2),\\
+A_2&=x_2^2+x_3^2+\sigma_2^2x_5^2, & B_2&=Q(x_2^2,x_3^2,\sigma_2^2x_5^2),\\
+A_3&=\sqrt3(\sigma_1U+\sigma_2V)+i(\kappa_1x_4^3+\kappa_2x_5^3), & B_3&=\sqrt3(\sigma_1U+\sigma_2V)-i(\kappa_1x_4^3+\kappa_2x_5^3);
+\end{aligned}
+\]
+indeed $F_s-A_1B_1-A_2B_2=3\sigma_1^2U^2+6\sigma_1\sigma_2UV+3\sigma_2^2V^2+\kappa_1^2x_4^6+2\kappa_1\kappa_2x_4^3x_5^3+\kappa_2^2x_5^6=A_3B_3$.
+The Fermat limit is $\sigma_1=0$, $\sigma_2=1$, $\kappa_1=1$, $\kappa_2=0$, where $(\sigma_1,\kappa_2)$ are local coordinates on $\mathcal V$ and $(s_0,s_1)=(2\kappa_2,6\sigma_1)$ to first order: the Jacobian determinant is $12$.
+
+\emph{Roles b and c.}
 With $A_2=x_1^2+x_2^2+x_3^2$, $V=x_1x_2x_3$, $W=x_0x_4x_5$ and $G=x_0^6+x_4^6+s_0x_4^3x_5^3+x_5^6$,
 \[
 F_s=A_2B_2+\tfrac1{12}\big[(6V+s_1W)^2-D\big],\qquad D=s_1^2W^2-12G,
 \]
-so a conic $A_1(x_0,x_4,x_5)$ on which $D$ is a square $C^2$ gives $A_3=6V+s_1W-C$.
-Role b: $A_1=x_0^2+\alpha x_4^2+\gamma x_5^2$, $C^2=-12(k_0x_5^3+k_3x_4^3)^2$ with $s_1^2=36\alpha\gamma$, $k_3^2=1-\alpha^3$, $k_0^2=1-\gamma^3$, $s_0=2k_0k_3$.
-Role c: $A_1=e x_0^2+x_4^2+x_5^2+b x_4x_5$, $C=l(x_0^2-\rho x_4x_5)x_0$ with $s_0=b^3-3b$, $s_1^2(e^3-1)=9e((4-b^2)e^3-4+4b^2)$, $l^2=12(e^3-1)$, $\rho=-3be^2/(2(e^3-1))$.
+so a conic $A_1(x_0,x_4,x_5)$ with $D\equiv C^2\pmod{A_1}$ gives $A_3=6V+s_1W-C$, $B_3=(6V+s_1W+C)/12$, $B_1=(C^2-D)/(12A_1)$.
+Role b: $\theta=(\sigma_1,\sigma_2,k_3,k_0)$ with $k_3^2=1-\sigma_1^6$, $k_0^2=1-\sigma_2^6$, $s_0=2k_0k_3$, $s_1=6\sigma_1\sigma_2$, and $A_1=x_0^2+\sigma_1^2x_4^2+\sigma_2^2x_5^2$, $C=2\sqrt3\,i\,(k_3x_4^3+k_0x_5^3)$; a direct expansion gives $D\equiv-12(k_3x_4^3+k_0x_5^3)^2\pmod{A_1}$.
+The Fermat limit $\sigma_1=0$, $\sigma_2=1$, $k_3=1$, $k_0=0$ has $x_5$ in the pair $\{x_0,x_5\}$ and $x_4$ single; as for I-split, the Jacobian determinant is $12$.
+Role c: $\theta=(e,b,l)$ with $l^2=12(e^3-1)$, $s_0=b^3-3b$, $s_1^2(e^3-1)=9e\big((4-b^2)e^3-4+4b^2\big)$, and $A_1=ex_0^2+x_4^2+x_5^2+bx_4x_5$, $C=l(x_0^2-\rho x_4x_5)x_0$ with $\rho=-3be^2/(2(e^3-1))$, a regular function near $e=0$.
+At the Fermat limit $e=b=0$, $s_1=0$, the three equations are smooth with tangent space $\{de=dl=0,\ ds_0=-3\,db\}$, so $(b,s_1)$ are local coordinates and the projection $(b,s_1)\mapsto(s_0,s_1)$ has Jacobian determinant $-3$.
 
 \emph{Lines on a cubic surface.}
 Put $p=x_0^3+x_2^3$, $q=x_1^3+x_3^3$, and the quadrics $w=x_0x_2$, $v=x_1x_3$, $P=x_4^2+x_5^2$, $m=x_4x_5$. Then $x_0^6+x_2^6=p^2-2w^3$, $x_1^6+x_3^6=q^2-2v^3$, $x_4^6+s_0x_4^3x_5^3+x_5^6=P^3-3Pm^2+s_0m^3$, hence
@@ -215,6 +248,8 @@ F_s=(p+iq)(p-iq)-R_s(w,v,P,m),\qquad R_s=2w^3+2v^3-(P^3-3Pm^2+s_0m^3)-s_1wvm .
 For every line $\{L_1=L_2=0\}$ on the cubic surface $\{R_s=0\}\subset\PP^3$, writing $R_s=L_1M_1+L_2M_2$, the surface $\{L_1(w,v,P,m)=L_2(w,v,P,m)=p+iq=0\}$ is a complete intersection of degrees $(2,2,3)$ on $X_s$.
 At $s=0$, $\{R_0=0\}$ is the smooth cubic $4w^3+4v^3=(P+im)^3+(P-im)^3$, and we use its lines $w=\omega c^2(P\pm im)/4$, $v=c^2(P\mp im)/4$ with $c^3=4$, $\omega^2+\omega+1=0$.
 A line $w=a_1P+b_1m$, $v=a_2P+b_2m$ lies on $\{R_s=0\}$ iff four polynomial equations hold; at the Fermat lines their Jacobian determinant is $324\,c\,\omega\neq0$.
+For these lines $L_1=x_0x_2-\ell_1(x_4,x_5)$ and $L_2=x_1x_3-\ell_2(x_4,x_5)$ with nonzero binary quadratic forms $\ell_1,\ell_2$ that are not proportional.
+$L_1$ has rank $4$, hence is irreducible, and $L_2\notin(L_1)$; every component of $\{L_1=L_2=0\}\subset\C^6$ has dimension $4$, and the part over $\ell_1\ell_2\ne0$ is irreducible (a family of products of two smooth conics over an open set of $(x_4,x_5)$), while the part over $\ell_1\ell_2=0$ has dimension $3$; so $\{L_1=L_2=0\}$ is irreducible, and $p+iq$ does not vanish on it (take $x_0=x_1=x_2=x_3=1$ and $(x_4,x_5)$ with $\ell_1=\ell_2=1$, which exists since $(\ell_1,\ell_2)\colon\C^2\to\C^2$ is dominant). So $L_1,L_2,p+iq$ is a regular sequence.
 
 \begin{proposition}\label{prop:cover2}
 Each family above satisfies the hypotheses of Lemma~\ref{lem:existence}. The Fermat characters reached by the classes of their Fermat limits, under all torus translates and the permutations preserving $\{m_1,m_2\}$ ($S_4\times S_2$), are all in $\Pi$ and together give all $672$ characters of $\Pi$:
@@ -240,7 +275,7 @@ The \emph{triple surface} is $S_\lambda=\{a+b+c=0,\ e+f+g=0,\ U-\lambda V=0\}$, 
 $S_\lambda$ is a flat family of complete intersections over the $\lambda$-cover of the smooth locus, and the torus and permutation orbit of its classes reaches exactly the $72$ ($d=9$) and $144$ ($d=15$) characters of $\Pi$.
 \end{proposition}
 \begin{proof}
-The cones $\{x_0^k+x_1^k+x_2^k=0\}$ and $\{x_3^k+x_4^k+x_5^k=0\}$ are integral in disjoint variables, so their product is integral, and $U-\lambda V$ does not vanish on it (take a point with $U\neq0$, $V=0$). So the three forms are a regular sequence for every $t$. The support computation is in Appendix~\ref{app:code}; a Singular check of the regular-sequence property and degrees ($27$, $75$) at many $t$ modulo a prime is also included.
+The cones $\{x_0^k+x_1^k+x_2^k=0\}$ and $\{x_3^k+x_4^k+x_5^k=0\}$ are integral in disjoint variables, so their product is integral, and $U-\lambda V$ does not vanish on it (take a point with $U\neq0$, $V=0$). So the three forms are a regular sequence for every $t$. The discriminant of $3\lambda^k+3-d\,t\,\lambda^{k-1}$ in $\lambda$ is a nonzero multiple of $4t^3-1$ ($k=3$) and of $256t^5-1$ ($k=5$); its zeros satisfy $t^9=1/64$, resp.\ $t^{15}=2^{-24}$, where $X_t$ is singular, so the $\lambda$-cover is finite \'etale over the smooth locus. The support computation is in Appendix~\ref{app:code}; a Singular check of the regular-sequence property and degrees ($27$, $75$) at many $t$ modulo a prime is also included.
 \end{proof}
 
 \section{Proofs of the theorems}\label{sec:proofs}
