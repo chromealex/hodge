@@ -43,6 +43,10 @@ Certificate (`certify_components.py`): dim V = 462 - r_p, where V is the image o
 V = (A, B)_6 + J_6 for the CI types (as in `HL-SMOOTH.md`), V = (I)_6 + J_6 with I = (h, a_i b_j) or I_1 I_2 for the plane pairs.
 Then dim V <= dim N <= dim HL <= dim T_0 <= 462 - r_p = dim V.
 
+Novelty: smoothness for CI types is Kloosterman (arXiv 2104.14845, Lemma 4.12, Thm 4.14), for sums of planes very likely
+Kloosterman 2312.12363 Thm 1.5; Duque–Villaflor (2312.17222) show non-reduced/reducible loci for joins and fake cycles at
+n = 4, d = 6 but give no codimensions. What is new here is the explicit list through X0 and §4, §5, §6.
+
 ## 3. HC for the very general member of these components
 
 This is **known**: Otwinowska–Saito, *Monodromy of a family of hypersurfaces containing a given subvariety*
