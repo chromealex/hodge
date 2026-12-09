@@ -18,12 +18,14 @@ from functools import reduce
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from components import Setting
+from exact import certify, prime_and_root
 
 _rng = np.random.default_rng(7)
 
 
 def covered_FS(st, S, Pidx, ntw=12):
     d, n = st.d, st.n
+    PP, ZP = prime_and_root(d)
     if n != 6:
         return np.zeros(len(Pidx), bool)
     cols = {}
@@ -60,7 +62,7 @@ def covered_FS(st, S, Pidx, ntw=12):
                     perms.append([(dict(zip(U, [U[k] for k in p])), 1 - 2 * (sum(1 for x in range(len(p)) for y in range(x + 1, len(p)) if p[x] > p[y]) % 2)) for p in itertools.permutations(range(len(U)))])
             ka = key(a)
             for t in TW:
-                v = {}
+                v = {}; vm = {}
                 for combo in itertools.product(*perms):
                     b = list(a); sg = 1
                     for mp, e in combo:
@@ -71,25 +73,14 @@ def covered_FS(st, S, Pidx, ntw=12):
                     b = tuple(b)
                     ph = sum(t[i] * (b[i] - a[i]) for i in range(n)) % d
                     v[b] = v.get(b, 0) + sg * np.exp(2j * np.pi * ph / d)
+                    vm[b] = (vm.get(b, 0) + sg * pow(ZP, ph, PP)) % PP
                 w = {b: c for b, c in v.items() if abs(c) > 1e-9 and key(b) == ka}
                 if w:
-                    vecs.setdefault(ka, []).append(w)
+                    vecs.setdefault(ka, []).append((w, {b: vm[b] for b in w}))
     cov = set()
     for ka, ws in vecs.items():
-        chars = sorted({b for w in ws for b in w})
-        idx = {b: i for i, b in enumerate(chars)}
-        M = np.zeros((len(ws), len(chars)), complex)
-        for r, w in enumerate(ws):
-            for b, c in w.items():
-                M[r, idx[b]] += c
-        rk = np.linalg.matrix_rank(M)
-        if rk == len(chars):
-            cov |= set(chars)
-        else:
-            for b in chars:
-                e = np.zeros(len(chars), complex); e[idx[b]] = 1
-                if np.linalg.matrix_rank(np.vstack([M, e])) == rk:
-                    cov.add(b)
+        chars = sorted({b for w, _ in ws for b in w})
+        cov |= certify([w for w, _ in ws], [wm for _, wm in ws], chars, PP)   # exact certificate, exact.py
     return np.array([a in cov for a in P])
 
 

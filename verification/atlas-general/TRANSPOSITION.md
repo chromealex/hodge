@@ -1,5 +1,7 @@
 Status: proof by standard theorems, 2026-12-09, NOT yet independently reviewed. Scripts: `transposition_check.py`
-(d = 6, purely combinatorial), `coverage_fs.py` (any d, with exact rank test).
+(d = 6, purely combinatorial), `coverage_fs.py` (any d; rank tests certified exactly modulo a prime p ≡ 1 mod d
+above which ζ_d reduces, `exact.py`: full column rank mod p on a column set K with rows supported in K implies the
+same over Q(ζ_d)).
 
 # Reflection quotients are Fano: a one-paragraph criterion that closes the sextic atlas
 
@@ -27,6 +29,10 @@ No cycle is constructed, and no Villaflor formula, smoothness of a Hodge locus, 
 
 ## General degree (fourfolds): criterion FS
 
+**For d ≥ 7 one transposition is not enough**: then π^*K_{X/r} = (d − 7)H, not Fano. FS uses whole groups and needs
+total ramification Σ > d − 6, i.e. at least d − 5 reflections counted with (order − 1); the code checks this per
+character (coverage_fs.py, `score`). Lemma R itself is used only for d = 6.
+
 For degree d the same argument with a group H = ∏ (μ_r ≀ S_{T'}) × ∏ μ_{r_j} (permutations of equal-column coordinate
 sets T' on which a has distinct entries, together with diagonal μ_r on T' where r divides the exponents and the a_i;
 diagonal reflections elsewhere) gives, by Hurwitz over all reflection hyperplanes (x_i = 0 of order r, x_i = z x_j of
@@ -38,6 +44,8 @@ twisted conjugates t H t^{-1} (coverage_fs.py). For d = 6 FS reduces exactly to 
 
 For every d ∈ {6, 7, 8, 9, 10, 11}, the Hodge conjecture holds for the very general member of every Hodge-locus
 component through the Fermat point of degree-d fourfolds that is smooth there with monomial tangent space (S = T1).
+**Only this framework**: components that are singular at Fermat or have non-monomial tangent (joins for prime d,
+plane loci, T1 > S families) are not covered by Theorem A.
 (For d = 7, 11 there are none.) For d ≤ 5 HC is known for all smooth fourfolds. Inputs: ATL-1 (component criterion),
 PERSISTENCE, Lemma R / FS, F, J (Fermat HC: Shioda d ≤ 20), PQ; finite computations in this folder. d = 12 is running.
 

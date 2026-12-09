@@ -6,7 +6,7 @@ x_i^d + x_j^d = p^2 - 2 w^k. Single slot k: every exponent of x_k in S is 0 or k
 Two disjoint slots: X/G = {alpha beta = R(other weighted coordinates)} after completing the square, so
 H^4_prim(X/G) = H^2_prim(D)(-1), D = {R = 0} a surface: Lefschetz (1,1). Covered characters: pair slot needs
 a_i = a_j mod k and a_i != a_j (the swap acts on Omega by -1); single slot needs a_k = k. Separation inside a
-G-orbit by twisted groups t G t^-1, t in mu_d^n (exact rank test, as in pair_quotient.py; the triple slots there are
+G-orbit by twisted groups t G t^-1, t in mu_d^n (exact rank test (mod p certificate, exact.py), as in pair_quotient.py; the triple slots there are
 special to d = 6 and are not used here).
 """
 import sys, os, pickle
@@ -14,12 +14,14 @@ from itertools import combinations, permutations
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from components import Setting
+from exact import certify, prime_and_root
 
 _rng = np.random.default_rng(1)
 
 
 def covered_PQ(st, S, Pidx, ntw=30):
     d, n = st.d, st.n
+    PP, ZP = prime_and_root(d)
     if d % 2:
         return np.zeros(len(Pidx), bool)
     k = d // 2
@@ -60,31 +62,20 @@ def covered_PQ(st, S, Pidx, ntw=30):
                 continue
             ka = key(a)
             for t in TW:
-                v = {}
+                v = {}; vm = {}
                 for m1, e1 in G1:
                     for m2, e2 in G2:
                         b = act(act(a, m1), m2)
                         ph = sum(t[i] * (b[i] - a[i]) for i in range(n)) % d
                         v[b] = v.get(b, 0) + e1 * e2 * np.exp(2j * np.pi * ph / d)
+                        vm[b] = (vm.get(b, 0) + e1 * e2 * pow(ZP, ph, PP)) % PP
                 w = {b: c for b, c in v.items() if abs(c) > 1e-9 and key(b) == ka}
                 if w:
-                    vecs.setdefault(ka, []).append(w)
+                    vecs.setdefault(ka, []).append((w, {b: vm[b] for b in w}))
     cov = set()
     for ka, ws in vecs.items():
-        chars = sorted({b for w in ws for b in w})
-        idx = {b: i for i, b in enumerate(chars)}
-        M = np.zeros((len(ws), len(chars)), complex)
-        for r, w in enumerate(ws):
-            for b, c in w.items():
-                M[r, idx[b]] = c
-        rk = np.linalg.matrix_rank(M)
-        if rk == len(chars):
-            cov |= set(chars)
-        else:
-            for b in chars:
-                e = np.zeros(len(chars), complex); e[idx[b]] = 1
-                if np.linalg.matrix_rank(np.vstack([M, e])) == rk:
-                    cov.add(b)
+        chars = sorted({b for w, _ in ws for b in w})
+        cov |= certify([w for w, _ in ws], [wm for _, wm in ws], chars, PP)   # exact certificate, exact.py
     return np.array([a in cov for a in P])
 
 
