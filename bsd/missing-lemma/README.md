@@ -1,5 +1,7 @@
 # ML-001. Недостающая лемма для BSD в ранге 2: тождество Курихары–Тейта (KMT)
 
+> **Subsequent audit:** [normalized regulator theorem](../theory-heat-kurihara-normalized-regulator.md) proves the corrected local selection lemma's normalized nonvanishing and identifies it with the KMT2 Tate regulator (with precise index factors). It does not prove KMT2. The sign in the proposed lifted MT2_comp versus KMT2 must be reconciled in a common modular-symbol normalization.
+
 Дата: 2026-12-09. Ветка research/birch-swinnerton-dyer, папка bsd/missing-lemma/.
 Продолжает HEAT-046 (тождество (T)), HEAT-048 (euler-rank2/, MT2) и HEAT-049.
 
