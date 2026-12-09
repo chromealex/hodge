@@ -84,3 +84,7 @@ Lüscher 1983, Lüscher–Münster 1984, Koller–van Baal 1988, van Baal: на 
 - A. Mihajlovic, SU(2) Yang–Mills: spectral bounds, vacuum concentration, and criteria for the continuum limit, https://arxiv.org/html/2611.11534
 - M. Lüscher, Nucl. Phys. B219 (1983) 233; M. Lüscher, G. Münster, Nucl. Phys. B232 (1984) 445; J. Koller, P. van Baal, Nucl. Phys. B302 (1988) 1; B. Simon, Ann. Phys. 146 (1983) 209.
 - R. P. Feynman, Nucl. Phys. B188 (1981) 479; D. Karabali, V. P. Nair, Nucl. Phys. B464 (1996) 135, Phys. Lett. B379 (1996) 141.
+
+## QM-8 — условный критерий с дефектом граничной энергии
+
+[Полное доказательство](QM-8-BOUNDARY-ENERGY-DEFECT.md). Взвешенный критерий QM-7 верен как операторное неравенство без трансляционной ковариантности. Если локальная щель на хороших границах >= gamma, а доля плохой взвешенной энергии на низком спектральном окне <= delta, достаточно gamma(1-delta)^2 > tau_n. Редкость плохих границ сама по себе недостаточна. Обе оценки для реальной меры Вильсона остаются открытыми. 304 модельные проверки PASS.
