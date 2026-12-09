@@ -1,0 +1,832 @@
+# Original proof candidates — Beal research
+
+**Initialized:** 2026-12-09. **Source snapshot:** 2b5f84395956fb92704d676a86b1c1a9eb3937cb. **Confirmed unpublished/novel theorems: none established by the current audit.**
+
+This is the separate, accumulating research dossier requested by the project owner. It contains actual proof text, not just titles. "Original proof candidate" means a specific argument developed in this repository whose exact prior-art status remains unresolved. It never means that no mathematician has previously proved it. No result here establishes the Beal conjecture. Passing finite regression tests is not a novelty check or an independent mathematical review.
+
+## Mandatory maintenance policy (effective AR04)
+
+After every research stage:
+1. Identify each exact new statement, with hypotheses, conclusion, proof, scope, source stage, commit and reproducibility information.
+2. Search relevant literature by mathematical content and equivalent formulations, not just by the proposed name. Record searches, date and sources. Classify each result as KNOWN, DERIVED/STANDARD, PRIORITY UNRESOLVED, or independently reviewed with precise prior-art findings. Never label a theorem "unpublished" solely because a search failed to find it.
+3. Append the complete proof of potentially original statements to this file (not only a link). Keep imported lemmas explicitly attributed; record corrections and withdrawals. Proof candidates relying on an unresolved external input or unverified computation must be marked accordingly.
+4. Do not copy standard background, routine reformulations, conjectures, purely numerical experiments or known proofs into the candidate section as if they were novel. Maintain cross-references for transparency. Do not delete earlier proof files.
+5. The stage handoff must state which entries were added, reclassified, corrected or not added, and why. If a candidate is found in the literature later, mark the entry known and move it out of the active candidate list, preserving attribution/history.
+6. Continue the retrospective audit of older stages separately. Do not claim a complete historical audit until all relevant proof files and references have actually been examined.
+
+## Initial literature screen, 2026-12-09
+
+This is a focused public search, not an exhaustive mathematical bibliography. Search phrases included generalized Fermat + rational parametrization/pairwise coprime/weighted projective; generalized Fermat + Lattes/rational map/local-global; Campana/Darmon + orbifold + perfect powers; function-field S-unit equation + three punctures + Riemann-Hurwitz; determinantal valuation + matching + tropical determinant; Pasten + interpolation determinant + abc; generalized Fermat + norm + Selmer.
+
+Known or related sources identified:
+- Hugo Chapdelaine, *Non-abelian descent and the generalized Fermat equation*, Clay Mathematics Proceedings 8 (2009), Exercise 1 explicitly poses rationality of the affine surface for pairwise coprime p,q,r. https://www.mat.ulaval.ca/fileadmin/mat/documents/Chapdelaine/Publications/Goettingen.pdf . Henri Darmon, exposition of generalized Fermat/M-curves, also describes rationality and weighted scaling: https://www.math.mcgill.ca/darmon/pub/Articles/Expository/04.Aisenstadt-prize/paper.pdf . Thus the rationality statement and weighted action in AR02 are KNOWN; the explicit Bezout parametrization and relative-algebraic-closure consequence are elementary derivations, not novelty candidates.
+- John Milnor, *On Lattes Maps*, Corollary 4.8, https://people.math.harvard.edu/~demarco/Math295/Milnor_Lattes.pdf . The (3,3,3) classification and ramification geometry used in AR01 are classical.
+- Umberto Zannier, *Some remarks on the S-unit equation in function fields*, Acta Arithmetica 64 (1993), 87–98; related discussion of the six homographies on the punctured line: https://mathoverflow.net/questions/355512/the-s-unit-equation-for-functions-on-curves . The S-unit core of AR03 is known.
+- Vladimir Mitankin, Masahiro Nakahara, Sam Streeter, *Semi-integral Brauer–Manin obstruction and quadric orbifold pairs*, Trans. AMS 377 (2024), 4435–4480, https://doi.org/10.1090/tran/9170 . Campana/Darmon points give an existing framework for local multiplicity conditions and local-global obstructions; see also https://arxiv.org/abs/2209.15582 . AR01 must be compared more deeply with this literature.
+- Ashleigh Ratcliffe, Bogdan Grechuk, *Generalized Fermat equation: A survey of solved cases*, Expositiones Mathematicae 43 (2025), 125688, https://doi.org/10.1016/j.exmath.2025.125688 . Starting point for the retrospective signature audit, not a proof of novelty.
+- Hector Pasten, *A bound related to the abc conjecture*, arXiv:2612.02284 (2026-12-01), https://arxiv.org/abs/2612.02284 ; https://arcxiv.org/abs/2612.02284 . F62–F66 adapt that construction. Full priority comparison and analytic replay remain pending.
+- The tropical determinant as a min-cost assignment is standard; e.g. https://web.ma.utexas.edu/users/gdavtor/notes/tropical_notes.pdf . Do not claim the general inequality v(det) >= min(sum of entry valuations) as new.
+- Hector Pasten, *Shimura curves and the abc conjecture*, J. Number Theory 254 (2024), 214–335, https://doi.org/10.1016/j.jnt.2023.07.002 . The published inputs used in F61 are not our own theorems.
+
+The source snippets and bibliographic results above were located in this turn; no claim to have read every full paper, proved every external result, or established mathematical priority is made.
+
+## Exclusions and retrospective queue
+
+- AR02: rationality and weighted action known; CRT minimal lift and generic inverse obstruction elementary. AR03 sections 1–3: generalized CRT compatibility, divisibility and reduction formulas are useful notation/derived arithmetic, not presented as new theorems. Existing proofs stay in their source files.
+- AR01: fixed-map height growth is classical height functoriality and not included as a novelty candidate.
+- F58: standard pure-field/Selmer descent facts and exact discriminant formula require prior-art comparison; local escape statement is related to the F60 candidate. Keep pending, not certified.
+- F60 sections 1–4, F67, F68: elementary/standard-input lower estimates and conditional upper-bound targets; their particular constants may merit separate comparison but do not constitute a solution. F61 is a consequence of external results, not a new abc theorem.
+- All pre-F58 stages (including the specialized F52–F57 class-group certificates): **retrospective audit not completed**. Do not infer priority or independent verification from old reports. They remain in their original files and are queued for source-by-source review, including known-case comparison against the generalized Fermat survey. Some earlier computation records have not been independently replayed.
+- The present dossier is deliberately provisional. It covers selected candidates from F59–F66 and AR01/AR03 after a preliminary screen, not all prior stages. Any candidate whose full hypotheses or proof fail on review must be corrected or withdrawn.
+
+## Active candidates: full proof text follows
+
+Each section is a repository proof draft, not a certified original theorem. The pinned references allow independent audit. Cross-references to earlier numbered sections refer to the original source numbering; omitted standard material and original regression details are accessible in that pinned source.
+
+## Candidate AR01 — Fixed rational-map descent: failure under arbitrary finite-local power conditions
+
+**Status:** PRIORITY UNRESOLVED — focused search found related orbifold and Lattes theory, but did not identify this exact combined finite-local obstruction. Not a claim of novelty.
+
+**Prior-art boundary:** The geometric ramification count, height functoriality, Schur, Hensel and CRT are classical. Candidate contribution is the combination with the global gcd of output valuations for a fixed signature and arbitrary finite local constraints.
+
+**Pinned source:** [PROOF-AR01.md](https://github.com/chromealex/hodge/blob/2b5f84395956fb92704d676a86b1c1a9eb3937cb/beal-search/PROOF-AR01.md) (blob b32c6d5f747ea96e494af4b27874c683d08dbd7a). The following proof sections are transcribed from that source, with subsection heading levels adjusted. The original source includes its test logs and limitations.
+
+### 1. Exponent-free state and the necessary descent condition
+
+For positive integer n>1 define G(n)=gcd of its positive prime valuations; put G(1)=infinity. Then n is a perfect power of some exponent at least 3 exactly when G(n)>=3. For coprime positive X,Y,Z with X+Y=Z, the Beal condition is min(G(X),G(Y),G(Z))>=3.
+
+The state of a primitive signed additive triple, up to simultaneous sign and reordering, can be encoded by t=X/Z in Q minus {0,1}. Conversely write t=u/v with coprime integers u,v, v>0. The three absolute terms are |u|,|v-u|,v; after reordering the two smaller sum to the largest. They are pairwise coprime. Define H(t)=max(|u|,|v-u|,v), the maximum term. A map f would give a descent if it sent every relevant hypothetical counterexample to another counterexample with H(f(t))<H(t). The minimal-height argument is then immediate by well-ordering. Exponents are not required to remain fixed.
+
+For this stage examine fixed nonconstant rational maps f in Q(t), independent of the input exponents or prime support. The following theorem concerns a strictly larger class of inputs than actual solutions.
+
+### 2. Finite-local robustness obstruction: statement
+
+Fix any three distinct odd primes p,q,r>=5 and any finite set T of rational primes. For every fixed nonconstant f in Q(t), one of the following holds:
+
+(A) f permutes the three punctures {0,1,infinity} by a degree-one map. It merely permutes the absolute triple, hence H(f(t))=H(t).
+
+(B) There are arbitrarily large pairwise coprime positive integer bases a,b>1, with X=a^p, Y=b^q, Z=X+Y, for which Z is an exact rth power in Z_l at every l in T, and at one or two further chosen odd primes, but the primitive triple attached to f(X/Z) has a term of depth G equal to 1 or 2. The input Z can be required not to be a global rth power. In fact there are also positive pairwise coprime integer a,b,c realizing the input equation a^p+b^q=c^r to arbitrary prescribed finite precision at all these tested primes.
+
+The extra primes detecting output failure can be chosen outside any prescribed finite set. The theorem does not impose global perfect-power equality on the input third term; that is the crucial missing hypothesis. It disproves a preservation argument relying only on membership in this finite-local enlargement, not preservation on the unknown actual counterexample set.
+
+### 3. Geometric dichotomy by Riemann-Hurwitz
+
+Over the algebraic closure, let d=deg f, and let B={0,1,infinity}. At a point P above B let e_P be the ramification index. The union f^(-1)(B) has total multiplicity 3d. If n denotes its number of distinct points, its contribution to total ramification is 3d-n. Riemann-Hurwitz for P^1 gives 3d-n<=2d-2, hence n>=d+2.
+
+Suppose every P in f^(-1)(B) outside B has e_P>=3. Let b be the number of points of B in f^(-1)(B); b<=3. Then
+
+ 3d >= 3*(n-b)+b = 3n-2b >= 3*(d+2)-6 = 3d.
+
+All inequalities are equalities. Consequently:
+ - all three boundary points map into B and are unramified;
+ - every other preimage of B has ramification index exactly 3;
+ - there is no ramification outside the three fibres;
+ - n=d+2.
+
+The ramification identity is precisely that for a self-cover of the orbifold with weights 3 at 0,1,infinity and 1 elsewhere. For d>1 this is the familiar (3,3,3) Lattes setting. See J. Milnor, On Lattes Maps, Corollary 4.8 and the orbifold characterization in Theorem 4.1, and F. Pakovich, On Generalized Lattes Maps. We do not need the classification to prove the arithmetic obstruction. The geometric count was derived above.
+
+For each of the three target fibres let b_i denote its number of boundary preimages. Since their multiplicities are one and all remaining multiplicities are three, d=b_i mod 3 and sum b_i=3. Thus there are only two possibilities:
+ - d=1 mod 3: b_i=1 in every fibre;
+ - d=0 mod 3: all three boundary points lie in a single fibre.
+No degree 2 mod 3 is possible under the assumption.
+
+If d=1 and this assumption holds, f permutes B. These six maps are t,1-t,1/t,1/(1-t),t/(t-1),(t-1)/t; their action on |u|,|v-u|,v is a permutation after reduction, so their height is exactly unchanged.
+
+If the assumption fails, there is an interior (nonboundary) preimage of B of index 1 or 2. These geometric cases exhaust all rational maps. The count does not assume any global solution exists.
+
+### 4. Realize the ramification as exact prime valuations, for a FIXED signature
+
+We need two elementary facts.
+
+First, a nonconstant integer polynomial has infinitely many prime divisors of its nonzero values (Schur). For completeness, if all such primes belonged to finite S, take a with F(a)!=0 and choose a nonzero integer step F(a)*M, where M is a multiple of all primes in S. Then F(a+F(a)*M*n)/F(a) is an integer congruent to 1 modulo every prime in S. It is an unbounded nonconstant polynomial in n, so some value has absolute value >1, forcing a prime divisor outside S. Contradiction.
+
+Second, fix an algebraic interior preimage alpha of a point of B. It is finite and alpha!=0,1. To arrange the prescribed signature, take the number field generated by alpha, a pth root of alpha, and a qth root of 1-alpha. Choose a primitive element and an integer polynomial proportional to its minimal polynomial. By Schur, infinitely many primes divide its values; discard the finitely many dividing its leading coefficient, discriminant, the denominators of the expressions for the chosen generators, the norms of alpha and 1-alpha, the exponents p,q,r, and the finitely many bad-reduction primes for the rational map and its local factors. Also discard 2 and any prescribed finite set. At any remaining such prime l the primitive-element polynomial has a simple root modulo l, which lifts by Hensel to Q_l. Evaluating the expressions for the generators gives an embedding of the number field into Q_l and in particular a lift alpha_l and unit roots of alpha_l and 1-alpha_l. The factors discarded ensure these values are units. This is the degree-one-prime argument; no effective prime bound is asserted.
+
+Choose t_l=alpha_l+l (or any sufficiently controlled offset with v_l(t_l-alpha_l)=1). Both t_l and 1-t_l are units and are exact pth and qth powers in Z_l, respectively, by Hensel at the embedded unit roots, since l does not divide p or q. Set X_l=t_l,Y_l=1-t_l,Z_l=1. These satisfy the local input equation exactly, with the fixed p,q,r. For the output use the local target coordinate f, 1-f, or 1/f as appropriate. Away from the finitely many discarded primes this coordinate is (t-alpha_l)^e times an l-adic unit near alpha_l, where e=e_alpha. This follows by factoring out the multiplicity over the number field and excluding primes where the remaining factor is not a unit at alpha. Thus the output coordinate has valuation exactly e at t_l. In the primitive integer triple associated to a rational input, a positive valuation of one of these three local coordinates is exactly the valuation of the corresponding output term, because the other two terms are units. All these conditions persist in a sufficiently small l-adic neighborhood of the chosen local input.
+
+For a boundary preimage choose any odd prime outside the finite bad set and not dividing pqr. At t near 0 take X_l=l^p,Y_l=1-l^p,Z_l=1. At t near 1 take Y_l=l^q,X_l=1-l^q,Z_l=1. At infinity take X_l=1,Z_l=l^r,Y_l=l^r-1. These are exact local power triples: the other unit terms are near 1 or -1, and Hensel supplies the necessary roots since all three exponents are odd and l does not divide them. The input boundary coordinate has valuation exactly p,q,r respectively. If the boundary point is unramified above a target of B, the corresponding output coordinate has exactly that same valuation at every sufficiently close input, again away from finitely many bad primes. The primes at different preimages can be chosen distinct.
+
+### 5. Arithmetic failure in every nonpermutation case
+
+Case I: there exists an interior preimage of index e=1 or 2. Section 4 forces the corresponding output term to have valuation e at a selected prime. Its G divides e and is therefore at most 2.
+
+Case II: all interior preimages have index three, d>1 and d=1 mod 3. Every target fibre contains a single unramified boundary point and at least one triple interior preimage (since d>=4). Pick any one target fibre. Apply the interior construction at a prime l to obtain valuation 3 of its output term, and the boundary construction at a distinct prime l' to obtain valuation p, q, or r of the SAME output term. Since the fixed exponents are distinct primes >=5, gcd(3,p)=gcd(3,q)=gcd(3,r)=1. Hence G=1 for that output term, once the two local conditions are combined.
+
+Case III: all interior preimages have index three, d=0 mod 3. The same target fibre contains all three unramified boundary points. Use two different boundary points and distinct primes to force two distinct exponents among p,q,r as valuations of the SAME output term. Their gcd is 1. Again G=1.
+
+This step illustrates why preserving the property 'every nonzero valuation is at least 3' (the powerful-integer condition) is insufficient. Individual valuations 3 and 7 are both >=3 but cannot come from the same perfect power of exponent >=3.
+
+### 6. Global CRT assembly and explicit nonpower
+
+At the one or two detecting odd primes the preceding constructions give exact local input triples of pth,qth,rth powers, with at most one base divisible by the prime. Take sufficiently high precision so that the required output valuation persists. At each additional prime in T (chosen distinct from the detecting primes), choose an exact primitive local input triple if desired: take a_l=l^h, b_l=1 and obtain c_l^r=1+l^(ph) by Hensel for ph>2*v_l(r). Thus we can satisfy the local power conditions at any finite list of primes, not just the detecting places.
+
+To guarantee a global non-solution choose a further odd prime s outside all the chosen primes and not dividing pqr. At s impose b=1 mod s^2 and a^p=-1+s mod s^2, which has a unit root near -1 by Hensel because p is odd and s does not divide p. This forces v_s(a^p+b^q)=1, so that the third term is NOT an rth power in the integers. This condition is not imposed at any tested prime where the local rth power condition is required.
+
+Choose positive integer a approximating all the local a-roots, then b approximating all local b-roots with b=1 modulo every prime dividing a outside the selected moduli. All these additional congruences are compatible by CRT; at the selected primes no two roots were both nonunits. Therefore gcd(a,b)=1. Choose a,b>1 and arbitrarily large by increasing within their arithmetic progressions. Set X=a^p,Y=b^q,Z=X+Y, so the global additive equation is exact and the triple primitive. At the tested primes Z remains a local rth power, because the rth-power subgroup of Q_l^* is open; explicitly choose sufficiently close approximation to the exact nonzero local Z_l so that Z/Z_l is an rth power near 1. Approximation preserves the detecting output valuations. The finitely many input ratios mapped into {0,1,infinity} can be avoided by varying b with a fixed.
+
+Choose c by CRT approximating the local rth roots at the tested primes and c=1 modulo other primes dividing ab, to make the three bases pairwise coprime. This provides the stated arbitrarily accurate congruence, not an actual Beal solution. The extra prime s proves the exact integer equality is impossible for this input. This completes the theorem.
+
+The executable fixtures use the simpler special nonpower certificate a=b=1 mod 4, so Z=2 mod 4, rather than the extra prime s construction. They require the tested local conditions only at 13 and/or 17, not at 2. The general construction above can include 2 among the tested primes and use the fresh odd prime instead.
+
+### 8. Explicit model of the exceptional geometric family
+
+The degree-four rational function
+
+ f(t)=(t-1)*(t+1)^3/(2t-1)^3
+
+has f(t)-1=t*(t-2)^3/(2t-1)^3. Its three fibres over B have one boundary point of index 1 and one interior point of index 3 each. Its boundary action is 0->1,1->0,infinity->infinity. It is a standard type of (3,3,3) Lattes example; the fibre multiplicities can be checked directly, independently of any classification.
+
+In the numerator fibre use the triple preimage t=-1 at prime 13 and the simple boundary point t=1 at prime 17. With signature (p,q,r)=(5,7,11), set local t=12=-1+13 at 13 and t=1-17^7 at 17, Z_l=1 at both places. The input local powers exist by the unit power-map/Hensel criterion (exponents coprime to l*(l-1)). The numerator of the primitive output has valuations 3 at 13 and 7 at 17, so its G=1. No common exponent survives despite the triple ramification. This is not a Beal counterexample; the input has only two global perfect powers and its third term is forced to have v2=1 in the fixtures.
+
+---
+
+## Candidate AR03 — Factor-splitting monomial rigidity
+
+**Status:** PRIORITY UNRESOLVED — closely related to classical character kernels and function-field S-unit equations.
+
+**Prior-art boundary:** The six unit solutions on the thrice-punctured projective line are not new. Candidate contribution is the explicit descent-architecture formulation for arbitrary split factors; scientific significance may be limited.
+
+**Pinned source:** [PROOF-AR03.md](https://github.com/chromealex/hodge/blob/2b5f84395956fb92704d676a86b1c1a9eb3937cb/beal-search/PROOF-AR03.md) (blob 16ee56ef361fd88f10982753254b0969b1511720). The following proof sections are transcribed from that source, with subsection heading levels adjusted. The original source includes its test logs and limitations.
+
+### 4. A broader candidate descent architecture: split every factor
+
+AR01 studied fixed rational maps in the ratio t=X/Z. AR02 allowed rational expressions in all three roots. Now consider a transformation using an arbitrary fixed finite factorization pattern, where each factor is treated as its own variable. The purpose is to test whether prime-factor redistribution alone, by monomial operations, can give a new universal additive identity.
+
+Over C, use nonzero variables x_1,...,x_m, y_1,...,y_n, z_1,...,z_k, with all block lengths positive. Fix positive integer weights alpha_i,beta_j,gamma_h, and define the three characters
+
+ X=product_i x_i^alpha_i,
+ Y=product_j y_j^beta_j,
+ Z=product_h z_h^gamma_h.
+
+Consider the full nonzero-coordinate variety V defined by X+Y=Z. This contains the formal factorized power situation: the alpha_i may be p times prescribed base multiplicities, beta_j may be q times multiplicities, and gamma_h may be r times multiplicities. There is no coprimality restriction on the weights or exponent signature. Work with an algebraic identity on this variety, not merely an identity checked on finitely many integer triples or on a possibly exceptional unknown solution set.
+
+Let A,B,C be nonzero Laurent monomials in all the factor variables, with nonzero constant coefficients, satisfying
+
+ A+B=C
+
+identically on V. Laurent exponents may be arbitrary integers, so division by original factors is allowed. Assume the output ratio U=A/C is nonconstant on V, and put W=B/C, so U+W=1. The conclusion is that U must be one of the six fractional-linear permutations of t,1-t,1/t,1/(1-t),t/(t-1),(t-1)/t. After specializing to rational inputs where the formula is defined, passing to primitive absolute additive terms merely permutes the original triple. In particular its height does not strictly decrease.
+
+The nonconstant assumption is necessary: if U is a constant then W is constant, and the output primitive ratio is independent of the input. Such a map could give a primitive counterexample only if its constant ratio were itself one; the theorem does not dispose of that arithmetic question.
+
+### 5. Proof: use the full kernel of the three input characters
+
+Any multiplication of the factor variables by fixed complex nonzero scalars leaving each of X,Y,Z unchanged preserves V. Under such a multiplication, the Laurent monomials U and W are multiplied by scalars chi_U and chi_W independent of the point in V. Both identities hold, so
+
+ (chi_U-chi_W)*U=1-chi_W.
+
+Because U is nonconstant, chi_U=chi_W=1. Hence both output ratios are characters trivial on the entire kernel of the three input characters (the constants do not affect the characters).
+
+We prove the resulting integer-exponent statement explicitly. Consider the X block and write the exponent vector of U there as e_i. Multiplying x_i by any alpha_i-th root of unity leaves X unchanged. Kernel-triviality implies alpha_i|e_i. For any distinct i,j, multiply x_i by lambda^alpha_j and x_j by lambda^(-alpha_i), with lambda in C*. This also leaves X unchanged. Thus alpha_j*e_i-alpha_i*e_j=0, implying the integers e_i/alpha_i are all equal. The one-variable case needs only the root-of-unity argument. Therefore the restriction of the monomial character to the X block is an integer power of X. The other blocks have the same property. Repeating for W gives
+
+ U=c_1*X^a*Y^b*Z^c,
+ W=c_2*X^d*Y^e*Z^f,
+
+for integers a,b,c,d,e,f and nonzero constants c_1,c_2.
+
+It is important here to use the disconnected kernel, including roots of unity, rather than only continuous positive-real rescalings. The latter would force proportionality but might not force integer multiples.
+
+Next simultaneously multiply all three input characters by lambda in C*. This is possible on the factor torus: choose a suitable alpha_1-th root of lambda for the first X factor, and similarly for Y,Z. The transformation preserves V, since X+Y=Z is homogeneous in these terms. The two output ratios are multiplied by lambda^(a+b+c) and lambda^(d+e+f). The same nonconstant identity argument implies both characters are trivial for every lambda. Hence
+
+ a+b+c=d+e+f=0.
+
+Writing t=X/Z and 1-t=Y/Z, we obtain U=c_1*t^a*(1-t)^b and W=c_2*t^d*(1-t)^e. The equation U+W=1 holds for every complex t other than 0,1: take Z=1, X=t, Y=1-t, and choose roots in the separate factor blocks. Thus it is an identity of rational functions in t. No assumption about the integer solutions of Beal has entered the argument.
+
+### 6. Proof: only six nonconstant unit identities
+
+The rational functions U and 1-U=W have zeros and poles only at B={0,1,infinity}. Therefore the union U^(-1)(B) is contained in B. Since a nonconstant rational map on P^1 is surjective, each of the three fibres is nonempty and they are disjoint. The union has exactly three points.
+
+If d is the degree, the sum of ramification contributions from these three fibres is 3d-3. Riemann-Hurwitz bounds this by 2d-2. Hence d<=1. Since U is nonconstant, d=1 and U permutes the three punctures. Its six possibilities are exactly the six expressions listed in section 4. This proof includes all integer exponents and all nonzero constants, not just small polynomial exponents.
+
+For rational inputs t=X/Z with X,Y,Z positive primitive, the three absolute terms obtained from each of these ratios are precisely the original X,Y,Z up to permutation. For a signed rational representative u/v with coprime integers u,v, the primitive absolute terms are |u|,|v-u|,|v|. Direct substitution of the six functions permutes these numbers. Thus a nonconstant universal monomial identity preserving the additive relation cannot lower the primitive height.
+
+The theorem is stated for an identity on the whole complex variety. It also applies to a Laurent-polynomial identity valid on its entire positive-real locus: that locus is Zariski dense. Here is a justification if needed. Within each variable block an integer unimodular monomial basis change sends the primitive exponent vector (weights divided by their gcd) to a coordinate character. The equation becomes a^P+b^Q=c^R times free torus coordinates, where P,Q,R are the positive gcds of the three blocks. This hypersurface is irreducible over C: a^P+b^Q is squarefree in C[a,b] because its common gcd with its partial derivative P*a^(P-1) is one; choose any irreducible factor with valuation one. The polynomial c^R-(a^P+b^Q) is Eisenstein at that factor over the fraction field, hence irreducible (the case R=1 is immediate). Localization and product with free torus factors preserve irreducibility. The nonzero-coordinate positive-real points include a smooth real-open chart, because the derivative with respect to the last variable is nonzero. The complex implicit function theorem supplies a corresponding complex-open chart; a polynomial vanishing on the real-open chart vanishes on the complex-open chart by the one-variable identity theorem successively in its independent coordinates, and then on the irreducible variety. This is an optional extension; the algebraic-identity hypothesis already suffices for the theorem.
+
+### 7. What this tells us about a state-dependent arithmetic descent
+
+The theorem permits any fixed number of factors, all integer valuation weights, all exponent signatures, Laurent powers, and constants, provided the formula preserves the additive identity on the formal factorized variety. Thus selecting a monomial rule using the signature, the number of factors, or their multiplicities does not help if each selected rule is intended to be such a universal algebraic identity. The proof does not cover a rule exploiting numerical properties of the actual primes or requiring extra relations among their values. In particular it does not rule out a state-dependent operation valid only on genuine primitive Beal solutions, a transformation involving sums of factors, nonlinear arithmetic functions of primes, or a new variable introduced by factorizing a mixed expression.
+
+AR03's arithmetic defect formula covers repeated exponents but does not force any nonzero defect coordinate. Its monomial-rigidity result restricts an architecture, not the set of actual Beal solutions. There is no descent yet. Avoid treating the two statements as a proof of the conjecture. The next positive construction would need a nonmonomial identity introducing mixed factors, followed by a global divisibility argument controlling their common power depths. Do not spend another stage enumerating more monomial identities that the theorem already classifies.
+
+---
+
+## Candidate F59 — Joint norm descent and mixed ideal-class obstruction
+
+**Status:** PRIORITY UNRESOLVED; mathematical audit pending.
+
+**Prior-art boundary:** The norm transitivity, norm-extension and Selmer identities are standard. Only their joint specialization and explicit exceptional/mixed condition are a candidate; literature search in this turn was preliminary.
+
+**Pinned source:** [PROOF-F59.md](https://github.com/chromealex/hodge/blob/2b5f84395956fb92704d676a86b1c1a9eb3937cb/beal-search/PROOF-F59.md) (blob 7fefc9fc6ba31e753fa3400846c3d5e91f27743f). The following proof sections are transcribed from that source, with subsection heading levels adjusted. The original source includes its test logs and limitations.
+
+### 1. Joint finite etale algebra and its norms
+
+Set E_u=Q[u]/(u^r-b), E_v=Q[v]/(v^q-c), and E=E_u tensor_Q E_v. The variables here denote classes of the corresponding indeterminates. As b,c are nonzero and the characteristic is zero, both defining polynomials are separable. The algebras are finite products of number fields, of ranks r,q,qr respectively. Use this formulation even if an input base is a perfect power, so no irreducibility assumption is silently made. If both polynomials are irreducible then E is a field: the compositum of their chosen root fields has degree divisible by both r and q and at most rq, so has degree exactly rq. The algebra of rank rq identifies with this field.
+
+Write N_u=N_(E/E_u), N_v=N_(E/E_v), and use the norm to Q on each algebra. For gamma=u+v, the characteristic-polynomial identities, with q,r odd, give
+
+ N_u(gamma)=u^q+c,
+ N_v(gamma)=b+v^r,
+ N_(E/Q)(gamma)=b^q+c^r=sigma*a^m.
+
+Indeed the norm of t+w in Q[w]/(w^n-d) for odd n is t^n+d. The same holds over any of the finite etale coefficient algebras. It follows either from multiplication determinants or by multiplying over all roots. Since the absolute norm is nonzero, gamma and both partial norms are invertible in their respective rational algebras.
+
+These partial norms are precisely the two orientations of the norm equation for this target, including the reducible/cyclotomic cases. For instance when c=D0*z0^q is the q-power-free decomposition and D0>1, Q(v)=Q(D0^(1/q)) for a chosen root, and v^r is a scalar times a qth root of the q-power-free part of c^r. Since gcd(q,r)=1, v and v^r generate the same field. The other orientation is analogous.
+
+### 2. Unique joint prime away from q,r
+
+Let O_E be the product of the rings of integers of the field factors; ideals, valuations, norms and class groups for a product are understood componentwise. Every prime ideal dividing gamma lies over a rational prime dividing a, because its norm is sigma*a^m.
+
+Suppose ell|a with ell not in {q,r}. By primitivity b,c are ell-units. The local polynomial orders at ell are etale over Z_ell (their discriminants are ell-units) and hence are already the products of the maximal unramified orders. Their tensor product is etale as well. A residue-field point for gamma=0 satisfies
+
+ u^r=b, u^q=-c, v=-u.
+
+Choose integers R,S with rR+qS=1. The unique possible u in any extension of F_ell is
+
+ u=b^R*(-c)^S.
+
+This is a nonzero element of F_ell. Conversely the compatibility b^q=(-c)^r follows from the original equation modulo ell (r odd), and ensures the displayed u satisfies both equations: its rth power is b^(rR)*(-c)^(rS)=b^(rR+qS)=b, and similarly its qth power is -c. Hence exactly one prime of O_E over ell divides gamma, with residue degree one. Its valuation equals the absolute norm valuation m*v_ell(a).
+
+Thus away from q,r there is an exact mth-power ideal, not merely a necessary mod-m condition. The conclusion covers ell=2, where signs may coincide but the Bezout identity remains valid. It also covers products of fields.
+
+### 3. Exact exceptional valuations over q and r
+
+Suppose q|a and put h=v_q(a). Both b,c are q-units. The same Bezout calculation in residue fields specifies a unique rational residue u_bar of a root u^r=b participating in gamma=0. As r!=q, Hensel lifts u_bar to a unique u0 in Z_q satisfying u0^r=b. All other components of E_u at q are unramified and none of their tensor factors can contain a prime dividing gamma, since the reduction of u would have to be u_bar.
+
+In the distinguished component E_u=Q_q, the remaining polynomial is v^q-c. Put T=u0^q+c. We have
+
+ (u0^q)^r+c^r=b^q+c^r=sigma*a^m.
+
+As T is divisible by q and u0,c are units, the quotient of the sum of rth powers by T is congruent to r*(u0^q)^(r-1) mod q, a unit because r!=q. Thus v_q(T)=m*h>=3. In particular c is congruent to (-u0)^q modulo q^2. By F58's q-adic unit criterion, c has a unique qth root delta in Q_q and the remaining local algebra splits as Q_q x Q_q(zeta_q). In the linear component gamma=u0+delta; the q-adic LTE identity gives
+
+ v_q(u0+delta)=v_q(u0^q+delta^q)-1=m*h-1.
+
+In the cyclotomic component gamma=(u0+delta)+delta*(zeta_q-1). The first summand has normalized valuation (q-1)(mh-1), the second exactly 1. Thus the valuation is 1. Both residue degrees are one. Denote the two distinguished primes of O_E by P_(q,0),P_(q,1). The contribution is precisely the exceptional factor P_(q,1)/P_(q,0) times an mth-power ideal.
+
+If r|a, interchange (q,c,v) and (r,b,u). This gives two distinguished primes P_(r,0),P_(r,1) with valuations mh'-1 and 1, h'=v_r(a). If a characteristic does not divide a there is no exceptional contribution above it. Hence, writing
+
+ I=product_(ell in {q,r}, ell|a) P_(ell,1)/P_(ell,0),
+
+the joint exact ideal identity is
+
+ (gamma)=I * J^m
+
+with J integral. When neither q nor r divides a, I is the unit ideal. For an actual solution the exact necessary class-group condition is [I] in m Cl(E), or [I]=0 in Cl(E)/m Cl(E). This follows by taking ideal classes and does not assume class number one or absence of torsion.
+
+At q|a, the two exceptional primes lie above the same distinguished linear prime of E_u and both have relative residue degree one. Their ideal norms to E_u cancel. To E_v they map with relative residue degree one to the two distinct exceptional primes of the q-degree descent; this follows because the chosen E_u component is Q_q and the two tensor factors are exactly those of E_v at q. The analogous statement holds at r. Thus N_u(I) is precisely the exceptional ideal I_u for the r-degree orientation, while N_v(I) is I_v for the q-degree orientation. These identities are also valid when the algebras are reducible.
+
+### 4. Separate class obstructions and the mixed component
+
+Let C_m(A)=Cl(A)/m Cl(A) for a finite etale Q-algebra A. Norm and extension of ideals induce maps on these quotients. Denote extension maps E_u->E and E_v->E by i_u,i_v. The standard tower identities yield
+
+ N_u i_u=q,  N_v i_v=r,
+ N_u i_v=0,  N_v i_u=0
+
+on these class quotients. The cross identities come from the tensor product: N_u(i_v J) is the extension to E_u of the rational norm ideal N_(E_v/Q)J, which is principal. These identities can be checked locally from ideal norms or from the base-change identity for norm line bundles; they are valid componentwise for finite products.
+
+Assume gcd(m,qr)=1. Choose A0=q^(-1) mod m and B0=r^(-1) mod m. The two projections give a split surjection
+
+ C_m(E) -> C_m(E_u) direct_sum C_m(E_v).
+
+Its section is (x,y) -> A0*i_u(x)+B0*i_v(y). Thus there is a direct summand H_m consisting of classes with both partial ideal norms zero. The exceptional class has the exact decomposition
+
+ [I] = A0*i_u([I_u])+B0*i_v([I_v])+Delta,
+
+ Delta=[I]-A0*i_u(N_u[I])-B0*i_v(N_v[I]) in H_m.
+
+The joint class obstruction vanishes if and only if both separate class obstructions vanish and Delta=0. This identifies precisely where genuinely additional class-group information could lie. We do not assert that Delta is nonzero for any hypothetical solution, nor that it always is nonzero; the latter cannot hold in the nonexceptional placement I=1. No field-by-field computation of Delta was performed here. When gcd(m,qr)!=1 the exact ideal identity remains valid but the splitting argument does not apply.
+
+### 5. A limitation theorem: equal Selmer norms always have a simultaneous lift
+
+Use the multiplicative Selmer group S_m(A) defined in F58, componentwise for finite etale algebras. Extension preserves it: if valuations are divisible by m, multiplying by ramification indices preserves divisibility. Norm preserves it because valuations of a norm are sums weighted by residue degrees. The same norm-extension and tensor-product identities hold now in multiplicative notation for power classes; in particular the cross partial norm of an extended class is its rational norm, extended as a scalar.
+
+Again assume gcd(m,qr)=1 and let A0,B0 be as above. Define the fiber product of the two groups over S_m(Q), using their rational norm maps. Every pair (x,y) in this fiber product has common rational norm class n. In S_m(E) form
+
+ z=i_u(x)^A0 * i_v(y)^B0 * n^(-A0*B0),
+
+where the last rational class is embedded diagonally. Its norm to E_u is
+
+ N_u(z)=x^(q*A0) * n^(B0-q*A0*B0)=x,
+
+and its norm to E_v is y by the same calculation with r*B0. Exponents are interpreted modulo m. This is a homomorphic section of the joint norm map. Conversely any z has partial norms with equal rational norm by transitivity. Consequently
+
+ S_m(E) -> S_m(E_u) times_(S_m(Q)) S_m(E_v)
+
+is split surjective. No assumption on any class group or unit rank is used. If m is odd, S_m(Q) is trivial: a rational number with all prime valuations divisible by m is a rational mth power, since its sign is also an mth power. For even m the group consists of the two sign classes.
+
+The statement also extends to the affine valuation cosets of F58 whenever the joint exceptional ideal class obstruction vanishes. Indeed choose beta with (beta)=I*J0^m for a fractional ideal J0, which exists exactly when [I] is in m Cl(E). Divide a proposed pair of compatible classes by N_u(beta),N_v(beta). Their valuations now vanish mod m by section 3 and the ratios have equal rational norm by transitivity. The section just constructed lifts them. Multiplying back by beta gives an element of the joint affine class coset. Thus equality of rational norms alone cannot give a further contradiction once the joint ideal class condition is satisfied.
+
+This is NOT a lift of actual primitive integer solutions. It constructs a power class in the common algebra, not an element of the required form gamma=u+v with the prescribed b,c and perfect-power constraints. It need not give the correct exact norm as an integer, only the specified norm classes modulo mth powers. Nor does it prove compatibility across the three different target algebras. In particular it would be incorrect to claim that all simultaneous arithmetic restrictions have now been shown tautological.
+
+### 6. Apply cyclically to all three legs
+
+For distinct odd prime exponents p,q,r write the signed primitive equation a^p+b^q+c^r=0. Apply sections 1–5 with target a and inputs b,c, then cyclically with target b and target c. In all three cases the target exponent is coprime to the two input exponents.
+
+There is an exact common ambient finite etale algebra
+
+ F=Q[U,V,W]/(U^(qr)-a, V^(pr)-b, W^(pq)-c),
+
+of rank (pqr)^2 over Q. The three target algebras embed into it: for the target a use u=V^p,v=W^p; for b use U^q,W^q; for c use U^r,V^r. Independence of the corresponding restricted monomial basis proves these are embeddings even when the algebras are products. The three distinguished elements are respectively
+
+ V^p+W^p, U^q+W^q, U^r+V^r.
+
+Each has absolute norm in its own target algebra equal to the negative of that target term. Its principal ideal is supported only at primes over the corresponding original base, and the same remains true after extension to F. By primitivity these supports are pairwise disjoint. This provides a single ambient setting for investigating the three exact ideal/power-class constraints. Disjoint support is not a contradiction: it records a necessary property inherited from primitivity.
+
+In F the defining relations also give U^(pqr)+V^(pqr)+W^(pqr)=0. This is simply the original equation written in radicals, not an application of FLT over Q: U,V,W need not be rational. In particular neither the common embedding nor this identity is a proof of Beal.
+
+---
+
+## Candidate F60 — Simultaneous local approximation of three joint descents
+
+**Status:** PRIORITY UNRESOLVED; likely an application of standard local constancy and weak approximation.
+
+**Prior-art boundary:** Do not claim novelty for Hensel or CRT. Candidate is the precise simultaneous element-level formulation.
+
+**Pinned source:** [PROOF-F60.md](https://github.com/chromealex/hodge/blob/2b5f84395956fb92704d676a86b1c1a9eb3937cb/beal-search/PROOF-F60.md) (blob 41a5f8dd7ff69678b79e33f32f141246f73d95b8). The following proof sections are transcribed from that source, with subsection heading levels adjusted. The original source includes its test logs and limitations.
+
+### 5. All three local descents can be simultaneously approximated
+
+We now strengthen the finite-local limitation of F58 in the direction proposed in F59. For distinct odd prime exponents p,q,r, fix any finite set T of rational primes, and fix for each ell in T a local triple a_ell,b_ell,c_ell in Z_ell, all nonzero, at most one divisible by ell, and satisfying
+
+ a_ell^p+b_ell^q=c_ell^r.
+
+Such local triples always exist, even for arbitrary positive exponents >=3: take b_ell=1, a_ell=ell^h with h so large that ph>2*v_ell(r), and solve c_ell^r=1+ell^(ph) near c_ell=1 by Hensel. Nonzero, primitive local solutions result. The real equation also has positive solutions.
+
+For the distinct odd primes, construct the F59 common local finite etale algebra with signed parameters a_ell,b_ell,-c_ell. All three distinguished elements are invertible since their absolute norms in their own target algebras are the nonzero local perfect-power terms. Their images in the common algebra are also invertible.
+
+There is a neighborhood of this local triple in Z_ell^3 in which:
+ (i) the common etale algebras (and all three target subalgebras) are isomorphic;
+ (ii) under these isomorphisms, the three distinguished elements have identical finite valuations and identical multiplicative power classes modulo their respective target exponents.
+
+Proof: if (a,b,c) is sufficiently close coordinatewise, each ratio a/a_ell, b/b_ell, c/c_ell lies arbitrarily close to 1 in Q_ell^*. The power map of any fixed positive degree maps a neighborhood of 1 onto a neighborhood of 1, by Hensel (or the local logarithm on a sufficiently small neighborhood). Choose roots near 1 of degrees qr,pr,pq of these ratios, respectively. Scaling U,V,W by these roots defines an exact isomorphism of the finite etale algebras and restricts to the three target subalgebras. The corresponding distinguished elements then approach the original invertible elements, componentwise in finite products of local fields. Their ratios approach 1. A sufficiently small neighborhood of 1 consists of units and of pth, qth or rth powers in the corresponding finite extension field, again by Hensel. With finitely many components and three elements a common sufficiently small neighborhood exists. This proves (i)-(ii), including ramified characteristic placements. It does not assert that any prescribed global Selmer class exists.
+
+Finally approximate the local triples at all ell in T with positive integer bases a,b,c>1 using CRT at sufficiently high precision. Choose a first. When choosing b, impose also b=1 mod every prime dividing a outside T. When choosing c, impose c=1 mod every prime dividing ab outside T. At primes in T the local pairwise primitivity is already preserved by approximation. Thus the global bases are pairwise coprime. After a,b are fixed there are infinitely many allowed c in a positive arithmetic progression, so avoid the at most one value satisfying the exact integer equation. We have constructed a primitive global non-solution satisfying simultaneous local congruences, valuation patterns and power classes of all three distinguished elements at every prescribed finite list of primes.
+
+This is an element-level local approximation theorem. It does not say that the global ideal equations of F59 hold at untested primes; indeed those conditions and the actual rational norm equality cannot be replaced by the finite local data. Nor does it rule out an adaptive or global finite certificate using additional information, the global class groups, or a fixed field family. F58's result fixes D for one norm equation; here the field parameters may vary but all three local elements are simultaneously respected. In particular, increasing a predetermined list of auxiliary primes while checking only local realizability is not a strategy for a uniform contradiction.
+
+---
+
+## Candidate F62 — Arbitrary-row interpolation tradeoff
+
+**Status:** PRIORITY UNRESOLVED; requires independent verification against the source hypotheses.
+
+**Prior-art boundary:** Adaptation of Pasten arXiv:2612.02284, not an independent proof of his theorem. The bound is on a particular estimating expression, not an actual determinant or a global height.
+
+**Pinned source:** [PROOF-F62.md](https://github.com/chromealex/hodge/blob/2b5f84395956fb92704d676a86b1c1a9eb3937cb/beal-search/PROOF-F62.md) (blob 01672dda79df07f2e750b06289b21bd906ff6ce2). The following proof sections are transcribed from that source, with subsection heading levels adjusted. The original source includes its test logs and limitations.
+
+### 1. The projective-height floor
+
+For a finite set S of integer pairs (x,y), with y a multi-index, consider the nonzero rational coordinates
+
+ psi(x,y)=z^x product_i w_i^(y_i),
+
+with nonzero rational z,w_i. Suppose S contains a pair s=(x,y), s'=(x+1,y). Let B_s denote a primitive integer vector proportional to psi. Its projective logarithmic height is h=log max_s |B_s|. Write z=u/v in lowest terms, v>0. Since B_s'/B_s=u/v, coprimality implies B_s=k*v and B_s'=k*u for a nonzero integer k. Thus
+
+ h >= log max(|u|,v).
+
+This is exact and independent of all choices of w_i, rounding corrections and global normalization of the vector. In Pasten's setup S=V union (V+e'), with V nonempty, and z=-X/Y where X,Y are coprime positive integers, X<=Y, X+Y=Z. Hence
+
+ h >= log Y >= H-log 2, H=log Z.
+
+In a Beal candidate X and Y are perfect powers, but this lower bound is unchanged. For example, prime-power divisibility of individual valuations does not permit cancellation of the reduced denominator Y in the ratio of these two coordinates. This statement concerns the height of the whole projective coordinate vector; it does not lower-bound every individual entry or every nonzero minor of a determinant.
+
+### 2. Extend the row selection in the interpolation lemma
+
+Use the notation of Pasten Sections 2–3, renaming the auxiliary prime ell (to distinguish it from a Beal exponent). Let m>=2, D=(m+1)*ell and K=D+ell. Assume the lattice set S and rational-unit data satisfy all hypotheses of Lemmas 2.1 and 3.1 in the cited preprint. In particular ell is prime, Q>=2 is a modulus, z!=1, z=1 mod Q^ell, |v_i|<=m*ell/2, and the positive correction integers rho_*,rho_i are Q-units bounded by exp(t) with rho_i*w_i=rho_* mod Q. Write G=log Q-t, and only consider G>0. Let N0 count the polynomial rows of weight ell*r+|nu|<D.
+
+Instead of selecting all correction rows indexed by |beta|<D/2, choose any nonempty subset T of multi-indices beta>=0 with |beta|<D. Set n=|T| and
+
+ g=(1/n) sum_(beta in T) (D-|beta|).
+
+The same nonvanishing argument applies to these rows: a linear dependence has a polynomial part P of weighted degree <D and an exponential times a polynomial part in y of total degree <D. Comparing adjacent x columns eliminates the latter and the injectivity lemma forces P(x+1,y)-z*P(x,y)=0 identically. Since z!=1, the leading weighted-degree part forces P=0. The polynomial in y then vanishes by the same injectivity lemma. The binomial polynomials indexed by the chosen distinct beta are linearly independent. Thus the enlarged choice of correction indices remains valid, and a nonzero minor using all N0+n rows exists.
+
+The binomial expansion used in Lemma 3.1 has the same divisibility for each chosen row, namely Q^(D-|beta|) after eliminating the polynomial rows; all coefficients used in the subtraction are Q-integral rationals. A nonzero integer minor is consequently divisible by Q^(n*g). The size estimate of each correction row depends on beta via h+(K-|beta|)*t; the polynomial rows have entries of size exp(O(D)). Hadamard's inequality, with log(N0+n)=O(D), therefore gives
+
+ n*g*log Q <= n*h + sum_(beta in T)(K-|beta|)*t + C*D*(N0+n)
+
+for an absolute positive constant C. The dimension estimate follows, e.g., from N0<=(m+1)*binom(D+m-1,m), n<=binom(D+m-1,m) and m<=D/2. All constants here are upper-bound constants, not lower bounds on actual minor size. Rearranging yields
+
+ G <= (h+ell*t+C*D*(1+N0/n))/g.                     (A)
+
+This derivation uses the preprint's injectivity lemma and row-expansion construction as stated. It generalizes the particular degree cutoff, not the underlying interpolation lattice. It is not a new verification of the full preprint proof.
+
+For a simple cutoff T={beta:|beta|<B} with 1<=B<=D, the exact number and average gap are
+
+ n=binom(B+m-1,m),
+ g=D-m*(B-1)/(m+1).
+
+Indeed the count at degree k is binom(k+m-1,m-1), and summing k times this count gives m*binom(B+m-1,m+1). For B=D the average gap is (D+m)/(m+1), on the order of ell, whereas the much smaller cutoff B approximately D/2 used in the source gives a gap comparable to D. Increasing n reduces the dimension ratio but also reduces the average divisibility gain.
+
+### 3. Uniform combinatorial bound for ANY chosen subset
+
+The following part is independent of the analytic preprint. Let U={beta>=0:|beta|<D}, Nfull=|U|=binom(D+m-1,m), and R0=Nfull/n>=1. For a uniformly random beta in U define J=D-|beta|, a positive integer. For integer k between 1 and D,
+
+ Pr_U(J>=k)=binom(D-k+m,m)/binom(D-1+m,m)
+ = product_(i=1)^m ((D-k+i)/(D-1+i))
+ <= exp(-m*(k-1)/(D+m-1)).
+
+The last step uses 1-x<=exp(-x) on each factor. For a uniform beta in any chosen subset T, we thus have
+
+ Pr_T(J-1>=j) <= min(1,R0*exp(-lambda*j)),
+ lambda=m/(D+m-1), j>=0.
+
+Summing the nonincreasing upper bound at integer j>=1 and bounding this sum by the integral over [0,infinity) gives
+
+ g=E_T(J) <= 1+(1+log R0)/lambda.
+
+As D=(m+1)*ell, ell>=2, m>=2, it follows that
+
+ g/ell <= 1/ell+(1+1/m+(m-1)/(m*ell))*(1+log R0)
+       <= 3*(1+log R0).                              (B)
+
+This estimate holds for every subset T, whether selected by degree, a sparse multi-index pattern, or after inspecting the original power valuations. In particular it is not restricted to the finite numerical examples in the audit. It is also possible to maximize g for fixed n by selecting the n largest gaps; this follows immediately by replacing an included smaller gap by an excluded larger one.
+
+### 4. A precise barrier for the unchanged upper-estimate architecture
+
+Set W=log rad(XYZ). In Pasten Section 5 the auxiliary prime ell lies below d=floor(H/(2W)). Work in the regime H>=2 log 2, W>=e, ell<=H/(2W). Section 1 implies h/ell>=W. By (B),
+
+ h/g >= W/(3*(1+log R0)).
+
+Since the polynomial rows with r=0 include every degree <D, N0>=Nfull. Also g<=D. Define the cost proxy
+
+ F=h/g + D*(1+N0/n)/g.
+
+Then F>=R0. If R0<=W use the preceding height estimate; if R0>W use F>=R0. In both cases
+
+ F >= W/(3*(1+log W)).                             (C)
+
+For a fixed positive C in (A), replacing the coefficient of its row-count term by C rescales the lower bound by at most min(1,C), and the ell*t term is nonnegative. Thus the particular nonnegative upper-estimate expression in (A) cannot be made o(W/log W) uniformly merely by changing T, m, or the choice of ell within the stated range.
+
+This does NOT say that G itself is bounded below by (C), or that a sharper upper estimate on the actual determinant is impossible. The expression being bounded from below is a deliberately pessimistic upper bound. Its O(D*(N0+n)) allowance may be wasteful; an improved bound on the minors, a different row architecture, new global divisibility, or a different modulus/prime regime is not ruled out. No assertion is made for estimates relying on additional information not present in (A). Likewise no proof of the preprint's analytic theorem follows from this obstruction.
+
+For comparison, if one only assumes Q^ell|Z then ell*log Q<=H, so h/ell>=log Q/2 for H>=2 log 2. The same proof gives a barrier of order log Q/(1+log log Q) in that regime with log Q>=e; this observation does not forbid choosing much smaller moduli or changing the architecture. The choice ell<=H/(2W) is needed for the stronger W-dependent statement (C).
+
+In the original construction, the correction gain is no larger than (log A)/4, where A is the maximum absolute valuation in X/Y, and A<=H/log 2. Near a desired polynomial-height estimate H=O(W), the gain is at most O(log W), whereas the proxy (C) grows faster than log W. Thus this strategy of changing the row cutoff alone cannot establish that polynomial-height estimate via the same Hadamard comparison. This identifies a specific missing improvement in adapting the preprint to Beal, not a proof of failure of all analytic approaches.
+
+---
+
+## Candidate F63 — Support and assignment divisor in the interpolation construction
+
+**Status:** PRIORITY UNRESOLVED — known core technique.
+
+**Prior-art boundary:** Minimum valuation over determinant permutations is a standard tropical determinant/assignment bound. Only the specific adaptation to Pasten's correction rows, its combination with Q-divisibility and the coefficient ceiling are candidates, not the general matching argument.
+
+**Pinned source:** [PROOF-F63.md](https://github.com/chromealex/hodge/blob/2b5f84395956fb92704d676a86b1c1a9eb3937cb/beal-search/PROOF-F63.md) (blob 5264a7223a6228a40e860b6e8036df4d94a4587f). The following proof sections are transcribed from that source, with subsection heading levels adjusted. The original source includes its test logs and limitations.
+
+### 1. Matrix structure
+
+Retain the F62 notation: an auxiliary prime ell, m>=2, D=(m+1)*ell, K=D+ell, finite column set S, polynomial rows A, and n nonempty chosen correction rows indexed by beta with |beta|<D. Let b_s be the primitive integral projective coordinates of the rational monomials z^x w^y, and let C_beta(s) denote the integer correction entry.
+
+The only feature needed for the new lemma is
+
+ C_beta(s)=b_s M_beta(s), M_beta(s) in Z,
+ M_beta(s)=0 if y(s) is not componentwise >= beta.
+
+In the cited matrix this follows from the integer binomial coefficients and the correction factors, with rho_*^(K-|y|) a nonnegative power. Choose a set J of N0+n columns for a square minor Delta, where N0 is the number of polynomial rows. Assume Delta!=0. The source argument, as extended to arbitrary correction row selections in F62, gives
+
+ Q^g0 | Delta, g0=sum_beta (D-|beta|).
+
+The b_s are Q-units. In what follows take primes L not dividing Q.
+
+### 2. A support divisor for any square minor
+
+Write d_L(s)=v_L(b_s)>=0. Let h_L(J) be the sum of the n smallest values d_L(s) for s in J, counting columns separately. Then
+
+ v_L(Delta)>=h_L(J).
+
+Proof: expand the determinant by its n correction rows (Laplace expansion). Every term corresponds to an n-element column subset I of J; its correction minor has a factor product_(s in I) b_s because each of its columns contains this factor. The complementary polynomial minor is integral. Hence each summand is divisible by L^h_L(J), so their sum is divisible by it. No noncancellation assumption is required. Equivalently use the Leibniz expansion and the distinct columns assigned to correction rows.
+
+Let h_L(S) be the sum of the n smallest such valuations among ALL columns. It is no larger than h_L(J), so it gives a common divisor of all maximal minors, without having to know which nonzero minor is selected. Although gcd_s b_s=1 implies that a zero valuation occurs for each L, it does not imply that n zeros occur. A positive h_L(S) can therefore survive primitive normalization.
+
+### 3. Refine the divisor by correction-row support
+
+Define a bipartite graph with correction rows beta on the left and columns s in J on the right, and an edge when y(s)>=beta componentwise. Every nonzero term in the determinant assigns distinct columns to all correction rows along edges. Since Delta!=0, at least one such injection exists. Let
+
+ H_L(J)=min_(injective matching pi) sum_beta d_L(pi(beta)).
+
+Then v_L(Delta)>=H_L(J)>=h_L(J)>=h_L(S).
+
+Proof: the product associated with each nonzero Leibniz term contains b_s for every column assigned to a correction row. All its other factors are integers. The valuation is therefore at least the minimum above. Sums preserve divisibility. The same proof with J replaced by S gives a common matching-based divisor of every maximal minor.
+
+One may further refine the weight on an edge to v_L(C_beta(s)) when the entry is nonzero, or use the valuations and supports of ALL rows and a full square assignment. This is a valid bound on determinant valuation (the nonarchimedean triangle inequality); it need not be exact because cancellation can raise valuation. The present verifier implements the simpler b_s weights and correction-row support, not a full valuation assignment or an optimization over all nonzero minors. The matching can be computed as a min-cost bipartite assignment; the small fixtures use exact subset dynamic programming.
+
+### 4. Combine with the original modulus and height estimate
+
+For any finite set P of primes not dividing Q put
+
+ E_J=sum_(L in P) H_L(J)*log L.
+
+The new divisibility is simultaneous: Q^g0 * product_(L in P) L^H_L(J) divides Delta, because the factors are pairwise coprime. In a primitive Beal candidate X=a^p,Y=b^q,Z=c^r, X+Y=Z, the source chooses Q supported on Z; thus every prime dividing ab is admissible. In particular P can consist of all primes dividing ab, regardless of whether all b_s are supported there.
+
+Using the same Hadamard upper estimate as F62, we obtain the strengthened necessary inequality
+
+ g0*(log Q-t) <= n*h + n*ell*t + C*D*(N0+n) - E_J,
+
+where h=log max_(s in S)|b_s|, t is the bound on correction-factor heights and C is a positive absolute upper-bound constant. No new rows are needed for the extra divisor. The statement remains valid with E_J replaced by the corresponding common divisor expression computed on S.
+
+If z=-X/Y and w_i are rational monomials in X,Y with integer exponents, the valuation at every L|a of each primitive coordinate b_s is a multiple of p, and at every L|b it is a multiple of q. Indeed the raw monomial valuations have those divisibilities; primitive normalization subtracts the minimum at each prime, preserving them. Thus H_L is a multiple of p or q respectively in this specialization. In the actual rounding construction of Pasten Section 5 the units w_i are prime-by-prime rounded monomials; they are not necessarily monomials in X,Y. The exponent-block divisibility cannot be assumed for them.
+
+This additional E_J is a real improvement over the unchanged estimate studied in F62. It does NOT contradict the F62 lower bound on that earlier nonnegative cost proxy, which did not subtract E_J. Nor does its positivity imply sufficient cancellation of n*h to reach a polynomial height bound. Indeed each valuation term used here is nonnegative, and if a particular matching pi is fixed, summing over primes gives E_J<=sum_beta log|b_pi(beta)|<=n*h. There is no lower estimate of the required uniform size from this argument. In particular the row choices, height and support must be controlled simultaneously in the actual analytic construction.
+
+### 5. A ceiling on a narrower proposed gain from binomial factors
+
+Consider a prime L|Q with v_L(f_i-1)=v_L(Q)=e for at least one correction unit f_i of the source. Fix a row beta and write k=D-|beta|. In the formal binomial expansion of this row, the coefficient for r=0, nu=beta+k*e_i (where e_i is a coordinate unit vector) is a Q-unit prefactor times
+
+ binom(beta_i+k,beta_i)*(f_i-1)^k.
+
+This term has weight D and its exact valuation is e*k+v_L(binom(beta_i+k,beta_i)). Since beta_i+k<=D, the last valuation is at most floor(log_L D). To see this, use Legendre's formula for factorial valuations: at each power L^j the difference of the three floor functions is 0 or 1, and it vanishes for L^j>D. For beta=0 the extra valuation is exactly zero in this term.
+
+Thus, in the generic situation where at least one f_i attains the minimal precision at L, seeking a common stronger divisibility of ALL formal high-weight coefficients solely from binomial factors cannot yield more than floor(log_L D) additional powers of L for this row. If every f_i is more highly congruent to 1, this argument does not apply. This is a coefficient-level limitation only: evaluation, cancellation, column restrictions, different eliminations, or the actual determinant can create larger valuations. It does not impose an upper bound on the determinant valuation, and does not rule out new extra precision in the correction units.
+
+---
+
+## Candidate F64 — Adjacent-pair obstruction to support cancellation
+
+**Status:** PRIORITY UNRESOLVED; mathematical audit pending.
+
+**Prior-art boundary:** The precise residual-height obstruction for these rows is the candidate. It does not cover every minor, nor actual determinant cancellation.
+
+**Pinned source:** [PROOF-F64.md](https://github.com/chromealex/hodge/blob/2b5f84395956fb92704d676a86b1c1a9eb3937cb/beal-search/PROOF-F64.md) (blob ebc986c985d8ad9660e876339b0889633efc023c). The following proof sections are transcribed from that source, with subsection heading levels adjusted. The original source includes its test logs and limitations.
+
+### 1. Definitions
+
+Use F62 notation: m>=2, auxiliary prime ell, D=(m+1)*ell and K=D+ell. The integers v_i satisfy v_i=i mod m. The source lattice V comprises integer x and nonnegative integer multi-indices y with |y|<=K and 0<=m*ell*x+v dot y<K; S consists of V and its translate by one in the x direction. Let T be any nonempty subset of multi-indices beta of degree |beta|<D; n=|T|. Assume all other source hypotheses when invoking its row independence and Q-divisibility.
+
+Let z=-X/Y with coprime positive integers X<=Y, and let w_i be arbitrary nonzero rational units of the source modulus Q. Let b_s be the primitive integral projective coordinates proportional to z^x*w^y, h=log max_S |b_s|. The argument below does not require the w_i to be exact monomials in X,Y; it therefore applies to the actual rounded rational prime monomials in the source.
+
+For a column set U contained in S define an allowable matching to be an injection pi:T->U such that y(pi(beta))>=beta componentwise. Define
+
+ H_L(U)=min_pi sum_beta v_L(b_pi(beta)),
+ E_U=sum_(L in P) H_L(U)*log L,
+ M_U=max_pi product_beta |b_pi(beta)|,
+
+where P is any finite set of rational primes not dividing Q. The minima and maxima are defined when at least one such matching exists. H_L and E_U are the F63 support bounds; M_U gives a potentially tighter size proxy than exp(n*h). The different primes may choose different matchings.
+
+### 2. A disjoint adjacent pair for every correction row
+
+For each beta in T put y=beta and
+
+ x_beta=ceil(-v dot beta/(m*ell)).
+
+Then 0<=m*ell*x_beta+v dot beta<m*ell<K, and |beta|<D<K. Thus s_beta=(x_beta,beta) belongs to V, and t_beta=(x_beta+1,beta) belongs to S. Both columns are allowed for correction row beta. Distinct beta have distinct y coordinates, so all 2n columns are distinct.
+
+The coordinate ratio is b_t/b_s=z. Since gcd(X,Y)=1 and both coordinates are nonzero integers, for some nonzero integer k_beta we have
+
+ b_s=k_beta*Y, b_t=-k_beta*X.
+
+The primitive-coordinate normalization of the whole vector does not affect this identity. In particular |k_beta|=gcd(|b_s|,|b_t|). Write B0=product_beta |k_beta|.
+
+For ANY column set U containing all these pairs, including U=S, fix a prime L. In each pair choose the column of smaller L-adic valuation. This is an allowable injection because pairs are disjoint. The minimum pair valuation is v_L(k_beta), since the two coprime integers X,Y cannot both have positive L-valuation. Therefore
+
+ H_L(U)<=v_L(B0),
+ exp(E_U) divides B0.
+
+The latter means the positive integer product of L^H_L divides B0, not a floating-point divisibility claim. Independently choose s_beta in every pair. This is an allowable matching with coordinate product B0*Y^n. Consequently
+
+ M_U>=B0*Y^n>=exp(E_U)*Y^n.
+
+Taking logarithms proves
+
+ log M_U-E_U>=n*log Y,
+ n*h-E_U>=n*log Y.
+
+This holds for every finite prime set P and for any subset of correction rows T satisfying the indicated degree range. Even including every prime factor of the coordinates cannot circumvent this bound. The common support matching divisor from U=S cannot remove the original reduced-denominator contribution to the archimedean estimate.
+
+### 3. A full-rank minor containing all the pairs
+
+For this section assume |beta|<D-ell for every beta in T. This includes the original cutoff |beta|<D/2, since m>=2. Among the polynomial rows of the source matrix are then all 2n rows A_(0,beta), A_(1,beta).
+
+Order the beta by nondecreasing total degree (arbitrary order within a degree), and let P be the n by n matrix with entries binom(beta_column,beta_row), the product of coordinate binomial coefficients. It is upper triangular with diagonal one: a nonzero entry requires componentwise dominance and hence nondecreasing total degree; at equal degree it requires equality. In particular det(P)=1.
+
+Restrict those 2n polynomial rows to the 2n adjacent columns of section 2, ordering the first members before the second members of the pairs. Put L=diag(x_beta+ceil(K/2)). The resulting matrix is
+
+ [ P     P       ]
+ [ P L   P(L+I)  ].
+
+Subtract each first column from its corresponding second column. The matrix becomes block triangular with diagonal blocks P,P and determinant 1. Therefore this specific polynomial submatrix is unimodular, so the 2n columns are linearly independent in the full matrix, even modulo every prime.
+
+Under the original source hypotheses, row independence (Pasten Lemmas 2.1 and 3.1, extended as in F62) gives full rank N0+n, where N0 is the number of polynomial rows. Extend the independent 2n columns to a basis of N0+n columns over Q. This yields a nonzero full-row minor J containing the pairs. Section 2 applies to U=J and proves the same residual height inequality for that choice.
+
+Important limit: this proves EXISTENCE of a full-rank minor with this property, not that every nonzero minor contains such pairs. Choosing a different minor to exploit more support cancellation is not ruled out. For arbitrary T with degrees reaching D-ell or above, section 2 for U=S remains unconditional; the specific minor-extension argument here is not asserted in that case.
+
+### 4. F62 barrier survives the common support improvement
+
+Let g0=sum_(beta in T)(D-|beta|), g=g0/n. For a nonzero full-row minor J, the determinant expansion gives an upper bound using M_J instead of exp(n*h): each summand uses an allowable assignment of correction columns, and the remaining factors have the same polynomial and correction-factor bounds as in F62. The number of terms is at most (N0+n)!, whose logarithm is O(D*(N0+n)) in the source dimension regime. Thus
+
+ log|Delta|<=log M_J + sum_beta(K-|beta|)*t + C*D*(N0+n),
+
+with a fixed positive absolute upper-bound constant C. This is an upper-estimate expression, not an assertion that the largest product is attained in a nonzero full determinant summand.
+
+The original modulus divisor and F63 support divisor give
+
+ g0*(log Q-t) <= log M_J - E_J + n*ell*t + C*D*(N0+n).
+
+For the common full-column version replace M_J by M_S and E_J by E_S; it is valid for any nonzero J. For either U=S or the paired choice U=J of section 3, the residual (log M_U-E_U)/n is at least log Y. The same holds if M_U is replaced by exp(n*h).
+
+Now set H=log Z, W=log rad(XYZ), X+Y=Z, H>=2 log 2, W>=e, and ell<=H/(2W) as in F62. Then log Y/ell >= W. F62 proved for every T that g/ell<=3(1+log R0), R0=binom(D+m-1,m)/n, and N0>=binom(D+m-1,m). Therefore the new cost proxy
+
+ F_support=(log M_U-E_U)/(n*g) + D*(1+N0/n)/g
+
+satisfies F_support>=W/[3*(1+log W)] by exactly the two-case argument of F62 (R0<=W or R0>W). The second nonnegative term is at least R0 because g<=D. Multiplying the row-count term by a fixed positive upper-bound constant changes this lower bound by at most a fixed factor min(1,C).
+
+Thus F63's common support refinement alone, even replacing the crude maximum-coordinate bound by the exact maximum product among allowable correction matchings, does not remove the earlier proxy obstruction. This calculation uses the source prime regime and unchanged correction-factor/row-count allowance. It is NOT a lower bound on G=log Q-t, nor on the absolute value of any actual determinant after extracting divisors. It does not show that the full theorem of the preprint is independently verified.
+
+### 5. Extension to actual correction entries, and precise limits
+
+Let C_beta(s)=b_s*M_beta(s) denote the correction entries, with the integer factor M_beta(s) from the source. When y=beta, the factor is the same at s_beta,t_beta, and is nonzero (equal to rho_*^(K-|beta|)). Thus C_beta(t_beta)/C_beta(s_beta)=z. The same pair proof applies to the integer row entries: if H'_L(U) minimizes sums of their valuations over injective matchings using nonzero correction entries, E'_U=sum H'_L log L, and M'_U maximizes the corresponding absolute products, then
+
+ log M'_U-E'_U>=n*log Y.
+
+This is a residual lower bound BEFORE the modulus contribution and the correction-height term are rearranged. Do NOT infer the entire G proxy inequality of section 4 with these primed quantities without accounting for the g0*t subtraction. The result also does not constrain a full assignment that jointly weights the polynomial rows: their factors can vary upon switching a pair. It does not constrain cancellation among summands, additional p-adic divisibility from actual row relations, or a more favorable non-paired minor. All these are distinct potential improvements. The proof uses no Beal-specific exponent restrictions, so it cannot produce a Beal-specific contradiction by itself.
+
+---
+
+## Candidate F65 — Local Smith saturation with power-congruence fixtures
+
+**Status:** PRIORITY UNRESOLVED; specialization only.
+
+**Prior-art boundary:** The elementary DVR Smith criterion and binomial expansion are known linear algebra. Candidate is the explicit fixed lattice and primitive local saturation family; the corrected row scaling is essential.
+
+**Pinned source:** [PROOF-F65.md](https://github.com/chromealex/hodge/blob/2b5f84395956fb92704d676a86b1c1a9eb3937cb/beal-search/PROOF-F65.md) (blob 5152225eaafc9c4887b0a34789ff94c829151bf3). The following proof sections are transcribed from that source, with subsection heading levels adjusted. The original source includes its test logs and limitations.
+
+### 1. Local row reduction (general parameters)
+
+Let L be a rational prime, Q=L^k with k>=1, ell>=2, m>=2, D=(m+1)*ell. Work over the DVR Z_L. For a finite column set S of integer x and nonnegative integer multi-indices y, take polynomial rows
+
+ A_(s,nu)(x,y)=binom(x,s)*prod_i binom(y_i,nu_i), ell*s+|nu|<D.
+
+Use generalized integer binomial coefficients for negative x. Replacing x by x plus an integer constant changes these polynomial rows by a triangular integral basis change with diagonal one.
+
+Let z,w_1,...,w_m be L-adic units with z=1 mod Q^ell and w_i=1 mod Q. Consider correction rows for beta in T, |beta|<D,
+
+ C_beta(x,y)=z^x*prod_i w_i^y_i * prod_i binom(y_i,beta_i).
+
+This is the correction-unit specialization rho_*=rho_i=1 of the previous matrix; any common scalar which is an L-adic unit has no effect on the local Smith form. In particular for primitive rational projective coordinates b_s proportional to z^x*w^y, the normalization scalar is an L-adic unit because all raw coordinates are L-adic units. This specialization does not impose a rounded-unit construction or any particular global height bounds.
+
+For each beta, first multiply its correction row by prod_i w_i^(-beta_i), an invertible operation over Z_L. This step matters: without it a factor prod_i w_i^beta_i is missing from the expansion. By the binomial theorem and the identity binom(y,beta)*binom(y-beta,j)=binom(y,beta+j)*binom(beta+j,beta), the rescaled row is
+
+ sum_(s>=0,alpha>=0) (z-1)^s * prod_i (w_i-1)^alpha_i * prod_i binom(beta_i+alpha_i,beta_i) * A_(s,beta+alpha).
+
+The series converges L-adically even for negative x because z-1 has positive L-valuation; the y expansion is finite, and entries with y_i<beta_i are zero. Define g_beta=D-|beta|. Every term with ell*s+|alpha|<g_beta is an integral coefficient times an existing polynomial row. Subtract the finite sum of these terms by elementary row operations. The residual row R_beta is divisible entrywise by Q^g_beta, since every remaining term has L-valuation at least k*(ell*s+|alpha|).
+
+Write t=(z-1)/Q^ell mod L and u_i=(w_i-1)/Q mod L. The quotient row R_beta/Q^g_beta modulo L is exactly
+
+ B_beta = sum_(ell*s+|alpha|=g_beta) t^s * prod_i u_i^alpha_i * prod_i binom(beta_i+alpha_i,beta_i) * A_(s,beta+alpha) mod L.
+
+Terms of larger weight vanish after division and reduction. This derives the leading row formula independently of finite numerical tests. In the case of negative x the binomial series argument is sufficient; the independent direct-expansion tests below use nonnegative x. The unshifted and shifted polynomial bases agree by the triangular basis change, and multiplying the correction block by the common unit z^shift does not change local Smith invariants.
+
+### 2. Exact Smith saturation criterion
+
+Let N0 be the number of polynomial rows and n=|T|. Assume the matrix consisting of polynomial rows and quotient residual rows has full row rank N0+n over F_L. After the invertible row operations of section 1 the original matrix factors as
+
+ M'= diag(1 repeated N0 times, Q^g_beta for beta in T) * M_tilde,
+
+where M_tilde has a square maximal minor which is a unit of Z_L. Thus by permuting columns, applying the inverse of that unit minor as a column operation, and clearing the remaining columns, M_tilde is right-equivalent over Z_L to [I | 0]. It follows that M' is right-equivalent to [diag(1,...,1,Q^g_beta) | 0]. After sorting the exponents this gives the exact nonzero Smith elementary divisors over Z_L:
+
+ L^0 repeated N0 times, and L^(k*g_beta) for beta in T.
+
+Equivalently the greatest common divisor of maximal minors has exact L-valuation k*sum_beta g_beta. At least one maximal minor attains that valuation. Particular other minors may have larger valuation.
+
+If the normalized rank is less than N0+n, all maximal minors have at least one further factor L beyond this row-factor product; finer Smith invariants require further calculation. This criterion does not bound the archimedean size or determinant height. It is local and does not determine invariant factors at other primes.
+
+### 3. Finite-field rank certificate for a fixed interpolation specialization
+
+Take m=2, ell=2, D=6, K=8, L=7. Use lattice S=V union (V+e_x), where
+
+ V={(x,y1,y2): y_i>=0, y1+y2<=8, 0<=4x+v1*y1+v2*y2<8}.
+
+Here v is one of (0,1),(2,1),(0,-1),(-2,1). These give 135 columns. The polynomial row set ell*s+i+j<6 gives 34 rows and T={(b,c): b+c<3} gives six correction rows. Thus g_beta runs through 6,5,5,4,4,4.
+
+verifyF65.mjs enumerates every (t,u1,u2) in F_7^3 for each of the four v choices, builds the leading rows of section 1 by exact generalized binomial coefficients, and uses modular Gaussian elimination. The polynomial rows have rank 34 for all four lattices. In all 1152 cases with t nonzero and (u1,u2) nonzero the combined leading matrix has rank 40. The entire grid has 1372 cases and exactly 1152 full-rank cases. These are exhaustive computations in this finite residue space, not extrapolation to other primes, larger m, other ell, or other lattices.
+
+Therefore for these fixed interpolation parameters and those unit residues, section 2 proves the exact local Smith valuations
+
+ 0 repeated 34 times, 4k,4k,4k,5k,5k,6k,
+
+and the exact maximal-minor gcd valuation 28k for every k>=1 and for all higher digits of the input units. The rank certificate is the same finite computation for all such k; no enumeration over k is needed. The exact Smith form follows from the rank lemma, not from a standalone integer Smith-normal-form implementation.
+
+### 4. Compatibility with all three local perfect-power conditions
+
+Fix distinct odd primes p,q,r, with p not dividing 42 and q!=7. Let k be any positive multiple of r, put Q=7^k, b=1+Q, d=7b-1, and c=d*7^(2k/r). These are positive integers greater than 1. We have gcd(b,c)=1 because gcd(b,d)=1 and 7 does not divide b. Put Y=b^q, Z=c^r. Then Y=1 mod 7, v_7(Z)=2k, and Z/7^(2k)=d^r=-1 mod 7 (r odd). The unit Z-Y is -1 mod 7.
+
+The pth-power map on F_7^* is bijective because gcd(p,6)=1, and its derivative is a unit at every nonzero root since p!=7. Hensel's lemma supplies a unit a_7 in Z_7 with
+
+ a_7^p+b^q=c^r
+
+exactly. In this local solution let z=-a_7^p/Y=1-Z/Y and w1=w2=Y. Then z=1 mod Q^2 and w_i=1 mod Q; moreover
+
+ (z-1)/Q^2=1 mod 7,
+ (w_i-1)/Q=q mod 7 !=0.
+
+These w_i are rational monomials supported on the base b (in fact they are the same monomial). No claim is made that the actual source rounding algorithm selects them, nor that the local solution a_7 is rational.
+
+For each arbitrary precision N>=2k+1, choose a positive integer a congruent to a_7 modulo 7^N and congruent to 1 modulo b*d, using CRT since 7 is coprime to b*d. Increasing a in this arithmetic progression, arrange a>1 and X=a^p with X+Y!=Z. Then a,b,c are pairwise coprime, X+Y=Z mod 7^N, and the same z,w leading residues occur. This yields positive primitive global integer non-solutions with arbitrary prescribed local precision. Because the leading residues and ranks are constant as N increases, the local maximal-minor gcd valuation in this specialization remains 28k, even under arbitrarily precise local approximation to the exact three-power relation.
+
+The four chosen exponent/precision examples in the rank verifier are (p,q,r,k)=(5,11,3,3),(11,5,7,7),(13,17,5,5),(17,19,3,6). For each of the four lattices it constructs a root by exact digit lifting and CRT, verifies pairwise coprimality and the relation modulo 7^(2k+3), excludes equality, verifies the leading residues and rank 40, and records the Smith valuations inferred by section 2. This includes r=7. The local family proof has no upper bound on p,q,r or k within its hypotheses, unlike the four illustrative examples.
+
+### 5. What is and is not ruled out
+
+For the specific lattice and correction-unit specialization of sections 3–4, primitive local perfect-power equality (even exact over Z_7) does not force any additional common 7-divisibility of maximal minors beyond 7^(28k). This is a genuine limitation of a proposed local forcing mechanism, not a proof of absence of stronger Smith invariants in the actual analytic construction.
+
+The result does not cover:
+- other primes L, other interpolation dimensions, or the choice of Q and ell in the global height optimization;
+- constraints on w_i imposed by Pasten's prime-by-prime rounding procedure;
+- actual global equality in positive integers, or constraints tying together the local data at different primes;
+- primes not dividing Q, a special minor with larger valuation, or archimedean cancellation.
+
+It would be incorrect to infer a universal failure of Smith methods, or any contradiction to Beal, from the finite-field certificate. The exact local family is deliberately constructed to test a specific implication. Its integer approximations are not Beal counterexamples.
+
+---
+
+## Candidate F66 — Cyclic saturation with an integer minor certificate
+
+**Status:** PRIORITY UNRESOLVED; specialization only.
+
+**Prior-art boundary:** Four exact determinant certificates give rank for every odd characteristic in the specified construction. They do not prove any universal statement about the actual rounded interpolation units.
+
+**Pinned source:** [PROOF-F66.md](https://github.com/chromealex/hodge/blob/2b5f84395956fb92704d676a86b1c1a9eb3937cb/beal-search/PROOF-F66.md) (blob de0ef7f651d6a9ed1fe11bb946aa2995e16e4a3e). The following proof sections are transcribed from that source, with subsection heading levels adjusted. The original source includes its test logs and limitations.
+
+### 1. Exact cyclic coupling and local normal forms
+
+Let X,Y,Z be positive pairwise coprime integers, X+Y=Z. Define
+
+ z_X=Y/Z, z_Y=X/Z, z_Z=-X/Y.
+
+These are nonzero rationals satisfying
+
+ z_X+z_Y=1,
+ z_Z=-z_Y/z_X,
+ 1-z_Z=1/z_X.
+
+These identities encode the fact that the three rational parameters come from the SAME additive triple, not three unrelated local congruences. In particular z_X-1=-X/Z, z_Y-1=-Y/Z, z_Z-1=-Z/Y.
+
+For the X and Y cyclic problems set the two correction units equal to Z; for the Z cyclic problem set both correction units equal to Y. This is a legitimate specialization of the rational-unit correction matrix in F65 with rho_i=rho_*=1 whenever the indicated unit is 1 modulo Q. No assertion is made that the source rounding algorithm selects these units.
+
+Fix a designated odd prime L at one target, Q=L^k, k>=1. If its target term is -Q^2 modulo L^(2k+1), and the corresponding denominator V (Z for targets X,Y and Y for target Z) is 1+Q modulo L^(k+1), then the corresponding parameters satisfy
+
+ z=1 mod Q^2,  w1=w2=V=1 mod Q,
+ t=(z-1)/Q^2=1 mod L,
+ u1=u2=(V-1)/Q=1 mod L.
+
+The signs in the target congruence describe residues, not negativity of the actual positive global terms.
+
+### 2. Integer certificates for every odd characteristic
+
+Retain m=2, ell=2, D=6, K=8, T={(b,c): b+c<3}. For each v=(0,1),(2,1),(0,-1),(-2,1), take the 135-column lattice S from F65: V consists of integer x, nonnegative y1,y2 with y1+y2<=8 and 0<=4x+v1*y1+v2*y2<8; S=V union (V+e_x). There are 34 polynomial rows A_(s,i,j)=binom(x,s)*binom(y1,i)*binom(y2,j) for 2s+i+j<6, and six correction leading rows.
+
+For the common residue triple t=u1=u2=1, the leading matrix is the reduction modulo L of a SINGLE integer matrix for each v. In particular the six leading rows are the exact integer sums
+
+ B_(b,c) = sum_(2s+i+j=6-b-c) binom(b+i,b)*binom(c+j,c)*A_(s,b+i,c+j).
+
+The verifier verifyF66-general.mjs constructs this integer matrix and selects 40 columns by exact elimination modulo 7. It then computes the determinant of the selected square submatrix using integer Bareiss elimination, checking exact divisions. The four determinants, in the order of v above, are
+
+ -16, -16, +16, -16.
+
+The column selections (zero-based indices in the explicitly generated ordered column list) and determinants are stored in results/fermatF66-general.json. The product of their absolute values is 65536=2^16. No odd prime divides any of these determinants. Hence for EVERY odd prime L the combined leading matrix has row rank 40, by reduction of the corresponding explicit integer minor. The polynomial rows are in particular independent. This is a finite integer certificate for an infinite characteristic statement; it does not rely on testing more primes.
+
+Apply F65's local row reduction and Smith criterion, with the corrected row rescaling by w1^(-b)*w2^(-c). For every odd L and k>=1 satisfying the local conditions in section 1, the Smith valuations in the corresponding specialized cyclic matrix are exactly
+
+ 0 (34 times), 4k,4k,4k,5k,5k,6k.
+
+Thus the L-adic valuation of the gcd of the maximal minors is exactly 28k. This is the baseline product of the six guaranteed correction-row factors. It concerns a common divisor of maximal minors: particular minors may have extra divisibility. The universal certificate is only for the four listed lattices and the leading triple (1,1,1), not for all dimensions, residues, or possible matrices.
+
+### 3. Simultaneous construction for all odd exponent triples
+
+Fix any odd integers p,q,r>=3 (primality and distinctness are not needed in this construction). Choose distinct odd primes L_X,L_Y,L_Z such that
+
+ gcd(p*q*r, L_i*(L_i-1))=1
+
+at each place. There exist infinitely many possible choices by Dirichlet's theorem on primes in an arithmetic progression: take primes congruent to 2 modulo the odd integer p*q*r, omitting 2. Alternatively any three primes satisfying the displayed condition suffice. For each target choose k_i>=1 a multiple of its corresponding exponent (p,q,r respectively), and Q_i=L_i^k_i.
+
+Construct the following EXACT additive local triples at the three places:
+ - at L_X: X_0=-Q_X^2, Z_0=1+Q_X, Y_0=Z_0-X_0;
+ - at L_Y: Y_0=-Q_Y^2, Z_0=1+Q_Y, X_0=Z_0-Y_0;
+ - at L_Z: Z_0=-Q_Z^2, Y_0=1+Q_Z, X_0=Z_0-Y_0.
+
+At each place exactly one term has positive valuation, 2k_i, and the others are units. Each local X_0,Y_0,Z_0 is an exact pth,qth,rth power respectively in Z_L. Indeed the target valuation is a multiple of its exponent, and the power map on Z_L^* is bijective when the exponent is coprime to L*(L-1): it is bijective on F_L^*, then lifts uniquely by Hensel at every unit root. This also handles negative residue values. These are local triples; their negative integer entries do not give globally positive Beal solutions.
+
+Choose any finite precisions N_i>=2k_i+1, and use CRT to choose positive integers a,b>1 approximating the corresponding local roots of X_0,Y_0 to sufficiently high precision, for example modulo L_i^N_i. We may impose a=b=1 mod 4 simultaneously since the L_i are odd. To ensure gcd(a,b)=1, first choose a with its prescribed congruences, then require b=1 mod every prime dividing a outside {2,L_X,L_Y,L_Z}. These extra moduli are coprime to the original moduli, and at the selected primes the two roots are not both nonunits. At 2 both are odd. Thus a,b can be taken pairwise coprime.
+
+Set X=a^p, Y=b^q, Z=X+Y as exact positive integers. The global additive triple is primitive. It has two globally exact powers; at all three selected primes its terms agree with the corresponding local triples modulo L_i^N_i. At L_Z the valuation of Z is exactly 2k_Z, divisible by r, and the unit part is an rth power by the unit-map argument. At L_X,L_Y the term Z is a unit and is again an exact rth power locally. Consequently the third power condition holds exactly over all three Z_L, not merely to finite precision. If desired choose a positive integer c approximating those local roots by CRT, imposing c=1 modulo every prime dividing ab outside the selected primes (and c odd). This produces globally pairwise coprime a,b,c and a^p+b^q congruent to c^r at all prescribed precisions, but not necessarily equal as integers.
+
+In fact the additional mod 4 choice PROVES that Z is not an rth power in positive integers: Z=2 mod 4, so v_2(Z)=1, whereas every even rth power with r>=3 has valuation divisible by r. Thus this construction consists of genuine global non-solutions with the exact additive relation, two exact powers, and arbitrarily accurate simultaneous local power conditions. The auxiliary failure at 2 is deliberately imposed only to exclude equality; this example does not show that the full global arithmetic of Beal, including the prime 2, is satisfied. One can omit that extra congruence if no explicit nonpower guarantee is needed.
+
+At the three designated places, the actual GLOBAL ratios z_X,z_Y,z_Z obey the exact rational identities in section 1. Their corresponding correction units have leading residues (1,1,1) by the local congruences. All three local Smith forms therefore attain their respective baseline valuations 28k_X,28k_Y,28k_Z simultaneously.
+
+This proves that the global cyclic identities of the rational ratios, even together with the local perfect-power equality at the three designated primes and exact global power conditions on two terms, do not by themselves force additional common divisibility at one of these places in the stated interpolation specialization. The precision parameters and the exponent triples are unbounded. It does NOT prove that such saturation occurs for an actual hypothetical global Beal solution, and does not rule out extra divisibility at other places, special choices of minors, or a mechanism using the third GLOBAL power condition.
+
+### 4. What the cyclic system still lacks
+
+The three moduli may be pairwise coprime and attached to different prime divisors of X,Y,Z, so a separate local Smith calculation in each problem does not enforce the missing global constraint. In particular, a proof cannot replace the integer equality Z=c^r by its local realizability at only the three selected primes. The exact global equality of the rational ratios survives this replacement; that fact is the reason the cyclic linkage alone does not suffice in this example.
+
+A genuine uniform argument would need an estimate sensitive to the complete valuation vector of the third term, including all primes not used as auxiliary moduli, or an archimedean/global restriction on the correction units not satisfied by the construction. The result gives no upper estimate for the actual determinant quotient or Frey discriminant. It does not show that all cyclic interpolation arguments fail, nor that any new Beal case is proved.
+
+## Provenance manifest
+
+- AR01: sections 1, 2, 3, 4, 5, 6, 8; source blob b32c6d5f747ea96e494af4b27874c683d08dbd7a
+- AR03: sections 4, 5, 6, 7; source blob 16ee56ef361fd88f10982753254b0969b1511720
+- F59: sections 1, 2, 3, 4, 5, 6; source blob 7fefc9fc6ba31e753fa3400846c3d5e91f27743f
+- F60: sections 5; source blob 41a5f8dd7ff69678b79e33f32f141246f73d95b8
+- F62: sections 1, 2, 3, 4; source blob 01672dda79df07f2e750b06289b21bd906ff6ce2
+- F63: sections 1, 2, 3, 4, 5; source blob 5264a7223a6228a40e860b6e8036df4d94a4587f
+- F64: sections 1, 2, 3, 4, 5; source blob ebc986c985d8ad9660e876339b0889633efc023c
+- F65: sections 1, 2, 3, 4, 5; source blob 5152225eaafc9c4887b0a34789ff94c829151bf3
+- F66: sections 1, 2, 3, 4; source blob de0ef7f651d6a9ed1fe11bb946aa2995e16e4a3e
