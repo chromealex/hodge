@@ -1,0 +1,1535 @@
+# Potentially original proof dossier — Yang–Mills SU(2)
+
+Created 2026-12-09. Source snapshot: 936a98dc04deec71d9ae6214b86201ac3ccc6028 (research/yang-mills, after Stage 243).
+
+**This is NOT a list of results established to be absent from the literature.** It is a separately maintained proof dossier of candidate original contributions, with the original derivations preserved below. A finite preliminary literature search cannot establish absence from all published work, preprints, or unpublished work. Correctness and priority are separate questions; neither is certified by this file. No claim of a Clay problem solution.
+
+## Maintenance rule (applies to Stage 244 onward)
+
+For every substantive new mathematical result, append its exact theorem, hypotheses, proof (not merely a summary or a link), source commit/stage, limitations, and dependency references here if it could contain an original contribution. Separate known identities and established methods from the precise candidate increment. Record negative results and counterexamples as such. Assign a permanent stage-based ID. Do not copy routine tests, standard background, conjectural statements or equivalent reformulations as original theorems. Mark literature and correctness independently. A later source match or proof flaw must be recorded explicitly, with a correction or status downgrade; do not silently delete the historical record.
+
+Status meanings:
+- CANDIDATE / PRIOR ART OPEN: derivation in this branch; exact novelty not verified.
+- STANDARD / RELATED: established technique or known result; do not claim as new.
+- PRIOR ART FOUND: exact equivalent result identified (include theorem/page/source).
+- PROOF REVIEW OPEN: not independently validated.
+- VERIFIED ORIGINALITY: reserve for documented specialist review and a sufficiently broad prior-art comparison; even then qualify the search's limits.
+
+**Currently zero entries are certified original.** All archived candidate proofs have PROOF REVIEW OPEN. A candidate may prove a limited or negative statement under explicit assumptions. None closes any of the six global continuum gates.
+
+## Scope of this initial retrospective pass
+
+The initial dossier collects 18 selected candidate proof files in full from the exact snapshot, covering key earlier inputs and the latest antisymmetric route. The remaining historical stages 1–243 have not been exhaustively classified, nor have all source dependencies been checked. The priority queue below keeps further candidate areas visible. The original PROOF files remain canonical; this is a snapshot for separate originality/correctness review. Where an entire source proof includes standard lemmas, only the explicitly identified candidate increment is under consideration. It is not a claim that every paragraph is original.
+
+## Preliminary related-work check (2026-12-09)
+
+Targeted bibliographic/abstract searches, not full-text theorem-by-theorem review. Relevant prior work:
+- K. Osterwalder and E. Seiler, *Gauge field theories on a lattice*, Ann. Phys. 110 (1978), 440–471, https://doi.org/10.1016/0003-4916(78)90039-8. Transfer positivity and strong-coupling theory are established; do not count their existence as original.
+- R. Loll, *Independent SU(2)-loop variables and the reduced configuration space of SU(2)-lattice gauge theory*, Nucl. Phys. B 368 (1992), 121–142, https://doi.org/10.1016/0550-3213(92)90200-U. Trace reduction and Mandelstam identities have direct prior art. This affects Stages23,207,241–242: quaternion/trace identities and the qualitative density argument itself should not be advertised as original; quantitative Wilson bounds need separate review.
+- N. J. Watson, *Solution of the SU(2) Mandelstam constraints*, Phys. Lett. B 323 (1994), 385–392, https://doi.org/10.1016/0370-2693(94)91236-X. Related invariant loop algebra; no full theorem comparison performed here.
+- C. Benassi and D. Ueltschi, *Loop Correlations in Random Wire Models*, CMP 374 (2020), 525–547, https://doi.org/10.1007/s00220-019-03474-9. Classical O(N) wire/pairing representation is prior art; Stage200's gauge-integrated two-endpoint application and subsequent amplitude bounds require exact comparison.
+- T. Balaban, *Large field renormalization II*, CMP 122 (1989), 355–392, https://doi.org/10.1007/BF01238433. Constructive gauge RG has extensive prior art. See RESEARCH-AUDIT-230.md for earlier selected theorem inspection; no RG novelty claim based on Gaussian blocking.
+- E. T. Tomboulis and L. G. Yaffe, *Finite temperature SU(2) lattice gauge theory*, CMP 100 (1985), 313 ff., https://doi.org/10.1007/BF01206134. Related twist/reflection/center literature; Stage238 requires a dedicated exact inequality comparison, not priority inference.
+- A. Ramos, *The gradient flow running coupling with twisted boundary conditions*, JHEP 11 (2014) 101, https://doi.org/10.1007/JHEP11(2014)101. Twisted gradient-flow scale prescription is known, not Stage223's original invention.
+- S. Chatterjee, *A probabilistic mechanism for quark confinement*, CMP 385 (2021), 1007–1039, https://doi.org/10.1007/s00220-021-04086-y. Related conditional correlation and center-symmetry framework. See earlier research audit, not an all-beta gap theorem.
+- Exterior powers, Cauchy–Binet, conditional least squares, Schur complements, Gaussian Mehler operators, tree gauge, standard concentration and ordinary spectral calculus are established mathematical tools. Their use is not in itself a novelty claim.
+- A recent related preprint collection surfaced at https://doi.org/10.5281/zenodo.23782846 (2026); its abstract describes strong-coupling and conditional finite-size results and related obstructions. It has NOT been independently verified or compared theorem-by-theorem. Do not rely on its claimed results to certify or reject priority.
+
+## Candidate index
+
+| ID | Source | Exact candidate increment / known overlap | Status |
+| --- | --- | --- | --- |
+| YM-61 | [PROOF-61.md](PROOF-61.md) | Repeated-history compression and actual physical spectral-band defect weights. Reflection positivity and spectral calculus are standard; compare exact Wilson event compression with existing spectral localization results. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-192 | [PROOF-192.md](PROOF-192.md) | Three-posterior-replica temporal defect moments. Gaussian augmentation and replicas are known. Check the uniform third-copy conditional moment and energy-weighted application. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-200 | [PROOF-200.md](PROOF-200.md) | Full-orbit kinetic kernel and marked loop insertion. O(4) wire expansion is known; candidate is its two-boundary holonomy factorization and marked insertion bounds, not sphere pairing. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-208 | [PROOF-208.md](PROOF-208.md) | Bare coarse paths: near-Haar entrance versus full-band blindness. Compare with perimeter renormalization and blocking literature; the candidate is the simultaneous quantitative physical-channel obstruction. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-216 | [PROOF-216.md](PROOF-216.md) | Neutral winding reconstruction with curvature anchors and band innovations. Trace invariants are known. Check the actual Wilson weighted winding-innovation estimate. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-218 | [PROOF-218.md](PROOF-218.md) | Nested shifted-cell observation and relative physical observability. Conditional expectation, Schur/Gram spectra and exact blocking are standard. Candidate: specific geometry and base-scale error independent of coarse block side. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-225 | [PROOF-225.md](PROOF-225.md) | Raw plaquette scalar field anti-concentration versus deterministic low modes. Conditional product and concentration methods are known; candidate is the stated actual Wilson joint-regime obstruction. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-228 | [PROOF-228.md](PROOF-228.md) | Positive finite-rank physical transfer from temporal-star integration. Power series and operator order are standard. Candidate: simultaneous degree, positivity and all-level approximation for the specified physical kernel. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-233 | [PROOF-233.md](PROOF-233.md) | Temporal bond exception insertion with one physical energy cost. Compare repeated-event insertion and spectral localization literature; candidate is extension to symmetric bond events and unions. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-234 | [PROOF-234.md](PROOF-234.md) | Exact temporal spectator removal preserving Gram operator. Markov screening is standard; candidate is the specified retained graph and zero physical-insertion energy. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-235 | [PROOF-235.md](PROOF-235.md) | Exact thin-window screening and extensive spatial subset obstruction. Candidate: screening geometry plus conditional variance lower for any lossless deterministic subset. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-237 | [PROOF-237.md](PROOF-237.md) | Logarithmic microscopic extreme matching and incompatible threshold schemes. Not physical asymptotic freedom. Candidate: actual uniform root bounds and incompatibility for this extreme-event scheme. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-238 | [PROOF-238.md](PROOF-238.md) | Twisted local defect comparison by doubled-half reflection. Twist/reflection techniques have substantial prior art; exact comparison and application require careful matching to earlier theorems. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-239 | [PROOF-239.md](PROOF-239.md) | Growing-cell boundary-dependent Gaussian conditional integration. Constructive RG, tree gauges, Gaussian integrals and Schur complements known. Candidate: explicit normalized typical-boundary comparison under stated hypotheses, not RG itself. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-240 | [PROOF-240.md](PROOF-240.md) | Absolute determinant loses contraction in gapped anisotropic gauge control. Exterior-square spectral identity and determinant Gram expansion known. Candidate specifically section 4's invariant plaquette test of the absolute operator, including neutral quotient. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-241 | [PROOF-241.md](PROOF-241.md) | Actual non-Abelian three-plaquette order-difference Rayleigh deficit. Quaternion triple product known. Candidate: conditional private-link and true Wilson Rayleigh estimate; not full mass gap. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-242 | [PROOF-242.md](PROOF-242.md) | Natural-scale small-ball and approximate division on physical bands. Trace multiplication identities and dense ideals known. Candidate specifically sections 2–4: all-exterior tilted S3 projection and physical-band conditioning. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+| YM-243 | [PROOF-243.md](PROOF-243.md) | Restricted multiplication obstruction and Maxwell negative control. Free oscillator spectrum and Gaussian bridge are known. Candidate specifically sections 1–2 and the combination in section 3; not a novel Maxwell spectrum. | CANDIDATE; PRIOR ART OPEN; PROOF REVIEW OPEN |
+
+
+## Historical review queue — not yet included as full proofs
+
+- Early transfer/strong-coupling/geometry: Stages 1–60; separate standard derivations (particularly 1, 23, 42–43) from any specific new bound. Stage 51 continuum tightness criteria need comparison to constructive QFT.
+- Stages 62–103: temporal/winding and fixed-volume twist geometry, including 81–84, 88–96. Fixed-volume saddle estimates and geometric obstructions need exact prior-art search.
+- Stages 104–155: joint holonomy innovations, rare-event censoring, Hamiltonian comparisons, collective finite-size tests. Prioritize 104, 114, 148, 153–154.
+- Stages 156–191: spatial observation and flow obstructions, 168–169 physical spectral bridge, 170–172 replica exchange, 183 Gaussian latent representation, 186 adaptive directions. Check known gauge blocking/replica methods separately.
+- Stages 193–215: local posterior coercivity, true-vacuum loop occupation and phase-coherent amplitude compression (202–205), block-energy noise (209), classical flux stability (215). Proof and priority open.
+- Remaining recent stages 217–243 not in the index: 217, 219 and supplement, 220–224, 226–227, 229, 231–232, 236. Evaluate exact increments before archiving; 230 is an audit rather than a proof, and 223 uses an established scale prescription.
+- Stage 206 is an internal audit only. Existing roadmap and obligation ledger remain authoritative for open global targets.
+
+## Preserved source proofs
+
+The following verbatim branch-owned derivations include original qualifications and handoffs; no external articles have been copied into this dossier. Heading levels in each copy are shifted down by one to fit this document.
+
+---
+
+## YM-61 — Repeated-history compression and actual physical spectral-band defect weights
+
+Source: [PROOF-61.md](PROOF-61.md), blob `b90bb30fb3c8995b2f099cd460a5892a45b786df` at baseline. **Candidate increment:** Reflection positivity and spectral calculus are standard; compare exact Wilson event compression with existing spectral localization results. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 61 — repeated-history bounds imply actual spectral-band exceptional-mass estimates
+
+Scope: finite periodic SU(2) Wilson theory, beta>=8 and spatial extents divisible by four for the Wilson corollaries. Actual normalized positive physical transfer P in stationary L2(mu), temporal spacing a>0. Uses the earlier Stage 18/19/53 chessboard arguments, subject to independent review. This stage does not prove a weak-coupling mass gap or continuum construction.
+
+### 1. Abstract repeated-event compression lemma
+
+Let P be a positive selfadjoint Markov contraction with a nonnegative kernel, and D a measurable event. For an integer B>=1 put Q=1_D (multiplication projection), K=Q P^B Q on L2(D). Assume the stationary skeleton probabilities obey Pr(U_0,U_B,...,U_((n-1)B) in D)<=exp(-n R) for every n>=1, R>=0. These probabilities equal <1_D,K^(n-1)1_D>. K is positive selfadjoint and positivity preserving. For every bounded f supported on D, |f|<=c 1_D, hence <f,K^k f><=c^2<1_D,K^k 1_D> by the nonnegative kernel. Taking kth roots by the spectral theorem excludes spectral support above exp(-R) for all bounded f; their density gives ||K||<=exp(-R). This works without assuming the indicator projection commutes with P. No probability of D alone suffices: for a reversible two-state chain of stationary rare probability d and centered eigenvalue lambda near one, the rare state's stay probability d+(1-d)lambda is near one and the centered eigenvector has mass 1-d there.
+
+Let H=-log(P)/a and E_band=1_[0,E](H) (or its centered or symmetry-sector subprojection), E>=0. P^B>=exp(-BaE) E_band. Compress by Q and take norms:
+    ||Q E_band||^2 <= min(1,exp(BaE-R)).
+Thus every normalized vector in the band, including arbitrary superpositions and density mixtures, satisfies the same exceptional mass upper. This is a relative operator estimate, not a vacuum probability used in place of the excited-state law.
+
+### 2. Stronger exponential tilt form
+
+For any bounded real slice function X and alpha>0 suppose for all n the stationary skeleton satisfies E exp(alpha sum_(j=0)^(n-1) X(U_(jB)))<=exp(n C). Put M=exp(alpha X/2), K=M P^B M. The moments equal <M1,K^(n-1) M1>. As M is bounded above and away from zero at each finite cutoff, the bounded-vector domination argument of section 1 gives ||K||<=exp(C). Consequently P^B<=exp(C) exp(-alpha X) as a quadratic form by congruence with M^-1. More directly, P^B>=exp(-BaE) E_band implies ||M E_band||^2=||M E_band M||<=exp(C+BaE). For every normalized psi in the band,
+    int exp(alpha X) |psi|^2 dmu <= exp(C+BaE).
+Chernoff then gives band mass of X>=x at most min(1,exp(C+BaE-alpha x)). For a mixed state use linearity. This is a multiplicative form estimate on the actual spectral band. It does not assert a log-Sobolev inequality or uniform density ratio between arbitrary eigenstates and vacuum.
+
+### 3. Application to actual Wilson spacetime bounds
+
+Stage 53 section 1's heterogeneous upper-orthant estimate is for arbitrary distinct four-dimensional plaquettes, not just one slice. For fixed finite spatial extents and beta take the temporal circumference through multiples of four to infinity, keeping any finite list of times and specified spatial faces fixed and distinct. The physical cyclic orbit law of Stage 27 converges for bounded measurable cylinder products by the positive trace-class transfer and vacuum projection (insert bounded multiplication operators at the specified time separations). The entropy bound B_ent tends to
+    1+6 log 2+(1/4) sum_spatial (1/L_i) log(beta/8).
+Thus Stage 53's mixed threshold and positive-increment product argument apply to ANY finite list of distinct spacetime spatial faces on the stationary physical path, including any number of distinct skeleton slices. The bound is uniform in the number of specified times after this limit; take the limit separately for each fixed n, then n->infinity at fixed spatial lattice. No independence of slices or interchange with the spatial continuum is assumed.
+
+For a prescribed distinct spatial face set F and thresholds u_p in [0,2], let D={e_p>=u_p for every p in F}. Here e_p=1-s_p. At each of n skeleton times the same set of faces is prescribed, yielding n|F| distinct spacetime faces. Stage 53 gives the repeated-event rate
+    R=(7 beta/32) sum_F (u_p-768 B_ent/(7 beta))_+.
+By section 1 the actual spectral-band mass is <=min(1,exp(BaE-R)). This is new compared with using Stage 53 at a single time in the vacuum.
+
+For deterministic spatial weights 0<=w_p<=1, W=sum w_p and X=sum w_p e_p, the same Stage 53 exponential-moment proof on the list of n distinct skeleton slices gives
+    E exp(alpha sum_j X(U_(jB))) <= exp[n(12 B_ent+1)W], alpha=7 beta/64.
+Section 2 yields the actual all-band exponential moment and tail
+    int exp(alpha X)|psi|^2 dmu <= exp[(12 B_ent+1)W+BaE],
+    Pr_psi(X>=x) <= min(1,exp[(12 B_ent+1)W+BaE-alpha x]).
+The calculator may use an upper on W and on B_ent. This holds for arbitrary normalized physical band states and no volume factor for specified local weights. It bounds spatial action on raw slice fields; it does not claim that a gradient-flowed distribution is Wilson. The proof of section 2 also applies to the actual even or odd reducing sectors by restricting the band projection, not by using a signed odd kernel as a Markov kernel.
+
+### 4. Connected large-field clusters in spectral states
+
+The spatial face graph has degree <=12. There are at most 48^(j-1) connected j-face sets through a specified root. For chord threshold delta in (0,2], take u=delta^2/2. For each such set the preceding repeated-event rate is j R1, R1=(7beta/32)(u-768B_ent/(7beta))_+. Union over the specified sets in the spectral state's classical multiplication-event law gives
+    Pr_psi(root in bad component of size >=j)
+      <= min(1,exp[BaE-j R1+(j-1)log48]).
+For anywhere on the spatial torus multiply the uncapped upper by M=3V. This uses the spectral-band bound BEFORE the union, with no global density bound on eigenfunctions. Equivalently a per-slice union followed by a spacetime product estimate would charge the same combinatorial factor per time. Code uses outward log enclosures. If the raw rate is negative it reports the trivial bound, never infers an actual failure of regularity.
+
+For fixed threshold delta>0 and bounded entropy B_ent along the conditional Stage 17 UV scaling, R1 grows linearly in beta and BaE can stay bounded at fixed physical skeleton time. Thus the fixed-root large-field spectral mass is exponentially small in beta; on fixed physical boxes log M=O(beta) and a sufficiently large FIXED cluster size j makes the anywhere upper tend to zero. The same caveats as Stage 17 apply: the running scale is not proved and this is not a bound on all possible weak-field excitations. These estimates are upper bounds for the probability of large raw defects measured in states of bounded energy, not estimates of their energy eigenvalues. In particular no suppression of winding cycles follows simply from absence of large plaquette clusters.
+
+### 5. Connection to Stage 60 and remaining central obstacle
+
+If an actual Stage 60 row witness q_chi obeys q_chi<=q0<1 off a set D, and D is contained in an event with the spectral mass bound m above, then every normalized band vector of parity chi has <psi,P psi><=q0+(1-q0)m. If this is strictly less than exp(-aE), the band in that sector is empty. The same comparison can be formulated for an independently justified row witness at an exact power of P. We do NOT have an estimate proving that the true row witness is bounded below one on the good fields, or that its exceptional set is controlled by the raw large-field events here. The dominant Bernoulli bound remains trivial at weak coupling. A near-flat field can carry global holonomy. Therefore the new theorem supplies one half of a possible relative spectral argument, not the weak-coupling gap.
+
+The central-sector separation is not the whole problem: the even sector, actual nonperturbative scale, renormalized nonzero correlation functions, complete quantum spectral control, and spacetime continuum existence remain open. No novelty or formal verification claim. All analytic arguments, notably inherited chessboard bounds, require independent review. Tests check arithmetic and two-state toy diagnostics, not the actual Wilson spectrum.
+
+Internal references: PROOF.md, PROOF-17.md, PROOF-18.md, PROOF-19.md, PROOF-27.md, PROOF-53.md, PROOF-60.md.
+
+
+---
+
+## YM-192 — Three-posterior-replica temporal defect moments
+
+Source: [PROOF-192.md](PROOF-192.md), blob `1566de260390a90503a882bc2b9374a1c3f168ed` at baseline. **Candidate increment:** Gaussian augmentation and replicas are known. Check the uniform third-copy conditional moment and energy-weighted application. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 192 — three-posterior-replica temporal tails and actual two-sided random-field control
+
+Scope: actual finite periodic spatial SU(2) Wilson theory with spatial periods >=4, beta>0, exact stationary temporal-gauge Gaussian augmentation of Stages183,191 and invariant physical restriction. Establish a new exponential temporal-defect moment via three posterior replicas, with no spatial entropy or extensive volume factor for specified link sets. Transfer it to the actual two-sided random field in low-energy states and to a good-exterior pair angle of the local posterior. The spatial-defect corollary uses the inherited Stage61 estimate under its separate assumptions. No actual collective lower or continuum mass-gap theorem. Independent analytic review required.
+
+### 1. Three posterior copies and a temporal defect moment
+
+Let xi=sqrt(beta)(U+V)+G be the actual Stage183 augmentation of a stationary bond, with U,V conditionally independent and identically distributed given xi, and G standard Gaussian independent of the original endpoint pair. At fixed xi draw a THIRD independent posterior copy W with the same law pi_xi. Every distinct pair of these copies, together with xi, has precisely the original augmented pair law. In particular
+    G_1=xi-sqrt(beta)(U+W), G_2=xi-sqrt(beta)(V+W)
+are each standard Gaussian and individually independent of W. They are NOT asserted jointly independent, either unconditionally or given W.
+
+Let F be any deterministic set of m distinct spatial links. Write D_F(U,V)=sum_(e in F)(1-U_e dot V_e), the exact sum of the corresponding temporal plaquette defects in the restored physical path. Then
+    beta D_F(U,V)=|G_(1,F)-G_(2,F)|²/2
+                <= |G_(1,F)|²+|G_(2,F)|².
+Conditional Cauchy-Schwarz given W and the exact Gaussian squared-norm integral give, for every 0<t<1/4,
+    E[exp(t beta D_F(U,V))|W]
+         <= (1-4t)^(-2m).                             (1)
+This uses the independence of EACH G_i from the common third copy, not independence between G_1 and G_2. It is an actual uniform conditional estimate on the three-copy augmentation; it is NOT a uniform conditional bound for the original pair given its own endpoint. With t=1/8 the right side is 4^m. Thus for A={D_F(U,V)>=u m}, 0<u<=2,
+    Pr(A|W)<=p=min(1,4^m exp(-beta u m/8)).             (2)
+In particular (2) bounds the vacuum probability without the entropy factor of Stage53, at arbitrary finite spatial geometry. No assumption on the unknown ground-state h or a weak-coupling trajectory is used.
+
+For any physical f in L2(mu), write g=Jf, N=||f||², q=<f,(I-P)f>=E|f(U)-g(xi)|². Since W is independent of (U,V) conditional on xi, and A involves only U,V,
+    E[1_A |g(xi)|²]
+       <= E[1_A |f(W)|²] <= p N.                    (3)
+The first inequality is posterior Jensen and the conditional independence; the second is (2) integrated against the third-copy weight. The same reasoning gives the full exponential moment with |g|² in place of its indicator. For the actual endpoint weight a triangle inequality yields
+    ||1_A f(U)|| <= sqrt(p N)+sqrt(q),
+    E[1_A |f(U)|²] <= min(N,2pN+2q).                  (4)
+The identical statement holds for V. The first, sharper square-root form is also valid. These are all-function estimates. In particular for a normalized physical band H_phys=-log(P)/a<=E, the last upper is min(1,2p+2aE). The temporal event lives on the original stationary pair even though its proof uses an auxiliary third copy. No probability in a low-energy state has been identified with the vacuum probability. The additive q in (4) matters; it does not yield small relative energy suppression of an arbitrary exceptional physical gradient.
+
+### 2. Actual two-sided external field
+
+In Stage191's stationary path let U=X_0, U_-=X_-1, U_+=X_1, and let L=xi_-1,R=xi_0 be the two adjacent Gaussian observations. Use H_e=sqrt(beta)(L_e+R_e) for the actual external field coefficient in the LOCAL conditional spatial density
+    pi_(L,R)(dU) proportional to exp(beta S_spatial(U)+sum_e H_e dot U_e) Haar(dU).
+Its exact realization in the original augmented path is
+    H_e=beta(2U_e+U_-,e+U_+,e)+sqrt(beta)(G_-,e+G_+,e).
+The two standard noises are independent of the complete original path and of each other. Write D_-=D_F(U_-,U), D_+=D_F(U,U_+). Directly,
+    sum_(e in F) H_e dot U_e
+       = beta(4m-D_--D_+)+sqrt(beta) Z_F,
+    Z_F=sum_(e in F)(G_-,e+G_+,e) dot U_e.
+At fixed original path Z_F is centered normal of variance 2m. Hence for every nonnegative integrable weight A of that path, the negative-noise event Z_F<=-sqrt(beta) delta m/2 has weighted probability at most exp(-beta delta² m/16) E A. This is a true uniform conditional Gaussian tail.
+
+For 0<delta<=4 consider the latent-only, gauge-invariant event
+    B_F={sum_(e in F)|H_e| <= (4-delta) beta m}.
+Since H_e dot U_e<=|H_e|, occurrence of B_F implies
+    D_-+D_+-Z_F/sqrt(beta) >=delta m.
+Therefore either D_->=delta m/4, D_+>=delta m/4, or Z_F<=-sqrt(beta) delta m/2. For each of the two temporal events apply (4) in the corresponding one-bond marginal, with central U as one endpoint; the additional path variables do not change that marginal. Put
+    p_t=min(1,4^m exp(-beta delta m/32)),
+    p_g=exp(-beta delta² m/16).
+Then for all f,
+    E[1_(B_F)|f(U)|²] <= min(N, 4p_t N+4q+p_g N).       (5)
+There is no independence assumption on the two defect sums or on the external fields. The union bound suffices. Since B_F is measurable in L,R, conditional Jensen gives the same upper for the weight |E[f(U)|L,R]|². For normalized physical band states the upper is min(1,4p_t+4aE+p_g). At fixed delta>0 this tends to zero when beta->infinity and aE->0, uniformly for specified sets F of any size (once the per-link exponential rate is positive). This statement does not assume a scale law. A union over all possible F or a field-dependent selected F needs a separate counting or energy argument. In particular (5) controls low total external magnitude, not all forms of unfavorable spatial alignment.
+
+### 3. Actual good-exterior pair angle in the two-sided posterior
+
+Choose two distinct spatial links e,j sharing exactly one elementary spatial plaquette. On periods >=4 a pair shares at most one face. At fixed L,R and all other spatial links, absorb the orthogonal shared-face bilinear matrix into one coordinate. The exact conditional pair law has the form
+    exp(A dot u+B dot v+beta u dot v),
+with A and B including the external fields H and the THREE remaining spatial staples per link (coefficients beta). Their norms are independent of the orthogonal coordinate change. The raw central fields U_e,U_j and original spatial plaquette traces provide, pointwise in the full augmentation, for either link,
+    A dot U_e = beta(7-d_- - d_+ - S_e)+sqrt(beta) Z_e
+in its original coordinate, where S_e is the sum of defects of the three other spatial faces incident to that link and d_-,d_+ are its two temporal defects. The analogous identity for B is identical in original leaf coordinates. Here Z_e is the scalar noise projection of section2 with m=1. There are exactly three spatial terms because the shared face is omitted. Consequently for 0<delta<=3, |A|<=(7-delta)beta implies at least one of
+    d_->=delta/6, d_+>=delta/6,
+    S_e>=delta/3,
+    Z_e<=-sqrt(beta) delta/3.
+Indeed if all these inequalities fail the sum of the two temporal defects, spatial defects and negative noise contribution is strictly less than delta. The noise tail is at most exp(-beta delta²/36) conditionally on the entire original path. The temporal events have bounds from (4) with m=1 and u=delta/6.
+
+For the spatial event alone use the actual stationary spatial-band estimate of Stage61, based on Stage53, with beta>=8 and spatial periods divisible by four. In its notation set
+    B_ent=1+6 log 2+(1/4) sum_i L_i^-1 log(beta/8),
+    alpha=7 beta/64, C_ent=12 B_ent+1.
+For any normalized physical band state H_phys<=E,
+    E[1_(S_e>=delta/3)|f(U)|²]
+       <= p_s=min(1,exp(aE+3 C_ent-alpha delta/3)).
+This invokes the inherited three-spatial-face weighted tail, not a conditional probability at arbitrary fixed exterior. Any certified upper on B_ent is sufficient. Independent review of the inherited result is required. With
+    p'_t=min(1,4 exp(-beta delta/48)),
+    p'_g=exp(-beta delta²/36),
+we obtain, in that physical band, an upper
+    p_bad=min(1,4p'_t+4aE+p'_g+p_s)
+for the mass of either low-field event; the union of the two has upper min(1,2p_bad). Since the bad exterior event depends only on L,R and the frozen spatial complement of the pair, Jensen transfers the bound also to the conditional mean of f on that exterior. No factor equal to the spatial volume has occurred for this prescribed pair.
+
+On the good exterior both |A|,|B|>(7-delta)beta. For every value of the other free link each conditional one-link field magnitude is at least (6-delta)beta. The true tilted Haar gradient Poincare lower of Stage41 gives lambda=max(3,(6-delta)beta-3). The derivative argument of Stage96 then gives
+    rho_good <= min(1,beta/lambda).
+For precision, the conditional-mean channel derivative of a Lipschitz test in a unit tangent direction is covariance with beta times a unit linear functional of the other coordinate. Applying the tilted Poincare inequality to both functions bounds its Lipschitz constant by (beta/lambda) times the original Lipschitz constant. The adjoint channel has the same bound. Iterating their positive selfadjoint product and using compact diameter, the spectral theorem and density of centered Lipschitz functions gives the displayed all-L2 maximal correlation upper. Thus the sum of the two conditional heatbath projection deficits has gap >=1-rho_good at each such exterior, by the two-range argument of Stage178. This is a genuine conditional pair lower under a criterion whose failure has an ACTUAL low-energy state-weighted probability bound, not a uniform assertion for every Gaussian field.
+
+### 4. Honest collective limitation
+
+Even as delta is made small and beta grows, the sufficient pair angle above approaches 1/6, and the spatial plaquette conflict degree upper 12 does not give a row sum below one by this estimate. This result is therefore not a Dobrushin or anticommutator proof of collective mixing on the local posterior. The bad-exterior mass estimate is NOT a relative estimate for the exceptional part of an arbitrary conditional heatbath energy. In particular (4)-(5) have additive physical deficit errors and (3) controls a latent conditional mean, not the energy of arbitrary functions of all spatial coordinates at fixed latent field. The favorable-field condition also does not by itself control extended neutral modes. The dependence of the actual latent path measure on spatial volume and beta remains unresolved.
+
+The genuine new probabilistic input is (1)-(2), based on exact three-copy Gaussian conditioning, and the resulting volume-free field-alignment estimates. These do not resolve Stage190's missing blanket variance, the collective weak-coupling Stage176 lower, or the Stage169 independent finite-physical-time contraction. No independent scale relation, continuum existence/reconstruction, all-group extension, novelty claim or formal proof verification is obtained. All six Stage153 global gates remain open. Next seek an actual collective comparison exploiting the joint law of favorable fields and the gauge-invariant spatial directions, rather than sum the present pair-angle estimates. Independent analytic review required.
+
+### 5. Implementation
+
+continuum-three-replica-field-tail.mjs calculates outward exact rational dyadic upper budgets for the temporal moment tail, the two-sided field tail and the good pair criterion, using exp(-x)<=2^-floor(x) for x>=0. For a signed exponent a nonpositive rate is capped at the trivial one. The entropy input for the spatial estimate is supplied, not verified by the program. Materialized probability exponents may be capped at 4096, always weakening an upper. Diagnostics verify the three-copy difference and conditional independence algebra on a finite rational model, spatial pair incidence, and exact rational budgets. They do not integrate the actual Wilson law, evaluate its spectrum or independently verify the analytic proofs.
+
+
+---
+
+## YM-200 — Full-orbit kinetic kernel and marked loop insertion
+
+Source: [PROOF-200.md](PROOF-200.md), blob `97329c2900faeff516c238c36c04e114f1023360` at baseline. **Candidate increment:** O(4) wire expansion is known; candidate is its two-boundary holonomy factorization and marked insertion bounds, not sphere pairing. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 200 — exact full-orbit loop feature kernel and quantitative diagonal obstruction
+
+Scope: finite periodic spatial SU(2) Wilson theory with spatial periods >=4, beta>=0. Complete the kinetic gauge integration of Stage199, now on the full vertex group (even spatial extents not needed). Derive an absolutely convergent real loop feature expansion with a positive universal reference probability, characterize exactly the maximizers of the diagonal, and bound a local loss of diagonal overlap by marked-loop insertion. The interacting spatial weights and true ground state remain in the physical transfer. The reference loop probability is not the physical vacuum or a positive posterior of the physical pair. Independent analytic review required.
+
+### 1. Full orbit kernel as a quaternion spin integral
+
+Use normalized Haar on every spatial vertex gauge g_x, and write s(q)=Re(q). For raw spatial configurations U,V, define the unnormalized fully averaged kinetic kernel
+    Kbar_beta(U,V)=int prod_x dg_x exp[beta sum_(e=(x,y)) s(U_e g_y V_e^-1 g_x^-1)].
+This is exactly Stage27's full kinetic projection, before the spatial half weights and the ground-state normalization. Gauge averaging over the two sublattices in either order gives the same integral as completing Stage199. Under the identification of a unit quaternion with a unit vector in R^4 put O_e(q)=U_e q V_e^-1, an orthogonal matrix. The exponent is beta sum g_x dot O_e g_y. On a backwards traversal use O_e^T(q)=U_e^-1 q V_e. At U=V=I the partition Z0=Kbar_beta(I,I)>0 is the ferromagnetic O(4) unit-vector spin integral on the original spatial graph.
+
+### 2. Positive reference expansion and the exact loop features
+
+Expand every exponential into its Taylor series with edge occupation n_e>=0. Regard each of the n_e copies of an edge as a distinct labelled strand, with one endpoint at either vertex. At a vertex of total incident strand degree d, odd moments of uniform S^3 vanish. For d=2k the exact moment tensor is
+    int g_(i1)...g_(i_(2k)) dg
+      = [4*6*...*(4+2k-2)]^-1 sum_pairings prod_(a,b) delta_(i_a,i_b).
+The empty factor for k=0 is one. This identity follows by writing a standard R^4 Gaussian as its independent radial norm times its uniform direction, using the Gaussian pairing formula and radial moment E R^(2k)=4*6*...*(4+2k-2). Thus only even degrees survive, and each choice of vertex pairings connects all strands into disjoint unoriented circuits. Repeated edges, immediate backtracks and multiple traversals are permitted. A loop is a connected circuit of strands, not merely its underlying geometric walk.
+
+Contracting matrix indices along one such circuit gives the trace of the ordered O matrices with transpose on reverse traversal. If U_l,V_l are the respective ordered closed holonomies (same path and base), the product map is q -> U_l q V_l^-1. Its real trace is exactly 4 s(U_l)s(V_l). This follows by expanding the left and right multiplication matrices on the orthonormal basis 1,i,j,k: the identity-identity term has trace four, the linear imaginary terms and each imaginary-imaginary product have trace zero. Changing the orientation or base of a closed circuit preserves both scalar traces.
+
+Let L be a complete occupation/pairing configuration with c(L) circuits and d_x its vertex strand degrees. Put
+    W_beta(L)= [prod_e beta^(n_e)/n_e!] *
+               [prod_x (4*6*...*(d_x+2))^-1] * 4^c(L).
+For d_x=0 the denominator is one. These are nonnegative weights. At identity all the normalized loop traces are one, so their sum is exactly Z0. The expansion at identity is justified by absolute convergence: at the level of Taylor occupations, abs(product of the scalar spin dot powers) <=1, so the sum of absolute integrals is <=exp(beta M). The moment contraction identity at identity has only nonnegative terms, and for arbitrary U,V the absolute value of each trace contraction is bounded by the identity contraction with the same pairings. Therefore the expanded arbitrary-field series is absolutely convergent and all regroupings are justified. At beta=0 it consists just of the empty configuration.
+
+Under the normalized universal probability L_beta with weights W_beta/Z0, define the real gauge-invariant loop feature
+    F_L(U)=prod_(l in L) s(U_l).
+Then the exact formula is
+    Kbar_beta(U,V)/Z0 = E_(L_beta) F_L(U) F_L(V).          (1)
+In particular this is a positive semidefinite Gram kernel on the full orbit space. Its pointwise value is strictly positive by the original integral, although individual features or products in (1) may be negative. No positivity of each off-diagonal loop weight is claimed. Each feature is bounded by one; it is invariant under every local gauge transformation without any residual gauge variables. It may transform by a sign under a spatial center seam. The full physical kinetic restriction preserves the common center symmetries.
+
+### 3. Exact diagonal maximum and marked simple-cycle insertion
+
+Equation (1) implies
+    0<Kbar_beta(U,U)/Z0=E F_L(U)^2<=1.
+For beta>0 equality holds iff every closed holonomy is central (+/-I). One direction is immediate. Conversely any simple closed graph cycle has positive weight as a configuration consisting of one strand on its edges, paired cyclically, with no other strands. If its scalar trace has magnitude less than one this term causes strict loss. If every simple cycle has central holonomy then every closed walk does, by splitting at repeated vertices and removing backtracking, with conjugation of subloops preserving centrality. This includes noncontractible cycles. Central holonomies are not necessarily trivial SU(2) holonomies. Thus the maximum includes center-valued flat adjoint connections, not only the identity.
+
+We quantify this with a positive reference loop insertion, without a total-volume entropy factor. Fix one unoriented simple cycle p of length ell>=3 with distinct vertices and distinct edges. Let N_p count those strand circuits whose underlying walk runs around p exactly once, in either orientation; count each unoriented circuit once. For beta>0 mark one such circuit and remove its strands and their associated vertex pairs, relabelling surviving strands in their original order. This produces a unique unmarked configuration L with two fewer incident strands at each vertex of p. Conversely at every edge of p choose one of n_e+1 insertion slots in its ordered labels, and pair the two new endpoints at each cycle vertex together. This creates one marked circuit; it leaves all other pairings unchanged. These constructions are inverse on marked configurations and unmarked configurations with insertion slots. Edge factorial ratios are cancelled exactly by the n_e+1 slot choices. The moment denominators acquire the factor 4+d_x at each cycle vertex, and the number of circuits increases by one. Summing this weight ratio gives
+    E N_p = E R_p(L),
+    R_p(L)=4 beta^ell prod_(x in p) (4+d_x)^-1.            (2)
+A second distinct marked p-circuit can be retained during deletion of the first because the circuits are disjoint as strands, though they can share graph edges and vertices. Thus the identical counting with one remaining mark gives
+    E[N_p(N_p-1)] = E[N_p R_p(L)]
+                    <= r_max E N_p, r_max=4(beta/4)^ell.    (3)
+These factorial moment identities count marks, not just occupancy of a plaquette in the underlying graph.
+
+At identity permit separate nonnegative edge couplings beta_e for a moment. Positivity of the occupation expansion and the derivative of the original spin integral give E n_e = beta_e E(g_x dot g_y) <= beta_e, since dot products are bounded above by one. Thus E d_x<=6 beta for the degree-six torus. By Jensen twice, first exp(-sum log(4+d_x)) and then concavity of log,
+    E R_p >= 4 beta^ell exp[-sum_(x in p) E log(4+d_x)]
+            >= 4 beta^ell/(4+6beta)^ell.
+The moments are finite, as follows also by increasing the finite couplings slightly in the absolutely convergent generating function. Cauchy-Schwarz for N_p and the indicator of its positive event, together with (3), yields
+    Pr(N_p>=1) >= (E N_p)^2/E N_p²
+       >= [4 beta^ell/(4+6beta)^ell]/[1+4(beta/4)^ell]
+       = c_ell(beta).                                   (4)
+All bounds are independent of total volume, even for an arbitrary fixed simple winding cycle (the coefficient then depends on its length). They extend at beta=0 with zero lower. The large-beta plaquette lower is only of order beta^-4; this is a sufficient probability lower, not its true asymptotic.
+
+Whenever N_p>=1 the product F_L(U)^2 is at most s(U_p)^2 since all other factors are in [0,1]. Consequently
+    Kbar_beta(U,U)/Z0 <= 1-c_ell(beta)[1-s(U_p)^2].         (5)
+For an elementary spatial plaquette ell=4 this is a local, volume-independent quantitative nonconstant-diagonal certificate after completing the gauge average. It measures the adjoint curvature, insensitive to a center sign. It does NOT control the normalized transfer spectral gap.
+
+### 4. Exact collective second variation at the maximal diagonal
+
+For a fixed finite graph let U_e(t)=exp(t a_e) with a_e imaginary quaternions, and for an oriented circuit let j_l(a) be the sum of its signed link generators with multiplicity. At identity the holonomy first derivative is j_l, and unit length implies s(U_l(t))=1-t²|j_l|²/2+O(t³) at each fixed circuit. Hence the second derivative of F_L(U(t))² at zero is -2 sum_l |j_l(a)|², with zero first derivative. Termwise differentiation is justified at fixed finite geometry: the first two derivatives are bounded by a constant depending on a times a polynomial of total strand count (of degree at most two); all its moments under L_beta are finite by the generating-function argument above. Thus
+    -d²/dt² log Kbar_beta(U(t),U(t))|0 = 2 E sum_l |j_l(a)|².
+In particular retaining all elementary plaquette circuits and using (2) gives the lower
+    -d²/dt² log Kbar_beta(U(t),U(t))|0
+       >= [8 beta^4/(4+6beta)^4] sum_(p spatial) |(d_1 a)_p|².     (6)
+The elementary circuits are counted without double counting, one unoriented plaquette per geometric face. This is the curvature of the exact fully averaged kinetic DIAGONAL, not of the normalized physical transfer or its interacting ground state. It has a curl lower, not a local transverse mass lower. No spatial-uniform control of long-wavelength neutral excitations follows; even the discrete curl lower vanishes on harmonic and gradient modes.
+
+### 5. Relation to the actual neutral physical spectrum
+
+The interacting physical transfer kernel is w(U)w(V) Kbar_beta(U,V) on orbit reference measure, with normalization by its true maximal eigenvalue and positive ground-state transform as Stage27. Formula (1) gives a genuine gauge-invariant feature factorization for this bare operator, retaining w and h. For example in its stationary pair density the factors b(U)b(V) multiply (1). But F_L(U) F_L(V) can be negative, so the universal positive probability L_beta is NOT a conditional mixing probability for the original interacting endpoints. It is not legitimate to sample L by reweighting with a signed product and then apply conditional independence or probability inequalities to it. The diagonal reweighting F_L(U)^2 is positive but is a DIFFERENT law, not the physical pair. The diagonal maximum and curvature (5)-(6) cannot be interpreted as a Poincare lower for the physical quotient or as a bound on its second eigenvalue.
+
+The new exact feature representation and insertion bounds are useful for assessing a fully gauge-integrated blocking or positive comparison. The outstanding requirement is an independent collective estimate for the actual gauge-invariant physical operator with the spatial interactions and vacuum intact. No Stage169 physical-time contraction, Stage183 collective weighted Poincare estimate, independent scale relation, continuum existence/reconstruction, all-group extension, novelty claim or formal proof verification is obtained. All six Stage153 continuum gates remain open. Independent analytic review required.
+
+### 6. Implementation
+
+continuum-full-orbit-loop-kernel.mjs computes exact rational coefficients for (2)-(5). Diagnostics check the quaternion left/right trace identity, sphere moment pairing normalization, insertion factorial and moment denominators, and periodic simple plaquette geometry. They do not sample the infinite strand ensemble, integrate the actual Wilson measure, compute physical spectra or independently verify the analytic proofs.
+
+
+---
+
+## YM-208 — Bare coarse paths: near-Haar entrance versus full-band blindness
+
+Source: [PROOF-208.md](PROOF-208.md), blob `06b60fcdc613fcc93feb90b0e84a172eda52a909` at baseline. **Candidate increment:** Compare with perimeter renormalization and blocking literature; the candidate is the simultaneous quantitative physical-channel obstruction. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 208 — exact finite-box Haar entrance and spectral blindness of bare straight-path blocking
+
+Scope: actual isotropic SU(2) Wilson theory on compatible finite periodic four-dimensional tori, or finite windows of the stationary restored physical path of Stage35. Block factor b>=4, periodic extents multiples of b with at least two blocks per periodic axis (at least five for the Stage16 map). Extend the independent-private-link convolution results of Stages103--104 to the ENTIRE selected four-dimensional straight-path observation. Obtain actual finite-coarse-box entrance into a small interaction-norm ball and quantify the loss of overlap with fine low-energy states. These are complementary results about the SAME blocking, not a proof of a uniform thermodynamic RG entrance or a physical gap. Independent analytic review required.
+
+### 1. Simultaneous private reservoir for the full straight-path map
+
+Use the exact Stage13 coarse link V_e, the product of b original links along its straight oriented path. Select any finite deterministic collection I of K distinct coarse links, spatial or temporal. In each path select the b-2 links at longitudinal bases k=1,...,b-2, omitting its first and last links. Denote the union of selected fine links by F. Each selected link is private to its own coarse path, and no two selected links share any elementary four-dimensional plaquette.
+
+To verify the last assertion, two parallel selected links in the same plaquette would be on different parallel lines separated by one unit in a transverse coordinate. All coarse-path transverse coordinates are multiples of b, so this is impossible, including periodic seams. Different orientations in the same elementary plaquette share a vertex. Intersections of coordinate lines through coarse grid sites in different directions can occur only at a coarse grid vertex. No selected interior link has such a vertex as an endpoint. This proves the independent-set property even when many coarse paths meet at a common coarse vertex. The orientation of a temporal path is treated exactly like a spatial path in the full restored Wilson probability. On a stationary finite window take both outer raw endpoint slices strictly outside the selected coarse paths. Then the vacuum boundary factors in Stage35 are independent of every selected variable.
+
+Condition on the entire fine exterior Z=all links outside F. The original Wilson density gives independent tilted normalized Haar laws for the selected links, with field magnitudes <=6 beta (six four-dimensional plaquettes per fine link). For each coarse path, its conditional product is a translate of a convolution of b-2 central tilted Haar kernels. This is precisely the Stage103 character argument with arbitrary fixed mode factors and endpoint orientations. Different coarse products are independent GIVEN Z, because they use disjoint selected variables and all other factors are fixed. This is not a claim that the unconditional coarse links are independent.
+
+Write sigma for normalized SU(2) Haar, and
+    u=exp[-(b-2)/(4beta+2)], eps=(1+u)/(1-u)^3-1,
+with u=eps=0 by the exact independent Haar law at beta=0. By Stages103--104 the conditional one-path density rho_e satisfies
+    ||rho_e-1||_infinity<=eps,   int |rho_e-1|² d sigma <=s(u²),
+where s(v)=(1+v)/(1-v)^3-1. Thus the joint conditional density relative to sigma^K satisfies
+    rho_Z=prod_(e in I) rho_e,
+    (1-eps)^K<=rho_Z<=(1+eps)^K   (when eps<1),
+    int |rho_Z-1|² d sigma^K <=[1+s(u²)]^K-1.              (1)
+All constants are independent of the surrounding fine volume and exterior for specified b,K. In particular the density bounds survive averaging over the exterior, or conditioning on arbitrary information measurable in the exterior. All unselected coarse path products are exterior measurable; this includes conditional laws given all other coarse links. No mixing or vacuum hypothesis is used.
+
+### 2. A finite-coarse-volume interaction entrance
+
+For 0<=u<=1/2 the explicit expression s(u)=(4u-3u²+u³)/(1-u)^3 is at most 32u. Assume 32K u<=1/2. Then eps<=1/2 and the log of the actual marginal density on these K coarse links relative to product Haar is pointwise bounded in absolute value by 2K eps<=64K u, using -log(1-eps)<=2eps. This holds for any selected subset. For a COMPLETE finite coarse periodic lattice (K all its links) the normalized marginal is continuous, positive and gauge invariant by Stage13. Declare a single interaction on the full support I, Phi_I=log rho, with all other interactions zero. It is an allowed, possibly nonlocal, interaction representation in the Stage16 norm. Therefore
+    ||Phi||_4 <= 4^K * 64 K exp[-(b-2)/(4beta+2)].          (2)
+In particular if d=floor((b-2)/(4beta+2)) obeys
+    d >= 11 + ceil(log2 K) + 2K,
+then u<=2^-d, 32K u<=1/2 and (2) is <=1/32. This is actual finite-box entrance, at ANY beta with sufficiently large b. It can be followed by the Stage16 exact map if its coarse geometry assumptions hold. No analyticity in the bare beta or perturbative expansion is needed for (2).
+
+The support in (2) is the WHOLE coarse torus. This entrance has no uniformity as the number of coarse links tends to infinity at fixed b,beta. The single-site conditional densities being near Haar in (1) do NOT by themselves establish a small influence ROW SUM or a summable local interaction norm on growing coarse lattices. The common fine exterior can correlate arbitrarily many weakly biased outputs. The factor 4^K makes this distinction explicit. This is not the Stage153 uniform infrared entrance gate.
+
+### 3. Actual loss of fine physical spectral information
+
+Work now on the stationary restored path of Stage35, with coarse times integer multiples of b. Let Y denote the entire chosen finite collection of K bare coarse spatial and temporal path products, including paths through time zero. Fix an interval containing their paths with extra fine endpoint slices. The complete fine spatial slice at time 1 is measurable in the exterior Z of section1: selected SPATIAL links lie only on coarse time slices, and selected temporal links are not spatial links. This remains true if time 1 is between the observed coarse times. If necessary enlarge the stationary finite window to include time 1. For a centered normalized physical function f of a fine slice, f(X_1) is thus exterior measurable.
+
+Set A_K=(1-eps)^K and X_K=[1+s(u²)]^K-1. For any centered square-integrable g(Y), subtract its product-Haar mean g_H. By (1), Var(g(Y))>=A_K Var_H(g) and |E[g(Y)-g_H|Z]|<=sqrt(X_K) sqrt(Var_H(g)). Centering the conditional mean by its actual expectation decreases its squared norm. Hence
+    ||E[g(Y)|Z]||² <= (X_K/A_K) ||g(Y)||².
+This is the Stage104 density argument applied to open, covariant paths on the full spacetime window. The conclusion holds for all functions of Y, so also for the gauge-invariant ones. By adjoint duality the reverse conditional channel, from centered exterior functions to Y, has the same norm bound. It is valid for arbitrary correlated exterior and does not assume Y itself is Markov.
+
+Under 32K u<=1/2, A_K>=1-K eps>=1/2 and 32K u²<=1/2. Using s(u²)<=32u² and exp(t)-1<=2t for 0<=t<=1/2 yields
+    X_K<=64K u²,
+    ||E[f(X_1)|Y]||² <= v :=min(1,128K u²).              (3)
+Outside that sufficient regime use v=1. The actual physical Markov path has
+    ||f(X_0)-f(X_1)||²=2 q_f,  q_f=<f,(I-P)f>.
+Thus for any centered unit f, conditional expectation contraction and triangle give
+    ||E[f(X_0)|Y]|| <= sqrt(2q_f)+sqrt(v),
+    E Var(f(X_0)|Y)>=1-min(1,(sqrt(2q_f)+sqrt(v))²).       (4)
+In particular on a normalized physical band H_phys<=E, q_f<=aE, so the squared observed norm is <=min(1,4aE+2v). This is an upper on information retained about EVERY possible centered state in the band, not a gap bound excluding the band. It uses no relative observability assumption. If no such centered states exist, the assertion is vacuous.
+
+For a fixed coarse physical box with K bounded, b comparable to a^-1, and the hypothetical independently established Stage17 scaling, u tends to zero much faster than any power of a, and the upper in (4) tends to zero for bounded physical E. In that regime bare straight-path coarse variables become almost Haar while becoming almost orthogonal to any surviving finite-energy centered fine state. The same statements hold under the simpler conditions b/beta->infinity, K u->0, aE->0, without specifying a scale law. This is a quantitative obstruction to interpreting finite-box Haar entrance alone as physical infrared mixing: the private fine-link noise erases information, including neutral information. It is NOT a proof of existence of any light physical state or failure of the actual mass gap. In particular one cannot infer a mass bound from (2) merely because the coarse marginal is trivial.
+
+If an independent Stage154 relative posterior observability bound D <f,(I-P^b)f> with uniform D were proved for this SAME finite observation, (4) would give a conditional spectral bridge: for a normalized centered f, q_f<=q_b=<f,(I-P^b)f>, so 1<=D q_b+4q_b+2v. For v<1/2 this implies q_b>=(1-2v)/(D+4). But that observability bound is exactly the missing input; it is not supplied by the private-path argument. This emphasizes, rather than solves, the collective obstacle.
+
+### 4. Decision for the new RG route
+
+The finite-volume entrance and blindness estimates are actual properties of the Wilson law, obtained by combining the earlier private-path convolution with four-dimensional simultaneous geometry. They do not prove a thermodynamic uniform interaction entrance or an independent collective contraction. A successful physical blocking needs variables not erased by independent short-distance fluctuations: e.g. extended smeared or renormalized gauge-invariant observables plus a proof of relative low-band observability and an actual coarse-law estimate. The long-flow and collective covariance obstacles of Stages159--164 remain. One cannot infer those properties merely by replacing the bare paths with a normalized average. No independent scale law, physical mass gap, continuum reconstruction, all-group extension, novelty claim or formal proof verification is obtained. All six Stage206 gates remain open. Next research should specify a genuinely different physical-scale observation and prove the needed retention estimate before asserting an RG entrance is physical.
+
+### 5. Implementation
+
+continuum-rg-private-path-noise.mjs checks finite four-dimensional periodic geometry, product-density arithmetic and conservative rational budgets. Uses dyadic bounds u<=2^-floor(x), materialization cap 4096 for numeric upper, symbolic entrance threshold for (2). The computed finite-torus entrance assumes K includes the entire coarse periodic torus; Stage16 additionally requires appropriate geometry. No actual Wilson integration, numerical physical spectrum or independent proof verification.
+
+
+---
+
+## YM-216 — Neutral winding reconstruction with curvature anchors and band innovations
+
+Source: [PROOF-216.md](PROOF-216.md), blob `12564d3ec3519ef4a91d26b9fb64de1b1bfccd76` at baseline. **Candidate increment:** Trace invariants are known. Check the actual Wilson weighted winding-innovation estimate. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 216 — neutral winding reconstruction from curvature anchors and its actual spectral innovation bound
+
+Scope: actual finite periodic spatial SU(2) Wilson theory with spatial periods >=4, beta>=0, stationary restored Euclidean path of Stages27/35, positive normalized physical transfer P. Use two elementary curvature anchors at a common vertex and one straight z winding. Show that center-even global winding information is encoded exactly by a finite collection of zero-net-winding dressed loops when the anchors are nondegenerate. Bound the degeneracy in the actual conditional Wilson measure and physical spectral states; then use Stage104 to control the ENTIRE neutral innovation of these dressed observables. This does not control the remaining interacting anchor/exterior sector, a gradient-flowed holonomy, or the full physical gap. Independent analytic review required.
+
+### 1. Geometric identity: neutral holonomy from conjugated local curvatures
+
+Take a common base vertex o, A the positively oriented xy elementary plaquette there, B the xz plaquette there, W the straight positive z winding at that vertex. Put Q_1=A, Q_2=B, Q_3=AB. All transform by simultaneous conjugation at o. Write Q_i=a_i+u_i, u_i imaginary, and U the real 3 by 3 matrix with columns u_i. If v=Im A, w=Im B then
+    u_3=a_1 w+a_2 v+v cross w,
+    det U=|v cross w|².
+Thus G=U^T U is positive definite if v,w are not parallel, with det G=|v cross w|^4. G_ij=a_i a_j-s(Q_i Q_j), where s is the real quaternion coordinate. These are local curvature trace products based at o, including Q_i Q_j possibly with repeated edges. Let R=Ad_W in SO(3). Define the nine dressed traces
+    D_ij=s(Q_i W Q_j W^-1).
+The closed walk has zero net winding; it need not have contractible geometric support, because it traverses W and its inverse. Its trace is invariant under every local gauge and every center seam transformation. The anchors are also center even. Then
+    K_ij=a_i a_j-D_ij = u_i dot R u_j,
+    K=U^T R U.
+When det G>0,
+    tr(G^-1 K)=tr R,
+    s(W)^2=[1+tr(G^-1 K)]/4.                         (1)
+The second equality follows from the quaternion conjugation rotation formula tr Ad_W=4s(W)^2-1. Moreover at fixed actual A,B the entire rotation R is recovered by (U^T)^-1 K U^-1. SU(2)->SO(3) is the double cover, so W is determined up to its center sign. Consequently with A,B retained, all measurable functions of W invariant under W->-W are exactly measurable from the nine D_ij outside degeneracy. This is also true for joint physical functions of (A,B,W) even under W->-W, including arbitrary dependence on the retained anchors. One need not choose a sign or a global color gauge. The observable s(W)^2 itself is reconstructed using only gauge-invariant traces in (1). The identity is not a classification of arbitrary global holonomies, and it does not make the dressed loops local in support.
+
+### 2. Actual Wilson anti-degeneracy, including arbitrary exterior
+
+Use periods >=4, and coordinate o=(0,0,0). In A leave free its opposite parallel x edge at (0,1,0); in B leave free its opposite parallel x edge at (0,0,1). The two edges do not share a spatial plaquette: two distinct parallel x edges in the same elementary face must differ by one unit in exactly one transverse direction, whereas these differ in both y and z. Neither selected edge is in the other's anchor face. Condition on the complete exterior Z of the central spatial slice in the actual stationary restored three-slice law (both neighboring slices and temporal links), and on all other central links. Each selected variable is then independent tilted Haar on S³ with field magnitude <=6 beta. The exact conditional density of each anchor quaternion A,B relative to Haar is consequently <=D_beta=16(1+6beta)^2, by the one-link estimate of Stage164 and invariance under the fixed left/right translations and inversion mapping the free link to the plaquette. This upper is pointwise for all exteriors; no assumption on alignment of other fields is needed. The two anchor quaternions are conditionally independent here.
+
+For uniform Haar on S³, the orthogonal projection onto ANY real two-dimensional plane has uniform density on the unit disk. For example represent a uniform sphere point as a standard four-dimensional Gaussian divided by its norm. The squared length of two specified coordinates is the ratio of two independent chi-square(2) variables to their sum, hence uniform on [0,1] by an elementary change of variables in the independent exponential densities. The projected angle is uniform and independent of that length, by rotation invariance. Thus probability of projected norm <=sqrt(eta) is exactly eta for 0<=eta<=1.
+
+Let B_eta={|Im A cross Im B|<=eta}, 0<eta<=1. If |Im A|<=sqrt(eta), this implies the projected norm of A onto a fixed two-plane of imaginary directions is <=sqrt(eta), with conditional probability <=D_beta eta. Otherwise B_eta implies the projection of Im B onto the two-plane perpendicular to Im A has norm <=sqrt(eta), since |v cross w|=|v| times this projected norm. Given A and the revealed exterior, the conditional density upper for B remains D_beta by the independent selected-link law. Hence
+    Pr(B_eta | Z) <= p_eta=min(1,2D_beta eta).             (2)
+We have integrated the additional central reveal by the tower property. This is an actual all-exterior estimate uniform in surrounding volume, not an auxiliary Haar model of the physical fields. It implies degeneracy at eta=0 is null. It also shows why the exactly commuting classical minima of Stage215 have degenerate anchors; a noisy actual slice is a distinct statistical object. Equation (2) is not a probability bound for anchors evaluated AFTER spatial gradient flow.
+
+For the physical transfer P, B_eta is a gauge-invariant slice event. The uniform exterior bound gives P1_B<=p_eta. By reversibility and 2|fg|<=|f|²+|g|², the positive compression 1_B P 1_B has norm <=p_eta. Let E_r=1_[r,1](P), 0<r<=1. Since P>=r E_r,
+    ||1_B E_r||² <= min(1,p_eta/r).                     (3)
+This is uniform over all normalized actual physical band states, not only the vacuum, and uses no spectral gap. In an energy band H_phys<=E at lattice spacing a, take r=exp(-aE).
+
+### 3. Regularized formula and quantitative multiplication error
+
+For tau>0 define the globally continuous, gauge-invariant estimator
+    F_tau=clip_[0,1] [(1+tr((G+tau I)^-1 K))/4].
+All matrix entries are the traces in section1; no new random variables are introduced. G is positive semidefinite even at degeneracy and the regularized inverse exists everywhere. On the complement of B_eta, det G>eta^4 and tr G<=3, since each imaginary quaternion has norm <=1. Each of the two largest eigenvalues of G is <=3, so lambda_min(G)>=eta^4/9. Set T_tau=U(G+tau I)^-1 U^T; it is positive with eigenvalues lambda_i/(lambda_i+tau) in (0,1). Therefore
+    |tr R-tr((G+tau I)^-1 K)|
+       = |tr R(I-T_tau)| <= tr(I-T_tau) <=27 tau/eta^4.
+The trace inequality uses orthogonality of R and positivity of I-T_tau. Clipping cannot increase the error to the true s(W)^2 in [0,1]. Consequently for every normalized f in the actual band E_r,
+    ||(F_tau-s(W)^2)f||²
+       <= min(1, min(1,27 tau/(4 eta^4))² + p_eta/r).    (4)
+This is an actual band-uniform multiplication estimate. For example eta=beta^-3, tau=beta^-16 at beta->infinity and r bounded away from zero gives a vanishing sufficient error (D_beta is O(beta²)). No coupling to a physical cutoff is needed for this example. The exact formula can reconstruct all three-dimensional rotation information conditional on nondegenerate anchors; (4) quantifies the scalar neutral trace only. This is neither a stable continuum definition of the flowed holonomy nor a low-energy reconstruction of arbitrary physical states.
+
+### 4. Exact dressed-winding innovation is spectrally suppressed
+
+Now retain A,B as central data Y, and select all z links of the straight winding at o EXCEPT its first link. There are Lz-1 selected links, pairwise conflict independent because they lie on the same longitudinal line. Neither anchor uses any of these links: the only anchor z link on that winding is the first, which is not selected. This selection is different from the one used for (2); independence between the two selection procedures is not required.
+
+Condition on both neighboring slices, intervening temporal links and all central links outside these selected z links. The actual conditional winding law is a left translate of a convolution of Lz-1 central tilted Haar laws with fields <=6 beta, by Stage103. Its uniform density deviation and L2 square deviation from Haar are bounded respectively by
+    s0(u)=(1+u)/(1-u)^3-1,
+    s0(u²),
+    u=exp[-(Lz-1)/(4 beta+2)]
+(with u=0 in the exactly independent beta=0 case). Apply Stage104's conditional innovation estimate with Y=(A,B), which is measurable in the revealed exterior. The sigma algebra of (A,B) is stable under local gauge action, so the conditional projections preserve physical observables. The estimate applies to every square-integrable physical g=g(A,B,W) with E[g|A,B]=0:
+    ||P g||² <= v ||g||²,
+    v=min(1,s0(u²)/(1-s0(u))) if s0(u)<1, and v=1 otherwise.
+If u<=1/64, the elementary s0(x)<=32x for 0<=x<=1/2 gives
+    v<=min(1,64 u²).                                    (5)
+For clarity, the conditional mean of a function after subtracting its Haar winding mean is bounded by the conditional L2 density deviation. Its squared L2 norm is compared to the actual innovation norm using the conditional density lower. Centering again given Y does not increase this estimate, and the exterior includes the next physical slice. The whole-space bound is therefore not a sum over separately selected holonomy traces.
+
+Let J be the difference of the nested orthogonal conditional projections on the physical Hilbert space onto sigma(A,B,D_ij) and sigma(A,B). By section1, the enlarged sigma algebra coincides almost surely with the one generated by A,B,Ad_W. Thus J is the projection onto the entire additional center-even winding innovation relative to these anchors. It is a subspace of the innovations just considered. Since P is positive and selfadjoint, P²>=r² E_r; (5) yields
+    ||J E_r||² <= min(1,v/r²).                           (6)
+All quantum states in the band, including arbitrary superpositions, are covered. At Lz/beta->infinity and r bounded away from zero this goes to zero. This statement remains true if one considers only gauge-invariant traces of the anchors and dressed loops as a smaller family, provided the innovation is taken relative to the FULL retained A,B sigma algebra used here. It does not assert that every conditional projection on a smaller selected trace family has the same error when its conditioning data are changed.
+
+Equations (1) and (6) exhibit the distinction between geometric and spectral completeness: the nine center-even loops recover the neutral bare winding exactly in the nondegenerate sector, yet the entire extra winding information, conditional on the anchors, has a small physical low-band overlap. The long spatial support in the conjugating winding is essential, and the original Wilson private-link noise still enters. The local anchors, and all other degrees of freedom outside the selected winding observation, are not controlled by (6). In particular no suppression of actual smoothed holonomies or of the basin of the Stage215 classical minima is inferred.
+
+### 5. Scope and decision
+
+This is an exact algebraic reconstruction and actual quantum spectral innovation estimate, not a further classical saddle classification. It shows concretely that retaining winding data or encoding it using zero-net-winding loops does not alone give a physical coarse variable retaining the entire low-energy band. Even an exactly recoverable geometric datum can have almost no extra physical low-energy information beyond its anchors. On the classical commuting flux configurations the frame degenerates; their possible long-flow statistical weight requires separate control and is not ruled out by the raw estimate (2).
+
+The required independent collective weak-coupling bound on the actual neutral transfer is still missing. We have not proved uniform physical-scale flow regularization, retention of the entire physical band, an independent cutoff law, or continuum existence. All six Stage206 gates remain open. No novelty or formal proof verification claim. Independent review required, including inherited Stage104 and Stage164. Further isolated holonomy identities without a collective physical mechanism should not be treated as progress toward closure of the gap.
+
+### 6. Implementation
+
+continuum-neutral-holonomy-anchor.mjs evaluates safe rational versions of (2)-(6) with supplied r, eta, tau; the exponential u is bounded by 2^-floor((Lz-1)/(4beta+2)), with a materialization cap that only weakens the bound. The diagnostics independently compute the Gram reconstruction from rational unit quaternion examples, compare the regularized formula, and check private-link geometry on periodic lattices. They are algebraic checks, not actual Wilson integrations, spectral computations, or independent analytic proof verification.
+
+
+---
+
+## YM-218 — Nested shifted-cell observation and relative physical observability
+
+Source: [PROOF-218.md](PROOF-218.md), blob `60192cd2bde35174346eac7743b8c1488088ad6a` at baseline. **Candidate increment:** Conditional expectation, Schur/Gram spectra and exact blocking are standard. Candidate: specific geometry and base-scale error independent of coarse block side. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 218 — nested stepped cell skeleton with base-scale relative observability
+
+Scope: actual finite periodic SU(2) Wilson theory and stationary restored path of Stage35. Fix an even base block side b>=4, h=b/2. For each B multiple of b use compatible periodic spatial extents multiples of B, at least two blocks per axis, and an even number of base blocks in x. Finite cyclic time has length a multiple of B, at least two periods. Construct exactly nested retained skeletons when B divides D, with O(1/B) retained link fraction and an observation error still controlled by the ORIGINAL base b rather than B. This is a path-specific discarded-sector estimate, not the collective retained correlation or a continuum gap. Independent analytic review required.
+
+### 1. Group the original cells, not guessed effective interactions
+
+Use precisely the Stage217 base closed cells: spatial base cubes C of side b, x-block parity even or odd, with temporal intervals [nb,(n+1)b] for even and [nb+h,(n+1)b+h] for odd. Every fine link belongs to at least one closed cell. Here membership means the whole link is contained in the closed cell, including shared boundary links. The Stage217 retained links are exactly the links belonging to more than one such cell. Every elementary plaquette lies in at least one closed cell. For a face on a spatial interface, its time interval fits in some cell of either adjacent column; for a face not on a spatial interface its unique spatial column and its cut times give a cell containing it. These assertions follow from integer time coordinates and cuts, which cannot occur strictly inside a unit time interval. The corresponding statements at seams use periodic lifts. No face is split between cells in a way that lacks a common closed cell.
+
+For a new scale B, merge base cells within aligned spatial cubes of side B into the following disjoint groups of base cells, indexed by spatial supercube and integer n:
+* A long group n includes the even-column cells whose time intervals partition [nB,(n+1)B] and odd-column cells whose time intervals partition [nB+h,(n+1)B-h].
+* A short group n includes the odd-column cells on [nB-h,nB+h].
+When B=b the odd part of the long group is empty and the groups reduce to the individual original cells (since the spatial supercube is then one base cube). For larger B the long group has stepped temporal ends, and short groups fill the steps. A group can be disconnected; no connectivity or single-component mixing is assumed.
+
+Label each base cell by its unique group. Let I_B retain exactly those fine links whose incident closed base cells have at least TWO different group labels. Each other link is deleted in the unique group to which its incident base cells belong. This definition is entirely combinatorial, including boundaries, and does not rely on an arbitrary drawing of the steps. Because each fine face belongs to at least one common base cell for all its edges, all deleted edges of that face belong to the same group. Thus conditional on I_B the original Wilson density factors into independent group integrals over deleted variables, together with the original plaquettes having no deleted variables. Each group uses only retained links of its original affected plaquettes. The factorization is in the conditional law, not in the marginal of the retained links. On finite stationary windows the original endpoint vacuum factors must be fixed or outside integrated groups as in Stage217.
+
+### 2. Exact nesting and retained size
+
+For b<=B<=D with B dividing D, align spatial supercubes and temporal origins. Every B spatial supercube belongs to one D spatial supercube. Every B-long group belongs to the corresponding D-long group: its even part lies in that D interval and its odd part avoids the short D ends. A B-short group at nB is a D-short group constituent if nB is a multiple of D, and otherwise belongs to the containing D-long group. This proves that the D labels are a coarsening of B labels, so I_D is a subset of I_B. The retained sigma algebras are nested, including their gauge-invariant restrictions. Fubini applied to the original positive Wilson integrals gives the exact larger-scale marginal by integrating the additional retained variables. There is no assumption of a contractive effective action or independence of the intermediate skeleton.
+
+For a full compatible periodic lattice count a covering of all retained edges:
+1. Links on spatial supercube interfaces occupy fraction at most 3/B of all raw link orientations (spatial tangential edges require one of two transverse coordinates on a supergrid plane; temporal edges require one of three spatial coordinates there).
+2. Spatial links at times nB, nB-h, nB+h occupy fraction at most 3/B, using the upper even if some times coincide at B=b. These include the ordinary temporal cuts of all long and short groups.
+3. At other times links across different group labels inside a spatial supercube can occur only on a base spatial interface within a transition band [nB-h,nB+h]. Outside these bands all base columns have the same long temporal label, including across base cuts which are no longer retained. Within such bands the fraction of base interface links at each time and orientation is at most 3/b, and at most b+1 time bases per B are in the band (this also bounds temporal link bases whose intervals are in the band). Thus the additional fraction is at most 3(b+1)/(b B).
+Every retained link is in this cover: distinct spatial supercubes give case1, distinct temporal labels within a base column can meet only at a group cut and give case2, and distinct labels in different base columns within one spatial supercube give case3 if not already covered. Consequently
+    |I_B|/(4 V4) <= min(1, (6+3(b+1)/b)/B) <= min(1,10/B).
+At B=b the exact Stage217 fraction is 1-(1-1/b)^3. This is an upper not an exact formula at general B. The total fine degrees on the faces per coarse cell still grow; a small retained fraction is not a finite number of renormalized variables per physical box.
+
+The observation is gauge equivariant, invariant as a graph under time reflection t->-t (which exchanges long n with long -n-1 and short n with short -n) and period B. Coordinate winding loops on spatial supergrid intersections are retained at every fine time, as are boundary plaquettes; the representative global toron and flux tests of Stage217 remain available. For gauge-invariant observations use the same nonsingular forest trace description or invariant functions of the raw graph. No complete physical configuration reconstruction from one retained slice is claimed.
+
+### 3. Base-scale error at a much larger observation window
+
+The important point is that the short transition duration h is FIXED at the original base scale even when B is enlarged. Work on the actual stationary restored path. In the retained positive window [0,B], including its internal temporal links, call the retained data Y_B^+. At time h, the odd-column cuts at h are retained wherever their incident groups differ (short 0 versus long 0), and every missing spatial link belongs to long group 0 of its spatial supercube. In particular at the ends of the interval [0,B], no spatial link is deleted as a member of long group 0: for even columns both times are cuts, and for odd columns both times are inside the corresponding short groups, not long 0. Interface links belonging to multiple group labels are retained by definition. Every hidden long-0 cell is contained in [0,B] and its full affected-plaquette boundary is inside that window. This also covers the base case B=b.
+
+Enlarge to a full stationary window with original endpoint slices strictly outside [0,B]. Reveal W, all its fine variables except those deleted links assigned to the long groups 0. The complete fine X_0 is W-measurable by the preceding geometry. Conditional on W, the joint law of the hidden long-0 groups factors exactly by original Wilson weights, and depends on W only through the group boundaries in Y_B^+. All other spatial links at time h are either retained or belong to one of these hidden groups. Therefore for a physical L2 function f,
+    E[f(X_h)|W]=E[f(X_h)|Y_B^+],
+and the corresponding second-moment identity holds. The equality follows from the tower property and the exact boundary integrals; the true vacuum endpoint factors are outside the integrated groups. By conditional variance minimization and reversibility,
+    E Var(f(X_h)|Y_B^+) <= E Var(f(X_h)|X_0)
+                         = <f,(I-P^(2h))f>
+                         = <f,(I-P^b)f>.                      (1)
+This is the base-scale observation estimate for an arbitrarily large B. It does NOT multiply by the number or size of the merged groups. It applies to all physical functions, including arbitrary center sectors. The same argument for the central time zero uses short groups 0 with temporal extent [-h,h], contained in the retained symmetric window [-h,h]. Revealing everything except those groups makes X_h measurable. All missing spatial links at time zero are assigned to those short groups. This gives
+    E Var(f(X_0)|Y_B^sym) <= <f,(I-P^b)f>.                  (2)
+In (2), Y_B^sym is the retained observation on [-h,h], not the full [0,B] window. Neither argument says that the complete X_0 is retained. The essential operation is revealing outside a selected union of hidden groups for the conditional law, not including that extra revealed data in the final observation.
+
+For W_B=L2 of invariant Y_B^+ functions in its ordinary path probability, let J_B F=E[F|X_0] in the full physical stationary space. Use (1), the exact norm of f(X_0)-f(X_h), and conditional expectation optimality as Stage217:
+    0 <= I-J_B J_B* <= 6 (I-P^b).                          (3)
+In particular the bound on squared reconstruction error for any normalized physical band H<=E is min(1,6 b a E), INDEPENDENT of B. Constants are preserved. No commutation of the conditional channel with P is assumed. The proof does not need a weak-coupling estimate or a uniform gap.
+
+### 4. Reflected correlation and what remains
+
+Reflection and shift by B preserve the observation pattern. The exact full-slice splitting gives T_(B,k)=J_B* P^(kB) J_B as the positive correlation operator between the reflected window [-B,0] and its translate [kB,(k+1)B], k>=1, with no coarse Markov assumption. Congruence of (3) and equality of the nonzero Gram spectra as Stage169 give
+    0 <= P^(kB)-P^(kB/2) J_B J_B* P^(kB/2)
+          <= 6 P^(kB)(I-P^b).
+In fact the scalar upper has the additional factor b/B: for 0<=r<=1 and integer B/b, put u=r^b. Then r^(kB)(1-r^b)=u^(k B/b)(1-u)<=1/(1+k B/b). Thus the ordered eigenvalue error (including centered levels and multiplicities) is at most
+    min(1,6/(1+k B/b)).                                  (4)
+The calculator's basic reported upper 6/(k+1) is conservative; the explicit sharper denominator in (4) follows from the same argument. In a physical-scale observation B a of order one, one can take b fixed (or b a->0) and fixed k, so the error tends to zero while the retained fraction is O(1/B). This is stronger than Stage217's single-size restriction b a->0 on its own cell side. It is an actual discarded-information bound, even for cells of fixed physical extent, independent of beta and spatial volume. The observation still contains fine spatial and temporal boundary fields rather than a bounded-dimensional coarse variable per cell.
+
+No independent upper below one for the ACTUAL centered norm of T_(B,k) follows. Interactions along the surviving stepped boundaries may still carry every slow physical mode; conditional independence of hidden cells cannot be used to replace them by independent boundaries. The nonperturbative physical scale and uniform effective-law entrance remain unproved. Stage219 should assess an independent boundary correlation mechanism against this sharper comparison, or record the obstacle. The construction closes a path-specific nested observation and omitted-information estimate, not the full spectral bridge or any of the six global continuum gates. No physical mass gap, continuum theory, all-group extension, novelty claim or independent proof verification.
+
+### 5. Implementation
+
+continuum-nested-stepped-skeleton.mjs verifies exact base and merged cell incidences on small periodic four-dimensional geometries, nested inclusion, reflection, central hidden-group assignments and retained-fraction budget. It checks the base-scale error arithmetic. No numerical Wilson integration, actual spectrum or independent analytic verification.
+
+
+---
+
+## YM-225 — Raw plaquette scalar field anti-concentration versus deterministic low modes
+
+Source: [PROOF-225.md](PROOF-225.md), blob `6e27afadf61e637946157326edded9cce8db7cbc` at baseline. **Candidate increment:** Conditional product and concentration methods are known; candidate is the stated actual Wilson joint-regime obstruction. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 225 — extensive high-frequency fluctuations of actual gauge-invariant plaquette scalars
+
+Baseline 606e76443afd15f3f4e09e1bcf26e09e91edcd46. Actual four-dimensional SU(2) Wilson law on even L^4 tori, L>=4, either untwisted or with a fixed central plaquette twist as in Stage223. Prove a high-probability obstruction to low-dimensional approximation of the RAW corrected plaquette-scalar field by any deterministic linear subspace, together with a mean-square lower after projecting away that subspace. The result works at beta=O(log L), without a flat-background gauge chart. It is not a bound for the flowed observable or a high-mode effective-action integration theorem. Independent review required.
+
+### 1. Uniform conditional anti-concentration for every staple direction
+
+For a unit quaternion q with tilted Haar law proportional to exp(h dot q), H=|h|, rotate coordinates so h is along the scalar coordinate. Let r=1/(2 sqrt(1+H)), and consider the probability nu given by the pushforward of the uniform 3-ball |y|<=r under q=(sqrt(1-|y|^2),y). Stage209 gives actual measure domination mu_h>=nu/200. For clarity its proof uses z(H)=int exp[-H(1-q0)]dHaar<=3(1+H)^(-3/2) (Stage18), H(1-q0)<=1/4 on the ball, Haar chart density >=1/(2 pi^2), and ball volume pi/[6(1+H)^(3/2)]. Their product gives domination coefficient >=exp(-1/4)/(36 pi)>1/200. The same argument applies at H=0.
+
+For any unit real quaternion coefficient v=(a,b) in this rotated frame, X=v dot q under nu has variance
+    Var_nu X >= (3/175) a^2 r^4 + |b|^2 r^2/5
+              >= (r^4+|b|^2 r^2)/100.
+Indeed the ball has E|y|^2=3r^2/5, E|y|^4=3r^4/7 and Var(|y|^2)=12r^4/175; the derivative of sqrt(1-R) in magnitude is >=1/2, so Var(q0)>=3r^4/175 by the independent-copy variance identity. Cross covariances with y vanish by symmetry. For the last inequality use a^2=1-|b|^2 and r^2<=1/4. The diameter of the range of X is <=r^2+2|b|r, whose square is <=8(r^4+|b|^2r^2), since the scalar coordinate varies by at most r^2.
+
+For independent copies X,X' under nu, put B=r^4+|b|^2r^2. Then E(X-X')^2>=B/50 and (X-X')^2<=8B. Splitting at r^4/100<=B/100 gives
+    Pr_nu x nu (|X-X'|>=r^2/10)>=1/800.
+For ANY real z, this event requires at least one copy to have |X-z|>=r^2/20. Therefore nu(|X-z|>=r^2/20)>=1/1600. Domination gives the true tilted Haar lower
+    Pr_mu_h(|v dot q-z|>=1/[80(1+H)])>=p,
+    p=1/320000.                                             (1)
+The result is uniform in the direction v, external field h, and target z. Also the variational characterization of variance and the ball lower give
+    Var_mu_h(v dot q)>=1/[320000(1+H)^2].                    (2)
+Here the slightly stronger Stage209 bound is not needed. These are anti-concentration estimates, not independence of the full Wilson field.
+
+### 2. Simultaneous conditional sampling of gauge-invariant plaquette scalars
+
+Fix orientation (0,1). At every vertex x let Y_x=sigma_p Re U_p be the corrected trace of the corresponding positively oriented plaquette based at x. This scalar field is exactly gauge invariant even across twist seams. Choose the vertices x with x_1,x_2,x_3 all even and arbitrary x_0. There are m=L^4/8 such vertices. Select the positive direction-0 link based at each chosen vertex.
+
+No elementary plaquette contains two selected links: its opposite direction-0 edges differ by one in a transverse coordinate, including on the even periodic seams. In particular each chosen trace contains exactly its selected link and no other selected link. Reveal the entire complementary set of raw links. The actual conditional Wilson measure of the selected quaternions is the product of tilted Haar factors with field norm H<=6 beta; this remains true for signed twisted couplings, since the staples carry signs but still have unit norm. Each chosen corrected trace has the form v_e dot q_e for an exterior-determined unit v_e, including the sign of its plaquette. Thus the chosen scalars are independent CONDITIONAL on the exterior, and (1)-(2) apply uniformly with
+    delta=1/[80(1+6 beta)],
+    p=1/320000,
+    v0=1/[320000(1+6 beta)^2].
+All subsequent estimates can be averaged over the actual exterior without assuming unconditional independence.
+
+### 3. Mean-square high-mode lower for any deterministic low-dimensional space
+
+Let W be any deterministic real linear subspace of the full orientation-(0,1) scalar field space R^(L^4), of dimension d. Denote the selected coordinates by I, their restriction map by R_I and W_I=R_I W, of dimension d_I<=min(d,m). For every full field Y,
+    dist(Y,W)^2 >= dist(R_I Y,W_I)^2.
+Let P_I be the orthogonal projection onto W_I. Conditional on the exterior, the covariance of R_I Y is diagonal with each entry >=v0. Therefore
+    E[||(I-P_I)R_I Y||^2 | exterior]
+      = ||(I-P_I) E[R_I Y|exterior]||^2
+        +Tr[(I-P_I) Cov(R_I Y|exterior)]
+      >= v0 (m-d_I).
+Averaging proves the actual lower
+    E_beta dist(Y,W)^2 >= v0 (m-d_I).                        (3)
+The same proof works for a fixed affine translate, with the appropriate shifted conditional mean. The estimate applies to a fixed Fourier low-pass space but does not choose a flat background or a gauge for the connection.
+
+### 4. A high-probability version, not just a variance lower
+
+For any deterministic z in R^m, let N_z count the chosen coordinates with |Y_e-z_e|>=delta. Given the exterior these indicators are independent and each has probability >=p. The elementary Chernoff estimate is
+    Pr(N_z<p m/2 | exterior)<=exp(-p m/8).
+One direct derivation uses E exp(-t N_z)<=exp[-p m(1-exp(-t))] and t=log 2; log 2<3/4 yields the displayed exponent. Consequently
+    Pr(||R_I Y-z||<delta sqrt(p m/2))<=exp(-p m/8).
+
+Because |Y_e|<=1, its orthogonal projection into W_I has norm <=sqrt(m). Cover the ball of radius sqrt(m) in W_I by an epsilon-net with epsilon=delta sqrt(p m)/4. A maximal epsilon-separated set is such a net and its disjoint epsilon/2 balls fit inside radius sqrt(m)+epsilon/2, so its cardinality is <=(1+8/(delta sqrt(p)))^d_I; for d_I=0 use the singleton zero. If dist(R_I Y,W_I)<epsilon then some net point z satisfies ||R_I Y-z||<2epsilon<delta sqrt(p m/2). The union bound, followed by restriction from the full field, proves
+    Pr_beta(dist(Y,W)^2 < delta^2 p m/16)
+      <= min(1, exp[d_I log(1+8/(delta sqrt(p)))-p m/8]).    (4)
+This is a simultaneous approximation lower for ALL candidate vectors in W, even when the candidate is fitted to the observed Y. The subspace itself is deterministic; a field-dependent gauge or subspace is not covered.
+
+For a fixed physical Fourier cutoff retaining bounded integer momenta, d is bounded as L grows. More generally if beta=O(log L), and d log(2+beta)=o(L^4), the RHS of (4) tends to zero exponentially in L^4. With probability tending to one,
+    dist(Y,W)^2 >= [p/(819200)] L^4/(1+6 beta)^2.            (5)
+The constant uses delta^2=1/[6400(1+6 beta)^2] and m=L^4/8. In particular the discarded raw scalar fluctuations do not tend to zero in counting L2 norm at logarithmic scaling; they diverge at least as L^4/(log L)^2 in squared norm. There is no claim of a divergent physical renormalized curvature or failure of a continuum limit: the observable is an unsmeared dimensionless plaquette trace.
+
+For nested deterministic Fourier spaces, (3)-(4) bound the residual after retaining all modes up through the chosen cutoff; no independence or orthogonality in law of distinct Fourier bands is asserted. Taking W to include constants also applies to the defect field 1-Y, so arbitrary subtraction of a constant background cannot remove this noise.
+
+### 5. Implication for the multiscale route and handoff
+
+The Stage224 near-flat argument required global small counting-norm fluctuations. The present result proves a different, actual high-probability obstruction in raw gauge-invariant variables at the desired logarithmic scaling: a low-frequency deterministic scalar approximation cannot simply discard the high modes as a small total L2 error. This gives a quantitative reason to integrate their contribution rather than omit it. It is compatible with ordinary renormalization and with a well-controlled smeared continuum observable; it says nothing about high-mode noise after nonlinear gradient flow.
+
+For a genuine next step, define a gauge-covariant separation for the connection or a block conditional integration preserving the Wilson measure, then obtain a uniform estimate on its induced low-mode interactions or on the flowed observable. The scalar projection above is not a separation of the gauge connection into physical spectral modes, and (3)-(5) do not bound the effective action of the retained variables. Do not treat this obstruction as a successful RG entrance. Stage223 fixed-volume normalization and Stage224 ultraweak flow comparison remain unchanged. No global gate is closed. No numerical Wilson integration, numerical tests, formal verification or independent proof review claimed. All inherited assumptions and analytic review obligations remain.
+
+
+---
+
+## YM-228 — Positive finite-rank physical transfer from temporal-star integration
+
+Source: [PROOF-228.md](PROOF-228.md), blob `777d72bf9d697af9c8a09adc6ac627cfd8797aba` at baseline. **Candidate increment:** Power series and operator order are standard. Candidate: simultaneous degree, positivity and all-level approximation for the specified physical kernel. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 228 — reflection-positive finite-rank reference by temporal-star integration
+
+Baseline 4e8d883e5ba4566dee2b7301f6d2492b9f2691ea. Actual untwisted SU(2) Wilson theory on a finite periodic spatial three-torus of even extents >=4, at any beta>=0. This is a different temporal-link elimination from the spatial-link decimation of Stages226–227. Construct a FIXED positive finite-rank reference transfer, with a normalized all-level spectral error controlled independently of the vacuum and of temporal circumference. This addresses a specific missing reference-transfer property in Stage227, not its missing independent collective contraction. No physical scale, mass gap or continuum theorem is claimed. Independent analytic review required.
+
+### 1. Bipartite temporal-star factorization
+
+Write V_s for the number of spatial vertices, E=3 V_s for the number of positive spatial edges, and w(U)>0 for the usual Wilson spatial half-action weight. On raw spatial-link space X=(SU(2))^E with normalized Haar, use the Stage27 physical kernel
+    K(U,V)=w(U)w(V) int_G prod_e exp(beta U_e dot (g.V)_e) dg.
+Here G=SU(2)^(V_s), and (g.V)_e=g_x V_e g_y^-1 for e=(x,y); a harmless common kinetic normalization is omitted from both exact and reference transfers. The temporal vertex gauges in this integral correspond to the actual temporal links on one bond of the restored Wilson path (Stage35).
+
+Color the spatial vertices by the parity of the sum of their coordinates. Even periods make every spatial edge join opposite colors, also across the seams. The m=V_s/2 even vertices therefore give a partition of ALL E edges into stars of six edges incident to an even vertex. Every temporal plaquette has exactly one selected temporal edge. At fixed odd vertex gauges the even vertex integrals are independent. For an even vertex x the six temporal traces are linear in the unit quaternion g_x, with six unit ambient coefficients, since inversion on SU(2) is linear conjugation in R^4 and the other factors have unit norm. Write H_x for their sum, h_x=|H_x|<=6. Integrating g_x gives exactly z(beta h_x), with z(t)=int exp(t q0) dHaar and z(0)=1. Thus
+    K(U,V)=w(U)w(V) int_(odd gauges) prod_(even x) z(beta h_x) dg_odd.       (1)
+The half weights contain every original spatial plaquette. This is the full physical kernel, not an effective straight-path transfer on a reduced spatial orbit space. In particular no spatial state or center sector is dropped by (1).
+
+### 2. Positive polynomial weight and its uniform pointwise error
+
+For integer M>=0 put
+    z_M(t)=sum_(k=0)^M (t^2/4)^k/[k!(k+1)!].
+The exact even series of z follows by integrating the scalar Haar density as in Stage227. Let K_M be (1) with z_M in place of z. All terms are nonnegative for real t and z_M>=1. Put n=2M+1. Since z_M is also the Haar integral of the exponential Taylor series through degree 2M, and |t q0|<=6 beta,
+    0<=z(t)-z_M(t)<=sum_(j>=n) (6 beta)^j/j!.
+For n>=max(1,72 beta), the factorial lower n!>=(n/e)^n (from sum log j >= int_1^n log x dx), and e<3, give (6 beta)^n/n!<=4^-n. Subsequent successive ratios are <=1/2. Hence the error is <=2*4^-n<=2^-n. At beta=0 all formulas are exact. Since z(t)>=1, this also proves
+    (1-2^-n) z(t)<=z_M(t)<=z(t).
+Choose 0<epsilon<1 and n=2M+1>=max(1,72 beta,log_2(m/epsilon)).
+Multiplication, the elementary inequality (1-u)^m>=1-mu, and integration of the remaining positive factors give the ALL-field bound
+    (1-epsilon) K(U,V)<=K_M(U,V)<=K(U,V).                 (2)
+No high-field exceptional sets or assumptions about typical staples enter. For spatial sizes of order L, beta=O(log L) and epsilon=L^-p with any fixed p>0, the sufficient degree 2M is O(log L). This is an approximation of the positive WEIGHT, not Stage227's logarithmic potential; no claim that its logarithm is a low-degree polynomial is made.
+
+### 3. Proof of positivity, finite rank and exact physical symmetries
+
+Pointwise positive kernels need not be positive operators. We prove the stronger operator property explicitly. Before temporal gauge integration define
+    b_x(U,V)=sum_(e incident to even x) U_e dot V_e,
+    f_M(s)=sum_(k=0)^M (beta s)^(2k)/(2k)!,
+    k_M_raw(U,V)=w(U)w(V) prod_(even x) f_M(b_x(U,V)).
+For each x, b_x is the Euclidean scalar product of two 24-component vectors of the six link quaternions. Every integer power b_x^j is a positive semidefinite kernel: it is the scalar product of the j-fold tensor powers of these vectors. Products of such kernels are tensor-product feature kernels; their sums with nonnegative coefficients are positive semidefinite. Multiplication by the real positive w on both arguments preserves this property. Thus k_M_raw defines a positive selfadjoint finite-rank operator S_M.
+
+The exact raw kernel is w(U)w(V) prod_x exp(beta b_x). Subtracting the truncated product leaves a convergent expansion with nonnegative coefficients in products of powers of b_x, since all retained monomials are a subset of the full exponential series. Each omitted monomial is a positive kernel in the operator sense (its values may have either sign for odd powers). Uniform absolute convergence on the compact field product implies convergence in operator norm. Hence 0<=S_M<=S_exact as quadratic forms. Both kernels are invariant under simultaneous vertex gauges (left/right actions are orthogonal on each quaternion), so both operators commute with the orthogonal Haar gauge projection Pi.
+
+Now apply Pi in the second kernel variable. At fixed odd gauges, integrating an even g_x sends b_x to H_x dot g_x. The even Haar moments give int f_M(H_x dot q)dq=z_M(beta |H_x|), since int q0^(2k)=(2k)!/[4^k k!(k+1)!]. Therefore the projected kernel is precisely K_M defined above. Its physical restriction T_M is positive selfadjoint, and
+    0<=T_M<=T                                                 (3)
+on the FULL physical Hilbert space, with T the actual transfer. The projected kernel is separately gauge invariant, symmetric, continuous and strictly positive (the integrand is >=1 and w>0). Thus it has a simple positive top eigenvalue and a strictly positive vacuum by the same compact positivity argument as Stage27. Center seam flips acting simultaneously on U,V preserve every b_x and w, so all physical center sectors remain reducing subspaces. No comparison assumes a neutral-sector gap or removes neutral excitations.
+
+The feature dimension is finite. A polynomial in a 24-vector of degree at most 2M has at most binom(2M+24,24) monomial features. Because the even stars partition the spatial edges, the raw kernel has rank at most
+    R_M=binom(2M+24,24)^m.
+Multiplication by w and gauge projection cannot increase rank. This bound is enormous at large spatial volume; it is not an efficient diagonalization algorithm and does not provide a useful thermodynamic dimension bound. But T_M is a single fixed transfer for the chosen beta,L,M, independent of temporal circumference. Its cyclic positive kernels define a reference path with the usual ground-state transform and transfer reflection positivity (positive transfer); we do not claim a positive transfer for the Stage227 log-polynomial approximation.
+
+### 4. All-level normalized spectral control without comparing vacuum wavefunctions
+
+Let lambda_0=||T||>0 and let lambda_j (j>=0) be the ordered physical eigenvalues with multiplicity. Let lambda_(M,j) be the corresponding ordered reference eigenvalues, extended by zeros beyond its rank. By (3), the difference T-T_M is positive semidefinite. By (2) its kernel is nonnegative pointwise and bounded by epsilon K. For a physical L2 function f,
+    0<=<f,(T-T_M) f>
+      <= epsilon <|f|,T |f|> <= epsilon lambda_0 ||f||^2.
+The modulus is again gauge invariant. The same proof holds for complex f using absolute values. Thus
+    0<=T-T_M<=epsilon lambda_0 I.
+In particular min-max gives simultaneously, including the vacuum,
+    max(0,lambda_j-epsilon lambda_0)<=lambda_(M,j)<=lambda_j.
+These inequalities also apply on each center sector separately, still with the full lambda_0 normalization. With r_j=lambda_j/lambda_0 and r_(M,j)=lambda_(M,j)/lambda_(M,0), use lambda_(M,0) in [(1-epsilon)lambda_0,lambda_0] to obtain
+    max(0,r_j-epsilon)<=r_(M,j)<=min(1,r_j/(1-epsilon)).      (4)
+Consequently |r_j-r_(M,j)|<=epsilon/(1-epsilon) for every j. In particular for integer B>=1,
+    |r_j^B-r_(M,j)^B|<=B epsilon/(1-epsilon).                 (5)
+This controls normalized eigenvalues (not eigenvectors or common-vacuum stationary densities) and uses no lower bound on the unknown gap. At fixed physical time represented by B polynomial in L, taking epsilon=L^-p with p large enough gives vanishing all-level blocked spectral errors at degree O(log L) when beta=O(log L). The statement is conditional only as to identifying this B and beta sequence with an actual physical scale, which remains open.
+
+The reference ground-state transform has maximal correlation at separation B equal to r_(M,1)^B, because it is a reversible positive Markov contraction unitarily equivalent to (T_M/lambda_(M,0))^B. If an independent bound r_(M,1)^B<=q<1 were available, (5) with B epsilon/(1-epsilon)<1-q would imply an actual physical bound on r_1^B. Conversely an actual sequence r_1^B->1 and vanishing error forces reference contraction to degenerate as well. This is a spectral bridge for the full spatial state space; the fixed transfer does not require the stationary path approximation of Stage227 with a degree growing with temporal circumference. It is not a demonstration of the hypothesized reference contraction.
+
+### 5. Handoff and next acceptance test
+
+The new result is a different exact temporal-star integration and a positive finite-rank reference with volume-controlled approximation, an exact proof of operator positivity after gauge projection, and a normalized spectral comparison for every level. Earlier Stage24 used individual representation cutoffs; the present group polynomial construction instead gives an all-field relative bound on the physical bond kernel and a positive finite-rank approximation by partitioning all temporal plaquettes. Stage227's Chebyshev log action and Stage218's genuinely reduced spatial-temporal observations are separate constructions. No assertion of their automatic equivalence or of a spatial RG contraction.
+
+The essential remaining estimate is still an independent collective contraction at bounded physical time. Finiteness of rank, positivity, and small kernel approximation error do not imply a cutoff-uniform gap; the finite-rank reference retains a number of modes growing rapidly with spatial volume. Do not iterate polynomial-degree refinements as progress on the mass-gap gate. A meaningful continuation must exploit additional structure of the physical reference or a genuinely different collective mechanism to establish a uniform bound, or explicitly rule it out. No numerical evaluation of T_M, Wilson spectrum, or full tests was performed. No independent proof verification, novelty claim or Millennium solution. All six global continuum gates remain open.
+
+
+---
+
+## YM-233 — Temporal bond exception insertion with one physical energy cost
+
+Source: [PROOF-233.md](PROOF-233.md), blob `2bdd9203640cc6a982993b0fbebf129491baf508` at baseline. **Candidate increment:** Compare repeated-event insertion and spectral localization literature; candidate is extension to symmetric bond events and unions. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 233 — repeated temporal-bond exception operator and physical energy-weighted boundary cluster bounds
+
+Baseline 8f15a6a2a7390b4086b0492954aa24b8203a04f7. Actual untwisted finite spatial SU(2) Wilson theory with stationary restored Euclidean path (Stage35), beta>=8 and spatial periods divisible by four; for boundary-pair application use the compatible Stage218 skeleton and Stage232 interior temporal stars. Extend the repeated-history argument of Stage61 from spatial-slice multiplication events to reflection-symmetric events involving an entire ORIGINAL temporal bond. Obtain an all-function energy-relative endpoint estimate, including simultaneous union/cluster events for the boundary pairs of Stage232. The inherited Stage53 orthant bounds need independent review. This does not control the exceptional conditional-resampling energy or prove a collective physical gap.
+
+### 1. Symmetric bond-event insertion operator
+
+Let P be the true normalized positive physical Markov transfer in stationary L2(mu), with physical orbit variables X_t. Write the restored raw spatial and temporal fields on bond [0,1] as U,V,T. A bond event D is measurable in precisely those fields, invariant under separate vertex gauges at both slices, and invariant under reversing the bond (exchange the slices and invert temporal links). Let K_D act by the event-inserted transition, so that
+    <f,K_D g> = E_stationary[1_D conjugate(f(X_0)) g(X_1)].
+It is an integral operator with nonnegative kernel dominated pointwise by the kernel of P. One can define it by integrating the temporal links with the event inserted, then performing the true vacuum transform; separate gauge invariance gives a well-defined kernel on the physical orbit space. Bond reflection gives selfadjointness. K_D need NOT be a positive semidefinite operator; do not use that assumption. It is bounded with norm <=1 by domination and Cauchy-Schwarz, or directly by the two stationary marginals.
+
+The restored conditional law of the temporal links between full spatial endpoint orbits can be disintegrated bond by bond. More explicitly, in a stationary finite window Stage35 has original spatial half weights and endpoint vacuum factors, and the temporal integrations on distinct bonds factor at fixed spatial slices. Inserting a gauge-invariant bond function preserves separate gauge invariance of the integrated kernels. Consequently repeated translations D_j to successive bonds have joint probability
+    Pr(D_0,...,D_(n-1))=<1,K_D^n 1>.
+This uses the original time step and the actual physical path, not a Markov assumption about the retained skeleton.
+
+Suppose independently that for every n>=1 this probability is <=p^n with 0<=p<=1. For a bounded physical f, positivity preservation gives
+    0<=<f,K_D^(2n) f> <= ||f||_infinity^2 <1,K_D^(2n) 1>
+                         <= ||f||_infinity^2 p^(2n).
+The nonnegative quadratic form on the left follows from selfadjointness and the EVEN power, not positivity of K_D. The spectral theorem excludes all spectral support with absolute value >p for each bounded f; by density,
+    ||K_D|| <= p.                                         (1)
+Thus the actual exceptional transition operator is small in norm whenever the repeated-event probability bound is established. This is stronger than a single vacuum probability and applies also on all center sectors when D is center invariant.
+
+### 2. State-weighted endpoint probability with one energy cost
+
+For any complex physical f in L2(mu) let N=||f||^2 and q=<f,(I-P)f>. Reflection symmetry of the stationary bond with its event gives
+    E[1_D |f(X_0)|^2]=E[1_D |f(X_1)|^2]
+                     = Re <f,K_D f> + (1/2) E[1_D |f(X_0)-f(X_1)|^2].
+The unrestricted last expectation equals 2q before multiplication by 1/2. Using (1) gives the all-function inequality
+    E[1_D |f(X_i)|^2] <= min(N,p N+q), i=0,1.             (2)
+Equivalently the endpoint conditional multiplication operator M_{Pr(D|X_i)} is bounded above in quadratic-form order by p I+(I-P), and below by zero. No vacuum probability has been substituted for the excited-state probability. In a normalized physical band H=-log(P)/a<=E this yields
+    Pr_f(D) <= min(1,p+1-exp(-a E)) <= min(1,p+a E).       (3)
+Here a>0 is independently specified if used as a physical spacing; no scale theorem is assumed. The bounds include arbitrary superpositions and density mixtures in the band, and the centered neutral restriction.
+
+The same estimate holds for |E[f(X_i)|Y]|^2 on a retained observation Y whenever D is Y-measurable, by conditional Jensen. The event may be a union or a cluster condition: once a repeated-event budget for the ENTIRE event D is proved, its energy term in (2) is charged only ONCE. This differs from bounding each member separately by a vacuum probability plus q and adding the results.
+
+### 3. Repeated histories for temporal-face defect events in the actual Wilson law
+
+Write d_p=1-Re U_p for original temporal plaquettes. Set
+    B_ent=1+6 log 2+(1/4) sum_(spatial i) L_i^-1 log(beta/8),
+    alpha=7 beta/64, C_ent=12 B_ent+1.
+Stage53's finite periodic mixed orthant bound and its positive-increment moment consequence apply to arbitrary distinct original spacetime faces, including temporal faces. To pass to the restored stationary bond law, fix the spatial lattice and beta and take the cyclic temporal circumference through multiples of four to infinity, keeping any finite list of n consecutive bond insertions fixed. The insertion kernels are bounded by the original positive kernel. The finite cyclic expectation of their product is the trace of the product of those insertions followed by T^(N_time-n), divided by Tr T^N_time, with T the actual physical transfer; this follows by integrating the temporal gauge variables bond by bond. Normalizing by its top eigenvalue and using the trace-norm convergence of its powers to the unique vacuum projection gives the restored stationary expectation. The same argument applies to bounded exponential-moment insertions, whose finite-window bound is finite at fixed cutoff. Thus the Stage53 estimates pass for every fixed n and with the limiting entropy above. Only AFTER this fixed-spatial-volume stationary limit take n arbitrarily large for (1).
+
+For a specified set F of m temporal plaquettes on a single bond and a threshold x>=0, let D_F={sum_(p in F) d_p>=x}. The event is gauge and bond-reflection invariant. At each of n translated bonds it implies an aggregate defect >=x, and the n m plaquettes are distinct. Stage53's exponential moment with unit weights and Chernoff gives
+    Pr(D_F at every one of n bonds)
+       <= min(1,exp[-n(alpha x-C_ent m)]).
+Hence (1)-(3) hold with p_F=min(1,exp[-alpha x+C_ent m]).
+
+More generally let a bond event D be contained in a union of finitely many events of the preceding type with budgets (F_l,x_l), l=1,...,M. Assume D itself is symmetric under bond reflection and gauge invariant. For a repeated history, choose a witness l independently at each time in the union bound (not probabilistic independence). For a specified sequence of witnesses, all counted faces on different bonds are distinct even if spatial bases coincide. The same exponential moment gives an upper product of exp[-alpha x_l+C_ent |F_l|]. Summing over the M^n sequences yields
+    Pr(D_0,...,D_(n-1)) <= p^n,
+    p=min(1,sum_l exp[-alpha x_l+C_ent |F_l|]).            (4)
+The one-energy-cost bound (2) follows for the whole union. One can use the minimum with any other independently proved repeated-history budget. This is an actual insertion-operator estimate in the untwisted Wilson law, not a conditional arbitrary-exterior tail.
+
+### 4. Application to the bad retained temporal pair exteriors
+
+For the specific retained temporal neighbors e,f of Stage232, their exact conditional density on the pair, at fixed other retained variables R, is proportional to
+    exp[beta(q dot A+r dot B+q dot O r)],
+where A,B are the sums of five unit staple coefficients excluding the shared plaquette and O is orthogonal. All eleven original faces are wholly retained. This is the general version of the cancellation witness; |A|,|B|<=5. Define for 0<d<=2 the bad exterior
+    D_(e,f)={min(|A|,|B|)<5-d}.
+It depends on neither free coordinate, is gauge invariant, and is invariant under bond reflection: inversion of the temporal quaternion at a reversed bond is orthogonal and the scalar face trace is unchanged, so the five-staple norm, equivalently the maximum of the five-trace sum over that free link, is unchanged. The pair is specified by its spatial bases and the bond, so its translation and reflection preserve the event geometry. All dependence is on this bond.
+
+If |A|<5-d, the sum of the five corresponding original temporal plaquette defects exceeds d for EVERY value of q and r, since it is 5-q dot A. Likewise for B. Thus D_(e,f) is contained in the union of two defect-sum events with m=5, x=d. In particular (4) gives
+    p_pair=min(1,2 exp[-alpha d+5 C_ent]).
+It follows that in any normalized physical band H<=E the bad exterior has endpoint weight
+    <= min(1,p_pair+a E).                                 (5)
+This holds for the actual stationary law, not a stationary law inferred from a finite periodic reference. For a retained window Y containing those eleven faces the same bound holds weighted by the squared conditional insertion of f(X_i).
+
+On the complementary good exterior, Stage96's general pair calculation (using Stage41 tilted-Haar Poincare) applies unchanged to the two retained temporal variables: every one-link conditional field magnitude is at least beta(4-d), so the conditional maximal correlation is at most
+    rho_good=min(1,beta/max(3,beta(4-d)-3)).
+The good estimate is all-function on its fiber, while (5) controls the bad-event weight only in physical endpoint states or their retained conditional insertions. The all-exterior obstruction of Stage232 remains valid. In particular for d=1 and sufficiently large beta the displayed good coefficient approaches 1/3 and the exceptional weight tends to zero locally if B_ent is bounded and a E->0. There is still no summable collective influence bound.
+
+### 5. Many bad pairs, without multiplying the energy term
+
+Let I be a finite deterministic list of M distinct unordered adjacent temporal pairs with wholly retained stars on one bond. For the stationary repeated-history argument repeat the same spatial template on every original bond; no temporal periodicity of the retention map is needed beyond the fact that the chosen stars are on persistent spatial interfaces (as in Stage232). In any case the event is defined on the original temporal bond even if an observation retains it only at specified times.
+
+For a prescribed subset J of k pairs all bad, select one of the two five-face witnesses per pair. For a fixed witness selection there are at most 5k distinct faces and at least total defect d k counting with multiplicity. Each temporal face has two temporal edges; each edge is in at most six distinct adjacent temporal pairs. Thus any one face occurs as a witness at most 12 times. Its nonnegative defects imply that the sum over distinct witness faces is >=d k/12. For all histories choose witnesses separately at each bond; (4) gives a budget for a specified J of at most
+    min(1, 2^k exp[-alpha d k/12 +5 C_ent k]).
+For the event of at least k bad pairs somewhere in the list, union also over the binom(M,k) choices of J, yielding
+    p_k=min(1, binom(M,k) 2^k exp[-alpha d k/12+5 C_ent k]).
+If only a prescribed family of k-pair clusters is relevant, replace binom(M,k) by the number of that family. The repeated history construction is identical, and all these events are symmetric. Consequently the endpoint spectral-band weight is
+    <= min(1,p_k+a E).                                     (6)
+For an explicit improvement at k=1 use the direct p_pair above multiplied by M. In (6) the physical energy cost is not multiplied by the number of candidate pairs or clusters. For example for fixed d and bounded B_ent, with beta->infinity, any fixed family size or family whose log size plus k log 2 is dominated by the negative exponent gives p_k->0; to use on a growing spatial volume one must check this actual combinatorial condition. No universal assertion that there are no bad pairs anywhere on the lattice follows. No independence of pairs is assumed. Constants are conservative.
+
+### 6. Handoff and limits
+
+New result: (1)-(2) extend the Stage61 repeated-event operator argument to reflection-symmetric temporal BOND events, despite possible negative eigenvalues of their insertion operator. Stage192 gave an independent three-replica temporal tail with an additive energy cost; the present route gives a one-cost bound p+q for a whole symmetric event using repeated-history probabilities, including unions and clusters and the actual Stage232 bad exterior. It uses inherited Stage53 chessboard tails and does not replace Stage192's entropy-free estimate.
+
+This does not provide relative control of the exceptional auxiliary form E[1_D Var_e(g)+1_D Var_f(g)] in units of its total conditional-resampling energy. For g a retained insertion, the commutation of 1_D with the projections gives an absolute bound by a multiple of E[1_D |g|^2], not a small relative energy factor. In particular the additive q in (2) is generally of the same order as the physical energy deficit one is trying to control. Moreover even the good pair coefficient is not a collective contraction estimate. The main next step must address collective boundary energy or covariance, not simply improve a local tail or substitute probability for energy. All six global continuum gates remain open. No numerical Wilson integration, numerical tests, formal verification or independent proof review claimed.
+
+
+---
+
+## YM-234 — Exact temporal spectator removal preserving Gram operator
+
+Source: [PROOF-234.md](PROOF-234.md), blob `4848c48786895b55da1164546b24c28916c88945` at baseline. **Candidate increment:** Markov screening is standard; candidate is the specified retained graph and zero physical-insertion energy. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 234 — exact removal of spectator temporal boundary links, with no physical spectral loss
+
+Baseline a45b1a3d3f91ab00522ad0405a3f0c9527c68e9b. Actual untwisted finite spatial SU(2) Wilson theory, beta>=0, stationary restored Euclidean path (Stage35), and the compatible stepped skeleton of Stage218 (even base b>=4, coarse B a multiple of b, compatible spatial periods at least 2B). Finite periodic analogues of the conditional independence hold as well. This stage removes a genuine subset of retained links without any change in the physical observation channel, including all witness temporal coordinates of Stages219 and 232. It does NOT prove a relative exceptional-energy bound for arbitrary retained functions, an infrared contraction, or the physical mass gap. Independent review required.
+
+### 1. Conditional screening by wholly retained faces
+
+Use the positive retained window Y of Stage218 on [0,B], including its internal temporal links; view it first as a collection of raw links. Let S be the set of its retained TEMPORAL links all six of whose original incident plaquettes are wholly contained in Y. Put R=Y minus S. More generally any deterministic subset of these temporal links can be removed in the following argument. The six faces of a temporal link of a bond within [0,B] lie on that same bond; no face containing it extends to another temporal bond. A face may contain two selected links; no conditional independence within S is asserted or needed.
+
+Embed the window in a full restored stationary window with original endpoint slices strictly outside [0,B]. Denote the full collection of its coordinates outside Y by Z. From the exact Stage35 density, the only factors involving S are original temporal plaquette weights. The endpoint vacuum factors depend only on spatial slices, and each incident face of S has all its variables in S union R. Therefore at fixed (R,Z) the conditional law of S has density
+    pi_R(dS) = exp[beta sum_(p touching S) s_p(S,R)] dHaar(S) / Z_S(R).
+The expression is independent of Z. Each face is included once, even if it touches two S links. Positive compact integration gives a strictly positive finite normalization. This proves conditional independence of S and Z given R in the actual stationary law, not merely a weak-field approximation or a Markov assumption about the retained path. The same factorization holds in a finite periodic Wilson measure, with the appropriate geometry at the seam.
+
+Every complete spatial-slice function f(X_t) is measurable in (R,Z), because S contains temporal links only. It follows by conditional independence and the tower property that
+    E[f(X_t) | Y] = E[f(X_t) | R],                           (1)
+and the analogous identity for |f(X_t)|^2. First prove for bounded functions, then extend to L2. This also applies jointly to any integrable function of the full spatial slices in the encompassing window. The sigma algebras and event of membership in S are invariant under the original vertex gauge action in the sense that the raw coordinate sets are preserved. Conditional expectations of physical invariant functions have invariant versions; hence (1) holds in the physical invariant observation spaces. Center seam transformations also preserve these coordinate sets and the conditional laws.
+
+### 2. A nontrivial exact removal on the Stage218 graph
+
+At any spatial vertex x having at least two of its three coordinates divisible by B, the temporal edge e=(x,t)->(x,t+1) is retained, independently of the staggered time labels. Indeed it lies on the interface of different spatial supercubes, whose merged-group labels differ. Each incident temporal-spatial plaquette can change only one spatial coordinate. At least one of the two grid-plane coordinates of x therefore remains fixed throughout that face. Every edge of the face is tangent to the corresponding spatial supercube interface and is retained (Stage219). Thus every such temporal link belongs to S on every bond of the retained window. This includes the central temporal edge of Stage219 and both adjacent temporal edges e,f of Stage232: the latter have respectively three and two transverse grid coordinates.
+
+If V_s is the fine spatial vertex count and each spatial period is divisible by B, the number of such vertices is exactly
+    V_s [3/B^2 - 2/B^3].
+This follows by counting the three pairwise plane intersections and correcting their common triple intersection by subtracting twice. Hence S contains at least B V_s(3/B^2-2/B^3) temporal links in the window of B bonds. The count is independent of the base time staggering; there may be additional spectator links that qualify by the full incident-face criterion. No claim is made that the reduced skeleton has a bounded number of variables per physical block. The reduced coordinate sets need not remain nested as B changes: a face wholly retained at one scale can lose a boundary edge at a larger scale. The statement below is for each fixed B; it does not rely on nesting after the new deletion.
+
+### 3. Exact equality of physical observation Gram operators
+
+Let W_Y=L2 of invariant Y functions in its ordinary actual path probability, W_R the corresponding invariant L2 space of the reduced data, and H the full physical stationary L2 space. Identify W_R isometrically with its subspace in W_Y using the inclusion i. Let J_Y F=E[F|X_0] and J_R F=E[F|X_0] be the two observation channels. The adjoints are the corresponding conditional expectations of f(X_0) onto the retained observations. Equation (1) gives
+    J_Y^* = i J_R^*,   J_Y = J_R i^*,   J_Y J_Y^* = J_R J_R^*.       (2)
+In particular the entire discarded-information form is unchanged, not merely its expectation in the vacuum. From Stage218,
+    0 <= I-J_R J_R^* <= 6 (I-P^b).
+The same full low-band observability inequality holds for the reduced graph, at arbitrary beta and volume under the inherited geometry hypotheses. No vacuum gap was used.
+
+The selection of ALL qualifying temporal links is invariant under reflection and the B-shift used in Stage218: it is defined by the original retained sets and complete incident faces. For the past and translated future windows, the same full-slice splitting therefore gives
+    T_(Y,k)=J_Y^* P^(kB) J_Y = i T_(R,k) i^*,
+    T_(R,k)=J_R^* P^(kB) J_R,     k>=1.
+The orthogonal complement of i W_R is in the kernel of T_(Y,k). All nonzero eigenvalues, with multiplicity, agree EXACTLY, including the vacuum eigenvalue. In particular the centered maximal correlation between the two reflected and separated windows is unchanged; the extra modes contributed by the removed data had zero response through this physical channel. Inherited Stage218 comparison with P^(kB) has the same all-level absolute error at most min(1,6/(1+k B/b)). This is a new strictly smaller observation with identical physical correlation operator up to zero extension, not a proof of an upper below one for that operator.
+
+### 4. Consequence for the exceptional conditional-resampling energy
+
+Let Q_e=I-E_e be the one-coordinate conditional expectation deficit on W_Y, where E_e fixes every other retained raw coordinate. Since e in S and (1) gives a version of J_Y^* f that is independent of EVERY coordinate in S, we have
+    Q_e J_Y^* f = 0  for all e in S and f in H.            (3)
+Likewise every simultaneous conditional resampling deficit that updates only a subset of S annihilates this range. If D is any measurable exceptional event, then
+    E[1_D |Q_e J_Y^* f|^2] = 0.
+When D is measurable off the updated coordinates, this is also the corresponding exceptional conditional-variance form. In particular both Q_e and Q_f in the Stage232/233 retained temporal-pair witnesses annihilate all actual physical conditional source insertions J_Y^* f. Their bad-exterior anticommutator contribution vanishes identically on this class, without paying the additive physical energy term of Stage233. It is not necessary to estimate rare probabilities for these particular auxiliary degrees of freedom when acting on this range.
+
+This does not contradict Stage232's lower on the optimal anticommutator coefficient over the entire invariant W_Y: that proof used arbitrary retained functions localized on frustrated exteriors, not the range of J_Y^*. Its plaquette witnesses depend explicitly on the removed temporal coordinates. The entire invariant observation space contains degrees of freedom not needed by the complete physical transfer channel. Restricting to its exact physical insertion range is a different condition. There is no general relative estimate here for arbitrary remaining Q_e, and no claim that a collective resampling inequality on that range follows by dropping these particular terms.
+
+### 5. Residual obstruction and research decision
+
+All originally retained SPATIAL links are still present. Thus the spatial interface plaquette events used in SUPPLEMENT-219.md are unchanged, with the same actual probabilities and the same independent fair-sign product-Haar reference on the disjoint faces. In the compatible finite periodic setting with the inherited entropy bounds, the very same invariant event yields total-variation separation from product Haar on the reduced retained graph and its gauge-orbit quotient:
+    TV >= [1-4 p_*-(15/16)^(B^2/4)]_+,
+where p_* is the inherited one-face bad-sign probability upper. This tends to one as beta and B tend to infinity under the supplement's conditions. Hence eliminating the specified temporal stars does not solve the broader Haar entrance problem. No claim about the full effective interaction norm or worst-exterior pair angles of the NEW marginal is inferred from the old temporal witness. Other interactions may remain strong.
+
+The substantive progress is the EXACT spectator removal (1)-(2), with no loss of any physical correlation level, and the zero exceptional energy (3) on physical insertions for the deleted coordinate family. This bypasses rather than proves the proposed general relative exceptional-energy estimate. The next acceptance target is to exploit this smaller channel to prove an independent collective bound, or further reduce the observation by a proved spectral-retention argument directed at the surviving microscopic spatial constraints. Do not equate exact removal of auxiliary noise with a proof of spectral contraction. All six global continuum gates remain open. No numerical Wilson integration, numerical tests, formal verification, or independent review is claimed; inherited Stage218/35 and SUPPLEMENT-219 arguments remain subject to review.
+
+
+---
+
+## YM-235 — Exact thin-window screening and extensive spatial subset obstruction
+
+Source: [PROOF-235.md](PROOF-235.md), blob `711675ee26c787dce991ac92255a3e14d392bee3` at baseline. **Candidate increment:** Candidate: screening geometry plus conditional variance lower for any lossless deterministic subset. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 235 — exact thin-window screening and an extensive obstruction to lossless spatial subset deletion
+
+Baseline 7c6a396ade6f970682bd54d81e44a347f1eb471e. Actual untwisted finite spatial SU(2) Wilson theory with stationary restored Euclidean path (Stage35), beta>=0, compatible Stage218 geometry with even base b>=4, h=b/2, coarse B a multiple of b, and at least two spatial superblocks in each direction. This stage gives an exact smaller observation for the entire physical endpoint channel and a quantitative obstruction to reducing it to a subextensive number of raw spatial coordinates by lossless subset deletion. It is not a no-go theorem for nonlinear renormalization or low-band approximate observations, and does not prove a mass gap. Independent review required.
+
+### 1. Screen the past using only the early half of the base block
+
+Let Y be the Stage218 retained positive window [0,B], and let R be the restriction of those same retained links to the closed time interval [0,h]. A spatial link is in the interval when its time lies in [0,h]; a temporal link is in the interval when both endpoints do. Use the original merged-group labels of Stage218, not an independent Gibbs model on the skeleton.
+
+Embed the window in a full restored stationary window [l,r] with l<-h and r>B. Define a hidden set D as the union of:
+- every original spatial link at a time strictly below zero and every original temporal link with base time strictly below zero (including the bond ending at zero);
+- every original deleted link assigned to a short group with index n=0 in any spatial supercube.
+
+Only links not in Y are included: the short-group links in the second item are precisely deleted variables, not the retained boundaries of these groups. The short groups have temporal extent [-h,h]. All original missing spatial links at time zero are assigned to these short groups, by Stage218 section 3: even-column time zero is a cut between long groups and odd-column time zero is interior to the short group. Thus the complete spatial slice X_0 is measurable in (D,R).
+
+Every original plaquette touching D has its entire link support in D union R. To verify this, a face touching the strictly negative-time part either stays below zero or is a temporal face on the bond ending at zero. In the latter case its spatial edges at time zero are in D if deleted, and in R otherwise. A face touching a short-0 deleted link has all its deleted links in that SAME group by the original Stage218 common-closed-cell geometry. Its retained boundary links are at times within [-h,h], since the affected face lies in a closed base cell of that group. The negative-time ones are already in D and the nonnegative-time ones are in R. No plaquette reaches a time strictly above h by this second mechanism. For a spatial edge at a short-group endpoint, the distinct temporal labels on its two sides make it retained, so there is no hidden spatial short-group edge at h that could introduce an affected face beyond h. These arguments use periodic lifts in space; the encompassing time window is not periodic.
+
+The past endpoint vacuum and half-action factors in Stage35 depend entirely on coordinates in D. The future endpoint factors do not meet D. Consequently the conditional distribution of D given its entire complement is a function ONLY of R, by exact positive Wilson integration of the factors touching D, including the actual past endpoint factor. Its partition function is finite and positive. No approximation or stationarity assumption about the retained variables is introduced.
+
+For a bounded invariant physical slice function f, X_0 is measurable in (D,R), hence its conditional mean given the complement of D is a function of R alone. Since Y is contained in the complement and R is contained in Y, the tower property proves
+    E[f(X_0)|Y] = E[f(X_0)|R].                              (1)
+The same statement holds for second moments whenever integrable. Extend to L2 by truncation. All sets of links used here are deterministic and gauge equivariant, so invariant conditional expectations have invariant versions; the equality holds on the actual physical and all center-sector subspaces.
+
+This argument controls the source at the INITIAL slice, not arbitrary future slice functions. In particular it does not assert that the law of the whole path on [0,B] can be reconstructed from R. It is a conditional screening identity for the physical endpoint observation channel. It also works if B=b and the long odd portion of a group is empty.
+
+### 2. Exactly the same physical channel, with a shorter observed interval
+
+Use the notation of Stage234: W_Y and W_R are the invariant L2 observation spaces with actual path marginal measures, i:W_R->W_Y is the isometric inclusion, and J_Y F=E[F|X_0], J_R F=E[F|X_0]. Equation (1) gives
+    J_Y^*=i J_R^*,  J_Y=J_R i^*,  J_Y J_Y^*=J_R J_R^*.     (2)
+In particular the Stage218 estimate holds with exactly the same coefficient:
+    0 <= I-J_R J_R^* <= 6(I-P^b).
+The old observation extends to time B; the new one extends only to h=b/2, even if B is arbitrarily large. For the past and translated future observations, reflect the selected interval along with its retained graph and translate by kB. The Markov splitting of Stage218 gives
+    T_(Y,k) = i [J_R^* P^(kB) J_R] i^*, k>=1.
+The nonzero spectra, with multiplicities, agree exactly. The inherited comparison to all physical levels of P^(kB) retains error <=min(1,6/(1+kB/b)). No assumption on the actual centered correlation norm is made.
+
+All temporal links in R whose incident original faces are wholly contained in R can additionally be removed by Stage234: each removed link is irrelevant to any full spatial-slice function at fixed other retained data, and the same Gram equality applies. In particular a temporal spectator of Y on a bond within [0,h] has all its incident faces in R, since all six faces lie on that bond. These two reductions can be composed. For clarity write R' for the resulting observation. It is a subset of R with the same physical Gram operator as Y. It need not define a nested family at different B.
+
+### 3. Size accounting and a definite spatial reduction
+
+For each even-x base spatial cube, its even column has a temporal cut at both 0 and B between distinct long-group labels. Every spatial link wholly contained in that closed cube on either cut is retained in Y: the edge belongs to closed base cells in the two different adjacent temporal groups. At least half the spatial base vertices are in even-x columns by the compatibility assumptions. All three positive spatial links based at each such vertex lie within its closed base cube. Thus at least 3 V_s/2 distinct spatial links at time B (V_s is the fine spatial vertex count) belong to Y but not R. The truncation eliminates at least these links, along with all other retained links strictly after h. This is a genuine spatial-coordinate deletion, not just removal of temporal noise.
+
+There is also a simple conservative upper count for R. At the two times 0 and h retain at most 3 V_s spatial links each. At strictly intermediate integer times, any retained spatial link must lie on a base spatial cube boundary, since there is no temporal base cut for either column parity then, and group differences cannot occur inside a unique spatial base cube. A spatial link on such a boundary has at least one of its two transverse spatial coordinates a multiple of b, giving at most 6 V_s/b spatial links per intermediate slice. Any retained temporal link in the interval must lie on a base spatial cube interface: away from those interfaces a whole temporal unit edge is contained in a unique base cell, even when its endpoint is a cut time. At most 3 V_s/b vertices lie on the union of the three base grid planes. There are h temporal bonds. Therefore
+    |R| <= 6 V_s + 6 V_s (h-1)/b + 3 V_s h/b <= (21/2) V_s.
+This is a count of raw coordinates, not the dimension of an invariant Hilbert space. In particular even the new short window still retains an extensive number of microscopic variables. It is not a finite number of renormalized degrees of freedom per macroscopic spatial box.
+
+### 4. Lower bound: exact preservation forbids removing a link in an observed physical plaquette at time zero
+
+Let p be any original spatial plaquette at time zero all four of whose links are retained in Y. Put f(X_0)=s(U_p)-E_mu s(U_p), a centered bounded physical function, with s=half fundamental trace. It is center even. Since all four links are retained, J_Y^* f=f as a path function and ||J_Y^* f||^2=||f||^2.
+
+Consider ANY deterministic subset R_0 of Y omitting at least one link e of p. Fix every original link of an encompassing full stationary window except e, with time zero strictly interior. R_0 is measurable in this larger exterior sigma algebra. The actual conditional density of e is the usual tilted Haar law exp(H dot q)/z(|H|), with |H|<=6 beta by the six original plaquette incidences; neither endpoint vacuum factor depends on e. With the other three face links fixed the trace s(U_p) is v dot q for a unit real ambient coefficient v. The uniform one-link variance lower of Stage225 section 1 gives
+    Var(s(U_p)|full exterior of e) >= c_beta,
+    c_beta=1/[320000(1+6 beta)^2].
+This inherited tilted-Haar estimate is a finite-dimensional cap argument, not a weak-field expansion. Conditional variance minimization and disintegration now give
+    <f,(J_Y J_Y^*-J_(R_0) J_(R_0)^*) f>
+       = E Var(f(X_0)|R_0) >= c_beta >0.                  (3)
+In particular the exact Gram equality cannot hold if even one link of such a plaquette is removed. Since 0<Var_mu s(U_p)<=1, the normalized physical test has loss at least c_beta as well. This conclusion is independent of beta and volume except for the explicit c_beta and the inherited geometry conditions; it needs no Stage53 tail estimate. It is not a lower bound on loss in a specified low-energy band.
+
+At time zero all three positive spatial links based at every vertex of an even-x half-open base cube belong to a wholly retained plaquette at that time: choose any second spatial direction different from the edge orientation and take the positive elementary face with that base. Its four edges lie in the same CLOSED base cube and at the cut of its even column, so they are retained. The half-open vertex convention counts exactly half the spatial volume; the edges are distinct including across periodic seams. Applying (3) separately to each such coordinate proves:
+    Any deterministic subset of Y preserving J_Y J_Y^* exactly
+    contains at least 3 V_s/2 raw spatial links at time zero.
+The lower also applies to subsets of R or R', since these have the same Gram operator as Y and still contain all such time-zero faces. It is not an assertion about minimal sufficient nonlinear statistics, gauge-quotient dimension, or approximate preservation on a physical low-energy band. A nonlinear observation may encode combinations of links, and a spectrally targeted approximation need not preserve high-energy functions like these local traces exactly.
+
+### 5. Handoff and decision
+
+Actual new results: exact screening of the initial full physical source by the early [0,h] portion of the Stage218 window; at least 3 V_s/2 spatial coordinates at its far cut can be discarded with zero channel error; the same full-spectrum comparison survives. Conversely, lossless deterministic subset deletion cannot remove the extensive collection of observed spatial plaquette edges at the initial cut. Together these distinguish genuine spectator variables from variables carrying some physical information.
+
+This lower bound explains why repeatedly applying exact subset deletion cannot by itself turn this observation into a bounded-dimensional physical-scale RG field. It does not show that the retained law fails to contract, nor does it rule out an energy-relative lossy spatial reduction. The next meaningful target is a genuinely spatial renormalized observation with a new low-band or relative-energy retention estimate (not exact Gram equality for every ultraviolet test), coupled to an independent collective mixing estimate. Do not iterate further exact spectator reductions as if they were infrared gap estimates. The independent physical scale, collective contraction and continuum reconstruction remain open. All six global continuum gates remain open. No numerical Wilson integration, numerical tests, formal verification or independent proof review claimed; the Stage218 geometry and Stage225 variance bound remain subject to review.
+
+
+---
+
+## YM-237 — Logarithmic microscopic extreme matching and incompatible threshold schemes
+
+Source: [PROOF-237.md](PROOF-237.md), blob `c5d8c6ef600eda848479e91e22d4747798ff60ba` at baseline. **Candidate increment:** Not physical asymptotic freedom. Candidate: actual uniform root bounds and incompatibility for this extreme-event scheme. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 237 — actual logarithmic matching of UV extremes and threshold-scheme incompatibility
+
+Baseline 03926c47f660f9ab57006a12537cbe033be7fba8. Actual untwisted SU(2) Wilson law on isotropic periodic L^4 tori, L a multiple of four, L>=4. No physical scale relation, perturbative running law, mass-gap assumption, or Gaussian approximation is used. Prove existence of common-target matching roots for an extreme microscopic plaquette event, and two-sided logarithmic bounds on ALL roots. Then demonstrate that changing the microscopic threshold can make the assigned scales exponentially incompatible at equal bare coupling. This is an independently controlled ultraviolet matching scheme and an obstruction to interpreting it as a physical scale, NOT a proof of dimensional transmutation. Independent analytic review required.
+
+### 1. Uniform conditional lower on a plaquette exceeding a prescribed threshold
+
+Write d_p=1-Re U_p in [0,2]. Fix 0<u<=1/2 and put a_u=sqrt(2u)<=1 (a_u is a chord radius, NOT a physical lattice spacing). Condition on all but one link of a specified plaquette. The exact conditional law of that quaternion is tilted Haar with field h, H=|h|<=6 beta, by the six original plaquette incidences. The plaquette product is a left/right multiplication, possibly with inversion, of the free quaternion. Consequently d_p=|q-v|^2/2 for some unit v determined by the exterior. The tilt maximizer is m=h/H when H>0 and any unit m when H=0.
+
+Construct a unit w such that |w-v|>=3 a_u/2 and |w-m|<=3 a_u/2. If m already has the first property use w=m. Otherwise extend a shortest great-circle arc from v through m until the chord from v equals 3 a_u/2; if m=v use any direction. This is possible since 3 a_u/2<=3/2<2. The shorter arc from m to w has angle no greater than the arc from v to w, so its chord has the required upper. Every q in the chord cap of radius a_u/2 about w has |q-v|>=a_u and |q-m|<=2 a_u. Apart from a null boundary, it satisfies d_p>u. On this cap the exponent h dot q is at least H-2 H a_u^2 >= H-24 beta u. The normalized tilted partition is at most exp(H). By Stage18 the Haar mass of the cap is at least (a_u/2)^3/8. Hence the actual conditional probability satisfies
+    Pr(d_p>u | exterior) >= c_u exp(-24 beta u),
+    c_u=(2u)^(3/2)/64.                                   (1)
+The inequality is uniform in v, h and the exterior. It also holds at beta=0. It is not a typical-staple estimate. The constants are conservative; no exact rate function is asserted.
+
+### 2. Upper on the probability of a completely good microscopic lattice
+
+Let
+    A_L(u)={max_(all original plaquettes p) d_p<=u},
+    Q_L(beta;u)=Pr_beta(A_L(u)).
+Choose direction-0 links with transverse base coordinates x1,x2,x3 all even and arbitrary longitudinal base x0. There are m=L^4/8 such links, with no two sharing an original elementary face: opposite parallel sides of a face differ by one in a transverse coordinate, including on the even periodic seams. For every selected link use its positively oriented (0,1) plaquette with that link as base. The selected faces are distinct and each contains exactly its own selected free link. Reveal all complementary links; the selected links have independent tilted Haar laws, with coefficients determined by the exterior and norm <=6 beta. Applying (1) on every factor and then averaging proves
+    Q_L(beta;u) <= (1-c_u exp(-24 beta u))^m
+                 <= exp[-m c_u exp(-24 beta u)].          (2)
+No independence of all Wilson plaquettes is asserted. In particular at every bounded beta, Q_L tends to zero as L grows for each fixed u>0.
+
+### 3. Complementary upper on the probability of any microscopic defect
+
+Use the Stage53 actual one-face orthant bound (derived from the reflection-positive tiles and Stage18 entropy). For beta>=8 and extents divisible by four,
+    Pr_beta(d_p>u) <= min(1,exp[-7 beta u/32+24 B_ent]),
+    B_ent=1+(6+2/L^4) log 2+log(beta/8)/L.
+Taking a union over all 6L^4 original faces,
+    1-Q_L(beta;u) <= min(1,6 L^4 exp[-7 beta u/32+24 B_ent]). (3)
+This invokes the inherited Stage53 analytic proof, which requires independent review. It is a bound for the actual Wilson law, not for arbitrary exterior distributions or a product measure. Neither (2) nor (3) involves a physical mass or a running-coupling hypothesis.
+
+For every fixed L, Q_L tends to one as beta->infinity: this follows from (3) because the negative term is linear in beta while the positive beta dependence is logarithmic. The same fact also follows directly from concentration on the actual flat minima in finite volume. Q_L is continuous, indeed real analytic on the real beta axis, by bounded action and compact finite integration with the fixed measurable event. It need not be monotone: no monotonicity of the maximum-defect event in beta is proved.
+
+### 4. Common-target logarithmic matching for every root selection
+
+Fix eta in (0,1) independently of L and use the exact finite-volume condition
+    Q_L(beta_L;u)=eta.                                    (4)
+By (2) at beta=0, Q_L(0;u)<=exp(-m c_u)<eta for all sufficiently large L. By the fixed-L limit from section3, continuity proves at least one positive root for EVERY such L. All roots on the nonnegative axis are isolated (a nonconstant analytic function); existence of a first root follows since a neighborhood of zero is excluded and sufficiently large beta is excluded by (3). No uniqueness or smooth branch in L is needed.
+
+At any root, (2) implies
+    beta_L >= [log(m c_u/(-log eta))]_+/(24 u).            (5)
+Consequently all root selections eventually have beta_L>=8 and diverge, and
+    liminf_(L->infinity) beta_L/log L >= 1/(6 u).
+
+At any such root, (3) and 1-eta>0 give
+    (7u/32) beta_L <= 4 log L + log(6/(1-eta))
+                         + 24[1+(6+2/L^4)log 2]
+                         + (24/L) log(beta_L/8).          (6)
+For beta_L>=8 use log(beta_L/8)<=beta_L/8. At sufficiently large L (depending only on u), the last term can be absorbed into half of the left coefficient. Thus beta_L=O_u,eta(log L), uniformly over every selection of roots. Substituting this bound back into (6) makes log(beta_L/8)/L=o(1). We obtain the joint-limit necessary bounds
+    1/(6u) <= liminf beta_L/log L
+       <= limsup beta_L/log L <= 128/(7u).                 (7)
+These are actual finite-shape matching roots at one common, nonzero probability target, unlike the degenerate elongated twist geometry of Stage222 or the fixed-L vanishing-target limit of Stage223. The lower and upper use different analytic estimates; no equality of leading coefficients is asserted.
+
+If one assigns a_L=R/L with a fixed reference box length R, the roots yield an independent logarithmic UV trajectory in the elementary sense of (7). This is only an assignment based on a maximum of raw microscopic defects. Establishing (7) does NOT prove that a_L is the spacing of a nontrivial continuum field theory, or the known perturbative coefficient c0=11/(3 pi^2) of Stage17. No actual numerical roots have been computed.
+
+### 5. Quantitative failure of a universal physical normalization for this scheme
+
+The threshold u is an arbitrary choice on a microscopic raw observable. Take two fixed values u_small,u_large in (0,1/2] with u_large/u_small>768/7 (for example u_large=1/2 and u_small=1/512). Allow even different fixed probability targets eta_small and eta_large in (0,1). For arbitrary corresponding root selections let beta_s(L) and beta_l(L) be the two couplings. From (7),
+    liminf [beta_s(L)-beta_l(L)]/log L
+       >= 1/(6u_small)-128/(7u_large)>0.                  (8)
+The two matching prescriptions cannot be reconciled merely by changing the physical box length by a finite constant, even allowing an additive bounded change of beta. Precisely, for any sequences of compatible sizes L_s,L_l tending to infinity with log L_l/log L_s ->1 (in particular L_l/L_s bounded above and below by positive constants), the same argument gives a strictly positive liminf of [beta_s(L_s)-beta_l(L_l)]/log L_s. Hence comparable assigned spacings cannot have equal, or boundedly differing, bare couplings. Conversely, along any sequences of matched roots with beta_s(L_s)-beta_l(L_l)=O(1), (7) implies
+    liminf log L_l/log L_s >= 7 u_large/(768 u_small)>1.
+To see this use beta_s/log L_s >= 1/(6u_small)-o(1) and beta_l/log L_l <=128/(7u_large)+o(1) at the respective sizes and divide positive bounds. Thus L_l/L_s diverges at least as a positive power of L_s along such sequences. This conditional comparison does not claim that roots at different integer sizes ever have exactly the same coupling.
+
+Equation (8) excludes treating the whole family of extreme-defect matching prescriptions as physical-scale schemes related by finite normalization constants, assuming a common actual bare theory and finite nonzero physical lengths. It does not show that no particular threshold could happen to agree with some physical observable, nor prove what the true physical scale is. In particular no threshold is selected by fitting the desired perturbative answer. The observable measures rare ultraviolet plaquette defects across an increasing number of sites, not a renormalized correlation at a fixed physical distance. The existence of logarithmic matching alone is therefore insufficient for the nonperturbative scale gate.
+
+### 6. Handoff and decision
+
+Actual new result: independent common-target logarithmic matching roots with uniform two-sided asymptotic bounds (7) in the exact Wilson model, plus a quantitative obstruction (8) to their threshold-scheme universality. This reaches a logarithmic joint limit without assuming the mass gap, but for a microscopic extreme-event scale that cannot be identified as the required physical spacing from these estimates.
+
+The main scale gate remains open. A meaningful continuation should establish comparable fixed-target matching using a genuinely long-distance renormalized observable, such as a properly controlled positive-flow-time coupling or a fixed-shape twist free energy, including independent step scaling. Do not select thresholds merely to reproduce the perturbative coefficient, or treat a logarithmic UV trajectory as evidence for collective contraction. Stage223/224's uniform low-mode Gibbs and nonlinear-flow problem and Stage89's fixed-shape twist problem remain distinct. All six global continuum gates remain open. No numerical matching, Wilson integration, numerical tests, formal verification or independent proof review claimed. The Stage53 tail and Stage18 cap estimates are inherited paper arguments requiring review.
+
+
+---
+
+## YM-238 — Twisted local defect comparison by doubled-half reflection
+
+Source: [PROOF-238.md](PROOF-238.md), blob `85c900a8c7ccbd97cb042a7c0d975eb3e7425c10` at baseline. **Candidate increment:** Twist/reflection techniques have substantial prior art; exact comparison and application require careful matching to earlier theorems. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 238 — twist-matched local defect control by a doubled-half comparison
+
+Baseline b8af45388ad2ed0cee550d06ff08ee07e87dd3fd. Actual finite SU(2) Wilson integrals on isotropic periodic L^4 tori, L a multiple of four, L>=8, beta>=0. One electric twist bit in direction i with time axis 0 (renumber axes if necessary). Derive a one-sided local marginal comparison between twisted and untwisted measures, without assuming reflection positivity of the twisted probability. At a fixed nonzero twist partition ratio it transfers actual untwisted defect estimates uniformly to the corrected twisted plaquettes, including joint local and mesoscopic estimates. This provides a prerequisite for the Stage223 long-flow investigation, but does NOT prove divergence or logarithmic running of fixed-shape twist matching roots, or fixed-target matching for the flowed coupling. Independent analytic review required.
+
+### 1. Exact relocation and reflection of the twist seam
+
+Write Z_t and Z_0 for the twisted and untwisted integrals with the SAME common normalization (either trace action or defect action). Let eta=Z_t/Z_0>0. For the single electric twist of Stage81, the twist sign cocycle has support on the (0,i) plaquettes at one temporal wrap bond and one spatial i-seam, with all transverse positions included. Its support contains L^2 faces. Multiplication of chosen link variables by -I changes the plaquette sign pattern by a cellular coboundary and preserves product Haar. The explicit relocation used here is to multiply the spatial i-links on the fixed spatial seam in a consecutive set of time slices by -I. The change in sign pattern consists exactly of two parallel temporal seam sheets, one at each end of that interval. Other plaquettes are unchanged: spatial plaquettes meet the flipped i-plane in zero or two edges, and temporal faces in the same i-direction in the interior of the interval meet it twice. Thus the temporal seam can be relocated to any bond, and the sum modulo two of any two such seam representatives with the same spatial seam is exact. This is a finite link change of variables, not a local gauge equivalence of the two single-twist sectors.
+
+Choose an integer time reflection plane at time c and the opposite plane at c+L/2. Let H_+ be the closed slab from c to c+L/2, H_- its reflected closed complement, with shared tangential spatial links B on the two boundary slices. The reflection theta reverses the orientation of temporal links, using their inverses. Put the single twist seam on a temporal bond of H_-, with no twisted plaquette wholly within B. This can always be arranged by the above relocation. An event or test in corrected plaquette variables transforms under the relocation by evaluating the same corrected traces with the new signs: if U'_e=(-1)^{s_e} U_e and sigma'_p=sigma_p (-1)^{(ds)_p}, then sigma'_p Re U'_p=sigma_p Re U_p pointwise. In H_+ the new corrected plaquettes are just the ordinary untwisted traces. In particular a specified function of these corrected traces supported in H_+ becomes the identical function of ordinary traces on H_+ after relocation.
+
+### 2. Cauchy-Schwarz before normalization, without twisted reflection positivity
+
+Use the original unfixed link integration, with trace action weights for definiteness. The weight factors into W_B(B) W_+(B,U_+) W_-^t(B,U_-), since each elementary plaquette lies in a closed half or wholly in its common boundary. Here W_+ has no sign modifications and W_-^t contains the single twist sheet. The common boundary factors W_B are untwisted. Normalized Haar splits into independent measures on the three coordinate sets. For a real nonnegative H_+-measurable function F, put
+    A_F(B)=int W_+(B,U_+) F(B,U_+) dU_+,
+    C_t(B)=int W_-^t(B,U_-) dU_-.
+The unnormalized twisted insertion is int W_B A_F C_t dB. Cauchy-Schwarz in this common boundary integral gives
+    [Z_t E_t F]^2 <= [int W_B A_F^2 dB] [int W_B C_t^2 dB].
+The first factor is exactly Z_0 E_0[F theta F], by reflecting the second copy of the untwisted plus half, as in Stage19. The second factor is the full Wilson partition integral with the original twist sheet in H_- and its reflected sheet in H_+. These sheets are on distinct temporal bonds, with the same spatial i-seam; reflection may reverse plaquette orientation but the real trace is unchanged. The two sheets together are the coboundary described in section 1. Haar-preserving link-center substitution removes both, so this second integral equals Z_0 EXACTLY. There are no additional boundary normalization factors, and no twisted reflection-positive form has been invoked. For bounded F we have proved
+    E_t F <= eta^-1 [E_0(F theta F)]^(1/2).                (1)
+The subscript t in (1) refers to the chosen representative with its seam in H_-. For arbitrary initial seam representative the same assertion applies to a corrected-plaquette test via section 1. For a general raw H_+ function, one must specify the representative, or transform the function under relocation; it need not be invariant under seam moves.
+
+Ordinary reflection invariance of the untwisted law and Cauchy-Schwarz give the weaker but useful
+    E_t F <= eta^-1 ||F||_(L2(mu_0)).
+It extends to all nonnegative measurable F by monotone approximation. Thus for the actual marginal on H_+ (in the representative with seam in H_-), its density relative to the corresponding untwisted marginal has L2 norm at most eta^-1, by L2 duality. In particular, for a local event A,
+    Pr_t(A) <= eta^-1 sqrt(Pr_0(A intersect theta A))
+             <= eta^-1 sqrt(Pr_0(A)).
+This is one-sided local absolute continuity with a dimension-free constant at fixed eta, not global TV closeness or a reverse likelihood bound. Indeed Stage221's raw full-law separation is not contradicted. It holds for arbitrary beta, but if eta tends to zero the bound can become useless.
+
+### 3. Twisted defect orthant tails and exponential moments at fixed ratio
+
+From now on beta>=8 and use the inherited Stage53 untwisted estimates, valid on the compatible L^4 tori and subject to independent review. Write d_p^t=1-sigma_p Re U_p and
+    B_ent=1+(6+2/L^4) log 2+log(beta/8)/L,
+    d_*=768 B_ent/(7 beta), lambda=7 beta/32,
+    alpha=lambda/2, C_ent=12 B_ent+1.
+For a collection A of distinct original plaquettes all strictly inside one temporal half slab, their reflected plaquettes form a disjoint second collection. Here strictly inside means every vertex time is between the two boundary planes, so no face coincides with its reflection. Choose the seam in the other half. For arbitrary thresholds u_p in [0,2], use (1) on the orthant indicator. Stage53 applied to A and theta A gives
+    Pr_t(d_p^t>=u_p for every p in A)
+        <= min(1, eta^-1 exp[-lambda sum_(p in A)(u_p-d_*)_+]).    (2)
+There is no loss of the untwisted local exponential rate: the square root in (1) cancels the doubled number of faces. The cost eta^-1 is charged ONCE for the whole collection, not per face. In particular (2) applies to any single plaquette, because L>=8 allows a half slab strictly containing either its one or two time layers.
+
+For deterministic weights 0<=w_p<=1 on such a strictly interior A, use (1) with F=exp(alpha sum w_p d_p). Since F theta F includes disjoint face collections with the same weights, the Stage53 exponential-moment upper gives
+    E_t exp(alpha sum_(p in A) w_p d_p^t)
+        <= eta^-1 exp(C_ent sum_(p in A) w_p).             (3)
+This is a joint moment on the actual normalized twisted law. Independence of its plaquettes is not assumed.
+
+An arbitrary collection A on the whole torus need not fit inside a single half slab. Nevertheless, among all L integer time origins for a strict half, each spatial plaquette is included in L/2-1 of them and each temporal plaquette in L/2-2. The latter is at least L/4 for L>=8. Averaging the nonnegative charges (u_p-d_*)_+ over these origins selects a half containing at least one quarter of their total. The all-A orthant event implies the chosen subevent, so (2) gives the global upper
+    Pr_t(d_p^t>=u_p for all p in A)
+        <= min(1, eta^-1 exp[-(lambda/4) sum_(p in A)(u_p-d_*)_+]). (4)
+The relocation can be chosen separately for each proof of an event because all corrected defects transform together. Equations (2)-(4) are valid for every fixed eta>0 and are uniform along a sequence with eta bounded below by eta0>0. In particular the Stage89 finite-shape matching condition eta=eta0 supplies EXACTLY that normalization bound at every root, without a lower bound on beta_L or any gap assumption.
+
+### 4. A quantitative weak-field mesoscopic consequence on a twist-matched sequence
+
+Consider a sequence with L->infinity, beta->infinity, eta>=eta0>0 and B_ent bounded above by a finite constant B0. This includes any logarithmic-coupling sequence beta=Theta(log L) on which the twist ratio has such a lower, IF one independently establishes such a sequence. Do not infer this hypothesis from Stage237's DIFFERENT extreme-defect matching.
+
+Fix 0<kappa<1/2, let b=max(2,floor(beta^kappa)), and take an aligned open four-dimensional cube of b vertices per side, with b+2<=L/2. In particular this geometry holds eventually on logarithmic trajectories. Choose a deterministic threshold
+    delta_beta = sqrt(K log(beta)/beta),
+with K> (64/7)(4 kappa+1). For sufficiently large beta delta_beta<=1. There are at most 6 b^4 elementary faces wholly within the open cube. From the single-face case of (2) and the union bound,
+    Pr_t(some such p has corrected chord >delta_beta)
+        <= min(1,6 b^4 eta0^-1 exp[-7 beta delta_beta^2/64+24 B0])
+        <= 6 eta0^-1 exp(24 B0) beta^(4 kappa-7K/64).      (5)
+This tends to zero with a power stronger than beta^-1. No independence of blocks or simultaneous whole-torus good event is asserted.
+
+By relocating the temporal twist seam away from this open cube and then choosing an open tree gauge in it, the corrected holonomies in the cube become ordinary plaquette holonomies in a Haar-preserving representation. Stage18's open predecessor identity then gives on the good event
+    max_(open links) |U'_e-I| <=3 b delta_beta
+                             = O(beta^(kappa-1/2) sqrt(log beta)) ->0.  (6)
+The tree links are identity and the path bound costs at most 3(b-1) selected face chords per other link. This is a genuine weak-field chart with probability tending to one on a prescribed growing mesoscopic block in the ACTUAL twisted law, with a stated normalization condition. It is not a global gauge section or a Gaussian approximation to the conditional field distribution. Translation of a cube may entail a seam relocation; (5) is a statement about corrected plaquettes and is unaffected by that choice.
+
+There is also a simple uniform first-moment consequence at eta>=eta0. Integrating the single-face upper in (2) gives
+    E_t d_p^t <= min(2, d_*+[1+log(1/eta0)]/lambda).
+Indeed beyond d_*+log(1/eta0)/lambda the upper tail is bounded by the exponential of rate lambda, and below it use probability one. At bounded B_ent this is O(1/beta), for every face. The normalized flowed total action of Stage223 has only the crude bound E_t F_(c L^2) <= E_t S_t = O(L^4/beta) by deterministic action monotonicity. It is not O(1), so the moment and local chart results do not give a nonzero fixed-target finite-volume gradient-flow coupling or its uniform normalization. They identify a useful input for a real multiscale argument rather than prove the missing long-flow estimate.
+
+### 5. Handoff and limits
+
+New result: exact doubled-half comparison (1) and consequent joint defect and moment bounds (2)-(4) in the actual twisted law at a nonzero twist ratio. This extends the available weak-field control without assuming reflection positivity of a twisted measure. It bridges an input of Stage89's twist matching to local weak-field estimates needed for Stage223, conditional on reaching beta->infinity. The mesoscopic chart (5)-(6) grows with beta but is very small compared with L when beta is logarithmic. No step-scaling increment is derived; in particular beta_(2L)-beta_L -> (11/(3 pi^2)) log 2 is not established. The bounded-ratio assumption is automatic at twist matching roots, whereas their divergence is not known. Stage237's microscopic extreme matching neither proves this divergence nor supplies the required relation between the two scale observables.
+
+External context checked at abstract/bibliographic level: S. Chatterjee, A scaling limit of SU(2) lattice Yang-Mills-Higgs theory, Probab. Math. Phys. 7 (2026), 339–381, DOI https://doi.org/10.2140/pmp.2026.7.339, https://arxiv.org/abs/2401.10507. Its Higgs-coupled massive Gaussian scaling limit with a much faster vanishing bare coupling is not a theorem for the pure four-dimensional model in the required logarithmic regime. No result from that paper is imported in the above proof.
+
+Next acceptance target: independent fixed-shape joint twist-ratio or long-flow matching control, including actual scale divergence and a relation between finite-volume observables at successive scales. Do not count further refinements of the local weak-field chart alone as a physical-scale proof. All six global continuum gates remain open. No numerical matching, Wilson integration, full tests, independent verification or novelty claim. Inherited Stage18, Stage53 and seam geometry arguments require review.
+
+
+---
+
+## YM-239 — Growing-cell boundary-dependent Gaussian conditional integration
+
+Source: [PROOF-239.md](PROOF-239.md), blob `2864d01815ce89b083a0fa0b2fee260438c373c8` at baseline. **Candidate increment:** Constructive RG, tree gauges, Gaussian integrals and Schur complements known. Candidate: explicit normalized typical-boundary comparison under stated hypotheses, not RG itself. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 239 — Gaussian integration on growing Wilson cells with actual random boundaries
+
+Baseline f969335e28ac1225f0b550a960eae6899a48ecec. Actual one-electric-bit twisted SU(2) Wilson law of Stage238 on compatible isotropic L^4 tori, L divisible by four, beta>=8. Use aligned closed cells of side b (b+1 vertices per coordinate), b divides L and 2<=b<=L/4, with all boundary links retained as in Stage87. Assume eta=Z_twist/Z_0>=eta0>0 and the Stage238 entropy factor B_ent<=B0. Establish a joint growing-cell estimate on the actual conditional interior measure and its boundary-dependent Gaussian integral. This is stronger than a deterministic local weak-field chart: it approximates the NORMALIZED conditional Gibbs law and the local free energy for typical ACTUAL boundary data, including the Haar factor. It is not a collective infrared estimate, a control of the full retained boundary marginal, or a physical-scale RG closure theorem. Independent review required.
+
+### 1. Conditional factorization and a boundary-adapted exact tree gauge
+
+By the original Stage87 geometry the conditional law of deleted interior links given the entire retained skeleton R factors into the original closed-cell integrals. Central twist signs do not alter this geometry. The cell action S_C includes only original faces that are not entirely on the boundary; a boundary-only face is independent of every deleted coordinate. The number of interior raw links m=4b(b-1)^3 is <=4b^4; the number of ALL faces in the closed cube is 6b^2(b+1)^2<=24b^4 for b>=2.
+
+For each cell separately use a fixed Haar-preserving relocation of the temporal twist seam away from the cell, as in Stage238. This can be done because its temporal width is <=L/4. The retained boundary values are transformed by fixed signs, known from R. All corrected faces of this cell now have the ordinary Wilson form. This does not claim a single common seam-free transformation on the full torus. Local changes of variables are legitimate in each conditional integral and preserve their exact numerical values at the correspondingly transformed boundary data.
+
+Choose the following fixed spanning tree T of the closed cube. Its boundary subtree T_B spans all boundary vertices using only boundary links; take a shortest-path tree rooted at the origin on that boundary graph. Every boundary vertex has a boundary path from the origin of length <=4b: if one coordinate is zero, use a monotone coordinate path on that face; otherwise some coordinate is b, first move along it to b and then move in the remaining coordinates with that coordinate fixed. Thus T_B paths have length <=4b. To attach the interior vertices, for each triple of strictly interior coordinates (x_2,x_3,x_4), use the direction-1 chain from x_1=0 through x_1=b-1, but not the last edge to x_1=b. These chains are disjoint except for their attachments to T_B and attach exactly (b-1)^4 interior vertices. The resulting tree T has root-to-vertex paths of length <=5b.
+
+Fix the boundary gauge using its tree path products. At fixed boundary this gauge is determined before integrating any interior variable. The interior tree variables can then be removed by exactly fixing the interior tree links to I, using vertex transformations on interior vertices. As in Stage18, conditional on the original interior tree values the remaining non-tree interior links undergo fixed left/right translations, preserving independent Haar. The action is invariant under the interior gauge transformations; the tree variables integrate to one. In particular with n=m-(b-1)^4 the conditional law in the n remaining quaternion coordinates has exactly density proportional to exp(-beta S_C) against normalized Haar^n. There is no Faddeev-Popov determinant from this tree change. If desired the original raw coordinates are restored by independent Haar tree variables and inverse transformations. No global section of the torus or identification of distinct twist sectors is made.
+
+### 2. A high-probability chart in this boundary-adapted gauge
+
+Set delta=sqrt(K log(beta)/beta), with fixed K>0, and let G_C be the event that all corrected original faces of the closed cube have chord <=delta. With eta>=eta0 and B_ent<=B0, Stage238 section 3 and the union bound give
+    Pr(G_C^c) <= p := min(1,24 b^4 eta0^(-1) exp(24 B0) beta^(-7K/64)).
+This holds for every prescribed cell in the actual twisted law. No independence of G_C across cells is needed.
+
+On G_C, first use the ordinary open axial tree of Stage18 as a comparison gauge. Its predecessor chains have length <=3b, so every open cube link in that gauge differs from I by at most 3b delta. Now switch to the chosen T gauge using its root path products in the axial gauge. Each such product differs from I by <=15 b^2 delta, by unit-product telescoping along at most 5b links. Left/right multiplication gives
+    max_(all cell links) |U'_e-I| <=33 b^2 delta.
+These statements are valid for the seam-relocated fields of section1. For 33 b^2 delta<=1 the principal imaginary logs exist and have length <=2 times their chord; hence every boundary and non-tree interior log on G_C has norm <=t0=66 b^2 delta. The tree links have zero log. In particular the boundary-good event B_C, defined by all T-gauged boundary logs having norm <=t0, depends only on R and contains G_C.
+
+We will use a larger chart radius t=100000 b^6 delta, and require t<=1/2. Define A_C on B_C to be the event that every non-tree interior log has norm <=t, and define A_C empty on B_C^c. Principal logs outside their smooth domain can be assigned arbitrary measurable values at the null antipodes; these have zero conditional Haar probability. Then G_C is contained in A_C. If a(R)=Pr(A_C|R) in the exact Wilson conditional law,
+    E_R[1-a(R)]<=p.                                       (1)
+This is an averaged statement about actual boundary data, not a uniform arbitrary-boundary concentration theorem.
+
+### 3. Untruncated Gaussian with prescribed boundary, and a tail estimate
+
+For each boundary in B_C fix its T-gauged boundary logs, fix tree logs to zero, and let X in R^(3n) vary freely on the remaining interior links. Define Q(X;R)=(1/2) sum_(nonboundary p)|d_1 X_total(p)|^2, with d_1 the ordinary linear oriented curl, and X_total including the fixed boundary logs and zero tree logs. This is a quadratic function on a Euclidean affine space, not a linearization of the full torus connection in one common gauge.
+
+We need a uniform positive lower on its interior Hessian H. For any additive full cell cochain v vanishing on T the linear version of the two-tree estimate above gives
+    max_e |v_e| <=33 b^2 max_p |d_1 v(p)|.
+Indeed gauge by additive vertex potentials first to the ordinary axial tree; its predecessor relation gives max axial-gauged link <=3b max curl. The additive potentials for returning to T have norms <=15 b^2 max curl, by the T path length. This proves the claimed bound directly for arbitrary real three-component cochains; no nonlinear smallness assumption is used here. When a variation has zero boundary values, boundary-only curls vanish and the number of nonzero free links is <=4b^4. Therefore
+    ||v||_2 <=66 b^4 ||d_1 v||_2,
+    H >= (4356 b^8)^(-1) I.                              (2)
+In particular Q has a unique minimizer X_* on this fixed tree affine space.
+
+For the total field at X_*, include the boundary-only faces in its curl norm. Their contribution is fixed and hence does not affect the minimization. A trial field with zero free interior values and the specified boundary logs has every link norm <=t0, so its full curl norm is <=4 sqrt(24) b^2 t0<=20 b^2 t0. The minimizing field has no larger full curl norm. Since it vanishes on T, the linear estimate gives
+    max_e |(X_* total)_e| <=660 b^4 t0=43560 b^6 delta <t/2.
+This bound includes all possible good boundaries, not only the identity boundary. It is intentionally conservative.
+
+Let gamma_R be the untruncated Euclidean Gaussian proportional to exp(-beta Q(X;R)) dX, with mean X_* and covariance beta^(-1) H^(-1). By (2) each scalar coordinate variance is <=4356 b^8/beta. If a free quaternion log under gamma_R is outside the ball of radius t, at least one of its three scalar deviations from the mean is >t/(2 sqrt(3)). The elementary centered Gaussian tail and a union over at most 12b^4 scalar coordinates give
+    gamma_R(A_C^c) <= g := min(1,24 b^4 exp[-beta t^2/(24*4356 b^8)]).   (3)
+In (3) A_C means the same product of Euclidean log balls at this fixed good boundary. The bound is uniform on B_C. In particular it uses the true shifted Gaussian mean, not a centered Gaussian assumed appropriate to arbitrary boundary data.
+
+### 4. Control of the normalized conditional law and of its effective action
+
+Inside A_C the actual action differs from Q by <=32 p_faces t^3 using the Stage18 four-factor exponential Taylor bound, with p_faces<=24 b^4. In principal exponential coordinates the single normalized SU(2) Haar element is
+    (2 pi^2)^(-1) (sin |X|/|X|)^2 d^3 X.
+For |X|<=1/2 the absolute log of the variable factor is <=2 |X|^2, by the sine series lower and the elementary log bound near one. Multiplying over n free links therefore gives a uniform log-weight comparison on A_C:
+    exp(-epsilon) <=
+      [actual log-coordinate unnormalized density] /
+      [(2 pi^2)^(-n) exp(-beta Q(X;R))]
+      <= exp(epsilon),
+    epsilon=768 beta b^4 t^3+8 b^4 t^2.                 (4)
+The numerator uses the normalized Haar reference, including its constant. This is a total absolute action budget for an entire growing cell, not a per-link Taylor remainder.
+
+At each boundary in B_C compare the actual gauge-fixed conditional measure restricted and normalized on A_C to gamma_R restricted and normalized on the same chart. Equation (4) makes their likelihood ratio lie in [exp(-2epsilon),exp(2epsilon)]. The TV distance (supremum of event differences) is at most min(1,(exp(2epsilon)-1)/2). Removing both restrictions costs at most (1-a(R))+g. On B_C^c use any reference probability on the interior coordinate space (for example a standard centered Gaussian); the TV bound 1 is then enough since a(R)=0. Thus the mean actual conditional TV error in principal log coordinates is bounded by
+    E_R TV(pi_R,gamma_R) <= min(1,p+g+(exp(2epsilon)-1)/2).    (5)
+Here gamma_R denotes the extended reference on bad boundaries. The actual conditional measure pi_R is the pushforward of the true gauge-fixed Wilson conditional on its full principal log domain, not a measure already conditioned to be good. The comparison can be pushed forward through exponentials and restoration of independent tree coordinates if raw-link sampling is desired; this does not increase TV. The reference does not replace the actual boundary law.
+
+The same pointwise integration also gives a genuinely boundary-dependent effective free-energy approximation. In the SAME normalization as the exact conditional cell partition Z_C define
+    Z_G(R)=(2 pi^2)^(-n) (2 pi/beta)^(3n/2) (det H)^(-1/2)
+                         exp(-beta Q(X_*;R)).
+H is the real 3n-dimensional Hessian, independent of R in the chosen coordinates. This is the exact Gaussian integral by completing the square. For good boundaries (4) gives
+    exp(-epsilon) gamma_R(A_C) <= a(R) Z_C(R)/Z_G(R)
+                               <= exp(epsilon) gamma_R(A_C).
+For 0<p<1/4 and g<1/2, by (1) the set a(R)>=1-sqrt(p) has actual boundary probability >=1-sqrt(p); it is contained in B_C. On that set
+    |log Z_C(R)-log Z_G(R)| <= epsilon+2 sqrt(p)+2 g.     (6)
+The inequality follows by taking logs and using -log(1-x)<=2x for x<=1/2. This estimates the full finite-volume cell integral with actual typical boundary data, not just its Hessian at identity.
+
+To specify the effective Gaussian action, write Q=(1/2)X^T H X+X^T l(R)+q_B(R) in free coordinates. Then X_*=-H^(-1)l(R), Q_min=q_B-(1/2)l^T H^(-1)l. Thus the Gaussian effective action is the quadratic Schur complement of the full curl form with prescribed boundary logs, plus the explicit boundary-independent determinant/normalization. In the original gauge variables it is evaluated via the stated boundary tree and seam choices; the estimate does not identify this quadratic with a gauge-independent global torus chart.
+
+### 5. Growing blocks and simultaneous conditional comparisons
+
+Assume a sequence beta->infinity, L->infinity satisfying the above eta0,B0 hypotheses. For any fixed 0<kappa<1/44 choose compatible b->infinity with b<=beta^kappa, b divides L and b<=L/4. Existence of such divisors is a restriction on the sequence, not asserted for arbitrary L. Fix K with 7K/64>4kappa+2. Then p=O(beta^(4kappa-7K/64))->0, and t<=100000 beta^(6kappa-1/2) sqrt(K log beta)->0. Equation (3) tends to zero, since beta t^2/b^8 is a positive constant times b^4 K log beta. By direct substitution,
+    epsilon=O(b^22 (log beta)^(3/2)/sqrt(beta)
+               + b^16 log(beta)/beta) ->0.               (7)
+All O constants can depend on fixed K, eta0, B0 but not L or b. The condition kappa<1/44 ensures that even the FIRST, total-cell error tends to zero. The joint estimate is therefore not a fixed-b Laplace limit extrapolated to growing b. The exponent is conservative and not claimed optimal.
+
+For any deterministic family of j distinct cells with common original skeleton R, actual conditional independence is exact by Stage87. Apply the specified reference kernel independently to those cells at fixed R, keeping the SAME joint law of R. The TV distance between the resulting joint probability and the original on R and those cell coordinates is <=sum_C E_R TV(pi_R^C,gamma_R^C), by the elementary product coupling or telescoping of product probability measures followed by integration. This is <=j times the right side of (5), capped at one. Thus simultaneously growing numbers of cells can be approximated whenever j(p+g+epsilon)->0. No joint independence of R or of its good-boundary events is needed. By a union bound, (6) also holds for every one of j specified cells with probability >=1-j sqrt(p), with the sum of their free-energy errors bounded by j(epsilon+2sqrt(p)+2g) on that event.
+
+Neither comparison shows the normalized skeleton law is close to an all-Gaussian effective boundary measure. The actual skeleton contains an extensive number of cells; multiplying the small errors by (L/b)^4 need not give a small total error. Replacing the boundary law changes the weighting of bad boundaries, and a typical-boundary comparison under the original measure cannot automatically be iterated after doing that. The inter-cell correlations and transition data are still present. The cell coordinates are in different local gauges, with shared boundary values kept exact; we have not glued them into a single global low-mode Gaussian theory.
+
+### 6. Handoff and limits
+
+New result: on a compatible growing mesoscopic cell scale an actual averaged normalized Gaussian conditional comparison (5) and a high-probability boundary-dependent effective-action comparison (6), including the exact tree gauge and Haar normalization, with untruncated Gaussian tails controlled for nonzero typical boundary data. This goes beyond Stage238's local small-field event and Stage88's fixed-size identity-boundary asymptotic. It is a first controlled integration step, not a multiscale RG closure. Neither a fixed-shape divergent twist-matching sequence nor beta=Theta(log L) for such a sequence is proved; eta>=eta0 is automatic at its roots, beta divergence and bounded B_ent are additional hypotheses. At logarithmic beta the allowed cell size is only a small power of log L, not a physical-scale block.
+
+Next genuine target: control the actual induced boundary interactions between cells under a second spatial-scale integration, including relative weighting of exceptional boundaries and the transition/holonomy degrees of freedom. An all-volume normalized approximation or collective correlation estimate cannot be inferred merely from (5)-(7). Avoid refining the small power kappa as a substitute for reaching physical scales. All six global continuum gates remain open. No numerical Wilson integration, numerical tests, formal verification or independent proof review claimed. Inherited Stage18, Stage87 and Stage238 arguments remain subject to review.
+
+
+---
+
+## YM-240 — Absolute determinant loses contraction in gapped anisotropic gauge control
+
+Source: [PROOF-240.md](PROOF-240.md), blob `5282f27b4dded59f7ea8cde3d08a249363755d28` at baseline. **Candidate increment:** Exterior-square spectral identity and determinant Gram expansion known. Candidate specifically section 4's invariant plaquette test of the absolute operator, including neutral quotient. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 240 — antisymmetric two-copy transfer and a sign-loss obstruction
+
+Baseline 7cc934c50ca44bbb8c610984af5a087bdb5cfb2d. Change of research route: retain cancellations in the exterior square of the actual physical transfer rather than infer infrared contraction from local weak-field action estimates. Exact algebra for the isotropic SU(2) Wilson operator at each finite spatial torus, and a quantitative negative control for a specified anisotropic Wilson model with zero spatial coupling. Neither the exterior-power construction nor the determinant identity is a novelty claim. The new feasibility test concerns discarding the determinant sign. No weak-coupling physical gap, nonperturbative physical scale or continuum construction is proved. Independent review required.
+
+### 1. Eliminate the vacuum algebraically, not by an approximate vacuum subtraction
+
+Let T be the actual positive compact trace-class physical transfer on H=L2(X/G,m) with m the pushforward of product Haar, and kernel
+    T(U,V)=w(U) w(V) b(U,V),
+    b(U,V)=int_G exp(beta sum_e U_e dot (g.V)_e) dg.
+An optional common kinetic normalization cancels in every ratio. The genuine interacting spatial half weight w is retained. The kernel is strictly positive, its simple top eigenvalue lambda0>0 has a positive eigenfunction, and the remaining eigenvalues lambda_j are nonnegative, by Stage27. Let A_-=(I-Swap)/2 on H tensor H, and let H_- be its range. Define
+    W=(T tensor T)|H_-.
+On the orthonormal exterior products phi_i wedge phi_j=(phi_i tensor phi_j-phi_j tensor phi_i)/sqrt(2), i<j, the eigenvalues are lambda_i lambda_j. Thus
+    ||W||/||T||^2 = lambda1/lambda0.                     (1)
+At blocked time B the analogous ratio is (lambda1/lambda0)^B because exterior powers respect products. No eigenfunction of the vacuum needs to be evaluated to FORM W; normalization by the actual top eigenvalue or an equivalent ratio estimate is still essential. The positive normalized stationary transfer P is unitarily equivalent to T/lambda0, hence its exterior-square norm is the full first excited ratio.
+
+On the ordered-pair Hilbert space the zero extension of W has kernel
+    D(U,V;X,Y)/2,
+    D=T(U,X)T(V,Y)-T(U,Y)T(V,X).                       (2)
+This kernel is antisymmetric in each pair separately. It is not a Markov probability kernel. The underlying operator is positive semidefinite on H_- despite its signed entries. The factor 1/2 is required with integration over all ordered pairs; there is no further factor when acting on antisymmetric functions since the exchanged term then contributes the same integral as the direct term. A different convention using one representative of each unordered pair must change the reference measure and kernel together.
+
+For the centered neutral excitation above the true vacuum, use H_0, the even-under-all-spatial-center-seams subspace, and take exterior square OF H_0 (equivalently of its neutral quotient transfer). This is not the same as projecting H_- only onto simultaneous total even parity: that latter space includes pairs from the same odd sector. For the entire physical mass gap retain the full H_-.
+
+### 2. Exact determinant Gram expansion using actual gauge-integrated loop features
+
+Use Stage200's absolutely convergent kinetic kernel expansion
+    b(U,X)=sum_L W_L F_L(U) F_L(X),
+    W_L>=0, |F_L|<=1, sum_L W_L=b(I,I)<infinity.
+Each feature F_L is the product of scalar traces of the actual strand circuits, with its definite center character. Define t_L(U)=sqrt(W_L) w(U) F_L(U). Thus T=sum_L |t_L><t_L|, with trace-norm convergence since sum ||t_L||^2<=||w||_infinity^2 sum W_L<infinity at each fixed lattice.
+
+Fix any ordering of the countable strand configurations. Direct expansion and antisymmetry give
+    D(U,V;X,Y)
+      = sum_(L<M) [t_L(U)t_M(V)-t_M(U)t_L(V)]
+                  [t_L(X)t_M(Y)-t_M(X)t_L(Y)].           (3)
+In particular the entire diagonal L=M cancels BEFORE any bound is taken. Proportional feature pairs contribute exactly zero as well. If the two trace products share a common factor G, their antisymmetric bracket in unweighted features factors as G(U)G(V) times the antisymmetric bracket of the remaining products. This is an exact algebraic simplification, not a claim that disjoint remaining loops are independent or that all common factors can be dropped.
+
+Equation (3) is absolutely convergent at fixed volume by the feature bound and the finite sum of W_L. With normalized wedges t_L wedge t_M, (2)-(3) give W as the positive Gram sum of these wedge features. In the neutral-only version first discard every feature with nontrivial character by the orthogonal projection in H, THEN form wedges. The representation still keeps the interacting w and the correct normalization from (1). Loop features are signed; neither (3) nor the positive Gram coefficients define a positive conditional loop probability for the two-copy endpoint kernel.
+
+The Gram representation supplies a way to perform cancellations algebraically prior to estimates. It does NOT supply an upper on (1). For example bounding each bracket in absolute value by 2 times the product of the feature sup norms can lose all cancellation. The following control establishes that even a much stronger procedure, using the exact absolute value AFTER summing the determinant, fails to yield a uniform contraction in a genuine gapped gauge-invariant Wilson example.
+
+### 3. Meaning of the absolute determinant operator
+
+On the actual stationary physical L2(mu) take the ground-state normalized P with symmetric Markov density p(x,u) relative to mu, at any fixed finite spatial lattice and finite coupling. Define on the full ordered pair space
+    A((x,y),(u,v))=|p(x,u)p(y,v)-p(x,v)p(y,u)|/2.
+This is a nonnegative symmetric kernel invariant under each pair swap, hence it preserves the symmetric subspace and annihilates the antisymmetric subspace. Every row integral is <=1 by the triangle inequality and the Markov normalization. By symmetry and the elementary Schur bound its operator norm on pair L2 is <=1. For antisymmetric f the signed exterior-square kernel satisfies |W_normalized f|<=A |f|, so it is a candidate upper comparison.
+
+Define two probability laws of four ordered physical orbit variables:
+    d nu=p(x,u)p(y,v) d mu(x)d mu(y)d mu(u)d mu(v),
+    d nu_cross=p(x,v)p(y,u) d mu(x)d mu(y)d mu(u)d mu(v).
+They are the correct and crossed pairings of two independent stationary transitions. By direct integration, with TV defined as supremum over events,
+    <1,A 1> = TV(nu,nu_cross) <= ||A|| <=1.              (4)
+The constant test here belongs to the symmetric space of A; it is NOT an antisymmetric physical excitation. In the signed operator the same test is annihilated exactly. Thus if the pairing labels can be inferred from extensive endpoint data, even a correct absolute-value comparison loses its uniform contraction. This is a global norm statement rather than just a worst-exterior cross-ratio obstruction of Stage229.
+
+### 4. An exact gapped gauge-invariant control: zero spatial Wilson coupling
+
+Use the actual ANISOTROPIC Wilson model with beta_s=0 and fixed beta_t>0, spatial periods even and >=4, as allowed in Stage43. The unprojected raw transfer is the independent product of the normalized one-link convolutions
+    k(q)=exp(beta_t Re q)/z(beta_t),
+    z(beta_t)=int exp(beta_t Re q)dHaar(q).
+Its top eigenfunction is constant and stationary raw measure is product Haar. The physical transfer is its restriction to vertex-gauge-invariant functions, equivalently the gauge-projected orbit transition. Raw stationary endpoint pairs push forward to that physical pair law, since the transfer commutes with the spatial gauge projection. This is an actual anisotropic lattice gauge model, NOT the isotropic four-dimensional weak-coupling trajectory.
+
+The one-link convolution is positive semidefinite (the original exponential dot-product Gram kernel) and has a constant minorant e^(-2 beta_t), since its unnormalized kernel is >=e^(-beta_t) and its normalization <=e^(beta_t). On centered one-link functions its norm is therefore at most q=1-e^(-2 beta_t)<1: subtract the minorant, divide by the remaining mass to obtain a symmetric Markov contraction. The tensor product splits according to which factors are constant and which are centered, so the complete raw excited norm is <=q INDEPENDENTLY of the number of spatial links. Its physical invariant restriction has the same upper, as does the centered neutral restriction. In particular (1) is <=q for every volume in this model. A positive dimensionless spectral gap is proved for this control without appealing to the unsolved continuum theory.
+
+Choose a family of m vertex-disjoint elementary spatial plaquettes, for example (1,2)-oriented faces with bases all coordinates even. There are m=V_s/8 such faces. They are edge-disjoint as well, including on periodic seams. Let F_j(X)=Re U_(p_j)(X). These are actual gauge-invariant, center-even observables. Each is centered under raw product Haar, with variance 1/4, since the product of four independent Haar link variables is Haar on S^3.
+
+Put r=E_k Re q in (0,1). Its positivity follows by pairing positive and negative scalar coordinates in the strictly positive tilt, and its strict upper from full support. The fundamental quaternion mean under each one-link convolution conditional on its initial link is r times that initial quaternion. Independence of all four links' raw transitions and real multilinearity of the ordered quaternion product (inversion is conjugation on the unit group) yield exactly
+    P F_j=r^4 F_j,    E F_j(X) F_j(U)=r^4/4.
+This is an equality on the physical orbit space because F_j is gauge invariant. It also provides explicit nonzero physical excited modes in the neutral sector. There is no assumption of independence of arbitrary orbit coordinates; the listed plaquette trace pairs are independent because they use disjoint raw links in the product kinetic path.
+
+Under nu of section 3 use the statistic
+    Z_j=[F_j(x)-F_j(y)] [F_j(u)-F_j(v)],
+    S_m=sum_(j=1)^m Z_j.
+The Z_j are independent across the specified faces under the actual raw product path, and their joint distribution is the same after passage to the physical or even quotient because all are invariant. They lie in [-4,4]. Independence of the two replicas and the covariance above give E_nu Z_j=r^4/2. Under nu_cross the joint law is that of their negatives. Hence Var(S_m)<=16 m in both laws and Chebyshev gives
+    Pr_nu(S_m<=0)<=64/(m r^8),
+    Pr_nu_cross(S_m>0)<=64/(m r^8).
+The same event S_m>0 tests (4) and proves
+    1 >= ||A|| >= [1-128/(m r^8)]_+ -> 1.                (5)
+All limits in (5) are at fixed positive beta_t with spatial volume tending to infinity. At beta_t=0 the statistic has zero signal and the claim is not made. If restricting to the neutral quotient first, the identical proof applies because the observations F_j are center even and its stationary two-copy law is the corresponding pushforward. At any fixed integer blocked time B>=1, replacing P by P^B replaces r by r^B in the preceding moment argument and the same large-volume limit holds, while the actual exterior-square norm is <=q^B.
+
+Thus replacing the determinant by its modulus cannot prove a volume-uniform strict contraction by its ordinary L2 operator norm, even at any fixed blocked time in this explicitly gapped model. This obstruction is not a claim that every cancellation-preserving comparison fails or that the absolute operator has norm one in the isotropic model. It is a precise negative control for the proposed sign-free route, using physical invariant observables, rather than a toy nonphysical tensor-product Hilbert space. In fact the effect persists after quotienting all center symmetries.
+
+### 5. Handoff and next genuine acceptance target
+
+The exterior-square identity (1) and the exact loop determinant (3) are a new organizing route within this repository, not a new general algebraic theorem. The actual anisotropic control (5) explains why simply discarding the determinant sign, even AFTER the two terms are subtracted, is not a viable volume-uniform method. Retain the signed antisymmetric space throughout. A further step should find a specific cancellation-preserving local or multiscale representation and independently estimate it, with the original spatial interaction w included. In particular test any claimed coercivity mechanism against a free massless Abelian field with arbitrarily small nonzero Fourier frequency, and against the explicitly gapped control above. Do not equate any finite-volume eigenvalue identity with a positive mass estimate. Unknown vacuum eigenfunction subtraction is avoided by the ratio but unknown normalization and the physical scale are not solved. No claim that this research direction is unprecedented is justified without a separate literature audit. No six global continuum gates are closed. No numerical Wilson integration, full tests, independent proof verification, or mass-gap theorem claimed.
+
+
+---
+
+## YM-241 — Actual non-Abelian three-plaquette order-difference Rayleigh deficit
+
+Source: [PROOF-241.md](PROOF-241.md), blob `02b83ffc36ebf864a96f5df817db0c6126c9a32c` at baseline. **Candidate increment:** Quaternion triple product known. Candidate: conditional private-link and true Wilson Rayleigh estimate; not full mass gap. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 241 — a purely non-Abelian ordered-loop difference and its physical transfer deficit
+
+Baseline e67205579ed6a9a756c637303c8afc8ceae82bf8. Actual isotropic SU(2) Wilson theory on finite spatial tori with periods divisible by four, beta>=8, stationary restored Euclidean path and actual normalized positive physical transfer P. Test a specific cancellation-sensitive probe of the exterior square of Stage240, using a local non-Abelian order difference of closed walks. Prove a matching-order upper on its variance and lower on its transfer deficit at weak coupling under bounded inherited entropy. This is an actual Rayleigh estimate for a specified neutral observable, not an all-state gap or a common asymptotic correlation rate. No novelty or independent review claim.
+
+### 1. A local ordered-loop difference that is identically zero for Abelian holonomies
+
+At a fixed spatial vertex o choose the three positively oriented spatial plaquettes based there, in planes (1,2), (1,3), (2,3). Denote their based holonomies by A,B,C. Write their unit quaternion coordinates as (a,u), (b,v), (c,w) with u,v,w in R^3. Let s(q)=Re q, and define the real observable
+    X=s(ABC)-s(ACB)=-2 u dot (v cross w).                 (1)
+The sign follows from the imaginary part of BC-CB being 2 v cross w and its scalar part being zero. Both trace terms are actual spatial single closed walks, based at o, including repeated links where the faces touch. They have trivial center seam characters. Hence X is gauge invariant and center even. It changes sign under reversal of the order of the last two holonomies. For ANY Abelian group with a character-based scalar trace, ABC=ACB and the analogous difference vanishes exactly. This is an algebraic control, not a Maxwell spectral-gap test: a probe that vanishes identically in an Abelian model gives no information about that model's other excitations.
+
+Use the actual stationary spatial law mu and f=X-E_mu X. In the normalized exterior square of P, the unit-vacuum wedge 1 wedge f has norm ||f||, with the convention of Stage240, and
+    <1 wedge f, (I-exterior^2 P)(1 wedge f)>
+       = <f,(I-P) f>.                                    (2)
+This follows from P1=1 and <1,f>=0, not from an explicit vacuum wavefunction approximation. Thus a physical transfer Rayleigh estimate for this signed probe is also an antisymmetric two-copy Rayleigh estimate. The two-loop difference is not a positive mixture of those traces. It is not asserted that the full exterior-square Gram operator splits into this probe and an independently controlled complement.
+
+### 2. Three independent private plaquette variables in the actual stationary path
+
+Fix the full restored time window [-1,1], including both complete neighboring spatial slices and the temporal links. At time zero leave free exactly the following three positively oriented spatial links, using coordinates relative to o:
+    e_A: direction 1 at (0,1,0);
+    e_B: direction 3 at (1,0,0);
+    e_C: direction 2 at (0,0,1).
+Each occurs exactly once in its respective plaquette A, B or C and not in the other two. No two share a spatial elementary plaquette: the pair of orientations (1,3) has different coordinate 2, the pair (3,2) different coordinate 1, and the pair (2,1) different coordinate 3. Periods >=4 exclude seam identifications in these checks. The selected links are on the same spatial slice and in distinct spatial positions, so no temporal plaquette has two selected links either.
+
+Call Z the complete exterior of these three variables in the stated window. The Stage35 endpoint vacuum factors are fixed. The original Wilson density conditional on Z factors into three independent tilted Haar laws on the free unit quaternions, with field magnitude H<=6 beta for each (four spatial and two temporal original incident faces). The map from each free quaternion to its based plaquette holonomy is an orthogonal transformation of R^4 restricted to S^3, since all other factors are fixed and inversion on S^3 is quaternion conjugation. Thus A,B,C themselves are conditionally independent tilted Haar variables with transformed fields of magnitude <=6 beta. This is an exact conditional fact in the interacting isotropic measure, not a product approximation of the stationary law.
+
+### 3. Typical exterior gives a tangential covariance of order 1/beta in all imaginary directions
+
+Use the stationary entropy factor of Stage53
+    B_ent=1+6 log 2+(1/4) sum_i L_i^(-1) log(beta/8),
+    lambda=7 beta/32, d_*=768 B_ent/(7 beta),
+    C=(768 B_ent+32)/7.
+Stage53's one-face tail yields E_mu d_p<=min(2,C/beta) by integrating the upper exp[-lambda(u-d_*)_+]. Here d_p=1-s(U_p). The mixed orthant bound also gives, for distinct p_i,
+    E_mu prod_i d_(p_i) <= (C/beta)^(number of p_i).       (3)
+Indeed integrate the joint upper orthant probability over the product of nonnegative thresholds, or compare with independent d_*+Exp(lambda) variables as in Stage53. The bounds require the inherited reflection-positive tile and stationary-limit argument, subject to independent review. There is no assumption of independence of the true three plaquette defects.
+
+For one transformed tilted-Haar law conditional on Z, write the field direction as m in S^3 and its magnitude as H, choosing m=I when H=0. Its mean is r(H)m, with 0<=r(H)<=1 by rotation symmetry and positive tilt. If m_0<1/2, then the conditional mean of d_p=1-s(q) is >=1/2. By total expectation the probability of this bad exterior for a specified plaquette is <=2 C/beta. Define G to be the exterior event m_0>=1/2 for all three transformed fields. Union gives
+    Pr(G)>= [1-6 C/beta]_+.                              (4)
+
+We need the covariance lower in the imaginary R^3 components, not just the general radial lower of order beta^-2. Stage221 proves that for H<=1 the full ambient covariance is >=I/36 by density domination relative to Haar. For H>=1, the three covariance eigenvalues tangent to the field direction m are >=1/(200 H): in rotated scalar coordinates x, the interval Y=H(1-x) in [3/4,1] has probability >=1/50 by Stage220, so E(1-x^2)/3>=1/(200 H). By rotational invariance the radial and tangential eigenspaces are orthogonal; the radial covariance is nonnegative. For any vector z in the imaginary R^3 subspace, regarding it as (0,z) in R^4,
+    |Proj_(m perpendicular) (0,z)|²
+       =|z|²-[(0,z) dot m]^2 >= m_0² |z|².
+Thus at every exterior in G, the covariance matrices of u,v,w conditional on Z each satisfy
+    Cov(u|Z), Cov(v|Z), Cov(w|Z) >= c_beta I_3,
+    c_beta=1/(4800 beta).                                (5)
+For H>=1 use m_0²>=1/4 and H<=6 beta; for H<=1 use 1/36>=c_beta. This is an estimate on an actual random exterior at the given microscopic location. No globally chosen color gauge or independence between exterior fields is needed. The good-exterior event is invariant under gauge conjugation at the common base (scalar field-direction coordinate is unchanged), though the proof only needs measurability in Z.
+
+### 4. A genuinely non-Abelian variance lower and normalized Rayleigh upper on the correlation
+
+At fixed good Z, decompose the three independent imaginary vectors into their conditional means and centered innovations u',v',w'. Expand the determinant u dot(v cross w) by multilinearity. Terms involving different subsets of centered innovations are mutually orthogonal in conditional L2 after subtracting the constant term: at least one centered independent vector occurs only in one of the two terms, giving zero cross expectation. Hence
+    Var(X|Z) >= 4 E[(u' dot(v' cross w'))²|Z].
+Writing epsilon_ijk for the Levi-Civita tensor, the last expectation without 4 is its contraction with the tensor product of the three conditional covariance matrices. By (5) and positivity under tensor products, that tensor product is >=c_beta³ I. Since sum_ijk epsilon_ijk²=6,
+    Var(X|Z)>=24 c_beta³ on G.
+Averaging and using (4) yields
+    E Var(X|Z) >= 24 c_beta³ [1-6 C/beta]_+.              (6)
+For an upper in the actual stationary law, |Im q|²=1-s(q)²<=2 d_p, and the squared scalar triple product is at most |u|²|v|²|w|². Apply (3):
+    ||f||²=Var_mu X <= E_mu X² <=32 (C/beta)³.            (7)
+Equation (6) also lower-bounds Var_mu X. Therefore if B_ent is bounded by an absolute B0 and beta is sufficiently large, the variance of the non-Abelian difference is of order beta^-3 with strictly positive volume-independent comparison constants. This excludes the possibility that its apparent order-sensitive signal is identically absent in the actual SU(2) law. No Gaussian approximation or assumption that the three means vanish is used.
+
+The actual physical neighboring slice X_1 (here X_1 denotes the full configuration orbit, not the scalar probe X) is Z-measurable. Conditional variance minimization and the reversible physical Markov path give
+    E Var(X|Z) <= E Var(f(X_0)|X_1)
+                = <f,(I-P²) f> <= 2 <f,(I-P) f>.        (8)
+The last step uses positivity and contraction of P by spectral calculus. Combining (6)-(8) proves, whenever f is nonzero and beta>6 C,
+    <f,(I-P) f>/||f||² >= delta_beta,
+    delta_beta=(3/(8*4800³*C³)) [1-6 C/beta].             (9)
+This is independent of the total spatial volume except for the explicit inherited entropy factor. Along any sequence with B_ent<=B0 and beta->infinity it is bounded below by
+    delta_0=3/(16*4800³*C0³)>0,
+    C0=(768 B0+32)/7,
+for beta>=12 C0. In particular beta=O(log L_min) has bounded entropy, IF such a proposed trajectory is chosen; no physical scale theorem is invoked.
+
+In terms of the normalized exterior-square operator, (2) gives the same positive Rayleigh deficit for the corresponding normalized antisymmetric state. If nu_f denotes the spectral probability of the centered unit probe f/||f|| for P, then integral (1-r) dnu_f>=delta_0. It follows, for example, that nu_f([0,1-delta_0/2])>=delta_0/2: on the complement the deficit is at most delta_0/2, and everywhere it is at most one. Thus this particular local order-difference probe has a definite fraction of its spectral weight outside the band of ratios extremely close to one. The bound can equivalently be stated on the vacuum-wedge subspace. This is NOT a lower bound for every component of that probe, its lowest spectral energy, or the centered operator norm. A tiny overlap with an arbitrarily slow collective mode can still dominate its long-time autocorrelation.
+
+### 5. Handoff and next genuine acceptance target
+
+The new estimate (9) is for an actual purely non-Abelian order-difference insertion, with exact conditional independence of three private plaquette links, uniform imaginary covariance on actual good exteriors, and matching variance order from inherited Wilson tails. It is an independent Rayleigh estimate, not just the exterior-square algebra of Stage240. It demonstrates a local noncommutative fluctuation with appreciable microscopic transfer deficit. It does NOT prove that noncommutative fluctuations collectively remove all low physical modes; in particular this one local observable need not span the neutral sector. It is also not a scientific novelty claim, and the elementary triple-product identity itself is standard.
+
+The next useful direction is to test whether a whole class of cancellation-sensitive probes can be controlled by a *relative collective* form that also captures all remaining physical states, or to identify an exact obstruction to such completeness. Do not iterate individual local Rayleigh estimates or use them as a common long-time exponential rate. A genuine Abelian massless comparison must still test the full claimed contraction mechanism, not only the vanishing of (1). The interacting isotropic physical transfer normalization, independent physical scale, collective spectral upper, continuum reconstruction, and all-group extension remain unresolved. All six global continuum gates remain open. No numerical Wilson integrations, numerical tests, formal verification or independent proof review claimed; the Stage53, Stage35 and Stage221 analytic inputs require review.
+
+
+---
+
+## YM-242 — Natural-scale small-ball and approximate division on physical bands
+
+Source: [PROOF-242.md](PROOF-242.md), blob `54bee5b5b0cbe148ea0248d60dfa00170ad41f6e` at baseline. **Candidate increment:** Trace multiplication identities and dense ideals known. Candidate specifically sections 2–4: all-exterior tilted S3 projection and physical-band conditioning. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 242 — completeness of signed order differences and quantitative division on physical bands
+
+Baseline 314433b9d8406a8adeacb3d0aed500b55a605373. Actual finite spatial SU(2) Wilson theory with spatial periods >=4, beta>=0, stationary restored Euclidean path of Stage35 and normalized positive physical transfer P. Use the three specific plaquette anchors A,B,C and their private links of Stage241. Establish qualitative density of a class of signed order differences, and an all-exterior small-ball bound at the natural beta^(-3/2) scale of their anchor. The latter gives a uniform approximate division on the entire physical spectral band, including the neutral sector. This is a completeness and conditioning result, NOT a collective transfer contraction. No novelty or independent review claim.
+
+### 1. Exact multiplication identity and qualitative completeness
+
+For based holonomies of arbitrary closed walks define
+    D(Q,B,C)=s(Q B C)-s(Q C B),   s=Re.
+Let d=D(A,B,C), with the three elementary anchors of Stage241. In SU(2), W+W^(-1)=2s(W) I. Linearity in the first quaternion argument gives the EXACT identity
+    s(W) D(Q,B,C)
+       = [D(Q W,B,C)+D(Q W^(-1),B,C)]/2.                (1)
+The walks are all based at the common root o; an arbitrary closed walk at another base can be transported to o along a fixed path and its inverse, preserving its scalar trace. Products and inverses here are concatenations and reversals of actual walks, not a local approximation to the connection.
+
+Iterating (1), the product of d with ANY polynomial in closed-walk traces belongs to the linear span of signed differences D(Q,B,C) with the two anchors B,C fixed. If a trace monomial has total spatial center character chi, all terms generated have that character, because A,B,C are contractible plaquettes, and inversion does not change parity. In particular for the neutral restriction, take the even trace polynomial algebra (obtained by center averaging) and all resulting Q are even. This is a linear span result; it is not merely an algebra generated by differences.
+
+The actual physical stationary measure mu=h^2 dm has full support and a bounded positive density relative to the compact orbit Haar reference at each fixed cutoff. More directly, by Stage241 the conditional distribution of the three anchored plaquette quaternions given the complete exterior of their three private links in a restored [-1,1] window is a product of strictly positive tilted Haar laws. For Haar quaternions the imaginary parts have continuous three-dimensional densities in the open unit ball (the boundary and the zero vector are null). Independently sampling three such vectors, the first is nonzero almost surely, the second is nonparallel almost surely, and the third is outside their span almost surely. Therefore d=-2 det(Im A,Im B,Im C) is nonzero almost surely in the actual conditional law, and hence in mu. This argument works at beta=0 as well.
+
+Let V_chi be the closed physical L2 sector of center character chi, and let S_chi be the trace polynomials of that character. Stage23 gives density of trace polynomials, and bounded sector projection gives density of S_chi in V_chi. Multiplication by the bounded real neutral d preserves V_chi. If f in V_chi is orthogonal to d S_chi, then d f is orthogonal to all S_chi, hence d f=0 and f=0. Thus d S_chi is dense in V_chi. By (1), signed differences span a dense subspace in EVERY sector. Centering in the neutral sector preserves density in its vacuum-orthogonal part. In particular, despite the purely Abelian vanishing of every D, their centered SU(2) counterparts are qualitatively complete at fixed cutoff. No conclusion that the specific local Stage241 probes by themselves span a dense family follows; Q here can wind or have arbitrarily large length and repeated edges.
+
+Completeness alone gives no uniform rate of decay. The inverse multiplier 1/d is unbounded, and the individual terms of a long-word expansion may have very different transfer spectral weights. We next address a quantitative part of that conditioning problem.
+
+### 2. Uniform projection small balls for a tilted S^3 law
+
+Use normalized Haar on S^3. Let nu_h(dq) be proportional to exp(h dot q) dHaar(q), H=|h|. Put N=1+H. For ANY fixed real k-plane E in R^4, k=1 or 2, the projected coordinate z=Proj_E q has Haar density
+    (2/pi) sqrt(1-|z|^2)  (k=1),
+    1/pi                       (k=2)
+on the unit ball of E. This follows by the sphere area formula, or by normalizing four independent Gaussians and using the beta distribution of the squared projected length. Conditional on z, the remaining component is uniform on the sphere of radius R=sqrt(1-|z|^2) in E^perp. Each Haar projected density is <=1. By Stage18's Haar cap lower, restricting the tilt normalization to a chord cap of radius N^(-1/2) around a mode gives
+    Z(h)>=exp(H-1/2)/(8 N^(3/2)),
+so Z(h)^(-1)<=16 N^(3/2) exp(-H).
+
+Let a=|Proj_E h| and b=|Proj_(E^perp) h|. The tilted projected density is at most the Haar projected density times
+    Z(h)^(-1) exp(a|z|) J_(3-k)(bR),
+where J_j(t)=E_(uniform S^j) exp(t omega_1).
+For j=2, J_2(t)=sinh(t)/t, with its continuous value at zero, and J_2(t)<=2 exp(t)/(1+t).
+For j=1, integrate the angle on [-pi,pi]. The bound 1-cos theta>=2 theta^2/pi^2 gives
+    J_1(t)<=exp(t) min(1, sqrt(pi)/(2 sqrt(2t))) <=2 exp(t)/(1+t)^(1/2)
+for t>0, with the same bound at zero by continuity. (The first constant is obtained by the full Gaussian line integral divided by 2 pi.) Thus, writing j=3-k, on |z|<=1/2 the tilted density is at most
+    32 N^(3/2) exp(a|z|+b R-H)/(1+bR)^(j/2).             (2)
+If b>=H/2, use R>=3/4 and Cauchy-Schwarz a|z|+bR<=H. Then 1+bR >=(3/8)N and (2) is <=96 N^(k/2).
+If b<H/2 and H>0, put x=|z|<=1/2, y=b/H<1/2. Then a|z|+bR = H[sqrt(1-y^2) x + y sqrt(1-x^2)] <=H sqrt(3)/2. To see the upper, write x=sin theta and y=sin phi with theta,phi in [0,pi/6]; the bracket is sin(theta+phi)<=sqrt(3)/2. Since sqrt(3)/2<7/8, the exponential in (2) is <=exp(-H/8). Drop the denominator and use N^(j/2) exp(-H/8)<=N exp(-H/8)<=8. This gives an upper 256 N^(k/2). H=0 is already covered by the first case.
+
+It follows for every t>0, with no restriction on direction h or E, that
+    Pr_(nu_h)(|Proj_E q|<=t) <= min(1,600 sqrt(N) t),   k=1,
+    Pr_(nu_h)(|Proj_E q|<=t) <= min(1,1200 N t^2),      k=2.    (3)
+For t<=1/2 integrate the density bound 300 N^(k/2) over a line interval or disk (pi<4); for t>1/2 use probability <=1. No Gaussian approximation of the tilted law was used. In particular a projected 2-plane radius R2 has
+    E_(nu_h) R2^(-1) <= 2 sqrt(1200 N),                 (4)
+by the layer-cake integral int_0^infty Pr(R2<1/u) du, splitting at sqrt(1200 N). All projected zero sets are null by absolute continuity. The same inverse-moment bound holds for the full imaginary-vector norm, which dominates the norm of projection onto any fixed imaginary 2-plane.
+
+### 3. Natural-scale small-ball bound for the actual anchor
+
+Use the exact three private-link conditional product of Stage241. Denote the full exterior by Z and the independent conditional imaginary vectors by u,v,w. Their quaternions have transformed tilt magnitudes <=6 beta. Put M=1+6 beta, and use (3)-(4) with N<=M.
+
+Except on null sets define r1=|u| and r2=|Proj_(u perpendicular in R^3) v|. If n=(u cross v)/|u cross v|, then
+    |d|=2 r1 r2 |n dot w|.
+At fixed Z,u,v, the remaining quaternion is independent and its projection onto the real one-plane spanned by (0,n) obeys (3). For any epsilon>0,
+    Pr(|d|<=epsilon | Z,u,v)
+       <= 300 sqrt(M) epsilon/(r1 r2).
+By (4), first condition on u and average 1/r2, using its imaginary 2-plane determined by u and independence of the second quaternion given Z. Then average 1/r1. Each inverse-moment upper is 2 sqrt(1200 M). Consequently
+    Pr(|d|<=epsilon | Z)
+       <= min(1,1440000 M^(3/2) epsilon).               (5)
+This is uniform in the WHOLE exterior, in all spatial volumes, and in beta>=0. In particular it works without Stage53's entropy bounds or a weak-field alignment event. It addresses precisely the natural scale suggested by the Stage241 variance result, rather than a much smaller artificial cutoff. Constants are conservative.
+
+Write the rescaled real neutral anchor
+    D_beta = (1+6 beta)^(3/2) d,
+    C_tau={|D_beta|<=tau}.
+Then for every tau>0
+    Pr(C_tau | Z) <= p_tau=min(1,1440000 tau).
+The same bound holds given either complete adjacent spatial slice by conditional averaging. No independence of different spatial anchors is required. This is a uniform entry bound for an event of one actual physical slice, not a vacuum-only rarity statement.
+
+### 4. All-band conditioning and approximate division
+
+Let P be the actual normalized positive physical transfer on L2(mu), E_r=1_[r,1](P), 0<r<=1, and Q_tau multiplication by 1_(C_tau). From (5) and the stationary path,
+    P 1_(C_tau) <= p_tau
+almost everywhere, since the neighboring complete physical orbit is Z-measurable. The positive selfadjoint compression Q_tau P Q_tau has norm <=p_tau: by symmetry of the stationary transition and 2|fg|<=|f|^2+|g|^2 its quadratic form on functions supported on C_tau is bounded by p_tau times their squared norm. Spectral calculus gives P>=r E_r. Compressing and using the projection norm identity yields
+    ||Q_tau E_r||^2 <= min(1,p_tau/r).                  (6)
+The estimate applies to arbitrary superpositions in the band, including each center sector; it is not an assumption of existence of any light centered state. In physical units r=exp(-a E) for the band of energies <=E with independently chosen spacing a.
+
+Given f in the range of E_r, define the neutral-preserving division operator by
+    g = 1_(|D_beta|>tau) f / D_beta.
+It has
+    ||g|| <= tau^(-1)||f||,
+    ||f-D_beta g||^2 <= min(1,p_tau/r)||f||^2.            (7)
+For any fixed r bounded away from zero, a prescribed accuracy is therefore obtained with a tau independent of beta and spatial volume. The bound is on the norm of the divided function g, NOT on its energy, spatial locality, degree of a trace-polynomial approximation, or the number of loops required. The divided function can have arbitrarily high energy. For a centered neutral f, centering D_beta g does not increase the approximation error, since orthogonal projection to the centered subspace is contractive.
+
+Combining (1) with density, the g in (7) can at each finite cutoff be approximated arbitrarily closely in L2 by trace polynomials of its center character. The multiplier D_beta is bounded at each fixed beta, so the resulting rescaled signed differences approximate f to the error in (7) plus an arbitrarily small extra term. This is quantitative conditioning of the division by the anchor and qualitative completeness of the signed family. There is NO uniform cost bound for that polynomial approximation as beta or volume grow.
+
+### 5. Handoff and next genuine acceptance target
+
+The proposed completeness test has a positive answer for the full long-word signed family, rather than only local triples. The anchor need not have an arbitrarily bad inverse on the physical band after rescaling: (5)-(7) provide a uniform small-ball and approximate division result. This is an independent estimate on the actual SU(2) stationary law, not a finite list of trial states. It is not a collective energy inequality. In particular the Stage241 Rayleigh bound for the single local anchor cannot be multiplied by arbitrary g or promoted to the entire dense span: g can be correlated with d and cancel its fluctuations. Centering and an algebraic identity do not fix that issue.
+
+Next step: investigate a cancellation-preserving transfer estimate for the weighted signed family that controls linear combinations in their actual norm, with a mechanism surviving division and not requiring a preexisting collective gap. Test any proposed estimate against free Maxwell and the gapped anisotropic control of Stage240. Do not iterate density statements or individual local Rayleigh bounds as mass-gap progress. The scale, collective contraction, continuum reconstruction, and all-group gates remain open (all six global gates). No numerical integration, full tests, independent verification or scientific novelty claim. Inherited Stage23/35/241 geometry and the cap lower of Stage18 remain subject to review.
+
+
+---
+
+## YM-243 — Restricted multiplication obstruction and Maxwell negative control
+
+Source: [PROOF-243.md](PROOF-243.md), blob `a4cf4167bcfecc64904be33c48071c4db428e151` at baseline. **Candidate increment:** Free oscillator spectrum and Gaussian bridge are known. Candidate specifically sections 1–2 and the combination in section 3; not a novel Maxwell spectrum. **Prior art:** open. **Independent proof review:** open.
+
+## Stage 243 — restricted anchor multiplication obstruction and massless Maxwell control
+
+Baseline acd50ffd40def5e4955b7ae238f6833ec19a8c6e. Actual isotropic SU(2) stationary physical Wilson transfer P, spatial periods divisible by four, beta>=8, with the three private plaquette links and rescaled neutral ordered-loop anchor D_beta of Stages241–242. Prove a quantitative obstruction to approximating any sufficiently low-band physical state by the anchor times an exterior-measurable coefficient, even after vacuum subtraction. Then give an exact massless noncompact free Maxwell control showing why the abstract combination of high-energy anchor, dense weighted family and well-conditioned band division alone does not imply a gap. The latter uses an auxiliary determinant of independent fast physical modes, NOT an Abelian holonomy order difference. No continuum mass gap or scientific novelty claim.
+
+### 1. Band-weighted control of the conditional anchor moments
+
+Use the restored stationary window [-1,1]. Let Z reveal everything except the three private central spatial links of Stage241; conditional on Z the three based plaquette quaternions A,B,C are independent tilted Haar with field magnitudes <=6 beta. Write d_i=1-s(A_i) for their three defects, m_i(Z)=E[d_i|Z], and D=D_beta=(1+6 beta)^(3/2)[s(ABC)-s(ACB)]. All conditional statements refer to the actual Wilson law. The full physical orbits X_1 and X_-1 of the two neighboring slices are Z-measurable.
+
+Suppose B_ent<=B0 with B_ent the stationary entropy of Stage61. Let E_r=1_[r,1](P), and f be a unit vector in its range. Set f_t=f(X_t) and q=<f,(I-P)f><=1-r. For the result below assume beta(1-r)<=1. At beta>=8 this implies -log r<=1. Stage61's actual band exponential moment for each specified spatial plaquette and B=1 implies, by Jensen,
+    E[d_i |f_0|^2] <= C1/beta,
+    C1=(64/7)(12 B0+2).
+The spectral band parameter used here is the dimensionless -log r, not an assumed physical energy scale. The exact temporal increment is E|f_1-f_0|^2=2q. Using d_i<=2 and |f_1|^2<=2|f_0|^2+2|f_1-f_0|^2 yields
+    E[m_i(Z)|f_1|^2]=E[d_i |f_1|^2]
+       <= 2 C1/beta+8q <= (2 C1+8)/beta.                (1)
+The first equality uses measurability of f_1 in Z. These inequalities also hold for the vacuum f=1, with q=0.
+
+Choose the fixed constant K=12(2 C1+8) and the good exterior G={m_i<=K/beta for all three i}. Weighted Markov and the union bound yield
+    E[1_(G^c)|f_1|^2] <=1/4,   Pr(G^c)<=1/4.             (2)
+No independence of exterior fields and no excited-state density comparison with the vacuum is needed. The probability bound for the vacuum is obtained by the same calculation with f=1.
+
+Assume additionally beta>=2K. If a transformed tilted field has direction n with scalar component n_0<1/2, then its conditional expected defect is >1/2 (its mean is r(H)n with 0<=r(H)<=1). Hence on G all three transformed field directions have scalar component >=1/2; when H=0 choose the identity as direction. The Stage241 imaginary covariance bound gives, for the unscaled d=s(ABC)-s(ACB),
+    Var(d|Z)>=24/(4800 beta)^3.
+The deterministic scalar triple product upper d^2<=32 d_1 d_2 d_3 and the exact conditional independence give
+    E[d^2|Z]<=32 m_1 m_2 m_3<=32 K^3/beta^3.
+Multiplication by the SAME scale factor for d and its variance cancels in their ratio. Therefore on G,
+    Var(D|Z)/E[D^2|Z] >= c0,
+    c0=3/(4*4800^3*K^3)>0.                              (3)
+This is a relative conditional variance estimate, not the unconditional Rayleigh estimate for a single anchor of Stage241. Its proof uses actual band-weighted typical exteriors, not an arbitrary-boundary variance claim. Conditional second moments of D are strictly positive at every exterior by the full-support tilted laws.
+
+### 2. A restricted multiplication space cannot retain a low-band state
+
+Allow g to be ANY complex Z-measurable coefficient with Dg square integrable on the actual restored path. This includes coefficients depending on both neighboring slices, not just central exterior links; it is deliberately more generous than the exterior trace-polynomial ansatz. For an arbitrary complex Z-measurable target v, conditional least squares gives
+    E[|v-Dg|^2|Z] >= |v|^2 Var(D|Z)/E[D^2|Z].
+Indeed D is real; minimizing the quadratic over the complex scalar g at fixed Z gives the minimizer g=v E[D|Z]/E[D^2|Z]. This argument retains the signed mean and does not replace D by its absolute value.
+
+For a centered physical unit band vector f and arbitrary complex constant c, apply this with v=f_1-c. By centering, E|f_1-c|^2=1+|c|^2. From (2) and |f_1-c|^2<=2|f_1|^2+2|c|^2,
+    E[1_G |f_1-c|^2] >= (1+|c|^2)/2.
+Consequently by (3)
+    ||f_1-(Dg+c)||_path >= sqrt(c0/2)*sqrt(1+|c|^2).
+Use ||f_0-f_1||=sqrt(2q) to obtain the independent all-band estimate
+    inf_(g Z-measurable, c constant) ||f_0-Dg-c||_path
+       >= [sqrt(c0/2)-sqrt(2(1-r))]_+.                 (4)
+For 1-r<=c0/16 the squared error is at least c0/8. All constants are independent of spatial volume and beta under the stated assumptions. If the centered band is empty this assertion is vacuous. For a proposed continuum trajectory with bounded B_ent and beta a E->0, r=exp(-aE) satisfies the hypotheses eventually, but the trajectory itself has NOT been proved.
+
+In particular no exterior-only multiplication of the anchor, even with arbitrary exterior dependence and neutral vacuum subtraction, can provide arbitrarily accurate representations of such low-band states. This is stronger than saying that g might cancel the local fluctuations: the quantitative division of Stage242 requires access to the private variables of the anchor if it approximates below the threshold (4). It does not exclude using several anchors, nonlinear combinations depending on those private variables, or other cancellation-preserving estimates. The full family of signed long-word differences of Stage242 allows precisely such dependence and is not contradicted by (4).
+
+### 3. Exact massless Maxwell negative control for the abstract weighted-family route
+
+Define a separate noncompact free Abelian lattice Maxwell model in continuous Euclidean time on a periodic spatial cubic grid of side L with lattice spacing set to one. Use the real transverse Fourier coordinates of the vector potential after quotienting additive gauge gradients, and explicitly REMOVE the harmonic zero-momentum coordinates (otherwise the free zero mode is not a normalized oscillator vacuum). The remaining finite collection of real independent oscillator modes has frequencies
+    omega(k)=2 sqrt(sum_(j=1)^3 sin^2(pi k_j/L)),
+    k nonzero modulo L.
+This follows directly from the forward-difference curl quadratic form: on the transverse subspace at momentum k it is |z(k)|^2 times the identity with z_j=exp(2 pi i k_j/L)-1. Real sine/cosine transverse modes furnish the corresponding real oscillator coordinates. The transverse coordinates at nonzero momentum are gauge invariant under the additive gauge transformations; equivalently they can be recovered linearly from the curl by inverting its nonzero multiplier. This is a free Maxwell control with specified zero-mode removal, NOT the compact U(1) Wilson model or a construction of interacting Yang-Mills.
+
+Each mode has Hamiltonian (p^2+omega^2 x^2)/2; subtract its vacuum energy omega/2. Rescale its configuration coordinate to have unit variance in the normalized Gaussian vacuum law. The exact stationary time-t transfer is the Gaussian Mehler channel on that coordinate, with correlation exp(-t omega). For example this follows from ground-state conjugating the oscillator generator to omega(d^2/dz^2-z d/dz), or directly using the Gaussian channel z' = exp(-t omega) z+sqrt(1-exp(-2t omega)) G. Tensorization gives the full physical free transfer; a normalized linear coordinate of the smallest nonzero frequency is an eigenfunction of eigenvalue exp(-t omega_min), omega_min=2 sin(pi/L). In particular at fixed t>0 the exterior-square norm equals exp(-t omega_min) and tends to one as L->infinity. This is the massless thermodynamic limit. It does not use a conjectured Yang-Mills trajectory.
+
+For sufficiently large L choose nine distinct independent real transverse oscillator coordinates with frequencies in [1,4], distinct from the chosen smallest-frequency coordinate S. Such choices exist because there are a growing number of nonzero momenta with one component in [L/4,L/2], and two transverse polarizations; one can take nine different real modes. Group their standardized Gaussian coordinates into three independent R^3 vectors u,v,w and form the real auxiliary anchor D_M=det(u,v,w). It is a gauge-invariant polynomial in physical Fourier modes. It is not a commutator of Abelian holonomies (which would vanish). It has mean zero and variance 6 by independent Gaussian second moments and contraction with the Levi-Civita tensor. All its monomials use exactly one coordinate from each of three different groups; their centered coordinate factors have frequency >=1. They are orthogonal products of oscillator eigenfunctions, so
+    <D_M,(I-P_t)D_M>/||D_M||^2 >= 1-exp(-3t)>0.           (5)
+This holds uniformly in L. The variable D_M is nonzero almost surely. Even though D_M is unbounded, multiplication by it of bounded functions is dense in the full Gaussian L2 space: approximate an arbitrary f by D_M [1_(|D_M|>tau) 1_(|f|<=M) f/D_M] and take tau down to zero and M up to infinity. Thus a fast anchor with a dense weighted family coexists with the slow Maxwell eigenfunction S.
+
+For the analogue of Stage242's quantitative division, D_M has an all-exterior natural-scale small-ball bound GIVEN THE OTHER OSCILLATOR MODES. In the stationary law those other modes are independent. More strongly, condition on the complete previous and next slices of the fast coordinates at times -t,+t, as well as all other modes. Independent Gaussian bridge formulas give independent central fast coordinates with arbitrary means and variances (1-r_i^2)/(1+r_i^2), r_i=exp(-t omega_i), which are >=v_t=(1-exp(-2t))/(1+exp(-2t))>0. The covariance of each projected k-plane of a fast R^3 vector is >=v_t I_k. Its Gaussian density is at most (2 pi v_t)^(-k/2) for arbitrary means. Hence for k=1,2 its projected small-ball probability is <=min(1,C_t epsilon^k) with finite C_t depending only on t. The inverse first moment of every 2-plane radius is uniformly bounded by splitting its tail integral at sqrt(C_t), exactly as in Stage242. The determinant factorization into |u|, the 2-plane projection of v perpendicular to u, and the 1-plane projection of w then proves
+    Pr(|D_M|<=tau | exterior) <= min(1,C'_t tau).
+No bound on the conditional means is needed. The same compression proof as Stage242 therefore gives a uniform band division error <=min(1,C'_t tau/r) for every fixed spectral band [r,1] of this Maxwell transfer. For the explicit slow mode S independent of D_M the division is particularly transparent:
+    g_tau=1_(|D_M|>tau) S/D_M,
+    ||g_tau||<=tau^(-1),    ||S-D_M g_tau||^2=Pr(|D_M|<=tau)->0,
+and its Rayleigh deficit satisfies
+    <D_M g_tau,(I-P_t)D_M g_tau> / ||D_M g_tau||^2
+       -> 1-exp(-t omega_min)   as tau->0 at fixed L,
+by boundedness of I-P_t and norm convergence. Then let L grow. The vacuum subtraction is unnecessary for this product since S is centered and independent. Thus no uniform positive lower on all weighted-anchor Rayleigh quotients follows from a high-energy anchor, nondegeneracy and quantitative division.
+
+This control does not reproduce the SU(2)-specific trace multiplication identity or prove an obstruction to every genuinely non-Abelian proof. It shows that the abstract spectral inference from the properties established in Stages241–242 would fail, even on a gauge-invariant massless free model where all operators can be computed exactly. An additional estimate using the actual SU(2) interaction and coupled coefficient/anchor dependence is essential.
+
+### 4. Decision and handoff
+
+The new actual Wilson result is (4), a band-uniform restricted multiplication obstruction using conditional variance at true low-band-weighted boundaries, without assuming that light states exist. It rules out a particular attempted independent route: treating the non-Abelian anchor as a locally refreshed factor times an arbitrary exterior coefficient and then trying to extend the resulting control by density. The exact Maxwell negative control separately proves insufficiency of the abstract dense-anchor and division mechanism. Do not iterate individual anchor bounds or claim that all commutator-weighted states inherit (5) or Stage241's Rayleigh deficit.
+
+Return to the signed exterior-square kernel of Stage240 and seek an actual collective estimate that retains cancellations between anchor and coefficient dependencies; alternatively stop that particular route if no independent mechanism is found. All six global continuum gates remain open. No numerical Wilson integration, numerical tests, formal verification, independent proof review or scientific novelty claim. Inherited Stage61/241 analytic inputs require review.
