@@ -8,8 +8,8 @@ The sextic-fourfold atlas (verification/atlas/) is the case (d, n) = (6, 6).
 ## 1. A closure operator and an exhaustive search for every (d, n) — `components.py`
 
 For a subgroup L of G = {g in (Z/d)^n : sum g = 0} put
-- P(L): characters a whose coset a + L is pure (only middle-type characters) — PERSISTENCE.md. Since u·L = L for every unit u,
-  purity is Galois stable and P(L) is automatically a union of Galois orbits.
+- P(L): characters a such that for every unit u the coset u·a + L is pure (only middle-type characters) — PERSISTENCE.md.
+  The unit condition is NOT automatic for d ≠ 6 (reviewer: d = 8, a = (1,2,2,5,7,7), 3a has sum 32); the code imposes it.
 - T1(P): monomials m (deg d, max exponent <= d-2) with a_i + m_i >= d for some i, for all a in P.
 - c(L) = <T1(P(L))>.
 
