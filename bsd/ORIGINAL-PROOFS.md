@@ -1,0 +1,1471 @@
+# BSD — Original proof candidates and priority register
+
+**Created:** 2026-12-09  
+**Branch:** research/birch-swinnerton-dyer  
+**Source snapshot:** 70f3da312a0a1abed380c8b61a76996be4608638
+
+## Purpose and status
+
+This is the single maintained register requested by the project owner: collect complete proof arguments developed in this project which may represent independent research contributions, separately from standard background, calculations and conjectures. **No result in this register has a certified claim of worldwide priority as of this date.** An unsuccessful keyword search does not establish absence from the literature. "Candidate" means a project derivation meriting examination, not a peer-reviewed theorem, original discovery claim, or a proof of BSD.
+
+The current tree contains 166 theory notes. This initial pass collects 16 selected proof bundles, including the complete current heat-program sequence and selected earlier rank-two arguments. Proof sections below are archived from the linked immutable snapshot with their assumptions and caveats preserved; only heading levels and selection have been changed. They remain subject to mathematical verification. The other 150 theory notes are indexed at the end for a historical priority and proof audit; they are **not** certified to be unoriginal, original, or fully reviewed. This deliberately distinguishes collection coverage from a verified novelty census.
+
+## Required workflow for all subsequent BSD stages
+
+1. Before calling a result new, state the precise theorem and search existing work for the statement, equivalent formulations, and key proof technique. Record actual references (authors, title, theorem/page, URL or DOI, and the date searched). Report limits of the search and any found overlap.
+2. Append every plausible independent result with a stable ID to this file in the same commit as its development: full proof (not merely a summary/link), explicit assumptions and dependencies, exact statement, caveats, and the originating file/commit. Include a short explanation of what might differ from known results. Prefer a self-contained proof; retain source definitions where needed.
+3. Classify **candidate — priority pending**, **known/standard — excluded**, **conditional — not proved without the stated premise**, **correction/retracted**, or **externally verified**. External mathematical verification and priority verification are different. Do not mark priority verified merely because a result is independently derived or passes tests.
+4. Numerical tests, finite certificates, direct reproductions of published theorems, speculative conjectures and proposed inequalities are not independent general proofs. Keep those in their ordinary stage files. A proven obstruction can qualify as a candidate, but it does not prove the conjecture it obstructs.
+5. Never silently delete a superseded candidate: add a dated correction, reference, or counterexample. Retain the immutable history. Each handoff must state which entries were added/updated or why none qualifies. Do not claim BSD, RH, or a rank-two converse from a restatement of the missing estimate.
+
+## Priority audit — actual checks on 2026-12-09
+
+- Maisara Shoeib, *A Topological Perspective on the Birch and Swinnerton-Dyer Conjecture*, arXiv:2505.19796, [version 4, 2026-07-15](https://zenodo.org/records/21368257): height torus, theta identities, heat trace and comparison with analytic zero spectrum are already present. Exclude the height-torus/heat-trace dictionary itself from novelty. The present joint reduction and quantitative two-scale estimates are narrower candidates; their priority is not verified.
+- Arshay Sheth, *Euler Product Asymptotics for L-functions of Elliptic Curves*, IMRN 2025(14), rnaf214, [DOI](https://doi.org/10.1093/imrn/rnaf214), introduction and Theorem 1.3: Goldfeld's original product-asymptotic implication to RH and rank equality is known. HEAT-002 uses an independently derived one-sided condition, not a claim to have discovered Goldfeld's theorem. Priority of the one-sided variant remains to be checked against Goldfeld, Conrad, Kuo–Murty, and later literature.
+- Niels Ketelaars, *A Journey Through Iwasawa Theory*, MSc thesis, Leiden, 2023, [PDF](https://nielsk.nl/pdfs/msc.pdf), printed p.34, Example 3.2.2 (page index 38 visually verified): the very symmetric norm-compatible cyclotomic unit series used in BSD-002 is displayed there. The unit is **known**. Only its application to ambiguity of the relative BSD coefficient is a candidate.
+- Coogan–Jiménez-Urroz, *Mordell–Weil Ranks of Quadratic Twists of Pairs of Elliptic Curves*, J. Number Theory 96 (2002), 388–399, [DOI](https://doi.org/10.1006/jnth.2002.27885): simultaneous rank-zero twists were studied long before this project. The specialized integral point-rigidity plus all-prime defect conclusion of BSD-003 requires a separate priority check.
+- Preliminary searches also used the phrases "elliptic curves reduction random walk Mordell Weil lattice return probability simultaneous primes", "marked points Kummer 1 motive Frobenius finite field integral cokernel", "elliptic curve partial Euler product upper bound implies Riemann hypothesis Goldfeld Landau one sided BSD", and "Mordell Weil reduction primes random walk canonical height spectrum". These searches do not establish exhaustive coverage. The source notes retain their earlier bibliographies; this pass did not revalidate every earlier source or every proof.
+
+## Candidate index
+
+| ID | Candidate | Status |
+|---|---|---|
+| HEAT-001 | Two-scale mean reduction return | Candidate combination; preliminary priority search. Standard Fourier heat and theta asymptotics are inputs, not originality claims. |
+| HEAT-002 | Joint diagonal reduction and logarithmic-size prime samples | Candidate combination; Goldfeld's original Euler-product implication and the trace of convolution are known background. |
+| HEAT-003 | Quantitative low-energy spectral count and stationary multiplicity obstruction | Candidate combination of height separation and lattice transference. The underlying transference theorem is known. |
+| HEAT-004 | Marked Lang-fiber diffusion and integral Frobenius extension | Candidate combined construction only; Lang, Kummer, localization and rational weight splitting are established tools. No independent novelty claim for the individual formulas. |
+| BSD-001 | Full split-prime-power Kummer images and simultaneous densities | Earlier proof candidate; hypotheses and possible overlap with Kummer image literature require a specialist audit. |
+| BSD-002 | Relative norm limit and leading-coefficient ambiguity | Application candidate only. The symmetric Coleman unit itself is known: Ketelaars (2023), Example 3.2.2, p.34. Do not claim its construction as new. |
+| BSD-003 | Rank-neutral multiquadratic towers preserving points and all primary defects | Candidate consequence of Burungale–Tian and Burungale–Flach. Rank stability and simultaneous rank-zero twists are established research topics; no priority claim. |
+| BSD-004 | Strip-positive kernel bound and uniform zero-sum obstruction | Candidate application; the harmonic Poisson/Harnack ingredients are classical and the sharp mass bound needs a priority check. |
+| BSD-005 | Signed twist cancellation and nonnormality at the center | Candidate combination; conditional GRH/conductor-growth observations remain conditional. |
+| BSD-006 | Quantitative surviving-pole inequality | Candidate application of Hadamard, Blaschke factors and harmonic measure; do not infer a rank bound. |
+| BSD-007 | Infinitesimal lifting filtration at an arbitrary prime | Candidate arithmetic application of existing CM main conjecture; elementary divisor identities are standard. No complex converse. |
+| BSD-008 | All-layer primary Sha vanishing criterion and application | Prior proof candidate; preserve all source hypotheses, including any preprint results. Independent audit pending. |
+| BSD-009 | Auxiliary square class and determinant descent | Mixed proved/conditional research note; only the rank-independent square-class deduction is a proof candidate. Later conditional identities are not proved. |
+| BSD-010 | Dyadic fine Bockstein via good-reduction descent | Proof candidate requiring independent specialist audit of mixed extensions, sign conventions, local analytic identity and height descent; do not regard as externally validated. |
+| BSD-011 | Compact Selmer lifting and common lattice obstruction | Mostly elementary consequences of standard Kummer theory and Kezuka–Zagier; retain as application candidate, not claimed novel theorems. |
+| BSD-012 | CM even-tensor order and motive obstruction | Candidate application only; induced-character decomposition and special values of Hecke L-functions are classical. |
+
+## Collected proof arguments
+
+The following are complete selected argument sections from the source notes, not just theorem summaries. References and assumptions outside a selected section remain available at the immutable source link. Historical statements about source checks or experiments refer to the original stages, not a new verification today.
+
+## HEAT-001. Two-scale mean reduction return
+
+**Status:** Candidate combination; preliminary priority search. Standard Fourier heat and theta asymptotics are inputs, not originality claims.
+
+**Original note:** [theory-heat-reduction-return-diffusion.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-heat-reduction-return-diffusion.md)
+
+### 3. Arithmetic diffusion built from actual rational points
+
+Let P_1,...,P_r be points independent modulo torsion, and A the subgroup they generate, so A is isomorphic to Z^r. It need not be saturated or equal to the full group. Fix Q(n)=n^t G n, the canonical quadratic height on their lattice, using the positive-definite height matrix G in the specified BSD regulator normalization (twice the half-height convention when needed). Define a discrete Gaussian at time t>=1 by
+    Z_G(t)=sum_(n in Z^r) exp(-Q(n)/t),
+    mu_t(n)=exp(-Q(n)/t)/Z_G(t).
+This is a distribution with diffusion scale sqrt(t), not a claim that the discrete Gaussian family is an exact convolution semigroup. An actual discrete-time product random walk is checked separately in Section 6.
+
+For a good prime ell let red_ell:A->E(F_ell) be the reduction homomorphism, and define the return probability
+    R_ell(t)=sum_(n: red_ell(sum_i n_i P_i)=O) mu_t(n).
+It is a finite-field observable involving the actual reductions of the rational points, not just #E(F_ell). Write H_ell=red_ell(A). The zero-vector return mass is R_infty(t)=1/Z_G(t).
+
+There is an exact finite Fourier trace identity. For every character chi of E(F_ell) let theta_chi in (R/Z)^r have chi(red_ell(P_j))=exp(2*pi*i theta_chi,j). Character orthogonality on the finite group, followed by ordinary Euclidean Poisson summation, gives
+    R_ell(t) = (1/#E(F_ell)) sum_chi sum_n mu_t(n) exp(2*pi*i n.dot(theta_chi))
+       = ((pi*t)^(r/2)/(sqrt(det G)*Z_G(t)*#E(F_ell))) *
+         sum_chi sum_(m in Z^r) exp(-pi^2*t*(m-theta_chi)^t G^(-1)(m-theta_chi)).
+In particular every term of the latter sum is nonnegative. At FIXED ell the limit t->infinity is 1/#H_ell, because the terms with theta_chi=0 contribute once each and all nonzero theta_chi have positive distance to Z^r. The number of characters trivial on H_ell is #E(F_ell)/#H_ell. Thus a single finite group necessarily saturates and loses the rank exponent. A second scale is essential.
+
+### 4. Quantitative return theorem with primes tending to infinity
+
+Let P(X) be the set of good primes X<ell<=2X and M_X=#P(X). The prime number theorem gives M_X >= c X/log X for all sufficiently large X, depending on E only through its fixed bad primes. Define
+    Rbar(t,X)= (1/M_X) sum_(ell in P(X)) R_ell(t).
+For any nonzero n, R=sum n_i P_i is a nonidentity, nontorsion rational point. On a fixed globally minimal integral Weierstrass equation write x(R)=a_R/d_R^2 in lowest terms, d_R>0. At a good prime red_ell(R)=O exactly when ell divides d_R. This follows from the local formal-group criterion v_ell(x)<0 on an integral good model. Thus the number of primes in P(X) annihilating R is at most log(d_R)/log X, since their distinct product divides d_R. It is zero when d_R=1.
+
+The standard bounded difference between the naive logarithmic x-height and the canonical quadratic height implies
+    log d_R <= C_E + C Q(n)
+for fixed constants (indeed 2 log d_R <= h(x(R)), with the height normalization adjusted if necessary). Summing the nonnegative Gaussian weights and using the prime-count lower bound proves
+    0 <= Rbar(t,X) - R_infty(t)
+       <= (C'/X) sum_n mu_t(n)*(1+Q(n)).
+For all t>=1, the last weighted expectation is O_G(t). To see this without differentiating an asymptotic, use Q(n)*exp(-Q(n)/t) <= C t*exp(-Q(n)/(2t)) and Z_G(2t)/Z_G(t)=O_G(1), from the theta formula or elementary Gaussian comparison. Therefore
+    0 <= Rbar(t,X) - 1/Z_G(t) <= C_(E,G) * t/X.         (1)
+The constants do not depend on X,t or the individual primes. This is a joint two-scale estimate; not a claim that a finite number of primes determines the rank for arbitrary large t.
+
+Poisson summation at theta=0 yields
+    Z_G(t) = (pi*t)^(r/2)/sqrt(det G) * (1+O_G(exp(-c_G*t))),
+since the nonzero dual lattice vectors have a positive minimal squared length. It follows that for any epsilon>0, choosing X(t)>=t^(1+r/2+epsilon) gives
+    Rbar(t,X(t))
+        = sqrt(det G)/(pi*t)^(r/2) *
+          (1+O_G(exp(-c_G*t))+O_(E,G)(t^(-epsilon))).       (2)
+In rank zero the trivial subgroup has return probability one identically (no need for the bounds); for rank two the sufficient prime scale is X(t)>=t^(2+epsilon). The square of the averaged return has an arithmetic t^(-r) asymptotic with leading constant det G/pi^r. No use of BSD is made. The exponent is the rank of the chosen subgroup. If it is the full free Mordell-Weil lattice, det G is the actual regulator in the chosen convention; otherwise its determinant includes the lattice index squared if the subgroup has finite index.
+
+Equation (1) is the essential arithmetic link between diffusion and reduction. It is elementary and effective apart from the chosen prime-count/height constants. It cannot be obtained just by looking at the size of one finite field group. No claim of originality in lattice asymptotics or height estimates is made.
+
+A useful variant is an actual discrete-time lazy walk: in each coordinate sum k independent increments with probabilities 1/4,1/2,1/4 for -1,0,+1. The probability of n_j=b is binom(2k,k+b)/4^k. For independent coordinate walks the second moment E Q(n)=(k/2) tr G, so the SAME proof of (1) bounds the averaged finite-field return excess by C(1+k)/X. The infinite-lattice return is (binom(2k,k)/4^k)^r ~ (pi*k)^(-r/2) by Stirling. This is an exact semigroup in integer time but depends on a chosen basis; its leading constant is not the regulator. Section 6 tests this version using exact integers.
+
+### 5. What the new comparison does and does not give
+
+For X(t) satisfying (2) we have the exact asymptotic relation between independently defined positive observables:
+    A_E(t)/Rbar(t,X(t))^2
+      ~ (|c|^2 * pi^r * Gamma(a+1/2) /
+         (det G * sqrt(pi) * 2^a)) * t^(r-a).          (3)
+This is a deduction from the two separate asymptotics. It is not a proof of any lower or upper bound for the ratio. If r is the known full algebraic rank and r=2 with positive sign, the classical analytic-rank-zero theorem and parity of the functional equation already give a>=2. A new proof of
+    A_E(t) >= c_E Rbar(t,X(t))^2,  c_E>0,
+uniformly for sufficiently large t, would then give a<=2 and prove equality. It would have to use genuinely new information, not assume a finite positive limiting ratio, which by (3) is already equivalent to rank equality. For general rank, two-sided bounds would give equality. This proposed inequality is a research target, NOT an additional theorem of this note.
+
+The exact finite-character expression in Section 3 makes the open problem more specific: arithmetic returns are positive theta sums involving characters of the very groups E(F_ell) that supply the Euler coefficients a_ell=ell+1-#E(F_ell). But the character phases record reductions of marked rational points, whereas a_ell records only the order of the finite group. No identity has been obtained that couples those phases to the signed Fourier-Mellin coefficients of K or bounds its low-frequency energy from below. Merely having both quantities on the same family of finite fields does not justify such an inequality. Likewise positivity of the arithmetic trace cannot remove analytic cancellation by itself.
+
+One exact warning for any attempted finite-prime comparison: given finitely many good primes S, replace every P_j by M P_j with M=product_(ell in S) #E(F_ell). All points remain independent modulo torsion, but the generated subgroup reduces trivially at every selected prime, and R_ell(t)=1 for every t there. Thus a point-reduction trace based on a fixed finite prime set and arbitrary choice of generators cannot distinguish ranks. A successful construction needs the joint limit and/or invariant full-lattice data, not a finite collection of coincidences. This does not contradict (1), whose constants change with the chosen points. This example also explains why we do not regard a fit at a finite list of primes as evidence of BSD.
+
+Research decision: the next genuinely meaningful task is to derive a rank-sensitive inequality or coupling from the finite-character trace using arithmetic information not already encoded by a rank assumption. If all attempted constructions reduce to (3) or to a restatement of the desired inequality, reject them. No claim is made that the heat formulation alone proves anything new about complex nonvanishing.
+
+---
+
+## HEAT-002. Joint diagonal reduction and logarithmic-size prime samples
+
+**Status:** Candidate combination; Goldfeld's original Euler-product implication and the trace of convolution are known background.
+
+**Original note:** [theory-heat-joint-euler-trace.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-heat-joint-euler-trace.md)
+
+### 2. Diagonal product walk and exact Euler-normalized trace
+
+Let P_1,...,P_r in E(Q) be independent modulo torsion, and let G be their positive definite canonical-height matrix, with Q(n)=n^t G n. All point reductions in this note are at good primes. For a finite prime set S put
+    A_S=product_(ell in S) E(F_ell),
+    red_S:Z^r -> A_S, n -> (red_ell(sum_i n_i P_i))_ell,
+    N_ell=#E(F_ell).
+We use the FULL product, not merely the subgroup H_S=im red_S. The distinction is essential: a walk started at O remains in H_S, but its operator on all of A_S has one identical return probability at every state, including all cosets of H_S.
+
+For each coordinate let the one-step increment have probabilities 1/4,1/2,1/4 on -1,0,+1. Simultaneously choose these increments independently across coordinates, then translate every prime component by the reduction of the SAME rational combination. This defines a convolution Markov operator P_S on functions on A_S. It is not the product of independent prime-wise random walks. With T_i translation by red_S(e_i), the commuting factors are (2I+T_i+T_i^(-1))/4. Hence P_S is self-adjoint and positive semidefinite (each factor has eigenvalues cos^2(pi theta) on characters), with spectrum in [0,1]. It need not be irreducible.
+
+At integer time m, the lattice distribution is
+    nu_m(n)=product_(i=1)^r [binom(2m,m+n_i)/4^m]
+on [-m,m]^r and zero elsewhere. Define
+    R_S(m)=sum_(n: red_S(n)=0) nu_m(n),
+    R_inf(m)=nu_m(0)=[binom(2m,m)/4^m]^r.
+Translation invariance gives the exact operator identity
+    Tr(P_S^m)=#A_S * R_S(m).
+Since at a good prime L_ell(E,1)^(-1)=1-a_ell/ell+1/ell=N_ell/ell, we obtain the single-object link
+    T_S(m):=Tr(P_S^m)/product_(ell in S) ell
+          = R_S(m) * product_(ell in S) L_ell(E,1)^(-1).       (1)
+It is a finite-dimensional trace on a positive operator, with normalization by the size of the product of additive groups of the residue fields. This is not a trace normalized by the dimension of its own Hilbert space. In particular the elementary operator bound ||P_S||<=1 cannot give T_S<=1.
+
+The same translation argument holds for a Gaussian convolution K_{S,t} with increment distribution exp(-Q(n)/t)/Z_G(t) (the preceding note). Its normalized trace is R_S^G(t) times the same partial Euler product. It is positive semidefinite by the Poisson formula already proved. The Gaussian family is not asserted to be an exact semigroup.
+
+A second exact character description of (1) is
+    Tr(P_S^m)=sum_(chi in A_S^hat) product_i cos^(2m)(pi theta_(chi,i)),
+where chi(red_S(e_i))=exp(2*pi*i theta_(chi,i)). Thus it is a joint character trace with phases from actual marked rational points, rather than a construction from the group orders alone.
+
+### 3. Simultaneous reductions lower the required prime scale
+
+Let S_X be the good primes X<ell<=2X, M_X=#S_X, and let c_X(n) be the number of these primes annihilating the lattice vector n. For n!=0 the rational point sum_i n_i P_i is nonidentity and nontorsion. On an integral minimal model write its x-coordinate as a_n/d_n^2 in lowest terms, d_n>0. Good reduction to O occurs iff ell divides d_n. The product of its distinct collision primes divides d_n. By the naive/canonical height bound and the prime number theorem, for all sufficiently large X,
+    c_X(n)/M_X <= min(1,C(1+Q(n))/X),  n!=0.                 (2)
+For n=0 the fraction is exactly one. This is the denominator mechanism established in the previous note.
+
+Choose k DISTINCT primes uniformly among S_X (k<=M_X), and run the joint diagonal walk on their product. For any lattice distribution mu, nonnegative interchange of sums gives the exact factorial-moment formula
+    E_S R_S(mu) = sum_n mu(n) * binom(c_X(n),k)/binom(M_X,k).
+The quotient is zero when c_X(n)<k and otherwise <=(c_X(n)/M_X)^k, because each successive factor (c_X-j)/(M_X-j) is <=c_X/M_X. If primes are sampled independently with replacement the corresponding formula uses the exact kth power. Repeated primes provide no additional independent reduction condition, but the latter averaging identity is still valid. No independence of the actual point reductions is assumed.
+
+For the Gaussian distribution at t>=1 the moment generating bound
+    E_mu exp(Q/(2t)) = Z_G(2t)/Z_G(t) <= C_G
+holds uniformly by Poisson summation or elementary Gaussian comparison. Consequently for fixed k>=1, using x^k<=k! exp(x) for x>=0,
+    E_mu (1+Q)^k <= e^(1/2) C_G (2t)^k k!.
+It follows from (2) that the average joint-return excess above 1/Z_G(t) is O_(E,G,k)((t/X)^k). For any fixed k and epsilon>0 the sufficient prime scale is X>=t^(1+r/(2k)+epsilon), improving the single-prime exponent 1+r/2 in the preceding note.
+
+To allow k to grow, split the nonzero lattice vectors at Q(n)=X/(4C), taking X>=4C. On the lower portion the collision fraction in (2) is <=1/2; on the upper portion Markov's inequality for the displayed exponential moment gives
+    0 <= E_S R_S^G(t)-1/Z_G(t)
+       <= 2^(-k)+C_G exp(-X/(8Ct)).                         (3)
+Thus one can choose k=ceil(A log t), X>=B t log t, with A and B fixed sufficiently large depending on r,epsilon and the height constants, to make the error O(t^(-r/2-epsilon)). There are enough distinct primes, since M_X is asymptotic to X/log X. The return then retains the same leading coefficient sqrt(det G)/(pi t)^(r/2). No effective claim about the best A,B is made.
+
+For the actual lazy walk one obtains the same fixed-k and growing-k conclusions with t replaced by m. Indeed each coordinate is the sum of m independent mean-zero increments bounded by one; the usual exponential Markov bound (Hoeffding, or directly the product of cosh bounds) gives P(|n_i|>=u)<=2 exp(-u^2/(2m)). Since Q(n)<=lambda_max(G) r max_i n_i^2, this gives a uniform exponential tail of the form P(Q>=y)<=2r exp(-c_G y/m), which supplies both the fixed-k moment bound and the high-portion bound in (3) with changed constants. Its infinite return is asymptotic to (pi m)^(-r/2). This construction requires only O(log t) primes of order t log t rather than the earlier prime range t^(1+r/2+epsilon). The bounds are on an AVERAGE over choices of subsets, not on every subset; positivity also yields existence of a subset with no greater error. They do not prove a global Euler-product bound.
+
+### 4. Dense products have an exactly known small-time return
+
+Now use the different deterministic set S(X) of ALL good primes <=X. Their logarithmic product theta_E(X) is asymptotic to X by the prime number theorem. If a nonzero lattice vector reduces to O at every one, the denominator height inequality forces
+    Q(n) >= c_E X - C_E
+for all large X, since log d_n>=theta_E(X). Thus for Gaussian increments
+    0 <= R_{S(X)}^G(t)-1/Z_G(t) <= C_(E,G) exp(-c_(E,G) X/t).
+This follows from the same exponential moment bound, with constants adjusted. For the discrete walk, every reachable displacement lies in [-m,m]^r and Q(n)<=lambda_max(G) r m^2. Hence for m<=c_(E,G) sqrt(X), choosing the constant sufficiently small and X sufficiently large, there is NO nonzero reachable displacement annihilated simultaneously at all good primes <=X. We have the exact equality
+    R_{S(X)}(m)=[binom(2m,m)/4^m]^r.                        (4)
+This is exact in that regime, not just a local central limit theorem. It does not assert the reduction map is injective on the whole group; even injectivity on the full displacement box would require checking differences in a box of twice the radius, which is not needed for (4).
+
+Take m_X=max(1,floor((log X)^2)), with natural logarithm. It satisfies the small-time regime for all sufficiently large X. Write
+    Pi_E(X)=product_(ell<=X, good) N_ell/ell,
+    T_E(X)=Tr(P_{S(X)}^(m_X))/product_(ell<=X,good) ell.
+By (1),(4) and Stirling,
+    T_E(X)=Pi_E(X)*[binom(2m_X,m_X)/4^m_X]^r
+          ~ Pi_E(X)/(pi^(r/2)(log X)^r),                    (5)
+where the meaning of the asymptotic is that the ratio to the right-hand expression tends to one irrespective of any behavior of Pi_E. For the Gaussian convolution at t=(log X)^2, its corresponding trace is asymptotic to sqrt(det G) times the right-hand expression. These are unconditional reductions of the trace to the partial Euler product.
+
+If RH for L(E,s) is assumed, Sheth's theorem gives, outside a set of finite logarithmic measure,
+    T_E(X) ~ C_E*pi^(-r/2) (log X)^(a-r),
+where a=ord_(s=1)L(E,s) and C_E is the positive Sheth constant with the finitely many bad factors omitted. Therefore on that complement the trace tends to zero if a<r, has a positive finite limit if a=r, and grows unboundedly if a>r. There is no claim of this asymptotic for every X under RH alone. In particular RH plus rank equality is NOT shown to imply uniform boundedness over all X. A positive finite limit over all X would give the original BSD product asymptotic and hence RH and rank equality by Goldfeld.
+
+### 5. A one-sided sufficient criterion WITHOUT assuming RH
+
+We prove the following directly, rather than assuming a central Euler-product asymptotic.
+
+Proposition. Suppose for a fixed rational elliptic curve E there are real b and C>0 with Pi_E(X)<=C(log X)^b for all sufficiently large X. Then every nontrivial zero of L(E,s) is on Re(s)=1 and a=ord_(s=1)L(E,s)<=b.
+
+Proof. Write ell_p=log(N_p/p) at good primes, a real logarithm of a positive number. Let L_bad(s) be the finite product of bad local factors. The good-prime Frobenius roots alpha_p,beta_p have absolute value sqrt(p); set c_(p,j)=alpha_p^j+beta_p^j. The Euler logarithm expansion at each individual prime is absolutely convergent at s=1. For Re z>1/2 summing it yields
+    sum_(p good) ell_p p^(-z) = -log L(E,1+z)+D(z),
+where
+    D(z)=log L_bad(1+z)
+       +sum_(p good)sum_(j>=2) c_(p,j)/(j p^j)
+                       * (p^(-j z)-p^(-z)).
+The logarithm branches in the initial half-plane are those of the Euler series, real at positive real z. The correction D is holomorphic on Re z>0: the j>=2 terms converge absolutely locally uniformly by the Hasse bound, and the finitely many bad factors have no zero/pole there. Also D(delta)=O_E(1) as real delta decreases to zero. For j>=3 the uniform absolute bound is a convergent prime sum of order p^(-3/2). For j=2 the absolute bound is
+    sum_p (p^(-1-delta)-p^(-1-2delta))
+       <= log zeta(1+delta)-log zeta(1+2delta)=O(1),
+by the nonnegative prime-power expansion of log zeta and its simple pole at one. This bound is why no separate prime-square cancellation or Sato--Tate theorem is needed.
+
+Enlarge a real constant B so that g(x)=B+b log log x-log Pi_E(x)>=0 for every x>=2, not just large x. This is locally integrable. Hasse gives log Pi_E(x)=O(sqrt(x)) (sum over integers suffices), so its Mellin transform G(z)=integral_2^infty g(x)x^(-z-1) dx converges absolutely for Re z>1/2. Let
+    B_0(z)=z integral_2^infty (B+b log log x)x^(-z-1) dx,
+holomorphic on Re z>0. Interchanging the absolutely convergent prime sum with the integral, one has
+    z integral_2^infty log Pi_E(x)x^(-z-1) dx
+        =sum_(p good) ell_p p^(-z).
+Hence
+    zG(z)=B_0(z)+log L(E,1+z)-D(z).                         (6)
+Exponentiation and the identity theorem give
+    L(E,1+z)=exp(zG(z)-B_0(z)+D(z))                         (7)
+throughout Re z>max(sigma_c,0), where sigma_c is the abscissa of convergence of the nonnegative Mellin integral. If sigma_c=-infinity this already suffices. Otherwise the integral is holomorphic in Re z>sigma_c, by positivity and dominated convergence on compact subsets.
+
+Assume sigma_c>0. By (7), L is nonzero and positive on the real axis z>sigma_c. If L(E,1+sigma_c)=0, its real logarithm tends to minus infinity as real z decreases to sigma_c. Then (6) makes zG(z) tend to minus infinity, impossible for the nonnegative integral. If L(E,1+sigma_c)!=0, take an analytic local logarithm near sigma_c matching the real logarithm from the right. Equation (6) analytically continues G across its real abscissa, impossible by Landau's theorem. For the latter fact, if G were analytic in a neighborhood of sigma_c, choose a real z_0 just to its right so the Taylor disk at z_0 extends a positive distance to the left of sigma_c. The Taylor coefficients of G(z_0-u) for u>=0 are integrals of g(x)x^(-z_0-1)(log x)^k/k!, all nonnegative. Tonelli and convergence of the Taylor series at some u>z_0-sigma_c would imply convergence of the defining integral left of sigma_c, a contradiction. Differentiation is valid by absolute convergence slightly to the left of z_0. Thus sigma_c<=0.
+
+Consequently (7) proves nonvanishing throughout Re(s)>1, and the completed functional equation proves RH for the nontrivial zeros. The absolute Mellin integral of log Pi_E also converges for all real delta>0 because it is a difference of the integrable baseline and nonnegative g. Now (6) and the bounded correction D imply
+    delta integral_2^infty log Pi_E(x)x^(-delta-1) dx
+       = -log L(E,1+delta)+O_E(1)
+       = a log(1/delta)+O_E(1)
+as delta decreases to zero. Here the local Taylor coefficient of the entire L-function at its first nonzero order is positive since L(E,1+delta)>0. On the other hand the assumed upper bound and u=delta log x give
+    delta integral_2^infty log Pi_E(x)x^(-delta-1) dx
+       <= b log(1/delta)+O_(B,b)(1).
+Indeed the integral of log u against exp(-u) on (0,infinity) is finite and the lower endpoint delta log 2 tends to zero. Comparing the logarithmic coefficients proves a<=b. This completes the proposition.
+
+In particular, (5) gives the unconditional implication
+    sup_(X sufficiently large) T_E(X)<infinity
+      ==> RH for L(E,s) AND a<=r.                          (8)
+More generally T_E(X)=O((log X)^d) implies a<=r+d and RH. The result uses an all-large-X bound; a bound only along a subsequence or outside an exceptional set does not automatically give the nonnegative Mellin function above. In our rank-two positive-sign setting the classical analytic-rank-zero theorem and functional equation already imply a>=2 when the rational rank is two. Thus a proof of the bound in (8) would prove a=2 and RH for that curve, without postulating GRH. The upper bound has NOT been proved. Its strength is greater than just the desired rank-two converse. Nor does (8) provide the leading-term BSD formula or Sha finiteness.
+
+---
+
+## HEAT-003. Quantitative low-energy spectral count and stationary multiplicity obstruction
+
+**Status:** Candidate combination of height separation and lattice transference. The underlying transference theorem is known.
+
+**Original note:** [theory-heat-affine-spectral-comparison.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-heat-affine-spectral-comparison.md)
+
+### 2. Kernel separation and uniform spectral phases
+
+The height argument of the preceding stages implies that for any nonzero n in K_X, the denominator of x(sum n_i P_i) is divisible by the square of the product of all good primes <=X. More precisely write x=a/d^2, so prod_(p in S_X) p divides d, and log d>=theta_E(X)~X. The standard height comparison gives log d<=C(1+|n|^2), since the canonical height is a fixed positive-definite quadratic form. Thus there exist positive constants c,X_0, depending on E and the chosen points, such that
+    lambda_1(K_X) >= c sqrt(X), X>=X_0.                 (1)
+
+The restrictions of characters of A_X to H_X give exactly all characters of H_X, each with multiplicity [A_X:H_X]. This is the finite abelian character exact sequence (extension of a character from a subgroup follows also from the divisibility of Q/Z). A character of H_X=Z^r/K_X is a phase theta in K_X^*/Z^r, where the dual lattice is
+    K_X^*={theta in R^r: theta.dot(n) in Z for all n in K_X}.
+The phase set has |H_X| elements. The eigenvalue at theta is
+    p(theta)=prod_(j=1)^r cos^2(pi theta_j).
+Thus the normalized eigenvalue distribution on A_X is the pushforward of the uniform probability measure on the dual phase set. The unnormalized distribution has the additional factor |A_X|.
+
+Apply the transference theorem to (1). The covering radius of K_X^* satisfies rho_X<=r/(2 lambda_1(K_X))=O(X^(-1/2)). Since K_X^* contains Z^r, the Voronoi tessellation of K_X^* projects to a partition of the standard torus (up to measure-zero boundaries) into |H_X| cells of equal volume 1/|H_X|. For a Haar-uniform torus point U, round to its nearest dual point modulo Z^r, denoted V. Then V is uniform over K_X^*/Z^r, and the torus distance between U and V is at most rho_X. This supplies a coupling, not just equality of finitely many moments. In particular every Lipschitz test g on the phase torus satisfies
+    |average_(theta in K_X^*/Z^r) g(theta) - integral_T^r g| <= Lip(g) rho_X.
+This is a universal phase limit, independent of the analytic rank.
+
+### 3. Affine reference with exactly the same number of prime factors
+
+Define B_X=prod_(p in S_X) (F_p,+). Assign the ordered primes cyclically to r disjoint blocks S_{X,i}. Map the i-th integer coordinate to its residue in every prime of its block, and zero in other blocks. By the Chinese remainder theorem the resulting map Z^r -> B_X is surjective, with kernel
+    K_X^aff=diag(M_1,...,M_r) Z^r, M_i=prod_(p in S_{X,i}) p.
+The corresponding lazy coordinate walk Q_X has the same phase symbol p(theta), on (K_X^aff)^*/Z^r. Each block contains at least floor(M_X/r) primes, so M_i>=2^floor(M_X/r). Since M_X~X/log X, the dual covering radius of this reference is at most sqrt(r)/(2 min_i M_i)=o(X^(-1/2)). The state count is exactly prod_(p in S_X) p. No arbitrary choice of dimension or probability normalization is made to force equality.
+
+Couple the two phase distributions by rounding the same Haar-uniform U to each lattice. Their normalized phase distributions differ in Wasserstein distance by O(X^(-1/2)). The same is true of the eigenvalue distributions because p(theta) is a fixed Lipschitz function. This comparison is valid even when the sizes of the two state spaces differ drastically, since it is a comparison of probability measures, not a dimension-preserving map.
+
+### 4. Quantitative spectral count near the stationary eigenvalue
+
+For 0<u<1 let N_E(X,u) count eigenvalues of P_X in [1-u,1], with multiplicities; define N_aff analogously. Put
+    F_r(u)=vol_T^r{theta: 1-p(theta)<=u}.
+The Haar measure of the standard torus is normalized to one. Define h(theta)=sqrt(1-p(theta)). This function is globally Lipschitz on the torus with constant at most pi sqrt(r): on R^r use the tensor product of the r unit vectors (cos(pi theta_i),sin(pi theta_i)), then project onto the complement of the all-cosine coordinate and take the Euclidean norm. This equals h. The norm is periodic even though the tensor changes sign when a coordinate is increased by an integer. Replacing the r vectors one at a time gives the claimed Lipschitz bound, including across fundamental-domain seams by choosing shortest lifts.
+
+Consequently, with delta_X=pi sqrt(r) rho_X, the rounding coupling gives
+    F_r((max(sqrt(u)-delta_X,0))^2)
+      <= N_E(X,u)/|A_X|
+      <= F_r((sqrt(u)+delta_X)^2),                       (2)
+where if the lower argument is zero its Haar volume is zero. For the affine count the same bounds hold with the much smaller affine radius.
+
+As u decreases to zero the only phase giving p(theta)=1 on the torus is theta=0. In the cube [-1/2,1/2]^r, each sin^2(pi theta_i)<=1-p(theta), so the small sublevel set is contained in |theta|=O_r(sqrt u). Taylor expansion there gives
+    1-p(theta)=pi^2 |theta|^2+O_r(|theta|^4).
+Squeezing between Euclidean balls with radii sqrt(u)/pi times 1+O_r(u) yields
+    F_r(u)=v_r u^(r/2)/pi^r * (1+O_r(u)),
+where v_r=pi^(r/2)/Gamma(1+r/2) is the Euclidean unit-ball volume. Combining with (2) proves, for u=u(X)->0 and Xu->infinity,
+    N_E(X,u)/|A_X|
+       = v_r u^(r/2)/pi^r * (1+O_(E,P,r)(u+(Xu)^(-1/2))).
+The same theorem holds for N_aff/|B_X| with that error bound. In particular at the natural heat-energy scale u_X=(log X)^(-2),
+    N_E(X,u_X)/N_aff(X,u_X)
+       = Pi_E(X) * (1+O_(E,P,r)((log X)^(-2)+log X/sqrt X)), (3)
+where Pi_E(X)=prod_(p in S_X) #E(F_p)/p. This is a relative estimate with positive counts for sufficiently large X, not a bound on Pi_E. The earlier heat trace formula is therefore not a special accident of using moments: the central partial Euler product also appears in the actual count of eigenvalues in a shrinking low-energy window.
+
+For example r=2 gives N_E/|A_X|~u/pi. A universal upper bound N_E(X,u_X)/prod p=O(1) would again be equivalent to Pi_E(X)=O((log X)^r), by the proved formula. The one-sided analytic criterion in 47b01572 would then yield RH and a<=r, but that spectral bound is still unproved. Normalized spectral convergence alone does not establish it.
+
+### 5. Exact stationary multiplicity obstruction for the CM family
+
+The congruent-number curves have full rational 2-torsion: O,(0,0),(D,0),(-D,0). At every good odd prime these four distinct points exhaust E(F_p)[2]. For a finite abelian group, the doubling map implies |E(F_p)/2E(F_p)|=|E(F_p)[2]|=4. Hence A_X/2A_X is an F_2-vector space of dimension 2M_X in this family (all good primes are odd). The image of H_X in it has dimension at most r, as H_X is generated by r elements. It follows that
+    [A_X:H_X] >= [A_X:H_X+2A_X] >= 2^(2M_X-r).            (4)
+This holds for every X, including arbitrary finite sets of good primes, and does not rely on saturation of the rational point lattice.
+
+The stationary eigenspace of the actual walk has precisely [A_X:H_X] dimensions: p(theta)=1 iff theta=0, or equivalently the character is trivial on all generators. The affine walk is irreducible by CRT and has stationary dimension one. In particular no all-time trace domination Tr(P_X^m)<=C_X Tr(Q_X^m) with C_X smaller than 2^(2M_X-r) can hold for all m>=0, since taking m->infinity gives (4). A proposed polynomial-in-log-X domination of the *unnormalized* traces for all m is impossible. This does not exclude comparisons restricted to the logarithmic time scale m_X in the previous note.
+
+The distinction also survives changing the normalization. The trivial norm bound on the single connected elliptic image gives |H_X|, but by Hasse
+    log Pi_E(X) <= sum_(p<=X, good) log(1+2/sqrt(p)+1/p) = O(sqrt X)
+(using all integers as an upper bound). Hence
+    |H_X|/prod p = Pi_E(X)/[A_X:H_X]
+                <= exp(O(sqrt X)-(2M_X-r)log 2) ->0.
+The exponential decay follows from M_X~X/log X. Removing the disconnected components and comparing only the connected walk against the full affine volume therefore discards the original Euler normalization. Conversely, after normalizing by |H_X|, the elliptic connected walk has the same normalized phase law as the original full walk and the same universal limit.
+
+Nor does simply subtracting stationary eigenvectors repair (3). By (1), distinct integer vectors in a ball of radius lambda_1(K_X)/3 map injectively into H_X, so |H_X|>=c' X^(r/2) for sufficiently large X (count a cube inside the ball). The stationary fraction of the full spectrum is 1/|H_X|=O(X^(-r/2)). Relative to the low-energy window count in Section 4 it is O((Xu)^(-r/2)) and tends to zero when Xu->infinity. For the affine spectrum the stationary fraction is even smaller. Removing only the stationary modes leaves the same leading count ratio (3). The obstruction is not resolved by ignoring a single eigenvalue or by using a projection to the complement of its eigenspace.
+
+These statements isolate the issue: probability-normalized spectra are universally close, while dimension normalization includes the full central Euler product. The proof does not rule out a new comparison with additional arithmetic data (e.g. Frobenius and its signed cohomological trace), nor does it claim such a comparison exists. A comparison that merely recovers (3) cannot solve the remaining growth estimate.
+
+---
+
+## HEAT-004. Marked Lang-fiber diffusion and integral Frobenius extension
+
+**Status:** Candidate combined construction only; Lang, Kummer, localization and rational weight splitting are established tools. No independent novelty claim for the individual formulas.
+
+**Original note:** [theory-heat-frobenius-integral-kummer.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-heat-frobenius-integral-kummer.md)
+
+### 2. A marked Lang fiber gives an exact signed cohomological trace
+
+Let E/F_q be an elliptic curve over a finite field, G=E(F_q), N=|G|, F the q-power endomorphism. Let lambda be a rational prime different from char F_q and take cohomology with coefficients in an algebraic closure of Q_lambda (character values then all exist). The isogeny L=F-1 is separable, since its differential is -1. It is finite and surjective and its kernel is exactly G; every geometric fiber is a free transitive G-set.
+
+Fix P in G. The finite set S_P=L^{-1}(P) is Frobenius-invariant and invariant under translations by G. On its geometric points F(Q)=Q+P; in particular F^n(Q)=Q+nP. Set U_P=E minus S_P. The compact-support exact sequence for this open curve is
+    0 -> Qbar_lambda -> H^0(S_P) -> H_c^1(U_P) -> H^1(E) -> 0,
+    H_c^0(U_P)=0, H_c^2(U_P)=H^2(E).
+All these maps respect Frobenius pullback and the deck translations. H^0(S_P) is the space of functions on the finite G-torsor, and constants form its trivial-character summand. Translation acts trivially on H^i(E): for example the pullback by the addition map on H^i(E x E) can be restricted to {g} x E, and Kunneth shows that the result is independent of g, since positive-degree classes of the first factor pull back to zero at a point and degree-zero classes are constant. At g=0 the result is the identity.
+
+Consequently
+    Tr(F^n | H_c^1(U_P)) = alpha_q^n+beta_q^n+N*1_{nP=0}-1.
+Indeed the trace on H^0(S_P) is the number of fixed geometric points of the permutation F^n. This uses the localization sequence and does not assume a choice of splitting. The same formula with a deck translation by A in G composed with F^n has indicator nP+A=0. As a consistency check the fixed-point equation for F^n alone on E is the usual count N_n=1+q^n-alpha_q^n-beta_q^n, and deleting the stable fiber removes N or zero fixed points.
+
+For marked generator reductions P_1,...,P_r in G define a lazy convolution operator on H_c^1(U_P):
+    D = prod_i (2I+tau_{P_i}^*+tau_{-P_i}^*)/4.
+It commutes with F. Let nu_m denote the lazy coordinate-walk distribution of the earlier heat notes. Trace additivity gives the exact combined formula
+    Tr(F^n D^m | H_c^1(U_P))
+      = alpha_q^n+beta_q^n-1
+        +N * sum_{v in Z^r} nu_m(v) 1_{nP+sum_i v_i P_i=0}.
+For P=0 the last summand is N times the usual return probability. This is a genuine cohomological realization of the walk with Frobenius, not a new equality of complex L-values. It also works for an arbitrary finite probability distribution on deck translations; positivity of D is not needed for the identity. The real-valued trace is obtained from the algebraic formula, not by treating Q_lambda as an ordered field.
+
+### 3. Exact separation: why the rational combined trace is insufficient
+
+The trivial-character part of H_c^1(U_P) maps isomorphically to H^1(E). The nontrivial-character part is exactly the quotient H^0(S_P)/constants. This follows by applying the character idempotents of the finite deck group to the localization sequence; division by N is legitimate in characteristic zero, even when lambda divides N. In a nontrivial character chi the quotient is one-dimensional, with F acting by chi(P) and D by prod_i (2+chi(P_i)+chi(P_i)^(-1))/4. We take the action on functions by pullback, so the character convention f(Q+g)=chi(g) f(Q) gives the displayed sign; inverting all characters is equivalent.
+
+This also gives the canonical splitting for the two operators:
+    H_c^1(U_P) = H^1(E) (trivial-character sector)
+                  direct sum all chi!=1 of Qbar_lambda(chi).
+On H^1(E) the walk is identity and the Frobenius eigenvalues are alpha_q,beta_q, of complex absolute value sqrt(q). On the other summands Frobenius is a root of unity and the walk eigenvalues, in a complex embedding, are in [0,1]. These are distinct weights even without using the deck idempotents. In particular every polynomial in F,D preserves both sectors and its trace separates into their contributions. Products over finitely many primes and tensor products of these already split representations preserve this separation; they do not supply a new off-diagonal map between the sectors. This is a precise obstruction to the proposed coupling by ordinary character-zero cohomological trace alone, not a theorem ruling out all motivic or spectral methods.
+
+For example subtracting the trace of the proper curve removes precisely the elliptic contribution; the remainder is the augmented permutation trace. Inserting a fixed positive scalar or using the determinant of F-D does not change the block structure. Thus the exact identity in Section 2 does not by itself give any estimate of the central Euler product or of the low-frequency analytic heat energy. A stronger invariant must use more than the semisimplified characteristic-zero spectrum.
+
+### 4. Integral marked-point Frobenius extension
+
+Instead of ignoring the information lost under rationalization, retain a different, explicit integral object. Fix marked points P_i in G and define T=T_lambda E, V=T tensor Q_lambda. Choose compatible lambda^j-division points Q_(i,j) of P_i in E(Fbar_q), satisfying [lambda]Q_(i,j+1)=Q_(i,j). Then c_i=(F(Q_(i,j))-Q_(i,j))_j belongs to T. Put C=(c_1,...,c_r) and M=T direct sum Z_lambda^r as a module, with
+    F_M = [[F_T,C],[0,I_r]].
+This is the Tate-module extension of the marked 1-motive, here defined by explicit division points. Changing the compatible divisions by a Tate vector changes C by (F_T-I) times the corresponding column, i.e. conjugates the block matrix by an integral triangular change of splitting.
+
+Since 1 is not an eigenvalue of F_T by the Weil bound, F_T-I is invertible over Q_lambda. Thus the extension splits after inverting lambda, regardless of the P_i, and its rational characteristic polynomial is always
+    (x-1)^r (x^2-a_q*x+q).
+But an integral extension need not split. There is a canonical isomorphism
+    T/(F_T-I)T -> G[lambda^infinity],
+    t -> (F_T-I)^(-1)t mod T.
+Here V/T identifies with E[lambda^infinity](Fbar_q), and its F-fixed subgroup is precisely G[lambda^infinity]. Under this isomorphism the column c_i maps to the lambda-primary part of P_i: decompose P_i into primary and prime-to-lambda parts, use its unique prime-to-lambda division in G, and choose a representative v_i in V for the primary part. Taking divisions of the latter represented by v_i/lambda^j gives c_i=(F_T-I)v_i in T. The computation is invariant modulo (F_T-I)T under a different choice.
+
+Let H be the subgroup generated by the marked points in G and H_lambda its lambda-primary part. The exact projection of invariant integral lifts is
+    0 -> M^(F_M=1) -> Z_lambda^r -> H_lambda -> 0.
+Indeed a vector n has a fixed lift precisely if (F_T-I)t=-C n has a solution in T; such a lift is unique. The last map is n -> sum n_i P_i in G[lambda^infinity]. This gives an integral index |H_lambda|, in contrast to the rank r of the invariant rational subspace, which is independent of the points.
+
+The cokernel of F_M-I has torsion precisely
+    Coker(F_M-I)_tors = T/((F_T-I)T+C Z_lambda^r)
+                       ~= G[lambda^infinity]/H_lambda,
+and free quotient Z_lambda^r. This follows by the block matrix and the invertibility of F_T-I over Q_lambda. The Smith normal form gives, for every j>=1, the exact finite-level formula
+    |ker(F_M-I on M/lambda^j M)|
+       = lambda^(jr) * |(G[lambda^infinity]/H_lambda)[lambda^j]|.
+Indeed the nonzero elementary divisors contribute lambda^min(j,v_lambda(d_i)) and the r zero diagonal entries each contribute lambda^j. Thus the marked point data lives in integral invariant lifts and torsion cokernels even when every rational spectral invariant is blind to it. This is an alternative integral observable for the diffusion's connected components, not yet a new analytic estimate.
+
+There is a simultaneous version. For a finite prime set S, fix lambda and use the direct sum of the T_lambda E(Fbar_p) Tate modules over p in S distinct from lambda, a block diagonal endomorphism with the individual Frobenius actions, and ONE common copy of Z_lambda^r with concatenated Kummer columns. This is a formal local product matrix, NOT a global Galois Frobenius. The same proof gives the primary component of the cokernel of the diagonal reduction subgroup in prod_(p in S,p!=lambda) E(F_p). In our congruent-number family p never divides #E(F_p) at a good prime: full rational 2-torsion gives divisibility by 4, while Hasse gives #E(F_p)<=p+1+2 sqrt(p)<4p for odd p>=3. Hence the omitted p=lambda factor has no lambda-primary part. For this family the product over all lambda of the torsion sizes equals exactly [A_S:H_S], the stationary multiplicity of the preceding diffusion. Only finitely many lambda have nontrivial primary groups for any finite S.
+
+This identifies the previous stationary factor with explicit integral Frobenius extension data, rather than a characteristic-zero trace. It does NOT control its growth relative to prod p or bound the Euler product: the equality is an exact identification of already relevant arithmetic data. In particular no asymptotic independence of the primary components, marked points, or Frobenius traces is assumed.
+
+---
+
+## BSD-001. Full split-prime-power Kummer images and simultaneous densities
+
+**Status:** Earlier proof candidate; hypotheses and possible overlap with Kummer image literature require a specialist audit.
+
+**Original note:** [theory-rank-two-adelic-kummer-independence.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-adelic-kummer-independence.md)
+
+### 1. Hypotheses and local input
+
+Let E=E_D:y^2=x^3-D^2*x over Q, D positive squarefree, and K=Q(i). Let P,Q in E(Q) have independent classes in E(Q)/pE(Q) for every p in a chosen set S of primes p>=5, p=1 mod4, p not dividing 2D. In particular, for two independent rational points this premise holds at all but finitely many such p: the saturation of their rank-two subgroup in the free Mordell–Weil lattice has finite index in that saturation, and the rational torsion is finite. We do not assume rank equality or Sha finiteness. When the rational rank is exactly two the saturation is the full free lattice.
+
+Write V_n=E[p^n], R_n=Z/p^n Z, T_n=(R_n^*)^2, L_n=K(V_n), and M_n=L_n(p^(-n)P,p^(-n)Q). Here division-point notation means adjoining coordinates of one division point for each rational point, equivalently all such points because the torsion is included. Choose compatible division points as n increases. Both fields are Galois over Q, and the previous stage proved Gal(L_1/K)=T_1 and Gal(M_1/L_1)=V_1^2.
+
+For reference, the ordinary inertia representation at p^n has characters the cyclotomic character and the trivial character on its two rank-one pieces. See Calegari, Almost Rational Torsion Points on Semistable Elliptic Curves, IMRN 2001 no.10 p.496, https://www.math.uchicago.edu/~fcale/papers/Almost.pdf (PDF index 9 inspected in this turn). We use the local good ordinary inertia statement, not the global semistability hypotheses of that paper. The usual prime-to-residue-characteristic division-point unramifiedness argument is also given in Math 99r notes, Zijian Yao/Dongryul Kim, Proposition 17.2 proof p.42, https://dongryul-kim.github.io/harvard_notes/Math99r2/Notes_Math99r2.pdf (PDF index 41 inspected; the proposition omits in its statement the prime-to-m condition used in its proof, and we explicitly require that condition). General Kummer theory background: Lombardo–Tronto, Effective Kummer Theory for Elliptic Curves, IMRN 2022, 17662–17712, DOI 10.1093/imrn/rnab216, abstract at https://academic.oup.com/imrn/article-abstract/2022/22/17662/6354128. No claim of priority relative to the general literature.
+
+### 2. Full image at every prime-power level
+
+The split CM idempotents give V_n the direct sum of two free rank-one R_n modules, since the two roots of -1 are distinct modulo p and lift uniquely. Thus the linear image is contained in T_n. At either of the two primes of K over p the field is Q_p, the curve has good ordinary reduction, and the étale rank-one quotient is unramified. The inertia action is diagonal in the CM decomposition and has eigenvalues chi_cyc and 1 by the ordinary sequence and Weil pairing. The CM decomposition makes the connected rank-one piece one of the two eigenlines: it is stable under [i], and the eigenvalues on the two lines are distinct modulo p. Since chi_cyc on inertia surjects onto R_n^* (Q_p(mu_{p^n}) is totally ramified), one coordinate subgroup of T_n is in the image. Complex conjugation exchanges the two CM lines, and the conjugate inertia supplies the other coordinate subgroup. Hence Gal(L_n/K)=T_n for all n. In particular L_n/K is abelian.
+
+First consider the mod-p affine group G_1=Gal(M_1/K)=V_1^2 semidirect T_1 from the preceding proof. Its commutator subgroup is exactly V_1^2. The quotient by translations is abelian, giving one inclusion. For the other, choose a lift of the scalar diag(2,2) in T_1. Its commutator with a translation u is the translation (2-1)u=u (up to the commutator convention). Thus every translation is a commutator. It follows that the maximal abelian subextension of M_1/K is L_1. As L_n/K is abelian and contains L_1, this gives the exact intersection
+    M_1 intersect L_n = L_1.
+In particular Gal(M_1 L_n/L_n) maps isomorphically to Gal(M_1/L_1).
+
+The Kummer translation image U_n of Gal(M_n/L_n) is an additive subgroup of V_n^2=R_n^4, hence an R_n-submodule. M_n contains M_1 L_n by multiplying division points by p^(n-1). The restriction onto Gal(M_1 L_n/L_n) is surjective by Galois theory, and corresponds exactly to multiplying the translation by p^(n-1), i.e. reduction of its coordinates modulo p. The intersection proved above gives U_n mod p=F_p^4. A submodule of R_n^4 surjecting modulo p is the whole R_n^4: lift four standard coordinate vectors, form their matrix, whose determinant is a unit, and invert it over R_n. Equivalently apply Nakayama's lemma. Therefore
+    Gal(M_n/L_n)=R_n^4,
+    Gal(M_n/K)=R_n^4 semidirect (R_n^*)^2,
+    [M_n:K]=p^(4n)*phi(p^n)^2=(p-1)^2*p^(6n-2).
+The equality with the full semidirect product follows from the affine embedding defined by the chosen division points: every linear part has all p^(4n) possible translations, so the image is the entire affine group. At all higher levels as well, the scalar diag(2,2) proves that the maximal abelian subextension is L_n. No extra p-adic saturation premise, higher-level cohomology vanishing, or assumption about the analytic rank has been used.
+
+### 3. Joint linear disjointness by inertia normal generation
+
+For distinct p and q in S use subscripts p,n and q,m to denote the fields above. At a place above p, E has good reduction and q^m is a unit. The extension M_{q,m}/K is unramified there: for any division point R of a rational point (also allowing the identity, for torsion), inertia fixes its reduction, so sigma(R)-R is in the formal group and is killed by q^m. Multiplication by q^m is invertible on the formal group, so sigma(R)=R. This proves unramifiedness even if the point has a denominator at p. The same holds at both places over p and for any finite compositum of M_{q,m} with q different from p.
+
+Let G=Gal(M_{p,n}/K) and let N be the normal subgroup generated by its two inertia groups above the primes of K over p. Their images in T_n include the two full coordinate subgroups from Section 2, so N maps onto T_n. In particular N contains an element h with linear part diag(2,2). For every translation u, the commutator [h,u] lies in N by normality and is translation u. Hence N contains the full translation subgroup and is all of G. Consequently no nontrivial Galois subextension of M_{p,n}/K is unramified at both places over p.
+
+Now let C be any finite compositum of M_{q,m} for distinct q different from p. Its intersection with M_{p,n} is Galois over K and unramified above p. The normal-generation assertion forces this intersection to be K. For finite Galois extensions, trivial intersection with the entire previous compositum implies linear disjointness. Induct on the number of auxiliary primes. This proves full joint disjointness, not merely pairwise intersections:
+    Gal(product_{p in A} M_{p,n_p}/K)
+        = product_{p in A} [ (Z/p^n_p Z)^4 semidirect ((Z/p^n_p Z)^*)^2 ]
+for every finite subset A of S and any n_p>=1. The degree is the product of the displayed degrees. Passing to compatible inverse limits also gives the full product of p-adic affine groups over p in S, in the profinite sense; every finite-level projection is full, and a compact image that is dense in this product is closed and hence full. This does not assert unrestricted independence over Q: complex conjugation is shared, so the groups over Q have the common index-two restriction to K.
+
+### 4. Simultaneous prime-power witnesses and exact densities
+
+For a good prime ell different from p split in K, the earlier mod-p argument works verbatim on V_n. The reduction of a rational combination uP+vQ is divisible by p^n iff the sum of its two translations vanishes in V_n/(g-1)V_n, where g is linear Frobenius. The finite-field Kummer map E(F_ell)/p^n E(F_ell) -> V_n/(g-1)V_n is an isomorphism: the fixed-division-point criterion gives injectivity and the cardinalities agree by the equality of kernel and cokernel cardinalities for endomorphisms of a finite group. In particular on g=1 the target is R_n^2 and the two translation columns form a uniform two-by-two matrix over R_n.
+
+Define the strong event A_{p,n}: all p^n-torsion is rational over F_ell and the reductions of P,Q form a basis of E(F_ell)/p^n E(F_ell) as a free R_n-module. This is not a claim about their generating the full p-primary group when it contains elements of order greater than p^n. Under g=1, a uniform matrix over R_n is invertible iff its mod-p reduction is invertible. The proportion is
+    (1-p^(-1))*(1-p^(-2)).
+The probability of g=1 conditional on splitness is phi(p^n)^(-2). Thus the conditional density is
+    d_{p,n}=(p+1)/p^(2n+1).
+This formula for n=1 agrees with a3937191. The full-torsion condition with odd p also forces splitness, since a Frobenius outside Gal(over K) exchanges the two CM lines, hence is not the identity.
+
+The events are conjugacy invariant over Q: their meaning is intrinsic to the reduced curve and rational points, and the two CM coordinates may be exchanged. Apply Chebotarev to the finite compositum and use the exact product image over K. For any nonempty finite A, the density among rational primes of satisfying every A_{p,n_p} is
+    (1/2)*product_{p in A} (p+1)/p^(2n_p+1).
+The factor 1/2 is shared, not multiplied once per p; conditional on splitness the events are independent, and their complements have the corresponding product law too. In particular every finite set of such local independence requirements has infinitely many rational primes witnessing all of them simultaneously. There is no claim of an effective bound on the smallest witness prime or of a uniform asymptotic when A or n_p grows with the prime-counting cutoff.
+
+For E_34 at p=5 and E_210 at p=13 the previous unit height determinants certified the mod-p premise. Thus for each curve separately all levels satisfy the theorem; e.g.
+    E_34: [M_{5,2}:K]=156250000, density A_{5,2}=3/3125;
+    E_210: [M_{13,2}:K]=144^1*13^10, density A_{13,2}=7/371293.
+These are deductions from the group formulas; no explicit division-field polynomials or new height calculations. The theorem on distinct primes is for one fixed curve and points, not a product assertion for these two different curves. We have not verified a second good auxiliary prime's saturation for either individual fixture at this stage.
+
+### 5. Infinite product versus prime asymptotics
+
+For a fixed curve with independent P,Q the cofinite set of good split saturated primes satisfies sum_p d_{p,1}<infinity, since d_{p,1}=(p+1)/p^3=O(p^-2). The product Haar measure of the event that at least one A_{p,1} occurs is exactly 1-product_p(1-d_{p,1}), by the independence theorem and continuity of probability; the product is positive, as follows from convergence of the sum of -log(1-d_{p,1}). Almost every element of the profinite product satisfies only finitely many A_{p,1} by the first Borel–Cantelli lemma. These are assertions about Haar measure, not automatically natural densities of infinite unions of Frobenius prime events. Finite Chebotarev controls cylinder sets, but an infinite union requires a uniform estimate on its omitted prime tail. Furthermore a prime ell itself has no Frobenius at its own ramified p=ell coordinate, and must be excluded from finite-level statements. No infinite-level exchange of limits is implicit here.
+
+Most importantly even these full p-adic affine images describe the division points of an already known rank-two subgroup. They contain no theorem connecting the central complex logarithmic derivative to the translations. The usual Euler factors depend on the linear action alone; the previous formula for the conditional translation distribution shows why independent finite Frobenius statistics are not by themselves a signed prime asymptotic. The result is a genuine extension of the arithmetic theorem, but is not evidence that the complex rank is two rather than four. Repeating finite density calculations will not resolve this gap. A quantitative uniform theorem and a rank-sensitive link to the central L-function, or a new archimedean reciprocity identity, are still missing.
+
+---
+
+## BSD-002. Relative norm limit and leading-coefficient ambiguity
+
+**Status:** Application candidate only. The symmetric Coleman unit itself is known: Ketelaars (2023), Example 3.2.2, p.34. Do not claim its construction as new.
+
+**Original note:** [theory-rank-two-cyclotomic-coleman-limit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-cyclotomic-coleman-limit.md)
+
+### 1. Hypotheses, notation, and source scope
+
+For E34 at p=5 (and E210 at p=13), previous exact arithmetic certificates established:
+* E/Q has algebraic and complex rank two, globally minimal short model, good ordinary reduction, and the canonical Neron-normalized trivial-Teichmueller p-adic series F(T)=T^2 U(T) with U in Z_p[[T]]^*.
+* E(Q_n)=E(Q) for every degree p^n finite ordinary cyclotomic layer Q_n (4febbe72); every nontrivial finite-order cyclotomic complex twist has nonzero central value, by interpolation and the unit power series. Thus analytic rank is two throughout the tower.
+* In the known integral symbol construction at c7990147 the raw plus symbols B are sixteen times the Fourier-integral symbol normalized by the full real Neron period Omega. No global Mordell-Weil index enters the RELATIVE regulator ratio, since the actual group of points is unchanged.
+
+Use gamma=1+p and T=gamma-1. Let alpha be the p-adic unit root of X^2-a_p X+p. For a finite-order character chi of exact order p^n on Gamma (extended trivially on the Teichmueller group), its primitive Dirichlet conductor is f_n=p^(n+1). The ordinary interpolation and Birch-Stevens identity with the same period normalization read
+   F(chi(gamma)-1)=alpha^(-(n+1))*B_chi/16,
+   B_chi/16=tau(chi)*L(E,chi^(-1),1)/Omega,
+where B_chi is the finite sum of raw plus symbols weighted by chi. Inversion of the character throughout is an equivalent convention and has no effect on a product over all primitive characters. The lower-level symbol term in the ordinary regularization disappears on a primitive character of conductor f_n. For the actual formula see the Math 258 notes, Modular symbols (continued), February 7 2019, Theorem 2.4 (PDF page index 4 visually inspected this turn), https://bpb-us-e1.wpmucdn.com/sites/harvard.edu/dist/a/189/files/2023/01/MODULAR-SYMBOLS-CONTINUED.pdf . The norm operator below is the multiplicative-formal-group specialization of the usual Coleman norm, see Bley–Hofer, Construction of elliptic p-units, Proposition 3.8, p.15, https://www.math.lmu.de/~bley/ImagSolRank2.pdf (PDF index 14 visually inspected). We prove the norm properties needed below directly; no novel general theorem on Coleman series is claimed.
+
+### 2. Exact adjacent relative quotient
+
+Let m=p^n, d_n=phi(p^n), and let L_n^* denote the first nonzero Taylor coefficient of the Hasse–Weil function over Q_n at 1. Define the real quotient in the usual field-relative height convention by
+   Q_n=L_n^* sqrt(disc(Q_n))/(Omega^(p^n) Reg_rel(Q_n)).
+Here Reg_rel is the regulator using the height pairing scaled by the degree p^n relative to the rational base. Since the free Mordell–Weil group is unchanged and of rank two, Reg_rel(Q_n)=p^(2n) Reg_Q. The real period is Omega at each embedding: at the ramified prime p the original model has good reduction, and at other places the extension is unramified, so the chosen global minimal differential remains minimal. Alternatively this displayed formula explicitly defines our quotient, without a BSD assertion.
+
+The quotient of the leading coefficients L_n^*/L_(n-1)^* is the product of L(E,chi,1) over exact-order-p^n characters, by Artin factorization. The conductor-discriminant formula gives disc(Q_n)/disc(Q_(n-1))=f_n^d_n. The complex Gauss sum pair identity tau(chi)tau(chi^-1)=chi(-1) f_n=f_n applies to all these characters, and none is self-inverse because p is odd. Hence the product of the Gauss sums is f_n^(d_n/2) with positive sign. Together with the regulator ratio p^2 and the period ratio Omega^d_n, this proves
+   Q_n/Q_(n-1) = p^(-2) prod_{ord chi=p^n}(B_chi/16).
+The product is the rational norm of the cyclotomic polynomial value obtained from the finite rational symbol sum. It is positive since complex conjugates of B_chi pair, and none vanishes.
+
+Now set K_n=Q_p(zeta_{p^n}), and evaluate F at T=zeta-1. The interpolation identity gives B_chi/16=alpha^(n+1) F(zeta-1) after embedding the algebraic value into Qbar_p. Multiplying over all primitive roots (all conjugates) and using N_{K_n/Q_p}(zeta-1)=p (d_n even) yields the EXACT identity in Q_p:
+   r_n := Q_n/Q_(n-1)
+        = alpha^((n+1)d_n) * N_{K_n/Q_p}(U(zeta_{p^n}-1)).
+The left side is already rational by the complex-symbol calculation. We do not give Q_0 itself a p-adic realization. Since U has integral coefficients and unit constant, its value at zeta-1 is a unit. The cyclotomic local norm group is p^Z*(1+p^n Z_p) (see the local class field theory blueprint https://kbuzzard.github.io/ClassFieldTheory/blueprint/sect0003.html, theorem on the norm group, actual HTML consulted). Thus its unit norms are 1 mod p^n. Euler's theorem also gives alpha^d_n=1 mod p^n. Therefore r_n belongs to 1+p^n Z_p. The cumulative rational ratios u_n=Q_n/Q_0=prod_{k=1}^n r_k converge to a p-adic unit u_infty in 1+p Z_p, with u_infty/u_n=1 mod p^(n+1). This is a relation for the relative quantities only, not a rank-two p-adic BSD identity.
+
+### 3. Compute the limit using the Coleman norm
+
+Put X=1+T, and let N denote the Coleman norm on R=Z_p[[T]]^*, characterized by
+   (N h)(X^p-1)=prod_{omega^p=1} h(omega X-1).
+One construction is the algebra norm on the rank-p finite free extension Z_p[[S]] -> Z_p[[T]], S=(1+T)^p-1 (Weierstrass division in T by the monic degree-p relation). Identify the source power-series variable S with T after taking the norm. In the mod-p extension, S=T^p, so the norm is the p-th power and the trace is zero. It follows that N h = h mod p (over F_p), and for h=1+p^j b, j>=1, N h=1 mod p^(j+1) by the determinant expansion and divisibility of the trace by p. These also follow from the cited Proposition 3.8. By multiplicativity, N^(n+1) h / N^n h =1 mod p^(n+1), inductively. Thus N^n h converges p-adically in R to a unit h^Col with N h^Col=h^Col; continuity follows from the same congruences. No extra analytic assumption on h is needed.
+
+Iteration at T=0 gives
+   (N^n U)(0)=prod_{zeta^{p^n}=1} U(zeta-1)
+             = U(0) prod_{k=1}^n N_{K_k/Q_p}(U(zeta_{p^k}-1)).
+This follows directly by iterating the displayed defining product, including the trivial root. Consequently, with A_n=sum_{k=1}^n (k+1)d_k,
+   u_n=alpha^A_n * (N^n U)(0)/U(0).
+Here A_n=(n+1)p^n-1-(p^n-1)/(p-1); each A_n is divisible by p-1 and A_n tends p-adically to -(p-2)/(p-1). Writing <alpha> for the principal-unit part of alpha, ordinary p-adic exponentiation on 1+p Z_p gives the exact limit formula
+   u_infty=<alpha>^(-(p-2)/(p-1)) * U^Col(0)/U(0).
+In particular for p=5 the exponent is -3/4. This computes the relative limit in terms of a specific Coleman norm-fixed series; it does not identify U^Col(0) with an archimedean determinant. The missing scalar is now explicit, rather than silently discarded.
+
+### 4. A unit ambiguity preserving every relative norm
+
+For any a in Z_p^*, define a symmetric integral unit
+   g_a(T)=X^((1-a)/2)*(X^a-1)/(X-1), X=1+T.
+Because p is odd the exponents belong to Z_p, and the binomial series defining X^b has integral coefficients for every b in Z_p. The quotient is integral with constant a. Thus g_a is a unit and g_a(0)=a. The substitution X->X^-1 fixes g_a by direct cancellation; hence multiplication by g_a preserves any fixed functional-equation identity F(T)=w(X) F(X^-1-1) where w is unchanged. For primitive p^k-th roots, g_a(zeta-1)=zeta^((1-a)/2)*(zeta^a-1)/(zeta-1), using reduction of the p-adic exponents modulo p^k. Raising to the a-th power permutes the primitive roots. The product of all primitive roots is 1. Therefore
+   N_{K_k/Q_p} g_a(zeta-1) = 1 for every k>=1.
+Equivalently N g_a=g_a: for the numerator and denominator use prod_{omega^p=1}(omega X-1)=X^p-1, and multiplication by a permutes omega. The monomial factor is likewise fixed. These identities can first be verified for positive odd integers a prime to p, and extended by continuity of binomial powers to all Z_p^*. The exact primitive norm argument already works directly for arbitrary a.
+
+It follows that replacing U by U*g_a preserves r_n for ALL n, the characteristic ideal (T^2), the order of the zero, and the functional equation just described, while changing the leading coefficient from U(0) to a U(0). Thus even the complete relative norm sequence does not determine the leading coefficient, even with those formal constraints imposed. This is stronger than the ambiguity of an arbitrary characteristic ideal generator: it preserves every individual primitive norm, not just valuations and squareclasses.
+
+There is also a finite-interpolation refinement. If a=1 mod p^N, then for every nontrivial root of order dividing p^N, g_a(zeta-1)=1 exactly. Multiplication by g_a therefore preserves all values F(zeta-1) up to level N, including the zero at the trivial character. It preserves the entire pushforward into Z_p[Gamma/Gamma^(p^N)], since that ring embeds into its semisimple Q_p-algebra and evaluation at all characters is injective there. Nevertheless its leading coefficient is multiplied by a, which can differ from 1. Taking a=1+2p^N, a positive odd integer, gives an explicit example. This does not contradict determination of the full modular form by ALL individual twisted values: the modification generally changes those values above level N. Nor do we assert that F*g_a is itself an elliptic L-function. These are formal unit modifications demonstrating exactly the information lost by retaining only norms and finitely many interpolation layers. They are NOT counterexamples to the BSD comparison.
+
+Under the Coleman formula both U(0) and U^Col(0) acquire the same factor a, so the ratio and the relative limit remain unchanged. In particular a theorem identifying just u_infty cannot establish q_p=q_infty without new input fixing the common scalar. The ordinary main conjecture, the exact tower rank and primary Sha statements, and this whole relative norm calculation do not determine that scalar.
+
+---
+
+## BSD-003. Rank-neutral multiquadratic towers preserving points and all primary defects
+
+**Status:** Candidate consequence of Burungale–Tian and Burungale–Flach. Rank stability and simultaneous rank-zero twists are established research topics; no priority claim.
+
+**Original note:** [theory-rank-two-neutral-multiquadratic-defect.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-neutral-multiquadratic-defect.md)
+
+### 1. Verified external input and scope
+
+Ashay A. Burungale and Ye Tian, A rank zero p-converse to a theorem of Gross–Zagier, Kolyvagin and Rubin, Annals of Mathematics 203 (2026), 1–13, DOI 10.4007/annals.2026.203.1.1, https://annals.math.princeton.edu/2026/203-1/p01 . The actual publisher's abstract, retrieved in this turn, states the rank-zero converse for rational CM elliptic curves at any prime and the even-parity Goldfeld consequence for positive squarefree congruent-number twists.
+
+Ashay Burungale and Matthias Flach, The conjecture of Birch and Swinnerton-Dyer for certain elliptic curves with complex multiplication, https://arxiv.org/html/2206.09874v3, actual HTML Corollaries 2 and 3 and the paragraph between them checked in this turn. Corollary 3 states that the full BSD formula holds for a density-one subset of the positive squarefree integers congruent to 1,2,3 modulo 8, using central nonvanishing. Corollary 2 applies to rational CM elliptic curves with nonzero central value and gives finiteness of both the rational point group and the full Sha, together with the exact leading coefficient formula. We use the density statement for nonvanishing, and the rank-zero theorem only at twists with nonzero central value. No analytic-rank-two conjecture is used.
+
+Use the explicit congruent-number root number formula of Root numbers and parity phenomena, Bull. Lond. Math. Soc., DOI 10.1112/blms.12931, Theorem 3.40, https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/blms.12931 (actual theorem statement retrieved). For positive squarefree D, the sign is +1 precisely when D=1,2,3 modulo 8, and -1 when D=5,6,7 modulo 8. We do not use the parity conjecture to infer any algebraic rank.
+
+For the current state of the higher-rank comparison, the actual updated abstract of Castella, Generalised Kato classes on CM elliptic curves of rank 2, https://arxiv.org/abs/2204.09608, confirms the two-dimensional Selmer criterion for a generalized Kato class, not a complex rank-two converse. The newly dated abstract of Burungale–Tian, Notes on the p-converse to the Gross–Zagier and Kolyvagin theorem for odd p, arXiv:2612.09147, submitted 5 December 2026, https://arxiv.org/abs/2612.09147, explicitly concerns coranks 0 and 1 and deduces the odd-prime result from an announced automorphic lower bound. We do not assume the announced general converse or its missing higher-rank extension. No PDF was opened or analyzed in this stage; references were checked at HTML statement/abstract level, not full proof level.
+
+### 2. Simultaneous rank-zero companion twists
+
+Let E_D:y^2=x^3-D^2*x, D positive squarefree with D=1,2,3 mod 8. Put Z={positive squarefree a congruent to 1,2,3 mod 8 with L(E_a,1)=0}. The cited density theorem implies #Z intersect [1,X]=o(X): the positive-sign squarefree set has positive natural density in the positive integers and Z has relative density zero in that set. We use this qualitative little-o, not any effective error term.
+
+Lemma. Fix a finite nonempty list of positive squarefree parameters A_1,...,A_t with positive root numbers. Fix a positive modulus M divisible by 8 and all primes dividing their product. There exist infinitely many positive squarefree integers d>1 with d=1 mod M, coprime to all A_i, having at least two distinct prime factors outside M, such that
+    L(E_(A_i d),1) != 0  for EVERY i.
+
+Proof. Choose two distinct odd primes q,r outside M (there are infinitely many primes by Euclid). Set d=q*r*u. Choose u positive squarefree in a fixed unit residue class modulo M*q*r, requiring u=(q*r)^(-1) mod M and u=1 mod q*r. The Chinese remainder theorem applies. Such u have positive density: for a modulus B and unit residue a, the identity mu^2(u)=sum_{e^2|u}mu(e) and counting the allowed residue classes give
+    #{u<=Y squarefree, u=a mod B}
+      = (Y/B)*prod_{ell not dividing B}(1-ell^(-2)) + O_B(sqrt(Y)).
+Indeed e is coprime to B, there is exactly one allowed residue for u/e^2 modulo B, the sum of the O(1) errors for e<=sqrt(Y) is O(sqrt(Y)), and the omitted tail of sum e^-2 contributes O(sqrt(Y)). The Euler product is positive. Thus the candidate d have positive density in d (with q,r fixed at this step), are squarefree, and are divisible by both q,r. Each A_i*d is squarefree and has the same residue mod8 as A_i. For a fixed i the number of candidates d<=X with L(E_(A_i d),1)=0 is at most #Z intersect [1,A_i X]=o(X), because multiplication by A_i is injective on the candidates. A finite union of these exceptional sets is o(X). This proves the lemma, in fact a positive density of valid choices within the specified candidates. The constants may depend on the previously fixed list and modulus. This is not a uniform density estimate for a growing list.
+
+Now construct d_1,d_2,... recursively. At step n+1 take the A_i to be all parameters D*product_{j in J} d_j for J subset {1,...,n}, including the empty subset. Enlarge M to include all primes dividing 2D and the previous d_j, and to include a factor ell for every prescribed odd rational prime ell that must split, with 8 for 2. The lemma gives d_(n+1)=1 mod M, squarefree with at least two fresh odd prime factors and disjoint support from D and every prior d_j. All new vertices, including twists of the original base, have central value nonzero. Old nonempty vertices retain their property. The squareclasses d_j are independent because they have disjoint nonempty prime support. Therefore
+    F_n=Q(sqrt(d_1),...,sqrt(d_n)), [F_n:Q]=2^n,
+is a nested totally real elementary abelian extension and every nontrivial quadratic twist of E_D occurring in its character decomposition has analytic rank zero, algebraic rank zero and finite full Sha. Each prescribed prime splits completely in every F_n (at odd primes d_j is a unit square by Hensel; at 2 each d_j=1 mod8 is a square in Q_2). One can include an increasing prescribed finite list at each step for splitting in the subsequent increments, but not demand that all rational primes split in a nontrivial extension. No individual d_j was numerically selected here. The proof is existential and gives no bound on its least possible value.
+
+### 3. No new rational points, even integrally
+
+Fix a finite level F=F_n, G=Gal(F/Q). Artin factorization of the Hasse–Weil function over F gives
+    L(E_D/F,s)=L(E_D/Q,s) * prod_{empty != J subset {1,...,n}} L(E_(D d_J)/Q,s),
+where d_J=product_{j in J} d_j. All the displayed extra factors are nonzero at 1. Hence the complex order is exactly the original order, whether or not BSD holds at the base. The rational group E_D(F) tensor Q splits into the character eigenspaces of G by averaging. The eigenspace for the quadratic character of d_J is isomorphic to E_(D d_J)(Q) tensor Q by the usual quadratic twisting isomorphism: on F-points the Galois conjugation of that isomorphism differs by the scalar sign character. Rational invariants descend after tensoring by trace, or by flatness of Q over Z. Thus all nontrivial eigenspaces vanish and the rational Mordell–Weil rank is unchanged.
+
+We strengthen this to equality of actual groups. Every nontrivial subfield of F contains a quadratic subfield Q(sqrt(d_J)), with J nonempty, and that subfield ramifies at at least two distinct odd primes of good reduction of E_D: each d_j is squarefree with at least two prime factors outside 2D and the supports are disjoint. For any prime ell and any ell^a-torsion point, its division field is unramified at good primes v different from ell. Here is the elementary local argument also used in 22867f2e: at a good reduction place of residue characteristic v not dividing the order, inertia fixes the reduction of a torsion point, so its difference with the original point is torsion in the formal group; multiplication by that order is an automorphism of the formal group, so the difference vanishes. The same proof applies to the field of all b-division points of any fixed rational point when b is prime to v. These fields are finite Galois after including the relevant torsion points, and the argument applies to their inertia groups. Good reduction reduction maps can be used after finite extension by properness and smoothness of the elliptic model.
+
+For each ell^a the intersection F intersect Q(E_D[ell^a]) is trivial: otherwise it would contain a quadratic subfield ramified at two good primes, at least one of which is not ell, contrary to the unramifiedness. Consequently all ell-primary torsion points defined over F are rational over Q. Applying this to each primary component gives equality of the full torsion groups. We did not assume that torsion has order four for this step.
+
+Since the rational rank is unchanged, for any P in E_D(F) the differences gP-P lie in this common torsion group, fixed pointwise by G. Hence g->gP-P is a homomorphism. As G has exponent two, 2P is rational. The field of all halves of that particular rational point, including E_D[2], is unramified at every odd good prime by the same prime-to-v division argument. Its intersection with F is again Q. It contains P, so P is rational. Therefore
+    E_D(F_n)=E_D(Q)  for ALL n.
+This exact point-rigidity uses the two fresh good ramified primes in each quadratic generator; ordinary rank equality alone would not ensure it. It is not a statement that all rank-neutral multiquadratic fields preserve the integral group.
+
+### 4. All primary coranks and the full finiteness defect are unchanged
+
+Write D_p(E/M)=Sha(E/M)[p^infinity], t_p(E/M)=rank_Zp T_p D_p(E/M), and c_p(E/M)=corank_Zp Sel_(p^infinity)(E/M)=rank E(M)+t_p(E/M). All of these primary groups are cofinitely generated at finite number fields.
+
+For odd p, restriction and corestriction give an actual isomorphism of p-primary Sha groups
+    D_p(E_D/F_n) ~= direct sum_{J subset {1,...,n}} D_p(E_(D d_J)/Q).
+To see this, on the F-primary group the elementary abelian G has order 2^n, invertible on a p-primary group. Its character idempotents give a direct sum of eigenspaces. For each J, transport the group of the twist over F to the original curve via the F-defined twisting isomorphism, which changes the action by the character chi_J. Restriction from the twist over Q lands in the corresponding eigenspace. Corestriction composed with restriction is multiplication by 2^n, while restriction composed with corestriction on an invariant class is the sum over G, hence also multiplication by 2^n. Both are invertible on the primary groups, so restriction is an isomorphism onto the corresponding eigenspace. These are identities on Weil–Chatelet cohomology and preserve local triviality by functoriality, so hold on Sha. The same proof on Selmer groups is possible, but is unnecessary here. Thus the extra summands at odd p are finite; they need not be zero.
+
+For p=2, do NOT use integral character idempotents in Z_2[G]. Pass to T_2 Sha tensor Q_2 and perform the same restriction/corestriction and twisting argument there, where 2^n is invertible. The Tate module is torsion-free; the identities hold on it by compatibility with multiplication by p, then on its rationalization. Every nontrivial companion twist has finite full Sha, so its Tate module is zero. For all primes p we conclude
+    t_p(E_D/F_n)=t_p(E_D/Q),   c_p(E_D/F_n)=c_p(E_D/Q).
+In particular finiteness of any individual primary Sha is equivalent over Q and over F_n. At p=2 the finite primary groups need not be isomorphic or have the same size.
+
+There is also an exact full-finiteness equivalence. Let d=2^n. The sum of the restriction maps from all quadratic twists over Q, transported to E_D over F_n, has image containing d*Sha(E_D/F_n): for any x, the unnormalized character projections sum_{g} chi_J(g)*g x lie in these images, by the restriction-corestriction identity for the twist. Summing over J gives d*x by character orthogonality. If base full Sha is finite then all the sources are finite, so d*Sha(E_D/F_n) is finite. Its kernel Sha(E_D/F_n)[d] is finite by the finite d-Selmer group; hence the whole group is finite. Conversely restriction from base Sha has kernel killed by d (again finite by Selmer), so finiteness over F_n implies finiteness over Q. This does not require full-finiteness of the base as an input to constructing the fields.
+
+Combining with Section 3, for EVERY prime p the exact defect
+    ord_(s=1)L(E_D/F_n,s)-c_p(E_D/F_n)
+equals the corresponding defect over Q. In particular a hypothetical rank-two discrepancy with finite p-primary Sha survives throughout this arbitrarily large degree tower, even with p and any fixed finite collection of other primes totally split. This is an actual structural consequence for the rank-defect research program, not a bound forcing that defect to be zero. Low-corank converse theorems do not apply to a rank-two base by this construction: its corank is not lowered. The December 5 notes only treat coranks zero and one.
+
+### 5. Exact relative real leading coefficient, without the base BSD formula
+
+For definiteness use the standard globally minimal short model of the positive squarefree congruent-number family (at odd bad primes the discriminant valuation is six, at 2 it is six for odd D and twelve for even D; in the latter case nonminimality would force good reduction, contradicted by the standard conductor formula). Choose the prescribed splitting list to include all bad primes. Then the minimal differential stays minimal over F: those places split entirely and all others have good reduction. All archimedean places are real, and the full real Neron period Omega_D is the same at each. Use the same height normalization as the previous real quotient calculations: relative height over F is [F:Q] times the absolute rational height. If r is the known algebraic rank, actual equality of groups proved above gives Reg_rel(F)=d^r Reg_Q, d=[F:Q]. No unknown Mordell–Weil index enters.
+
+For each nonempty J, d_J is odd squarefree and 1 mod8, so the discriminant of Q(sqrt(d_J)) is d_J. The twist E_(D d_J) has full real period Omega_D/sqrt(d_J), by the real isomorphism scaling x,y by d_J,d_J^(3/2) and the invariant differential by d_J^(-1/2). Its short model is globally minimal by the same argument (at old bad places the twisting scalar is a local square unit, at new odd primes the discriminant valuation is six). The conductor-discriminant formula for the multiquadratic field gives disc(F)=prod_{J nonempty} d_J. These are standard exact degree and period conventions, with no conjectural leading-term statement.
+
+Define Q_F=L^*(E_D/F,1)*sqrt(disc F)/(Omega_D^d Reg_rel(F)) and Q_Q=L^*(E_D/Q,1)/(Omega_D Reg_Q). Here L^* is the first nonzero Taylor coefficient at the ACTUAL analytic order; we do not assume that it equals the coefficient at the algebraic rank. Use Artin factorization, exact rank neutrality and the period and discriminant identities to obtain
+    Q_F/Q_Q = d^(-r) * prod_{J nonempty} [L(E_(D d_J),1)/Omega_(D d_J)].
+Each factor in brackets equals the exact rank-zero BSD quotient
+    (#Sha(E_(D d_J)/Q) * prod_v c_v(E_(D d_J))) / #E_(D d_J)(Q)_tors^2
+by Burungale–Flach Corollary 2. Thus the relative quotient is a positive nonzero rational number explicitly described by rank-zero arithmetic. In particular Q_F is rational if and only if Q_Q is rational. This does not determine the absolute base coefficient. The field-relative convention is stated explicitly so that no comparison is made to an unspecified height scaling. The formula is independent of the still-unproved rank-defect formula.
+
+---
+
+## BSD-004. Strip-positive kernel bound and uniform zero-sum obstruction
+
+**Status:** Candidate application; the harmonic Poisson/Harnack ingredients are classical and the sharp mass bound needs a priority check.
+
+**Original note:** [theory-rank-two-neutral-tower-positive-kernel-barrier.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-neutral-tower-positive-kernel-barrier.md)
+
+### 1. Setup and references
+
+Fix E=E_D with D positive squarefree and positive root number, and take the rank-neutral multiquadratic tower F_n of the preceding note. Put m=2^n, d_J=product_(j in J) d_j, with d_empty=1, and L_J(s)=L(E_(D d_J),s). The supports of the d_j are disjoint, prime to 2D and each other; d_j=1 mod 8. The previous existence result supplies L_J(1)!=0 for nonempty J, and the base order r_an and every primary Selmer corank remain unchanged. The proof below needs only this exact analytic factorization and rank neutrality, not any rank-two comparison. Let N be the conductor of E_D. The standard congruent-number conductor formula gives N_J=N*d_J^2, since the twisting scalar is squarefree, prime to 2D, and locally a square at 2. Thus the product completed L-function in weight-two normalization has degree 2m and conductor
+    C_n=prod_J N_J = N^m * prod_(j=1)^n d_j^m,
+    log(C_n)/m=log N+sum_(j=1)^n log d_j -> infinity.
+The product formula follows by counting the m/2 subsets containing any fixed j. Equivalently C_n=N^m disc(F_n)^2. We use completed functions, whose zeros are counted with multiplicity; each factor is entire and has nontrivial zeros in |Re(s-1)|<=1/2. All assertions below refer to the product of those completed functions, so no ambiguity about a field gamma factor or omitted bad Euler factor occurs.
+
+Sources actually consulted in this turn:
+- S. Omar, On small zeros of automorphic L-functions, C. R. Acad. Sci. Paris Ser. I 352 (2014), 551–556, DOI 10.1016/j.crma.2014.06.004, https://www.numdam.org/item/10.1016/j.crma.2014.06.004.pdf, Lemma 1 and Theorem 2.1 (PDF zero-based page 2 visually inspected). The explicit formula is unconditional for its stated tests; the subsequent small-zero conclusions assume GRH and are NOT imported here. We use the ordinary conductor term of the formula.
+- H. Iwaniec and E. Kowalski, Analytic Number Theory (AMS, 2004), Theorem 5.8 and the holomorphic specialization Theorem 5.38. The theorem statements were checked in retrieved text at https://www.scribd.com/document/807332382/Colloquium-Publications-53-Henryk-Iwaniec-Emmanuel-Kowalski-Analytic-Number-Theory-American-Mathematical-Society-2004 and the uniform-error description in J. Lagarias, Li Coefficients for Automorphic L-Functions, section 2 (retrieved text). We use the classical uniform zero-count estimate with fixed weight two and degree two, not a result on low-lying zeros on the critical line. No full independent proof audit of these sources.
+- The strip-harmonic estimate below is proved directly from the disk Poisson formula. No originality or priority claim.
+
+### 2. Exact mass lower bound for a strip-positive kernel
+
+Let a>0, S_a={z in C: |Re z|<a}, and let H be holomorphic on S_a with H(0)=1 and u(z)=Re H(z)>=0 there. Positivity at 0 and the harmonic minimum principle imply u>0. We prove
+    integral_R u(it) dt >= 2a.
+The integral is allowed to be infinite. In particular for the centered critical strip of an elliptic L-function, a=1/2, its mass is at least 1.
+
+First, the simpler Harnack bound comes from the conformal map
+    w=tan(pi*z/(4a)): S_a -> unit disk.
+It maps 0 to 0 and it to i*tanh(pi*t/(4a)). The disk Harnack inequality gives
+    u(it) >= (1-|w|)/(1+|w|) = exp(-pi*|t|/(2a)).
+Integrating gives 4a/pi (in particular 2/pi at a=1/2). This already forbids concentrating arbitrary strip-positive tests into intervals of arbitrarily small integral mass.
+
+For the sharp estimate use the positive harmonic function v(w)=u(z(w)) on the disk, with v(0)=1. There is a probability measure mu on the unit circle with
+    v(w)=integral P(w,theta) dmu(theta),
+    P(w,theta)=(1-|w|^2)/|exp(i theta)-w|^2.
+For completeness, apply the disk Poisson formula to v on circles of radius R<1; the boundary measures v(R exp(i theta)) dtheta/(2pi) have mass 1 by the mean-value property. A weakly convergent subsequence as R->1 gives mu; for fixed w the Poisson kernels with w/R converge uniformly to the displayed kernel. This proves the required representation.
+
+On the central axis put r=tanh(pi*t/(4a)), so dt=(4a/pi) dr/(1-r^2). Tonelli applies to the nonnegative Poisson kernel. For a fixed theta its axis integral is
+    (4a/pi) integral_(-1)^1 dr/(1-2r*sin(theta)+r^2).
+Pair r and -r in the integral. The mean of their integrands is
+    (1+r^2)/((1+r^2)^2-4r^2*sin(theta)^2) >= 1/(1+r^2).
+Thus the integral is at least (4a/pi)*(pi/2)=2a, independently of theta, including theta for which it diverges. Integrating with the probability measure proves the claim.
+
+The bound is attained in this class by
+    H_a(z)=sec(pi*z/(2a)).
+It is holomorphic on the open strip, has H_a(0)=1, and Re H_a(z)>0 there: cos(pi*z/(2a)) has positive real part for |Re z|<a, and the reciprocal preserves this property. On the imaginary axis it is sech(pi*t/(2a)), whose integral is 2a (also follows from the preceding formula with boundary measure supported at theta=0 and pi). This establishes sharpness, not merely a bound on a particular rational kernel. At a=1/2 the extremizer has poles on the boundary and need not be an admissible explicit-formula test. For a>1/2 it is analytic past the closed critical strip and decays exponentially on vertical lines inside it. In particular a->1/2 from above makes its mass tend to 1. We do not assume every holomorphic positive kernel automatically meets all technical explicit-formula hypotheses.
+
+For tests satisfying the usual Weil explicit-formula hypotheses and Fourier/Laplace convention
+    H(z)=integral_R f(x) exp(z*x) dx,
+Fourier inversion yields Re f(0)=(1/(2pi)) integral_R Re H(it) dt. The conductor contribution to the real zero sum is Re f(0)*log(C_n); hence for any admissible strip-positive H with H(0)=1 it is at least
+    (a/pi)*log(C_n).
+This applies even when H is selected separately for every level n. The result is a bound on the conductor term, NOT by itself a lower bound on the full explicit formula: the prime and gamma terms can have signs and can cancel the conductor term. A claim that the full formula diverges must use additional input, as in the next section.
+
+### 3. Uniform zero-sum obstruction for fixed wider-strip positivity
+
+Fix a>1/2 once and for all, and allow H_n to be an arbitrary level-dependent holomorphic function on S_a satisfying H_n(0)=1, Re H_n>=0 there. Assume its sum over zeros is finite if it is to be used as an upper bound (if the nonnegative sum diverges, it is no useful upper bound). Let
+    B_n(H_n)=sum_{J} sum_{rho zero of completed L_J} Re H_n(rho-1),
+counted with multiplicities. This is nonnegative, and contains the central order r_an with weight 1. The preceding rank-neutral factorization makes the other central contributions zero. We prove that the *actual upper-bound expression*, rather than just its conductor term, grows without bound uniformly over all such H_n:
+    B_n(H_n) >= c_a log(C_n)   for all sufficiently large n,
+with c_a>0 independent of n and H_n. In particular B_n(H_n)/m tends to infinity uniformly.
+
+Use the uniform Riemann–von Mangoldt estimate for primitive weight-two cusp forms (Iwaniec–Kowalski 5.8, 5.38 in unitary normalization), with the shift s->s-1/2 back to the elliptic normalization. For T>=2 it gives
+    Z_J(T) = (T/pi) log(N_J*(T/(2*pi*e))^2) + O(log(N_J*(T+3)^2)),
+where Z_J(T) counts nontrivial zeros with |Im rho|<T, and the implied constant can be chosen uniformly for these fixed-weight degree-two forms. We only need the coefficient T/pi of log N_J and the O(log N_J) uniform error at a fixed T. Including or excluding the boundary heights changes the error by O(log(N_J*(T+3)^2)); choose the strict inequality as in the cited theorem. Summing this formula over the m factors gives, for fixed T,
+    sum_J Z_J(T) >= (T/pi-C)*log(C_n)-C_T*m
+for some absolute C and a constant C_T depending only on T. Choose a sufficiently large FIXED T so T/pi-C>0. Since log(C_n)/m->infinity, for all sufficiently large n the right-hand side is at least c_T*log(C_n) with c_T>0. No GRH or zero-density result on the critical line is used; all counted zeros are inside the closed critical strip.
+
+The compact rectangle |Re z|<=1/2, |Im z|<=T lies strictly inside S_a because a>1/2. The conformal map w=tan(pi*z/(4a)) has max modulus r_(a,T)<1 on it. By Harnack, for EVERY kernel H_n and EVERY z in that rectangle,
+    Re H_n(z) >= (1-r_(a,T))/(1+r_(a,T)) = h_(a,T)>0.
+Every zero counted above therefore has weight at least h_(a,T). All other zero contributions are nonnegative. This proves B_n(H_n)>=h_(a,T)*c_T log(C_n), as claimed. Constants may become very small as a approaches 1/2 or T grows, but they are fixed and strictly positive in this theorem.
+
+The distinction between the conclusions in Sections 2 and 3 is deliberate. Section 2 applies to the open critical strip itself and to shrinking positivity margins. Section 3 requires a fixed a>1/2: without it, zeros approaching the strip edges need not have a uniform Harnack lower bound. We have NOT proved an analogous full zero-sum obstruction for arbitrary sequences of shrinking margins, tests positive only at actual zeros, non-harmonic test weights, or GRH-based narrow kernels. Nor do we claim that the fixed-wide-strip obstruction by itself disproves every explicit-formula approach to BSD. It rigorously excludes the suggested strategy within this class, even when the kernel is optimized anew on each field.
+
+### 4. Positive combinations of intermediate-field bounds cannot improve the base bound
+
+This is a separate elementary obstruction that does not require the growth estimate. For a finite level F_n with G=Gal(F_n/Q) and any subgroup H<=G, write F_n^H for its fixed field. Artin factorization of the completed functions gives
+    Z(H,K)=sum_{chi in Ghat, chi|_H=1} Z_chi(K),
+where K is any *single common* strip-positive kernel for which the sums converge, and Z_chi(K) is the corresponding real weighted zero sum for the completed twisted L-function. The conductor and gamma factors match under completed Artin factorization (or define the left by the completed product). In this neutral tower the central orders of every nontrivial twist are zero.
+
+Allow any finite real linear combination of intermediate-field expressions with coefficients a_H. Collecting characters gives
+    sum_H a_H Z(H,K)=sum_chi b_chi Z_chi(K),
+    b_chi=sum_{H: chi|_H=1} a_H.
+If b_triv=1 and every b_chi>=0, then the combined expression is at least Z_triv(K), the same kernel bound for the original curve. This remains true even if some a_H are negative; it is positivity on the character factors that matters. Thus no such positive combination can improve the direct bound for that common kernel. Taking an infimum over a class of common kernels also cannot give a better optimal bound than the infimum of the base expressions over the same class. If each field is assigned a different kernel, this particular comparison no longer follows, and we do not claim it.
+
+One can exactly eliminate every companion contribution by taking b_triv=1, all other b_chi=0 (for example just take the base field; or subtract all companion completed factors from the full product). But that gives the original L-function and its original zeros, not a new order-sensitive estimate. Negative residual weights can reduce the expression but then nonnegativity of the uncounted zero contributions no longer follows by the same reasoning. New information about actual companion zeros or signed prime cancellation is necessary. Formal central-order neutrality is not that information.
+
+---
+
+## BSD-005. Signed twist cancellation and nonnormality at the center
+
+**Status:** Candidate combination; conditional GRH/conductor-growth observations remain conditional.
+
+**Original note:** [theory-rank-two-signed-twist-central-obstruction.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-signed-twist-central-obstruction.md)
+
+### 1. Inputs and sources
+
+Fix E=E_D:y^2=x^3-D^2*x with D positive squarefree and positive root number. The previous note at 1b92eaa4 constructs, for any finite list of primes required to split, independent positive squarefree d1,d2, both 1 mod8, with pairwise disjoint supports prime to 2D and the prescribed primes, such that E_(D*d1), E_(D*d2), E_(D*d1*d2) have nonzero central values. This uses the even-parity Goldfeld theorem of Burungale–Tian, A rank zero p-converse to a theorem of Gross–Zagier, Kolyvagin and Rubin, Annals of Mathematics 203 (2026), 1–13. Actual publisher abstract checked in this turn:
+https://annals.math.princeton.edu/2026/203-1/p01
+DOI 10.4007/annals.2026.203.1.1. We take the elementary simultaneous-choice deduction in 1b92eaa4 as input, rather than claiming effective control of the discriminants. In particular we may require every prime <=X and every prime dividing 2D to split. We use no hypothesis about the analytic rank of E itself. If its known algebraic rank is two, the rank-zero converse in the opposite direction (classical analytic rank-zero theorem) and the positive sign give analytic order a>=2 even. No rank-two converse is assumed.
+
+For the explicit formula use S. Omar, On small zeros of automorphic L-functions, C. R. Acad. Sci. Paris Ser. I 352 (2014), 551–556, DOI 10.1016/j.crma.2014.06.004, https://www.numdam.org/item/10.1016/j.crma.2014.06.004.pdf . Actual PDF zero-based page 2 inspected: Theorem 2.1 gives the unconditional explicit formula, in unitary normalization. Its later applications assuming GRH are not used in our unconditional result. The ordinary zero-count estimate with fixed GL2 degree and weight is the classical Riemann–von Mangoldt estimate used in the previous stage. For the normal-family argument below only the classical identity theorem and meromorphic normal convergence (spherical metric) are used. No novelty or priority claim.
+
+### 2. Signed log derivative and exact local filter
+
+Let chi1,chi2 be the quadratic Dirichlet characters of discriminants d1,d2, extended by zero at ramified primes, and let L_J be the four elliptic L-functions for J subset {1,2}, with L_empty=L(E,s). Define
+    R_X(s)=L_empty(s)*L_{12}(s)/(L_1(s)*L_2(s)),
+    D_X(s)=R_X'(s)/R_X(s).
+The subscript X records the chosen splitting cutoff, not a differentiation variable. All four curves have the same weight-two gamma factor and positive root number. The conductors are N_J=N*product_{j in J} d_j^2, because the discriminants have disjoint support prime to the old conductor and are local squares at the old bad primes. Thus N_empty*N_12=N_1*N_2. The ratio of completed functions equals the ratio of uncompleted functions as a meromorphic identity: the powers of 2pi, Gamma(s), and the conductors cancel. The functional equations therefore give R_X(s)=R_X(2-s) and D_X(s)=-D_X(2-s). The central orders of the three companion factors are zero. Hence ord_{s=1} R_X=a and Res_{s=1} D_X=a, exactly. This statement remains true if a is larger than two.
+
+For any good rational prime ell write A_ell,B_ell for the two Frobenius roots, |A_ell|=|B_ell|=sqrt(ell), and c_{ell,k}=A_ell^k+B_ell^k. At a new ramified prime of a twist, the curve has additive reduction (quadratic twist of a good curve at an odd prime of the j=1728 family), so its Euler factor is 1, corresponding to chi_J(ell)=0. At an old bad prime all twists are locally isomorphic to the base by the splitting condition, so those local terms cancel. Thus the logarithmic derivative Dirichlet series, absolutely convergent for Re(s)>3/2, gives the exact identity
+    -D_X(s)=sum_{ell good} sum_{k>=1}
+       c_{ell,k} log(ell) ell^(-ks)
+       * (1-chi1(ell)^k)*(1-chi2(ell)^k).
+The factorization of the signed coefficient is elementary expansion of the four signs. At every ell at most one character is zero (disjoint ramification). Hence for even k at least one factor is zero, including at a newly ramified prime. For odd k at unramified ell the factor is 4 if chi1(ell)=chi2(ell)=-1 and zero otherwise. At a prime ramified in one character it is 2 if the other character is -1, zero otherwise. At every ell<=X the factor is zero, since all chosen primes split and old bad terms cancel. Consequently the entire signed Dirichlet series is supported on odd powers of primes above X. This is stronger than cancellation of first Euler coefficients and uses exact signs, not an independence heuristic. It is not a theorem about the sign of c_{ell,k}.
+
+The same argument for n>=2 independent twists and Walsh weights (-1)^|J intersect S|, for any S subset {1,...,n} of size at least 2, cancels the conductors and gamma factors and every even prime power. Indeed the signed sums of 1 and of each indicator j in J are zero, and the local filter is product_{j in S}(1-chi_j^k)*product_{j notin S}(1+chi_j^k). At most one chi_j is zero at a prime, so some factor with j in S vanishes for even k. The central residue is again a when all nontrivial companions have nonzero center. We use only the four-factor case below, with no growth in the number of functions.
+
+### 3. Exact signed explicit formula with no short-prime contribution
+
+Let f be a real even C-infinity function of compact support on R, with integral 1, and define the entire test
+    H(z)=integral_R f(x) exp(z*x) dx.
+In particular H(0)=1. Its decay along vertical lines in any fixed strip follows by repeated integration by parts. The zero sum in the explicit formula converges absolutely for these tests by the classical zero count. In the weight-two normalization the conductor term is f(0)*log N_J, and the gamma integral is independent of J. Taking the same signed combination of the four explicit formulas, both vanish. The prime part is
+    Z_X(H):=sum_J (-1)^|J| sum_{rho in Z_J} H(rho-1)
+     = -2 sum_{ell good} sum_{k>=1}
+        f(k log ell) * c_{ell,k} log(ell)/ell^k
+         * (1-chi1(ell)^k)*(1-chi2(ell)^k).
+Here Z_J denotes the zeros of the completed L_J, with multiplicity. This is the weight-two form of Omar Theorem 2.1 (shift unitary s by 1/2, so the coefficient at the prime power has the additional factor ell^(-k/2)); for the four self-dual curves and even f the two prime terms coincide. There is no pole term since the completed cusp-form functions are entire. If supp(f) subset [-log X,log X], the prime sum is identically zero by Section 2 (all ell<=X vanish and for ell>X, k log ell>log X). Thus Z_X(H)=0. Isolating the central zeros yields
+    sum_J (-1)^|J| sum_{rho != 1 in Z_J} H(rho-1) = -a.
+This is an exact signed cancellation of ALL remaining zeros, not an estimate of a. It holds without GRH, and holds for every such test, not just a single optimally chosen one. The total central order is retained in the noncentral signed sum. No inequality giving a<=2 follows without independent arithmetic information on that signed sum.
+
+For comparison only, under GRH for these four functions, choose f by scaling a smooth compactly supported autocorrelation. Specifically take a real nonnegative smooth bump b with integral 1 and support in [-1/2,1/2], put f0=b*b_reflected and f_A(x)=f0(x/A)/A with A=log X. Then H_A(it)=|integral b(x)exp(iAtx)dx|^2>=0, H_A(0)=1, and f_A is supported in [-A,A]. In that conditional setting the exact signed identity forces the negative companion zero contributions (L_1,L_2) to have total H_A-weight at least a, since the noncentral contributions of L_empty and L_12 are nonnegative. It does NOT force the negative companions to have central zeros: their central values are nonzero by construction. Rapid decay alone cannot make that weight negligible uniformly over the varying fields with uncontrolled conductors. For example for any fixed epsilon>0 and any positive integer M>1, if neither negative companion has a zero with |Im rho|<epsilon, rapid decay and the classical upper zero count bound their combined weight by
+    O_{b,epsilon,M}( (log(N_1 N_2)+1)/A^M )
+for A>=1: split the ordinates into unit intervals (and the first compact interval outside epsilon) and sum the bounds (1+A|t|)^(-M), using O((T+1)*log(N_J*(T+3)^2)) for cumulative counts or summation by parts. Thus, conditional on GRH and a polynomial upper bound in A for log(N_1 N_2), some negative companion must have noncentral zeros arbitrarily close to the center as X grows when a>0. We do not have that uniform conductor bound from the qualitative density theorem, and make no unconditional claim on near-center zero locations. This illustrates the difference between signed cancellation and an estimate that would actually identify the central order.
+
+### 4. Exterior convergence and a rigorous obstruction to uniform continuation
+
+The local filter is bounded by 4 and |c_{ell,k}|<=2 ell^(k/2). On Re(s)>=3/2+epsilon, for any fixed epsilon>0, the log derivative therefore has the uniform bound
+    |D_X(s)| <= C_epsilon sum_{ell>X} log(ell) ell^(-1-epsilon)
+             <= C'_epsilon X^(-epsilon) log(2X).
+The first inequality sums the geometric series in k, with denominator uniformly bounded away from zero. The second can simply sum over all integers and compare to an elementary integral; no prime-number theorem is needed. The Euler logarithms, chosen by the absolutely convergent expansions, give the analogous
+    |log R_X(s)| <= C''_epsilon X^(-epsilon).
+Thus R_X tends uniformly to 1 and D_X tends uniformly to 0 on every such closed half-plane as X tends to infinity. By the exact functional equation the same convergence holds on Re(s)<=1/2-epsilon, with the appropriate sign for D_X. This is genuine signed cancellation with an arbitrarily distant prime cutoff and no conductor term. It uses neither a rank comparison nor a zero-density assumption.
+
+Nevertheless suppose a>0, as for the known rank-two curves. Then R_X(1)=0 for every choice and its logarithmic derivative has fixed residue a. We show that the meromorphic functions R_X cannot form a normal family (in the spherical metric) on any connected open domain containing 1 and an open subset of Re(s)>3/2. Indeed take X along any sequence tending to infinity. If the family were normal on such a domain, some subsequence would converge locally uniformly in the spherical metric to a meromorphic function or the identically infinite limit. The limit must be 1 on the open right-half-plane subset, so it is identically 1 by the identity theorem (and cannot be infinity). But its value at 1 must be 0 by spherical convergence there, a contradiction. This proves an unconditional failure of normality, not merely a lack of a known estimate. In particular a locally uniformly bounded holomorphic family on such a domain is impossible. The argument does not assert there is a pole in any specified disk, or that zeros of individual companions accumulate at the center unconditionally; nonnormality could manifest in other ways.
+
+The central limit problem is therefore precise. Even exact agreement of all local coefficients to an arbitrarily large cutoff, exact conductor cancellation and uniform estimates in the exterior half-planes do not justify continuation of the limit to the center. Such a theorem for the raw ratios would contradict the already established positive central order. A successful analytic method would have to resolve the nonuniform central behavior with information sensitive to the arithmetic subgroup (or an independent reciprocity identity), rather than erase it by uniform convergence. The signed explicit formula itself only transfers the unknown order to a signed noncentral zero sum; it does not determine it.
+
+---
+
+## BSD-006. Quantitative surviving-pole inequality
+
+**Status:** Candidate application of Hadamard, Blaschke factors and harmonic measure; do not infer a rank bound.
+
+**Original note:** [theory-rank-two-signed-pole-quantitative-obstruction.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-signed-pole-quantitative-obstruction.md)
+
+### 1. Inputs and literature scope
+
+Use the four twists of the preceding note, all of positive root sign and with nonzero central values for the three nontrivial companions. For each cutoff X>=2, the companion existence lemma from 1b92eaa4 permits choosing disjoint positive squarefree discriminants d1,d2 with all primes up to X and all old bad primes split. This construction is qualitative: no uniform upper bound for d1,d2 as X grows has been proved. Put L_J=L(E_(D d_J),s), J subset {1,2}, and
+    R_X(s)=L_empty(s)L_12(s)/(L_1(s)L_2(s)),
+    D_X(s)=R_X'(s)/R_X(s).
+Let r=ord_(s=1)L_empty(s)>0, and let C_X=product_J N_J be the product of the four positive integer conductors. The four-factor sign is (-1)^|J|. We use completed weight-two functions Lambda_J with center 1; the completed ratio is exactly the uncompleted ratio by conductor and gamma cancellation. Thus D_X is the signed sum of the four completed logarithmic derivatives. Its residue at 1 is r. The previous note proves R_X(s)=R_X(2-s) and, for every fixed epsilon>0,
+    |D_X(s)| <= C_epsilon X^(-epsilon) log(2X)
+on Re(s)>=3/2+epsilon and Re(s)<=1/2-epsilon, uniformly in Im(s) and the companion choices. The estimate follows directly by bounding the absolute Euler series beyond the cutoff, and then using the functional equation on the left. No GRH or rank-two converse is assumed.
+
+Current literature check: Francesc Castella, Generalised Kato classes on CM elliptic curves of rank 2, arXiv:2204.09608, https://arxiv.org/abs/2204.09608 (retrieved abstract); the result concerns a generalized Kato class and Selmer dimension, not an implication from Selmer corank two to complex order two. M. Calonge Fabregat, arXiv:2611.09192 (retrieved abstract at https://borowiecki.dev/abs/2611.09192), describes its complex/p-adic quotient comparison as conjectural. We do not import a rank-two real reciprocity theorem. For standard completed L-function logarithmic derivatives see Iwaniec–Kowalski, Analytic Number Theory, Proposition 5.7 (retrieved text; supplementary discussion https://mathoverflow.net/questions/495368/bounds-for-logarithmic-derivatives-of-automorphic-l-functions). The estimate we actually need is proved below by the paired Hadamard product. For the two-constants principle see Encyclopedia of Mathematics, Harmonic measure, principle of, https://encyclopediaofmath.org/wiki/Harmonic_measure%2C_principle_of (retrieved text); we also give the direct subharmonic proof in the rectangle. No PDF was analyzed in this turn, and no claim of a full literature or priority audit is made.
+
+### 2. A uniform weighted bound on the individual zeros
+
+In this section write z=s-1. Let alpha be the shifted noncentral zeros of any one of the four completed functions, counted with multiplicity. They satisfy |Re alpha|<=1/2 and occur in pairs alpha,-alpha, since the functions are entire of order one with positive-sign functional equation. Their paired Hadamard expansion is
+    Lambda_J'(1+z)/Lambda_J(1+z)
+       = r_J/z + sum_{pairs} 2z/(z^2-alpha^2).
+Indeed the paired canonical factors are 1-z^2/alpha^2, whose product is locally normally convergent since sum |alpha|^-2<infinity; the possible remaining exponential factor is constant by evenness after removing the central zero. Logarithmic differentiation is locally normally convergent away from zeros. This is the same paired expansion used in bc661b33 and 5f2356b9.
+
+At z=1 each pair contributes real part
+    (1-u)/((1-u)^2+v^2) + (1+u)/((1+u)^2+v^2),
+where alpha=u+iv. This is >= 4/(9*(1+v^2)), since |u|<=1/2. The central term is nonnegative. At s=2 the completed derivative is
+    (1/2)log N_J -log(2pi)+Gamma'(2)/Gamma(2)+L_J'(2)/L_J(2).
+The last term is bounded absolutely by a universal constant, using the absolutely convergent Euler series and the Hasse bound at good primes, with the bad local factors bounded by the same estimate (in this family the bad factors are 1). Thus
+    sum_{alpha !=0} multiplicity(alpha)/(1+(Im alpha)^2)
+        <= C*(1+log N_J)
+with an absolute constant for the weight-two family. This also follows from the usual zero-count estimate, but the paired-product proof avoids choosing an ordinate with a uniform error term.
+
+Let mu_X(rho) be the signed multiplicity of a point rho, namely the sum of (-1)^|J| times its multiplicity as a zero of Lambda_J. A noncentral rho is a pole of D_X iff mu_X(rho)!=0; all such poles are simple, with residue mu_X(rho), even if the underlying zeros have high multiplicity. The absolute signed multiplicities are bounded by the sum of the four unsigned multiplicities. Put ell_X=1+log C_X. Hence
+    sum_{rho !=1} |mu_X(rho)|/(1+(Im rho)^2) <= C'*ell_X.
+Here the sum is over DISTINCT positions; multiplicities are included in mu_X. The factor 4 in summing the constants is absorbed in C'. No assumption about coincidences of zeros of the four distinct curves is made.
+
+### 3. Remove precisely the surviving poles in a rectangle
+
+Fix A>1/2 and H>0, independently of X. Let epsilon=A-1/2, z=s-1, and consider the open rectangle
+    Q={z: |Re z|<A, |Im z|<H}.
+The conformal map of the vertical strip |Re z|<A to the unit disk is
+    w(z)=tan(pi*z/(4A)), w(0)=0.
+For verification, |tan(x+iy)|^2=(cosh(2y)-cos(2x))/(cosh(2y)+cos(2x)), which is <1 exactly for |x|<pi/4 in this strip. It extends holomorphically past the compact closed rectangle, has no poles there, and |w|=1 on the two vertical sides.
+
+Let P_X be the finite set of DISTINCT shifted noncentral poles alpha=rho-1 of D_X for which |Im alpha|<=H+1. They lie in the closed critical strip and hence strictly inside the vertical strip of width 2A. We include the buffer of one unit of height so poles just outside the rectangle cause no boundary problem. For alpha in P_X put
+    b_alpha(z)=(w(z)-w(alpha))/(1-conj(w(alpha))*w(z)).
+The denominator does not vanish on the closed rectangle: |w(alpha)| is uniformly bounded strictly below one on the compact set |Re alpha|<=1/2, |Im alpha|<=H+1. Each b_alpha has absolute value <=1 on the closed rectangle and a simple zero at alpha (w is univalent and has nonzero derivative). Define
+    B_X(z)=prod_{alpha in P_X} b_alpha(z),
+    F_X(z)=z*D_X(1+z)*B_X(z).
+The product includes one factor per distinct surviving pole, NOT one per occurrence of an auxiliary zero, nor one per absolute residue. The central pole is canceled by z. Thus F_X extends holomorphically across every pole in the closed rectangle. It is continuous there and holomorphic on an open neighborhood of it: the extra-height buffer, A>1/2, and the finite factors ensure this for each X. At the center,
+    |F_X(0)|=r prod_{alpha in P_X}|w(alpha)|>0.
+The product is 1 if P_X is empty, and every included alpha is nonzero.
+
+We claim a uniform bound
+    sup_(z in closed Q) |F_X(z)| <= C_(A,H)*ell_X.
+Here constants are independent of X and the actual companions. Proof: apply the signed paired expansion of Section 2, with a symmetric height cutoff T0>2*(A+H+2). The pairs with |Im alpha|<=T0 may be written as simple fractions mu_X(1+alpha)/(z-alpha), one per zero position. For alpha in P_X, the factor b_alpha removes the pole and
+    |b_alpha(z)/(z-alpha)| <= C_(A,H)
+on the closed rectangle (with the removable value at z=alpha). This follows from the bound on w' on the compact rectangle enlarged to H+1, the straight-line integral for w(z)-w(alpha), and the uniform denominator lower bound just proved. The remaining factors have modulus <=1. For the other finite-cutoff poles, |Im alpha|>H+1 gives |z-alpha|>=1. Their sum is bounded by the weighted estimate in Section 2, times the fixed constant 1+T0^2. The central term is r*B_X(z), bounded by r<=C ell_X. The tail of paired fractions is absolutely bounded by a fixed constant times the sum of |mu_X(1+alpha)|/(1+(Im alpha)^2): indeed |alpha|>2|z|, and |2z/(z^2-alpha^2)|<=C_(A,H)/|alpha|^2. Multiplying by the bounded z and by B_X gives the claimed bound. All estimates extend at the removable poles by continuity. In particular this bound does not require the auxiliary functions to be zero-free in the rectangle.
+
+On the two vertical sides we have the substantially stronger estimate
+    |F_X(z)|<=C_(A,H) X^(-epsilon) log(2X)
+from the exterior Euler bound and |B_X|<=1. There is no comparable smallness assumption on the horizontal sides.
+
+### 4. A quantitative inequality for the signed pole mass
+
+Let theta=theta(A,H) be the harmonic measure of the union of the two vertical sides of Q, at its center. Thus 0<theta<1, with boundary values 1 on the vertical sides, 0 on the horizontal ones (corners irrelevant). Let
+    P_X(A,H)=sum_{alpha in P_X} log(1/|w(alpha)|).
+This is a nonnegative finite real number, with zero for the empty set; it records distances of surviving poles to the center in the strip metric. By the two-constants theorem for F_X,
+    log |F_X(0)| <= theta log(delta_X)+(1-theta)log(M_X),
+where delta_X=C_(A,H) X^(-epsilon) log(2X) and M_X=C_(A,H) ell_X, increasing the fixed constant if needed. This inequality follows immediately by comparing the subharmonic function log|F_X| with the harmonic function having the two constant logarithmic boundary bounds. At a zero of F_X the logarithm is -infinity, which does not obstruct the upper comparison; alternatively regularize by log(|F_X|+eta) and let eta decrease to zero. Corner values are harmless by the maximum principle with bounded boundary data.
+
+Substitute the value at zero and rearrange to get the unconditional quantitative inequality
+    P_X(A,H) >= log r
+       + theta*epsilon*log X
+       - theta*log log(2X)
+       - (1-theta)*log(ell_X)
+       - C_(A,H).
+This is the principal result of this note. All terms are actual well-defined quantities for the constructed four L-functions; the constant is independent of the companions and of X, but is not made numerically explicit. No prime-distribution assumption beyond the prior qualitative companion existence is used. It is not a bound on r in terms of the Mordell-Weil group.
+
+One can choose theta close to one by increasing the fixed height H. An explicit sufficient estimate is
+    1-theta <= sqrt(2)/cosh(pi*H/(4A)).
+Indeed the harmonic measure of the horizontal sides is dominated by the nonnegative harmonic function
+    sqrt(2)*cos(pi*Re z/(4A))*cosh(pi*Im z/(4A))/cosh(pi*H/(4A)).
+On the horizontal sides its value is at least one, since the cosine is at least 1/sqrt(2), and on the vertical sides it is nonnegative. Evaluate the comparison at zero. This argument does not require computing harmonic measure numerically.
+
+### 5. Consequences and the exact missing input
+
+Suppose, as an ADDITIONAL hypothesis on the selected companions, that ell_X<=X^b for a fixed b>0 along a sequence of cutoffs tending to infinity. This is a polynomial bound on LOG conductor, not on conductor. Fix A>1/2 and then H sufficiently large that theta*epsilon-(1-theta)*b>0. The explicit estimate for theta shows this is possible. There is then a constant c>0, depending on A,H,b, such that for all sufficiently large X on that sequence,
+    P_X(A,H) >= c log X.
+The quantitative consequence is a dichotomy:
+* If every surviving pole in the height buffer has |alpha|>=delta for a fixed delta>0, then each term in P_X(A,H) is bounded by a fixed constant depending on A,H,delta. This is compactness away from the zero of w at the center. Hence the number of DISTINCT surviving poles must be >= c' log X.
+* If the number of these poles is at most a fixed integer M>=1, then some pole satisfies |w(alpha)| <= X^(-c/M), by the product bound. For sufficiently large X this is at most 1/2, and the inverse map z=(4A/pi)arctan w gives |alpha|<=C_A X^(-c/M) (for example bound its derivative on |w|<=1/2). Thus bounded signed pole complexity forces a power-scale approach to the center.
+These implications use no GRH, unlike a statement about ordinates on the critical line. They concern surviving signed poles, so exact coincident-zero cancellation has already been taken into account. Without the additional conductor-growth bound the main inequality still holds, but its right-hand side can be negative and it need not force either alternative. The preceding companion existence theorem gives no such effective conductor control. Nor is there a theorem here giving a bounded number of surviving poles in the rectangle; even the total unsigned zero count normally grows with conductor. In particular the dichotomy cannot be used to conclude that r=2 or to rule out r>=4.
+
+An equivalent way to state the obstruction, without assuming any growth bound, is that if the weighted signed pole mass remains bounded as X grows, then ell_X must grow at least as a positive power of X (up to logarithmic factors), with exponent theta*epsilon/(1-theta). This follows simply by rearranging Section 4. The exponent can be made arbitrarily large by taking a larger FIXED H, but the pole mass being bounded for that larger H is a separate premise. We do not infer simultaneous conductor or zero bounds that have not been proved.
+
+In the CM family the odd-power prime filter also vanishes at all inert good rational primes: their Frobenius trace is zero and their two roots are negatives of one another, so their odd power sums are zero. This elementary strengthening of the support statement in 9858080a gives no extra sign control at split primes. The sign of a split-prime Frobenius trace and its Kummer translation data remain different kinds of information, as the earlier Kummer analysis showed.
+
+---
+
+## BSD-007. Infinitesimal lifting filtration at an arbitrary prime
+
+**Status:** Candidate arithmetic application of existing CM main conjecture; elementary divisor identities are standard. No complex converse.
+
+**Original note:** [theory-rank-two-kato-lifting-exponent.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-kato-lifting-exponent.md)
+
+### 1. Source scope
+
+Ashay A. Burungale and Ye Tian, A rank zero p-converse to a theorem of Gross–Zagier, Kolyvagin and Rubin, Annals of Mathematics 203 (2026), 1–13, DOI 10.4007/annals.2026.203.1.1, https://annals.math.princeton.edu/2026/203-1/p01 . The publisher abstract was checked. The actual preprint HTML at https://arxiv.org/html/2506.03465v1 was inspected at Theorems 2.3, 2.4, 2.6 and 3.1 and the proof of 3.1. Theorem 2.6 establishes the equality of characteristic ideals of rational Iwasawa H^2 and the quotient of rational Iwasawa H^1 by the Beilinson–Kato submodule for CM newforms, for any prime p. Theorem 3.1 concerns vanishing of the Bloch–Kato group, not rank two. Its proof uses disappearance of H^2 at the central specialization. No integral main conjecture at p=2 or at nonsplit primes is imported.
+
+The actual abstract of F. Castella, Generalised Kato classes on CM elliptic curves of rank 2, https://arxiv.org/abs/2204.09608, was also checked: it relates generalized Kato classes to Selmer dimension and nonzero localization under its stated ordinary hypotheses. It is not a complex rank-two converse. The abstract of Calonge Fabregat, https://arxiv.org/abs/2611.09192, still describes the real/p-adic quotient comparison as conjectural. We do not apply that preprint's auxiliary-field theorem here. No PDF was analyzed, and no full independent proof audit or priority claim is made.
+
+### 2. Rational local/global cohomology
+
+Let E/Q be a rational CM elliptic curve with rank E(Q)>0, p ANY prime, and V=V_p E in the self-dual Tate-module convention. Put S_p=Sel(Q,V), the rational compact classical Selmer group (the usual Bloch–Kato group for an elliptic curve); write c=dim_Qp S_p. Its dimension equals the corank of the discrete primary Selmer group. No assumption on the complex rank or full Sha is made.
+
+Let S be a finite set containing p, all bad primes and the real place. Write C_0=R Gamma(G_(Q,S),V) and W=H^1(C_0). The rational local cohomology H^i(Q_l,V) vanishes for l!=p and i=0,1,2. Indeed the local torsion subgroup of the elliptic point group is finite, so H^0(Q_l,V)=0. The Weil pairing identifies V with V^*(1), giving H^2=0 by Tate local duality. The local Euler characteristic away from p is zero, giving H^1=0. At the real place higher rational cohomology vanishes by averaging, including when p=2 since 2 is invertible in Q_2.
+
+At p the same torsion and duality facts give H^0=H^2=0, and the local Euler characteristic gives dim H^1(Q_p,V)=2. The rational Kummer image U=E(Q_p) completed at p and tensored with Q_p has dimension 1, by the local formal logarithm on a sufficiently small open subgroup. It is its own annihilator for the local Tate pairing (the standard self-duality of the local Kummer condition for an elliptic curve).
+
+The localization image of W is isotropic for that pairing, by global reciprocity for the cup product and Weil pairing: all the other local terms vanish, including the archimedean one. As E(Q) has a nontorsion rational point, the localization image contains a nonzero vector in U. To justify nonvanishing, the map to the local group tensored with Q_p is injective on each nontorsion cyclic subgroup: the local point group has an open formal subgroup with injective logarithm and finite quotient, and its rationalized logarithm has torsion kernel. Thus a nontorsion rational point cannot map to zero. Since U is its own annihilator, the full image of W is exactly U. The finite local conditions away from p impose no rational restriction and the condition at p is now automatic. Consequently
+    W = S_p,
+    image(loc_p:W -> H^1(Q_p,V))=U,
+    dim ker(loc_p)=c-1.
+This argument uses no good-reduction assumption at p. The rational Poitou–Tate sequence also identifies H^2(C_0) with the Q_p-linear dual of ker(loc_p), since V is self-dual, the local H^2 groups vanish, and the dual of localization has cokernel the dual of its kernel. Thus dim H^2(C_0)=c-1. Equivalently the global Euler characteristic is -1. We use only the standard global reciprocity, local/global Tate duality and Kummer exact sequences, not a new local Selmer theorem.
+
+### 3. Central DVR and the exact Kato order
+
+Let Gamma be the Z_p part of the cyclotomic Galois group and select the component at the arithmetic specialization for V, after the appropriate Tate twist. In the notation of Burungale–Tian this is the specialization in the proof of Theorem 3.1, for weight k=2, with character sigma_u -> u^(-1) in the untwisted modular-form representation convention. After twisting and taking that component, write Lambda_Q=Z_p[[Gamma]][1/p], t=gamma-1, and R=(Lambda_Q)_(t). This is a DVR with residue field Q_p. At p=2 take the appropriate component of the order-two finite character group AFTER inverting p; no integral projection by 1/2 is asserted.
+
+Let C be the localized rational Iwasawa cohomology complex in that component, and C_n=C derived-tensor_R R/(t^n), n>=1. We use the usual derived specialization of Iwasawa cohomology (Shapiro with the cyclotomic coefficient module, then its quotient by t^n). In particular C_1 computes C_0 in Section 2; to avoid ambiguity, the subscript 0 there names the BASE cohomology, while n>=1 denotes the thickening parameter here. The exact sequences used below can equally be obtained from the multiplication-by-t^n short exact sequences of cyclotomic coefficient modules. The localization and rationalization are exact. Kato's formulation uses etale cohomology with the Galois sheaf at primes away from p; replacing it locally at (t) by the cohomology with the finite bad primes removed does not change this argument. The local rational correction at a bad prime l!=p is acyclic at the specialization, by the local vanishing in Section 2 (or the localization triangle for the unramified condition). It remains acyclic in all t^n thickenings by the successive quotient filtration with graded pieces V. The derived comparison at (t) follows from this specialization and Nakayama for the finitely generated localized cohomology modules. Thus no extra rational bad-prime summands are silently counted. These are standard rational cohomological specialization facts, not an integral control assertion. The exact specialization used at n=1 is also the one used in the proof of Burungale–Tian Theorem 3.1.
+
+By their Theorem 2.3, M=H^1(C) is free of rank one and A=H^2(C) is a finitely generated torsion R-module. By their Theorem 2.6, the localized submodule Z generated by the Beilinson–Kato elements satisfies
+    length_R(M/Z)=length_R(A).
+Here the right-hand side is the length at the central prime only. This is precisely the localized statement of the characteristic ideal equality, not a comparison of absolute leading coefficients.
+
+From the multiplication triangle at n=1,
+    0 -> M/tM -> H^1(C_1) -> A[t] -> 0.
+The middle term is S_p of dimension c by Section 2. Hence dim_Qp A[t]=c-1. Write the elementary divisor decomposition over the DVR
+    A ~= direct sum_{j=1}^{c-1} R/(t^(e_j)),   e_j>=1.
+The number of summands is exactly c-1 because each contributes one dimension to A[t]. For c=1 this is the zero module and the empty sum is zero. Therefore
+    e := ord_t(Z in M) = length_R A = sum_j e_j >= c-1.
+In particular for c=2,
+    A ~= R/(t^e),   e>=1,   Z=t^e M.
+Every Beilinson–Kato element vanishes at the central specialization before division by t. At least one of the generating elements has exact order e, since the nonzero ideal in a DVR generated by all of them has order equal to the minimum of their orders. After dividing such an element by t^e, its specialization in the one-dimensional image M/tM in S_p is nonzero. We make no assertion that an arbitrary choice of a particular normalized zeta element attains the minimum, or that its scalar in this line has been evaluated.
+
+This extends the arithmetic divisibility deduction to the arbitrary-prime CM setting of the cited rational theorem; at ordinary primes related divisibility and derived-class statements already exist. No novelty claim relative to that literature. The proof does not identify this cyclotomic derivative with Castella's generalized Kato class or require them to span the same line.
+
+### 4. Recover every elementary divisor from infinitesimal lifting
+
+For each n>=1 put
+    L_n=im[H^1(C_n) -> H^1(C_1)]
+under coefficient reduction R/(t^n)->R/(t). These are vector subspaces of S_p, not finite-layer Selmer groups at a finite number field. Their meaning is lifting through infinitesimal cyclotomic deformations, rather than restriction to a deeper field.
+
+The multiplication-by-t^n triangle gives
+    0 -> M/t^n M -> H^1(C_n) --delta_n--> A[t^n] -> 0.
+The reduction map from C_n to C_1 is induced by the morphism of triangles whose left multiplication map on the original C is t^(n-1) and whose middle map is the identity:
+    C --t^n--> C
+    |t^(n-1)  |id
+    C --t----> C.
+Consequently delta_1(reduction(x))=t^(n-1) delta_n(x). The reduction of M/t^n M surjects onto M/tM. The exact image in the quotient S_p/(M/tM)=A[t] is therefore t^(n-1) A[t^n]. For a cyclic summand R/(t^j), this subspace of its t-torsion has dimension one if n<=j and zero if n>j: A[t^n] is t^max(j-n,0) times the summand. It follows that
+    dim_Qp L_n = 1 + #{j: e_j>=n},
+    L_1=S_p,  L_(n+1) subset L_n,  intersection_n L_n=M/tM.
+In particular
+    e= sum_{n>=1}(dim L_n-1).
+This exact equality also follows by counting the boxes of the elementary-divisor diagram. The sum is finite because A is torsion over a DVR. It identifies exactly the arithmetic information lost by merely knowing the base Selmer dimension. The finite-dimensional ranks at all thickening levels determine every e_j, not only their sum.
+
+In the desired c=2 case there is a single exponent:
+    dim L_n=2 for 1<=n<=e,
+    dim L_n=1 for n>=e+1.
+Hence e is exactly the largest n at which every rational Selmer vector lifts through C_n. In particular the first divided Beilinson–Kato element can be nonzero at the base precisely when e=1 (choose an element attaining the minimal order), or equivalently not every vector in S_p lifts to C_2.
+
+The first Bockstein map beta:H^1(C_1)->H^2(C_1), defined by the exact coefficient sequence with middle module R/(t^2), is red composed with delta_1. Indeed lift a cocycle to C, apply its differential and divide by t, then reduce modulo t. The map A/tA->H^2(C_1) is injective by the same multiplication triangle. Thus for c=2 beta has rank one exactly when e=1, and is zero if e>1, because A[t] is generated by t^(e-1) in R/(t^e). Its kernel equals L_2, either the specialization line or all S_p. This is a precise first-order obstruction criterion without ordinary-reduction assumptions. No comparison of this Bockstein map to a real height is asserted.
+
+### 5. Application and the remaining p-converse input
+
+The previously certified algebraic-rank-two congruent-number fixtures with trivial 2-primary Sha (for example E34 and E210, and the four-vertex square in ab18c634 as audited in the preceding work) have c=2 at p=2 by the compact Kummer sequence. For each such fixture, including the dyadic case of additive reduction, the localized rational module in Section 3 is cyclic and all the filtration identities in Section 4 apply. At any good supersingular prime with c=2 and positive algebraic rank they apply as well, but we have not certified c=2 at a new supersingular prime in this turn. No actual dyadic exponent e or higher-level infinitesimal cohomology was calculated. This is an application of an unconditional rational CM main-conjecture theorem, not an application of ordinary interpolation at a bad prime or of the recent anticyclotomic preprint.
+
+The proof of Burungale–Tian Theorem 3.1 in rank zero uses A=0 and the fact that its specialized zeta element has localization OUTSIDE the finite local condition. Kato's explicit reciprocity then gives a nonzero central complex L-value. In the present positive-rank situation, the rational localization image of the entire global H^1 is the finite local condition U. Therefore even the leading divided Kato element, which is an actual nonzero Selmer vector for a minimal-order choice, lies in the finite condition at p. Its dual exponential vanishes. Simply applying the same rank-zero reciprocity map to the divided class cannot recover a nonzero complex second derivative. A genuinely derived reciprocity statement, or a different argument, is needed.
+
+The strongest result obtained here for c=2 is the exact arithmetic description of the cyclic obstruction module and its lifting threshold. Even if e=1 were proved for all relevant primes and curves, the result would concern the first derived Kato class and the rational Iwasawa module; no known step here relates it to L''(E,1). In particular the order e of the Kato submodule is NOT the analytic order r_an, and this note does not prove r_an=c. The main open problem remains an order-sensitive complex comparison.
+
+---
+
+## BSD-008. All-layer primary Sha vanishing criterion and application
+
+**Status:** Prior proof candidate; preserve all source hypotheses, including any preprint results. Independent audit pending.
+
+**Original note:** [theory-rank-two-all-layer-sha-vanishing.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-all-layer-sha-vanishing.md)
+
+### 1. Precise inputs and source verification
+
+Let E:y^2=x^3-1156*x, F=Q(sqrt(-111)), p=5, F_n/F the anticyclotomic degree p^n layers, G_n=Gal(F_n/F), Gamma=Gal(F_infty/F), Lambda=Z_p[[Gamma]], T=sigma-1 for a compatible generator. Let A=E(F) tensor Z_p and L_n=E(F_n) tensor Z_p. The following are inputs from our previous concrete calculations and deductions:
+- At 0cd6d314, 15c9e70a and c88a904a the rank-one auxiliary twist, mixed height, and logarithm on the primitive radical were certified. At b44189ee both primary Sha groups of E_34 and its twist E_3774 were proved zero, hence Sha(E/F)[p^infinity]=0 and rank A=3.
+- Both places above p are split over Q, and totally ramified throughout the anticyclotomic tower (2c968c8e). At either base completion Q_5 the good reduction group has order 8. There is no global or local p-torsion at the base.
+- At a9564e32, applying the stated formulas of Calonge Fabregat (Theorems 5.9, 7.4 and 7.6) to the independently certified fixture, we deduced a norm-compatible system y=(y_n) in L_n whose base D=y_0 is primitive and whose logarithm at either p-place has exact valuation 1. The last valuation follows from the actual mixed height and rational logarithm residues and the unit multiplier in the source's formula; D is in the rational plus eigenspace. The integral division into actual Mordell–Weil completions uses 2a2bad7c. We also deduced that rank E(F_n)=p^n+2 and the same is the classical p-primary Selmer corank, so Sha(E/F_n)[p^infinity] is finite for every n. Finally the dual X_Gr of the relaxed/strict anticyclotomic Selmer group has characteristic ideal (T^2) after base extension to the unramified coefficient ring, by the integral BDP main conjecture and the unit leading coefficient. In particular X_Gr is a finitely generated torsion Lambda-module, mu=0, lambda=2. These are precisely the hypotheses needed in the present note. The complex rank premise H1 of the preprint is satisfied in this example because the base complex rank was already certified. It is not being removed or proved anew.
+
+Actual source check in this turn: Calonge Fabregat, arXiv:2611.09192v1, https://arxiv.org/html/2611.09192v1, Theorem 7.4 and equation (7.3), Theorem 7.6 and the definition of X_Gr immediately before it. This confirms that the relevant group is relaxed at one prime over p and strict at the other, NOT the classical group. No independent full audit of its proofs or of the preceding fixture arithmetic was conducted here. For the pairing argument below, T. Fisher, The Cassels–Tate pairing and the Platonic solids, J. Number Theory 98 (2003), 105–155, DOI 10.1016/S0022-314X(02)00038-0, Theorem 2 and Proposition 2.16 (the actual HTML text of both statements was retrieved this turn). Also A. Morgan and I. Smith, Field change for the Cassels–Tate pairing and applications to class groups, Res. Number Theory 10 (2024), DOI 10.1007/s40993-024-00545-2, introduction and Corollary 4.9 reference (actual HTML introduction retrieved). The needed statements are the kernel of the Cassels–Tate pairing and adjointness of restriction and corestriction. No PDF was analyzed in this turn.
+
+### 2. Integral local generation at every layer
+
+Fix the strict p-place v of F in the definition of Sel_Gr and its unique extension v_n in F_n. Put K_n=F_{n,v_n}, U_n=E(K_n)^wedge_p (the inverse limit of its quotients by p^r). Because K_0=Q_5, the formal group E_1(K_0) is identified by the elliptic logarithm with 5 Z_5. The reduction group has order 8, prime to p. Thus U_0 is this formal group, with log_E(U_0)=5 Z_5. At every n the residue field remains F_5 by total ramification. The group E(K_n)[p] is zero: a finite p-group G_n acting on the vector space of p-torsion points would, if the latter were nonzero, have a fixed-point set with cardinality divisible by p, contradicting E(K_0)[p]=0. Consequently U_n is a free Z_p-module of rank [K_n:Q_p]=p^n, identified with the pro-p formal subgroup (the reduction group has prime-to-p order). This rank follows from the formal logarithm on a sufficiently small open subgroup; we do NOT assume it is an integral isomorphism to the additive maximal ideal at arbitrary n.
+
+Its invariants under G_n are exactly U_0, since the formal groups are defined over K_0 and invariants of K_n-points descend. Hence U_0 is saturated in U_n: if p*x is invariant then p*(g*x-x)=0 in the torsion-free U_n and x is invariant. The localization of D is primitive in U_0, by its exact log valuation 1, so it remains nonzero modulo p U_n. Write u_n=loc_v(y_n). Norm compatibility and the uniqueness of v_n give
+    N_n u_n=loc_v(D),
+where N_n=sum_{g in G_n}g; restriction of the base point on the right is implicit. This is an equality in U_n, not only modulo p.
+
+The algebra F_p[G_n] is F_p[t]/(t^m), m=p^n, t=sigma-1, and its norm element equals t^(m-1). The map F_p[G_n] -> U_n/p U_n sending 1 to u_n mod p has zero kernel: every nonzero ideal in that truncated polynomial ring contains t^(m-1), whose action here is nonzero. Both vector spaces have dimension m, so the map is an isomorphism. The Z_p-linear map Z_p[G_n] -> U_n sending 1 to u_n is therefore an isomorphism as well (its determinant modulo p is a unit). This proves
+    U_n=Z_p[G_n] u_n,
+    loc_v:L_n -> U_n is surjective
+for every n. The same proof works at the other p-place separately, using the earlier log valuation there. It does NOT claim simultaneous surjectivity to the direct sum of the two local lattices.
+
+There is an exact compatible splitting. Let C=ker(A -> U_0), free of rank two. The global submodule R_n=Z_p[G_n] y_n maps isomorphically to U_n, by the preceding isomorphism, so L_n=R_n plus ker(loc_v). The latter is free of rank two. It contains C by restriction, and C is saturated in it: A=L_n^(G_n) is saturated, and C=A intersect ker(loc_v), hence the quotient has no p-torsion. Equality of ranks then gives ker(loc_v)=C. In particular
+    L_n=Z_p[G_n] y_n direct sum C.
+This chooses one localization and one given system y; no claim of canonical splitting independent of these choices. The splittings are compatible with norm and restriction: norm sends y_(n+1) to y_n and is the ordinary quotient map on their group-ring coefficients; on C it is multiplication by p. Restriction sends y_n to the relative norm applied to y_(n+1), as follows from norm compatibility and restriction-corestriction; on C it is the identity. Thus the compact Mordell–Weil inverse limit under norms is exactly Lambda*y, free of rank one. Its base image is Z_p D. This upgrades the finite-level abstract splitting of a9564e32 to a compatible one.
+
+### 3. Inject the entire primary Sha tower into a fixed finite group
+
+Write D_p=Q_p/Z_p. Let S_n=Sel_(p^infinity)(E/F_n) be the classical discrete Selmer group. Its Kummer exact sequence is
+    0 -> W_n -> S_n -> Sha_n -> 0,
+    W_n=E(F_n) tensor D_p = L_n tensor D_p,
+    Sha_n=Sha(E/F_n)[p^infinity].
+The analogous local Kummer group is U_n tensor D_p, canonically embedded in H^1(K_n,E[p^infinity]). These tensor identifications follow by writing the torsion-free completed lattices and taking the direct limit of quotients by p^r with transition multiplication by p. The classical Selmer condition ensures that localization of S_n is contained in the local Kummer group. The surjection L_n -> U_n just proved induces a surjection W_n -> U_n tensor D_p, and its kernel is precisely C tensor D_p (the integral splitting proves this exactness, not merely a dimension count).
+
+Let S'_n be the subgroup of S_n with zero localization in H^1(K_n,E[p^infinity]). For every class of Sha_n choose a lift to S_n; subtract a suitable element of W_n to make its localization zero. Therefore
+    0 -> C tensor D_p -> S'_n -> Sha_n -> 0.
+The group on the left is independent of n, and the inclusions are compatible under restriction. At n=0, Sha_0=0, so S'_0=C tensor D_p; write K_* for its common image. The notation K_* denotes a group, not a local field.
+
+Let S_Gr=Sel_Gr(E/F_infty) be the relaxed/strict group of Section 1. The restriction map H^1(F_n,E[p^infinity]) -> H^1(F_infty,E[p^infinity]) is injective: the kernel in inflation–restriction has coefficients E(F_infty)[p^infinity]=0 (all finite layers have no p-torsion by the p-group fixed-point argument). For a class of S'_n the strict local condition remains zero after restriction, the relaxed local condition at the other p-place is automatic, and away from p its Kummer localization is zero. Indeed E(F_{n,w}) tensor D_p=0 for any finite w away from p: the formal group is p-divisible and the quotient by it is finite; tensoring with D_p kills both. This also holds at complex places. Thus it satisfies the defining non-p conditions of S_Gr, regardless of whether they are phrased as unramified or zero at those places. This establishes compatible injections S'_n -> S_Gr; no surjective integral control theorem is invoked.
+
+It follows from the exact sequence and the common K_* that
+    Sha_n = S'_n/K_* -> S_Gr/K_*
+is injective for every n. In particular all restriction maps Sha_n -> Sha_(n+1) are injective. This is stronger than the earlier trivial base capitulation kernel; the latter alone does not imply injectivity between higher layers.
+
+By the structure theorem of one-variable Iwasawa modules, the characteristic ideal (T^2) for X_Gr implies it is finitely generated over Z_p with Z_p-rank 2. More explicitly, its pseudo-isomorphic elementary module has only distinguished factors T with total degree two and has no p-power factors because mu=0. Finite kernels and cokernels do not affect rank or finite generation over Z_p. Equivalently one can use Weierstrass preparation. The unramified scalar extension in the characteristic ideal statement is faithfully flat and yields the same mu and lambda over Lambda. Dualizing the inclusion K_* -> S_Gr gives a surjection X_Gr -> K_*^vee=Z_p^2. The kernel is a finitely generated Z_p-module of rank zero, hence finite. Therefore S_Gr/K_* is a finite p-group. We do NOT infer from the characteristic ideal that X_Gr has no finite submodule; this argument deliberately allows such a finite kernel.
+
+We have thus shown that the actual finite Sha_n inject compatibly into one fixed finite p-group. Their orders are bounded independently of n and nondecreasing. This conclusion uses the primitive local generator, not just the previously known equality of rational ranks.
+
+### 4. Cassels–Tate eliminates the finite groups
+
+Here is a general lemma independent of CM. Suppose an elliptic curve in a Z_p-tower has finite primary Sha_n at every layer, and restriction is injective with uniformly bounded group orders. Then every Sha_n is zero.
+
+Proof: the orders stabilize at some n_0, so restriction Sha_(n_0) -> Sha_(n_0+r) is an isomorphism for every r>=0. Let p^e annihilate Sha_(n_0). The Cassels–Tate pairing on each finite primary part is nondegenerate: its radical is the infinitely divisible part of the full Sha, whose p-primary component is zero when that primary group is finite. Different primary components pair to zero, since an element of order prime to p paired with a p-power torsion element has value killed by relatively prime integers. This proves nondegeneracy on the finite p-primary part without assuming finiteness of the entire Sha at all primes.
+
+Adjointness of restriction and corestriction (Fisher Proposition 2.16, cited in Section 1) and cor*res=[F_(n_0+r):F_(n_0)]=p^r give
+    <res a,res b>_(n_0+r) = p^r <a,b>_(n_0).
+For r>=e the right side is zero. But every pair of elements in Sha_(n_0+r) is of the displayed form by surjectivity of restriction after stabilization. Its pairing is identically zero, so nondegeneracy forces the entire group to be zero. Injectivity back down the tower then gives zero at every level. This argument is purely cohomological; no conjectural leading-term comparison, odd-prime uniformity estimate, or finite-index-submodule theorem is needed.
+
+Apply this lemma to Section 3. We obtain the exact conclusion
+    Sha(E_34/F_n)[5^infinity]=0  for EVERY n>=0.
+The conclusion is conditional only in the sense that it relies on the earlier fixture deductions from the stated recent preprint, which have not undergone full independent proof audit. It is not a new unconditional proof of those inputs. In particular the complex rank premise H1 was independently known for this fixture before the preprint was applied.
+
+### 5. Exact ordinary Iwasawa module and remaining leading-term issue
+
+From Section 4 the classical discrete Selmer group at every layer is its Kummer group W_n. In the compatible decomposition of Section 2 it is (Z_p[G_n] tensor D_p) direct sum (C tensor D_p), with restriction given by the relative norm map on the first summand and identity on the second. For the first summand, the Z_p-group ring is canonically self-dual via the coefficient-of-identity pairing (or the pairing of corresponding coefficients with the contragredient action). The dual of the relative norm injection is the group-ring quotient map. Thus the inverse limit of the duals is Lambda direct sum C^vee_lattice, where C^vee_lattice=Hom_Zp(C,Z_p) has trivial Gamma action and rank two. In other words, for the direct-limit classical Selmer group S_ord=colim_n S_n under restriction,
+    S_ord^vee ~= Lambda direct sum Z_p^2
+as actual Lambda-modules, not just up to pseudo-isomorphism. This formulation needs no claim that a separately defined infinite-level Greenberg Selmer group agrees integrally with this direct limit. The compatible finite-layer Kummer decomposition is the proof. In particular no hidden finite summand occurs in this classical direct-limit dual. We make no corresponding assertion about X_Gr itself beyond its characteristic ideal and the finite quotient used above.
+
+The preceding real leading-term identity at 1b2983c7 gives rational ratios u_n=Q_n/Q_0, all congruent to 1 modulo p at this fixture. The new Sha result determines the actual p-primary arithmetic factor at every layer, independently of any analytic BSD formula there. It does NOT identify the p-adic limit u_infty with a canonical BDP or cyclotomic L-value, determine the unknown prime-to-p Heegner indices, prove rationality of Q_0, or compare the base complex and p-adic quotients. The characteristic ideal is still an ideal, not a canonical scalar. In particular one cannot assign a p-adic valuation to Q_0 without first justifying its rationality or other p-adic realization. The base complex rank was independently known; none of these results proves the general rank-two converse.
+
+---
+
+## BSD-009. Auxiliary square class and determinant descent
+
+**Status:** Mixed proved/conditional research note; only the rank-independent square-class deduction is a proof candidate. Later conditional identities are not proved.
+
+**Original note:** [theory-rank-two-determinant-square-descent.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-determinant-square-descent.md)
+
+### 1. Source audit
+
+Read Calonge Fabregat, arXiv:2611.09192v1, https://arxiv.org/html/2611.09192v1, Hypotheses 5.1, Theorem 5.9, Lemma 6.1, Theorems 6.2–6.4, Corollary 6.5 and Questions 9.3. Theorem 5.9 assumes H1, which includes analytic rank two. The proof of Theorem 6.4, on the other hand, uses the even root number to find a rank-zero positive twist, and the rank-one auxiliary negative twist in an ordinary genus-character Gross–Zagier formula. It does not evaluate the base second derivative. We spell out the restriction to positive even squarefree congruent-number parameters, for which the new Tamagawa factors are all squares.
+
+The full CM rank-zero BSD theorem is an established input, not an assumption of BSD in rank two: Burungale–Flach, The conjecture of Birch and Swinnerton-Dyer for certain elliptic curves with complex multiplication, Cambridge J. Math. 12 (2024), 357–415, DOI 10.4310/CJM.2024.V12.N2.A2, arXiv:2206.09874v3, https://arxiv.org/html/2206.09874v3, Corollary 2 and the following paragraph (actual HTML statement checked). The latter explicitly applies to rational CM elliptic curves with nonzero central value. We use it only in that case. The Bump–Friedberg–Hoffstein prescribed-splitting nonvanishing theorem, Invent. Math. 102 (1990), 543–618, introduction theorem (ii), and Cai–Shu–Tian, Explicit Gross–Zagier and Waldspurger formulae, Algebra Number Theory 8 (2014), 2523–2572, Theorem 1.1, were checked at statement/excerpt level. We use the precise normalization of the genus-character calculation in the proof of Calonge Fabregat Theorem 6.4. No full independent proof audit of these external theorems is claimed.
+
+### 2. Auxiliary square-class theorem without the rank-two complex premise
+
+Let E=E_n:y^2=x^3-n^2*x with n positive even squarefree, n=2 mod 8, rank E(Q)=2. Its root number is +1, conductor N=16*n^2. The known rank-zero theorem gives L(E,1)=0. No condition on L''(E,1) is imposed.
+
+Let F=Q(sqrt(-d)) have odd fundamental discriminant -d and all primes of N split. Assume that the twist E^chi by F has analytic rank one. Let P_3 be a generator of its rational free Mordell–Weil group, regarded in E(F) by the twist identification. Rank-one theory guarantees the existence of this generator and nonzero height. In the exact period and height convention of the cited preprint, define the auxiliary scalar
+    S_F = (sqrt(d)*Omega_E^+*deg(phi)*L'(E^chi,1))
+           /(2*Omega_f*h(P_3)).
+Here phi is the modular parametrization normalized at infinity, Omega_f is the area normalization used in the explicit Gross–Zagier formula there, and h is the rational Neron–Tate height in that convention. Equivalently S_F=c_E^2 s_F as in its Section 6, where c_E is the nonzero Manin constant. Here Omega_E^+ is the full real Neron period: Lemma 6.1 and section 2.1 of the source explicitly give Omega_E^+=2*omega_1 for the positive coefficient case, with omega_1 the least positive real period. The same convention applies to the positive twist.
+
+Put C_E=prod_(ell|N) c_ell(E), a positive integer. We claim S_F*C_E is a nonzero rational square, without knowing the base analytic rank is two.
+
+By the cited prescribed-splitting theorem (ii), choose a positive fundamental discriminant B for which all primes of 2*N*d split and L(E^(B),1)!=0. The sign of E is the required positive sign. Since L(E,1)=0, B is nontrivial. In particular B is odd squarefree, B=1 mod8, and coprime to 2*n*d. Put M=Q(sqrt(-Bd)), and take the genus character eta of its ordinary ideal class group corresponding to the coprime fundamental discriminants B and -d. Induction of eta to Q gives the two quadratic characters of those fields. All conductor primes split in M and the discriminant of M is odd, prime to N, with unit count two. Artin factorization and the explicit genus-character Gross–Zagier formula give
+    L(E^(B),1)*L'(E^chi,1)
+       = Omega_f/(sqrt(B*d)*deg(phi)) * h_M(P_eta).
+The genus trace P_eta belongs, after tensoring with Q, to the quadratic-character summands for E^(B) and E^chi over their biquadratic compositum. The first has rank zero by the rank-zero theorem and the second rank one. Therefore P_eta=a P_3 for a in Q, a!=0 by the nonzero derivative and height formula. The height over M in this formula is twice the rational height of the twist point, as in the source, so h_M(P_eta)=2*a^2*h(P_3).
+
+The short models for n and nB are minimal: at odd bad primes the discriminant exponent is 6, and at 2 the exponent 12 cannot be reduced to zero, since both curves have additive reduction at 2 by the conductor formula. Their real isomorphism scales the invariant differential by B^(-1/2); both curves have two real components. Thus Omega_(E^(B))^+=Omega_E^+/sqrt(B). Substituting these identities into the definition of S_F gives the exact equality
+    S_F * (L(E^(B),1)/Omega_(E^(B))^+) = a^2.
+In particular S_F is rational and positive: the rank-zero normalized value is positive by the exact rank-zero BSD theorem. This derivation is the genus-point argument in Theorem 6.4 with the only use of base complex rank replaced by its already established positive sign and central vanishing.
+
+The real-period normalization here is important: the actual proof of Lemma 6.1 states Omega_E^+=2*omega_1 and Omega_(E^chi)^+=2*omega_1/sqrt(d) in the positive-coefficient case. Thus the rank-zero quotient in the displayed equality uses the full real period, as required by Burungale–Flach. There is no missing factor of two from using a least positive period. All period comparisons are in the same normalization.
+
+At every old conductor prime the new twist is locally isomorphic to E since B is a local square. At a prime ell|B the curve has type I_0^* and its Tamagawa factor is 4: in the Tate algorithm the cubic x*(x-nu)*(x+nu), with u=B/ell a unit, has three distinct roots over F_ell. Thus C_(E^(B))=C_E*4^omega(B). The finite Sha in rank zero has square order by the Cassels–Tate pairing. The cited exact rank-zero formula hence yields q_0/C_E a rational square. The desired conclusion follows from S_F*q_0=a^2. The relative class-number premise H4, a choice of p, and the mixed-height premise H6 do not enter this argument. This is a deduction from existing rank-zero and rank-one results for the specified family.
+
+### 3. Determinant root and auxiliary-field independence (conditional on the derived identity)
+
+Now choose a split ordinary prime p and let W=E(Q) tensor Q, Delta=exterior^2 W. A Z-basis P_1,P_2 of the free Mordell–Weil group defines the volume element e=P_1 wedge P_2, unique up to sign. Write v_F for the covector on W tensor Q_p given by the mixed anticyclotomic pairing against P_3. Its contraction sends e to v_2 P_1-v_1 P_2 (use the corresponding sign convention). If v_F!=0 this is a Q_p-linear isomorphism from Delta tensor Q_p onto ker(v_F). It is well defined even when the kernel is not a rational line.
+
+Suppose the actual nonzero derived class D_F belongs to that kernel and satisfies the EXACT identity (5.7) of Calonge Fabregat in compatible normalizations. Thus D_F=zeta_F*(v_2 P_1-v_1 P_2) and
+    q_p*S_F = (2*ell_a(sigma_a)*zeta_F/(1-alpha^(-1))^2)^2.
+This remains an explicit premise outside H1; it is not proved by section 2. In the source convention put r_F=sqrt(C_E*S_F) in Q_{>0}. Define the local determinant element
+    Z_(F,p) = [2*ell_a(sigma_a)/((1-alpha^(-1))^2*r_F)]
+                  * contraction_(v_F)^(-1)(D_F).
+Its square in Delta^(tensor 2) tensor Q_p is
+    Z_(F,p)^2=(q_p/C_E)*e^2.
+This follows directly by substitution. It is independent of the auxiliary field and of sign of the volume basis, given the exact identities in the same normalization. The root is determined up to sign, and different auxiliary fields give the same unordered pair {Z,-Z}. In particular the p-adic direction of D_F need not itself descend to Q. Changing the sign of the rank-one generator changes contraction by a sign and so does not change the square. Changes of anticyclotomic generator are covered by the exact formula's normalization invariance.
+
+The determinant-square construction cancels the auxiliary covector, but does not make Z rational. If q_p/C_E happens to be the image of a positive rational square, there is a rational determinant root (up to sign). Otherwise no such conclusion follows. Even a rational determinant root for a given p would not relate it to L''(E,1).
+
+### 4. Detecting a rational square class using split primes
+
+A separate elementary local-global observation clarifies what would be required to descend these roots simultaneously. Suppose q is a common nonzero POSITIVE rational scalar and q/C_E is a square in Q_p for every p in a set S of primes splitting in Q(i). If S has lower natural density >1/4 among all rational primes (equivalently relative lower density >1/2 among the split primes), then q/C_E is a rational square.
+
+Proof: if the positive rational number a=q/C_E is nonsquare, Q(sqrt(a)) is a real quadratic field distinct from Q(i). Their compositum is biquadratic. Outside finitely many ramified primes, a is a square in Q_p precisely when p splits in Q(sqrt(a)); among the primes splitting in Q(i), the primes also splitting in this real field have natural density 1/4 among all primes by Chebotarev. Thus S cannot have the stated lower density. Positivity is essential: a negative rational number in the squareclass of -1 is locally square at every split prime of Q(i). This also gives the classification without positivity: the only two rational squareclasses invisible at almost all split primes are 1 and -1.
+
+This is conditional on a common rational scalar q, not a theorem asserting rationality of the actual q_p or equality across primes. It cannot replace the unknown existence of admissible auxiliary fields at a sufficiently large set of primes. Any finite set of odd primes is insufficient for squareclass descent: choose a prime B=1 modulo 8 times the product of those primes, by Dirichlet. B is a positive rational nonsquare but is a local square at all the selected places, including 2 and infinity. This is an exact obstruction to using finitely many squareclass checks as a proof of rational descent.
+
+---
+
+## BSD-010. Dyadic fine Bockstein via good-reduction descent
+
+**Status:** Proof candidate requiring independent specialist audit of mixed extensions, sign conventions, local analytic identity and height descent; do not regard as externally validated.
+
+**Original note:** [theory-rank-two-dyadic-fine-bockstein-descent.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-dyadic-fine-bockstein-descent.md)
+
+### Scope and dependencies
+
+This note continues the dyadic computation in `20affa72`. Let
+[
+E_D:y^2=x^3-D^2x,quad D\in\{34,210\},\qquad V=V_2E_D.
+]
+Use the previously established rank-two and trivial 2-primary Sha certificates, and the rational CM Kato main-conjecture reduction recorded in `e4d95d17`: the localized second Iwasawa cohomology is cyclic of the form R/(T^e), with e >= 1, and its first global Bockstein is nonzero if and only if e=1. These earlier inputs are not reproved here. We prove a sufficient implication for the nonvanishing of that Bockstein; we do not assert a full comparison of bad-reduction height pairings.
+
+### 1. A cochain criterion on the fine Selmer line
+
+Write W=H^1_f(Q,V)=E(Q) tensor Q_2 and F=ker(log_E:W -> Q_2).
+For q in F its local cohomology class is zero at every place. At 2 this follows from the Kummer identification and the injectivity of the logarithm on the rationalized local point group. At a finite place away from 2, the rational local Kummer group is zero; at the archimedean place rational cohomology vanishes by averaging.
+
+Let eta denote the additive cyclotomic character, normalized by a fixed nonzero logarithm of a topological generator (the finite sign is killed by the logarithm). The first Bockstein of the cyclotomic deformation is, up to convention sign, cup product with eta. Indeed the action modulo T^2 is g -> (1+T eta(g))g. In particular beta(q)=0 implies eta cup q=0 in global cohomology. Restriction to any finite extension preserves this equality.
+
+Let L be a number field over which E has good reduction at all places above 2. Denote the restricted q by x in H^1(L,V), and its image under the Weil pairing by y in H^1(L,V^*(1)). Both classes are locally zero. In the following use inhomogeneous continuous cochains with rational coefficients and enlarge the finite set of allowed ramification as needed.
+
+The extension Y_y of V by Q_2(1) associated with y has underlying action
+g(u,v)=(gu+y(g)(gv),gv).
+The obstruction to lifting x to H^1(L,Y_y) is y cup x. It vanishes: all local restrictions vanish, and the global degree-two class with coefficients Q_2(1) is detected by its local restrictions (the rational Kummer sequence and Brauer--Hasse--Noether, with the finite class-group contribution killed). Thus there is a degree-one cochain a with da=-y cup x. The pair (a,x) represents a mixed extension.
+
+At each place w choose a degree-zero cochain b_w with db_w=y_w. Then c_w=a_w+b_w cup x_w is a closed degree-one Q_2(1)-cochain. It is the projection of the local lifted class in the splitting of Y_y given by (u,v) -> u+b_w(v). Since x_w is zero in cohomology, the local mixed-extension height is simply the idelic logarithm applied to this Q_2(1)-class, up to the common overall sign convention. No choice of a Hodge complement can affect this value. This is the locally split case of Nekovar's construction, sections 4.6 and 4.8, and Besser's local construction, definitions 4.1 and 4.3.
+
+Suppose beta(q)=0. By restriction and the Weil pairing, eta cup y is exact over L. Choose a degree-one cochain z with dz=eta cup y. The cochain
+xi=eta cup a-z cup x
+is closed: both terms have differential eta cup y cup x. Locally,
+xi_w-eta_w cup c_w=-(z_w+eta_w cup b_w) cup x_w.
+The first factor on the right is closed, because d(eta cup b_w)=-eta cup y_w. The second is exact, so their product is exact. Consequently the global reciprocity law gives
+sum_w inv_w(eta_w cup c_w)=sum_w inv_w(xi_w)=0.
+By local Tate reciprocity the left side equals the sum of the local idelic logarithms of c_w, up to the fixed nonzero normalization and sign. Use the logarithm on L obtained by composing the rational cyclotomic idelic character with the norm.
+
+We have proved the implication
+beta_Q(q)=0 => h_Nek,L(res q,res q)=0.
+In particular a nonzero self-height of the restricted fine class disproves beta_Q(q)=0. This is a vanishing implication, not a formula identifying the complete Bockstein matrix with the height at an additive prime.
+
+### 2. A good-reduction extension without ramification at the odd bad primes
+
+Take L=Q(E_1[11],sqrt(2)), where E_1:y^2=x^3-x. Its torsion field is unramified outside 2 and 11. E_1 is potentially good at 2 because j=1728 is integral; over this torsion field the finite inertia image on T_11 lies in the torsion-free congruence subgroup 1+11 M_2(Z_11), hence is trivial. The Neron--Ogg--Shafarevich criterion therefore gives good reduction at 2.
+
+For both D in question, D/2 is congruent to 1 modulo 8, hence is a square in Q_2. Since sqrt(2) belongs to L, E_D and E_1 are isomorphic over each L_w above 2. Thus E_D has good reduction at all such w. The odd bad primes of E_D are disjoint from {11}, so L is unramified at them. Their original minimal models stay minimal, and smooth reductions of the points used below persist. At the other odd primes good reduction persists under extension.
+
+### 3. Identify the descended height in this specific computation
+
+Use the original invariant differential omega=dx/(2y) even at the places where the model has become nonminimal. Over L choose the de Rham complement spanned by [x omega]. The good-reduction comparison theorem of Besser (math/0209006, theorem 1.1) identifies the Nekovar and Coleman--Gross heights with the same idelic character and Hodge complements. It applies over number fields with good reduction above p, not just over Q or at ordinary primes. The theorem on the Coleman--Gross local height in Balakrishnan--Besser (1201.6016, theorem 4.1) applies to an arbitrary such complement. In its cup convention the normalized second-kind differential for this complement is -x omega. With the tangent dual to omega, the local function on the formal disk is consequently -2 log sigma(t), where t=-x/y and sigma is the odd formal solution with leading term t and D_omega^2 log sigma=-x. The integration constants are fixed by symmetry and the tangent normalization. This argument uses the general theorem 4.1, not the ordinary unit-root corollary.
+
+For clarity, the local identity can be used on the actual multiples in this certificate even if the original model becomes nonminimal over L_w. The original formal disk at O maps into the good-reduction disk by the map from the smooth locus to the Neron model. The good parameter divided by t is an analytic unit on the original open disk: the only point of the good disk at which its parameter is zero is O, and the generic-fiber map is the identity. Its logarithm, after removing the nonzero constant, is analytic on smaller closed disks, by the unit criterion for power series. Thus the local Coleman function plus 2 log t is analytic on the original formal disk; the second-kind differential has zero residue and the normalized double integral has just the indicated logarithmic singularity. Equality of analytic germs at O extends to the disk on which the explicit sigma-logarithm series converges. In particular it holds for v_2(t)>=3, where the direct coefficient estimates of `20affa72` give convergence. No analytic continuation to other residue disks is used.
+
+For a rational R=8P,8Q,8(P+Q) write x(R)=a/d^2 in lowest terms with d>0. At an odd prime the local intersection calculation of Balakrishnan--Besser, corollary 4.3, gives the denominator contribution 2 log_2(d) after summing over rational odd primes. Under our extension this contribution at each odd rational prime is multiplied by [L:Q]: at odd bad primes the extension is unramified and the models remain minimal; at good primes minimality persists. More explicitly the intersection multiplicity scales by the ramification index and the norm-logarithm of a uniformizer by the residue degree. All points here reduce to nonsingular points at the odd bad primes. At 2 the chosen local logarithm is log_2 with log_2(2)=0 and the trace map to Q_2, so the rational value -2 log_2 sigma(t(R)) at w contributes [L_w:Q_2] times that value. Summing these local contributions gives
+h_CG,L(R,R)=[L:Q] 2 log_2(d/sigma(t(R))).
+The same identity for P,Q,P+Q follows by dividing by 64. By polarization and scalar extension it follows for every vector in their Q_2-span, including q, that its descended height equals [L:Q] times the previously computed Bernardi height, with the same normalization (or a common nonzero convention factor). In particular the computed fine self-height is sufficient for nonvanishing over L.
+
+### 4. Independent arithmetic replay and conclusion
+
+The companion script `rank-two-dyadic-fine-replay-check.mjs` recomputes the fine height modulo 2^20 using exact rational coordinates, verifies smooth reductions at odd bad primes and v_2(t)>=3, and uses just the first terms of the two analytic series:
+log(sigma(t)/t)=-5D^2 t^4/12+O(2^25),
+log_E(t)=t-2D^2 t^5/5+O(2^32).
+The error bounds follow from the coefficient estimates in the preceding note. It compares all entries of the matrix and normalized logarithm with the preceding 40-bit calculation, and checks the self-height valuation independently. The initial comparison run had a transcription typo in one expected residue (E210's second normalized logarithm); after correction the actual old and new values agree.
+
+Modulo 2^20:
+| D | matrix H=-64 times height matrix | normalized logarithm l | q^t H q (q=(l2,-l1)) | v_2(h(q,q)) |
+|---|---|---|---|---|
+| 34 | [[941568,630528],[630528,488448]] | (864429,511343) | 325632 | 5 |
+| 210 | [[713600,620032],[620032,430720]] | (334251,438579) | 483840 | 3 |
+
+The exact script passed both cases. In each case q spans the fine line and has nonzero Bernardi self-height. By sections 1--3, beta_Q(q) cannot vanish. Therefore, subject to the earlier rank, Sha, and rational CM Iwasawa inputs,
+H^2_Iw localized at (T) is R/(T), i.e. e=1, for E34 and E210 at p=2. The first global Bockstein has rank one. This completes the previously missing dyadic nonvanishing deduction, without assuming the good-ordinary/good-supersingular BKS comparison at an additive prime.
+
+### Sources checked
+
+- A. Besser, *The p-adic height pairings of Coleman--Gross and of Nekovar*, https://arxiv.org/abs/math/0209006, theorem 1.1 and definitions 4.1, 4.3.
+- J. Balakrishnan and A. Besser, *Coleman--Gross height pairings and the p-adic sigma function*, https://arxiv.org/abs/1201.6016, theorem 4.1 and corollaries 4.2--4.3.
+- J. Nekovar, *On p-adic height pairings*, https://webusers.imj-prg.fr/~jan.nekovar/pu/height.pdf, sections 4.6--4.8.
+- BKS, https://kurihara.math.keio.ac.jp/bks4.pdf, lemma 5.8: its ordinary and good-supersingular proof is not used at the additive dyadic prime.
+
+---
+
+## BSD-011. Compact Selmer lifting and common lattice obstruction
+
+**Status:** Mostly elementary consequences of standard Kummer theory and Kezuka–Zagier; retain as application candidate, not claimed novel theorems.
+
+**Original note:** [theory-rank-two-common-selmer-lattice-defect.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-common-selmer-lattice-defect.md)
+
+### 1. Scope and actual source check
+
+Y. Kezuka and D. Zagier, A Birch–Swinnerton-Dyer dichotomy, https://people.mpim-bonn.mpg.de/zagier/files/preprints/BSD_Dichotomy.pdf, Conjecture 1 on printed page 4 and Section 6 on pp.12–13. Actual PDF text and images of zero-based pages 2,3,11,12 checked this turn. Their conjecture separates three statements: independence of the primary divisible coranks t_p from p, equality of that common number with the analytic minus algebraic rank, and finiteness of the reduced Sha. In Section 6 they suggest an enlarged integral group with an extended height pairing and consider points over various Q-algebras and on locally soluble torsors. They explicitly do not have a candidate for this group; they also report Xiao's observation that the Galois coinvariants of algebraic points modulo torsion have only the rational Mordell–Weil rank. We do not present that observation as a new discovery.
+
+The paper's conjecture is not a theorem; in particular one finite primary Sha group does NOT presently imply complex rank equality in general. See also Calonge Fabregat, arXiv:2611.09192, actual abstract checked this turn, which explicitly leaves the rank-two real/p-adic quotient comparison conjectural. Burns–Kurihara–Sano, On derivatives of Kato's Euler system for elliptic curves, DOI 10.2969/jmsj/90699069, Theorem 7.8, p.911, PDF index 56 visually inspected: the determinant construction provides the Kato element on the p-adic side under its stated hypotheses, and the proof of Theorem 7.6 separately assumes Conjecture 4.8 for the real comparison. We do not infer that comparison or remove its order issue.
+
+Throughout let E/Q be any elliptic curve, A=E(Q), r=rank A, D=Sha(E/Q), and D_p=D[p^infinity]. Every D_p is a cofinitely generated p-primary group (by the finite number field Selmer theorem and Kummer exact sequence). Thus D_p has maximal divisible subgroup D_p^div isomorphic to (Q_p/Z_p)^{t_p}, and finite reduced quotient F_p=D_p/D_p^div. The notation F_p in this note denotes that finite abelian group, NOT the residue field. This structure is recalled on p.3 of Kezuka–Zagier. No full Sha finiteness or prime independence is assumed.
+
+### 2. Exactly which finite Selmer classes lift indefinitely?
+
+Define C_p=lim_n Sel_{p^n}(E/Q) with transition induced by multiplication by p on E[p^{n+1}]->E[p^n]. Let A_p=A tensor Z_p, T_pD=lim_n D_p[p^n] with transition multiplication by p. The Kummer exact sequence at every finite level is
+    0 -> A/p^n A -> Sel_{p^n} -> D_p[p^n] -> 0.
+The transition on the left is ordinary reduction, not multiplication by p. The left transition maps are surjective, so inverse limits preserve exactness:
+    0 -> A_p -> C_p -> T_pD -> 0.
+The finite reduced quotient has zero Tate module, and T_pD=T_p(D_p^div) is free of rank t_p. Hence C_p is a finitely generated Z_p-module and this exact sequence splits as modules, not canonically. In particular its rank is r+t_p and its torsion subgroup is exactly the image of the p-primary rational torsion in A_p.
+
+For each n>=1, evaluation of a Tate module sequence at its nth coordinate induces an isomorphism
+    T_pD/p^n T_pD -> D_p^div[p^n].
+Indeed the projection of any compatible sequence to the finite quotient F_p is zero: every coordinate is a p^k multiple of a later coordinate, and a fixed p-power kills F_p. On the divisible subgroup, the asserted isomorphism follows from D_p^div=(Q_p/Z_p)^{t_p} and the standard Tate module of Q_p/Z_p. Thus the image of the finite-level map from C_p is precisely the inverse image of D_p^div[p^n] in Sel_{p^n}. For full detail, reduce the compact exact sequence modulo p^n, which is still exact on the left because its quotient T_pD is free. Compare to the finite Kummer sequence. The left map A_p/p^n->A/p^n is an isomorphism; the right map is the displayed injection with image D_p^div[p^n]. The resulting diagram shows the middle map C_p/p^n C_p -> Sel_{p^n} is injective with the stated image. The quotient is F_p[p^n], since the map D_p[p^n]->F_p[p^n] is onto: for a lift whose p^n multiple belongs to D_p^div, subtract a divisible element with that same multiple. We have proved the canonical exact sequence
+    0 -> C_p/p^n C_p -> Sel_{p^n}(E/Q) -> F_p[p^n] -> 0.
+No choice of splitting of D_p enters this formula. It explicitly measures the loss when only a compact Selmer lattice is retained.
+
+Consequences:
+* A finite Selmer class has a compatible lift through all higher division levels exactly when its Sha image is divisible.
+* The map above is onto at every n iff F_p=0. In particular when primary Sha is finite, the indefinitely liftable classes are exactly the Kummer images of rational points, even if primary Sha is nonzero.
+* If d_{p,n}=log_p #Sel_{p^n}, then for every n,
+      d_{p,n}=n(r+t_p)+log_p #A[p^n]+log_p #F_p[p^n].
+  The increments d_{p,n+1}-d_{p,n} equal r+t_p once n exceeds the exponents of both finite groups. This is an elementary exact arithmetic characterization of the defect, NOT an effective stopping criterion for deciding stabilization from finite data and NOT a relation to a complex Taylor coefficient.
+
+### 3. Necessary and sufficient conditions for an abstract common integral lattice
+
+Here is a precise restricted version of a common arithmetic realization. Ask for a finitely generated abelian group S containing A, and for each prime p an isomorphism
+    S tensor Z_p -> C_p
+whose restriction to A tensor Z_p is the canonical compact Kummer inclusion. No period, height, canonical choice or functoriality is part of this restricted definition.
+
+Proposition. Such a system exists if and only if t_p is independent of p. In that case S/A is a free abelian group of rank t, where t is the common corank.
+
+Proof. If S exists, flatness of Z_p gives (S/A) tensor Z_p isomorphic to T_pD for every p. Hence the rank of S/A is t_p for every p. Any torsion of S/A would have a nonzero p-primary component for some p, contradicting the freeness of T_pD. Thus S/A is free. Conversely if all t_p=t, take the abstract group S=A direct sum Z^t, and choose at each prime a Z_p-linear splitting of the compact Kummer sequence and a basis of the free T_pD. These give the required isomorphisms. None is canonical. This proves only the claimed abstract existence criterion.
+
+In particular, if D_p is finite for even one p, any such S must be A itself, and all primary groups must be finite. This does not imply the reduced groups F_q vanish for almost all q; that additional assertion is exactly the finite-support part of Kezuka–Zagier's conjecture. Nor does it imply equality with the analytic rank.
+
+An additional requirement that the reductions S/p^n S recover the full finite Selmer groups by the canonical maps from Section 2 is much stronger: in addition to constant t_p, it forces F_p=0 for all p. Conversely under constant t_p and F_p=0 these maps are isomorphisms. Thus an abstract integral lattice alone cannot encode a nonzero finite reduced Sha contribution; a larger complex or an additional finite arithmetic term is required. This is an obstruction to confusing an extended regulator lattice with the entire Selmer system.
+
+There is an immediate determinant consequence: the common lattice, if constructed, supplies a rational exterior line of rank r+t with each compact local realization. This gives no preferred real height on its additional directions, no canonical generator, and no theorem comparing its rank with the analytic order. The exact Kato zeta-element comparison from the previous stage concerns those further properties, not just abstract existence.
+
+### 4. Persistent torsors cannot be split over one finite extension
+
+For any finite extension L/Q, restriction and corestriction on H^1 of E satisfy cor res=[L:Q]. They preserve local triviality and therefore satisfy the same relation on Sha. Passing to primary Tate modules gives
+    T_p Sha(E/Q) -> T_p Sha(E/L)
+injective, since [L:Q] is a nonzero integer and the source is torsion-free. This does NOT claim that restriction is injective on finite-level Sha itself. It proves that genuine divisible defect directions survive every fixed finite base change.
+
+More quantitatively let x be a nonzero vector of T_pD and let s>=0 be its largest integral p-divisibility exponent. For n>s, its nth coordinate in D_p^div[p^n] has exact order p^(n-s), by the Tate module evaluation isomorphism. If a number field L_n splits the torsor representing that coordinate (i.e. its restriction is zero in H^1(L_n,E)), then p^(n-s) divides [L_n:Q], by restriction-corestriction. Thus no fixed finite number field splits all coordinates of a nonzero Tate-module element. Each torsor individually has an algebraic point over some finite extension, but the splitting degrees must be unbounded. Taking a filtered union of splitting fields and taking the compatible inverse limit cannot be silently interchanged.
+
+There is also an exact all-prime criterion: full Sha is finite iff there is one finite number field L/Q splitting every locally soluble E-torsor over Q. If Sha is finite, choose a finite splitting field for each of its finitely many classes and take their compositum. Conversely, if L splits every class then [L:Q] kills D, so D=D[[L:Q]] is finite by the finite Selmer group and the Kummer exact sequence. This strengthens the distinction between allowing different algebraic splitting fields for different torsors and a single uniform finite field. For a single primary group the corresponding criterion is likewise equivalent to its finiteness. This elementary implication does not provide such a uniform field.
+
+### 5. Galois-invariant algebraic marked points do not supply a larger rational space
+
+Use the marked-torsor group X of Section 6 in Kezuka–Zagier with the Q-algebra Qbar: equivalence classes of pairs (C,P), where C is a locally trivial E-torsor over Q and P is an algebraic point on C; equivalence is by E-equivariant isomorphisms over Q carrying the mark to the mark. The Baer sum of torsors with the sum of the marks gives the abelian group. The maps of their equation (6.3) give a Galois-equivariant exact sequence
+    0 -> A -> E(Qbar) -> X -> D -> 0.
+Indeed the kernel of the map to D consists of a trivial torsor with mark modulo rational translations, and each torsor has a point over Qbar. Galois acts on marks; on A and D it acts trivially. Tensoring with Q is exact and kills D, since D is torsion, so
+    X tensor Q = (E(Qbar) tensor Q)/(A tensor Q)
+equivariantly. We now check the rational coinvariants, extending the algebraic-point observation cited in the source to the marked torsors.
+
+For a smooth rational representation V of the absolute Galois group (each vector fixed by an open subgroup), the averaging map V->V^G is well-defined: for a vector fixed by an open normal subgroup H, average its orbit using G/H. The result is independent of H by refinement, is linear, fixes invariants and kills differences gv-v. Conversely v minus its average is a rational linear combination of such differences. Hence invariants and coinvariants are canonically isomorphic. Averaging also proves exactness of invariants for these representations: lift an invariant vector in a quotient and average its lift. Smoothness holds here because every vector is a finite rational combination of algebraic points.
+
+For V=E(Qbar) tensor Q the invariant space equals A tensor Q. To prove this without assuming descent of arbitrary rationalized points, multiply a vector by a nonzero integer to represent it by one point over a finite Galois extension L; averaging is then the normalized rational trace of that point, and the trace belongs to E(Q). Thus
+    (E(Qbar) tensor Q)_G = A tensor Q,
+    (X tensor Q)_G = 0.
+The first equality is the rational coinvariant result already noted by Kezuka–Zagier; the second follows by their marked-torsor exact sequence and averaging. Consequently a rational-linear Galois-invariant map from algebraic marked-torsor points, respecting the above group law, to a trivial rational vector space is zero. A rational-linear Galois-invariant map from E(Qbar) tensor Q factors through the normalized trace to A tensor Q. Adding algebraic marks to locally soluble torsors in this particular way cannot supply additional rational regulator directions. This does not exclude constructions using adelic points, inverse limits of marked torsors with nonuniform splitting fields, nontrivial realizations, or new motivic data. In particular it is not an objection to the authors' general conjecture.
+
+### 6. Consequence for the rank-two project and honest research boundary
+
+Suppose E_D has known algebraic rank two and positive root number. The known rank-zero theorem and functional equation force central order a>=2 even. If a hypothetical discrepancy a>=4 exists, a-2 is at least two. The proposed rank-defect equality at just ONE prime would identify a-2=t_p. Consequently any independently certified finite primary Sha at that prime would exclude the discrepancy, without proving exact rationality or equality of the leading coefficients. This is a sufficient new theorem to target, but it is precisely the still conjectural order-sensitive bridge, not a consequence of Sections 2–5. Uniform primary coranks alone would not prove it.
+
+Our concrete E34 and E210 examples already have independent rank equality and selected primary vanishing certificates. They therefore satisfy the proposed rank-defect formula at those selected primes; this is a check, not a proof of prime independence. The abstract lattice criterion explains why constructing a compatible rational realization for all compact Selmer groups would be meaningful, and why algebraic marked torsors alone will not accomplish it by ordinary Galois descent. Further finite computations of known q_p residues do not solve the open equality. We do not claim new progress on actual complex nonvanishing in arbitrary rank two here.
+
+Handoff:
+- Actual PDF source audit: Kezuka–Zagier's Conjecture 1 and Section 6 (four displayed pages inspected); BKS Theorem 7.8 (one displayed page inspected); Calonge Fabregat abstract. No full independent proof audit.
+- Proved exact finite-level lifting sequence, abstract common integral lattice equivalence to primary-corank invariance, finite splitting-field criterion, persistence of nonzero Tate-module directions under finite extensions, and the rational marked-torsor coinvariant consequence.
+- Theoretical stage: no new numerical tests or full repository suite, no new Heegner/Kato classes, no computation of higher primary groups, no proof of prime independence, rank-defect equality, full Sha finiteness or BSD. No originality claim; the proofs are elementary deductions from standard Kummer theory and the cited proposal.
+- Next: target an independent order-sensitive comparison, for example a proof of the rank-defect equality at a single suitable prime for a genuinely uniform CM family, rather than relabel the conjecture as a proved lemma. The full problem remains open.
+
+---
+
+## BSD-012. CM even-tensor order and motive obstruction
+
+**Status:** Candidate application only; induced-character decomposition and special values of Hecke L-functions are classical.
+
+**Original note:** [theory-rank-two-zeta-tensor-motive-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-zeta-tensor-motive-audit.md)
+
+### 1. Source audit: an existing p-adic zeta element is not yet a common rational zeta element
+
+D. Burns, M. Kurihara and T. Sano, On derivatives of Kato's Euler system for elliptic curves, J. Math. Soc. Japan 76 (2024), 855–919, DOI 10.2969/jmsj/90699069, https://kurihara.math.keio.ac.jp/bks4.pdf . Actual published PDF checked in this turn, including screenshots of pages 859 (index 4), 867 (index 12), 870 (index 15), 882 (index 27) and 911 (index 56), and the text of Hypothesis 2.2, Conjecture 4.8, Proposition 4.14 and Theorem 7.8.
+
+Under Hypothesis 2.2 and their determinant formulation of the Iwasawa main conjecture (Conjecture 7.1), Theorem 7.8 constructs the specialized Kato element eta_x^Kato in the rank-r exterior line, with its precise integral lattice, and gives
+    kappa_infty = Boc_{infty,x}(eta_x^Kato).
+The theorem does not prove that the image equals the complex BSD element; that additional equality is Conjecture 4.8, and is used in their proof of Theorem 7.6. A nonzero Bockstein regulator makes the map injective, so an exact comparison of the two vector images would imply equality of the two elements. Equality of their generated Z_p-lattices does not do this.
+
+A useful correction/clarification to theory-rank-two-kato-directions.md: the introductory statement Conjecture 1.6 explicitly assumes r_alg=r_an. In the actual general statement Conjecture 4.8 and Definition 2.4, the complex number used is L_S^*(E,1), the first NONZERO Taylor coefficient at the analytic order, not the Taylor coefficient of degree r_alg regardless of vanishing. Proposition 4.14 makes this precise. Consequently it is not correct to regard the full Conjecture 4.8 as a zero-transfer theorem for the coefficient of degree two, or to describe every formulation of it as requiring rank equality. If rank equality is separately known, the two coefficients coincide and the formulation in the introduction applies. Even proving equality of the normalized nonzero leading terms alone would not give rank equality without an additional order assertion. This distinction is essential in a hypothetical analytic-rank-at-least-four discrepancy.
+
+The source of the rank-two CM comparison is M. Calonge Fabregat, arXiv:2611.09192v1, https://arxiv.org/html/2611.09192v1 (actual HTML checked, abstract, Theorem 4.2 and Corollary 4.4, and Hypotheses 5.1). Its statement explicitly requires rationality of the real quotient as well as equality in Q_p, and its exact p-adic elliptic-unit identities alone do not provide the real formula. This note does not assume the recent preprint's auxiliary-field hypotheses for an unknown rank-discrepancy example. In the concrete E34 fixture, rank equality was already independently certified.
+
+### 2. An embedding-independence criterion for rational descent
+
+This is an elementary field-theoretic criterion, useful for distinguishing exact comparison from rational descent. The BKS period-regulator isomorphism in Section 2.2 uses a fixed embedding R -> C_p. With the choices held fixed on the p-adic side, Proposition 4.14 expresses Conjecture 4.8 as an equality
+    kappa_infty = iota(q_lead) * C * R_Boc
+where q_lead=L^*(E,1)/(Omega^+ R_infty), C is the nonzero rational period/Euler-factor correction, and R_Boc is their Bockstein regulator in the chosen augmentation coordinate. This is a schematic rewriting of the exact source formula with C=v_xi times the product of the omitted Euler factors, not a new identity for actual classes. If the Bockstein vector is nonzero and the conjectural equality is true, the proportionality scalar iota(q_lead) is uniquely determined by the fixed p-adic vectors. All p-adic inputs, including the normalization of the Kato element, must be held fixed in the following criterion.
+
+Lemma. Let q be a real number and b a fixed element of C_p. Suppose iota(q)=b for every field embedding iota:R -> C_p. Then q is rational. The same conclusion holds if the set of tested embeddings is obtained by composing one fixed abstract field isomorphism C -> C_p with every automorphism of C over Q, and restricting to R.
+
+Proof. Every automorphism of C over Q fixes q, by injectivity of the chosen isomorphism. The fixed field of Aut(C/Q) is Q: for an algebraic nonrational q, an automorphism carrying it to a distinct algebraic conjugate extends to C by choosing a transcendence basis and extending to the algebraic closure. For transcendental q, extend q to a transcendence basis of C over the algebraic closure of Q. The map on the rational-function field sending q to q+1 and fixing the other basis elements and algebraic numbers is an automorphism and extends to its algebraic closure C. It moves q. This proves the lemma. If embeddings are required to agree on all algebraic numbers, the same transcendence-basis argument yields algebraicity, not necessarily rationality; the fixed field is then the algebraic closure of Q in C. No continuity is asserted for these embeddings (there cannot be a continuous embedding for the usual real and p-adic topologies).
+
+Conversely, an equality under a single fixed abstract embedding, even if its value belongs to Q_p or Z_p, is not a rationality proof. For example choose a positive integer d that is not a rational square but is a square in Q_p. Then sqrt(d) can be sent to a Q_p root without being rational. For p=5 take d=6: it is 1 mod5 and Hensel's lemma gives the two roots in Q_5. This example only concerns field embeddings, not an actual leading BSD coefficient.
+
+Application (conditional): if a comparison of the form in Proposition 4.14 were established for all embeddings, with the same normalized nonzero p-adic Bockstein vector and Kato derivative, the lemma would force rationality of the complex leading quotient, and then its unique p-adic realization would be identified by the equality. The source fixes an embedding; no theorem giving the necessary comparison for every embedding was proved here. Nor does the lemma remove the unknown analytic order, since it is about q_lead. In particular a common rational zeta-element construction needs actual comparison data, not merely a formal period-regulator isomorphism followed by scalar extension.
+
+### 3. New December 2026 Beilinson paper and why a tensor of CM curves is not the desired motive
+
+L. A'Campo, H. Bekki and A. Horawa, On a rank-two case of Beilinson's conjecture, arXiv:2612.03407, 2 December 2026, https://arxiv.org/abs/2612.03407 (actual abstract read). The paper concerns H^3_M(C^2,Q(2)) and the value at s=1 of h^2(A)=exterior^2 h^1(C) for a genus-two Jacobian A, with proven cases and numerical examples. We did not audit its full 68-page construction or its hypotheses; the following obstruction concerns only the particular candidate A obtained from products of our congruent-number curves.
+
+Let E_1:y^2=x^3-x, K=Q(i), and kappa the quadratic character of K/Q. All E_D:y^2=x^3-D^2*x are quadratic twists of E_1; write chi_D for the quadratic character of Q(sqrt(D))/Q (trivial for D=1). Let V denote the two-dimensional compatible H^1 motive/representation in the elliptic L-function convention (Frobenius eigenvalues have magnitude sqrt(q) at good rational primes q). Write N for the weight-two one-dimensional norm/Tate factor, with L(N,s)=zeta(s-1). We use notation N^j to avoid sign ambiguity in Tate twists. By the standard CM description V is induced from a weight-one algebraic Hecke character psi of K, and over K its two characters are psi and psi^c with psi psi^c=N|_K. The corresponding complex unitary character xi=psi/N_K^(1/2) has nonzero angular type 1, up to complex conjugation convention. For finite local factors use the genuine CM compatible representations (including inertia invariants at ramified primes); do not arbitrarily remove Tate factors at bad primes, which could create spurious zeros at the point considered.
+
+For the analytic input use the classical nonvanishing on Re(s)=1 for a unitary Hecke character of nonzero angular type, and its functional equation, with complex gamma factor Gamma_C(s+|j|/2) for angular type j. The boundary nonvanishing theorem and proof for nonquadratic characters are stated in Theorem 10.6 of Hecke L-functions and the Dedekind zeta function, https://openmaths.org/courses/NT-ADL/NT-ADL-10.html (actual webpage checked). The usual Dirichlet L-function special-value facts at zero follow from its functional equation and nonvanishing at one: L(chi,0) has a simple zero for nontrivial even primitive quadratic chi, is nonzero for odd chi, and zeta(0)=-1/2. These are standard classical results, not conjectural rank input.
+
+#### 3.1. Complete order formula for even tensor powers
+
+Take 2m (m>=1) congruent-number curves E_{D_1},...,E_{D_{2m}}. Put chi=product chi_{D_j}, a quadratic character or the trivial character. Their tensor product of H^1 representations is V^(tensor 2m) tensor chi. On restriction to K, choose the two character basis vectors of V. A tensor word with a occurrences of the first and b of the second, a+b=2m, has character psi^a(psi^c)^b times chi|_K. Its conjugate word exchanges the two choices at every position. Complex conjugation has order two and pairs these basis words without fixed words. For a!=b this gives an induced two-dimensional constituent. For a=b=m the two-dimensional summand on the pair is induced from N^m chi|_K, which extends to Q, and hence is the sum of its two extensions N^m chi and N^m chi*kappa. This follows directly by diagonalizing the row swap, or by the induction-restriction identity for an extendible character. Thus the representation decomposes as
+    ((N^m chi) direct sum (N^m chi*kappa))^{direct sum b_m}
+      direct sum
+    direct sum_{j=1}^m (Ind_K^Q(psi^(2j) N_K^(m-j) chi|_K))^{direct sum binom(2m,m-j)},
+    b_m=binom(2m,m)/2.
+For a>=b take a=m+j,b=m-j to count the pairs. The count at a=b is half the central binomial coefficient. This proof works in characteristic zero and only uses the CM induced representation. In particular the full finite L-function factors, by direct sum and induction, as
+    [L(s-m,chi) L(s-m,chi*kappa)]^{b_m}
+       * product_{j=1}^m L_K(s-m, xi^(2j) chi|_K)^{binom(2m,m-j)}.
+Here chi|_K on Hecke characters is pullback along the norm. This is an identity of compatible L-functions: the two-dimensional factors are Hecke inductions, and the degree-one factors are the indicated Tate twists. Equivalently one can verify it at every good prime and use the exact representation decomposition on local Weil representations to get the full finite factors. The use of genuine full factors matters at s=m for the degree-one pieces.
+
+At s=m, each angular factor is evaluated at 0. Its functional equation relates that value to the dual at 1. Its angular type is 2j!=0 (a finite twist cannot change it), so the two gamma factors at 0 and 1 are finite nonzero, and the dual Hecke value at 1 is nonzero by the boundary theorem. Therefore every angular factor is nonzero there. Among chi and chi*kappa one is even and one is odd. If chi is 1 or kappa, the even one is trivial and the two Dirichlet factors are nonzero at zero. Otherwise the even one is nontrivial and contributes exactly one simple zero. We obtain the exact order:
+    ord_{s=m} L(V^(tensor 2m) tensor chi,s)
+      = 0 if chi is 1 or kappa,
+      = binom(2m,m)/2 otherwise.
+This order is independent of every Mordell-Weil rank of the input curves. Notice that s=m is the left adjacent integer to the center m+1/2 of this even-weight motive; it is not the central point s=1 of an elliptic H^1 motive.
+
+In particular for m=1, Kunneth gives h^2(E_D x E_{D'}) as two additional Tate factors N plus V tensor V tensor chi_D chi_D'. Since L(N,1)=zeta(0) is nonzero, the order at 1 is zero if chi_D chi_D'=1 or kappa and one otherwise. For D,D'>0 the product character is even, so the case kappa is excluded (unless it is interpreted as a trivial character, which it is not); order zero occurs when the twists are identical. This also applies to an abelian surface isogenous over Q to this product. We do not claim the same result for arbitrary genus-two Jacobians or nonsplit abelian surfaces. Thus the recent rank-two Beilinson case cannot be obtained simply by taking two of our CM quadratic twists and using their H^2 motive at s=1.
+
+#### 3.2. Symmetric powers and odd tensor powers
+
+For the un-twisted even symmetric power Sym^(2m)(V), the same basis count gives one induced angular factor for each j=1..m and a balanced line N^m*kappa^m. The latter sign follows from the fact that complex conjugation fixes the balanced symmetric monomial, while N(c)=-1 and kappa(c)=-1. Both zeta(0) and L(kappa,0) are nonzero, so
+    L(Sym^(2m)(V),m) != 0.
+Moreover Sym^(2m)(V tensor chi_D) = Sym^(2m)(V) because chi_D^(2m)=1. Thus even symmetric powers forget the quadratic twist altogether. These are exact nonvanishing statements for the indicated higher-weight L-functions, not for L(E_D,1) or its derivatives.
+
+For 2m+1 tensor factors, the same argument with a=m+j+1, b=m-j, j=0..m, gives only induced factors with angular types 2j+1, at the central point s=m+1. The factor j=0 is the norm-shifted original elliptic twist L(V tensor chi,s-m) with multiplicity binom(2m+1,m). At s=m+1 its central vanishing order is exactly that of the corresponding elliptic twist. The higher angular factors are at their OWN centers, not on the nonvanishing boundary. Hence this factorization supplies no independent nonvanishing estimate for the original central order. It may be used for bookkeeping if independent higher-rank analytic theorems are obtained, but not as a proof of BSD from the tensor decomposition.
+
+These statements follow directly from the CM representation and elementary analytic special-value facts. They distinguish exterior powers of the two-dimensional H^1 motive from exterior powers of a rank-two Mordell–Weil vector space. The latter is the arithmetic determinant line used earlier, and is not the same motive as exterior^2 H^1(E), which is just N. We make no claim that all motivic constructions are incapable of proving BSD; only the indicated tensor-power shortcut has been excluded.
+
+---
+## Historical audit backlog (not yet classified result by result)
+
+Each item is an immutable source note. A heading or filename alone does not establish novelty or validity. Review each note's actual theorems, assumptions, and references before adding additional independent proof entries. A note may contain multiple results; add separate stable IDs if appropriate.
+
+- [theory-constructive-companion-all-factors.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-companion-all-factors.md)
+- [theory-constructive-companion-monsky-reduction.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-companion-monsky-reduction.md)
+- [theory-constructive-family-cm-quotient-obstruction.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-family-cm-quotient-obstruction.md)
+- [theory-constructive-family-generic-basis.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-family-generic-basis.md)
+- [theory-constructive-family-graph-specialization.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-family-graph-specialization.md)
+- [theory-constructive-family-prime-specialization.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-family-prime-specialization.md)
+- [theory-constructive-family-reparametrization-obstruction.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-family-reparametrization-obstruction.md)
+- [theory-constructive-genus-one-complementary-form.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-one-complementary-form.md)
+- [theory-constructive-genus-one-denominator-sequence.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-one-denominator-sequence.md)
+- [theory-constructive-genus-one-disjoint-support.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-one-disjoint-support.md)
+- [theory-constructive-genus-one-generic-and-small-support.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-one-generic-and-small-support.md)
+- [theory-constructive-genus-one-governing-character-descent.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-one-governing-character-descent.md)
+- [theory-constructive-genus-one-governing-field.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-one-governing-field.md)
+- [theory-constructive-genus-one-odd-primitive-factors.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-one-odd-primitive-factors.md)
+- [theory-constructive-genus-one-paired-support.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-one-paired-support.md)
+- [theory-constructive-genus-one-parameter.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-one-parameter.md)
+- [theory-constructive-genus-one-prime-index.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-one-prime-index.md)
+- [theory-constructive-genus-one-semiprime-progression.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-one-semiprime-progression.md)
+- [theory-constructive-genus-three-analytic-rank.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-analytic-rank.md)
+- [theory-constructive-genus-three-central-model-transfer.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-central-model-transfer.md)
+- [theory-constructive-genus-three-cm-class-bound.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-cm-class-bound.md)
+- [theory-constructive-genus-three-cm-class-character.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-cm-class-character.md)
+- [theory-constructive-genus-three-cm-class-selmer.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-cm-class-selmer.md)
+- [theory-constructive-genus-three-cm-fixed-class-number.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-cm-fixed-class-number.md)
+- [theory-constructive-genus-three-cm-local-logarithm.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-cm-local-logarithm.md)
+- [theory-constructive-genus-three-cm-prime-averages.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-cm-prime-averages.md)
+- [theory-constructive-genus-three-cm-reflection.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-cm-reflection.md)
+- [theory-constructive-genus-three-coupled-norm-type-ii.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-coupled-norm-type-ii.md)
+- [theory-constructive-genus-three-cross-twist-decorrelation.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-cross-twist-decorrelation.md)
+- [theory-constructive-genus-three-eisenstein-type-ii.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-eisenstein-type-ii.md)
+- [theory-constructive-genus-three-exact-rank-two.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-exact-rank-two.md)
+- [theory-constructive-genus-three-explicit-formula-criterion.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-explicit-formula-criterion.md)
+- [theory-constructive-genus-three-gaussian-differencing.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-gaussian-differencing.md)
+- [theory-constructive-genus-three-joint-divisor-lattices.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-joint-divisor-lattices.md)
+- [theory-constructive-genus-three-local-conditioning.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-local-conditioning.md)
+- [theory-constructive-genus-three-mean-euler-product.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-mean-euler-product.md)
+- [theory-constructive-genus-three-one-quadratic.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-one-quadratic.md)
+- [theory-constructive-genus-three-padic-jet-compression.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-padic-jet-compression.md)
+- [theory-constructive-genus-three-padic-jet.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-padic-jet.md)
+- [theory-constructive-genus-three-padic-regulator.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-padic-regulator.md)
+- [theory-constructive-genus-three-primitive-gaussian-transfer.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-primitive-gaussian-transfer.md)
+- [theory-constructive-genus-three-projective-fourier.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-projective-fourier.md)
+- [theory-constructive-genus-three-rare-set-transfer.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-rare-set-transfer.md)
+- [theory-constructive-genus-three-squarefree-kernel-transfer.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-three-squarefree-kernel-transfer.md)
+- [theory-constructive-genus-two-four-gluing-obstruction.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-two-four-gluing-obstruction.md)
+- [theory-constructive-genus-two-odd-gluing-obstruction.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-two-odd-gluing-obstruction.md)
+- [theory-constructive-genus-two-uniform-gluing-obstruction.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-genus-two-uniform-gluing-obstruction.md)
+- [theory-constructive-local-symbol-limit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-local-symbol-limit.md)
+- [theory-constructive-rank-two-family.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-constructive-rank-two-family.md)
+- [theory-rank-two-archimedean-reconstruction.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-archimedean-reconstruction.md)
+- [theory-rank-two-atkin-lehner-positivity-obstruction.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-atkin-lehner-positivity-obstruction.md)
+- [theory-rank-two-augmentation-gluing.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-augmentation-gluing.md)
+- [theory-rank-two-auxiliary-field.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-auxiliary-field.md)
+- [theory-rank-two-auxiliary-log-bdp.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-auxiliary-log-bdp.md)
+- [theory-rank-two-auxiliary-mixed-height.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-auxiliary-mixed-height.md)
+- [theory-rank-two-auxiliary-sha-vanishing.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-auxiliary-sha-vanishing.md)
+- [theory-rank-two-binary-selmer-cubes.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-binary-selmer-cubes.md)
+- [theory-rank-two-brauer-cubes.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-brauer-cubes.md)
+- [theory-rank-two-canonical-quotient.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-canonical-quotient.md)
+- [theory-rank-two-cassels-stable-cubes.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-cassels-stable-cubes.md)
+- [theory-rank-two-cm-plane-control.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-cm-plane-control.md)
+- [theory-rank-two-common-multiplier-genus.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-common-multiplier-genus.md)
+- [theory-rank-two-complex-cyclotomic-rigidity.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-complex-cyclotomic-rigidity.md)
+- [theory-rank-two-converse-fine-line-determinant.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-converse-fine-line-determinant.md)
+- [theory-rank-two-cyclotomic-moments.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-cyclotomic-moments.md)
+- [theory-rank-two-cyclotomic-rigidity.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-cyclotomic-rigidity.md)
+- [theory-rank-two-derived-heegner-congruences.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-derived-heegner-congruences.md)
+- [theory-rank-two-dyadic-bernardi-certificate.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-dyadic-bernardi-certificate.md)
+- [theory-rank-two-exact-anticyclotomic-tower.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-exact-anticyclotomic-tower.md)
+- [theory-rank-two-geometric-cubes.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-geometric-cubes.md)
+- [theory-rank-two-geometric-fiber-bound.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-geometric-fiber-bound.md)
+- [theory-rank-two-global-basis-quotient-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-global-basis-quotient-audit.md)
+- [theory-rank-two-gluing-sha-capitulation.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-gluing-sha-capitulation.md)
+- [theory-rank-two-hadamard-bound.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-hadamard-bound.md)
+- [theory-rank-two-hadamard-two-derivatives.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-hadamard-two-derivatives.md)
+- [theory-rank-two-heegner-analytic-offset.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-heegner-analytic-offset.md)
+- [theory-rank-two-heegner-augmentation-equality.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-heegner-augmentation-equality.md)
+- [theory-rank-two-heegner-conductor-gaps.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-heegner-conductor-gaps.md)
+- [theory-rank-two-heegner-hypothesis-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-heegner-hypothesis-audit.md)
+- [theory-rank-two-integral-heegner-division.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-integral-heegner-division.md)
+- [theory-rank-two-joint-kummer-density.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-joint-kummer-density.md)
+- [theory-rank-two-kato-directions.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-kato-directions.md)
+- [theory-rank-two-kato-transversality.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-kato-transversality.md)
+- [theory-rank-two-katz-rankin-comparison.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-katz-rankin-comparison.md)
+- [theory-rank-two-kummer-fibers.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-kummer-fibers.md)
+- [theory-rank-two-kummer-functional-equation.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-kummer-functional-equation.md)
+- [theory-rank-two-kummer-hecke-residue.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-kummer-hecke-residue.md)
+- [theory-rank-two-kummer-positive-root-sign.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-kummer-positive-root-sign.md)
+- [theory-rank-two-local-cubes.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-local-cubes.md)
+- [theory-rank-two-local-packet-obstruction.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-local-packet-obstruction.md)
+- [theory-rank-two-minimal-selmer-complex.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-minimal-selmer-complex.md)
+- [theory-rank-two-mixed-height-obstruction.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-mixed-height-obstruction.md)
+- [theory-rank-two-modular-symbol-reconstruction.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-modular-symbol-reconstruction.md)
+- [theory-rank-two-ordinary-symbol-certificate.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-ordinary-symbol-certificate.md)
+- [theory-rank-two-oriented-frobenius.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-oriented-frobenius.md)
+- [theory-rank-two-paired-symbol-cubes.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-paired-symbol-cubes.md)
+- [theory-rank-two-primitive-heegner-index-norms.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-primitive-heegner-index-norms.md)
+- [theory-rank-two-real-tower-leading-terms.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-real-tower-leading-terms.md)
+- [theory-rank-two-reduction-trace.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-reduction-trace.md)
+- [theory-rank-two-rubin-primitive.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-rubin-primitive.md)
+- [theory-rank-two-supersingular-kato-certificates.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-rank-two-supersingular-kato-certificates.md)
+- [theory-stage01.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage01.md)
+- [theory-stage02.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage02.md)
+- [theory-stage03.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage03.md)
+- [theory-stage04.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage04.md)
+- [theory-stage05.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage05.md)
+- [theory-stage06.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage06.md)
+- [theory-stage07.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage07.md)
+- [theory-stage08.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage08.md)
+- [theory-stage09.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage09.md)
+- [theory-stage10.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage10.md)
+- [theory-stage11.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage11.md)
+- [theory-stage12.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage12.md)
+- [theory-stage13.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage13.md)
+- [theory-stage14.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage14.md)
+- [theory-stage15.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage15.md)
+- [theory-stage16.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage16.md)
+- [theory-stage17.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage17.md)
+- [theory-stage18.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage18.md)
+- [theory-stage19.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage19.md)
+- [theory-stage20.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage20.md)
+- [theory-stage21.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage21.md)
+- [theory-stage22.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage22.md)
+- [theory-stage23.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage23.md)
+- [theory-stage24.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage24.md)
+- [theory-stage25.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage25.md)
+- [theory-stage26.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage26.md)
+- [theory-stage27.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage27.md)
+- [theory-stage28.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage28.md)
+- [theory-stage29.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage29.md)
+- [theory-stage30-abelian-height-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-abelian-height-audit.md)
+- [theory-stage30-abelian-ramification-cost.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-abelian-ramification-cost.md)
+- [theory-stage30-adelic-one-motive-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-adelic-one-motive-audit.md)
+- [theory-stage30-all-prime-geometry-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-all-prime-geometry-audit.md)
+- [theory-stage30-anabelian-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-anabelian-audit.md)
+- [theory-stage30-bounded-ramification-splitting.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-bounded-ramification-splitting.md)
+- [theory-stage30-conjugate-katz-source-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-conjugate-katz-source-audit.md)
+- [theory-stage30-conjugate-splitting-countermodel.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-conjugate-splitting-countermodel.md)
+- [theory-stage30-euler-discriminant-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-euler-discriminant-audit.md)
+- [theory-stage30-fine-line-transcendence.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-fine-line-transcendence.md)
+- [theory-stage30-finite-direction-reduction.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-finite-direction-reduction.md)
+- [theory-stage30-higher-rank-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-higher-rank-audit.md)
+- [theory-stage30-hyperbolic-lifting-obstruction.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-hyperbolic-lifting-obstruction.md)
+- [theory-stage30-local-defect-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-local-defect-audit.md)
+- [theory-stage30-minimal-abelian-splitting-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-minimal-abelian-splitting-audit.md)
+- [theory-stage30-parity-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-parity-audit.md)
+- [theory-stage30-prescribed-splitting-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-prescribed-splitting-audit.md)
+- [theory-stage30-residual-class-group-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-residual-class-group-audit.md)
+- [theory-stage30-zilber-section-audit.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30-zilber-section-audit.md)
+- [theory-stage30.md](https://github.com/chromealex/hodge/blob/70f3da312a0a1abed380c8b61a76996be4608638/bsd/theory-stage30.md)
+
+## Verification log
+
+2026-12-09: collected 16 selected bundles, indexed 150 additional theory notes, checked the exact source section counts and recorded three substantive literature overlaps plus earlier simultaneous-twist work. No full independent proof review, new numerical run, formal proof-assistant verification, or comprehensive priority audit was performed. No proof of the general Birch–Swinnerton-Dyer conjecture is claimed.
