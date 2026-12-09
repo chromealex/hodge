@@ -27,3 +27,8 @@
 ## AG-7. Theorem G1: binary joins, all d with Fermat HC, all even dimensions (README §3b)
 - **Check:** that J's hypotheses hold automatically for binary blocks; the inversion of the Shioda–Katsura correspondence
   on the relevant isotypic part; the use of Ran/Shioda/Aoki for the Fermat input.
+
+## AG-8. Lemma R and criterion FS: reflection quotients are Fano (TRANSPOSITION.md)  ← priority
+- **Statement:** sextic fourfold families symmetric under x_i <-> x_j: every persistent character with a_i != a_j is in
+  the span of algebraic classes (X/r_t is a smooth Fano fourfold). General d: FS.
+- **Consequence:** atlas d=6 123/123, catalog 221/221, d=8 39/39, d=9 3/3; papers 1–2 get a one-paragraph proof.

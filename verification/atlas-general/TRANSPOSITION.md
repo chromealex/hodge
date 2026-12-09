@@ -1,0 +1,56 @@
+Status: proof by standard theorems, 2026-12-09, NOT yet independently reviewed. Scripts: `transposition_check.py`
+(d = 6, purely combinatorial), `coverage_fs.py` (any d, with exact rank test).
+
+# Reflection quotients are Fano: a one-paragraph criterion that closes the sextic atlas
+
+## Lemma R (d = 6, fourfolds)
+
+Let X_s = {Σ x_k^6 + Σ_{m∈S} s_m x^m = 0} ⊂ P^5 be smooth, and suppose x_i and x_j have the same exponent in every
+monomial of S. For a persistent character a with a_i ≠ a_j, the class e_a (flat transport of the Fermat eigenclass) lies
+in the C-span of algebraic classes of X_s. Hence every rational Hodge class in the span of such characters is algebraic.
+
+**Proof.**
+1. For t ∈ μ_6^6 put r_t = t∘(i j)∘t^{-1}: x_i ↦ c x_j, x_j ↦ c^{-1} x_i, c = ζ^{t_i − t_j}. Since (i j) preserves every
+   X_u and t maps X_u to X_{tu}, r_t preserves X_s. It is a reflection of P^5: fixed hyperplane {x_i = c x_j} and the
+   isolated point x_i = −c x_j, other coordinates 0. F_s at that point is 2 + (terms in s), nonzero for very general s.
+2. So Y = X_s/r_t is smooth and π: X_s → Y is a double cover ramified along D = X_s ∩ {x_i = c x_j} ∈ |O(1)|. Hurwitz:
+   π^*K_Y = K_X − D = −H since K_X = O(6 − 6). Hence −K_Y is ample: Y is a smooth Fano fourfold, rationally connected
+   (Campana; Kollár–Miyaoka–Mori), and HC holds for H^4(Y) (Conte–Murre 1978; also Bloch–Srinivas).
+3. For any rational Hodge class λ of X_s, λ + r_t^*λ is an r_t-invariant Hodge class, = π^*μ with μ Hodge on Y, hence
+   algebraic. r_t acts on e_a by e_a ↦ ε·ζ^{(t_i − t_j)(a_j − a_i)}·e_{σa} (σ = (i j), ε = ±1 the sign on Ω; ζ = e^{2πi/6}).
+4. λ ranges over the rational span of the Galois orbit of a (all persistent, so Hodge on X_s). The C-span of the classes
+   λ + r_t^*λ therefore contains e_a + ε ζ^{k(a_j − a_i)} e_{σa} for k = t_i − t_j = 0, 1. As a_j − a_i ≢ 0 (mod 6) the two
+   phases differ, so e_a is in the C-span of algebraic classes. A rational class in the C-span of rational algebraic
+   classes is in their Q-span. ∎
+
+No cycle is constructed, and no Villaflor formula, smoothness of a Hodge locus, or monodromy is used.
+
+## General degree (fourfolds): criterion FS
+
+For degree d the same argument with a group H = ∏ S_{T'} × ∏ μ_{r_j} (permutations of equal-column coordinate sets T'
+on which a has distinct entries, diagonal reflections elsewhere) gives π^*K_{X/H} = (d − 6 − Σ C(|T'|,2) − Σ(r_j − 1))H.
+If this is negative X/H is klt Fano and the same transfer works; characters are separated by an exact rank test over
+twisted conjugates t H t^{-1} (coverage_fs.py). For d = 6 FS reduces exactly to Lemma R (47084 = 47084 classes on the atlas).
+
+## Consequences (fourfolds; with F, J, PQ of README.md)
+
+| d | monomial components (S = T1) | fully covered |
+|---|---|---|
+| 6 | 123 | **123** (55428 / 55428 classes) |
+| 7 | 0 | — |
+| 8 | 39 | **39** (27625 / 27625) |
+| 9 | 3 | **3** (2020 / 2020) |
+| 10 | 18 | 15 (open: 422200, 550000+004222, 550000+222211+000055) |
+| 11 | 0 | — |
+
+- The two open catalog families of fano-quotients/README.md (80 and 208 classes) are covered by Lemma R alone,
+  so the catalog becomes 49081 / 49081, 221 / 221.
+- Lemma R alone covers all 1170 classes of the Dwork pencil, all 672 of the 2-parameter family and all 540 of the
+  3-parameter family. **This is a much shorter proof of the main theorems of papers 1 and 2**, and it suggests that
+  experts may regard these statements as easy. The papers should be revisited in this light before arXiv.
+
+## What to check (reviewer)
+- the sign/phase formula for r_t on e_a (only "the two phases differ" is used);
+- that persistent ⇒ Hodge on the very general member and that the transported e_a are eigenvectors of r_t;
+- Hurwitz for the double cover and the Fano ⇒ RC ⇒ HC(H^4) chain;
+- for FS with several transpositions and d > 6: klt + Q-factorial quotient, Hurwitz with all reflection hyperplanes.

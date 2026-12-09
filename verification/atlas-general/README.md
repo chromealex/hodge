@@ -112,13 +112,24 @@ in every even dimension n − 2.
 **Proof.** Same as JOIN-BLOCKS.md with two changes: every block piece is a point or a curve piece H^1 of
 C_i = {f_i(x, y) = z^d}, so the J test always passes; and the constant part is algebraic because at the Fermat point
 it is the image of the Fermat class (algebraic by the theorems cited) under the inductive correspondences, which are
-invertible up to a nonzero factor; isotriviality of the fixed abelian part carries this to every s. ∎
+invertible up to a nonzero factor; isotriviality of the fixed abelian part carries this to every s. Monodromy input (reviewer): the pieces H¹_χ of
+z^d = f(x, y) with signature (r, s), rs > 0, have infinite irreducible monodromy (Deligne–Mostow; Rohde; McMullen,
+'Braid groups and Hodge theory'), so they contribute nothing to the fixed part; pieces of signature (r, 0) and point
+pieces have finite monodromy and are constant. ∎
 
 Numerical check (all persistent classes pass J): d = 4..10 fourfolds and d = 4, 5, 6 sixfolds, k = 1..n/2
 (`binary_blocks_check.txt`). For k = n/2 and d ≥ 7 the persistent classes are exactly the (d−1)^{n/2} characters with
 a_{2b} + a_{2b+1} = d. For prime d ≥ 7 these join loci are not S = T1 components (README §2), so G1 is the right
 statement there: HC for the very general member of the binary-join locus of septic, endecic, ... (d ≤ 20 or prime) varieties.
-Novelty: an extension of Shioda's method; it may well be known to experts.
+Novelty: no exact statement found (reviewer), but it is a natural extension of the Shioda–Katsura method; closest
+work: Movasati–Villaflor on periods of join cycles (arXiv 2312.17222).
+
+## 3c. Reflection quotients (TRANSPOSITION.md): the fourfold atlases d = 6, 8, 9 are closed
+
+Quotients of X_s by permutations of coordinates with equal columns in S (and diagonal reflections) are Fano when
+the ramification beats d − 6. For d = 6 one transposition suffices (Lemma R). With F ∪ J ∪ PQ ∪ FS:
+**d = 6: 123/123 components (55428 classes), d = 8: 39/39, d = 9: 3/3, d = 10: 15/18**; catalog 221/221.
+Lemma R alone covers the Dwork pencil (1170), the 2-parameter (672) and 3-parameter (540) families.
 
 ## 4. Known results (honest)
 
