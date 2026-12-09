@@ -1,0 +1,3 @@
+# AR63-RUN-01 — Mac replay
+
+User-reported terminal execution at 3b099150898c5c6312ea28d7e0f83d34f6c08921. All AR58Run01, AR59, AR60, AR61, AR62 and AR63 scripts completed with their expected PASS statuses. AR63 emitted PASS_COMPUTATIONAL_CERTIFICATE and EXCLUDED_CONDITIONAL at K=16 and K=20, with identical L=[126,336,336,98,266], LP=[287,266,329,147,147], line=[4,6,6,0,3], offset=[6,3,5,0,0], tangentTests=[false,false,false], compatible=[]. 90 reconstruction and 180 semilinear checks per truncation. This is a separate machine execution of the same algorithm, not an independent mathematical or alternative CAS verification. Prior BNF provenance remains as documented. No peer review, no new claim of priority.
