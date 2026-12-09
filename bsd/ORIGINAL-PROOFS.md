@@ -5482,3 +5482,13 @@ This stage closes no primary Sha component and does not meet the owner's request
   - The q-independence mod p^k (Theorem B) is now stated as CONDITIONAL on the explicit hypothesis (V2').
   - What is proved without (V2): A_(q,k) lies in I^2 integrally, i.e. M_0=M_1=0 mod p^k (Theorem A).
 - Data (HEAT-046): C_(p^k)=1/2 for all tested prime powers (up to 3^7, 5^5, 7^4). The value 1/2 is still not proved.
+
+## HEAT-048. Rank-2 "Euler system" candidate: Mazur–Tate system + second-order tame Gross–Zagier (MT2); census on 21 curves
+
+**Status:** no new theorem; conditional reduction plus independent numerics. Details: [euler-rank2/README.md](euler-rank2/README.md).
+
+- Candidate global object: Mazur–Tate elements θ_n (characteristic 0, all n, no choice of p), with identity MT2: I·x_θ ≡ c_E·j·R (prime level m) and I·δ̃_{l1l2} ≡ −c_E·j·R12 (composite level, δ̃ = Kurihara number). Here c_E = c∞·Tam·#Sha/(#tors²·[E(Q):E^0]²). Our tame height: h_m(Q) = −y·d/x mod m (idele-class derivation; identification with the MT 1983 splitting not proved).
+- Census (own PARI code): prime levels m ≤ 1500, 21 rank-2 curves (389a1 … 1070a1, E34), about 8400 congruences mod p^e, 0 failures, c_E as predicted. Composite levels p ≤ 11, l < 260, 12 curves: 1546/1546 nontrivial agreements, 0 zero-pattern mismatches, same c_E.
+- Conditional: MT2_comp (all n) + Chebotarev Lemma C (sketch, unchecked) + Kim 2203.12159 Main Thm I ⟹ Sha[p]=0 for all but finitely many p (non-CM). Missing: proof of MT2 (tame rank-2 Gross–Zagier).
+- Rank part: with one good p, cork Sel_{p^∞} ≥ 2 is known (Skinner–Urban p-converse + parity). cork ≤ 2 ⟸ K2 (a nonzero Kurihara number; Kim Conj. 1.6 at order 2, open = Gross–Zagier for L''). rank ≥ 2 needs points; no known construction. So "ord L=2 ⟹ rank=2" ⟺ K2 + a point construction.
+- Prior art: MT2 is Mazur–Tate 1987. Unreviewed 2026 numerics (RaufAlencar GitHub, prime levels; Bohle Zenodo 24616801, Kurihara pairs, preregistered c=2,1,1,1) are consistent with ours. Our new parts: composite-level confirmation with the constant fixed from prime levels, CM curve E34, and the explicit conditional reduction.
