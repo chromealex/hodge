@@ -6669,3 +6669,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## Bad-17 Weber norm-unit certificate — closed independently
 
 **Status:** exact actual-unit certificate PASS, v17(h(L))=1 and Sha(E34/Q)[17^infty]=0, without GRH, using inherited CM descent and analytic intervals. Jaswal Lemma 8.6 already states the conclusion, so this is an independent proof/replay via a different explicit subgroup, not a claim of new theorem. Classical CM Weber reciprocity and elliptic-unit prior art; specialized alternative construction priority unverified. No full Sha finiteness or BSD. [Proof, verification and handoff](theory-heat-bad17-weber-certificate.md).
+
+
+---
+
+## Uniform Weber half-period relative index identity
+
+**Status:** exact family identity R_U/A=8^((p-1)/2) for good split p, also recovers bad-17 factor; finite-field-only sufficient certificate. Three existing prime fixtures PASS, no new prime closed. Classical CM and Kronecker limit formula prior art; specialized normalization priority unverified. No uniform bound on the faithful class-group component, no proof of BSD. [Proof and handoff](theory-heat-weber-general-split.md).

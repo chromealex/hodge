@@ -1,0 +1,146 @@
+[
+  {
+    "status": "PASS_RELATIVE_INDEX_BOUND",
+    "p": 5,
+    "pi": [
+      1,
+      2
+    ],
+    "rootI": "2",
+    "rayClasses": 2048,
+    "cosetSize": 512,
+    "l": "2890001",
+    "i": "2888301",
+    "Q": [
+      "698139",
+      "1546238"
+    ],
+    "logGenerator": "459820",
+    "relativeLogs": [
+      "82",
+      "21"
+    ],
+    "eigenvalues": [
+      "29",
+      "10"
+    ],
+    "valuations": [
+      0,
+      1
+    ],
+    "determinantModP3": "85",
+    "relativeClassNumberValuationUpper": 1
+  },
+  {
+    "status": "PASS_RELATIVE_INDEX_BOUND",
+    "p": 13,
+    "pi": [
+      2,
+      3
+    ],
+    "rootI": "8",
+    "rayClasses": 6144,
+    "cosetSize": 512,
+    "l": "528264257",
+    "i": "528241273",
+    "Q": [
+      "275184776",
+      "401146302"
+    ],
+    "logGenerator": "310435087",
+    "relativeLogs": [
+      "1040",
+      "752",
+      "1237",
+      "641",
+      "1778",
+      "292"
+    ],
+    "eigenvalues": [
+      "2104",
+      "1932",
+      "1559",
+      "2002",
+      "1230",
+      "1807"
+    ],
+    "valuations": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "determinantModP3": "507",
+    "relativeClassNumberValuationUpper": 2
+  },
+  {
+    "status": "PASS_RELATIVE_INDEX_BOUND",
+    "p": 29,
+    "pi": [
+      2,
+      5
+    ],
+    "rootI": "17",
+    "rayClasses": 14336,
+    "cosetSize": 512,
+    "l": "29434206097",
+    "i": "29434034533",
+    "Q": [
+      "17794576657",
+      "20739063569"
+    ],
+    "logGenerator": "28457568695",
+    "relativeLogs": [
+      "18220",
+      "13368",
+      "21676",
+      "15594",
+      "13476",
+      "9650",
+      "7078",
+      "1516",
+      "3088",
+      "1611",
+      "4220",
+      "1774",
+      "21604",
+      "19081"
+    ],
+    "eigenvalues": [
+      "7045",
+      "19239",
+      "8366",
+      "12737",
+      "12143",
+      "6966",
+      "12397",
+      "15721",
+      "22062",
+      "12303",
+      "9702",
+      "2975",
+      "7342",
+      "8526"
+    ],
+    "valuations": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "determinantModP3": "18444",
+    "relativeClassNumberValuationUpper": 1
+  }
+]
