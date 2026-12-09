@@ -3036,3 +3036,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR60 — Sextic norm descent and quantitative q=11 bound
 
 **Status: PRIORITY UNRESOLVED.** Cubic norm twist gives sextic Fermat orbit, invariant injects primitive positive solutions into these orbits, discriminant excludes known trace-zero orbit. Applying Tzermias 2005 gives at most 13 fixed-core q11 solutions under AR55–59 certified arithmetic. No actual list or exclusion for q11. Explicit rational quotient chart and filters. **Prior-art correction:** fixed-core q7 family already excluded by stated Dahmen–Siksek 2024 Theorem 1; not a new family closure by this project. See PROOF-AR60.md. No Beal proof.
+
+
+## Candidate AR61 — Three-disc Chabauty bound for fixed-core q11
+
+**Status: PRIORITY UNRESOLVED.** Exact mod31 projective filter, nonhyperelliptic trigonal quotient, and common-zero annihilator bound reduce AR60's at-most-13 to at-most-3 possible primitive positive solutions conditional on AR55–59 arithmetic. Tzermias genus/rank and classical Chabauty, Riemann-Roch, Strassmann credited. No actual rational-point determination or complete q11 exclusion. See PROOF-AR61.md. No Beal proof.
