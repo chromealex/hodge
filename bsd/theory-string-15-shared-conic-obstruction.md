@@ -1,0 +1,51 @@
+# BSD-STRING-15 — two distinct quadratic pencils sharing a smooth conic cannot work with a line-composed third function
+
+Base 019023fb0b4b649a5b162e070f2b40375778f115. We close the distinct-pencil, two-quadratic plus line-composed third-function case of STRING-14. The third function may have arbitrary degree. This is a geometric exclusion, not a successful rational lift or arithmetic BSD progress.
+
+## 1. Statement
+
+Over k=algebraic closure of the modular function field over C, let t be transcendental over C, g(u)=u(u-1)(u+1), m(x)=x(x-1)(x-t). Suppose u1,u2 are reduced genuinely quadratic plane rational functions (not line-composed in the sense of STRING-14) whose two-dimensional vector spans of quadratic forms are distinct. Suppose u3=R(L/M) is nonconstant and line-composed, with arbitrary degree R. Then
+
+    g(u1)g(u2)g(u3)=m(x)m(y)h²
+
+is impossible. All parity statements are on the geometric generic P². This does not exclude equal quadratic spans, three genuinely quadratic functions, higher mixed degrees, or correspondences outside this ansatz.
+
+## 2. Two harmonic quadruples on one conic
+
+Each genuinely quadratic pencil has a smooth marked conic among the four fibers over 0,1,-1,infinity, by STRING-14. Every smooth marked conic has odd multiplicity in its function's branch support; no such conic can occur in m(x)m(y) or g(u3). Thus each must be shared between u1 and u2. Two distinct pencil spans intersect in at most one projective member, so there is exactly one shared smooth marked conic Q. The other three marked members of each pencil are singular.
+
+For either pencil write Q and R as its basis, with Q nonsingular. The cubic determinant of R-lambda Q has three distinct roots since the three singular members are distinct and Q is smooth. The Q-self-adjoint operator Q^{-1}R has three distinct eigenvalues, hence an eigenbasis of pairwise Q-orthogonal, nonisotropic vectors (otherwise one eigenvector is orthogonal to the entire basis, contradicting nondegeneracy). Over k rescale to Q=sum Xi² and R=sum lambda_i Xi². The base locus on Q is given by the two linear equations on Xi²; their common kernel is one-dimensional and has all coordinates nonzero by distinctness of the lambda_i. Thus exactly four distinct basepoints, transverse because the gradients of Q and R at each are independent. No three collinear since they lie on smooth Q. The three pairings of four points into pairs give three distinct reducible conics in this pencil: each belongs to the pencil of conics through the four points, whose vector dimension is two (four distinct points with no three collinear impose independent linear conditions, e.g. by direct projective normalization). They exhaust the singular members and are reduced. Therefore the odd line support of the three singular fibers consists of the six chords joining every pair in the four-element basepoint set.
+
+Moreover the four basepoints form a harmonic quadruple on Q. At a fixed basepoint, the tangent-direction map from the pencil parameter P¹ to the line pencil is projective, since gradients of the two generators are independent. The three reducible conics give chords to the three other basepoints, and Q gives its tangent. Projection from the fixed basepoint identifies Q with this line pencil, taking the basepoint itself to the tangent. The four marked parameter values are harmonic, hence so are the four basepoints. This is standard conic cross-ratio geometry, not a new general fact.
+
+Let B1,B2 be the two four-element sets on Q. They are distinct (otherwise the spans of conics through the four points coincide). Let k0=|B1 intersection B2| in {0,1,2,3}. Let A be the symmetric difference of their chord sets, and S the six modular lines x=0,1,t and y=0,1,t. Each chord is uniquely determined by its unordered endpoint pair, since a line meets smooth Q in at most two points. Thus
+
+    |A| = 12 - 2*binomial(k0,2).
+
+Let T be the odd branch lines of g(u3). By STRING-14 these are at least four distinct lines through a single point P; if exactly four, their cross-ratio is constant in C (because the associated genus-one double cover maps to E34). Parity is equivalent to A symmetric_difference T=S. In particular every line of A outside S passes through P.
+
+## 3. Exclude k0=0,1,2
+
+For P outside Q, at most two chords of either quadrangle can pass through P, since chords incident to a common basepoint would meet there, not at P. For P on Q, all chords through P have P as one endpoint, and each quadrangle contributes at most three.
+
+If k0=0 or 1, |A|=12, so at least six lines of A must pass through P (at most six belong to S). This forces P on Q and common to both quadruples. Thus k0=1 and precisely the six chords incident to that vertex are outside S. The other six chords, forming two triangles on the remaining three points of each quadruple, must all belong to S. No triangle of noncollinear points has its three distinct sides among the modular lines: those lines have only two directions, so two sides would be parallel despite sharing a vertex. Contradiction.
+
+If k0=2, |A|=10 so at least four lines of A pass through P. Write the common vertices a,b. The chord ab cancels. If P is outside Q, it must be incident to two remaining chords of each quadrangle, necessarily disjoint endpoint pairs in each; these pairs cover all four vertices of each quadrangle. In particular each quadrangle contributes a remaining chord from a through P. The two chords are distinct because both are in the symmetric difference, but two distinct points a,P determine a unique line. Contradiction. If P is on Q but is not a common vertex, at most three lines are available. If P is a common vertex, say a, exactly four incident chords remain in A; all four must be outside S. The other six lines of A are again two triangles (on b and the two unique vertices of each quadrangle). All must belong to S, impossible as above. This proves exclusion for k0≤2.
+
+## 4. Exclude k0=3
+
+Write the common three vertices a,b,c and the unique vertices d,e. All three common chords cancel; A consists of the three chords from d to a,b,c and the three from e to a,b,c. These are disjoint three-line stars with centers d and e. The third branch set T has center P and size at least four. Every modular line must occur in the union of the three stars; any nonmodular line must occur exactly twice among them.
+
+Let V,H be the vertical/horizontal infinity centers. If exactly one of V,H occurs among d,e,P, the other direction's three modular lines cannot all be covered: the infinity center of the first direction covers none, and the other two centers cover at most one each. Impossible.
+
+If both V,H occur and the third center is distinct, the singleton star at the third center can contain at most two lines: a modular line joins it to one of V,H, and every nonmodular line must join it to another center to cancel. All stars have size at least three, contradiction.
+
+If both V,H occur and there is a repeated center, necessarily P repeats d or e (d≠e), so d,e are V,H. Without loss d=V, e=H, P=V. Every horizontal modular line belongs to the singleton star at H, and this star consists exactly of those three lines. The common vertices a,b,c therefore have y-values 0,1,t in some order; these vertices are finite, since Q contains exactly V,H at infinity. Project from H on Q: the pencil parameter y is a projective coordinate on Q, with V mapping to infinity. Thus the four basepoints a,b,c,V have cross-ratio that of 0,1,t,infinity, not harmonic for transcendental t. Contradiction to Section 2. The case P=H is symmetric.
+
+Finally suppose neither V nor H is a center. Covering the three vertical and three horizontal modular lines forces three distinct finite centers d,e,P occupying a permutation of the branch grid, as in STRING-13. Each center is on exactly two modular lines and those must belong to its own star. Any nonmodular line must join two centers. Because T has at least four lines, it must consist of exactly its two grid lines and the two lines to d,e, requiring a noncollinear triangle. Its cross-ratio is nonconstant in t: label the centers by vertical intercept 0,1,t; at the first one STRING-13 gives all five noncollinear slope ratios, each nonconstant. To apply at P when its intercept is 1 or t, apply the same affine transformation of BOTH coordinate axes sending its intercept to 0 and the other chosen intercept to 1; the transformed third intercept t' is one of the six nonconstant fractional-linear transforms of t. The two grid intercept sets are then both {0,1,t'}, so the same computation applies at P. This contradicts the constant cross-ratio required for a four-line T. Hence k0=3 also impossible.
+
+## 5. Scope, priority, handoff
+
+The proof eliminates the entire distinct-span case with exactly two genuinely quadratic functions and one line-composed function, not merely the normal form with common denominator Q. It uses no numerical coefficient search. The remaining degree-at-most-two cases are two functions in the SAME genuinely quadratic pencil plus a line-composed third, and three genuinely quadratic functions (whose underlying spans may coincide or be distinct). If all three spans are distinct, smooth marked members must occur in pairs, and each pair of spans shares at most one; the resulting incidence graph must be a path or triangle, since every vertex has positive degree. That gives a concrete finite incidence classification to investigate, but not a solution. No claim that general higher-degree correspondences are excluded.
+
+Prior art actually consulted: Alexander Thomas, *Geometric characterizations of the cross ratio in a pencil of conics*, arXiv:2011.03811, https://arxiv.org/pdf/2011.03811 , visually inspected PDF indices 6 and 10 (printed pp.7,11), §1.3 and Corollary 1. Standard pencil geometry and tangent cross-ratios are prior art; the specific parity obstruction of Sections 3–4 is our deduction, with priority unverified and no comprehensive literature audit or external referee review. The previous stages' CM and monodromy gaps remain. No test suite executed because this is an algebraic case proof; no actual nonzero CM cycle or new Sha closure. Next investigate equal-span case, then three-pencil incidence graph. These exclusions should not be counted as steps closing BSD itself.
