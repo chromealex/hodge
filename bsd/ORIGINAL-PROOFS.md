@@ -6581,3 +6581,70 @@ Hilbert irreducibility supplies number-field specializations of the generic degr
 
 No new arithmetic upper bound on ranks, absolute heights, or discriminants was established. No uniform integer annihilator of Sha, no new primary vanishing, no numerical census or tests. The 17 certification has not been restarted or confirmed. This is a theoretical audit of a standard construction; priority not established and not counted as a positive step toward BSD. The previous stop rule remains: a new proof attempt must supply an independent arithmetic upper bound or a global reciprocity theorem, not another equivalent criterion. A concrete independently actionable task is the outstanding 17-primary class-group certificate, once its actual computation result is available.
 
+
+
+---
+
+## Bad-17 exact integer interval replay and unit certificate verifier — independent computation
+
+**Status:** exact analytic product and root isolation replayed; actual unit data missing; no unconditional Sha closure. Prior method acknowledged, no priority claim.
+
+# BSD — bad prime 17: integer interval analytic certificate and independent unit verifier
+
+Continuation of 34393ca9587dcf2dc06d15964ddf2ec8b9d41286. The user requested actual progress rather than another equivalent global criterion. The separate unconditional class-group calculation on the user's Mac was reported still running earlier; no new completion output has been supplied. This stage does not restart that job. We replace the experimental interval arithmetic of the earlier analytic class-number product with an exact outward-rounded BigInt implementation and construct a verifier for the exact missing unit data. The actual field's 32 complex roots are independently certified. **No 17-primary vanishing is asserted until the unit certificate (or bnfcertify) succeeds. No global Sha finiteness proof.**
+
+## 1. Inputs and sources
+
+Retain HEAT-037 (theory-heat-bad17-character-descent.md) and its verified degree-32 field, discriminant 2^72*17^23, signature (0,16), and roots-of-unity order four from theory-heat-bad17-analytic-product.md. In particular retain the exact class-group character formula dim_F17 Sha(E34/Q)[17] = d_rho - 1 and the parity deduction that d_rho is odd, so v_17(h(L))<=2 is sufficient. The current stage does not re-prove the CM reciprocity, parity theorem, or the full original descent.
+
+Actual source inspection on 2026-12-09: Jaswal, Tame theta elements and the Tate–Shafarevich group of congruent number curves of rank two, https://hexagonmath.org/pdf/2612.00903v1, PDF page indices 62 and 63 visually inspected, printed pp.63–64. Lemma 8.6 states 17 exactly divides h(L) and uses 15 units, interval regulator, and a mod-17 matrix at 64 degree-one primes. The screenshot confirms the valuation-one statement (not the misleading text extraction saying 17 does not divide h). The program/data DOI 10.5281/zenodo.24993587 is indeed reference [37], but neither Zenodo record nor API nor DOI resolver was accessible to the web tool here. No unit list obtained. The preprint is not an independent peer-reviewed certificate and its data have not been independently replayed. PARI manual actually retrieved: https://pari.math.u-bordeaux1.fr/dochtml/html/General_number_fields.html, bnfcertify(bnf,1) certifies that the true class group is a quotient of the computed group; that is enough for the previous descent. nfisincl(f,g,1) documentation at https://pari.math.u-bordeaux1.fr/dochtml/html-stable/General_number_fields.html specifies one polynomial embedding; bnfunits/nffactorback and nfbasistoalg documentation retrieved from the PARI reference and users guide 2.17.1. No local gp, Sage, cypari2 or python-flint was available in the execution environment.
+
+## 2. Analytic product: exact integer interval replay
+
+The previous mpmath interval calculation is reproduced using only signed BigInt interval endpoints in units of 10^-100. All addition, multiplication, division and square root endpoints are rounded outwards by integer division or integer square root. No floating-point evaluation of transcendental functions or complex roots occurs in this analytic replay. Ordinary Number operations are only on the small integer character indices and loop counters (safe integer range).
+
+For primitive Hecke characters rho^k, 1<=k<=15, the verified local conductors give completed conductor C_k=18496 for odd k, 272 for k=2 mod 4, and 68 for k=0 mod 4. Set c=2*pi/sqrt(C_k). The coefficients a_n are enumerated by the unique Gaussian generators a>0,b>=0 of ideals, with the primary-unit/twist character and CRT exponents as in the earlier script. Factors at places not in the conductor of rho^k are omitted from the character evaluation, not from its primitive L-series. The completed functional equation and the nonzero certified theta value at 1 give epsilon=theta(1)/conj(theta(1)). Thus
+
+    L(1,rho^k) = sum_n a_n exp(-cn)/n
+                + epsilon*c*sum_n conjugate(a_n) E1(cn).
+
+Use the exact cutoffs 1731, 209, 104 respectively. As |a_n|<=n (at most n Gaussian representatives), the tail of theta is bounded by t^(L+1)*((L+1)/(1-t)+t/(1-t)^2) for t=exp(-c); each of the two L-value tails is bounded by t^(L+1)/(1-t), using E1(x)<=exp(-x)/x. The root-number denominator interval is strictly positive in every case. The k and 16-k values are complex conjugate; k=8 is real positive, verified by the interval.
+
+Elementary function enclosures:
+- Machin's identity pi=16 atan(1/5)-4 atan(1/239), 100 alternating terms with next-term bound.
+- sqrt by integer square root of the scaled endpoint, widened by one unit on the upper side.
+- log via powers of two to normalize to [1,2], then 2 sum z^(2j+1)/(2j+1), z=(x-1)/(x+1), 105 terms; bound remainder by 2|z|^(211)/(211*(1-z^2)). The logarithm at each endpoint is evaluated independently, preserving monotonicity.
+- exp(x) for 0<=x<=82, 450 Taylor terms plus an upper remainder twice the next term (subsequent ratio <82/452<1/2); use reciprocal for exp(-x).
+- Euler constant via H_1000-log(1000)-1/2000 plus B_(2j)/(2j*1000^(2j)) for j=1..6. The standard positive-argument Euler–Maclaurin harmonic-sum expansion has a remainder bounded by the first omitted Bernoulli term B_14/(14*1000^14).
+- E1(x) = -gamma-log(x)-sum_(j>=1)(-x)^j/(j*j!) at x<81, 450 terms, alternating tail bounded by its first omitted term. Square-root radicals give all 16th roots of unity.
+
+The exact replay was executed twice in the connector JavaScript runtime. It yielded:
+
+    1343613742457.0012177778447598771524960246921780619361985645004739315673862832406203958114959458999384229740343560
+      <= h(L) R(L) <=
+    1343613742457.0012177778447598990363054897242066775195252705110071868125768592092800507071240447381616072637202052
+
+via hR=pi*sqrt(D)/(2*pi)^16 times product_(k=1)^15 L(1,rho^k). The outward rounded interval used in the unit verifier is the displayed interval truncated outward to 20 decimal places: [1343613742457.00121777784475987715,1343613742457.00121777784475989904]. This is a genuine replacement of the earlier experimental interval backend, not a new computation of the regulator or class group. The analytic formula and character/conductor inputs are the inherited mathematically specified ones; this is not a proof assistant formalization.
+
+## 3. Exact unit-data verifier
+
+The new Node script heat-bad17-unit-certificate.mjs takes JSON with fields q (monic integral reduced field polynomial, ascending coefficient vector of decimal strings), image (object a,d giving the original generator as polynomial a/d in the reduced generator), roots (16 pairs of decimal strings for complex roots in the upper half-plane), radius (a positive decimal, default 1e-40), units (15 objects a,d in the same format as image), and optional limit (auxiliary-prime search bound, default 100000). Coefficients and denominators must be exact integer strings, never JS-rounded JSON large numbers. The original degree-32 polynomial P is embedded in the code. Since P was independently shown irreducible in HEAT-037, exact modular Horner evaluation of P(a/d)=0 and equality of degrees proves the new field is isomorphic. No assumption that the reduced polynomial equals the original polynomial. No uncertified use of bnfinit class number or regulator.
+
+Unit validation: for each a/d, compute traces of powers of multiplication by a in Z[x]/(q) using Newton sums of the defining monic polynomial and exact polynomial reduction. Newton's identities yield the characteristic polynomial of a. Dividing its j-th coefficient by d^j must give an integer; its constant term after scaling must be +/-1. This proves algebraic integrality of a/d and its inverse, hence it is an actual unit, not merely a candidate with approximate norm one.
+
+Regulator: construct disjoint rational-center complex disks of the supplied radius; verify each disk contains exactly one root by Rouche's theorem, comparing the linear term in the shifted defining polynomial with the sum of the constant and higher terms. Use BigInt interval arithmetic at 90 decimal places and the elementary lower bound max(|Re|,|Im|) and upper bound |Re|+|Im| for complex modulus. The conjugate disks are disjoint too. This proves all roots are enclosed, independently of numerical polroots accuracy. Evaluate each unit polynomial on the certified disks, enclose log(|u|^2) with the explicit log series and bound, delete one complex-embedding row and compute the determinant by interval Gaussian elimination with nonzero certified pivots. A positive lower bound for its absolute value certifies independence and the regulator R_U. This is the conventional complex-place weight two.
+
+Let u be the index of the subgroup generated by these units modulo roots of unity. By Friedman's published regulator bound as in Lemma 8.6, R(L)>27, hence u <= ceil(R_U_upper/27)=Umax. The rational number h/u=hR/R_U lies in the computed ratio interval. If that whole interval lies strictly within distance 1/Umax of 68, it follows exactly that h/u=68. A numerical near-integer is not accepted without this strict check.
+
+For saturation use primes l=1 mod 1156, so 289 divides l-1. Scan simple roots of the reduced defining polynomial over F_l, with all unit denominators invertible mod l. Each simple root lifts by Hensel and defines a degree-one unramified residue map on the integers of the field. Evaluate actual units there and compute discrete logs modulo 289. The 15-column matrix factors modulo 289 through the full unit lattice (torsion of order four is killed). A full rank-15 minor modulo 17 implies v_17(u)=0; alternatively 14 unit pivots and a remaining nonzero entry divisible by 17 after elimination modulo 289 imply a minor with valuation one. The second test is sufficient: v_17(u)<=1, then h=68u has v_17(h)<=2, and the previous parity-assisted descent proves Sha[17^infty]=0. Failure to find a minor is INCONCLUSIVE. This is not a test of the actual unit index unless the 15 exact units are supplied.
+
+## 4. Executed tests and data acquisition
+
+The actual original field polynomial was treated as a polynomial of degree eight in x^4; numerical approximations were generated locally with mpmath at 100 digits solely to propose centers. The new exact verifier selftest proves all 32 roots lie in disjoint disks of radius 1e-40. It also checks the identity field map, an exact unit 1+zeta_5 in Q(zeta_5) and its regulator interval (0.96242365011920689499551782684873684627...), rejects a nonunit, and verifies the three mod-289 matrix outcomes: valuation 0, valuation <=1, inconclusive. The finite-field matrix test cases are synthetic, NOT actual residue evaluations of the 15 units in L. The selftest passed in the connector JavaScript runtime. Neither the full certificate nor a full repository suite was executed. There are no actual candidate units in the current environment.
+
+An optional GP helper heat-bad17-export-units.gp can export a live bnf object B together with the original polynomial P as JSON (read the helper and call bad17export(B,P,"bad17-units.json"), choosing a NEW filename). It uses the documented nfisincl and bnf.fu/compact-unit APIs; GP is absent here, so the exporter itself is unexecuted and may require syntax or version adjustment. Do not start a second heavy bnf computation while the original is running. If the live B has no accessible exact units, the helper may fail or require expanding compact units; that is not a negative certificate. The older batch script quits after certification, so an already exited process cannot be queried for its B unless it saved that object.
+
+Run the exact analytic script with node bsd/heat-bad17-analytic-exact.mjs, the unit verifier selftest with node bsd/heat-bad17-unit-certificate.mjs --selftest, and with data via node bsd/heat-bad17-unit-certificate.mjs bad17-units.json. Only CERTIFIED_BAD17_USING_INHERITED_DESCENT_AND_HR from the full verifier with real units, or actual CERTIFICATION_RESULT 1 from the original GP script, supports closing the exceptional prime. No assertion that this is a newly discovered general theorem: Lemma 8.6 already describes the analytic class number/saturation method. Our contribution is independent exact interval arithmetic, reproducible root and unit verification, and the previously recorded weaker mod-289 sufficient condition. Priority not claimed.
+
+The all-prime problem remains unchanged. This stage advances an actual independent arithmetic certificate, but does not close even the 17-primary part yet. Global annihilator D_E and finiteness of Sha(E34/Q) remain unproved. No new prime beyond previous certificates, no new positive global theorem.
+
