@@ -2996,3 +2996,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR50 — Exact mixed wild depth and leading residue rank
 
 **Status: PRIORITY UNRESOLVED.** Application of classical Kummer depth to actual AR49 rectangles: shallow q|AC implies mixed injection without size bound, explicit conductor and one-break degree q^ord_(pr)(q) local subextension. Deep case splits; local equation compatible with shallow case. No general exclusion or Beal proof. See PROOF-AR50.md.
+
+
+## Candidate AR51 — Complete shallow mixed moment filtration
+
+**Status: PRIORITY UNRESOLVED.** Exact local qth-power criterion via truncated moments, orbit formula for degree and every upper break, conductor-discriminant count, and pairwise Hilbert reciprocity barrier for the actual mixed factors. Classical Kummer and character inputs credited. No general exclusion or Beal proof. See PROOF-AR51.md.
