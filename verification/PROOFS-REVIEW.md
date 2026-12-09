@@ -1852,6 +1852,42 @@ DC 30/30, FC 15/15).
   - Mathematically the step is true.
 - **Q6-2:** WW-5 carries over to d = 5 without changes. H is a product of S_U, since all reflections are transpositions because d is prime. Linearity in e3 holds since its weight is 3 and 2·3 > 5. K_Z = deg A + deg B − Σw_Z is accounted for.
 
+## Yang–Mills PHYS-1..6 (PHYSICS-PROOFS.md, research/yang-mills 2776d9a), review 2026-12-09
+
+**Verdict: all six are CORRECT as stated. None of them proves (BP), (IR) or a mass gap on R⁴, and the text says so honestly.**
+
+- **PHYS-1 (scale lemma): correct.** It is the contrapositive bookkeeping of Step 3 of Theorem 3, which was already checked.
+  - m_* = κ/r ≤ M_F. If r < c₁/M_F, then the min in κ is the second term, which gives C ≥ 1/(e² z r M_F).
+  - Positivity G_F(t₀) > 0 for Sussman's limit is taken from the renormalization condition and was not checked by me.
+  - Replacing t₀ by a "nearby admissible" value requires continuity of G_F, or simply choose t₀ from the admissible set.
+- **PHYS-2 (twist eaters): correct, classical.**
+  - The quaternion computation PQ + QP = 2(p₀q₀ − p·q) + 2(p₀q + q₀p) and the case analysis are correct.
+  - Ad_{iσ3} = diag(−1,−1,1) and Ad_{iσ1} = diag(1,−1,−1). Every colour component is antiperiodic in at least one direction ⇒ −Δ ≥ (π/L)². The Weitzenböck formula with constant-Ad boundary conditions is valid.
+  - Precision: for flux 1 the gauge group is that of the nontrivial SO(3) bundle; "isotropy = centre" refers to SU(2)-lifts.
+- **PHYS-3 (GZ as Bakry–Émery): correct.**
+  - Symmetry of M(A) on d·A = 0 checked by hand: the difference is tr((∂·A)[c₁,c₂]).
+  - D²(−log det) = tr((M⁻¹K)²) = ‖X‖²_HS.
+  - Horizon blow-up: ⟨w,Xw⟩ = ⟨v,Kv⟩/⟨v,M_n v⟩ for w = M^{1/2}v/‖·‖.
+  - Brascamp–Lieb/BE on a convex domain is standard.
+  - The authors themselves state that a pointwise bound is false. Novelty is only in the formulation.
+- **PHYS-4 (RP with twist): correct.** The twisted plaquettes are (3,4)-plaquettes and are Θ-invariant, while the crossing plaquettes (1,ν) have b = +1. The negative coefficients enter only non-crossing terms, absorbed into F/ΘF and the plane weight. The rest is Osterwalder–Seiler.
+- **PHYS-5 (uniform decay ⇒ gap): correct.**
+  - At fixed j: ∫x^{n/2}dν ≤ K e^{−mna} for all even n ⇒ supp ν ⊂ [0, e^{−2ma}]. The prefactor K_j(F) drops out exactly.
+  - The x = 1 part equals the product of the means, by (D) as n → ∞.
+  - Limit bound on a dense admissible set ⇒ ν_F((0,m)) = 0.
+  - It needs (L) together with continuum time-translation invariance for OS reconstruction. That is a standard part of (L), worth stating explicitly.
+- **PHYS-6 (Gaussian BP with twist): correct.** Constants checked by hand:
+  - Spectral bound: 4sin²(πa/2L)/a² ≥ 4/L².
+  - Partition of unity: the true number of blocks changing across a link is ≤ 6 ≤ 8; 2·8·2·4 = 128, 128/ℓ² · L²/4 = 32L²/ℓ².
+  - Lions' lemma.
+  - Chaos step: I − Π^{⊗n} ≥ n⁻¹Σ(I−Π)_i.
+  - Part (b): Dirichlet bound 4/(n+1)²a⁻², at most 4 blocks per link.
+  - **Numerical check with my own code** (`proofs-review/ym_phys6_check.py`, scalar component, lattices up to 16×8×2×2 and 12×12×3×3, ℓ = 4a):
+    - twisted: best constant 0.28 (N=2) and 0.33 (N=3), independent of T and S. This is below the bound 2 + 32(L/ℓ)² = 10/20.
+    - untwisted: the ratio for the test functional from (b) grows like S² (0.26, 0.44, 0.71, 1.49 at S = 8, 12, 16, 24).
+  - Caveat for (b): "zero modes removed" makes the coordinates linearly constrained, and then conditioning on B^c is not the precision block Q_BB. It is cleaner to take a small mass m₀ → 0 or a functional orthogonal to constants. The test functional F = ⟨Qu,a⟩ itself is orthogonal to constants, and my numerical check runs without a mass.
+- **Overall:** all six are standard or classical facts and correct reformulations. The only candidates for formulation novelty are PHYS-3 and the PHYS-6 application, and in both the authors honestly flag prior art as open. No progress on the gap itself: (D) on the slab for the interacting measure remains open (the RG part of T2F).
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -1861,6 +1897,7 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-09: YM PHYS-1..6 (2776d9a) all CORRECT, standard/classical; PHYS-6 checked numerically (ym_phys6_check.py); caveat PHYS-6(b) zero-mode conditioning. No progress on the gap.
 - 2026-12-09: quintic6 Q6-1/Q6-2 CORRECT; own recount of PFT 912 + LV 1872 (quintic6_check.py, lv_d5_own.py); fix citation for HC on A^N (Hdg=Lef, Murty/Milne instead of Moonen-Zarhin). Quintic sixfolds 9904/9904.
 - 2026-12-09: WW-11 (CR, last component) CORRECT; own run S-prime 16/16 FP, control 0/16; text fix (iff -> only =>) in step 1. Sextic sixfolds 771/771.
 - 2026-12-09: paper5 guillera-hodge: numerics and Euler factors confirmed (23/41); DPVZ Table 2.10/5.2 refined (#13 Q(√129)); GGKP only through the abstract (App. A and 1/π² not verified); novelty: soften "exactly" and "explicit".
