@@ -3031,3 +3031,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR59 — Full-factor global power descent and finite-local barrier
 
 **Status: PRIORITY UNRESOLVED.** Under certified trivial q-class group and injective unit localization, deep scale forces the actual factor cX-aY to be an integral global qth power, not only a mixed class. For p=3 obtains a restricted Fermat-curve locus over degree30 field. Explicit endpoint perturbations show finite ordinary local power checks cannot alone exclude deep branch. Classical virtual-unit sequence, Hensel and Faltings credited; no effective curve analysis, no new exclusion, no Beal proof. See PROOF-AR59.md.
+
+
+## Candidate AR60 — Sextic norm descent and quantitative q=11 bound
+
+**Status: PRIORITY UNRESOLVED.** Cubic norm twist gives sextic Fermat orbit, invariant injects primitive positive solutions into these orbits, discriminant excludes known trace-zero orbit. Applying Tzermias 2005 gives at most 13 fixed-core q11 solutions under AR55–59 certified arithmetic. No actual list or exclusion for q11. Explicit rational quotient chart and filters. **Prior-art correction:** fixed-core q7 family already excluded by stated Dahmen–Siksek 2024 Theorem 1; not a new family closure by this project. See PROOF-AR60.md. No Beal proof.
