@@ -26,6 +26,40 @@ All 15 families whose candidates cover everything (besides the 6 covered by the 
 ((0, 1, 1, 1, 1, 2), (1, 1, 1, 1, 2, 0)) persistent 48 criterion 0 numerically covered 48 roles ok 3 bad 0 (4s)
 ```
 
+## Full Newton run (all 215 families not closed by the criterion alone; user's Mac, 15 min)
+
+`newton_catalog.py all` with types I, II, C, PTS, LWC, LWD: **no candidate role failed** (bad = 0 in every family), so numerically covered = candidate coverage: 28415 of 49081.
+Control: the known obstructed C role of the 2-parameter family gives residual 5e-5 on the same test (threshold 1e-10), so the test does detect obstructions.
+
+## Block types CC, CP, PP (block_types.py)
+
+With these types, the candidates cover **37115 of 49081** classes, and **41 families** are fully covered. The 20 newly full families were continued in the cloud: all roles deform.
+
+```
+((0, 0, 0, 0, 2, 4), (0, 0, 0, 1, 1, 4)) persistent 152 criterion 8 numerically covered 152 roles ok 18 bad 0 (32s)
+((0, 0, 0, 0, 2, 4), (0, 0, 0, 1, 2, 3)) persistent 152 criterion 8 numerically covered 152 roles ok 18 bad 0 (31s)
+((0, 0, 0, 0, 2, 4), (0, 0, 0, 2, 1, 3)) persistent 152 criterion 8 numerically covered 152 roles ok 18 bad 0 (31s)
+((0, 0, 0, 0, 3, 3), (0, 0, 0, 1, 1, 4)) persistent 228 criterion 12 numerically covered 228 roles ok 24 bad 0 (35s)
+((0, 0, 0, 0, 3, 3), (0, 0, 0, 1, 2, 3)) persistent 239 criterion 215 numerically covered 239 roles ok 6 bad 0 (8s)
+((0, 0, 0, 0, 3, 3), (0, 0, 0, 3, 0, 3)) persistent 661 criterion 625 numerically covered 661 roles ok 6 bad 0 (16s)
+((0, 0, 0, 0, 3, 3), (0, 0, 0, 3, 1, 2)) persistent 239 criterion 215 numerically covered 239 roles ok 6 bad 0 (9s)
+((0, 0, 0, 1, 1, 4), (0, 1, 3, 0, 0, 2)) persistent 40 criterion 28 numerically covered 40 roles ok 2 bad 0 (5s)
+((0, 0, 0, 1, 1, 4), (0, 2, 2, 0, 1, 1)) persistent 24 criterion 0 numerically covered 24 roles ok 4 bad 0 (3s)
+((0, 0, 0, 1, 1, 4), (0, 2, 3, 0, 0, 1)) persistent 40 criterion 28 numerically covered 40 roles ok 2 bad 0 (5s)
+((0, 0, 0, 1, 1, 4), (1, 1, 3, 0, 1, 0)) persistent 44 criterion 12 numerically covered 44 roles ok 5 bad 0 (6s)
+((0, 0, 0, 1, 1, 4), (1, 2, 2, 0, 1, 0)) persistent 32 criterion 0 numerically covered 32 roles ok 5 bad 0 (6s)
+((0, 0, 0, 1, 2, 3), (0, 1, 1, 1, 0, 3)) persistent 40 criterion 28 numerically covered 40 roles ok 2 bad 0 (5s)
+((0, 0, 0, 1, 2, 3), (0, 2, 2, 1, 1, 0)) persistent 42 criterion 26 numerically covered 42 roles ok 3 bad 0 (5s)
+((0, 0, 0, 1, 2, 3), (1, 1, 3, 0, 1, 0)) persistent 48 criterion 36 numerically covered 48 roles ok 2 bad 0 (4s)
+((0, 0, 0, 1, 2, 3), (1, 1, 3, 1, 0, 0)) persistent 48 criterion 36 numerically covered 48 roles ok 2 bad 0 (4s)
+((0, 0, 1, 1, 1, 3), (0, 1, 0, 1, 1, 3)) persistent 42 criterion 26 numerically covered 42 roles ok 3 bad 0 (4s)
+((0, 0, 1, 1, 1, 3), (0, 2, 1, 1, 2, 0)) persistent 40 criterion 28 numerically covered 40 roles ok 2 bad 0 (5s)
+((0, 0, 1, 1, 1, 3), (1, 2, 0, 0, 1, 2)) persistent 20 criterion 0 numerically covered 20 roles ok 2 bad 0 (4s)
+((0, 0, 1, 1, 2, 2), (1, 2, 1, 2, 0, 0)) persistent 28 criterion 0 numerically covered 28 roles ok 4 bad 0 (9s)
+```
+
+So **41 of 221 families are fully covered**: 6 by the criterion alone, the rest with numerical continuation. The 2- and 3-parameter families and Dwork are also proved exactly. The block roles in partially covered families are not yet continued.
+
 | generating monomials | #monomials | persistent | pair criterion | candidate roles | union |
 |---|---|---|---|---|---|
 | ((1, 1, 1, 1, 1, 1),) | 1 | 1170 | 1080 | 1170 | 1170 |
