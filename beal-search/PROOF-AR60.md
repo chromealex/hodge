@@ -1,0 +1,40 @@
+# PROOF-AR60 — Literature closure at q=7 and bounded sextic descent at q=11
+
+## 1. Prior-art correction: q=7 is already covered
+Dahmen and Siksek, "On the generalized Fermat equation x^5+y^3=z^7", working paper dated July 2024, Theorem 1 (https://few.vu.nl/~sdn249/GFE357.pdf, indexed first page checked; full PDF inaccessible in this session), state that a nontrivial primitive solution must satisfy either 2*3*5|z with 7 not dividing xy, or 2 not dividing z, 3 not dividing xyz, 5 not dividing yz and 7|y. In particular 3|xy is impossible. In our fixed-core family 8*a^15+B^7=243*c^15 use x=-3*c^3,y=2*a^5,z=-B, so x^5+y^3=z^7, with nonzero primitive signed bases and 3|x. Hence their stated theorem excludes the entire q=7 family, without any AR55–59 assumptions on q|ac or class groups. This is a literature consequence, not a new independent proof by this project. The full published-proof/peer-review status was not independently audited. A Sept 2026 preprint by P. Chocian (arXiv:2609.26996, abstract checked) also claims the full signature; we do not need or rely on that stronger claim. AR55–59 should not claim priority for q=7 family exclusions. Retain the earlier independent conditional computations as method-validation results.
+
+## 2. Cubic norm reduces degree 30 to degree 6
+For q=11, retain fixed cores (A0,C0)=(2,3), p=3,r=5, X=cuberoot(3), Y=fifthroot(2), K=Q(X,Y), and positive primitive solutions of 8*a^15+B^q=243*c^15. By AR58's elementary lemma p,r do not divide B. Under the user-reported certified AR55/58 arithmetic and verified linear witnesses, AR59 reduces every remaining solution for q=11 to alpha=cX-aY=beta^11, beta integral in K. No independent rerun of the BNF here. The following reduction also applies to the full-power branch alone for any prime q>5.
+
+Take gamma=Norm_(K/Q(X))(beta) in the real cubic field K3=Q(X). The product over the five Y conjugates yields exactly
+ gamma^q = c^5*X^5-2*a^5.
+Choose m in {1,2} with m*q=2 mod 3 and set delta=X^m*gamma (for q=11, m=1). Let zeta be a primitive cube root of unity; M3=Q(X,zeta) is the degree-six splitting field of T^3-3. Let sigma send X to zeta*X, delta_i=sigma^i(delta). Then
+ delta_i^q=X^(m*q)*(u*zeta^i-v*zeta^(2*i)),
+ u=c^5*X^5, v=2*a^5.
+Here u/v>1 since u^3-v^3=B^q>0, and u/v is irrational. All delta_i are nonzero. Their qth powers sum to zero by the root-of-unity sums. Therefore P=(delta_0:delta_1:delta_2) is on F_q: U^q+V^q+W^q=0. Unlike AR59's degree-30 field this construction uses only the norm and a cubic twist.
+
+The full Galois group S3 of M3/Q permutes the three conjugates. The stabilizer of P is trivial. It suffices to show the projective vector of qth powers has trivial stabilizer. A transposition fixing one nonzero coordinate would have projective scalar 1 and would force the other two powers equal; their equality gives u/v=zeta^i+zeta^j=-zeta^k, impossible for u/v>1. A 3-cycle fixes projectively only an eigenvector of the cyclic permutation; the displayed vector has nonzero components in both distinct nontrivial eigenspaces, so is not an eigenvector. Thus the orbit of P has exactly six points and its field of definition is M3. No assumption about all Fermat points being in a pure cubic splitting field is made.
+
+## 3. Injective solution-to-orbit map
+For the triple of qth powers let E2,E3 be the second and third elementary symmetric functions. The scale-invariant and permutation-invariant quantity J=E2^3/E3^2 is defined since no coordinate vanishes. For the unscaled triple u*zeta^i-v*zeta^(2i), E2=3*u*v, E3=u^3-v^3. Consequently
+ J=27*R/(R-1)^2, R=u^3/v^3=243*c^15/(8*a^15)>1.
+The function of R is strictly decreasing on (1,infinity) (derivative -27*(R+1)/(R-1)^3). Hence the orbit determines R, then c/a uniquely among positive rational numbers, then the coprime positive a,c (primitivity implies gcd(a,c)=1), and finally the positive B by the original equation. Each distinct solution thus supplies a different sextic orbit. We only need injectivity, not surjectivity.
+
+## 4. At most thirteen remaining solutions for q=11
+P. Tzermias, "Parametrization of low-degree points on a Fermat curve", Acta Arithmetica 108 (2003), pp.25–35, Theorem 1.2 and Lemma 4.1 (https://www.impan.pl/shop/en/publication/transaction/download/product/83103), gives a genus-5 symmetric quotient D=F_11/S3 over Q with Jacobian rank one. His "Improved bounds on the number of low-degree points on certain curves", Acta Arithmetica 117 (2005), pp.277–282, Theorem 1.1 and section 2 (https://www.impan.pl/shop/en/publication/transaction/download/product/82157), improves the bound to 84 degree-six points, i.e. at most 14 sextic orbits, and identifies one known sextic orbit on U+V+W=0. Relevant PDF pages read and visually checked. The orbit-size-six assertion for our constructed points was proved independently above.
+
+Our sextic orbit cannot lie on U+V+W=0. Otherwise Tr(delta)=0. Write e2,e3 for the second and third elementary symmetric functions of delta's conjugates, with e3!=0. Newton sums give Tr(delta^11)=11*e2*e3*(e2^3-e3^2). This trace is zero by section 2. If e2=0, writing delta=bX+dX^2 (trace zero) gives e2=-9*b*d; hence b=0 or d=0. Then delta^11 is a single nonconstant radical monomial (or zero), contradicting the two nonzero components in gamma^11 after twisting. Otherwise e2^3=e3^2. The discriminant of the minimal polynomial T^3+e2*T-e3 is then -4*e2^3-27*e3^2=-31*e3^2. But delta generates K3 because its qth power is nonrational; the discriminant square class of K3 is -3 (T^3-3 has discriminant -243). The square classes -31 and -3 differ, contradiction. Thus the known sextic orbit in Tzermias's bound is not ours. At most 13 orbits remain available, and by section 3 at most 13 primitive positive solutions for the fixed q=11 family, conditional on AR59's certified arithmetic inputs. This is a numerical bound on the number of solutions, not a height bound and not an explicit list. There may be zero solutions. No global exclusion of q=11 is claimed.
+
+## 5. Explicit rational curve and exact filters
+Trace(delta) is nonzero by section 4. Normalize conjugates by their rational trace. Let h=e2/e1²,k=e3/e1³ where e1=Tr(delta), k!=0. For the normalized roots of T^3-T^2+h*T-k let T_n denote the nth power sum. Then T_0=3,T_1=1,T_2=1-2h and
+ T_n=T_(n-1)-h*T_(n-2)+k*T_(n-3) for n>=3.
+The exact rational equation is
+ T_11=1-11h+11k+44h²-77hk-77h³+33k²+165h²k+55h⁴-110hk²-110h³k+22k³-11h⁵+66h²k²+11h⁴k-11hk³=0.
+This is the trace-nonzero affine chart of the symmetric Fermat quotient (unordered triples with trace normalized); its smooth projective model has genus 5 and rank 1 by the cited theorem, not a new genus computation. Necessary filters on its rational points:
+ (a) k!=0, the cubic irreducible, with splitting field M3 (in particular discriminant D=h²-4h³-4k-27k²+18hk is in -3*Q^{*2});
+ (b) J=(-T_22/2)^3/k^22 >0, since T_11=0 makes the second symmetric function of the 11th powers equal to -T_22/2;
+ (c) solve J*R²-(2J+27)*R+J=0; exactly one real root exceeds 1, and it must be rational with 8*R/243 a positive rational 15th power. Recover reduced c/a from that power and check the exact integer equation and primitivity.
+The discriminant condition alone does not identify the cubic field; exact field isomorphism must be checked if needed. The filters are necessary; the final exact equation check ensures any reported actual solution is valid. No claim to have computed D(Q) or an effective height bound.
+
+## 6. Status and novelty
+Classical norm, Newton sums, Fermat quotient and Chabauty bounds credited. The fixed-core norm twist, injection to sextic orbits, exclusion of the trace-zero orbit in the pure cubic field and at-most-13 application are recorded PRIORITY UNRESOLVED; no full novelty audit or peer review. The q=7 closure is strictly prior art. No general Beal proof. q=11 remains unresolved by this project, with actual complete rational-point computation as the next task. Tests use exact symbolic/cyclotomic identities, not actual arithmetic curve point determination.
