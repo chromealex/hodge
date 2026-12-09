@@ -3131,3 +3131,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR79 — Two-cluster wild inertia and scalar-sensitive sector conductors
 
 **Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** At q two odd clusters give compact-type tails and an explicit labelled inertia decomposition; each sector has conductor 2+m depending on the two branch Kummer classes. Universal gcd weights at (3,5,11) separate lambda=7 from other scalars by q-primary conductor norm. Standard hyperelliptic cluster theory and local conductor theory credited. No global L-function, epsilon factor or contradiction, no Beal proof. See PROOF-AR79.md.
+
+
+## Candidate AR80 — Dual-sector root-number cancellation and neutral-tensor barrier
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** Reflection/cup product gives normalized untwisted sector determinant one; order-q Kummer twist yields det ratio chi^(2j). Opposite sectors are dual, so paired local root numbers multiply to one. Full Jacobian root numbers are +1 at every place of E=L(mu_q) and every further extension; odd cyclotomic degree local fields also covered. Projective, adjoint and neutral tensors lose the twist; explicit conductor-one/two local Gauss sums evaluated symbolically. Classical duality and local constants credited. No actual global L-function, new family exclusion or Beal proof. See PROOF-AR80.md.
