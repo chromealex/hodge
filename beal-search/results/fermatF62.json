@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "degreeCounts": 4788,
+  "cutoffChecks": 4788,
+  "tailChecks": 4788,
+  "subsetChecks": 669,
+  "proxyChecks": 3345,
+  "heightChecks": 191,
+  "scope": "Exact combinatorial and projective-height regression tests; not an analytic proof of Pasten's theorem or Beal"
+}
