@@ -95,6 +95,8 @@ The current tree contains 166 theory notes. This initial pass collects 16 select
 
 | HEAT-028 | Absolute Gaussian (1+i)-descent and vanishing of the base 2-primary Sha for E34 and E210 | Candidate specialized application of known isogeny descent and rank certificates; priority pending. |
 
+| HEAT-029 | Tame theta preprint audit, independent finite certificates and absolute 3-primary replay; relative direct-limit decomposition | Source audit and conditional large-prime certificate; established signed main conjecture for p=3; candidate direct-limit deduction, priority pending. |
+
 ## Collected proof arguments
 
 The following are complete selected argument sections from the source notes, not just theorem summaries. References and assumptions outside a selected section remain available at the immutable source link. Historical statements about source checks or experiments refer to the original stages, not a new verification today.
@@ -3736,3 +3738,80 @@ The companion exact JavaScript script executed 580 checks PASS: Gaussian support
 - HEAT-028 recorded in ORIGINAL-PROOFS.md as candidate application, priority pending; classical isogeny descent and related Gaussian graph methods are known.
 - The absolute 2-primary contribution over K is now eliminated for both curves, but the remaining all-prime finiteness and absolute normalized complex leading coefficient still require new input. One cannot infer full Sha finiteness from any finite list of vanishing primary groups or from HEAT-027's exact relative formula.
 - Research decision: this stage closes a concrete base-primary gap. Do not start an unbounded prime census as a substitute for the general BSD problem; further progress toward the general theorem requires a new uniform arithmetic bound or a genuinely rank-sensitive complex comparison. No general BSD proof.
+
+
+---
+
+## HEAT-029. Tame theta audit, finite certificates and relative direct-limit decomposition
+
+**Status:** Source audit and candidate specialized deduction — priority pending. The high-prime implication is conditional on an unverified preprint; the p=3 computation follows the preprint's observation using established Pollack--Rubin results and is not claimed as original.
+
+**Origin:** [theory-heat-tame-theta-audit.md](theory-heat-tame-theta-audit.md), from 89f9faac6c5892f2ca132160e15c457a40afb5b5.
+
+Continuation of HEAT-028 at 89f9faac6c5892f2ca132160e15c457a40afb5b5. This is a research redirection and source audit with independent exact arithmetic, not a proof of the new tame theorem or the general BSD conjecture. The absolute 3-primary result below uses the established Pollack--Rubin theorem; the larger-prime conclusion explicitly remains conditional on a freshly released preprint. The prior relative formula cannot bound the support of the absolute base Sha by itself.
+
+### 1. Newly located preprint and exact scope
+
+Manvir Jaswal, Tame theta elements and the Tate--Shafarevich group of congruent number curves of rank two, dated 2026-12-09, https://hexagonmath.org/pdf/2612.00903v1, author's indexed page https://manvirjaswal.github.io/papers/congruent-rank-two/. The actual 114-page PDF was opened; pages 2--4, 59--62 and 111 (zero-based indices 1--3,58--61,110) visually inspected, with the text of the end of Section 8.2 and Question 5.5 also checked. The author's website could not be opened directly. The declaration on p.111 states that an AI research system produced the paper and its results; the author takes responsibility and reports checking and rerunning computations. This is a newly released PREPRINT; the proof of its deep Fitting-ideal and derived-height assertions (and its quaternion identity) has NOT been independently verified in this research. We do not import them as established published theorems.
+
+Use the preprint notation n for the congruent-number parameter and p for the tested prime. Theorem 1.1 claims, for rank-two E_n/Q and good p>=5, a scalar C_(n,p) in F_p independent of the admissible auxiliary prime q, with
+    M_2(A_q) = - C_(n,p) #E_n(F_q) j_q^2,
+    C_(n,p)=0 iff Sha(E_n/Q)[p] !=0.
+Admissibility requires q split in Q(i), q not dividing 2n, p|(q-1)/2 and p not dividing #E_n(F_q). The tame pairing j_q is defined by a division-polynomial construction; its claimed nonzero density is in Theorem 4.2. Theorem 1.3 claims vanishing of every primary subgroup for E34 and primes <=840000. Theorem 8.2 specializes the quadratic coefficient for E34 to a finite weighted sum of Gaussian quaternion data. Corollary 1.4 and Question 5.5 explicitly leave the uniform nonvanishing and common arithmetic value of C_(n,p) open. In particular neither the claimed finite range nor the squareclass assertion implies finiteness of the base Sha.
+
+The new theorem is directly relevant to the uniform-support objective of HEAT-028: it replaces the Selmer obstruction at each good prime by a finite-field scalar. The remaining uniform problem is to rule out zeros of that scalar at all but finitely many primes, AND to exclude infinite primary groups at the exceptional primes. It would be circular to assume C_(n,p) equals a fixed expression involving the order of the full Sha, because that is precisely the unproved comparison raised by Question 5.5. Even a finite bound on the set of primes with nonzero Sha[p] is not sufficient for full finiteness unless each surviving primary group is known finite. We do not claim a new uniform theorem.
+
+### 2. Independent finite reproduction, including a prime outside the stated range
+
+We implemented the finite formula in Section 8.1 and Theorem 8.2 of the preprint, without using the author's deposited code or data. It evaluates a sum over integer quaternions of norm q. Write the matrix of a quaternion as [[a0+a1*i,a2+a3*i],[-a2+a3*i,a0-a1*i]], with a0 positive odd and a1,a2,a3 even. Its determinant is q. Its reduction at i=b modulo q, b^2=-1, has a unique kernel line. For q=17 use i=4; the complete list of 18 normal-form quaternions yields a sign table on the 18 projective lines. The sign of a quaternion of norm r is (2/r)*(-1)^(a2/2). The computed norm-17 table agrees with the sign values stated on p.60 of the preprint.
+
+For an invertible mod-17 matrix M, the weight used by the source is the half-sum of the product of the quadratic character of z and the norm-17 sign on the line M(1,z), over z in F_17^*. These weights are integral and have absolute value <=8. Our implementation caches weights by the four matrix entries modulo 17. To enumerate the norm-q quaternions efficiently, store all signed pairs (u,v) with u^2+v^2 <=(q-1)/4 in buckets indexed by that sum. For each positive odd a0 and each signed a1/2, retrieve the matching pairs a2/2,a3/2. This enumerates the required four-square representations without looping over three independent coordinates. The program checks that exactly q+1 distinct projective lines occur. It finds the least primitive root g by factoring q-1 and checking the standard prime-divisor conditions, constructs the complete discrete logarithm table, and computes the required kernel-slope logarithm by subtracting two logarithms of nonzero entries. The two axis lines contribute no term.
+
+In the notation of the source, let S_q be the weighted sum of squared discrete logarithms over nonzero finite slopes; only its residue modulo p is needed. Under Theorem 8.2, M_2(A_q)=(34/q) S_q/2 mod p. All p and q below are proved prime by trial division; point counts are computed by exact quadratic residue enumeration, not inferred from a floating-point approximation or assumed trace. We choose the least positive root b modulo q and the root 4 modulo 17; an even lift satisfying the source's simultaneous square-modulus congruences exists by Hensel and CRT. Arithmetic is exact in binary64 integers: the largest q is 3360557, and all products used in modular multiplication and reduced moment sums are bounded by 8 q^2 < 2^53. The enumeration and count checks use ordinary typed integer arrays; no probabilistic primality test or approximation to a critical value is involved.
+
+Executed output:
+    p       q        #E(F_q)  S_q mod p  M_2 mod p   normal forms
+    5       41       52       2          4           42
+    7       29       40       2          1           30
+    11      89       80       8          4           90
+    13      53       68       3          5           54
+    840139  3360557  3364040  825893     833016      3360558
+All five finite computations passed. The first case agrees with the paper's stated M_2=4. The last p is greater than 840000 and is not included in its stated Theorem 1.3 range. At that pair q=4p+1, the least primitive root is 2 and b=884052. All admissibility checks and the nonzero moment are verified.
+
+**Conditional consequence only:** if Theorem 8.2 and the vanishing criterion (Corollary 1.4(i), or Theorem 1.1) of the preprint are correct, the last certificate proves Sha(E34/Q)[840139^infinity]=0. Since the group is primary torsion, a nonzero element would have a nonzero multiple of order p. This is an independently executed new finite certificate, not a new unconditional proof of the theorem or a verification of all 66887 good-prime entries in the paper. We did not independently verify the preprint's proof of Theorem 8.2, the entire Fitting-ideal argument, the additive-prime class-number calculation at 17, or its other claimed results. We did not access the deposit. We make no priority claim for the formula or algorithm. This does not justify replacing the remaining all-prime problem by an unbounded census.
+
+### 3. Absolute 3-primary result using established signed Iwasawa theory
+
+This result is independent of the newly proposed tame criterion. Jaswal's Lemma 8.4 points out that at p=3 one may use all three character values on the first cyclotomic quotient, including the trivial character, rather than only the primitive-character quotient. The earlier project signed computation had left the p=3 plus coefficient inconclusive because the primitive quotient has degree two and does not determine the coefficient of T^2 modulo 3.
+
+We checked the actual original Pollack--Rubin paper, The main conjecture for CM elliptic curves at supersingular primes, Annals of Mathematics 159 (2004), 447--464, DOI 10.4007/annals.2004.159.447, https://annals.math.princeton.edu/wp-content/uploads/annals-v159-n1-p11.pdf. PDF indices 3,12--16 (pp.450,459--463) visually inspected. Section 1 includes every odd good supersingular prime, not just p>=5, because a_p=0 for these CM curves. Equations (10),(12), Theorem 7.3, Lemma 8.3, and the no-finite-submodule assertion recalled in the proof of Theorem 8.2 supply the needed inputs. These are established results. We reproduce the small exact arithmetic using the project's inherited certified integer Manin vector and factor-16 canonical period normalization. We acknowledge the preprint's independent observation; no novelty claim.
+
+For E34, 3 is good supersingular with a_3=0. Let gamma correspond to 4 modulo 9, T=gamma-1. Let H be the unregularized raw plus-symbol group-ring sum at conductor 9 as in the earlier signed and relative calculations. The new exact replay gives coefficients [128,-64,-64] in the basis [1,gamma,gamma^2]. Thus
+    H = -192 T -64 T^2.
+The factor-16 normalization makes H/16 the full-real-period symbol sum. For the two characters of order 3, equation (10) of Pollack--Rubin and Birch--Stevens give evaluation of L^+ equal to -H/16; the even-index cyclotomic product in the denominator is empty at n=1. At the trivial character both sides vanish exactly: H has zero augmentation, and (12) gives (3-1)L(E34,1)/Omega=0. Thus the pushforwards of the two series agree in Z_3[Gamma/Gamma^3]; equality follows from character evaluation after inverting 3 and torsion-freeness of this finite group algebra. Modulo 3 the relation gamma^3-1 becomes T^3, not the degree-two primitive cyclotomic relation. Consequently
+    L^+ = T^2 mod (3,T^3).
+In particular its coefficient of T^2 is a unit.
+
+Let X^+ denote the compact signed Selmer dual. Theorem 7.3 identifies its characteristic ideal with L^+. Weierstrass preparation gives mu=0, lambda=2; the structure theorem gives finite generation over Z_3 and rank 2. By the established absence of nonzero finite submodules it has no Z_3-torsion. Lemma 8.3 gives X^+/T X^+ as the dual of the classical base Selmer group. Its rank is at least two by the inherited rank-two Mordell--Weil certificate. Hence T X^+ has Z_3-rank zero, and vanishes because X^+ is Z_3-free. The base Selmer group is therefore divisible of corank two, and its Kummer subgroup has that same corank. Dualizing the Kummer inclusion gives a surjection Z_3^2 -> Z_3^2, hence an isomorphism. The Sha quotient is zero:
+    Sha(E34/Q)[3^infinity]=0.
+Odd-primary restriction and the (-1) self-twist then give Sha(E34/Q(i))[3^infinity]=0 as well. This result uses no unverified tame theorem and no absolute BSD leading-term formula. It extends the earlier project's independent signed-prime certificate at a prime where that earlier coefficient test did not suffice. The original paper's general theorem is not reproved here.
+
+### 4. Why relative BSD alone does not close the all-prime gap
+
+Here is a separate structural limitation, with a precise description of the infinite-layer prime-to-p contribution. Fix the tower prime P=5 for E34 or P=13 for E210 (capital P denotes the tower prime, not the newly tested prime). Inherit the point rigidity, rank stability, CM factor decomposition and exact control conclusions of HEAT-018--020 and HEAT-027. Define S_infty as the direct limit of the actual finite-layer Sha groups via restriction; no separate definition of Sha over an infinite field is needed.
+
+For a prime ell!=P let C_infty be the group of all finite characters of Gamma, and index primitive factors A_D by its nontrivial finite cyclic subgroups D, as in HEAT-027. There is a direct-limit decomposition
+    S_infty[ell^infinity] =
+       Sha(E/K)[ell^infinity] plus
+       direct sum_D Sha(A_D/K)[ell^infinity].
+Indeed at each finite layer the integral Z_ell character projectors exist since the degree is a P-power. The same primitive factor A_D lives already over the cyclic field cut out by D, and its embedding into each later restriction of scalars is the repeated-coordinate embedding; under Shapiro this is exactly restriction of classes. Thus the finite direct sums in HEAT-027 are compatible as the finite character group increases. More explicitly, on the old summands restriction is identified with the identity through these embeddings, and newly appearing cyclic subgroups provide the new orthogonal summands. Restriction is injective at every finite stage by HEAT-027. The direct sum over all D is a reduced torsion group: the projection of any divisible subgroup to each finite Sha(A_D/K)[ell^infinity] is divisible and therefore zero. Hence the maximal divisible subgroup of S_infty[ell^infinity] is precisely the one inherited from the base. Finiteness of the new factors gives no bound on the base component at any ell!=P. This also applies simultaneously to all ell!=P by the primary decomposition of torsion groups. A relative identity is not a uniform support theorem.
+
+For comparison, at ell=P the compact Selmer dual over K_infty is free of rank four over Z_P[[Y]] by the two constituent presentations of HEAT-020. In particular it has no P-torsion, so the infinite-level discrete Selmer group is P-divisible. Exactness of filtered direct limits in the finite-layer Kummer sequences identifies its quotient by E(K) tensor Q_P/Z_P with S_infty[P^infinity], since E(L)=E(K). This quotient is divisible. Its P-torsion has countably infinite F_P dimension: the dual of the P-torsion of the infinite-level Selmer group is the compact module (F_P[[Y]])^4, and subtracting the finite-dimensional P-torsion of the divisible rank-four Kummer subgroup does not change infinite dimension. Thus
+    S_infty[P^infinity] ~= direct sum_{j>=1} Q_P/Z_P.
+This is compatible with trivial base primary Sha and finite primary Sha in every finite layer. It is an exact consequence of the inherited integral free module structure, not a statement that any finite-layer group is infinite. We have no new absolute base finiteness theorem from this decomposition.
+
+The actual new unconditional arithmetic in this note is Section 3, and the new high-prime certificate is conditional on the preprint. A useful next theoretical task is an independently checked proof or disproof of the uniform tame coefficient comparison in Section 1, or an arithmetic bound on its zeros independent of the test prime. It would be insufficient merely to enlarge the finite prime range. General BSD and the absolute complex leading-term comparison remain open.
+
+### 5. Reproducibility and handoff
+
+The companion JS executes the five exact quaternion sums and the conductor-9 modular-symbol replay, and asserts the exact large-prime and signed residues. Both computations passed in the JavaScript tool. It inherits the earlier Manin vector rather than independently proving its nullspace normalization. No direct high-prime Selmer descent, full preprint proof verification, full repository Node suite, actual finite-layer Sha calculation at the new prime, or formal proof-assistant verification ran. No external theoretical claim is promoted from preprint to established status by the tests. The formulas of local and global Iwasawa theory are prior art. HEAT-029 is a source audit and a finite certificate, not a claim of original theorem priority; the direct-limit consequence is a candidate specialized deduction, priority pending.
