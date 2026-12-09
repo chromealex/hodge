@@ -1,0 +1,121 @@
+LV theirs ['LV'] mine ['LV'] W [1, 3, 2, 2, 2, 2, 2, 4] OK
+LV theirs ['LV'] mine ['LV', 'KN'] W [2, 4, 3, 1, 2, 3, 1] OK
+LV theirs ['LV'] mine ['LV', 'KN'] W [1, 2, 2, 3, 2, 2, 4, 3] OK
+LV theirs ['LV'] mine ['LV'] W [2, 3, 2, 1, 2, 2, 2, 4] OK
+LV theirs ['LV'] mine ['LV', 'KN'] W [1, 3, 2, 1, 2, 4, 3, 2] OK
+LV theirs ['LV'] mine ['LV'] W [2, 1, 2, 3, 4, 1, 2, 2] OK
+LV theirs ['LV'] mine ['LV'] W [1, 3, 2, 1, 2, 4, 1] OK
+LV theirs ['LV'] mine ['LV'] W [1, 2, 2, 2, 4, 3, 1] OK
+LV theirs ['LV'] mine ['LV'] W [1, 2, 4, 1, 1, 2, 3, 4] OK
+LV theirs ['LV'] mine ['LV'] W [1, 2, 2, 2, 2, 2, 4, 1] OK
+LV theirs ['LV'] mine ['LV'] W [2, 4, 3, 2, 2, 1, 2, 2] OK
+LV theirs ['LV'] mine ['LV'] W [2, 2, 1, 2, 4, 1, 2, 2] OK
+LV theirs ['LV'] mine ['LV'] W [1, 2, 4, 1, 2, 2, 1] OK
+LV theirs ['LV'] mine ['LV'] W [1, 2, 4, 2, 2, 2, 3, 2] OK
+LV theirs ['LV'] mine ['LV'] W [1, 2, 4, 2, 2, 2, 1, 1] OK
+LV theirs ['LV'] mine ['LV'] W [1, 2, 4, 1, 2, 1, 1, 2] OK
+LV theirs ['LV'] mine ['LV', 'KN'] W [1, 3, 2, 1, 2, 4, 3, 2] OK
+LV theirs ['LV'] mine ['LV'] W [1, 2, 4, 1, 1, 1, 2, 4] OK
+LV theirs ['LV'] mine ['LV', 'KN'] W [1, 3, 2, 4, 3, 2, 2, 1] OK
+LV theirs ['LV'] mine ['LV'] W [1, 2, 4, 1, 1, 2, 3, 4] OK
+LV theirs ['LV'] mine ['LV'] W [2, 2, 4, 1, 3, 2, 2, 2] OK
+LV theirs ['LV'] mine ['LV'] W [1, 1, 2, 3, 4, 2, 2, 2] OK
+LV theirs ['LV'] mine ['LV', 'KN'] W [2, 4, 3, 1, 2, 3, 1, 2] OK
+LV theirs ['LV'] mine ['LV'] W [2, 1, 2, 2, 1, 2, 4, 3] OK
+LV theirs ['LV'] mine ['LV'] W [2, 3, 2, 1, 2, 2, 2, 4] OK
+LV theirs ['LV'] mine ['LV'] W [2, 2, 4, 3, 2, 1, 2, 2] OK
+LV theirs ['LV'] mine ['LV'] W [1, 2, 4, 2, 3, 2, 2, 2] OK
+LV theirs ['LV'] mine ['LV'] W [2, 3, 2, 1, 2, 2, 4, 2] OK
+LV theirs ['LV'] mine ['LV'] W [1, 2, 2, 2, 4, 3, 2, 1] OK
+LV theirs ['LV'] mine ['LV', 'KN'] W [1, 2, 4, 3, 2, 3, 2, 1] OK
+KN theirs ['KN'] mine ['KN'] W [2, 2, 1, 1, 2, 2, 3, 3] OK
+KN theirs ['KN'] mine ['KN'] W [2, 1, 1, 2, 3, 1, 3, 2] OK
+KN theirs ['KN'] mine ['KN'] W [2, 1, 1, 2, 3, 1, 3, 2] OK
+KN theirs ['KN'] mine ['KN'] W [1, 2, 2, 1, 2, 2, 3, 3] OK
+KN theirs ['KN'] mine ['KN'] W [2, 2, 1, 1, 2, 3, 3, 2] OK
+KN theirs ['KN'] mine ['KN'] W [2, 2, 2, 1, 2, 3, 1, 3] OK
+KN theirs ['KN'] mine ['KN'] W [2, 1, 1, 2, 3, 1, 3, 2] OK
+KN theirs ['KN'] mine ['KN'] W [1, 2, 2, 1, 2, 2, 3, 3] OK
+KN theirs ['KN'] mine ['KN'] W [1, 2, 2, 1, 2, 2, 3, 3] OK
+KN theirs ['KN'] mine ['KN'] W [2, 2, 2, 1, 2, 3, 1, 3] OK
+KN theirs ['KN'] mine ['KN'] W [2, 2, 1, 1, 2, 2, 3, 3] OK
+KN theirs ['KN'] mine ['KN'] W [2, 2, 1, 1, 2, 2, 3, 3] OK
+KN theirs ['KN'] mine ['KN'] W [1, 2, 2, 1, 2, 2, 3, 3] OK
+KN theirs ['KN'] mine ['KN'] W [1, 2, 2, 1, 2, 2, 3, 3] OK
+KN theirs ['KN'] mine ['KN'] W [2, 1, 1, 2, 3, 1, 3, 2] OK
+CU theirs ['CU'] mine ['CU'] W [2, 2, 2, 2, 2, 2, 2, 2] OK
+CU theirs ['CU'] mine ['CU'] W [2, 2, 2, 2, 2, 2, 2, 2] OK
+CU theirs ['CU'] mine ['CU'] W [2, 2, 2, 2, 2, 2, 2, 2] OK
+CU theirs ['CU'] mine ['CU'] W [2, 2, 2, 2, 2, 2, 2, 2] OK
+CU theirs ['CU'] mine ['CU'] W [2, 2, 2, 2, 2, 2, 2, 2] OK
+CU theirs ['CU'] mine ['CU'] W [2, 2, 2, 2, 2, 2, 2, 2] OK
+CU theirs ['CU'] mine ['CU'] W [2, 2, 2, 2, 2, 2, 2, 2] OK
+CU theirs ['CU'] mine ['CU'] W [2, 2, 2, 2, 2, 2, 2, 2] OK
+CU theirs ['CU'] mine ['CU'] W [2, 2, 2, 2, 2, 2, 2, 2] OK
+CU theirs ['CU'] mine ['CU'] W [2, 2, 2, 2, 2, 2, 2, 2] OK
+CU theirs ['CU'] mine ['CU'] W [2, 2, 2, 2, 2, 2, 2, 2] OK
+CU theirs ['CU'] mine ['CU'] W [2, 2, 2, 2, 2, 2, 2, 2] OK
+CU theirs ['CU'] mine ['CU'] W [2, 2, 2, 2, 2, 2, 2, 2] OK
+CU theirs ['CU'] mine ['CU', 'LV'] W [2, 2, 2, 2, 2, 2, 2, 4] OK
+CU theirs ['CU'] mine ['CU'] W [2, 2, 2, 2, 2, 2, 2, 2] OK
+DC theirs ['DC'] mine ['DC'] W [3, 2, 2, 2, 2, 2, 1] OK
+DC theirs ['DC'] mine ['DC'] W [2, 3, 2, 2, 2, 1, 2, 2] OK
+DC theirs ['DC'] mine ['DC'] W [2, 1, 2, 2, 2, 2, 2, 3] OK
+DC theirs ['DC'] mine ['DC'] W [2, 1, 3, 2, 2, 2, 2, 2] OK
+DC theirs ['DC'] mine ['DC'] W [2, 2, 2, 2, 2, 1, 3, 2] OK
+DC theirs ['DC'] mine ['DC'] W [2, 2, 2, 1, 2, 2, 3, 2] OK
+DC theirs ['DC'] mine ['DC'] W [2, 3, 2, 2, 2, 1, 2, 2] OK
+DC theirs ['DC'] mine ['DC'] W [2, 3, 2, 1, 2, 2, 2, 2] OK
+DC theirs ['DC'] mine ['DC'] W [2, 1, 2, 2, 2, 2, 3, 2] OK
+DC theirs ['DC'] mine ['DC'] W [2, 2, 2, 2, 2, 1, 3, 2] OK
+DC theirs ['DC'] mine ['DC'] W [3, 2, 2, 2, 2, 2, 1] OK
+DC theirs ['DC'] mine ['DC'] W [1, 2, 2, 3, 2, 2, 2, 2] OK
+DC theirs ['DC'] mine ['DC'] W [2, 3, 2, 2, 2, 2, 1] OK
+DC theirs ['DC'] mine ['DC'] W [2, 2, 2, 2, 3, 2, 1] OK
+DC theirs ['DC'] mine ['DC'] W [2, 3, 2, 2, 2, 2, 1] OK
+DC theirs ['DC'] mine ['DC'] W [2, 2, 2, 3, 2, 1, 2, 2] OK
+DC theirs ['DC'] mine ['DC'] W [2, 2, 2, 3, 2, 1, 2, 2] OK
+DC theirs ['DC'] mine ['DC'] W [2, 1, 2, 2, 2, 3, 2, 2] OK
+DC theirs ['DC'] mine ['DC'] W [2, 3, 2, 2, 2, 1, 2, 2] OK
+DC theirs ['DC'] mine ['DC'] W [1, 2, 2, 3, 2, 2, 2, 2] OK
+DC theirs ['DC'] mine ['DC'] W [2, 3, 2, 2, 2, 2, 1] OK
+DC theirs ['DC'] mine ['DC'] W [1, 3, 2, 2, 2, 2, 2, 2] OK
+DC theirs ['DC'] mine ['DC'] W [2, 1, 2, 2, 2, 2, 2, 3] OK
+DC theirs ['DC'] mine ['DC'] W [2, 3, 2, 2, 2, 2, 1] OK
+DC theirs ['DC'] mine ['DC'] W [1, 2, 2, 3, 2, 2, 2, 2] OK
+DC theirs ['DC'] mine ['DC'] W [2, 1, 2, 2, 2, 2, 2, 3] OK
+DC theirs ['DC'] mine ['DC'] W [2, 2, 2, 2, 3, 2, 1] OK
+DC theirs ['DC'] mine ['DC'] W [1, 2, 2, 2, 2, 2, 3, 2] OK
+DC theirs ['DC'] mine ['DC'] W [1, 2, 2, 2, 2, 2, 3, 2] OK
+DC theirs ['DC'] mine ['DC'] W [1, 2, 2, 3, 2, 2, 2, 2] OK
+FC theirs ['FC'] mine ['FC'] W [2, 1, 1, 2, 3, 2, 2, 2] OK
+FC theirs ['FC'] mine ['FC'] W [2, 1, 2, 2, 1, 2, 3, 2] OK
+FC theirs ['FC'] mine ['FC'] W [2, 1, 1, 2, 3, 2, 2, 2] OK
+FC theirs ['FC'] mine ['FC'] W [1, 2, 2, 1, 2, 2, 3, 2] OK
+FC theirs ['FC'] mine ['FC'] W [1, 1, 2, 2, 3, 2, 2, 2] OK
+FC theirs ['FC'] mine ['FC'] W [1, 3, 2, 2, 2, 1, 2, 2] OK
+FC theirs ['FC'] mine ['FC'] W [2, 2, 1, 2, 2, 1, 3, 2] OK
+FC theirs ['FC'] mine ['FC'] W [1, 2, 2, 1, 2, 2, 3, 2] OK
+FC theirs ['FC'] mine ['FC'] W [2, 1, 3, 2, 1, 2, 2, 2] OK
+FC theirs ['FC'] mine ['FC'] W [1, 2, 3, 2, 1, 2, 2, 2] OK
+FC theirs ['FC'] mine ['FC'] W [1, 1, 2, 3, 2, 2, 2, 2] OK
+FC theirs ['FC'] mine ['FC'] W [2, 1, 3, 2, 1, 2, 2, 2] OK
+FC theirs ['FC'] mine ['FC'] W [2, 1, 3, 2, 1, 2, 2, 2] OK
+FC theirs ['FC'] mine ['FC'] W [2, 2, 1, 2, 2, 1, 3, 2] OK
+FC theirs ['FC'] mine ['FC'] W [2, 1, 3, 2, 1, 2, 2, 2] OK
+FAIL(neg) theirs [] mine ['FC'] W [2, 1, 2, 2, 1, 2, 3, 2] DIFF
+FAIL(neg) theirs [] mine ['CU'] W [2, 2, 2, 2, 2, 2, 2, 2] DIFF
+FAIL(neg) theirs [] mine ['DC'] W [2, 2, 2, 3, 2, 2, 1, 2] DIFF
+FAIL(neg) theirs [] mine ['DC'] W [2, 1, 2, 2, 3, 2, 2, 2] DIFF
+FAIL(neg) theirs [] mine ['FC'] W [1, 2, 2, 1, 2, 2, 3, 2] DIFF
+FAIL(neg) theirs [] mine ['DC'] W [2, 1, 2, 2, 2, 3, 2, 2] DIFF
+FAIL(neg) theirs [] mine ['DC'] W [2, 2, 2, 2, 3, 2, 1] DIFF
+FAIL(neg) theirs [] mine ['DC'] W [2, 2, 2, 3, 2, 1, 2, 2] DIFF
+FAIL(neg) theirs [] mine [] W [1, 1, 2, 2, 2, 3, 2, 1] OK
+FAIL(neg) theirs [] mine ['DC'] W [2, 2, 3, 2, 2, 2, 1, 2] DIFF
+FAIL(neg) theirs [] mine ['DC'] W [2, 2, 1, 2, 2, 2, 3, 2] DIFF
+FAIL(neg) theirs [] mine ['DC'] W [3, 2, 2, 2, 2, 2, 1] DIFF
+FAIL(neg) theirs [] mine [] W [1, 2, 2, 3, 2, 1, 1] OK
+FAIL(neg) theirs ['LV'] mine [] W [1, 2, 4, 1, 1, 2, 1] OK
+FAIL(neg) theirs [] mine ['DC'] W [2, 2, 2, 3, 2, 1, 2, 2] DIFF
+TALLY (agree, disagree): {'LV': [30, 0], 'KN': [15, 0], 'CU': [15, 0], 'DC': [30, 0], 'FC': [15, 0], 'FAIL(neg)': [3, 12]}
