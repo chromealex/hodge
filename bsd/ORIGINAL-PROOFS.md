@@ -6838,3 +6838,9 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-15 — two distinct quadratic pencils and a line-composed third
 
 **Status:** excludes two distinct genuinely quadratic pencils with a third line-composed function of arbitrary degree. Parity forces a unique common smooth conic and two harmonic quadruples on it. All four possible sizes of their intersection (0–3) lead to contradictions by chord incidence and modular cross-ratio. Equal-span and three-genuinely-quadratic cases remain open. Standard conic geometry prior art, specialized deduction priority unverified; no test suite executed, no successful correspondence or Sha closure. [Proof and handoff](theory-string-15-shared-conic-obstruction.md).
+
+---
+
+## BSD-STRING-16 — explicit degenerate square identity and coincidence obstruction
+
+**Status:** exact solution of the Legendre square relation after a finite base extension, but u1+u2=1, so no dominant correspondence. Coincident genuinely quadratic spans excluded for any dominant degree-at-most-two solution by marked-fiber parity and constant Möbius dependence or harmonic chord obstruction. Only three pairwise distinct genuinely quadratic spans (path/triangle) remain at this degree. Triangle product of normalized coordinates must vary with modular parameter. Four symbolic identities and nonsingular Hessian witness verified with SymPy; no repository-wide test, no nonzero trace or Sha closure. Standard ingredients, specialization priority unverified. [Proof and handoff](theory-string-16-coincident-pencils.md).
