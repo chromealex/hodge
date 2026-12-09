@@ -1,0 +1,7 @@
+# HANDOFF-AR24
+
+Base d74030179f039b5c701327db7ec20a3bbe8a0697. For coprime p,q choose q odd, unit congruence A^p+B^q=0 mod P^r bijects with t via A=t^q,B=-t^p; standard Bezout, no local obstruction alone. For actual sum 2^r and odd p,q, exact v2(A+B)=v2(A-1)+v2(A+1)+v2(p-q)-1, symmetric in B; gives r>min(p,q)*(v2(p-q)+1). For even p, odd q, v2(A+B)=v2(A-1), v2(B+1)=v2(A-1)+v2(A+1)+v2(p)-1, hence r>q*(v2(p)+1). Odd-prime analogue only when P|A+B, truncated equality with v_P(q); cannot assume that divisibility. All are necessary restrictions, no upper bound on r or universal contradiction. Full proof added to candidate dossier as PRIORITY UNRESOLVED, actual limited literature search, no independent review. No solved unconditional Beal signature or Beal proof.
+
+Connector exact BigInt verify() executed as stored: {"status":"PASS","groups":140,"modPairs":4840,"truncated":7992,"exact":1960,"oddOdd":244,"mixed":325,"oddPrime":4248,"oddPrimeExact":309,"controls":2}. Ordinary controls use exponent 1, not Beal counterexamples. No independent Node/CAS. Reproduce node beal-search/verifyAR24.mjs. Mac BNF untouched.
+
+Next AR25: stop extending finite congruences without a global bridge. Investigate whether a global size estimate or a known effective theorem on prime-power right-hand sides can close any genuinely new signature; explicitly audit whether the required uniform bound is known. No claim that current constraints suffice.
