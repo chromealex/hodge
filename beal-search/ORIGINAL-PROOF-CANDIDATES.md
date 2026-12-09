@@ -3146,3 +3146,7 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR82 — Local inertia and ordinary reduction restrictions
 
 **Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ONLY.** For the four rational AR81 candidates, 5-adic semistability defect splits candidates by r mod3; a 2-adic 3-division Newton polygon forces v2(A)=1 and c odd in this branch. Ordinary reduction at11 eliminates supersingular j4 rows, leaving t=2 or63 mod121; full local scale congruences enumerated. Freitas–Kraus criteria force compatible symplectic type at2,3,5, not a contradiction. No nonrational forms computed or complete exclusion. See PROOF-AR82.md.
+
+## Candidate AR83 — Full residual image and prime-support density bounds
+
+**Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ON RATIONAL BRANCH ONLY.** The mod11 image of E*: y²=x³−30x+65 is GL2(F11), using exact projective orders12 and5 at7 and23 and Dickson classification. Its torsion field is disjoint from the S3 splitting field of X³−5. Prime divisors of A,c in the rational residual branch must satisfy trace-zero or nonsplit-Cartan conditions according to l mod3; those of B must fix a cubic root and have residual eigenvalue ±1. Chebotarev gives necessary-set densities 727/2640 and 113/900 respectively; their supported integers have density zero, not emptiness. Exact matrix enumeration PASS. Classical tools credited; application priority not established. No nonrational forms eliminated or complete family closure. See PROOF-AR83.md.
