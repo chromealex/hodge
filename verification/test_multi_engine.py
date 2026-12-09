@@ -47,5 +47,12 @@ class MultiEngine(unittest.TestCase):
         self.assertEqual(cl.total_coverage(), (672, 672))
 
 
+    def test_pair_quotient(self):
+        import pair_quotient as pq
+        for monos, n in [([(1,)*6], 1170), (mf.MONOS_3, 360), (mf.MONOS_2, 96)]:
+            P, cov = pq.covered(monos)
+            self.assertEqual(len(cov & P), n)
+
+
 if __name__ == '__main__':
     unittest.main()
