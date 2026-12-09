@@ -7639,7 +7639,9 @@ Baseline 95183a1, 2026-12-09. Full statements and proofs: HAMILTONIAN-QM-PROOFS.
 - QM-5 (remark). Kogut–Susskind strong-coupling gap (stages 45–47) = special case of Yarotsky CMP 2006; abelian-blind (same proof for compact U(1), Z_2); gap stability is local in the coupling. Route closed for the continuum.
 - QM-6 (remark). Lieb–Robinson for KS holds (Nachtergaele–Sims–Young); gives gap => clustering only. STANDARD.
 
-None of these proves (BP), (IR) or a gap on R^4. Open: (LBP_n) itself; QM-T1 (weighted windows, theta ~ c/n^2).
+- QM-7 (weighted windows, added after QM-T1). Under translation covariance, gap(H) >= kappa(gamma_n - tau_n), kappa = |c|^2/(n^D A), tau_n = n^D B/|c|^2, A = min_{𝒩} K, B = sum_v (K(v)-A)_+, K = autocorrelation of window weights; gamma_n is the UNWEIGHTED local gap. Proof: operator bound sum W_w^2 <= A H^2 + B H plus Lemm–Xiang translation-eigenvector Cauchy–Schwarz step. Quadratic profile, D=4, closed cubes at stride ell: tau_n ≈ 1100/n^2, kappa ≈ 0.5. STANDARD / RELATED (Lemm–Xiang 2112.07756 transplanted). PROOF REVIEW OPEN.
+
+None of these proves (BP), (IR) or a gap on R^4. Open: (LBP_n) itself.
 
 ---
 
