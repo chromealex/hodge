@@ -1,0 +1,190 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\usepackage[margin=1in]{geometry}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{observation}[theorem]{Numerical observation}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\R}{\mathbb{R}}
+\DeclareMathOperator{\End}{End}
+
+\title[Hodge points of RM type on the Dwork sextic]{Hodge classes of real-multiplication type at the Guillera points of the Dwork sextic fourfold pencil}
+\author{Aleksandr Silaev}
+\address{Zillion Whales LLC}
+\date{DRAFT, \today. Not refereed. All Hodge classes below are established numerically, not proved.}
+
+\begin{document}
+\begin{abstract}
+Let $X_\psi\subset\mathbb{P}^5$ be the Dwork pencil $\sum x_i^6=6\psi\prod x_i$, and let $V\subset H^4(X_\psi,\Q)$ be the rank-five block invariant under the Dwork group, with Hodge numbers $(1,1,1,1,1)$. For a very general fibre $V$ contains no Hodge class. We give numerical evidence, to 35--60 digits, that $V$ contains a rational Hodge class exactly at the three parameters $w=\psi^{-6}\in\{(3/5)^6,\,-(3/4)^6,\,-1/80^3\}$ where Guillera-type Ramanujan series for $1/\pi^2$ exist. At the rational fibre $\sum x_i^6=10\prod x_i$ ($\psi=5/3$) we write the class explicitly, $v=\gamma_1-15\gamma_2+6\gamma_3+\gamma_4$ with $v^2=114=6\cdot 19$, in a rational basis of vanishing-type cycles. We reduce its existence to two explicit identities between $\pi$ and the Taylor coefficients of a $\Gamma$-normalised hypergeometric series, of which the Almkvist--Guillera series is one component. Through the spin isomorphism $V\otimes\varepsilon\cong\Lambda^2_0U$ with the Almkvist--van Straten--Zudilin Calabi--Yau operator, the class corresponds to an integral endomorphism $\varphi$ of the weight-three Hodge structure with $\varphi^2=19$, i.e.\ to \emph{real multiplication} by $\Z[\sqrt{19}]$, not to a rational splitting. This distinguishes these points from the split ``Hodge points'' recently certified by Gaiur--Golyshev--Kerr--Pichon-Pharabod. The Euler factors agree with the Asai structure conjectured by Demb\'el\'e--Panchishkin--Voight--Zudilin. We also record negative results for several natural constructions of an algebraic cycle. The Hodge conjecture predicts a surface on $\sum x_i^6=10\prod x_i$ with class $v$; we do not find one.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+The Dwork pencil
+\[
+X_\psi:\ x_0^6+\dots+x_5^6-6\psi\,x_0x_1\cdots x_5=0\subset\mathbb{P}^5
+\]
+is a one-parameter family of Calabi--Yau fourfolds. Its middle cohomology splits under the Dwork group $G\cong(\mu_6)^6_{\prod=1}/\mu_6$ of order $6^4$. All Hodge classes in the non-invariant part are known to be algebraic on every smooth fibre (via explicit cycles and Fano quotient arguments). The $G$-invariant part $V=H^4(X_\psi,\Q)^G$ has rank $5$ and Hodge numbers $(1,1,1,1,1)$; it is the variation of Hodge structure of the hypergeometric operator with $\alpha=(\tfrac16,\tfrac13,\tfrac12,\tfrac23,\tfrac56)$, $\beta=(1,\dots,1)$, with holomorphic period $\sum_n \frac{(6n)!}{n!^6}\,(6\psi)^{-6n}$. Its monodromy is Zariski dense in $SO(V)$ (Beukers--Heckman), so the Hodge classes in $V$ are atypical: they occur on a countable set of fibres, and whether they are algebraic is a genuinely open instance of the Hodge conjecture.
+
+Throughout we put $w=\psi^{-6}$; then $\frac{(6n)!}{n!^6}(6\psi)^{-6n}=\frac{(6n)!}{n!^6}(w/6^6)^n$, and $w$ is the usual hypergeometric parameter.
+
+\begin{observation}[\S\ref{sec:numerics}]\label{obs:main}
+For $w\in\{(3/5)^6,\ -(3/4)^6,\ -1/80^3\}$ the block $V(X_w)$ contains a nonzero rational Hodge class. Near these points (perturbing $w$ by $1\%$, and at $w=-(2/3)^6$) there is none. The checks were done at 60 digits, and rationality was confirmed by PSLQ.
+\end{observation}
+
+These three values of $w$ are exactly the parameters of the Ramanujan--Guillera series for $1/\pi^2$ attached to $\frac{(6n)!}{n!^6}$. The first is the Almkvist--Guillera formula \cite{AG}
+\[
+\sum_{n\ge 0}\frac{(6n)!}{n!^6}\,\frac{532n^2+126n+9}{10^{6n}}=\frac{375}{4\pi^2}.
+\]
+The first parameter corresponds to the rational fibre $\psi=5/3$:
+\[
+X:\quad x_0^6+x_1^6+\dots+x_5^6=10\,x_0x_1x_2x_3x_4x_5 .
+\]
+
+\begin{observation}[\S\ref{sec:basis}, \S\ref{sec:numerics}]\label{obs:v}
+In the rational basis $\gamma_0,\dots,\gamma_5$ of \S\ref{sec:basis} (with $\sum\gamma_j=0$), the class
+\[
+v=\gamma_1-15\gamma_2+6\gamma_3+\gamma_4,\qquad v\cdot v=114=6\cdot 19,
+\]
+is a Hodge class on $X$: $\int_v\Omega=\int_v\nabla\Omega=0$ to $10^{-35}$, while $\int_v\nabla^2\Omega\approx 4.07$. Moreover the $(2,2)$-form $\eta=(532\theta^2+126\theta+9)\Omega$, $\theta=w\,d/dw$, has periods $\int_{\gamma_j}\eta=\frac{750}{4\pi^2}(Sv)_j$ for all $j$ (to $10^{-33}$), where $S$ is the intersection form.
+\end{observation}
+
+\subsection*{Relation to the literature; what is new}
+\begin{itemize}
+\item \emph{Arithmetic.} Demb\'el\'e, Panchishkin, Voight and Zudilin \cite{DPVZ} list these three points (Table~2, rows 11--13) among the specialisations of hypergeometric motives whose $L$-function they conjecture to be $L(\chi,s-2)$ times the Asai $L$-function of a Hilbert modular form of weight $(2,4)$. For $w=(3/5)^6$ the field is $\Q(\sqrt{19})$ (discriminant $76$, level $(8)$), and for $w=-(3/4)^6$ it is $\Q(\sqrt{193})$. Our Euler factors (\S\ref{sec:arith}) agree with this. The Asai structure is therefore \emph{not} new. The extra Tate class it predicts is the $\ell$-adic shadow of the Hodge class found here.
+\item \emph{Mechanism.} Gaiur, Golyshev, Kerr and Pichon-Pharabod \cite{GGKP} prove that a number of fourth-order Calabi--Yau operators have fibres where the variation \emph{splits} rationally. They point out that such a splitting produces an extra Hodge class in the five-dimensional $\Lambda^2_0$, and they relate this to Ramanujan-type formulas for $1/\pi^2$. Our points fit this philosophy, but they are of a different type. The weight-three structure $U$ with $\Lambda^2_0U\cong V\otimes\varepsilon$ does not split over $\Q$; instead it has real multiplication by $\Z[\sqrt{19}]$ (Proposition~\ref{prop:rm}). The methods of \cite{GGKP} produce endomorphisms $T$ with $T^2=1$ and do not apply directly (\S\ref{sec:rm}).
+\item \emph{New here (to our knowledge).} Explicit rational Hodge classes in $V$ for the sextic family at all three Guillera points; the explicit integral RM matrix; a two-identity criterion (Proposition~\ref{prop:two}); and negative results for natural cycle constructions (\S\ref{sec:cycles}).
+\end{itemize}
+Nothing here is proved rigorously. The Hodge classes are numerical, at 35--60 digits, and so are the identifications. We state precisely what would turn them into theorems (Problems~\ref{prob:identities} and \ref{prob:cycle}).
+
+\section{A rational basis for the invariant periods}\label{sec:basis}
+
+For $|\psi|<1$, Mellin--Barnes continuation (as for the quintic in \cite{CdGP}) gives the periods of the holomorphic form over the cycles $\gamma_j=A^j\gamma_0$, where $A:x_0\mapsto\zeta_6x_0$:
+\[
+Q_j(\psi)=\sum_{m\ge1,\ 6\nmid m} b_m\,(\zeta_{12}^{2j+1}\psi)^m,\qquad b_m=\frac{\Gamma(m/6)\,6^m}{\Gamma(m)\,\Gamma(1-m/6)^5},\qquad j=0,\dots,5 .
+\]
+We have $\sum_jQ_j=0$. The odd twelfth roots of unity are forced by the even degree; the naive choice $\zeta_6^j$ fails the checks below.
+
+\begin{lemma}[numerical]\label{lem:basis}
+The $\Q$-span of $\gamma_0,\dots,\gamma_5$ is a rational structure on $V$:
+\begin{enumerate}
+\item at the conifold $\psi=1$ the vanishing cycle is $\gamma_3-\gamma_2$;
+\item the Fermat character class $\sum(-1)^j\gamma_j$ has a double zero at $\psi=0$;
+\item the monodromy at the point of maximal unipotent monodromy $w=0$, computed by analytic continuation, is an integral matrix in this basis (to $5\cdot10^{-11}$);
+\item the invariant form, normalised by $\delta\cdot\delta=2$ for the vanishing cycle, is integral with signature $(3,2)$ and determinant $216$:
+\[
+S(\gamma_i,\gamma_j)=s_{j-i},\qquad (s_0,\dots,s_5)=(0,-1,4,-6,4,-1).
+\]
+\end{enumerate}
+\end{lemma}
+
+A rigorous proof of the lemma is standard. It goes by writing $Q_j$ as residue sums of the Mellin--Barnes integral and identifying $\gamma_0$ with a torus-type cycle. We do not carry it out here.
+
+\section{The Hodge condition as two identities}\label{sec:two}
+
+A class $u\in V_\Q$ is Hodge at $w$ iff $u\perp F^3=\langle\Omega,\nabla\Omega\rangle$, i.e.\ iff the period $\int_u\Omega$ has a double zero there. Put
+\[
+y(w,x)=\sum_{n\ge0}\frac{\Gamma(6(n+x)+1)}{\Gamma(n+x+1)^6}\Bigl(\frac{w}{6^6}\Bigr)^{n+x},\qquad
+y(w,x)=\sum_k c_k(w)\,x^k .
+\]
+The $\Gamma$-normalisation makes the periods over rational cycles equal to $\Q$-linear combinations of $(i\pi)^{-k}c_k$. The change of basis is an explicit rational $5\times5$ matrix, with no $\zeta(3)$ appearing; it was identified to 25 digits and can be proved by Mellin--Barnes. Odd and even $k$ decouple. For $w<0$ the factor $e^{i\pi x}$ is absorbed by a rational change of basis.
+
+\begin{proposition}\label{prop:two}
+Assume the rational structure of Lemma~\ref{lem:basis} and the change of basis above. Then $V(X_w)$ contains a rational Hodge class iff there is $(\ell_0:\ell_2:\ell_4)\in\mathbb{P}^2(\Q)$ with
+\[
+\ell_0\,c_0(f)-\frac{\ell_2}{\pi^2}\,c_2(f)+\frac{\ell_4}{\pi^4}\,c_4(f)=0\qquad\text{for } f=y\ \text{and}\ f=\theta y .
+\]
+(The odd part gives a nondegenerate $2\times2$ system at all three points, so the class is even.)
+\end{proposition}
+
+For $\psi=5/3$ the triple is $(56:19:3)$. The prime $19$ of the real multiplication appears in it. In this form the Almkvist--Guillera series is the normalisation: it computes $\eta$ along one cycle, and it does not imply the two identities.
+
+\begin{remark}
+The $1/\pi^2$ series has been proved, including a formal Lean proof \cite{ROW12}. That proof writes the series as an integral of the Hadamard square of ${}_3F_2(\tfrac16,\tfrac12,\tfrac56)$ and evaluates a boundary residue at the CM point $u=27/125$, where the curve has $j=8000$ and CM by $\Q(\sqrt{-2})$. Deforming that proof in $x$ reproduces $c_0$ and $c_1$. At $x^2$ it misses a rational boundary term ($-125$), and at $x^3$ and $x^4$ it misses transcendental ones. Moreover, other CM points do not carry Hodge classes (\S\ref{sec:arith}). So the CM point explains the $1/\pi^2$ series but not the Hodge class.
+\end{remark}
+
+\section{Numerical results}\label{sec:numerics}
+\begin{table}[h]
+\centering
+\begin{tabular}{llll}
+\toprule
+$w$ & $\psi$ & kernel $(\ell_0:\ell_2:\ell_4)$ & field of RM \\
+\midrule
+$(3/5)^6$ & $5/3$ & $(56:19:3)$ & $\Q(\sqrt{19})$\\
+$-(3/4)^6$ & $\frac43\zeta_{12}$ & $(313:140:24)$ & $\Q(\sqrt{193})$ \cite{DPVZ}\\
+$-1/80^3$ & --- & $(3689:300:24)$ & ?\\
+\midrule
+$-(3/4)^6\cdot1.01$, $-(2/3)^6$, $-80^{-3}\cdot1.01$ & & irrational (no class) & \\
+\bottomrule
+\end{tabular}
+\caption{The kernel of Proposition~\ref{prop:two}, computed at 60 digits; rationality checked by PSLQ with coefficient bound $10^8$.}
+\end{table}
+
+\noindent\emph{The fibre $\psi=5/3$.} Two independent integration schemes agree: series plus RK4 continuation, and mpmath \texttt{odefun} at 40 digits along a different path. Their common Hodge line in $V_\R$ is spanned by $v=(0,1,-15,6,1)$ in the basis $\gamma_0,\dots,\gamma_4$. The residual is $10^{-35}$ against periods of size $\sim10^2$.
+
+\noindent\emph{Searches.} No other rational Hodge class of height $\le60$ was found for $|\psi|\le0.97$ or $10^{-4}\le|w|\le0.95$. Among rational $w=a/b$ with $|a|,b\le80$, and among $\psi=r/s$ with $r,s\le30$, the arithmetic signature of \S\ref{sec:arith} occurs only at $\psi=5/3$. The other two Guillera points have large height and $w<0$.
+
+\noindent\emph{Rigidity.} The class $v$ does not appear to deform in the full space of sextic fourfolds. The second-order cone of its Hodge locus in the $120$-dimensional $G$-equivariant tangent space has components of dimension $\lesssim36$. At all $19$ tested general points of the cone there is a third-order obstruction, and along each single monomial direction there is a fifth-order obstruction. This is numerical evidence only.
+
+\section{Arithmetic}\label{sec:arith}
+Using PARI's \texttt{hgminit([2,3,6],[1,1,1,1,1])} at $z=\psi^6$ (we checked at $p=13$, by counting points on $X/G$, that this equals the trace on $V$ with no twist), the Euler factors of $V$ at $w=(3/5)^6$ behave as follows for $11\le p\le 89$:
+\begin{itemize}
+\item $p$ split in $\Q(\sqrt{19})$: $(1-p^2T)\cdot(\text{irreducible quartic})$;
+\item $p$ inert in $\Q(\sqrt{19})$: $(1-p^2T)^2(1+p^2T)\cdot(\text{quadratic})$.
+\end{itemize}
+One root $\pm p^2$ is automatic, since a Frobenius in $O(5)$ always has an eigenvalue $\pm1$. The signature of these points is the \emph{three} roots $\pm p^2$ at inert primes. For $p\le200$ this happens at $23$ of $41$ primes for $\psi=5/3$. At other CM-type points ($j=54000,-3375,-32768$) and at generic controls it happens at only $2$--$5$ primes. The pattern is exactly that of $\chi\oplus\mathrm{As}(\pi)$, with $\pi$ a Hilbert modular form over $\Q(\sqrt{19})$ of weight $(2,4)$, as in \cite{DPVZ}. It is consistent with $v$ being a Tate class over $\Q$, or over $\Q(\sqrt{19})$ with character $\chi_{19}$. In the latter case a cycle would be of the form $S-S^\sigma$ over $\Q(\sqrt{19})$.
+
+\section{Spin lift and real multiplication}\label{sec:rm}
+Since $\mathfrak{so}_5\cong\mathfrak{sp}_4$, there is a weight-three variation $U$ of Calabi--Yau type with $V\otimes\varepsilon\cong\Lambda^2_0U$, where $\varepsilon$ is a quadratic character. Up to a scalar factor and a change of variable, $U$ is the Almkvist--van Straten--Zudilin operator (their \#20) \cite{AvSZ}. Its holomorphic solution is $(1-w)^{3/4}$ times the pull-back of the Hadamard product $f_{1/6}\star f_{1/3}$ under $x=(s-1)/(s+1)$, $s=\sqrt{1-w}$; this was checked exactly to order $w^{39}$. At $w=(3/5)^6$ one gets $s=28\sqrt{19}/125$ and $x_0=(s-1)/(s+1)\in\Q(\sqrt{19})$, with $x_0x_0^\sigma=1$.
+
+A Hodge class in $\Lambda^2_0U$ is the same as a Hodge endomorphism $\varphi$ of $U$, self-adjoint for the symplectic form, with $\varphi^2=q(v)$ up to scaling. It is either a rational splitting ($q$ a square) or real multiplication ($q$ not a square).
+
+\begin{proposition}[numerical, 65 digits]\label{prop:rm}
+Take the lattice $\langle e, M_1e, M_1^2e, M_0M_1e\rangle$, where $e$ is the holomorphic period and $M_0,M_1$ are the local monodromies at $x=0$ and $x=1$. On it the monodromy is integral. At $x_0$ the integral matrix
+\[
+\varphi=\begin{pmatrix}5&1&0&-1\\54&7&6&-12\\12&10&5&-11\\60&12&6&-17\end{pmatrix},\qquad \varphi^2=19,
+\]
+is self-adjoint for the polarisation. The period vector is an eigenvector of $\varphi$ with eigenvalue $-\sqrt{19}$, with residual $6\cdot10^{-65}$. Thus $U_{x_0}$ has real multiplication by $\Z[\sqrt{19}]$ and $F^3\subset$ the $(-\sqrt{19})$-eigenspace. At a nearby control point only the polarisation survives.
+\end{proposition}
+
+$U_{x_0}$ is irreducible over $\Q$. A rational splitting $2+2$ would give two independent Hodge classes in $\Lambda^2_0U$, but the kernel is one-dimensional, and at split primes the quartic factor is irreducible. The construction in \cite[App.~A]{GGKP} uses involutions $t\mapsto1/(\alpha\beta t)$ of Hadamard bases, and it would give real multiplication when $\alpha\beta$ is not a square. But it needs $t_0^2\in\Q$, whereas here $x_0^2\notin\Q$. The only M\"obius $\Q$-involution fixing $x_0$ does not preserve the singular points $\{0,\pm1,\infty\}$. The symmetries of the two elliptic families ($x\mapsto 1/x$, and a $3$-isogeny of Fricke type) give real multiplication by $\sqrt3$, but only at the singular points $x=\pm1$.
+
+\section{Searching for a cycle}\label{sec:cycles}
+By the Hodge conjecture there should be an algebraic $2$-cycle on $X$, with rational coefficients, whose class is $v$. Since $v$ is $G$-invariant, the cycle can be sought on $X/G$, or $G$-averaged. We tried the following and found nothing:
+\begin{enumerate}
+\item surfaces existing on every fibre ($3+3$ splittings, toric surfaces, complete-intersection sections). These cannot carry $V$;
+\item planes: $46\,858$ planes spanned by integral eigenspaces of elements of $G\rtimes S_6$, all $9631$ classes, tested over $\mathbb{F}_{1801}$ and $\mathbb{F}_{2161}$. None lies on $X$. The positive control $\psi=0$ finds $12$ planes;
+\item correspondences on the Hadamard threefold induced by isogenies of fibres, $E_1(t)\sim_aE_1(t')$ and $E_2(x/t)\sim_bE_2(x/t')$ together with crossed versions, for $a,b\le60$ (including $19,38,57$). They give no component at $x_0$;
+\item the CM mechanism: graphs of $\sqrt{-2}$ on $E_u\times E_u$, $j(E_u)=8000$, pushed forward. The same construction at other CM points would produce Tate classes, and none are seen;
+\item the $3+3$ Hesse fibration $X\dashrightarrow$ (pairs of plane cubics). The isogeny curves $\Phi_d(j_H(\mu),j_H(\mu'))=0$ for prime $d\le47$ do not split over the base at $t=\psi^2=25/9$. Composite $d$ were not tested.
+\end{enumerate}
+
+\section{Open problems}
+\begin{enumerate}
+\item\label{prob:identities} Prove the two identities of Proposition~\ref{prop:two} at $w=(3/5)^6$. This would prove rigorously that a Hodge class exists. A natural route is an analogue of \cite[Prop.~2.3]{GGKP} at the level of $V$, where the splitting $\Q v\oplus v^\perp$ \emph{is} rational: a two-parameter extension of the sextic with two Hodge divisors through the point.
+\item\label{prob:cycle} Find an algebraic surface on $\sum x_i^6=10\prod x_i$ with class $v$. This is the Hodge conjecture for this fibre. The real multiplication suggests a correspondence over $\Q(\sqrt{19})$, possibly related to Hilbert modular surfaces for $\Q(\sqrt{19})$.
+\item Determine the real multiplication field at $w=-1/80^3$, and check whether every Guillera point of every $\Lambda^2$-type hypergeometric family is of split or RM type.
+\end{enumerate}
+
+\subsection*{Reproducibility}
+Scripts are in the repository \texttt{verification/missing-lemma/} and \texttt{verification/missing-lemma/cycle/}: \texttt{verify\_point.py}, \texttt{intersection\_form.py}, \texttt{hodge\_point\_test.py}, \texttt{rm\_phi\_exact.py}, \texttt{frobenius\_5\_3.gp}, \texttt{isog\_corr.gp}, \texttt{split33.gp}, \texttt{planes\_inv.py}.
+
+\begin{thebibliography}{99}
+\bibitem{AG} G.~Almkvist, J.~Guillera, \emph{Ramanujan-like series for $1/\pi^2$ and string theory}, Exp.\ Math.\ 21 (2012); arXiv:1009.5202.
+\bibitem{AvSZ} G.~Almkvist, D.~van Straten, W.~Zudilin, \emph{Generalizations of Clausen's formula and algebraic transformations of Calabi--Yau differential equations}, Proc.\ Edinburgh Math.\ Soc.\ 54 (2011).
+\bibitem{CdGP} P.~Candelas, X.~de la Ossa, P.~Green, L.~Parkes, \emph{A pair of Calabi--Yau manifolds as an exactly soluble superconformal theory}, Nucl.\ Phys.\ B 359 (1991).
+\bibitem{DPVZ} L.~Demb\'el\'e, A.~Panchishkin, J.~Voight, W.~Zudilin, \emph{Special hypergeometric motives and their $L$-functions: Asai recognition}, Exp.\ Math.\ 31 (2022); arXiv:1906.07384.
+\bibitem{GGKP} Gaiur, Golyshev, Kerr, Pichon-Pharabod, \emph{Hodge points from two-parameter Calabi--Yau motives}, arXiv:2612.08930.
+\bibitem{ROW12} \emph{pi2-lean}: a Lean~4 formalisation of the Almkvist--Guillera series, github.com/NERV-WMY/pi2-lean (2026), unrefereed.
+\end{thebibliography}
+\end{document}
