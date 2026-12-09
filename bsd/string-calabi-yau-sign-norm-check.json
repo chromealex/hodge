@@ -1,0 +1,15 @@
+{
+  "status": "PASS_EXACT_SIGN_NORM_MODEL",
+  "checks": 31306,
+  "groupOrder": 4,
+  "h1InvariantRank": 0,
+  "h2DiagonalRank": 3,
+  "h2CrossRank": 12,
+  "pic0Norm": 0,
+  "crossHomNorm": 0,
+  "geometricInvariantExponentUpper": 4,
+  "algebraicInvariantExponentUpper": 4,
+  "upstairsInvariantExponentUpper": 16,
+  "quotientExponentUpper": 64,
+  "scope": "Exact sign action and coefficient-module checks, not a computation of the arithmetic Brauer group or Sha."
+}

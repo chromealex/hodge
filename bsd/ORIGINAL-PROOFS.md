@@ -6753,3 +6753,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-02 — pairwise local charge defect and Cassels–Tate
 
 **Status:** exact minimized lcm of local twisted-bundle ranks equals order of CT value; unique concentrated lift has exact quotient period k; global numerical lattice index divisible by k*m. Classical Brauer–Manin and BHN inputs, specialized categorical deductions novelty unverified. Exact phase-model and published nonzero 571a1 fixture local replay PASS; no E34 pairing newly computed, no uniform bound or BSD proof. [Proof and handoff](theory-string-02-pairwise-charge-defect.md).
+
+
+---
+
+## BSD-STRING-03 — even-sign Calabi–Yau quotient and explicit Brauer exponent
+
+**Status:** 64 kills Br(X)/Br_0(X) for a smooth projective model of E^3/(even sign changes); odd Sha classes cannot be realized by pullback from this model. Classical Picard/Kummer/transfer tools; conservative specialized exponent not claimed sharp or unprecedented. Exact sign-model checks PASS. No arithmetic tadpole identity or realization of arbitrary Sha classes proved; no new primary closure or BSD proof. [Proof and handoff](theory-string-03-calabi-yau-charge-obstruction.md).
