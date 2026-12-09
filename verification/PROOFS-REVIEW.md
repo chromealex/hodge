@@ -1909,6 +1909,39 @@ DC 30/30, FC 15/15).
   - The final "mass gap in a.e. pure phase" is conditional on Theorem 3 + Theorem A, both checked earlier.
 - **QM-4:** trivial contrapositive. **QM-5/6:** literature remarks, no claims.
 
+## ML-10: algebraic cycle S₁ for v on X_{5/3} (missing-lemma/cycle, main 99e4c62), review 2026-12-09
+
+**Verdict: CORRECT. Modulo one finite numerical step (below), V(X_{5/3}) contains a nonzero algebraic class.** Hence the Hodge conjecture holds for the Hodge class in V on Σx⁶ = 10Πx.
+
+1. **Exact identities: confirmed with my own code** (`proofs-review/ml10_S1_check.py`, sympy, from the table in CYCLE-FOUND.md): Σuᵢ = 1 and Πuᵢ = 10⁻⁶ hold identically. The rank of d log u is 2, so S₁ is a surface.
+2. **T is a cycle and h²·T = 0: correct.**
+   - At r = 0.1: |1−s|² ≥ 0.36 > 4c/r⁴ = 0.04, so the roots do not collide.
+   - T lies in the torus (all yᵢ ≠ 0), so it is disjoint from {x₀ = x₁ = 0}, which represents h².
+   - G acts freely on the torus part of X, so the intersection on X is |G|·(S₁·T).
+3. **H⁴(X,Q)^G = Qh² ⊕ V (rank 1 + 5): standard** (invariant Jacobian ring (Πx)^k, k = 0..4).
+   - Then [S̃₁]·T̃ = w·T̃ ≠ 0 ⇒ w ≠ 0.
+   - **Strengthening:** the claim "the V-component is exactly v" needs **no** numerics. V has Hodge numbers (1,1,1,1,1), so dim_C(V_C ∩ H^{2,2}) = 1, and the rational Hodge classes in V form a Q-space of dimension ≤ 1.
+   - So the rational algebraic w spans Hdg(V), and v (if it is a Hodge class, as found numerically) is proportional to w.
+   - Galois conjugates play no role: w is rational.
+4. **Intersection index: recomputed by my own method, not random Newton starts** (`ml10_S1_check.py`, `ml10_completeness.py`).
+   - The uᵢ are monomials in the units f = (t, t−1, t−τ, τ, τ−1). So |u_k| = r (k ∈ I) is a **linear** system in log|f| ∈ R⁵ and gives a line ℓ(s).
+   - A point of the line is realisable iff the triangles (|t|,|t−1|,1) and (|τ|,|τ−1|,1) exist and |t−τ| equals one of the two values.
+   - This reduces S₁ ∩ T to the roots of two functions of one variable, g_±(s).
+   - Results:
+     - For all 30 choices (i₀,i₅) and r = 0.08, 0.1, 0.13 there are exactly 2 roots (a conjugate pair of points). The small-root condition holds for exactly one pair. Both points have the same local sign, so the sum is **±2 in the parameter plane** (= ±2/deg on the image).
+     - **The branch's ±1 is reproduced**, with the two parameter points having the same image.
+   - The local signs are det[T_S (complex orientation), i·e_k] in coordinates w = log u_I. Transversality: det ≠ 0.
+5. **Closure of S₁:** no extra points in the torus. The order vectors of u along all 10 boundary divisors of M̄_{0,5} are nonzero, and no two are negatively proportional (checked). So no boundary stratum maps into Z°, and S̄₁ ∩ Z° = image of M_{0,5}.
+
+**What remains not fully rigorous.** In the 1-D problem the realisability interval is **compact and explicit** for most (i₀,i₅), e.g. (0,2): s ∈ [−1.63, 1.63].
+- The roots were found by a scan with step 4·10⁻⁷ (8·10⁶ points): 2 sign changes, and no near-zero minima of |g| without a sign change.
+- For a fully rigorous proof, one interval computation (mpmath.iv) on this one segment for one choice of (i₀,i₅) is enough. The 30 choices are only for control.
+- This is a finite, elementary step. It is much stronger than "random Newton starts".
+
+**Not checked / not needed:**
+- "S₁ exists only at ψ = 5/3": the branch checks this only at sample values of c. The conclusion does not need it.
+- Literature: a quick search found no such cycle. Prior art for the explicit cycle is not established. The arithmetic (DPVZ Asai) and the 1/π² link (Almkvist–Guillera) are known; the cycle itself is apparently new.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -1918,6 +1951,7 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-09: ML-10 cycle S1 at psi=5/3 CORRECT (exact identities, index +-2 in parameter plane by own reduction to a 1-D problem, closure without boundary points in the torus); V-component proportional to v automatically (h^{2,2}(V)=1). Missing: one interval computation on a compact segment.
 - 2026-12-09: YM QM-0..4 (a1e8c49) CORRECT, standard (Knabe/RK); theta_n and the operator inequality checked (ym_qm2_check.py).
 - 2026-12-09: YM PHYS-1..6 (2776d9a) all CORRECT, standard/classical; PHYS-6 checked numerically (ym_phys6_check.py); caveat PHYS-6(b) zero-mode conditioning. No progress on the gap.
 - 2026-12-09: quintic6 Q6-1/Q6-2 CORRECT; own recount of PFT 912 + LV 1872 (quintic6_check.py, lv_d5_own.py); fix citation for HC on A^N (Hdg=Lef, Murty/Milne instead of Moonen-Zarhin). Quintic sixfolds 9904/9904.
