@@ -48,3 +48,19 @@ info: Atlas/Basic.lean:325:0: 'Atlas.persistent_iff' depends on axioms: [propext
 trace: .> LEAN_PATH=/home/user/hodge/lean/.lake/packages/Cli/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/batteries/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/Qq/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/aesop/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/plausible/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/user/hodge/lean/.lake/build/lib/lean /tmp/leantc/lean-4.36.0-linux/bin/lean /home/user/hodge/lean/Atlas.lean -o /home/user/hodge/lean/.lake/build/lib/lean/Atlas.olean -i /home/user/hodge/lean/.lake/build/lib/lean/Atlas.ilean -c /home/user/hodge/lean/.lake/build/ir/Atlas.c --setup /home/user/hodge/lean/.lake/build/ir/Atlas.setup.json --json
 'Atlas.atlas_count' depends on axioms: [propext, Classical.choice, Quot.sound, all_valid, decA_encV_all, encV_decA_all, encV_lt_all (native_decide)]
 ```
+
+## Sextic atlas (2026-12-09)
+
+`lake build Atlas`: success in 21 min (cloud, one core), no `sorry`.
+```
+info: Atlas/Sextic.lean:448:0: 'Sextic.sextic_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sextic.all_valid._native.native_decide.ax_1_1,
+ Sextic.decA_encV_all._native.native_decide.ax_1_1,
+ Sextic.encV_decA_all._native.native_decide.ax_1_1,
+ Sextic.encV_lt_all._native.native_decide.ax_1_1,
+ Sextic.midChars_ok._native.native_decide.ax_1_1,
+ Sextic.sizes._native.native_decide.ax_1_1]
+info: Atlas/Sextic.lean:449:0: 'Sextic.persistent_iff' depends on axioms: [propext,
+```

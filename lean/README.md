@@ -92,6 +92,21 @@ of Theorem 3.1 (Kloosterman's theorem, spreading) is not formalised.
 No axioms besides Lean's standard ones and the `native_decide` certificates; the whole check
 takes ~17 min on one core.
 
+## Sextic sixfolds (`Atlas/Sextic.lean`)
+
+Same definitions with `d = 6` (`(ℤ/6)⁸`, type `(3,3)` ⇔ `∑ aᵢ = 24`, units `{1, 5}`).
+For each of the 771 components of `verification/diagonal/data/components_d6_n8.pkl.gz`:
+
+* `persistent_iff` — persistence equals a certified finite check.  Certificate: BFS tree +
+  closure for `L` (so `E = L`), coset representatives `R` with `x = R[k] + E[w]` for each of the
+  38165 middle characters, and for each representative a full purity check of its coset or
+  a witness of impurity (`pure_add`: purity is constant on cosets);
+* `sextic_count` — the number of persistent characters equals the recorded one on every
+  component, `2793771` in total.
+
+The cover of these classes (QB, QS, J3, JF, PFT, CI, LV/KN/CU/DC/FC, FH, FP, JW, CR) is not
+formalised; it mixes ten geometric criteria.
+
 ## Build
 
 ```
