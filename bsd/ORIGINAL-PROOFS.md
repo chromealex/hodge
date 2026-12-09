@@ -5384,3 +5384,66 @@ Cross-check (`lcheck.py`): for the 7 rows with `#Sha(E/K)=4` and 3 random rows, 
 ## Reproduce
 Download Cremona's `allbsd/allbsd.00000-09999` and `allgens/allgens.00000-09999` from github.com/JohnCremona/ecdata into `DATA/`, `pip install cypari2`, then
 `python3 pairs_by_j.py 5000 > p.txt` (plus `pairs_by_twist.py 5000`, union = `pairs.txt`), `python3 census.py pairs.txt 0 4000 > census.txt` (~40 s).
+
+
+---
+
+## Global Euler-system norm obstruction — scope audit, no novelty claim
+
+# BSD — cyclotomic norm obstruction for a point-valued rank-two construction
+
+Continuation after 55b4db994f76580a3a09b81484fea254ccb55be3, in response to the owner's request to stop presenting reformulations and finite prime tests as progress on finiteness of Sha(E34/Q). Branch snapshot for integration: f7c314721a1eb4029a9c07383977dfe546149ba4. The argument below rules out a specific proposed integral Euler-system construction from ordinary rational points. It does NOT prove finiteness, eliminate an exceptional prime, or supply an actual new Euler system. The rank-two obstruction is a deduction from established universal norm theory, not a claim of mathematical priority.
+
+## 1. Source audit and change of direction
+
+* Kataoka–Sano, On Euler systems for motives and Heegner points, JAMR 2 (2024), 154–208, https://arxiv.org/abs/2203.08342 ; actual abstract and indexed introduction (basic rank definition, Theorem 1.5) read 2026-12-09. The basic rank is rank_A of the direct sum of H^0(K_v,T^*(1)) over infinite places. For the self-dual Tate module of an elliptic curve over Q it is one, from the plus eigenspace of complex conjugation (the two eigenvalues are +1,-1 since its determinant is -1). Over an imaginary quadratic field it is two. It is not the Mordell–Weil rank. Their Heegner point construction is under Heegner/main-conjecture hypotheses and is not an unconditional rank-two rational-curve Sha bound. In particular E34 has bad prime 2 ramified in Q(i), so the stated all-split Heegner hypothesis in that specialization fails. No assertion about more general Heegner hypotheses is made.
+* Castella, Generalised Kato classes on CM elliptic curves of rank 2, https://arxiv.org/abs/2204.09608 ; actual abstract read. For good ordinary p>=5 his nonzero class implies rational Selmer dimension two; it is a p-adic construction. For rank two, finite p-primary Sha follows from that dimension bound. No uniform nonvanishing or integral unit bound follows merely from the theorem. It does not cover inert supersingular primes.
+* Mazur–Rubin, Elliptic curves and class field theory, ICM 2002, https://arxiv.org/abs/math/0304235 ; abstract and indexed text of Section 3, Definition 3 and Theorem 4 read. Universal norms in the cyclotomic direction vanish rationally when Mordell–Weil ranks are bounded. This is prior art for the central obstruction here.
+* Rohrlich, On L-functions of elliptic curves and cyclotomic towers, Invent. Math. 75 (1984), 409–423; Kato, p-adic Hodge theory and values of zeta functions of modular forms, Astérisque 295 (2004). The statement used is that Mordell–Weil rank over the cyclotomic Z_p-extension of Q stabilizes, including good supersingular p. The indexed account in Darmon–Tian https://www.math.mcgill.ca/darmon/pub/Articles/Research/47.Tian/paper.pdf#page=2 , Theorem 1.2 and explanatory paragraph, gives the character-by-character implication from nonzero twisted central value to zero Mordell–Weil component. Ulmer, https://math.arizona.edu/~ulmer/research/papers/2004.pdf#page=21 , gives the same statement for good primes. We cite these established results rather than reconstruct their proofs.
+* Chinta, Analytic ranks of elliptic curves over cyclotomic fields, J. Reine Angew. Math. 544 (2002), 13–24, DOI 10.1515/crll.2002.021, Theorem 2. A secondary indexed source The Iwasawa mu-invariants of Elliptic Curves over Q, Theorem 5.3, states the uniform-in-p conductor exponent cutoff for p prime to the conductor. The primary full theorem was not independently audited here; the optional uniform-depth refinement below uses the statement as cited. The main norm obstruction needs only stabilization for each p, which is independently established above.
+* Burns–Kurihara–Sano, On derivatives of Kato's Euler system for elliptic curves, J. Math. Soc. Japan 76 (2024), 855–919, https://doi.org/10.2969/jmsj/90699069 ; publisher abstract read, detailed hypothesis audit inherited from theory-rank-two-kato-transversality.md. The generalized Perrin–Riou comparison is conjectural in higher rank; the cited results cannot be interpreted as a known absolute uniform bound.
+No external PDF was opened as a document in this stage. No independent proof of these published theorems, no claim of novelty for the basic rank or universal norm vanishing. No exhaustive literature priority audit.
+
+## 2. Stabilization of the integral point lattice, not just its rational span
+
+Let E=E34:y^2=x^3-1156x. Fix any good p>=5 and let Q_n be the degree p^n layer in the cyclotomic Z_p-extension of Q. Put L_n=E(Q_n) tensor_Z Z_p. These are finitely generated free Z_p-modules. Indeed E(Q)[p]=0 by the known odd-torsion certificate in this project. A nonzero F_p representation of a finite p-group has nonzero invariants, so E(Q_n)[p]!=0 would imply E(Q)[p]!=0. Thus there is no p-primary torsion at any layer.
+
+Choose n0 after which the Mordell–Weil ranks are constant by Kato–Rohrlich. For n>=n0, every sigma in Gal(Q_n/Q_n0) acts trivially on E(Q_n) tensor Q: the invariant subspace contains E(Q_n0) tensor Q of the full dimension. For a point P in E(Q_n), sigma P-P is consequently torsion. Let t be the order of E(Q_n)_tors, a p-unit. Then tP is fixed by Gal(Q_n/Q_n0), hence belongs to E(Q_n0). Inverting t in Z_p proves that the natural inclusion identifies L_n0 and L_n exactly, not just up to finite index. Consequently the trace from layer n to layer n0 acts on this identified lattice as multiplication by p^(n-n0). No assumption about finiteness of Sha is involved.
+
+Optional uniformity: using Chinta's conductor bound as stated in the cited secondary source, all characters of exact order p^n in the Z_p-extension for sufficiently large n have nonzero twisted L-value, uniformly in good p. The algebraic implication of Kato–Rohrlich therefore permits n0 depending only on E, not p (one may choose n0 larger than the conductor exponent cutoff). This is a uniform bound on the depth at which rank stabilizes, NOT on its value or on any Sha component. It does not resolve the owner's requested uniform bound on the support of Sha. The obstruction below remains unconditional using possibly p-dependent n0 and does not rely on the optional source.
+
+## 3. Quantitative obstruction for naive exterior products of points
+
+For a fixed positive integer r (in particular r=2) consider any family c_n in the ordinary Z_p exterior power wedge^r L_n satisfying
+    (wedge^r cor_(n+1/n))(c_(n+1))=c_n
+for every n. This is a precise proposed construction, not the general definition of an Euler system over group rings. There is no Euler factor in this transition within the fixed p-power conductor tower.
+
+For n>=n0 the induced map to wedge^r L_n0 is multiplication by p^(r(n-n0)). Thus
+    c_n0 in p^(r(n-n0)) wedge^r L_n0
+for every n. A finite free Z_p-lattice is p-adically separated, so c_n0=0. The same proof at any later layer gives c_n=0 there; norm compatibility gives zero at earlier layers. This is the ordinary exterior-power analogue of the classical universal norm vanishing. It is uniform in the sense that it applies for every good p; it supplies no Sha bound.
+
+One can quantify the denominator cost of trying to avoid the result. Suppose c_n lies in p^(-b_n) wedge^r L_n with b_n>=0 (in the rational exterior space) and is norm compatible with c_n0!=0. Define v as the content valuation of c_n0 relative to the free wedge lattice, possibly negative. Then
+    b_n >= r(n-n0)-v.
+In particular a fixed nonzero integer denominator cannot repair the construction. The linear rate is exact for an ordinary exterior product of a fixed primitive vector rescaled by the inverse of the norm factor. We have not excluded group-ring exterior bidual constructions, higher motivic classes, derived norm relations or non-Selmer classes. Confusing the ordinary exterior power with a group-ring exterior bidual would be a mathematical error.
+
+## 4. A sharper stopping rule for globally Selmer-valued attempts
+
+Define S_n=Sel(Q_n,T_p E), the integral compact classical Selmer module with the usual Kummer local conditions. The standard inverse-limit Kummer exact sequence is
+    0 -> L_n -> S_n -> T_p Sha(E/Q_n) -> 0.
+The quotient is the Tate module of the p-primary group (a finitely cogenerated torsion group, hence its Tate module is finite free). Since L_n is free and the quotient torsion-free, S_n is finite free. The local Kummer maps commute with corestriction, so norm maps preserve these Selmer lattices and restrict to the trace maps on points.
+
+Suppose a proposed family c_n in wedge^r S_n is integral and norm compatible in the above ordinary exterior-power sense and c_0!=0. Then c_n0!=0. Let v be its content valuation in wedge^r S_n0, a finite nonnegative integer. If Sha(E/Q_n)[p^infinity] is finite for a layer n>=n0, its Tate module is zero and S_n=L_n by the exact sequence. Corestricting c_n to n0 therefore places c_n0 in
+    p^(r(n-n0)) wedge^r L_n0
+    subset p^(r(n-n0)) wedge^r S_n0.
+It follows that
+    n <= n0 + floor(v/r).
+In particular, existence of such a nonzero family would force INFINITE p-primary Sha at every deeper layer, not prove finiteness. This implication does not assume finiteness of base Sha, nor does it assert that such a family actually exists. If finite Sha occurs at arbitrarily deep layers, every such integral norm-compatible family has zero base specialization. This is a quantitative obstruction on a narrowly defined class of constructions.
+
+The deduction cannot be applied directly to genuine Kato classes in relaxed global cohomology: they need not lie in the compact classical Selmer groups at all levels, and group-ring exterior bidual norms require their own integral treatment. It also does not obstruct derived specializations obtained by dividing a zeta element by augmentation factors. Rather, it explains why those extra features matter. The exterior norm computation and content inequality are elementary applications of known stabilization; no new general Euler system theorem or originality is claimed.
+
+## 5. Handoff and decision
+
+The parallel QK-001 contribution at f7c314721a1eb4029a9c07383977dfe546149ba4 reports rank-two examples over quadratic fields by factoring the L-function into two rank-one factors. That is a different case, and its own README explicitly says it does not solve E34 over Q. The numerical Sha orders there are not interval-certified according to its README. This stage preserves that contribution but does not independently replay its census.
+
+This stage closes no primary Sha component and does not meet the owner's requested positive progress criterion; it is a scoped obstruction audit. No synthetic tests or additional prime census were run. The previously announced real central integrals were not committed: their real nonvanishing would not imply mod-p nonvanishing even with all normalizations justified. The determinant/derived Euler-system route still requires an actual construction with a nonzero characteristic-zero realization, control of its integral specialization and the resulting Selmer bound without assuming finite Sha. No such object was constructed here. Do not iterate further elementary reformulations as if they were progress. The independently actionable exceptional-prime issue is the outstanding unconditional class-rank certification at 17 (HEAT-037); no new certification log has been obtained in this stage. The overall finiteness of Sha(E34/Q) and full BSD remain unproved.
+
