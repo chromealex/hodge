@@ -1,4 +1,4 @@
-// Run: python3 bsd/string-coincident-pencil-check.py (requires SymPy)
+# Run: python3 bsd/string-coincident-pencil-check.py (requires SymPy)
 import sympy as S
 import json
 x,y,t,z=S.symbols('x y t z')
