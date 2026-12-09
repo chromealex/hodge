@@ -6892,3 +6892,9 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-ARITH-24 — actual torsion poles and Frobenius components
 
 **Status:** actual Jaswal Section 6.2 rational input F(T) has exactly 2048 simple poles at every good odd prime, with all p Frobenius-basis components nonzero in T=x^(-2); no direct cancellation to a p-th power. Every consecutive block of 2048 fixed torsion moments contains a unit by Vandermonde. Actual E34 finite-field computation at p=271 enumerates 18496 torsion points, 8192 primitive points, 2048 unit orbits, 555008 nonzero component numerator factors, and 16 nonzero raw moment residues. No actual critical V_j or W_l computed, no new Sha closure. Later Teichmuller projection and ell_j may still cancel; no uniform arithmetic nonvanishing. Source rational input is prior art, specialized deductions priority unverified. [Proof and handoff](theory-arith-24-torsion-poles-frobenius.md).
+
+---
+
+## BSD-ARITH-25 — actual exact critical Hecke residues at p=271
+
+**Status:** exact polynomial evaluation of the actual Jaswal (6.4) R_j, with E_1^*(Q) via torsion addition slopes, and weighted S_j/(4f) up to a common fourth root of unity. Both local Python runs at 271^4 and 271^5 PASS, residues agree; v_271(V_1)=v_271(V_2)=v_271(V_3)=2. Central sum zero, all 8192 primitive points covered, raw first moment agrees with ARITH-24. Conditional on the source's Theorem 1.2 this is an independent exact critical-value certificate of 271-primary vanishing, within the already claimed finite range. No new prime beyond that range; no uniform arithmetic nonvanishing or BSD proof. Source PDF actually inspected; specialized evaluation method priority unverified, no deep-input referee review. [Proof and handoff](theory-arith-25-exact-critical-values.md).
