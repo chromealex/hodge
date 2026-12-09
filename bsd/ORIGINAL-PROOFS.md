@@ -109,6 +109,8 @@ The current tree contains 166 theory notes. This initial pass collects 16 select
 
 | HEAT-035 | Augmentation-isogeny Selmer comparison and elementary abelian tame primary norm kernels | Candidate specialized module consequence of known relative Selmer theory and inherited theta-order calculation; priority pending. |
 
+| HEAT-036 | Status of the universal identity C_(34,p)=1/2: reduction to #Sha(E34)=1 via Tan's refined Mazur--Tate prediction (Tam=16) and exact census of 2852 (p,q) pairs, 689 primes | NOT a proof; no counterexample; computational extension of HEAT-033, no priority claimed. Proof for all p would give Sha(E34/Q)[p]=0 for all good p>=5 (open). |
+
 ## Collected proof arguments
 
 The following are complete selected argument sections from the source notes, not just theorem summaries. References and assumptions outside a selected section remain available at the immutable source link. Historical statements about source checks or experiments refer to the original stages, not a new verification today.
@@ -4376,3 +4378,16 @@ The companion exact finite JS checks the cyclic difference matrix and its restri
 
 - HEAT-035 registered in ORIGINAL-PROOFS.md as candidate specialized deduction, priority pending; classical twist Selmer theory excluded from novelty.
 - The original target C_34,p=1/2 for all good primes remains unresolved. Equations (1)--(5) refine the arithmetic consequences if the residual theta is nonzero, but neither a length nor a finite module isomorphism specifies the actual normalized leading scalar. We did not prove that the theta is nonzero for every p, compute new primary groups, or establish absolute BSD. A genuinely new, normalization-sensitive reciprocity identity is still required; further model enumeration should not be treated as proof progress toward that identity.
+
+---
+
+## HEAT-036. Universal identity C_(34,p)=1/2: status and census
+
+**Status:** Not proved. No counterexample. Computational extension of HEAT-033; no novelty or priority claimed.
+
+**Origin:** [theory-heat-c34-universal-identity.md](theory-heat-c34-universal-identity.md); script [heat-c34-census-check.mjs](heat-c34-census-check.mjs).
+
+- Meaning. Jaswal's (unverified) Theorem 1.1 gives M_2(A_q) = -C_(34,p) N_q j_q^2 with C_(34,p) independent of q, and C_(34,p)=0 iff Sha(E34/Q)[p]!=0. The preprint quotes Tan's refined Mazur--Tate prediction C_(n,p)=±#Sha*Tam/32. For E34, Tam=c_2*c_17=4*4=16 (PARI), so C_(34,p)=1/2 for all p is the statement #Sha(E34/Q)=1 read modulo every p.
+- Why not provable now. The identity for all good p>=5 implies (via Theorem 1.1(ii)) Sha(E34/Q)[p]=0 for all such p; with the known 2-, 3-, 5-parts this is finiteness of Sha up to the 17-part. That is not known for any curve of rank >=2. The missing ingredient is the reciprocity law between the CM theta coefficient and the derived point pairing (HEAT-033 Sect. 6). We did not find it.
+- Census. For every prime 5<=p<=5000 (p!=17), the first 5 (p<=1000) or 4 (p>1000) admissible q, and 23 primes near 1e5: 2852 pairs, max q=9604129. C_model=-M_quat/(N_q j_q^2)=1/2 in every pair with j_q!=0. The three pairs with j_q=0, (61,4637), (103,3709) and (2137,128221), also have M_quat=0. 285687 exact assertions passed. This tests the quaternion formula (Theorem 8.2), q-independence and the value 1/2 together. It does not test the quaternion-to-actual-theta identification.
+- Next step: independently verify Theorem 8.2 with a normalised torsion generator, extending HEAT-031. Also test whether Bertolini--Darmon-type derived-height theorems can apply in the CM case K=Q(i). Enlarging the census is not useful.
