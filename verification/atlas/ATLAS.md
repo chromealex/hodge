@@ -31,6 +31,16 @@ Of the 221 catalog families:
 - 149 families have T1 > S. Monomial directions that are Hodge to first order fail at higher order. Either Z_M extends in non-monomial (curved) directions, or the Hodge locus is non-reduced there. This is the next step.
 - 5 families are inconsistent: adding all of S at once destroys some persistence. Then the maximal monomial families are not unique.
 
+## Update: all 72 components proved
+
+Combining all the sources gives the catalog 48993/49081, 219/221 families:
+- pair criterion;
+- roles with smooth Hodge locus;
+- binary blocks;
+- Fano quotients and join pieces (verification/fano-quotients, e16a1ff).
+
+The two open families are not among the 72 components (they have T1 > S). For the 2 components with S != M, the coverage was recomputed on the saturated family Phi_S itself, and all 188 classes are covered there too. So **all 72 components are fully covered: the Hodge conjecture holds for the very general member of 72 special subvarieties (Hodge-locus components through Fermat) of the moduli of sextic fourfolds**, including the Dwork pencil and the 2- and 3-parameter families. This assumes the standing assumptions and the independent review of e16a1ff. The table below predates this update.
+
 ## Honest limits
 
 - These components are deep in the stratification: dimension 1–7 modulo GL, out of 426 moduli. The atlas also needs the large (top) components and every layer in between.
