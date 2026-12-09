@@ -38,7 +38,7 @@ components and also work for other even degrees: (B) quotients that are quadric-
 theorem and Laterveer's criterion); (C) joins of quartic K3 surfaces (Shioda--Katsura, with Buskin, Huybrechts and
 Varesco); (D) two ``quadric slots'', which reduce the invariant middle cohomology to a Fano fourfold and Bloch--Srinivas.
 For sextic sixfolds these mechanisms, complete intersections, twisted transpositions and weighted Fano quotients of block pieces cover
-$2790199$ of the $2793771$ persistent classes, all classes on $743$ of $771$ components.
+$2793755$ of the $2793771$ persistent classes, all classes on $770$ of $771$ components.
 The methods are known; the contribution is their application and the complete bookkeeping.
 \end{abstract}
 \maketitle
@@ -119,7 +119,7 @@ For quartic sixfolds, Theorems B and D together with the Shioda--Katsura criteri
 cover $52095$ of the $52419$ persistent classes and all classes on $178$ of the $183$ components; the remaining $324$
 classes in $5$ components lie in components where the whole of $X$ is one block. For sextic sixfolds they cover $2584679$ of $2793771$ persistent classes, all classes on $460$ of $771$
 components; adding complete intersections, twisted transpositions on block pieces (Theorem~\ref{thm:pft}) and weighted
-Fano quotients of the pieces (Theorem~\ref{thm:wq}) gives $2790199$ classes and $743$ components (\S\ref{sec:atlas}). All block pieces of the remaining classes are rigid CM
+Fano quotients of the pieces (Theorem~\ref{thm:wq}) gives $2793755$ classes and $770$ components (\S\ref{sec:atlas}). All block pieces of the remaining classes are rigid CM
 structures (Lemma~\ref{lem:cm}), not deforming Hodge structures of Weil type.
 
 Theorem B is a direct application of Vial's fibration theorem. Theorem D reduces the middle cohomology of a quotient to
@@ -581,6 +581,34 @@ in (FC). The character of $H^{3,1}$ of the fibre is read off from the $\Gamma$-e
 ring.
 \end{proof}
 
+\begin{proposition}[criteria FP and JW]\label{prop:fp}
+\emph{(FP)} Let $u_0,u_1$ be two coordinates of $Y$ of the same weight, and consider the pencil
+$F_\lambda=Y\cap\{u_1=\lambda u_0\}$ with base locus $B'$. Suppose $Y$, $B'$ and the general $F_\lambda$ are quasi-smooth
+(so $F_\lambda$ is a klt Fano hypersurface), that, if there are at least four coordinates of weight $1$, no fibre of the
+cubic fibration of Proposition~\ref{prop:fh} has a point of multiplicity $\ge3$, and that $\pm b$ is not the character of
+$H^{4,0}\oplus H^{3,1}\oplus H^{1,3}\oplus H^{0,4}$ of $F_\lambda$ ($m=5$), resp.\ of $H^5(F_\lambda)$ ($m=6$). Then the conclusion
+of Proposition~\ref{prop:fh} holds.
+
+\emph{(JW)} Let $m=5$, $X=\{f_{B_1}(x_0,\dots,x_5)+f_{B_2}(x_6,x_7)=0\}$, and suppose $Y$ has an (LV) structure $G=vA+B'+cu^6$
+with $Z=\{A=B'+cu^6=0\}$ quasi-smooth with $K_Z=0$, where $u$ is the extra coordinate of $V_{B_1}$ and does not occur in
+$A$. If $W=\{A=0,\ B'(x)+cf_{B_2}(y_0,y_1)=0\}$ is a quasi-smooth complete intersection of dimension $4$ (then
+$K_W=\mathcal O(-1)$), all Hodge classes of $X$ in $P_{B_1}\otimes P_{B_2}$ are algebraic.
+\end{proposition}
+\begin{proof}
+(FP) Blow up $B'$; the members of the pencil are Fano, hence uniruled, and satisfy the Hodge conjecture in degree $4$
+(Conte--Murre \cite{CM}). For $m=5$ the character condition makes the $\pm b$-part of $R^4$ consist of Hodge classes, and
+one argues as in Proposition~\ref{prop:fh}, with Conte--Murre in place of Zucker. For $m=6$ the condition kills the
+$H^1(R^5)$ term of the Leray spectral sequence, so a Hodge class is, up to a multiple of $h^3$, supported on singular
+members. Components of singular members are fibred in cubics of lower dimension over the remaining weight-one
+coordinates (the multiplicity condition excludes cones over plane cubics), so their $\CH_0$ is supported in dimension
+$\le2$ ($m=5$) or $\le3$ ($m=6$), and Bloch--Srinivas gives what is needed.
+(JW) By (LV), without the Fano condition, the non-Tate part of $H^5(Y)$ is the image of $H^3(Z)(-1)$, so the class is the
+image under an algebraic correspondence of a Hodge class $\kappa\in(H^3(Z)(-1)\otimes H^1(C))^{\mu_6}$,
+$C=\{f_{B_2}+u'^6=0\}$. The Shioda--Katsura map $\Phi\colon Z\times C\dashrightarrow W$, $((x,u),(y,u'))\mapsto(u'^{w}x,uy)$, has degree
+$6$ and satisfies $\Phi^*\Phi_*=6$ on the part with non-trivial characters in $u$ and $u'$, where $\kappa$ lies. $W$ is a klt
+Fano fourfold, so $\Phi_*\kappa$ is algebraic (Conte--Murre), and so is $\kappa$.
+\end{proof}
+
 \begin{remark}
 The conditions (quasi-smoothness of $Y$ and $Z$, well-formedness, smoothness of $\bar Y$ and $T$) are open and were
 checked by Singular for random coefficients modulo $10009$ (several seeds) and again modulo $32003$; an independent
@@ -639,7 +667,8 @@ $\cup$ PFT (Theorem~\ref{thm:pft}) & 2740143 & 590\\
 $\cup$ LV, KN, CU (Theorem~\ref{thm:wq}) & 2778411 & 700\\
 $\cup$ DC & 2787015 & 719\\
 $\cup$ FC & 2788287 & 730\\
-$\cup$ FH (Proposition~\ref{prop:fh}) & \textbf{2790199} & \textbf{743}\\
+$\cup$ FH (Proposition~\ref{prop:fh}) & 2790199 & 743\\
+$\cup$ FP, JW (Proposition~\ref{prop:fp}) & \textbf{2793755} & \textbf{770}\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -659,14 +688,12 @@ $311$ components not closed by the other criteria. PFT was run on the remaining 
 implementation reproduced it exactly on a sample of $40$ components ($5816$ of $13152$ classes), but the full run was
 not repeated.
 
-The steps of Theorem~\ref{thm:wq} and Proposition~\ref{prop:fh} were run on the classes left by PFT ($53628$); the
-totals were computed once, with a repetition modulo $32003$; the FH count ($1912$ classes) was not recomputed
+The steps of Theorem~\ref{thm:wq} and Propositions~\ref{prop:fh}, \ref{prop:fp} were run on the classes left by PFT ($53628$); the
+totals were computed once, with a repetition modulo $32003$; the FH, FP and JW counts ($1912$, $3172$ and $384$ classes) were not recomputed
 independently.
 
-\emph{The remaining $3572$ classes} ($28$ components) have pieces whose quotient is a double cover of $\PP^5$ or $\PP^6$
-not covered by (DC), a family of cubic threefolds or surfaces for which no character condition as in FH holds, or a
-Calabi--Yau $Z$ in (LV). By Lemma~\ref{lem:cm} these pieces are still rigid CM structures; what is missing is coniveau
-$2$ for explicit quotients. We do not settle these cases.
+\emph{The remaining $16$ classes} lie in a single component, the family
+$\sum x_i^6+s_1x_0^2x_1^2x_2^2+s_2x_0^2x_3^2x_4x_5+s_3x_4^3x_5^3+s_4x_4^3x_6^3+s_5x_5^3x_6^3$; we do not settle it.
 
 Of the classes not covered by J $\cup$ QS, $11454$ admit two single slots with $D$ a sextic fourfold ($K_D=0$); applying the
 fourfold criteria to $D$ could add some of them (not done). The Hodge-level test of \S\ref{sec:atlas} is passed by
@@ -702,6 +729,7 @@ degree). Computations: \texttt{verification/fano6}, \texttt{verification/derived
 \bibitem{SK} T. Shioda, T. Katsura, On Fermat varieties, T\^ohoku Math. J. 31 (1979) 97--115.
 \bibitem{Varesco} M. Varesco, Hodge similarities, algebraic classes, and Kuga--Satake varieties, arXiv:2304.02519.
 \bibitem{Vial} C. Vial, Algebraic cycles and fibrations, Doc. Math. 18 (2013) 1521--1553; arXiv:1203.2650.
+\bibitem{CM} A. Conte, J. P. Murre, The Hodge conjecture for fourfolds admitting a covering by rational curves, Math. Ann. 238 (1978) 79--88.
 \bibitem{Zucker} S. Zucker, The Hodge conjecture for cubic fourfolds, Compositio Math. 34 (1977) 199--209.
 \bibitem{Zhang} Q. Zhang, Rational connectedness of log $\mathbb Q$-Fano varieties, J. reine angew. Math. 590 (2006) 131--142.
 \bibitem{Voisin} C. Voisin, The generalized Hodge and Bloch conjectures are equivalent for general complete intersections II, J. Math. Sci. Univ. Tokyo 22 (2015).
