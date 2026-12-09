@@ -3086,3 +3086,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR70 — Two-sided singular odd-localization obstruction
 
 **Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ONLY.** For arbitrary distinct odd p,r,q with q|B and p,r not dividing B, both actual marginal virtual units have even trace-zero q-adic localization. Odd-kernel dimension bounded by h+c-rho; finite logarithm forces nonpower for s>q and all s>=5 distinct11 when q11. With AR64 on inert cubic side this forces two independent defects, not a contradiction. No uniform class/regulator exclusion, no new full family or Beal proof. AR69 certificate remains unverified. See PROOF-AR70.md.
+
+
+## Candidate AR71 — Coupled singular affine profile and mixed nonpower
+
+**Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ONLY.** A single degree-pr root ideal has the two marginal ideals as norms. The entire singular local log, including the exceptional normalized component, is a universal affine profile with one shared scalar. The mixed class is nonzero for q<pr without requiring q>max(p,r); a third independent class/regulator defect follows, together with a common-scalar image test. Refines AR49/52/54/70, no claim of novelty of standard projectors or Selmer sequence. No universal global incompatibility, no new family closure or Beal proof. See PROOF-AR71.md.
