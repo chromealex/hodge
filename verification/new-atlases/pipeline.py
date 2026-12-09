@@ -43,7 +43,7 @@ def piece_verdict(mons, g, a, cache):
         p = types.pop()
         if m <= 1 or (m == 2 and p == 1): v = ('ok', m)
         elif m in (3, 4) and (m == 3 or 2 * p == m) and max(best_K(b, cols) for b in chars) < 0: v = ('PFT', m)
-        elif m >= 3 and (m % 2 == 1 or 2 * p == m):
+        elif 3 <= m <= 6 and (m % 2 == 1 or 2 * p == m):   # LV conclusion (WW-5 step 6) proved only for m <= 6
             ok = True; info = []
             for b in chars:
                 rr = None

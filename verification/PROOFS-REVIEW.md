@@ -10,9 +10,9 @@
 
 | Ветка | Файл | Проверенная версия |
 |---|---|---|
-| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
-| research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
-| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
+| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
+| research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
+| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
 | main (Ходж) | — | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
 
 ---
@@ -1933,7 +1933,14 @@ DC 30/30, FC 15/15).
    - The local signs are det[T_S (complex orientation), i·e_k] in coordinates w = log u_I. Transversality: det ≠ 0.
 5. **Closure of S₁:** no extra points in the torus. The order vectors of u along all 10 boundary divisors of M̄_{0,5} are nonzero, and no two are negatively proportional (checked). So no boundary stratum maps into Z°, and S̄₁ ∩ Z° = image of M_{0,5}.
 
-**What remains not fully rigorous.** In the 1-D problem the realisability interval is **compact and explicit** for most (i₀,i₅), e.g. (0,2): s ∈ [−1.63, 1.63].
+**UPDATE (exact count, `ml10_interval.py`):** the gap is **closed**.
+- With r = 1/10 we have log(10r) = 0, so on the line log|f| = s·k we can substitute q = e^{s/den}. Then |f_j|² are powers of q, and Y₁ = (Im t)², Y₂ = (Im τ)², P = (x₁−x₂)²+Y₁+Y₂−|t−τ|² and h = P² − 4Y₁Y₂ are **Laurent polynomials in q**.
+- S₁∩T ⟺ q > 0, Y₁,Y₂ ≥ 0, h(q) = 0, with branch sign(P).
+- Exact isolation of the real roots (sympy) gives, for **all 30** (i₀,i₅), **exactly 2** admissible roots q. These are algebraic numbers, e.g. (√6±√2)/2 and 0.91322/1.09503.
+- Each root gives a conjugate pair (t,τ), and exactly one of the pairs satisfies the small-root condition (margin |u_{i5}| ≈ 0.007 vs |u_{i0}| ≈ 1.39).
+- With nonzero local signs (transversality), S₁·T = ±2 in the parameter plane, ≠ 0. **The conclusion of ML-10 is proved** (given the standard facts in items 2–3).
+
+**What remained before the update.** In the 1-D problem the realisability interval is **compact and explicit** for most (i₀,i₅), e.g. (0,2): s ∈ [−1.63, 1.63].
 - The roots were found by a scan with step 4·10⁻⁷ (8·10⁶ points): 2 sign changes, and no near-zero minima of |g| without a sign change.
 - For a fully rigorous proof, one interval computation (mpmath.iv) on this one segment for one choice of (i₀,i₅) is enough. The 30 choices are only for control.
 - This is a finite, elementary step. It is much stronger than "random Newton starts".
@@ -1941,6 +1948,51 @@ DC 30/30, FC 15/15).
 **Not checked / not needed:**
 - "S₁ exists only at ψ = 5/3": the branch checks this only at sample values of c. The conclusion does not need it.
 - Literature: a quick search found no such cycle. Prior art for the explicit cycle is not established. The arithmetic (DPVZ Asai) and the 1/π² link (Almkvist–Guillera) are known; the cycle itself is apparently new.
+
+## Yang–Mills QM-10 (good-boundary Gaussian obstruction, research/yang-mills 70c080f), review 2026-12-10
+
+**Verdict: CORRECT** as an upper bound in the *ordered* limit β→∞ (fixed lattice), then b→∞. The text itself honestly says this is not the physical trajectory β = O(log b) and not a refutation of the gap.
+
+- **§2 (Laplace limit, fixed lattice):** standard.
+  - d_Q is injective on the forest-fixed coordinates.
+  - Y = d_QX + c has covariance d_Q(d_Qᵀd_Q)⁻¹d_Qᵀ = Π_S.
+  - Normalisation constants cancel in the Rayleigh quotient.
+- **§3 (Rayleigh):** E Var_B f ≤ Var(f − g) for any g that is measurable outside B (plus a constant).
+  - r_B ⊥ S_B ⇒ ⟨r_B, d_QX⟩ uses only links outside B.
+  - In the limit: Var⟨p_B,Y⟩ = ‖p_B‖², since p_B ∈ S_B ⊂ S.
+  - Passing to an essential infimum via continuity in η at fixed β is correct.
+- **§4: the bound ‖Π_{S_B}v‖² ≤ Σ_{R_B}|v − v̄|² is correct.** For a link e in direction i, (de) gives ±1 on the plaquettes (i,j) at x and x−e_j, so d_Bᵀ(orientation-wise constant) = 0.
+  - **Own check** `proofs-review/ym_qm10_check.py`:
+    - exact projections on lattices D=2,3: (2,2,2) 1.986 ≤ 1.986; (3,2,2) 2.777 ≤ 3.542; (2,4,3) 0.949 ≤ 0.949;
+    - continuum constants ∫φ² = 3/8, ∫φ′² = π²/2, ∫φ″² = 2π⁴, ratio 8π² (sympy, exact);
+    - n²·(Σ local variances)/‖F‖² = 5.74, 6.35, 6.52, 6.57 at n = 5, 10, 20, 50, all ≤ 8. The branch's 6.97 at b = 200 is a finite-b effect.
+  - Neumann Poincaré on a cube of side 1/n has constant 1/(π²n²). φ = sin² is C¹ at 0 and 1, so F ∈ H¹.
+- **Significance:** this is a negative, technical result. It shows that the QM-9 witnesses alone do not give a local gap uniform in β. It does not touch the physical regime.
+
+## Beal AR81 (feature/beal-search 21b4a24, 9d4417c): persistent imprimitive class, correction to AR69, review 2026-12-10
+
+**Verdict: §2–3 CORRECT.** The barrier is real: the AR69 sieve cannot give "4 zeros" at level 10800, j=4.
+
+**Own check** `proofs-review/beal_ar81_check.py` (PARI):
+- (X−2)³ = −3ε in Q(5^{1/3}), with ε = 1−4X+2X²; N(X−2) = −3.
+- The d=25 identity X² − 5/2 = −(81/250)ε⁴(X/(X−2))¹¹ holds exactly.
+- (A,Z,B) = (2·3⁷, 3⁷, −9) is an exact (nonprimitive, B < 0) solution of A³+B¹¹ = 5Z³.
+- E(2,1,5) = E*: y² = x³−30x+65, of conductor **5400**.
+- The four survivors 10800n1/o1/ba1/bb1 are **exactly** the twists of E* by 15, −5, 3, −1. All have conductor 10800, and |a_l| matches E* for all 7 ≤ l < 3000.
+- Traces of the fourth power with det 1 mod 11: t ∈ {4,7} → 7, t ∈ {1,10} → 10, never 2. ord₅(67) = 4, and 67 ≡ 1 mod 3 and mod 11. §3 is confirmed.
+
+**Logic.** The AR68/69 filters are invariant under projective scaling and admit both signs. A rational pair with denominators supported on {2,3,5}, a unit at all other l, with factor ε⁴·(11-th power), passes all of them at every good l. So the four twists necessarily survive. This is a correct and useful correction (negative result).
+
+**Not recomputed:** the sieve counts themselves (22/22 at 1350, 96/100 at 10800), and the additional type-(1,2) sets at l = 23, 89, 263. The nonrational forms (dimensions 4 and 52) are honestly marked as untested.
+
+## Scheduled pass 21:10 (2026-12-09): Beal c925ea0, BSD 19a5a4f, YM dec0462 — triage
+
+- **Beal AR82–AR88**, all of them necessary conditions or barriers with no claim of a closure. Quick checks with my own code (`proofs-review/beal_ar83_ar88_check.py`):
+  - **AR88:** h(Q(5^{1/3}, √−3)) = 1, bnfcertify = 1. ✓
+  - **AR83:** projective orders of Frob₇ and Frob₂₃ on E*[11] are 12 and 5. ✓ (a₇ = −1, a₂₃ = −8.) By Dickson, order 12 excludes Borel (orders | 10 or 11), split Cartan (| 10 or 2) and exceptional groups (≤ 5); order 5 excludes nonsplit Cartan (| 12 or 2). So the image contains SL₂, and with det = cyclotomic it is GL₂(F₁₁). ✓
+  - AR84–87: densities and the genus-5 descent not recomputed; queued.
+- **BSD:** Weber/bad-17 series (12 entries) and BSD-STRING-01..20, all labelled reductions and obstructions. Queued.
+- **YM** (872ba8e → dec0462): about 10 new sections (gauge orbit, flat orbit, cube seed obstruction, complex-coupling transport, wrapping, seam); all negative/limiting by their own labels. QM-0..4, QM-10, PHYS-1..6 were checked separately (see above). The rest is queued.
 
 ## Очередь и порядок дальнейшей проверки
 
@@ -1951,6 +2003,10 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-09 21:10 (scheduled): Beal c925ea0 — AR88 h=1 certified, AR83 GL2(F11) image confirmed; BSD 19a5a4f and YM dec0462 triage, queue extended.
+- 2026-12-10: Beal AR81 §2-3 CORRECT (identities, nonprimitive solution, 4 twists of E* conductor 5400; beal_ar81_check.py); sieve counts not recomputed.
+- 2026-12-10: YM QM-10 CORRECT (ordered limit; 8/n^2 confirmed, own constants and projections ym_qm10_check.py).
+- 2026-12-09: ML-10 completeness of S1∩T CLOSED by exact count (Laurent polynomials in q, sympy real_roots): 2 roots for all 30 tori. The cycle for v at psi=5/3 is proved.
 - 2026-12-09: ML-10 cycle S1 at psi=5/3 CORRECT (exact identities, index +-2 in parameter plane by own reduction to a 1-D problem, closure without boundary points in the torus); V-component proportional to v automatically (h^{2,2}(V)=1). Missing: one interval computation on a compact segment.
 - 2026-12-09: YM QM-0..4 (a1e8c49) CORRECT, standard (Knabe/RK); theta_n and the operator inequality checked (ym_qm2_check.py).
 - 2026-12-09: YM PHYS-1..6 (2776d9a) all CORRECT, standard/classical; PHYS-6 checked numerically (ym_phys6_check.py); caveat PHYS-6(b) zero-mode conditioning. No progress on the gap.
