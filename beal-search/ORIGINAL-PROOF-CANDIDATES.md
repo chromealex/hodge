@@ -3081,3 +3081,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR69 — Joint cubic-unit and modular trace exclusion of CM candidates
 
 **Status: PRIORITY UNRESOLVED; CONDITIONAL ON AR63/66.** Exact mod67 Frey traces restrict both CM residual candidates to the rational or pure-radical boundary classes, where the global unit character forces j=0. Thus the CM branch is excluded for all r in the D5 scope, not just r5. Joint fixed-j trace filters at67,199,1123 and exact simultaneous Hecke zero-test script prepared; actual newforms not computed. No full family or Beal proof yet. Classical inputs credited. See PROOF-AR69.md.
+
+
+## Candidate AR70 — Two-sided singular odd-localization obstruction
+
+**Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ONLY.** For arbitrary distinct odd p,r,q with q|B and p,r not dividing B, both actual marginal virtual units have even trace-zero q-adic localization. Odd-kernel dimension bounded by h+c-rho; finite logarithm forces nonpower for s>q and all s>=5 distinct11 when q11. With AR64 on inert cubic side this forces two independent defects, not a contradiction. No uniform class/regulator exclusion, no new full family or Beal proof. AR69 certificate remains unverified. See PROOF-AR70.md.
