@@ -7624,3 +7624,14 @@ Baseline 7afc5ba, 2026-12-09. Full statements and proofs: PHYSICS-PROOFS.md (can
 - PHYS-R (remark, no proof): the U(1) filter is a statement about uniformity in the lattice spacing; 3D lattice U(1) is gapped at every beta but its continuum limit is a free photon.
 
 None of these proves (BP), (IR) or a gap on R^4. No continuum gate closed.
+
+
+---
+
+# PHYS-4/5/6 — twisted slab R^2 x T^2_L: RP with twist, uniform decay ⇒ gap, Gaussian block Poincaré
+
+Baseline after 98bae67, 2026-12-09. Canonical text and full proofs: PHYSICS-PROOFS.md Part II; programme: T2F-PROGRAM.md.
+- PHYS-4: the twisted Wilson measure (sign -1 on one (3,4)-plaquette stack, Theta-invariant) is reflection positive for site/link reflections in x1. Proof: plane weights are functions of Theta-fixed links; crossing plaquettes untwisted; otherwise Osterwalder–Seiler. STANDARD adaptation. PROOF REVIEW OPEN.
+- PHYS-5: on the twisted slab, a j-uniform decay rate m of reflected covariances with arbitrary F-dependent prefactor, plus volume-then-spacing convergence of separated moments, implies nu_F((0,m)) = 0 for every W-vector in the OS reconstruction. Proof: Steps 2–4 of Theorem 3 (BP note) with PHYS-4, plus identification ||P_0 psi||^2 = c_F from the two-sided bound. CANDIDATE (assembly) / PRIOR ART OPEN. PROOF REVIEW OPEN.
+- PHYS-6: Gaussian linearization around the twist-eater (Feynman gauge, componentwise (anti)periodic): block Poincaré with blocks ell x ell x T^2 holds for all L^2 functions with C_0 = 2 + 32 (L/ell)^2, uniform in a, volume and g (Lions lemma + partition of unity + spectral bound 4/L^2 + chaos decomposition E_B = Gamma(Pi_B)); untwisted/abelian: C_0 >= (S a)^2/(4 pi^2 (ell+4a)^2). STANDARD tools (additive Schwarz, Amit); application CANDIDATE / PRIOR ART OPEN. PROOF REVIEW OPEN.
+No statement about the interacting measure beyond PHYS-4/5; T2F remains open (interfaces I1, I2 in T2F-PROGRAM.md).
