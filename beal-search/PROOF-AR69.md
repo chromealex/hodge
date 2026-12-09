@@ -1,5 +1,7 @@
 # PROOF-AR69 — Joint cubic-unit / Frey trace obstruction at 67
 
+> **AR81 correction:** The four-zero target in this historical stage is impossible for this signed good-prime sieve. Four rational eigenforms of level 10800 satisfy every j=4 constraint, by the exact imprimitive projective class (X-2)^3=-3 epsilon. See [PROOF-AR81.md](PROOF-AR81.md). A zero result in that case would indicate an error, not a valid exclusion.
+
 ## Scope and dependencies
 
 Retain AR65–68 for the positive primitive family A^3+B^11=(5c^3)^r, r>=5 prime, r!=11. Write r=3k+s, s=1 or 2, d=5^s and Z=5^k c^r. Then A^3+B^11=d Z^3, gcd(A,Z)=1, and 5 does not divide A or B. In E=Q(X), X^3=5, the integral unit epsilon=1-4X+2X^2 of norm 1 represents a generator of O_E^*/O_E^{*11} by AR65. The global descent of AR66 gives
