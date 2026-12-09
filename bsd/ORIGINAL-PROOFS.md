@@ -6802,3 +6802,9 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-09 — CM trace descent and the missing modular correspondence
 
 **Status:** BDP conditional Tate bridge verified, one nonzero correspondence over a number field would descend to Q by two CM traces and split W off h(Y) using Kimura only on W. Necessary dominance over both threefolds; actual cycle and higher Heegner height/AJ transport not established. Exact matrix checks PASS; no new Sha closure. Prior art acknowledged, specialized deductions novelty unverified. [Proof and handoff](theory-string-09-cm-correspondence-descent.md).
+
+---
+
+## BSD-STRING-10 — Albanese rank obstruction and horizontal ramification
+
+**Status:** any irreducible dominant correspondence component acting nontrivially on the CM plane must have generic fiber image generating all of E34^3 and geometric generic surface irregularity at least 5. Proof: disjoint Albanese factors and monodromy/projection-formula vanishing when the image generates only an abelian surface. Fiberwise étale/isogeny covers excluded. Standard inputs; novelty of specialization unverified, no referee review, no new Sha closure or actual correspondence. [Proof and handoff](theory-string-10-albanese-obstruction.md).
