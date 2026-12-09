@@ -1,0 +1,7 @@
+# HANDOFF-AR15
+
+Base 0779e7d5224b687622ff44fb17c461ea822bb167. Genuine conditional height descent for shared odd exponent n with residual exponents >=3: T=A^p=U^n±V^n, D=U±V, v_l(D)=p*v_l(A)-v_l(n) for l|D. D pth power iff p|v_l(n) for all l|D. Sufficient gcd(D,n)=1 or n exact pth power. Extract new primitive additive triple (D,U,V), smaller H. Square difference with odd T also works. Explicit independent overlapping rational direction w=D^n/T gives all new ratios in enlarged saturation. Minimal counterexample terminal constraints: eligible odd prime l common to two maximal depths must divide remaining base; no eligible shared odd pth-power extraction; square extraction constraint. Standard ingredients attributed; combined candidate in dossier, PRIORITY UNRESOLVED; limited literature search, no independent review. Pairwise coprime depth case unresolved; no new unconditional signature or Beal proof. Mac BNF untouched.
+
+Connector BigInt JS checks: {"status":"PASS","triples":10032,"valuation":13840,"gcdChecks":10032,"generator":10032,"strict":10032,"primeExtraction":3762,"criterion":40128,"perfectIndex":1254,"square":1314}, revised nontrivial ratio/support check independently replayed on 10032 fixtures. No independent Node/CAS; no positive fixture satisfying full Beal premises. Reproduce node beal-search/verifyAR15.mjs.
+
+Next AR16: investigate extracting common factors from different depth labels or seek a construction for pairwise coprime depths. Do not equate terminal constraints with emptiness of terminal set.
