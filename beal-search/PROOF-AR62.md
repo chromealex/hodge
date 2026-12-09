@@ -1,0 +1,31 @@
+# PROOF-AR62 — Mod-7 reduction and two occupied disks
+
+## Scope and theorem
+Retain AR60–61 and their conditional arithmetic inputs (user-reported certified AR55–59 computations). Any primitive positive solution of 8*a^15+B^11=243*c^15 induces an integral delta in Q(X), X^3=3, with delta^11=243*c^5*X-54*a^5*X². Its conjugate triple defines a point on F11/S3 and the map from solutions to rational quotient points is injective by AR60. We prove that there are at most two such solutions. No actual solution is exhibited and no complete exclusion claimed.
+
+## 1. Mod-7 filter
+T^3-3 is irreducible modulo 7 (the only nonzero cubes are 1 and -1). Its discriminant -243 is prime to 7, so the reduction of the cubic integer ring is F343. Since gcd(a,c)=1, the target delta^11 is nonzero in F343. In the projective quotient F343*/F7*, order 57, eleventh powers are bijective, with inverse exponent 26. If c is a unit the projective target is (0,1,t), t=-54/243*(a/c)^5 in F7. All seven values of t occur in this necessary local filter since fifth powers permute F7. If c is divisible by 7 the projective target is (0,0,1). Compute the roots by exponent 26:
+ target | root in basis (1,X,X²) | quotient
+ (0,1,0) | (0,0,1) | Q0
+ (0,1,1) | (1,2,0) | P
+ (0,1,2) | (1,4,0) | P
+ (0,1,3) | (0,1,6) | Q1
+ (0,1,4) | (1,1,0) | P
+ (0,1,5) | (0,1,3) | Q1
+ (0,1,6) | (0,1,5) | Q1
+ (0,0,1) | (0,1,0) | Q0
+
+For a root vector (A,B,D), use e1=3A, e2=3A²-9BD, e3=A³+3B³+9D³-9ABD. Since the algebra is a field and the root is nonzero, e3!=0. At e1!=0 the invariant coordinates h=e2/e1²,k=e3/e1³ are (5,3), the point P. At e1=0 classify the projective unordered triple by j=e2³/e3². If e2=0, the triple is proportional to the roots of T³-1, so Q0 is uniquely determined. Otherwise if two triples have equal j, set lambda=(e3'/e3)/(e2'/e2); then lambda²=e2'/e2 and lambda³=e3'/e3, hence the triples differ only by a projective scaling and permutation. Therefore j=1 identifies Q1, the orbit of roots of T³+T-1. These keys describe actual quotient points, not merely necessary invariants with multiple geometric fibers. Every solution maps into one of precisely three possible F7-rational reduction disks.
+
+## 2. Two rational points already occupy disks
+The conjugates of the roots of T³-1 give a projective Fermat triple since 11 is prime to 3; its quotient Q0 is rational. The roots of T³+T-1 give another Fermat triple: for trace-zero cubic roots Newton's identity gives sum of eleventh powers =11*e2*e3*(e2³-e3²), zero at e2=e3=1. The quotient Q1 is rational; it is the sextic orbit discussed by Tzermias 2005, p.279. Both points reduce to the corresponding keys from section 1, distinct because j=0 and j=1. Neither is the image of a primitive positive solution: Q0 has a two-element projective Galois orbit, while Q1 has trace zero and cubic discriminant -31, already ruled out by AR60 (its proof treats all trace-zero possibilities). Thus both count as known non-solution rational points.
+
+## 3. Restricted Chabauty
+At 7 the Fermat curve has smooth proper reduction. The S3 quotient is tame (7 prime to 6) and smooth proper with special fiber genus5. The proof in AR61 section 2 applies verbatim at 7: trace-normalized affine invariant ring has irreducible equation T11(1,h,k)=0 of degree3 in k (leading coefficient 22-11h nonzero). Hence the special fiber admits a degree3 map to P1 and is not hyperelliptic, since a degree2 map together with it would imply genus<=2. The rank of the characteristic-zero Jacobian is one by Tzermias 2003/2005. The integral annihilator lattice thus reduces to a space of dimension at least4. By Riemann-Roch, its common-zero divisor has degree at most1: an effective degree2 common-zero sub-divisor would imply h0(E)>=2 and hyperellipticity (or genus0), impossible.
+
+Let m_P,m_0,m_1 be minimal orders of vanishing of the reduced annihilator at our three disks. Their sum <=1. Since 3<7, choose one reduced annihilating differential attaining the minima at all three points (union of three proper subspaces cannot cover the vector space), then lift to the annihilator. The Coleman integral from rational base point Q0 vanishes on rational points. For a disk containing a rational point choose an integral local parameter centered there. For m in {0,1}, the coefficient at index m+1 of the primitive evaluated on t=7*T has valuation m+1, and all later coefficients have valuation >=n-v7(n)>m+1. The latter inequality for n>=m+2 follows directly for n<7; for n>=7 use v7(n)<=n/7. Strassmann bounds the number of rational points in that disk by m+1. Empty disks contribute zero. Therefore at most 4 rational points in total reduce into the three disks. Two are Q0,Q1, neither representing a solution. Injectivity gives at most 2 primitive positive solutions.
+
+Further structural restriction: if exactly two solutions exist, either both are in disk P, forcing m_P=1 and the other disks to contain only Q0,Q1, or one is in P and the other in exactly one occupied disk, forcing the latter to be the unique common zero among the three points. No two solutions can both lie in the two occupied disks, since their combined capacity beyond the known points is at most1. This is a useful target for an actual annihilator computation, not a proof of emptiness.
+
+## 4. References and status
+Tzermias, Parametrization of low-degree points on a Fermat curve, Acta Arithmetica 108 (2003), 25–35, and Improved bounds on the number of low-degree points on certain curves, Acta Arithmetica 117 (2005), 277–282, DOI 10.4064/aa117-3-5. The original PDFs were opened; 2003 pp.27–29 and 2005 p.279 visually checked. Rank and known orbit are prior art. A search also located Putz's 2024 thesis, chapter5, treating certain non-unit coefficient (5,3,11) equations, and Jaswal's October 2026 preprint on real multiplication and x^5+y^3=z^p; the retrieved statements do not by themselves settle our fixed-core q=11 family. No comprehensive literature or novelty audit. Specific mod7 filter and use of two occupied disks in this application recorded PRIORITY UNRESOLVED. No computation of an actual Mordell-Weil generator, Coleman integral, actual annihilator or rational point list. New result is a count conditional on AR55–59, not a complete proof for q11 or Beal.
