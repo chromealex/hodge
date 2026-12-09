@@ -1,0 +1,7 @@
+LIB "elim.lib";
+ideal my = maxideal(1); my = my[1..13];
+def S = sat(I, my);
+if (typeof(S)=="list") { ideal J = S[1]; } else { ideal J = S; }
+ideal H = eliminate(J, product(my));
+print(H);
+quit;
