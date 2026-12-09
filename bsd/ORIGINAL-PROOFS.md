@@ -6704,3 +6704,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## Norm-compatible twisted class quotient and local defect
 
 **Status:** exact norm control Q_k/p^j Q_k=Q_j, compact scalar specialization and bounded local defect extension, for all good odd p; exact point kernel transitions through p^3 at eight already covered primes PASS. No new primary vanishing or uniform rank bound. Classical fine Selmer and norm-control ingredients; specialized derivation novelty unverified. [Proof and handoff](theory-heat-weber-norm-control.md).
+
+
+---
+
+## First Weber derivative: a rank-sensitive certificate
+
+**Status:** BSS finite-level Stark/Kolyvagin theory, first derivative at Gaussian (11) nonzero for p=3, 491520 actual ray classes replayed, proves faithful rank one independently of length bound. Previously closed prime; no new primary closure and no uniform nonvanishing. Published higher Fitting theory known, specialized Weber implementation and comparison priority unverified. [Proof and handoff](theory-heat-weber-first-derivative.md).
