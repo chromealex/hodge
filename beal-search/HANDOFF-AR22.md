@@ -1,0 +1,7 @@
+# HANDOFF-AR22
+
+Base ebb8864e4e72a8b3edc855c2ce2004bb03095aa0. For every unitary split X=AB,Z=CD ordinary signed redistribution exists: gB=C mod A, gD=A mod C uniquely specify g modulo AC; sufficiently large g gives eps=-1, positive weights. Power constraints and strict height not automatic. Exact minus I reduction M^p-N^p=C, b|M,a|N,M^p<Z and gD=A mod C. II (both signs) M^r-N^r=A, d|M,c|N,M^r<Z and gB=C mod A. Divisor-gap inversion at most tau(C) or tau(A) candidate representations, each by monotone exact bisection. Every strict AR21 certificate needs C,D>1; prime-power Z cannot be handled by this family at all. No universal existence, no solved Beal signature. Candidate dossier updated, PRIORITY UNRESOLVED, actual limited literature screen, no independent review.
+
+Exact connector BigInt regression executed as stored: {"status":"PASS","splits":280,"ordinary":840,"gapCases":3000,"gapHits":1022,"certCases":654,"certI":5,"certII":1,"unitSplitChecks":200,"controls":2}. Initial regression lacked positive controls for simultaneous exponent 2/3 grid; added separate synthetic lower-exponent fixtures and reran. No actual Beal fixtures, no separate Node/CAS. Reproduce node beal-search/verifyAR22.mjs. Mac BNF untouched.
+
+Next AR23: stop treating ordinary weight existence as a route to power preservation. Seek a genuinely different mechanism that works even when Z is a prime power, or a theorem forcing a minimal counterexample out of that case. No basis to claim either currently.
