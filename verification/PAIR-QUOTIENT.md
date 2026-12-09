@@ -6,7 +6,11 @@
 
     X/G = {alpha beta = R(remaining weighted coordinates)},   alpha, beta = p1 +- i p2 (after completing the square).
 
-Y = {alpha beta = R} is rational: projecting to (alpha, rest) is birational onto weighted P^4, and the inverse is undefined exactly along the surface D = {alpha = R = 0}. So H^4_prim(Y) = H^2_prim(D)(-1). The Hodge numbers match through Jac(alpha beta - R) = Jac(R). By the Lefschetz (1,1) theorem on D, **every G-invariant Hodge class of X is algebraic, on every quasi-smooth member**. Torus automorphisms of X then separate the characters inside each G-orbit.
+Why Y = {alpha beta = R} has only algebraic Hodge classes (no smoothness of D needed):
+1. On U = Y minus {alpha = 0}, beta = R/alpha is determined, so U is isomorphic to the chart {alpha != 0} of weighted P^4, which is C^4/mu_3. Its Borel-Moore homology is Q in degree 8 only, so H_4(K) -> H_4(Y) is an isomorphism, where K = {alpha = 0} in Y.
+2. K = {alpha = 0, R = 0} is the projective cone over D = {R = 0} (vertex: the beta point). It is the Thom space of a line bundle over D, so H_4(K) = H_2(D) through cones over 2-cycles.
+3. X is smooth, so Y = X/G is a rational homology manifold and H_4(Y) is pure. Hodge classes of H_2(D) lift to a resolution of D, are algebraic there by Lefschetz (1,1), and push forward. Cones over the curves give the surfaces in Y, and their preimages give the cycles on X.
+The Hodge numbers also match through Jac(alpha beta - R) = Jac(R). By the Lefschetz (1,1) theorem on D, **every G-invariant Hodge class of X is algebraic, on every quasi-smooth member**. Torus automorphisms of X then separate the characters inside each G-orbit.
 
 **Results** (persistent classes covered by this criterion alone):
 
@@ -14,9 +18,9 @@ Y = {alpha beta = R} is rational: projecting to (alpha, rest) is birational onto
 |---|---|---|
 | Dwork pencil sum x^6 - 6t prod x | 1170 | **1170** |
 | Fermat + s0 x4^3x5^3 + s1 prod | 672 | 96 (all 672 by explicit cycles) |
-| Fermat + s1 U^2 + s2 V^2 + s3 UV | 540 | **360** (explicit cycles: 108) |
+| Fermat + s1 U^2 + s2 V^2 + s3 UV | 540 | **360**; the other 180 by explicit cycles (I3, C3: 108, three_param_roles.py: 72), so **540/540** |
 | families of symmetric_families.py with persistent classes | 221 | 10 fully covered |
 
 **Consequence for the main theorem.** All 1170 persistent classes of the Dwork pencil are covered. This gives a second proof of the Hodge conjecture for the very general member, independent of Villaflor's cycle-class formula: Taylor persistence criterion plus Lefschetz (1,1). It even gives algebraicity of all 1170 persistent classes on **every** smooth member, not only the very general one. Extra Hodge classes of special members are not covered.
 
-**Status:** proof sketch. Still to write out: the weighted blow-up description of Y, quasi-smoothness of D for the members considered, and the separation step. Then it needs specialist review. The coverage numbers are exact combinatorics.
+**Status:** the argument above is written out for the Dwork pencil in paper/ (paper thread). For the other families it is the same argument with mu_3 single slots. Separation uses only automorphisms of X_s: the torus elements fixing all monomials, plus the slot swaps. Specialist review is still needed. The coverage numbers are exact combinatorics.

@@ -54,5 +54,12 @@ class MultiEngine(unittest.TestCase):
             self.assertEqual(len(cov & P), n)
 
 
+    def test_three_param_roles(self):
+        import three_param_roles as tp
+        self.assertTrue(tp.check())
+        S, P = tp.coverage()
+        self.assertEqual((len(S), len(S & P)), (72, 72))
+
+
 if __name__ == '__main__':
     unittest.main()
