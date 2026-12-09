@@ -1,0 +1,18 @@
+Fermat control v = [2 0 2 0 2] residual at psi=0: 2.481162098298086e-16  at psi=0.3: 0.3551319148897743
+grid points: 219816 M = 1528
+candidate integer directions: 36580
+v=(1, 0, 1, 0, 1)  psi=-0j  residual=1.132e-16  grid angle=0.000
+v=(37, -4, 46, -9, 41)  psi=(0.11053528-0j)  residual=1.134e-06  grid angle=0.001
+v=(41, -9, 46, -4, 37)  psi=(0.05526764+0.09572636j)  residual=1.134e-06  grid angle=0.001
+v=(21, -3, 28, -7, 24)  psi=(0.14224531-0j)  residual=3.133e-06  grid angle=0.000
+v=(24, -7, 28, -3, 21)  psi=(0.07112266+0.12318806j)  residual=3.133e-06  grid angle=0.000
+v=(46, -8, 55, -8, 46)  psi=(0.08769103+0.05062844j)  residual=3.967e-06  grid angle=0.001
+v=(10, -23, 57, -23, 10)  psi=(0.53191484+0.30710118j)  residual=5.624e-06  grid angle=0.001
+v=(35, -7, 43, -7, 35)  psi=(0.09939407+0.0573852j)  residual=6.558e-06  grid angle=0.001
+v=(19, -4, 29, -10, 23)  psi=(0.19958442-0j)  residual=1.235e-05  grid angle=0.000
+v=(23, -10, 29, -4, 19)  psi=(0.09979221+0.17284517j)  residual=1.235e-05  grid angle=0.000
+v=(21, -11, 58, -37, 32)  psi=(0.40957735+0j)  residual=2.224e-05  grid angle=0.000
+v=(32, -37, 58, -11, 21)  psi=(0.20478867+0.35470439j)  residual=2.224e-05  grid angle=0.000
+v=(25, -13, 33, -5, 20)  psi=(0.11531862+0.1997377j)  residual=2.227e-05  grid angle=0.001
+v=(20, -5, 33, -13, 25)  psi=(0.23063723-0j)  residual=2.227e-05  grid angle=0.001
+v=(18, -11, 58, -40, 29)  psi=(0.45638068+0j)  residual=2.275e-05  grid angle=0.001
