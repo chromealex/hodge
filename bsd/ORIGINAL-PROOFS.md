@@ -6767,3 +6767,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-04 — integral Brauer support splitting and labelled orbifolds
 
 **Status:** exact involution identity and support splitting sharpen 64 to 8 for smooth even-sign quotient models, quotient stack and each nonidentity inertia component modulo its own constants. An explicit two-label etale cover retains odd twists via a retraction to E, hence does not bound their orders. Exact sign/orbit models PASS; no new Sha closure, no BSD proof. Classical inputs; specialized deductions novelty unverified. [Proof and handoff](theory-string-04-orbifold-support.md).
+
+
+---
+
+## BSD-STRING-05 — CM attractor lattice and elliptic tensor leading term
+
+**Status:** exact rational CM projector, saturated product charge plane with pairing 4, four-plane lattice index 256, and L(U,s)=L_K(psi^3,s)L(E,s-1)^3; known E34 analytic rank gives order 6+r_3. Same normalized classical charges for E1 and E34 despite different analytic ranks, so entropy alone cannot detect rank. Exact lattice/point-count Euler factor checks PASS. Cubic central order/value and regulator comparison not computed. Classical CM/attractor inputs; specialized deductions novelty unverified. No new Sha closure. [Proof and handoff](theory-string-05-cm-attractor-tensor.md).
