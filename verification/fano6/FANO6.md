@@ -141,3 +141,11 @@ Next for this route: (a) d = 6 sextic sixfolds (a_j = 3, m_j ∈ {0,3}; componen
 - Voisin, The generalized Hodge and Bloch conjectures are equivalent for general complete intersections II,
   J. Math. Sci. Univ. Tokyo 22 (2015) 491–517.
 - Bai, Some motivic properties of Gushel–Mukai sixfolds, arXiv 2201.11175; Fu–Moonen, Algebraic cycles on GM varieties, EPIGA.
+
+## 6. Sextic sixfolds (d = 6, n = 8), computed on the Mac (2026-12-09)
+
+Components file and full tables: Mac `/Volumes/KINGSTON/Hodge/fano6-results/` (qb_d6_n8.txt, level_d6_n8.txt;
+components_d6_n8.pkl in atlas-general-results/). First lines:
+- `d=6 n=8: components 771 {'P': 2793771, 'J': 1531471, 'QB': 65124, 'JQB': 1555211, 'full': 179, 'newQB': 23740}`
+- `d=6 n=8: components 771; bad characters 660; {'P': 2793771, 'J': 1531471, 'pass_': 2388899, 'passJ': 2502563, 'full': 496}`
+352 components have J ∪ QB = 0. QB is a small addition for sextics (0.85% of classes).
