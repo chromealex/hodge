@@ -3021,3 +3021,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR55 — Fixed-core infinite-family congruence certificate
 
 **Status: PRIORITY UNRESOLVED.** Scale-invariant mixed virtual unit depends locally only on a/c mod q², enabling a single certified field computation to test infinite base families. Full virtual-unit image includes q-class lifts; local equation alone allows every eligible ratio after adjusting scale. Classical arithmetic inputs credited. GP implementation unexecuted, no actual family exclusion yet, no Beal proof. See PROOF-AR55.md.
+
+
+## Candidate AR58 — Two-chart shallow scale certificate
+
+**Status: PRIORITY UNRESOLVED.** First-order mixed virtual-unit expansion reduces each valuation-one scale branch to a single residue vector. Elementary tame-prime Fermat quotient congruence removes 3|B and 5|B for fixed cores (2,3); no originality claim for that congruence. No actual shallow class computation yet; deep branch unresolved; no Beal proof. See PROOF-AR58.md.
