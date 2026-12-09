@@ -3091,3 +3091,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR71 — Coupled singular affine profile and mixed nonpower
 
 **Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ONLY.** A single degree-pr root ideal has the two marginal ideals as norms. The entire singular local log, including the exceptional normalized component, is a universal affine profile with one shared scalar. The mixed class is nonzero for q<pr without requiring q>max(p,r); a third independent class/regulator defect follows, together with a common-scalar image test. Refines AR49/52/54/70, no claim of novelty of standard projectors or Selmer sequence. No universal global incompatibility, no new family closure or Beal proof. See PROOF-AR71.md.
+
+
+## Candidate AR72 — Split-support affine ray obstruction
+
+**Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ONLY.** The full common factor splits locally at all primes over AC. Exact ray quotient kernel characterizes simultaneous global virtual-unit compatibility with these splitting conditions, including q-class lifts. Folded harmonic recurrence and explicit two-principal-ideal certificate for fixed cores implemented. Classical ray exact sequence and CRT credited. GP unexecuted, no actual new ray groups, no new full family closure or Beal proof. See PROOF-AR72.md.
