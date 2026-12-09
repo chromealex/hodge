@@ -1,0 +1,9 @@
+int phi^2, phi'^2, phi''^2 = 3/8 pi**2/2 2*pi**4  ratio = 8*pi**2 = 8 pi^2? True
+D,n,b (2, 2, 2) exact sum ||Pi_SB v||^2/||v||^2 = 1.9861 <= bound 1.9861 True
+D,n,b (2, 3, 3) exact sum ||Pi_SB v||^2/||v||^2 = 1.3578 <= bound 1.3578 True
+D,n,b (3, 2, 2) exact sum ||Pi_SB v||^2/||v||^2 = 2.7768 <= bound 3.5417 True
+D,n,b (2, 4, 3) exact sum ||Pi_SB v||^2/||v||^2 = 0.9493 <= bound 0.9493 True
+continuum n=5: n^2 * ratio = 5.7411 (<= 8)
+continuum n=10: n^2 * ratio = 6.3544 (<= 8)
+continuum n=20: n^2 * ratio = 6.5222 (<= 8)
+continuum n=50: n^2 * ratio = 6.5695 (<= 8)

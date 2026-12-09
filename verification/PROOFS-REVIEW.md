@@ -1949,6 +1949,26 @@ DC 30/30, FC 15/15).
 - "S₁ exists only at ψ = 5/3": the branch checks this only at sample values of c. The conclusion does not need it.
 - Literature: a quick search found no such cycle. Prior art for the explicit cycle is not established. The arithmetic (DPVZ Asai) and the 1/π² link (Almkvist–Guillera) are known; the cycle itself is apparently new.
 
+## Yang–Mills QM-10 (good-boundary Gaussian obstruction, research/yang-mills 70c080f), review 2026-12-10
+
+**Verdict: CORRECT** as an upper bound in the *ordered* limit β→∞ (fixed lattice), then b→∞. The text itself honestly says this is not the physical trajectory β = O(log b) and not a refutation of the gap.
+
+- **§2 (Laplace limit, fixed lattice):** standard.
+  - d_Q is injective on the forest-fixed coordinates.
+  - Y = d_QX + c has covariance d_Q(d_Qᵀd_Q)⁻¹d_Qᵀ = Π_S.
+  - Normalisation constants cancel in the Rayleigh quotient.
+- **§3 (Rayleigh):** E Var_B f ≤ Var(f − g) for any g that is measurable outside B (plus a constant).
+  - r_B ⊥ S_B ⇒ ⟨r_B, d_QX⟩ uses only links outside B.
+  - In the limit: Var⟨p_B,Y⟩ = ‖p_B‖², since p_B ∈ S_B ⊂ S.
+  - Passing to an essential infimum via continuity in η at fixed β is correct.
+- **§4: the bound ‖Π_{S_B}v‖² ≤ Σ_{R_B}|v − v̄|² is correct.** For a link e in direction i, (de) gives ±1 on the plaquettes (i,j) at x and x−e_j, so d_Bᵀ(orientation-wise constant) = 0.
+  - **Own check** `proofs-review/ym_qm10_check.py`:
+    - exact projections on lattices D=2,3: (2,2,2) 1.986 ≤ 1.986; (3,2,2) 2.777 ≤ 3.542; (2,4,3) 0.949 ≤ 0.949;
+    - continuum constants ∫φ² = 3/8, ∫φ′² = π²/2, ∫φ″² = 2π⁴, ratio 8π² (sympy, exact);
+    - n²·(Σ local variances)/‖F‖² = 5.74, 6.35, 6.52, 6.57 at n = 5, 10, 20, 50, all ≤ 8. The branch's 6.97 at b = 200 is a finite-b effect.
+  - Neumann Poincaré on a cube of side 1/n has constant 1/(π²n²). φ = sin² is C¹ at 0 and 1, so F ∈ H¹.
+- **Significance:** this is a negative, technical result. It shows that the QM-9 witnesses alone do not give a local gap uniform in β. It does not touch the physical regime.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -1958,6 +1978,7 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-10: YM QM-10 CORRECT (ordered limit; 8/n^2 confirmed, own constants and projections ym_qm10_check.py).
 - 2026-12-09: ML-10 completeness of S1∩T CLOSED by exact count (Laurent polynomials in q, sympy real_roots): 2 roots for all 30 tori. The cycle for v at psi=5/3 is proved.
 - 2026-12-09: ML-10 cycle S1 at psi=5/3 CORRECT (exact identities, index +-2 in parameter plane by own reduction to a 1-D problem, closure without boundary points in the torus); V-component proportional to v automatically (h^{2,2}(V)=1). Missing: one interval computation on a compact segment.
 - 2026-12-09: YM QM-0..4 (a1e8c49) CORRECT, standard (Knabe/RK); theta_n and the operator inequality checked (ym_qm2_check.py).
