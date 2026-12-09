@@ -12,13 +12,15 @@ from collections import defaultdict
 from close_pieces import piece_chars
 from pft_sanity import best_partition
 from piece_ft import gcd_list
-d = 6; P = 10009
+d = 6
+QOV = {}; P = 10009
 def invariants(b, cols, U=None):
     """list of (weight, poly) with poly = dict{exponent tuple: coeff}"""
     N = len(b); U = U or best_partition(b, cols); inv = []
     for u in U:
         q = gcd(d, gcd_list([b[i] for i in u] + [e for i in u for e in cols[i]]))
         if len(u) == 1:
+            q = QOV.get(u[0], q)  # optional smaller quotient (subgroup of H_b), see WW-11
             e = [0] * N; e[u[0]] = q; inv.append((q, {tuple(e): 1})); continue
         vals = [b[i] for i in u]; rp = gcd(d, gcd_list([v - vals[0] for v in vals[1:]])); n = len(u)
         for k in range(1, n):

@@ -43,6 +43,7 @@ def fp(b, cols, gm, N, seeds=(3, 5, 7)):
     W0, pairs = fp_pairs(b, cols, gm, N)
     if not pairs: return ('FPbad', tuple(sorted(W0)))
     a = W0.count(1)
+    if a > 4 or any(w not in (1, 2, 3, 4) for w in W0) or len(W0) - a < 2: return ('FPshape', tuple(sorted(W0)))  # WW-9 local-term argument
     for sd in seeds:
         rng = random.Random(sd * 1000003 + sum(b) * 31 + b[0])
         W, G = rewrite(b, cols, gm, rng)

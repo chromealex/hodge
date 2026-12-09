@@ -104,6 +104,7 @@ def fh(b, cols, gm, N, seeds=(3, 5, 7)):
     if bl is None: return ('notFH',)
     W, xs, oth, fw, fch, gens = bl
     n, bad, M2, M3 = bad_chars(fw, fch, N, gens)
+    if n != 4: return ('FHdim', tuple(sorted(W)), n)   # WW-8 needs cubic-fourfold fibres
     cb = canon(list(b), M2, M3)
     if cb in set(bad): return ('FHbad', tuple(sorted(W)), n)
     for sd in seeds:

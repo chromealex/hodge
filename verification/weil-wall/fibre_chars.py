@@ -12,12 +12,14 @@ from pft_sanity import best_partition
 from piece_ft import gcd_list
 from linear_var import invariants
 d = 6
+QOV = {}
 def coord_chars(b, cols, N):
     """char vector (in Z^N) of each invariant coordinate, in the order of invariants()"""
     U = best_partition(b, cols); out = []; cons = []
     for u in U:
         q = gcd(d, gcd_list([b[i] for i in u] + [e for i in u for e in cols[i]]))
         if len(u) == 1:
+            q = QOV.get(u[0], q)  # optional smaller quotient (subgroup of H_b), see WW-11
             e = [0] * N; e[u[0]] = q; out.append(e); continue
         vals = [b[i] for i in u]; rp = gcd(d, gcd_list([v - vals[0] for v in vals[1:]])); n = len(u)
         for i in u[1:]:
