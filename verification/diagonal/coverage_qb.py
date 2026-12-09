@@ -121,6 +121,9 @@ if __name__ == '__main__':
     src = sys.argv[3] if len(sys.argv) > 3 else os.path.join(HERE, '..', 'atlas-general', f'components_d{d}_n{n}.pkl')
     st = Setting(d, n)
     D = pickle.load(open(src, 'rb'))
+    if len(sys.argv) > 5:                      # chunk i of m (for parallel runs): ... src i m
+        ci, cm = int(sys.argv[4]), int(sys.argv[5])
+        D = {kk: v for t_, (kk, v) in enumerate(sorted(D.items())) if t_ % cm == ci}
     T = dict(P=0, J=0, QB=0, U=0, rec=0, full=0)
     rows = []
     for kk, v in D.items():
