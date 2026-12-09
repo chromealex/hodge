@@ -1,0 +1,69 @@
+d=10 W=(6, 2, 1, 1, 0, 0): persistent 480, open 64
+  4 blocks: rank 4, commutant lambda-line 1, t-line 2, t-line group order 360000, reflection det -0.809+0.588j
+  4 blocks: rank 4, commutant lambda-line 1, t-line 2, t-line group order 360000, reflection det -0.809-0.588j
+  4 blocks: rank 4, commutant lambda-line 1, t-line 2, t-line group order 360000, reflection det 0.309+0.951j
+  4 blocks: rank 4, commutant lambda-line 1, t-line 2, t-line group order 360000, reflection det 0.309-0.951j
+d=10 W=(4, 2, 2, 1, 1, 0): persistent 496, open 64
+  4 blocks: rank 4, commutant lambda-line 1, t-line 2, t-line group order 360000, reflection det -0.809+0.588j
+  4 blocks: rank 4, commutant lambda-line 1, t-line 2, t-line group order 360000, reflection det -0.809-0.588j
+  4 blocks: rank 4, commutant lambda-line 1, t-line 2, t-line group order 360000, reflection det 0.309+0.951j
+  4 blocks: rank 4, commutant lambda-line 1, t-line 2, t-line group order 360000, reflection det 0.309-0.951j
+
+[exited with code 0]
+d=12 W=(9, 1, 1, 1, 0, 0): persistent 1092, open 144
+  8 blocks: rank 9, commutant lambda-line 1, t-line 3, t-line group order >20000, reflection det -0.500+0.866j
+  8 blocks: rank 9, commutant lambda-line 1, t-line 3, t-line group order >20000, reflection det -0.500-0.866j
+d=12 W=(8, 2, 1, 1, 0, 0): persistent 1068, open 128
+  4 blocks: rank 8, commutant lambda-line 1, t-line 4, t-line group order >20000, reflection det -0.000+1.000j
+  4 blocks: rank 8, commutant lambda-line 1, t-line 4, t-line group order >20000, reflection det -0.500+0.866j
+  4 blocks: rank 8, commutant lambda-line 1, t-line 4, t-line group order >20000, reflection det -0.500-0.866j
+  4 blocks: rank 8, commutant lambda-line 1, t-line 4, t-line group order >20000, reflection det 0.000-1.000j
+d=12 W=(6, 3, 1, 1, 1, 0): persistent 702, open 48
+  2 blocks: rank 6, commutant lambda-line 1, t-line 6, t-line group order >20000, reflection det -0.866+0.500j
+  2 blocks: rank 6, commutant lambda-line 1, t-line 6, t-line group order >20000, reflection det -0.866-0.500j
+  2 blocks: rank 6, commutant lambda-line 1, t-line 6, t-line group order >20000, reflection det 0.866+0.500j
+  2 blocks: rank 6, commutant lambda-line 1, t-line 6, t-line group order >20000, reflection det 0.866-0.500j
+d=12 W=(6, 2, 2, 2, 0, 0): persistent 3612, open 288
+  24 blocks: rank 4, commutant lambda-line 1, t-line 2, t-line group order >20000, reflection det -0.500+0.866j
+  24 blocks: rank 4, commutant lambda-line 1, t-line 2, t-line group order >20000, reflection det -0.500-0.866j
+  8 blocks: rank 6, commutant lambda-line 1, t-line 6, t-line group order >20000, reflection det -0.500+0.866j
+  8 blocks: rank 6, commutant lambda-line 1, t-line 6, t-line group order >20000, reflection det -0.500-0.866j
+d=12 W=(6, 2, 2, 1, 1, 0): persistent 794, open 112
+  2 blocks: rank 6, commutant lambda-line 1, t-line 6, t-line group order >20000, reflection det -0.866+0.500j
+  2 blocks: rank 6, commutant lambda-line 1, t-line 6, t-line group order >20000, reflection det -0.866-0.500j
+  2 blocks: rank 6, commutant lambda-line 1, t-line 6, t-line group order >20000, reflection det 0.866+0.500j
+  2 blocks: rank 6, commutant lambda-line 1, t-line 6, t-line group order >20000, reflection det 0.866-0.500j
+  4 blocks: rank 8, commutant lambda-line 1, t-line 2, t-line group order >20000, reflection det -0.500+0.866j
+  4 blocks: rank 8, commutant lambda-line 1, t-line 2, t-line group order >20000, reflection det -0.500-0.866j
+d=12 W=(5, 4, 2, 1, 0, 0): persistent 348, open 64
+  8 blocks: rank 4, commutant lambda-line 1, t-line 1, t-line group order >20000, reflection det -0.500+0.866j
+  8 blocks: rank 4, commutant lambda-line 1, t-line 1, t-line group order >20000, reflection det -0.500-0.866j
+d=12 W=(5, 3, 1, 1, 1, 1): persistent 1536, open 72
+  12 blocks: rank 6, commutant lambda-line 1, t-line 1, t-line group order >20000, reflection det -1.000-0.000j
+d=12 W=(5, 2, 2, 1, 1, 1): persistent 1308, open 36
+  6 blocks: rank 6, commutant lambda-line 1, t-line 1, t-line group order >20000, reflection det -1.000-0.000j
+d=12 W=(4, 4, 2, 1, 1, 0): persistent 790, open 96
+  4 blocks: rank 4, commutant lambda-line 1, t-line 4, t-line group order >20000, reflection det -0.866+0.500j
+  4 blocks: rank 4, commutant lambda-line 1, t-line 4, t-line group order >20000, reflection det -0.866-0.500j
+  4 blocks: rank 4, commutant lambda-line 1, t-line 4, t-line group order >20000, reflection det 0.866+0.500j
+  4 blocks: rank 4, commutant lambda-line 1, t-line 4, t-line group order >20000, reflection det 0.866-0.500j
+  2 blocks: rank 8, commutant lambda-line 1, t-line 4, t-line group order >20000, reflection det -0.000+1.000j
+  2 blocks: rank 8, commutant lambda-line 1, t-line 4, t-line group order >20000, reflection det -0.000-1.000j
+d=12 W=(4, 3, 2, 1, 1, 1): persistent 978, open 210
+  24 blocks: rank 4, commutant lambda-line 1, t-line 1, t-line group order 1536, reflection det -1.000-0.000j
+  6 blocks: rank 4, commutant lambda-line 1, t-line 1, t-line group order 648, reflection det -1.000-0.000j
+  3 blocks: rank 6, commutant lambda-line 1, t-line 1, t-line group order >20000, reflection det -1.000-0.000j
+  12 blocks: rank 6, commutant lambda-line 1, t-line 2, t-line group order 9216, reflection det -1.000-0.000j
+d=12 W=(4, 2, 2, 2, 1, 1): persistent 1884, open 312
+  36 blocks: rank 6, commutant lambda-line 1, t-line 2, t-line group order 9216, reflection det -1.000-0.000j
+  12 blocks: rank 8, commutant lambda-line 1, t-line 2, t-line group order >20000, reflection det -1.000-0.000j
+d=12 W=(3, 3, 3, 1, 1, 1): persistent 1584, open 864
+  24 blocks: rank 6, commutant lambda-line 1, t-line 3, t-line group order 1728, reflection det -1.000-0.000j
+  24 blocks: rank 6, commutant lambda-line 1, t-line 3, t-line group order 216, reflection det -1.000+0.000j
+  36 blocks: rank 7, commutant lambda-line 1, t-line 1, t-line group order >20000, reflection det -1.000-0.000j
+  24 blocks: rank 9, commutant lambda-line 1, t-line 3, t-line group order >20000, reflection det -1.000-0.000j
+  12 blocks: rank 9, commutant lambda-line 1, t-line 3, t-line group order 13824, reflection det -1.000-0.000j
+d=12 W=(3, 3, 2, 2, 1, 1): persistent 1060, open 144
+  8 blocks: rank 6, commutant lambda-line 1, t-line 1, t-line group order >20000, reflection det -1.000-0.000j
+  8 blocks: rank 6, commutant lambda-line 1, t-line 3, t-line group order 1728, reflection det -1.000-0.000j
+  8 blocks: rank 6, commutant lambda-line 1, t-line 3, t-line group order 216, reflection det -1.000+0.000j
