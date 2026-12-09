@@ -1994,6 +1994,20 @@ DC 30/30, FC 15/15).
 - **BSD:** Weber/bad-17 series (12 entries) and BSD-STRING-01..20, all labelled reductions and obstructions. Queued.
 - **YM** (872ba8e → dec0462): about 10 new sections (gauge orbit, flat orbit, cube seed obstruction, complex-coupling transport, wrapping, seam); all negative/limiting by their own labels. QM-0..4, QM-10, PHYS-1..6 were checked separately (see above). The rest is queued.
 
+## new-atlases NA-1..NA-3 (quartic eightfolds in P⁹, main 5fa1372), review 2026-12-10
+
+**Verdict: NA-2 CORRECT, reproduced in full by my own code: 895 513 / 895 513 classes, 697 / 697 components.** NA-1 is accepted with a caveat (see below). NA-3 is only a sanity test, and the branch honestly calls it necessary but not sufficient.
+
+- **Kloosterman 2104.14845 Thm 4.14 at k = 4:** applicable. X is a smooth quartic (e = 4) in P^{2k+1} = P⁹, and Z = V(A₁..A₅) is a complete intersection of dimension 4 with deg A_i ≤ 3 = e − 1. The rest is SR-9..11 / CIHL-002 verbatim (Hilbert scheme properness ⇒ all smooth members).
+- **Torus translates:** distinct b ∈ (Z/4)^{10} with Σb ≡ 0 are distinct characters of G = μ₄^{10}/μ₄. So span{[gZ]} = span{e_b : b ∈ supp}, and Galois stability gives rational classes, as in SR-9.
+- **Own block supports** (Singular over Q(ζ₈), `proofs-review/quartic8_ci_recount.py`):
+  - L {(1,3),(2,2),(3,1)}, Q {(2,2)}, AS1 {(2,1,3,2),(2,3,1,2)}, AS2 {a₀+a₃ = a₁+a₂ = 4, all odd}. These match `ci_blocks.py`. F_block = ΣAB holds exactly in each case.
+  - The **product formula** is checked directly at n = 10 on two whole designs (L+Q+L+Q+L: 27 characters; AS1+AS2+L: 24). Both are CI (affine dimension 5).
+- **Own coverage:** own persistence (Galois-stable pure middle cosets, Σa = 20) on the S lists from `components_d4_n10.pkl`, and own enumeration of all designs (pairs L/Q, quadruples AS1 with each special pair, AS2 with each 2+2 split).
+  - P matches the branch on all 697 components (0 mismatches); covered = P everywhere.
+  - Completeness of `block_options` is not needed for correctness, since coverage reaches 100%.
+- **NA-1 (completeness of the atlas, 697):** not re-enumerated independently. The canonisation (refinement invariant + explicit isomorphism test) is correct as a scheme: it neither glues nor duplicates. The control n = 8 → 183 matches. The search is the same as ATL (reviewed earlier).
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -2003,6 +2017,7 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-10: new-atlases NA-2 CORRECT, quartic eightfolds 895513/895513, 697/697 reproduced by own code (quartic8_ci_recount.py, Singular supports + own P + own designs); NA-1 atlas not re-enumerated.
 - 2026-12-09 21:10 (scheduled): Beal c925ea0 — AR88 h=1 certified, AR83 GL2(F11) image confirmed; BSD 19a5a4f and YM dec0462 triage, queue extended.
 - 2026-12-10: Beal AR81 §2-3 CORRECT (identities, nonprimitive solution, 4 twists of E* conductor 5400; beal_ar81_check.py); sieve counts not recomputed.
 - 2026-12-10: YM QM-10 CORRECT (ordered limit; 8/n^2 confirmed, own constants and projections ym_qm10_check.py).
