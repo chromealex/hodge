@@ -1,0 +1,145 @@
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 2 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 2 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 2, 2, 2, 2, 2) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 2 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FH W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FH W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FH W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FH W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FH W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FH W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FH W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FH W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FH W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FH W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FH W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FH W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 1, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 1, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 1, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 1, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 1, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 1, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 1, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 1, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 2, 2, 2, 2, 3) ties 1 theirs True mine True OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 4) ties 1 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+FP W (1, 1, 1, 1, 2, 2, 2, 3) ties 2 theirs False mine False OK
+TALLY ((criterion, theirs-accepted): [agree, disagree]): {('FH', True): [40, 0], ('FH', False): [12, 0], ('FP', True): [52, 0], ('FP', False): [40, 0]}
