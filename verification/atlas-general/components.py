@@ -178,6 +178,66 @@ class Setting:
         return comps
 
 
+_ST = None
+
+
+def _init(d, n):
+    global _ST
+    _ST = Setting(d, n)
+
+
+def _task(args):
+    Smask, js = args
+    st = _ST
+    base = list(st.MON[Smask])
+    out = []
+    for j in js:
+        r = st.closure(base + [st.MON[j]])
+        if r is not None:
+            out.append((st.canon(r[0]), r[0], r[1]))
+    return out
+
+
+def search_parallel(st, procs, verbose=True):
+    """same BFS as Setting.search, each round's (component, monomial) closures spread over processes"""
+    from multiprocessing import get_context
+    t = time.time()
+    comps, frontier = {}, []
+    with get_context('spawn').Pool(procs, initializer=_init, initargs=(st.d, st.n)) as pool:
+        seeds = {}
+        for j, m in enumerate(st.MON):
+            seeds.setdefault(tuple(sorted(m)), j)
+        empty = np.zeros(len(st.MON), bool)
+        Pm = {}
+        for j in range(len(st.MON)):
+            Pidx, _ = st.P([st.MON[j]])
+            if len(Pidx):
+                v = np.zeros(len(st.C), bool); v[Pidx] = True; Pm[j] = v
+        if verbose:
+            print(f'admissible monomials {len(Pm)} of {len(st.MON)}', flush=True)
+        tasks = [(empty, [j]) for j in seeds.values() if j in Pm]
+        rounds = 0
+        while tasks:
+            rounds += 1
+            nf = []
+            for out in pool.imap_unordered(_task, tasks, chunksize=1):
+                for k, Smask, Pidx in out:
+                    if k not in comps:
+                        comps[k] = (int(Smask.sum()), len(Pidx), Smask, Pidx); nf.append(k)
+            tasks = []
+            for k in nf:
+                Smask, Pidx = comps[k][2], comps[k][3]
+                Yp = st.perp(list(st.MON[Smask]))
+                outside = np.nonzero(((st.MON @ Yp.T) % st.d).any(1))[0]
+                PK = np.zeros(len(st.C), bool); PK[Pidx] = True
+                js = [int(j) for j in outside if j in Pm and (PK & Pm[j]).any()]
+                for c in range(0, len(js), 16):
+                    tasks.append((Smask, js[c:c + 16]))
+            if verbose:
+                print(f'd={st.d} n={st.n} round {rounds}: components {len(comps)}, new {len(nf)}, next tasks {len(tasks)}, {time.time()-t:.0f}s', flush=True)
+    return comps
+
+
 def summary(st, comps):
     from collections import Counter
     rows = sorted(comps.values(), key=lambda r: (r[0], -r[1]))
@@ -188,7 +248,8 @@ if __name__ == '__main__':
     d, n = int(sys.argv[1]), int(sys.argv[2])
     st = Setting(d, n)
     print('characters', len(st.C), 'middle', int(st.middle.sum()), 'monomials', len(st.MON), flush=True)
-    comps = st.search()
+    procs = int(sys.argv[3]) if len(sys.argv) > 3 else 1
+    comps = search_parallel(st, procs) if procs > 1 else st.search()
     rows, dist = summary(st, comps)
     print(f'RESULT d={d} n={n} (dim {n-2}): {len(comps)} monomial components up to S_{n}')
     print('by |S| (dim mod GL):', dist)
