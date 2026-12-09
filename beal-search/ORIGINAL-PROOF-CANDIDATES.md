@@ -2306,3 +2306,51 @@ Important overlapping literature located by actual web searches on 2026-12-09: B
 References for standard splitting: https://openmaths.org/courses/NT-ANT/cyclotomic-fields.html ; standard Minkowski bound: https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/NumberField/ClassNumber.html . No independent review, no new unrestricted Beal signature proved, no proof of Beal. Mac BNF untouched.
 
 Reproduce node beal-search/verifyAR33.mjs. Exact BigInt tests cover integral cyclotomic arithmetic, conjugation, both normalizations of alpha, norm-one residue groups modulo 2 and 4, explicit local exceptional torsion, and the integer norm inequality. They are regressions of the algebra, not a proof of the class group theorems, and do not test hypothetical actual Beal solutions.
+
+
+## Candidate AR34 — Good-prime norm bounds for general integer bases
+
+**Status:** PRIORITY UNRESOLVED / OVERLAPPING STRONGER CLAIM EXISTS. Extension of AR33; Mihailescu arXiv:2509.18275 claims a stronger theorem, not used or independently verified. The elementary non-CM barrier is not separately claimed original. Full proof and limitations follow.
+
+# PROOF-AR34 — Good-prime norm obstruction and the non-CM Kummer barrier
+
+## 1. Statement
+
+Let U>A>1 be coprime positive integers, p,q distinct odd primes, and U^p-A^p=B^q with B>1. This includes A^p+B^q=C^r when p|r and U=C^(r/p), without assuming U is a power of two. Put K=Q(zeta_p), n=p-1, h^-=h(K)/h(K+). For a prime l!=p set f_l=ord_p(l), and T_l=l^(f_l/2)+1 for even f_l, l^f_l-1 for odd f_l. Call a prime l good if l!=q and either l=p or q does not divide T_l. For an integer V define V_g as the product of its full prime powers at good primes, including V_g=1 if none. Assume q does not divide h^-.
+
+Then each of M=U_g and M=A_g satisfies
+ M^(n*q) < 2^(n*q) * p * U^n.
+There is also a joint bound
+ (U_g*A_g)^(n*q) < 4^(n*q) * p^2 * U^(2*n).
+In particular, when U>=4 and every prime of U is good there is no solution. For any fixed p and fixed finite allowed support S of U, only finitely many distinct odd q can remain: primes dividing h^- or belonging to S or dividing some T_l for l in S other than p. No bound on varying S or h^- as p grows is asserted. For U a power of p, the local obstruction vanishes for every distinct odd q, so only q|h^- could remain. The U>=4 restriction is explicit.
+
+## 2. Global extraction, independent of the prime support
+
+The integral ideal factorization from AR33 applies verbatim to coprime U,A (no parity needed). Put zeta=zeta_p, d=U-A, Q=(U^p-A^p)/d and e=1 if p|d, otherwise 0. Reduction modulo d gives gcd(d,Q)=gcd(d,p), and LTE gives v_p(Q)=1 if e=1. If e=0, Q is a qth power, and if e=1, Q=p times a qth power. Thus Q=p^e W^q, W positive integral. With alpha=(U-A*zeta)/(1-zeta)^e, the unique prime above p has been removed. The ideals of the conjugates of alpha are pairwise coprime, since a common prime away from p would divide both A and U. Hence (alpha)=I^q with N(I)=W. The ideals I and bar(I) are prime to U*A: this also follows from gcd(Q,U*A)=1 by reducing its polynomial modulo U or A.
+
+For clarity recall the relative extraction. The class of I/bar(I) is killed by q and lies in the kernel of the class norm to K+. That norm is surjective on q-primary components (its composite with extension is multiplication by 2). The kernel therefore has order equal to the q-part of h^-. Under q not dividing h^- choose beta with (beta)=I/bar(I), and let R=alpha/bar(alpha). Write beta^q=epsilon R for an integral unit epsilon. Since K is CM, epsilon/bar(epsilon) is a root of unity by Kronecker. Set b=(beta/bar(beta))^((q+1)/2)/R. Then (b)=I/bar(I), b*bar(b)=1, and b^q=xi R for xi in mu_(2p). In a CM field every embedding commutes with complex conjugation, so |sigma(b)|=1 for every embedding. This last assertion is essential.
+
+## 3. Local norm-one groups at good primes
+
+For l!=p the cyclotomic splitting law gives O/lO=product of n/f_l copies of F_(l^f_l). If f_l is even, conjugation acts on each component as Frobenius f_l/2, and the norm-one group per component has size l^(f_l/2)+1. If f_l is odd, conjugation swaps components in pairs, and the group per pair has size l^f_l-1. Thus the group size is a power of T_l. For l=p, reduce first modulo the unique prime above p: conjugation acts trivially on F_p, whose norm-one subgroup has order 2. The kernel in the units of O/pO is a p-group, by its nilpotent maximal ideal filtration. For every l, the kernel of reduction modulo l^a to modulo l in the full unit group is an l-group, by the filtration 1+l^j O. Intersecting with the norm-one subgroup does not change this prime-power property. Consequently for every good l the qth-power map is injective on the norm-one group modulo l^a for every a>=1. CRT gives injectivity for every modulus supported on good primes, including the trivial modulus 1.
+
+## 4. Two congruences, including the ramified prime p
+
+Put rho=(1-zeta^(-1))/(1-zeta)=-zeta^(-1), a root of unity. The exact ratio is R=rho^e*(U-A*zeta)/(U-A*zeta^(-1)). At primes dividing U the denominator U-A*zeta^(-1) is a unit; similarly at primes dividing A. If p divides U*A, e=0, because gcd(U,A)=1. Thus the following congruences are valid including at the ramified prime p:
+ R = theta_U mod U, theta_U=rho^e*zeta^2,
+ R = theta_A mod A, theta_A=rho^e.
+They are in the localization at the indicated primes, not assertions that fractional elements are integral globally. Both theta values are roots of unity of norm one, and neither equals R exactly: cancellation would force U*(1-zeta^2)=0 or A*(zeta-zeta^(-1))=0 respectively.
+
+Since gcd(q,2p)=1 choose eta_U, eta_A in mu_(2p) with eta_U^q=xi*theta_U and eta_A^q=xi*theta_A. Both have norm one under conjugation. Reducing b^q=xi R and using the previous section gives b=eta_U mod U_g, b=eta_A mod A_g. The differences delta_U=b-eta_U and delta_A=b-eta_A are nonzero. For either modulus M, its difference belongs to M*bar(I)^(-1): at the primes of M this follows from the congruence and coprimality with I; elsewhere both b and eta lie in bar(I)^(-1). Therefore M^n<=|N(delta)| W<=2^n W, because every conjugate of b and eta has absolute value one. Multiplying the two inequalities, or taking norms of the product of the differences, gives (U_g*A_g)^n<=4^n W^2. The estimate W^q=Q/p^e<p U^n follows by summing p terms each at most U^n, with strict inequality since A<U. Raising to q proves both bounds in section 1. If U_g=U>=4, then 2^((q-2)*n)<p, impossible as in AR33. The restriction on q for fixed support follows directly from the definition of good primes and the class number assumption. QED.
+
+These bounds also imply A_g<2*p^(1/(n*q))*U^(1/q), even if U has bad primes. This is a genuine necessary condition on the original equation under the class-number assumption. It need not be contradictory: the good parts may be small. For U=2^s this recovers AR33. If U=p^s with U>=4 and h^-=1 (e.g. p=3,5,7 as proved in AR33), all distinct odd q are excluded. This extension is limited to the repeated exponent equation U^p-A^p=B^q.
+
+## 5. Why adjoining a radical does not remove p|r by the same proof
+
+Suppose p does not divide r in A^p+B^q=2^r. Put t=2^(1/p)>0 and L=Q(zeta_p,t). The polynomial X^p-2 is Eisenstein at 2; Q(t) has degree p. The degree of L over K is p: alternatively, if t belonged to K its degree p would divide p-1, and X^p-2 splits over L with a Kummer group of prime order p. Let tau fix zeta_p and send t to zeta_p*t; let c be complex conjugation fixing the real t. Then c*tau*c=tau^(-1), so c is not central. In particular L is Galois but not CM (complex conjugation in a Galois CM field is central). More concretely for u=t^r and U>A>0 replaced here by the real u>A, define R0=(u-A*zeta_p)/(u-A*zeta_p^(-1)). It satisfies R0*c(R0)=1, but is NOT of absolute value 1 under all embeddings. Choose tau^j with j*r=1 mod p (possible since p does not divide r). Under that embedding the numerator has magnitude |u-A|, and the denominator has magnitude |u-A*zeta_p^(-2)|, strictly larger since u,A>0 and zeta_p^2!=1. Thus |tau^j(R0)|<1. Likewise the relation b*c(b)=1 alone would not ensure |sigma(b)|=1 for all embeddings in L. The Kronecker unit argument for epsilon/c(epsilon) is also not justified there. The relative norm from L to K of R0 is 1, since both numerator and denominator have norm u^p-A^p; simply taking this norm loses the nonconstant ratio. These are explicit obstacles, not a proof that every Kummer-based method fails. A new global height or unit-control argument would be necessary for this extension. No assertion that the p not dividing r branch is solved.
+
+## 6. Literature and scope
+
+Actual searches 2026-12-09 verified the cyclotomic splitting law (Encyclopedia of Mathematics, https://encyclopediaofmath.org/wiki/Cyclotomic_field and https://openmaths.org/courses/NT-ANT/cyclotomic-fields.html), the central-conjugation characterization of Galois CM fields (Wiese, https://math.uni.lu/wiese/talks/CM.pdf, indexed slide 4), and the abstract of Mihailescu, The strong Fermat-Catalan Equation, arXiv:2509.18275, https://arxiv.org/abs/2509.18275. The latter claims a stronger exclusion for p>3; its full proof and refereeing status have not been independently established here and it is NOT used as a premise. The classical class group and residue-field facts are not asserted original. The good-prime bounds are recorded as PRIORITY UNRESOLVED / OVERLAPPING STRONGER CLAIM EXISTS, an extension of AR33, not a claim of previously unknown mathematics. The Kummer barrier is elementary and not an independent originality claim. No exhaustive literature audit or independent review.
+
+This does not solve the stated goal of removing p|r. No unrestricted Beal signature proved, no proof of Beal. Mac BNF untouched. Reproduce node beal-search/verifyAR34.mjs; finite exact tests exercise local group counts and torsion, ratio congruences including p, and integer norm inequalities; they do not prove the class-group theorem or represent actual Beal counterexamples.
