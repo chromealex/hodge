@@ -6868,3 +6868,9 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-20 — cross-conic path exclusion and closure of degree-two ansatz
 
 **Status:** all remaining infinity placements in the distinct-pencil path excluded by local parity, complete-quadrangle incidence and Bézout. Together with STRING-12–19 this excludes dominant x-only rational lifts with all three reduced plane degrees at most two, not arbitrary correspondences or higher-degree maps. Exact placement audit PASS (25 ordered placements, two local parity rows); STRING-19 resultants independently replayed (162/162 nonzero, degrees preserved). Standard geometry; specialized priority unverified, no referee review, no new literature search. No nonzero CM cycle or Sha closure. Recommend ending the restricted degree-escalation route. [Proof and handoff](theory-string-20-cross-conic-path-obstruction.md).
+
+---
+
+## BSD-ARITH-21 — analytic weight continuation and four-value certificate at inert primes
+
+**Status:** deduction from Jaswal's 9 December 2026 preprint, Theorem 1.2 and equations (6.2)–(6.5), not independent validation of its deep inputs. Restricted analytic weight continuation with falling-factorial tail bounds yields b0=b1=0 and, if b2 is nonzero, finiteness of the entire inert p-primary Sha with log_p order <= v_p(b2)-2. The normalized four-critical-value combination (11 V4 - 56 V3 + 114 V2 - 104 V1)/24 recovers b2 mod p^4 for every inert p>=7; a nonzero residue forces vanishing. Exact polynomial and valuation model PASS (78+8770), no actual V_j evaluated and no new primary closed. Uniform nonvanishing across p and split-prime half remain open. Classical analytic ingredients, specialized priority unverified. [Proof and handoff](theory-arith-21-inert-weight-certificate.md).
