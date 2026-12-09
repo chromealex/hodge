@@ -1,0 +1,245 @@
+{
+  "status": "PASS",
+  "fixtures": 12,
+  "localChecks": 15,
+  "lattesIdentities": 1101,
+  "permutationChecks": 6606,
+  "branchChecks": 133,
+  "details": [
+    {
+      "map": "t^2",
+      "extra": 0,
+      "baseDigits": [
+        4,
+        7
+      ],
+      "ZDigits": 43,
+      "legs": [
+        {
+          "prime": "13",
+          "leg": "difference",
+          "valuation": 1,
+          "precision": 2
+        }
+      ],
+      "depthDivides": "1"
+    },
+    {
+      "map": "t^2",
+      "extra": 2,
+      "baseDigits": [
+        6,
+        11
+      ],
+      "ZDigits": 74,
+      "legs": [
+        {
+          "prime": "13",
+          "leg": "difference",
+          "valuation": 1,
+          "precision": 4
+        }
+      ],
+      "depthDivides": "1"
+    },
+    {
+      "map": "t^2",
+      "extra": 6,
+      "baseDigits": [
+        10,
+        20
+      ],
+      "ZDigits": 136,
+      "legs": [
+        {
+          "prime": "13",
+          "leg": "difference",
+          "valuation": 1,
+          "precision": 8
+        }
+      ],
+      "depthDivides": "1"
+    },
+    {
+      "map": "t^3",
+      "extra": 0,
+      "baseDigits": [
+        4,
+        7
+      ],
+      "ZDigits": 43,
+      "legs": [
+        {
+          "prime": "13",
+          "leg": "difference",
+          "valuation": 1,
+          "precision": 2
+        }
+      ],
+      "depthDivides": "1"
+    },
+    {
+      "map": "t^3",
+      "extra": 2,
+      "baseDigits": [
+        6,
+        11
+      ],
+      "ZDigits": 75,
+      "legs": [
+        {
+          "prime": "13",
+          "leg": "difference",
+          "valuation": 1,
+          "precision": 4
+        }
+      ],
+      "depthDivides": "1"
+    },
+    {
+      "map": "t^3",
+      "extra": 6,
+      "baseDigits": [
+        10,
+        20
+      ],
+      "ZDigits": 134,
+      "legs": [
+        {
+          "prime": "13",
+          "leg": "difference",
+          "valuation": 1,
+          "precision": 8
+        }
+      ],
+      "depthDivides": "1"
+    },
+    {
+      "map": "t/(t+1)",
+      "extra": 0,
+      "baseDigits": [
+        4,
+        7
+      ],
+      "ZDigits": 43,
+      "legs": [
+        {
+          "prime": "13",
+          "leg": "denominator",
+          "valuation": 1,
+          "precision": 2
+        }
+      ],
+      "depthDivides": "1"
+    },
+    {
+      "map": "t/(t+1)",
+      "extra": 2,
+      "baseDigits": [
+        6,
+        11
+      ],
+      "ZDigits": 74,
+      "legs": [
+        {
+          "prime": "13",
+          "leg": "denominator",
+          "valuation": 1,
+          "precision": 4
+        }
+      ],
+      "depthDivides": "1"
+    },
+    {
+      "map": "t/(t+1)",
+      "extra": 6,
+      "baseDigits": [
+        10,
+        20
+      ],
+      "ZDigits": 136,
+      "legs": [
+        {
+          "prime": "13",
+          "leg": "denominator",
+          "valuation": 1,
+          "precision": 8
+        }
+      ],
+      "depthDivides": "1"
+    },
+    {
+      "map": "Lattes degree 4",
+      "extra": 0,
+      "baseDigits": [
+        14,
+        28
+      ],
+      "ZDigits": 196,
+      "legs": [
+        {
+          "prime": "13",
+          "leg": "numerator",
+          "valuation": 3,
+          "precision": 2
+        },
+        {
+          "prime": "17",
+          "leg": "numerator",
+          "valuation": 7,
+          "precision": 9
+        }
+      ],
+      "depthDivides": "1"
+    },
+    {
+      "map": "Lattes degree 4",
+      "extra": 2,
+      "baseDigits": [
+        19,
+        38
+      ],
+      "ZDigits": 263,
+      "legs": [
+        {
+          "prime": "13",
+          "leg": "numerator",
+          "valuation": 3,
+          "precision": 4
+        },
+        {
+          "prime": "17",
+          "leg": "numerator",
+          "valuation": 7,
+          "precision": 11
+        }
+      ],
+      "depthDivides": "1"
+    },
+    {
+      "map": "Lattes degree 4",
+      "extra": 6,
+      "baseDigits": [
+        29,
+        57
+      ],
+      "ZDigits": 395,
+      "legs": [
+        {
+          "prime": "13",
+          "leg": "numerator",
+          "valuation": 3,
+          "precision": 8
+        },
+        {
+          "prime": "17",
+          "leg": "numerator",
+          "valuation": 7,
+          "precision": 15
+        }
+      ],
+      "depthDivides": "1"
+    }
+  ],
+  "scope": "explicit non-solutions with two global powers and local third power; general ramification theorem proved separately"
+}
