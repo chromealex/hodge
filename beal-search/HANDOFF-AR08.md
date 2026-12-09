@@ -1,0 +1,7 @@
+# HANDOFF-AR08
+
+Base 9cfb8070607b85bc482bee55430e9794b5a70506. Proved exact comparisons L_k vs R_l and R_k vs R_l at common power T^(kl) for distinct coprime k,l>=2; with AR06 support lemma yields global rigidity: primitive X,X+d,X+2d all perfect powers and d odd prime power implies gcd(p,q)=1 or gcd(q,r)=1. Applies to AR04 m=1 (or mx itself a perfect power). Additional original/transformed coupling: N=y-x=P^b, d=P^a with a<b; if both gcd(p,s) and gcd(p,q) exceed 1 then both are primes and gcd(p,s)>gcd(p,q), impossible if p has only one distinct prime factor. Uses actual original x,y powers; still no joint original z-power mechanism. No universal existence or obstruction outside scoped branches; no solved Beal signatures. Candidate dossier updated; limited prior-art screen, PRIORITY UNRESOLVED. Mac BNF untouched.
+
+Connector JS runtime executed verify() as stored: {"status":"PASS","gapChecks":5928,"forwardChecks":5928,"sameChecks":931,"rationalBounds":2964,"apChecks":2,"apWithOneSharedEdge":0,"forwardFixtures":24}. Exact BigInt; no independent Node/CAS or peer review. Synthetic AP checks allow squares and d not depth>=3; inequality regression is not proof of global existence. Reproduce node beal-search/verifyAR08.mjs.
+
+Next AR09: investigate constraints involving original z as well, or consider changing the constructive family if no positive global bridge emerges. Do not equate pruning with proof of Beal.
