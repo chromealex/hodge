@@ -7474,6 +7474,146 @@ Diagnostics actually run using Python/NumPy in this turn, reproduced by ssc-plaq
 
 ---
 
+# SSC-03 — vacuum-relative spectral-window spin tails and cutoff-free plaquette insertion
+
+Baseline 7afc5ba1afc314a5d17b4c42c1bb4d89296b55d0, 2026-12-09. Follow SSC-03-COHERENT-PLAQUETTE-PARITY-REACHABILITY.md. Prove an operator-norm representation tail for the full vacuum-relative low-energy window of the actual Wilson transfer, including simultaneous high-spin tails on separated links. This is obtained by positive polynomial approximation of the original kernel and not by a truncation of signed spin-foam amplitudes. Then remove the assumed one-link cutoff from the local plaquette insertion estimate on this window. Neither result proves collective contraction or a mass gap.
+
+## 1. Normalization and locality
+
+On the finite periodic spatial cubic lattice with side lengths >=4 let H_raw=L2(product normalized SU(2) Haar). Let T_raw=M_b K M_b be the actual temporal-gauge transfer lift, with b(x)=exp[(beta/2) sum_p Re U_p(x)] and K the product normalized temporal convolution, beta>0. Its smooth kernel t(x,y) is strictly positive and the operator is compact, selfadjoint and positive. Its unique positive ground state psi is gauge invariant by symmetry, so the top eigenvalue lambda_0 is also the physical top eigenvalue. Set A=T_raw/lambda_0. Then ||A||=1 on the RAW space and it restricts to the physical transfer with norm one there. This raw lift is a single stationary step, not a global temporal gauge replacement on a periodic time circle.
+
+Let E_tau be the physical spectral projection of A onto [tau,1], 0<tau<=1, including the vacuum unless explicitly removed; regard it as a projection on the raw space. Under the ground-state isometry f -> psi f, this is the physical window H_a<=-log(tau)/a. No lower bound on lambda_0 or psi is assumed.
+
+Fix a spatial link e. With all other x variables and y fixed, the dependence of t(x,y) on q=x_e is proportional to exp(F_e dot q) with |F_e|<=3 beta: four spatial plaquettes in b(x), each with coefficient beta/2, plus one temporal product with coefficient beta. For any deterministic link set S with no pair sharing an elementary spatial plaquette, the joint dependence on all its x_e is a product of such factors, with fields depending only on the fixed exterior and y. This is an exact property of the original Wilson kernel, not an independence statement under the stationary vacuum.
+
+## 2. Positive polynomial approximation with a relative Poisson tail
+
+For H=3 beta and z in [-H,H], define
+    p_N(z)=exp(-H) sum_(k=0)^N (z+H)^k/k!,
+    r_N(z)=exp(z)-p_N(z).
+The polynomial is nonnegative on this interval, and
+    0<=r_N(z)/exp(z)=Pr(Poisson(z+H)>N)
+                    <= delta_N:=Pr(Poisson(6 beta)>N).       (1)
+Monotonicity of the Poisson tail follows, for example, by adding an independent Poisson variable. For N+1>=6 beta the elementary exponential Markov bound gives
+    delta_N <= (6 e beta/(N+1))^(N+1).
+The approximation is pointwise relative, so normalization by the unknown top eigenvalue does not introduce an exponential volume factor.
+
+Let Q_(e,N) project onto spherical harmonics of degree n>N on link e (equivalently spin j=n/2>N/2); its complementary projection includes all coordinate polynomials of degree <=N restricted to S^3. For separated S, let Q_S=prod_(e in S) Q_(e,N). The projections commute, are gauge equivariant, and their product is an orthogonal projection. Expand each local exponential into p_N+r_N in the kernel of A. Applying Q_S in the x variables kills every term containing a polynomial factor on any e in S, because all other factors are independent of x_e. Only the product of remainders survives. Denote the corresponding positive integral kernel before projection by A_rem. By (1),
+    0<=A_rem(x,y)<=delta_N^|S| A(x,y).
+The pointwise inequality |A_rem g|<=delta_N^|S| A|g|, the raw norm ||A||=1, and orthogonal projection contraction therefore give
+    ||Q_S A|| <= delta_N^|S|.                         (2)
+Inverting A on ran E_tau yields the all-window bound
+    ||Q_S E_tau|| <= tau^(-1) delta_N^|S|.             (3)
+This also holds for S empty with the trivial projection bound. The factor tau^(-1) appears only once, not once per link. The proof does not estimate individual spin-network matrix elements, does not drop interference, and does not require the window to have any fixed dimension or be separated from other eigenvalues. All intertwiners are retained.
+
+For an arbitrary deterministic S, a conflict-graph coloring with at most thirteen colors (a link shares one of four spatial plaquettes with at most twelve other links) yields a separated subset of size at least ceil(|S|/13), so its tail is at most tau^(-1) delta_N^ceil(|S|/13) by inclusion of the commuting projections. In particular for a normalized window state g, simultaneous link-spin measurements on a separated set I satisfy
+    Pr(number of labels >N in I >=k) <= min(1, binom(|I|,k) tau^(-2) delta_N^(2k))
+by a union bound over subsets. This is a joint orthant bound, not independence of the spin labels.
+
+## 3. Global finite-box approximation and limitations
+
+If there are m spatial links and Pi_N=prod_e (I-Q_(e,N)), then I-Pi_N<=sum_e Q_(e,N) as commuting projections. Consequently
+    ||(I-Pi_N) E_tau|| <= min(1,sqrt(m) delta_N/tau).
+Also ||(I-Pi_N)A||<=sqrt(m) delta_N, and selfadjointness gives
+    ||A-Pi_N A Pi_N||<=2 sqrt(m) delta_N.                (4)
+The compressed operator is understood as extended by zero to the full space. Pi_N preserves physical invariance and the center-flux grading. At a fixed finite volume it has finite rank. The compact positive operator min-max principle bounds each ordered physical eigenvalue error (including multiplicities) by the right side of (4), with eigenvalues extended by zeros for the compressed operator. This compares to the full vacuum normalization lambda_0, not to an independently assumed approximate vacuum. If a desired error epsilon>0 is given, choosing N+1>=12 e beta and N+1>=log_2(2 sqrt(m)/epsilon) suffices for (4) <=epsilon by (1).
+
+At a logarithmically tuned beta=O(log(1/a)) and a fixed physical spatial box, m grows as O(a^-3); a cutoff N=O(log(1/a)) suffices for any chosen power-law accuracy by increasing the constant. This is a controlled representation truncation of the exact one-step transfer in a finite box. The size of the compressed Hilbert space is still enormous. The global error bound explicitly depends on m and does NOT give an operator-norm compression uniform on arbitrarily large tori with N fixed at each beta. In particular this is not a uniform thermodynamic spectral estimate. The local and separated-set estimates (2)-(3), in contrast, have no explicit ambient volume factor.
+
+## 4. Cutoff-free local insertion on the entire vacuum-relative window
+
+Differentiate the positive kernel in the output link e, using the product unit-S^3 metric. The preceding local field representation implies |grad_e A(x,y)|<=3 beta A(x,y). For g in ran E_tau let w=A^(-1)g on that window; differentiation under the smooth integral is valid at finite cutoff. The triangle inequality and pointwise kernel comparison imply
+    |grad_e g(x)|<=3 beta (A|w|)(x),
+    ||grad_e g||_Haar <= (3 beta/tau)||g||_Haar.         (5)
+This bounds the actual Haar wavefunction (psi times the vacuum-relative function), not the gradient of f alone in vacuum coordinates.
+
+Use the same elementary single-sphere integration identity as in the preceding SSC note for a fundamental plaquette trace t_p and any of its four links e:
+    ||g||^2-4||t_p g||^2
+       = -2 Re integral t_p conjugate(g) grad_e t_p dot grad_e g.
+The bound |grad_e t_p|<=1 and (5) give
+    ||t_p g|| >= [sqrt((3 beta/tau)^2+4)+3 beta/tau]^(-1) ||g||. (6)
+The ground-state isometry commutes with multiplication by t_p, so this is also a lower bound in the actual vacuum measure on the corresponding physical window. No a priori spin cutoff remains. Since |sinh x|>=|x|,
+    ||sinh(beta t_p/2) g|| >= (beta/2) times the coefficient in (6) times ||g||.
+For beta>=1 and tau>=1/2, this last coefficient is at least 1/28: use sqrt(D^2+4)<=D+2 and D=3 beta/tau<=6 beta. This is the norm of the parity-changing part of one spatial plaquette factor, acting on the incoming window, without projecting the outgoing state back into that window. It does NOT prove that the outgoing state remains low energy, or that its image under the normalized full transfer has a lower norm. The physical low-energy projection need not commute with individual link-parity projections. No such commutation is used.
+
+## 5. Decision and next acceptance test
+
+The new results (2)-(3) and (5)-(6) treat arbitrary coherent low-window states of the original transfer, with exact vacuum normalization. They allow representation tails to be controlled before using a spin cutoff and avoid an uncontrolled replacement of the true wavefunction by a band-limited ansatz. They do not prove any lower on the transfer gap, and do not give a collective transition estimate. In particular a nonzero norm of a local insertion is not a lower of its connected, vacuum-subtracted or low-band-projected component. The kernel approximation has Abelian counterparts and is not in itself the required non-Abelian infrared mechanism. Next target: a vacuum-relative collective inequality controlling coherent recoupling and label changes after projection to the relevant physical spectral window (or an explicit obstruction to that comparison), rather than merely refining cutoff bounds. SSC-03 remains open, SSC-04 through SSC-07 and BP-03 remain open. No historical continuum gate closure.
+
+Prior art: local electric representation truncation is an established research topic; Tong, Albert, McClean, Preskill and Su, Provably accurate simulation of gauge theories and bosonic systems, Quantum 6, 816 (2022), arXiv:2110.06942; Ciavarella, Hariprakash and Halimeh, Truncation uncertainties for accurate quantum simulations of lattice gauge theories, Quantum 10, 2216 (2026), DOI 10.22331/q-2026-09-24-2216; Liang, Low-energy spectral-window truncation for compact U(1) lattice gauge theory, arXiv:2611.14188 (2026). Abstracts/metadata inspected; the latter addresses a compact U(1) Hamiltonian, not the SU(2) Wilson transfer in this note. Positive exponential Taylor approximation, Poisson tails and the single-sphere identity are elementary. Candidate technical contribution is their combination in the actual vacuum-normalized Wilson kernel, giving the separated joint operator tail and cutoff-free insertion. No priority claim or independent correctness review.
+
+Diagnostics actually executed in this turn, reproduced by ssc-vacuum-spin-tail-check.py: 75 operator norm checks on a three-coordinate finite positive symmetric weighted control kernel with two separated coordinates, 5 beta values, 5 polynomial degrees and 3 link subsets; 2525 scalar relative Taylor tail checks. All 2600 passed with no numerical operator bound violation (minimum slack approximately 6.22e-16). This is a finite discrete scalar control of (1)-(2), not a Wilson integration, numerical verification of (6), or actual physical spectrum. The analytic proofs above are independent of the diagnostics. Existing full repository suite not run. Archive candidate derivation in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+
+---
+
+# SSC-03 — coherent high-spin insertion suppression in the physical low-energy window
+
+Baseline e0aa043e6d7223462b8765fc73e8e1488d5c3810, 2026-12-09. Follow SSC-03-VACUUM-RELATIVE-SPIN-TAILS.md. Test outgoing low-energy retention of coherent string insertions. Prove an operator-norm selection estimate for high representation insertions on the complete physical low-energy window, exploiting the actual separated joint spin tails. Show that unnormalized characters can retain a uniform full insertion norm while their low-window compression vanishes. This is a UV exclusion and a warning against interpreting total insertion strength as infrared transitions; it does not resolve fundamental-spin collective mixing.
+
+## 1. Setup and exact two-end selection rule
+
+Use the normalized raw and physical Wilson transfer A and its physical spectral projection E_tau on [tau,1] from the preceding note, beta>0, 0<tau<=1. E_tau includes the vacuum. Write L_e=I-Q_(e,N) for the Haar Peter-Weyl cutoff at label N=2j, and Q_e=Q_(e,N) for its high complement. Inherit
+    ||(prod_(e in B) Q_e) E_tau|| <= tau^(-1) delta^|B|,
+    delta=Pr(Poisson(6 beta)>N),                       (1)
+for each nonempty separated subset B, i.e. no pair sharing a spatial plaquette. For the empty subset the projection norm is at most 1. The proof of (1) uses the positive polynomial approximation of the original kernel and exact vacuum normalization; we do not reprove or independently certify it here.
+
+Let W be any bounded multiplication operator whose dependence on each selected link e in a separated set S lies entirely in the Peter-Weyl representation with label n_e>2N, with all other variables fixed. For example take a normalized character W_n=chi_n(U_gamma)/(n+1) of a closed loop gamma, with n=2j and chi_n the character of dimension n+1, and select links occurring exactly once (possibly inverse) in that loop. The dependence in each selected link is a linear combination of matrix coefficients of the single representation n. Assume W is gauge invariant when using it as a physical operator.
+
+The Clebsch-Gordan decomposition of the product of matrix coefficients with labels n_e,k contains only labels l with |n_e-k|<=l<=n_e+k and the appropriate parity. Thus if k<=N and n_e>2N, every output has l>N. In operator form
+    L_e W L_e=0,  or equivalently W L_e=Q_e W L_e.     (2)
+Inversion of a group variable replaces a representation by its dual, which is equivalent for SU(2); fixed interleaved factors do not affect (2). This rule is coherent, not a rule for squared amplitudes. Reference for the standard matrix-element multiplication rule: New basis for Hamiltonian SU(2) simulations, Phys. Rev. D 109 (2024), 074501, Eq. (58), DOI 10.1103/PhysRevD.109.074501, indexed excerpt inspected; and Exponential Improvements in the Simulation of Lattice Gauge Theories Using Near-Optimal Techniques, Eq. (11), indexed excerpt at https://escholarship.org/uc/item/95h7t9dc .
+
+## 2. Joint suppression inside the full spectral window
+
+For B subset S set
+    J_B=(prod_(e in B) Q_e)(prod_(e in S minus B) L_e).
+These orthogonal commuting-product projections sum to I. For every g,v in ran E_tau, equation (2) implies
+    <v,W J_B g>=<(prod_(e in S minus B) Q_e)v,W J_B g>.
+Indeed J_B has low input on the complement, so the entire output is high on each of those links. This statement remains true with the other variables arbitrary: the projections on different links commute, and multiplication's dependence on each selected link satisfies the exact one-link selection rule.
+
+Writing k=|S|>=1 and applying (1) to the two disjoint high sets in each term gives
+    |<v,Wg>| <= ||W|| sum_(B subset S)
+        ||Q_(S minus B) v|| ||J_B g||
+    <= ||W|| tau^(-2) (2 delta)^k ||v|| ||g||.          (3)
+For the empty factors use 1, which is no larger than tau^-1. A slightly sharper coefficient for k>=1 is delta^k[2/tau+(2^k-2)/tau^2], obtained by retaining that empty-factor convention. For k=1 this is 2 delta/tau. All sums here are over finitely many masks of edge labels, not absolute values of individual spin-foam amplitudes. No assumptions about the independence of link labels or the dimension of the spectral window are used.
+
+For a normalized character ||W_n||<=1, hence
+    ||E_tau W_n E_tau|| <= min(1,(2 delta)^k/tau^2).    (4)
+The unnormalized character has the additional factor n+1. For a simple loop of length L, a greedy coloring of the link conflict graph gives k>=ceil(L/13), as in BP-03-BARE-HOLONOMY-CONDITIONAL-MIXING.md. At fixed physical length and logarithmic coupling, choose N+1>=12 e beta and N=O(log(1/a)) (with a sufficiently large constant). The inherited Poisson bound makes delta<=2^(-N-1), so (4) tends rapidly to zero for a macroscopic loop. For a single plaquette k may be one; the bound then still tends to zero if N grows sufficiently. This requires HIGH inserted labels n>2N, not the fundamental Wilson loop. In a product of loop insertions, the hypothesis on the selected link's actual Fourier degree must be rechecked; fusion can create a low component if multiple insertions share a link. The result is not a statement about all strings.
+
+## 3. Full coherent insertion norm need not disappear
+
+The small compressed norm can coexist with a nonvanishing full norm on every incoming low-window state. We show this for one unnormalized character of a loop with at least one link occurring exactly once. Fix such a link e and let w=L_e g for g in the window. At almost every exterior w as a function of the selected quaternion belongs to the sphere harmonics of degrees <=N. Transform that variable by the orthogonal Haar isometry taking it to the full loop holonomy (left and right fixed multiplication and possibly inversion). The degree cutoff is preserved.
+
+Write the holonomy as (cos theta, sin theta omega), omega in S^2, 0<=theta<=pi. Let F(cos theta) be the normalized S^2 angular average of |w|^2 at the fixed exterior. This is a nonnegative polynomial in cos theta of degree <=2N: w is a restriction of a coordinate polynomial of degree <=N; odd total degrees of the imaginary angular components average to zero, while an even degree 2r yields a factor (1-cos^2 theta)^r. The assertion holds for complex w as well.
+
+The Haar radial measure is (2/pi) sin^2 theta dtheta, and chi_n=sin((n+1)theta)/sin theta. For n>=N,
+    integral |chi_n w|^2 dHaar
+       = (2/pi) integral_0^pi F(cos theta) sin^2((n+1)theta) dtheta
+       = (1/pi) integral_0^pi F(cos theta) dtheta
+       >= (1/2) integral |w|^2 dHaar.                 (5)
+The middle identity holds since F(cos theta) has a cosine expansion of degree <=2N, orthogonal to cos(2(n+1)theta). The last inequality uses F>=0 and sin^2 theta<=1. Integrate the exterior to get the same inequality in the full Haar space. Equation (5) is a uniform lower of the complete multiplication output, not of its compression back to a spin cutoff.
+
+For unit g in ran E_tau put eta=min(1,delta/tau). Then ||Q_e g||<=eta, ||w||>=sqrt(1-eta^2) and ||chi_n||_infty=n+1. The triangle inequality and (5) give
+    ||chi_n g|| >= [sqrt((1-eta^2)/2)-(n+1)eta]_+.      (6)
+For n>2N the one-link compression estimate gives
+    ||E_tau chi_n E_tau|| <= 2(n+1)delta/tau.           (7)
+More generally use (3) if the loop has multiple separated private links. Since the window projection is orthogonal, for unit g the squared norm OUTSIDE the window is at least the positive part of the square of the lower in (6) minus the square of the upper in (7).
+
+For example set n=2N+1, take N->infinity with N+1>=12 e beta, and assume tau bounded below. Then (6) is at least 1/sqrt(2)-o(1), while (7) tends to zero. This also applies to the actual vacuum g=psi. For the vacuum subtract its scalar insertion expectation c=<psi,chi_n psi>; since psi belongs to the window, |c| is bounded by (7). The centered insertion still has a nonvanishing full norm and a vanishing low-window projection (bounded by twice (7), or by (7) when projecting to the centered window). Its component outside the window is unchanged. For normalized characters the full lower is divided by n+1, but the ratio of the compressed upper to the unnormalized full lower still tends to zero. These statements exclude high-representation character insertions as a sufficient source of low-energy mixing. They are not a high physical energy lower for every eigenstate, nor do they show that fundamental or renormalized small-spin collective observables are blind.
+
+## 4. Decision and remaining SSC target
+
+The previous SSC insertion lower controlled the FULL norm and did not control the low-energy component. Equations (3)-(7) provide a rigorous counterexample to inferring retention from a full norm alone, within a specified family of actual coherent Wilson insertions along the original vacuum-normalized transfer. Large spin labels can be removed from candidate low-window transition mechanisms in this sense. This does not address the previously requested fundamental plaquette insertion after connected subtraction; its collective compressed matrix elements remain unknown. The next genuine target should be small-spin coherent fusion and splitting inside the vacuum-relative window, or a collective bound on the connected matrix elements that distinguishes interacting SU(2) from the free controls. Do not iterate high-spin cutoffs as a mass mechanism. SSC-03 through SSC-07 and BP-03 remain open, no historical continuum gate closure or mass gap.
+
+Prior art: Clebsch-Gordan multiplication and character orthogonality are standard; the representation-tail result is inherited from the preceding SSC note. The candidate technical extension is the separated two-end selection estimate (3) and its comparison with the full insertion lower (5)-(6) on actual Wilson low-window states. No priority claim, exhaustive novelty audit or independent correctness review.
+
+Diagnostics actually run in the current turn using Python/NumPy/SciPy, reproduced by ssc-low-window-insertion-check.py: 975 integer fusion-selection checks, 728 single-sphere quadratures on random complex band-limited radial functions (minimum squared norm ratio .52, maximum relative identity error 8.76e-14), and 192 finite synthetic complex operator mask checks of the separated suppression (maximum ratio to the upper bound .755083). All 1895 passed. These controls are not Wilson integrals or numerical estimates of its physical spectrum; the analytic argument is separate. Full repository suite not run. Archive candidate derivation in ORIGINAL-PROOFS.md without incrementing the proof-progress counter.
+
+
+---
+
 # PHYS-1/2/3 — physics mechanisms translated into checkable statements
 
 Baseline 7afc5ba, 2026-12-09. Full statements and proofs: PHYSICS-PROOFS.md (canonical); survey and task list: PHYSICS-MECHANISMS-SURVEY.md (Russian). Archived here per the maintenance rule.
