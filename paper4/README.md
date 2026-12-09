@@ -1,4 +1,4 @@
-# Paper 4: Complete intersection cycles and the Hodge conjecture for monomial deformations of the Fermat quartic sixfold
+# Paper 4: Complete intersections, Fano quotients and the Hodge conjecture for monomial deformations of Fermat sixfolds
 
 - Source: `sixfolds.tex`, PDF `sixfolds.pdf` (pdflatex, twice; works in the cloud container).
 - 2026-12-09 restructure: Theorem A = complete-intersection cycles + Kloosterman, 183/183 components, 52419 classes (old Theorem D, Sec. 3 now). Old A/B/C renamed B (QB) / C (joins) / D (QS). Kloosterman wording fixed per review (Hodge locus = branch of deformations of (X,Z), Remark 4.15). Spreading lemma moved to Preliminaries. Project-internal wording removed.
@@ -12,3 +12,4 @@
 - Proposition FH (WW-8, reviewer: logic correct, count 1912 not recomputed) -> 2790199/2793771, 743/771; residual 3572 classes, 28 comps.
 - Proposition FP+JW (WW-9, weight-2 pencils, WW-10; reviewer: logic correct, counts not recomputed) -> 2793755/2793771, 770/771; one open component (16 classes).
 - Proposition CR (WW-11, reviewer-verified) + Theorem E: sextic sixfold atlas 2793771/2793771, 771/771 on every smooth member.
+- Proposition quintic (Q6-1/Q6-2, reviewer-verified with own recount; HC on A^N via Murty/Milne): quintic sixfolds 9904/9904, 9/9; in Theorem E.
