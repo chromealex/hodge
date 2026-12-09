@@ -130,7 +130,7 @@ The current tree contains 166 theory notes. This initial pass collects 16 select
 
 | HEAT-046 | Integral form of the C_(34,p)=1/2 identity: (34/q)S_q = -N_q j_q^2 modulo the whole odd prime-to-N_q part of (q-1)/2, verified for all 4753 q<=1e5, including prime powers up to 3^7, 5^5, 7^4 and the primes 3, 17 | Numerical conjecture, no proof. Equivalent per prime to C_(34,p)=1/2, so no easier than finiteness of Sha. |
 
-| HEAT-047 | p^k-lift of Jaswal Thm 1.1(i): the tame scalar is defined in Z/p^k, compatibly in k, giving C_(p^infinity) in Z_p^x (assuming Sha[p]=0) | Candidate theorem; proof follows the preprint with two unverified level-p^k inputs (V1: P^infinity relaxed Selmer = Selmer; V2: Bertolini-Darmon derived height and Thm 4.3 with Z/p^k coefficients). Data: C_(p^k)=1/2 for all tested p^k. |
+| HEAT-047 | p^k-lift of Jaswal Thm 1.1(i): the tame scalar is defined in Z/p^k, compatibly in k, giving C_(p^infinity) in Z_p^x (assuming Sha[p]=0) | A_q in I^2 mod p^k proved (given Sha[p]=0 and the preprint); q-independence mod p^k CONDITIONAL on (V2'), a Z/p^k version of Bertolini-Darmon Thm 3.18 + Jaswal Thm 4.3 (genuine gap found by review). (V1) closed. Data: C_(p^k)=1/2 for all tested p^k. |
 
 ## Collected proof arguments
 
@@ -5466,7 +5466,7 @@ This stage closes no primary Sha component and does not meet the owner's request
 
 ## HEAT-047. p^k-lift of the tame scalar
 
-**Status:** Candidate theorem. The proof follows Jaswal §§3-5 with explicit changes. Two level-p^k inputs, (V1) and (V2), are not yet rechecked. No priority claimed beyond noting that the preprint works mod p only.
+**Status:** Theorem A proved (modulo the preprint); Theorem B conditional on (V2'). Revised after review. No priority claimed beyond noting that the preprint works mod p only.
 
 **Origin:** [theory-heat-c34-pk-lift.md](theory-heat-c34-pk-lift.md).
 
@@ -5476,5 +5476,9 @@ This stage closes no primary Sha component and does not meet the owner's request
   - Lemma 3.7(i) is replaced by freeness of X/IX = Sel_(p^infinity)(E/K)^dual, which puts the relation entries in I.
   - Lemma 5.1 survives because one of j_q, j_l is a unit.
   - Lemma 5.3 uses l = 1 mod p^k.
-- Unverified: (V1) Y_T = Sel_(P^infinity)(E/L); (V2) the derived height = tame pairing identity at level p^k (Bertolini-Darmon Thm 3.18 and Jaswal Thm 4.3 with Z/p^k coefficients).
+- Revised after review (main 26a7535):
+  - (V1) is closed: H^1(L_w,E[P^inf]) is divisible and has the same corank as the Kummer image.
+  - (V2) is a genuine gap: Bertolini-Darmon Thm 3.18 covers only G=Z/p with F_p coefficients.
+  - The q-independence mod p^k (Theorem B) is now stated as CONDITIONAL on the explicit hypothesis (V2').
+  - What is proved without (V2): A_(q,k) lies in I^2 integrally, i.e. M_0=M_1=0 mod p^k (Theorem A).
 - Data (HEAT-046): C_(p^k)=1/2 for all tested prime powers (up to 3^7, 5^5, 7^4). The value 1/2 is still not proved.
