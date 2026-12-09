@@ -5039,3 +5039,10 @@ Connected-cumulant locality and analytic transport through a zero-free region ar
 JS diagnostics: 100426 rooted connected growing plaquette tuples in the infinite lattice up to depth min(4,floor(N/4)) for N=4,8,12,16,20,32, including repeated plaquettes; 200852 projection checks to both N and 2N preserved the number of distinct link variables, and 50 scalar checks of conformal-radius and exponential inequalities passed. These checks cover geometric/scalar identities only, not the higher cumulants, partition-function zeros, actual weak-coupling seed, full test suite or formal proof. No executable files changed.
 
 Research decision: the exact cancellation at zero is genuine, but it does not yield the desired weak-coupling bound without a strong new zero-free estimate. Do not mark the conditional transport as closing the physical SEED, or count further complex-analysis constants as progress toward it. A useful next task is to prove an actual growing-coupling zero-free region via interacting Wilson estimates, or use a different direct nonperturbative mechanism for finite-size cancellation. No numbered stage or historical gate closure; 4D quantum mass gap remains open.
+
+
+---
+
+## Prior-art and scope correction — complex coupling, after 89eb6d56
+
+STANDARD / RELATED: The conformal-map, Borel-Caratheodory and high-order cancellation transport in FOUR-DIMENSIONAL-CUBE-ZERO-FREE-CRITERION.md is an established analytic interpolation methodology, not an original proof of the physical seed. Fisher-zero numerical studies (arXiv:0710.5771, arXiv:1005.1993) make the proposed broad constant strip doubtful. The conditional replacement in FOUR-DIMENSIONAL-PARABOLIC-ZERO-FREE-CRITERION.md is auxiliary, not a certified original theorem or an actual zero-free estimate. Preserve the earlier derivations, but do not increment the progress ledger. All six historical gates remain open.
