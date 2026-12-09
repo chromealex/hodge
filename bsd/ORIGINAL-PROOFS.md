@@ -6856,3 +6856,9 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-18 — full path Jacobian and outer-basepoint obstruction
 
 **Status:** for a dominant distinct-pencil path, F=M H² of degrees 16,6,5 and the full homogeneous Jacobian including the modular derivative D=lambda H. Each of the two modular infinity points must belong to at least one of the two outer four-point base loci. If the opposite shared conic is nonzero at that point, the three incident outer chord lines must coincide with the three modular lines. Two exact SymPy identities and six local multiplicity cases PASS in the local runtime. The path is not closed; no nonzero correspondence or Sha closure. Standard trace/geometry inputs, specialized priority unverified. [Proof and handoff](theory-string-18-path-jacobian-obstruction.md).
+
+---
+
+## BSD-STRING-19 — noncross infinity placement and exact cubic resultants
+
+**Status:** excludes the dominant path when neither modular infinity point lies on both shared smooth conics. Residual triangle parity reduces to four transverse common points, and harmonic tangent/marked-fiber constraints give 162 pairs of cubic equations. Every exact rational resultant is nonzero at l=7 with degrees preserved, proving generic nonvanishing. Local Python replay PASS (162/162; STRING-18 rechecked). Cross-conic cases remain open. Standard geometry and resultant tools, specialized priority unverified; no new literature search, no successful correspondence or Sha closure. [Proof and handoff](theory-string-19-noncross-resultant-obstruction.md).
