@@ -6739,3 +6739,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## Bounded mixed 1-motive subquotients and uniform point-Kummer restriction
 
 **Status:** uniform finite-exception theorem for bounded torsion-free Deligne 1-motives with fixed good-reduction support on abelian parts, allowing arbitrary subquotients; unconditional unrestricted-dimension result for split lattice/torus and powers of E. Only realizable extension classes shown to be point classes; universal realization remains unproved. Explicit weight checks PASS, full exceptional set not computed, no new primary closure. Faltings–Zarhin and standard Kummer theory prior art; specialized extraction novelty unverified. [Proof and handoff](theory-heat-mixed-one-motive-realization.md).
+
+
+---
+
+## BSD-STRING-01 — arithmetic twisted charge lattice and rank defect
+
+**Status:** exact numerical K-theory image nZ⊕Z, minimal twisted-bundle rank n, Euler discriminant n² for each individual Sha class of order n; all geometric and local numerical charge lattices untwisted. Uses known Ramachandran–Rosenberg derived equivalence and Cassels period-index. Classical inputs; specialized charge-defect interpretation novelty unverified. Exact integer model checks PASS; no actual new Sha class, no uniform bound or BSD proof. [Proof and handoff](theory-string-01-arithmetic-brane-charges.md).

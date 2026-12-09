@@ -1,0 +1,455 @@
+{
+  "status": "PASS_CHARGE_LATTICE_MODEL",
+  "checks": 99936,
+  "rows": [
+    {
+      "period": "1",
+      "globalLatticeIndex": "1",
+      "eulerDeterminant": "1",
+      "dualQuotientOrder": "1",
+      "minimumPositiveRank": "1"
+    },
+    {
+      "period": "2",
+      "globalLatticeIndex": "2",
+      "eulerDeterminant": "4",
+      "dualQuotientOrder": "4",
+      "minimumPositiveRank": "2"
+    },
+    {
+      "period": "3",
+      "globalLatticeIndex": "3",
+      "eulerDeterminant": "9",
+      "dualQuotientOrder": "9",
+      "minimumPositiveRank": "3"
+    },
+    {
+      "period": "4",
+      "globalLatticeIndex": "4",
+      "eulerDeterminant": "16",
+      "dualQuotientOrder": "16",
+      "minimumPositiveRank": "4"
+    },
+    {
+      "period": "5",
+      "globalLatticeIndex": "5",
+      "eulerDeterminant": "25",
+      "dualQuotientOrder": "25",
+      "minimumPositiveRank": "5"
+    },
+    {
+      "period": "6",
+      "globalLatticeIndex": "6",
+      "eulerDeterminant": "36",
+      "dualQuotientOrder": "36",
+      "minimumPositiveRank": "6"
+    },
+    {
+      "period": "7",
+      "globalLatticeIndex": "7",
+      "eulerDeterminant": "49",
+      "dualQuotientOrder": "49",
+      "minimumPositiveRank": "7"
+    },
+    {
+      "period": "8",
+      "globalLatticeIndex": "8",
+      "eulerDeterminant": "64",
+      "dualQuotientOrder": "64",
+      "minimumPositiveRank": "8"
+    },
+    {
+      "period": "9",
+      "globalLatticeIndex": "9",
+      "eulerDeterminant": "81",
+      "dualQuotientOrder": "81",
+      "minimumPositiveRank": "9"
+    },
+    {
+      "period": "10",
+      "globalLatticeIndex": "10",
+      "eulerDeterminant": "100",
+      "dualQuotientOrder": "100",
+      "minimumPositiveRank": "10"
+    },
+    {
+      "period": "11",
+      "globalLatticeIndex": "11",
+      "eulerDeterminant": "121",
+      "dualQuotientOrder": "121",
+      "minimumPositiveRank": "11"
+    },
+    {
+      "period": "12",
+      "globalLatticeIndex": "12",
+      "eulerDeterminant": "144",
+      "dualQuotientOrder": "144",
+      "minimumPositiveRank": "12"
+    },
+    {
+      "period": "13",
+      "globalLatticeIndex": "13",
+      "eulerDeterminant": "169",
+      "dualQuotientOrder": "169",
+      "minimumPositiveRank": "13"
+    },
+    {
+      "period": "14",
+      "globalLatticeIndex": "14",
+      "eulerDeterminant": "196",
+      "dualQuotientOrder": "196",
+      "minimumPositiveRank": "14"
+    },
+    {
+      "period": "15",
+      "globalLatticeIndex": "15",
+      "eulerDeterminant": "225",
+      "dualQuotientOrder": "225",
+      "minimumPositiveRank": "15"
+    },
+    {
+      "period": "16",
+      "globalLatticeIndex": "16",
+      "eulerDeterminant": "256",
+      "dualQuotientOrder": "256",
+      "minimumPositiveRank": "16"
+    },
+    {
+      "period": "17",
+      "globalLatticeIndex": "17",
+      "eulerDeterminant": "289",
+      "dualQuotientOrder": "289",
+      "minimumPositiveRank": "17"
+    },
+    {
+      "period": "18",
+      "globalLatticeIndex": "18",
+      "eulerDeterminant": "324",
+      "dualQuotientOrder": "324",
+      "minimumPositiveRank": "18"
+    },
+    {
+      "period": "19",
+      "globalLatticeIndex": "19",
+      "eulerDeterminant": "361",
+      "dualQuotientOrder": "361",
+      "minimumPositiveRank": "19"
+    },
+    {
+      "period": "20",
+      "globalLatticeIndex": "20",
+      "eulerDeterminant": "400",
+      "dualQuotientOrder": "400",
+      "minimumPositiveRank": "20"
+    },
+    {
+      "period": "21",
+      "globalLatticeIndex": "21",
+      "eulerDeterminant": "441",
+      "dualQuotientOrder": "441",
+      "minimumPositiveRank": "21"
+    },
+    {
+      "period": "22",
+      "globalLatticeIndex": "22",
+      "eulerDeterminant": "484",
+      "dualQuotientOrder": "484",
+      "minimumPositiveRank": "22"
+    },
+    {
+      "period": "23",
+      "globalLatticeIndex": "23",
+      "eulerDeterminant": "529",
+      "dualQuotientOrder": "529",
+      "minimumPositiveRank": "23"
+    },
+    {
+      "period": "24",
+      "globalLatticeIndex": "24",
+      "eulerDeterminant": "576",
+      "dualQuotientOrder": "576",
+      "minimumPositiveRank": "24"
+    },
+    {
+      "period": "25",
+      "globalLatticeIndex": "25",
+      "eulerDeterminant": "625",
+      "dualQuotientOrder": "625",
+      "minimumPositiveRank": "25"
+    },
+    {
+      "period": "26",
+      "globalLatticeIndex": "26",
+      "eulerDeterminant": "676",
+      "dualQuotientOrder": "676",
+      "minimumPositiveRank": "26"
+    },
+    {
+      "period": "27",
+      "globalLatticeIndex": "27",
+      "eulerDeterminant": "729",
+      "dualQuotientOrder": "729",
+      "minimumPositiveRank": "27"
+    },
+    {
+      "period": "28",
+      "globalLatticeIndex": "28",
+      "eulerDeterminant": "784",
+      "dualQuotientOrder": "784",
+      "minimumPositiveRank": "28"
+    },
+    {
+      "period": "29",
+      "globalLatticeIndex": "29",
+      "eulerDeterminant": "841",
+      "dualQuotientOrder": "841",
+      "minimumPositiveRank": "29"
+    },
+    {
+      "period": "30",
+      "globalLatticeIndex": "30",
+      "eulerDeterminant": "900",
+      "dualQuotientOrder": "900",
+      "minimumPositiveRank": "30"
+    },
+    {
+      "period": "31",
+      "globalLatticeIndex": "31",
+      "eulerDeterminant": "961",
+      "dualQuotientOrder": "961",
+      "minimumPositiveRank": "31"
+    },
+    {
+      "period": "32",
+      "globalLatticeIndex": "32",
+      "eulerDeterminant": "1024",
+      "dualQuotientOrder": "1024",
+      "minimumPositiveRank": "32"
+    },
+    {
+      "period": "33",
+      "globalLatticeIndex": "33",
+      "eulerDeterminant": "1089",
+      "dualQuotientOrder": "1089",
+      "minimumPositiveRank": "33"
+    },
+    {
+      "period": "34",
+      "globalLatticeIndex": "34",
+      "eulerDeterminant": "1156",
+      "dualQuotientOrder": "1156",
+      "minimumPositiveRank": "34"
+    },
+    {
+      "period": "35",
+      "globalLatticeIndex": "35",
+      "eulerDeterminant": "1225",
+      "dualQuotientOrder": "1225",
+      "minimumPositiveRank": "35"
+    },
+    {
+      "period": "36",
+      "globalLatticeIndex": "36",
+      "eulerDeterminant": "1296",
+      "dualQuotientOrder": "1296",
+      "minimumPositiveRank": "36"
+    },
+    {
+      "period": "37",
+      "globalLatticeIndex": "37",
+      "eulerDeterminant": "1369",
+      "dualQuotientOrder": "1369",
+      "minimumPositiveRank": "37"
+    },
+    {
+      "period": "38",
+      "globalLatticeIndex": "38",
+      "eulerDeterminant": "1444",
+      "dualQuotientOrder": "1444",
+      "minimumPositiveRank": "38"
+    },
+    {
+      "period": "39",
+      "globalLatticeIndex": "39",
+      "eulerDeterminant": "1521",
+      "dualQuotientOrder": "1521",
+      "minimumPositiveRank": "39"
+    },
+    {
+      "period": "40",
+      "globalLatticeIndex": "40",
+      "eulerDeterminant": "1600",
+      "dualQuotientOrder": "1600",
+      "minimumPositiveRank": "40"
+    },
+    {
+      "period": "41",
+      "globalLatticeIndex": "41",
+      "eulerDeterminant": "1681",
+      "dualQuotientOrder": "1681",
+      "minimumPositiveRank": "41"
+    },
+    {
+      "period": "42",
+      "globalLatticeIndex": "42",
+      "eulerDeterminant": "1764",
+      "dualQuotientOrder": "1764",
+      "minimumPositiveRank": "42"
+    },
+    {
+      "period": "43",
+      "globalLatticeIndex": "43",
+      "eulerDeterminant": "1849",
+      "dualQuotientOrder": "1849",
+      "minimumPositiveRank": "43"
+    },
+    {
+      "period": "44",
+      "globalLatticeIndex": "44",
+      "eulerDeterminant": "1936",
+      "dualQuotientOrder": "1936",
+      "minimumPositiveRank": "44"
+    },
+    {
+      "period": "45",
+      "globalLatticeIndex": "45",
+      "eulerDeterminant": "2025",
+      "dualQuotientOrder": "2025",
+      "minimumPositiveRank": "45"
+    },
+    {
+      "period": "46",
+      "globalLatticeIndex": "46",
+      "eulerDeterminant": "2116",
+      "dualQuotientOrder": "2116",
+      "minimumPositiveRank": "46"
+    },
+    {
+      "period": "47",
+      "globalLatticeIndex": "47",
+      "eulerDeterminant": "2209",
+      "dualQuotientOrder": "2209",
+      "minimumPositiveRank": "47"
+    },
+    {
+      "period": "48",
+      "globalLatticeIndex": "48",
+      "eulerDeterminant": "2304",
+      "dualQuotientOrder": "2304",
+      "minimumPositiveRank": "48"
+    },
+    {
+      "period": "49",
+      "globalLatticeIndex": "49",
+      "eulerDeterminant": "2401",
+      "dualQuotientOrder": "2401",
+      "minimumPositiveRank": "49"
+    },
+    {
+      "period": "50",
+      "globalLatticeIndex": "50",
+      "eulerDeterminant": "2500",
+      "dualQuotientOrder": "2500",
+      "minimumPositiveRank": "50"
+    },
+    {
+      "period": "51",
+      "globalLatticeIndex": "51",
+      "eulerDeterminant": "2601",
+      "dualQuotientOrder": "2601",
+      "minimumPositiveRank": "51"
+    },
+    {
+      "period": "52",
+      "globalLatticeIndex": "52",
+      "eulerDeterminant": "2704",
+      "dualQuotientOrder": "2704",
+      "minimumPositiveRank": "52"
+    },
+    {
+      "period": "53",
+      "globalLatticeIndex": "53",
+      "eulerDeterminant": "2809",
+      "dualQuotientOrder": "2809",
+      "minimumPositiveRank": "53"
+    },
+    {
+      "period": "54",
+      "globalLatticeIndex": "54",
+      "eulerDeterminant": "2916",
+      "dualQuotientOrder": "2916",
+      "minimumPositiveRank": "54"
+    },
+    {
+      "period": "55",
+      "globalLatticeIndex": "55",
+      "eulerDeterminant": "3025",
+      "dualQuotientOrder": "3025",
+      "minimumPositiveRank": "55"
+    },
+    {
+      "period": "56",
+      "globalLatticeIndex": "56",
+      "eulerDeterminant": "3136",
+      "dualQuotientOrder": "3136",
+      "minimumPositiveRank": "56"
+    },
+    {
+      "period": "57",
+      "globalLatticeIndex": "57",
+      "eulerDeterminant": "3249",
+      "dualQuotientOrder": "3249",
+      "minimumPositiveRank": "57"
+    },
+    {
+      "period": "58",
+      "globalLatticeIndex": "58",
+      "eulerDeterminant": "3364",
+      "dualQuotientOrder": "3364",
+      "minimumPositiveRank": "58"
+    },
+    {
+      "period": "59",
+      "globalLatticeIndex": "59",
+      "eulerDeterminant": "3481",
+      "dualQuotientOrder": "3481",
+      "minimumPositiveRank": "59"
+    },
+    {
+      "period": "60",
+      "globalLatticeIndex": "60",
+      "eulerDeterminant": "3600",
+      "dualQuotientOrder": "3600",
+      "minimumPositiveRank": "60"
+    },
+    {
+      "period": "61",
+      "globalLatticeIndex": "61",
+      "eulerDeterminant": "3721",
+      "dualQuotientOrder": "3721",
+      "minimumPositiveRank": "61"
+    },
+    {
+      "period": "62",
+      "globalLatticeIndex": "62",
+      "eulerDeterminant": "3844",
+      "dualQuotientOrder": "3844",
+      "minimumPositiveRank": "62"
+    },
+    {
+      "period": "63",
+      "globalLatticeIndex": "63",
+      "eulerDeterminant": "3969",
+      "dualQuotientOrder": "3969",
+      "minimumPositiveRank": "63"
+    },
+    {
+      "period": "64",
+      "globalLatticeIndex": "64",
+      "eulerDeterminant": "4096",
+      "dualQuotientOrder": "4096",
+      "minimumPositiveRank": "64"
+    }
+  ],
+  "scope": "Integer lattice models only; no existence of nontrivial Sha classes inferred."
+}
