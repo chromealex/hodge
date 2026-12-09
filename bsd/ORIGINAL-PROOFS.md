@@ -111,6 +111,8 @@ The current tree contains 166 theory notes. This initial pass collects 16 select
 
 | HEAT-036 | Status of the universal identity C_(34,p)=1/2: reduction to #Sha(E34)=1 via Tan's refined Mazur--Tate prediction (Tam=16) and exact census of 2852 (p,q) pairs, 689 primes | NOT a proof; no counterexample; computational extension of HEAT-033, no priority claimed. Proof for all p would give Sha(E34/Q)[p]=0 for all good p>=5 (open). |
 
+| HEAT-037 | Exact bad-17 character-component descent and torsion-field reconstruction | Candidate specialized refinement of Jaswal Lemma 8.5; class-rank computation pending, priority pending. |
+
 ## Collected proof arguments
 
 The following are complete selected argument sections from the source notes, not just theorem summaries. References and assumptions outside a selected section remain available at the immutable source link. Historical statements about source checks or experiments refer to the original stages, not a new verification today.
@@ -4391,3 +4393,73 @@ The companion exact finite JS checks the cyclic difference matrix and its restri
 - Why not provable now. The identity for all good p>=5 implies (via Theorem 1.1(ii)) Sha(E34/Q)[p]=0 for all such p; with the known 2-, 3-, 5-parts this is finiteness of Sha up to the 17-part. That is not known for any curve of rank >=2. The missing ingredient is the reciprocity law between the CM theta coefficient and the derived point pairing (HEAT-033 Sect. 6). We did not find it.
 - Census. For every prime 5<=p<=5000 (p!=17), the first 5 (p<=1000) or 4 (p>1000) admissible q, and 23 primes near 1e5: 2852 pairs, max q=9604129. C_model=-M_quat/(N_q j_q^2)=1/2 in every pair with j_q!=0. The three pairs with j_q=0, (61,4637), (103,3709) and (2137,128221), also have M_quat=0. 285687 exact assertions passed. This tests the quaternion formula (Theorem 8.2), q-independence and the value 1/2 together. It does not test the quaternion-to-actual-theta identification.
 - Next step: independently verify Theorem 8.2 with a normalised torsion generator, extending HEAT-031. Also test whether Bertolini--Darmon-type derived-height theorems can apply in the CM case K=Q(i). Enlarging the census is not useful.
+
+
+---
+
+## HEAT-037. Exact bad-17 class-group character criterion
+
+**Status:** Candidate specialized deduction — priority pending. Original sufficient class-number criterion is already in Jaswal. Class-rank bound has not been executed.
+
+**Origin:** [theory-heat-bad17-character-descent.md](theory-heat-bad17-character-descent.md), from fb785b364942430dd81436bde92deff2339cc099.
+
+Continuation of HEAT-036 at fb785b364942430dd81436bde92deff2339cc099. HEAT-036 was a parallel contribution to the branch, reporting 2852 quaternion-model comparisons at 689 primes; we have read its note, not independently rerun its census. The universal C_(34,p)=1/2 identity is still open. This stage does not repeat the census. It independently constructs the exceptional bad-17 torsion field, derives a sharper class-group component criterion, and provides an unexecuted PARI/GP upper-bound certification script. We do NOT yet claim unconditional vanishing at 17.
+
+### 1. Scope and actual source audit
+
+E=E34:y^2=x^3-1156*x, K=Q(i), O=Z[i], l=17, alpha=1-4i, mbar=(alpha), m=(1+4i). Retain the earlier exact rank-two certificate over Q, the integral basis (-16,120),(-2,48), and the CM self-twist. Hence rank over K is four and E(K) modulo torsion is O-free of rank two. The following local descent does not assume finiteness of any Sha.
+
+Sources actually accessed in this turn:
+- Manvir Jaswal, Tame theta elements and the Tate–Shafarevich group of congruent number curves of rank two, https://hexagonmath.org/pdf/2612.00903v1#page=60, actual PDF pages with zero-based indices 61,62,63 visually inspected (printed pp.62--64), Lemmas 8.5 and 8.6. Lemma 8.5 already proves the sufficient criterion 17^2 not dividing h(L) for L=K(E[alpha]); Lemma 8.6 claims v_17(h(L))=1 via an analytic class-number and unit-saturation computation. We do not present those as new results, nor assume the claimed computational conclusion is independently verified. The cited Zenodo data record https://zenodo.org/records/24993587 could not be opened here. The explicit local comparison below is a refinement by restricting to the character component and using a point to show localization is onto.
+- The classical primary-generator CM character for the curve is the input source-checked in HEAT-031, Guo--Ye--Yin arXiv:2505.13133v1 Section 2; no fresh independent derivation of the CM reciprocity theorem. Conductor-discriminant and global class field theory are standard.
+- Castella, Tamagawa number conjecture for CM modular forms and Rankin–Selberg convolutions, https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/plms.70089, 2025 publisher abstract retrieved: the stated elliptic BSD result concerns analytic rank one and split primes p>3, not rank two. Agboola--Castella, On anticyclotomic variants of the p-adic Birch and Swinnerton-Dyer conjecture, indexed p.637 excerpt, explicitly labels its enhanced regulator leading-term statement Conjecture 3.6. The Jaswal introduction (actual retrieved text) also leaves the tame scalar undetermined. No unconditional evaluation of C_(34,p) was found in the sources checked.
+- PARI/GP manual https://pari.math.u-bordeaux.fr/dochtml/ref/General_number_fields.html, actual indexed documentation of bnfcertify(bnf,1): this certifies only that the true class group is a quotient of the computed one, which suffices for our rank upper bound. The script does not mistake an unconditionally uncertified bnfinit output for a proof. PARI/GP is not installed in the execution environment, so this script has NOT run.
+- Prior art includes the standard isogeny descent and class-group bound in Jaswal. No comprehensive priority audit. Candidate specialized deduction: the exact character-rank identity, explicit independent conductor and field reconstruction, and weaker class-rank sufficient certificate. No claim of originality for class field theory or local duality.
+
+### 2. Independent conductor reconstruction
+
+The Hecke character for E on principal ideals coprime to 68 is psi((a+bi))=u(a+bi)*(34/(a^2+b^2))*(a+bi), where u is the unique Gaussian unit making its argument primary, i.e. real part odd, imaginary part even, and their sum 1 mod4. This is the inherited classical CM character formula used in HEAT-031. The residual character rho of E[alpha] is psi mod mbar, where i=-4 mod17. The CRT decomposes the units modulo (68) into (O/(4))^* and two copies of F17^*. These factors have sizes 8,16,16. The quadratic factor (17/N) equals (N/17) by reciprocity, and N=(a-4b)(a+4b) mod17. Thus on the two 17-components rho takes t->t^9 (mbar) and t->t^8 (m), respectively. The dyadic factor is computed by fixing both 17-components to 1, using the primary unit and (2/N); its image has order four.
+
+The companion JS enumerates all 2048 unit classes mod68 and checks the CRT formula against psi directly, using exact Jacobi symbols. It computes the restriction to each group of local units congruent to 1 modulo (1+i)^j for j=0,...,4. For the characters rho^k, k=0,...,15, the dyadic conductor exponent is 4 when k is odd, 2 when k=2 mod4, and 0 when k=0 mod4. At mbar the conductor exponent is 1 for every nontrivial character, and at m it is 1 for odd k, zero otherwise. The conductor exponent at every other place is zero. In particular rho is onto F17^* via the mbar inertia, so [L:K]=16.
+
+By the conductor-discriminant formula the relative discriminant ideal has exponents (40,15,8) at (1+i),mbar,m. Norms of these primes are 2,17,17 respectively; |disc K|=4. Thus
+    |disc L| = 4^16 * 2^40 * 17^(15+8) = 2^72*17^23.
+This independently reproduces the field discriminant in the preprint, without evaluating h(L). For the dual module V'=E[1+4i], conjugation exchanges the two 17 inertia profiles; the dyadic inertia still has order four. In particular both V and V' have no inertia invariants at either prime over 17 or at 1+i. No appeal to good reduction of E itself at 17 is made.
+
+### 3. Exact defining polynomial of the actual torsion field
+
+For the short Weierstrass curve put A=-1156 and U(x)=(x^2-A)^2, V(x)=4x(x^2+A). The duplication formula is x(2P)=U/V. Imposing x(4P)=-x(P) and clearing the denominators gives
+    F(x)=(U^2-A V^2)^2+4 x U V (U^2+A V^2).
+Its exact factorization over K has two irreducible degree-eight factors and leading constant 17. To distinguish them, use y(2P)/y(P)=(3x^2+A)(x-x(2P))/(2(x^3+Ax))-1, and apply it twice modulo each factor. All denominators invert in those fields; the script checks x(4P)=-x(P) and y(4P)/y(P)=+/-i. Since alpha P=0 iff 4P=-i P, choose the factor
+    f(x)=x^8-4624(1+i)x^6+(8018016-5345344i)x^4
+           +6179217664(-1+i)x^2+105046700288+420186801152i.
+For the scaled coordinates t=x(P)/2, w=y(P)/2, the equation is w^2=2t^3-578t. Taking the resultant of f(2t)/256 with w^2-(2t^3-578t), and then the product with the conjugate polynomial, gives the explicit monic integral polynomial
+    x^32+40164914816*x^28+389793743143812844544*x^24-337097979109141938133392719872*x^20+97996066910912497106024728762971979776*x^16-836882422329638719459193274758875665047486464*x^12+2493423186961220721170764846670371823739053396721664*x^8+2086593255782495878014789937829877188339145893236959084544*x^4+100730577372769286495595150289748741790124258798147466506715267072
+where x now denotes w. Its degree is 32 and SymPy's exact factorization verifies irreducibility over Q. A root is the scaled y-coordinate of a nonzero alpha-division point. It belongs to L, and since [L:Q]=32 by Section 2, it generates L. The companion Python replay was executed successfully in the container with SymPy; it checks factorization, selection of the actual kernel, invertible denominators and degree-32 irreducibility. The output is not a class-group computation.
+
+### 4. Local conditions and the exact character-rank formula
+
+Let V0=E[alpha], a one-dimensional F17-module with Galois action rho, and V0'=E[1+4i], its Tate dual. Use the standard alpha-Kummer sequence. At a local completion k, the index #E(k)/alpha E(k) equals #E(k)[alpha]*|alpha|_k^(-1), for this endomorphism of the same elliptic curve. This follows by choosing a sufficiently small formal subgroup and taking its Haar measure with the invariant differential; on the formal subgroup the map scales volume by |alpha|_k and the kernel contributes its size. At mbar, the index is 17, since no local alpha torsion by inertia and alpha is a uniformizer. Local Euler characteristic and Tate duality (H0 and H2 vanish) give #H^1(K_mbar,V0)=17. The local Kummer condition is therefore the entire H^1. At m, alpha is a unit and the local Kummer condition is zero. This equals the unramified subgroup since inertia invariants vanish. At the dyadic prime both H0 and H2 vanish, so H^1 is zero by the prime-to-residue-characteristic Euler characteristic. At all remaining finite places E has good reduction and 17 is invertible; local Kummer equals the unramified subgroup by good-reduction prime-to-residue-characteristic Kummer theory. At complex places H^1 vanishes. Thus Sel_alpha consists of classes unramified away from mbar.
+
+Let Sel^0 be the kernel of localization at mbar, equivalently classes unramified at every place. Because [L:K]=16 is prime to 17, inflation-restriction gives
+    H^1(K,V0) = Hom(G_L,V0)^Gal(L/K).
+Restriction takes everywhere unramified classes to everywhere unramified homomorphisms. Conversely an equivariant homomorphism unramified over L descends to an everywhere unramified class: at any inertia I in G_K, the index of I intersect G_L is prime to 17, and restriction in H^1 on that subgroup is injective by inflation-restriction (the action on V0 is trivial there). Global class field theory thus identifies, exactly,
+    Sel^0 = Hom_(F17[Gal(L/K)])(Cl(L)/17 Cl(L), V0).
+Write d_rho for the dimension of this Hom space, equivalently the multiplicity of the character rho in the mod-17 class group (with the convention of Artin reciprocity and conjugation action on ideals). This is the only component required, rather than the whole 17-primary class group.
+
+In fact the localization map onto H^1(K_mbar,V0) is surjective, not just of dimension at most one. To see it, the rational point P=(-16,120) has reduction (1,1) at 17 on y^2=x^3, a smooth nonidentity point of the additive identity component E0/E1=F17^+. The displayed model is minimal at 17 because its discriminant valuation is 6. The parameter -x/y identifies the nonsingular reduction group with the additive group, and [i](x,y)=(-x,iy) acts on it as multiplication by i. Hence alpha=1-4i acts as zero on this group at mbar. If P were alpha-divisible in the full E(K_mbar), multiplying a putative preimage by 12 would put it in E0 (the geometric component group has order at most four, hence exponent dividing 12). It would imply 12P is in E1, contradiction: the additive parameter of 12P is -12 nonzero modulo17. Therefore P has a nonzero local alpha-Kummer image. Since the local H^1 is one-dimensional, its global Kummer class makes localization onto.
+
+We obtain the exact dimension identity
+    dim Sel_alpha(E/K)=d_rho+1.
+The known rank over K gives dim E(K)/alpha E(K)=2, with no alpha-torsion by the same inertia action. Thus
+    dim Sha(E/K)[alpha]=d_rho-1.
+Complex conjugation interchanges the alpha and conjugate-alpha kernels. Since 17 is odd, quadratic descent identifies Sha(E/K)[17] with the sum of the primary groups over Q for E and its (-1)-twist, which is Q-isomorphic to E. In particular
+    dim_F17 Sha(E34/Q)[17] = d_rho - 1.                (1)
+This is sharper than Lemma 8.5's sufficient class-number condition: d_rho=1 suffices, even if the full class number has valuation >1 or other character components contribute. In particular the weaker condition dim_F17 Cl(L)/17 Cl(L) <=1 suffices, even when the 17-primary class group is cyclic of order 17^a with a>1. The dimension identity also implies d_rho>=1 from the known points. If the class-group rank bound is unconditionally certified, (1) gives Sha(E34/Q)[17]=0 and then Sha(E34/Q)[17^infty]=0 by primary torsion. This exact reduction is an absolute base result conditional only at the final class-rank computation (and on the inherited rank and classical CM inputs); the preprint's class-number claim has not been used to assert the vanishing.
+
+### 5. Executable certificate and status
+
+The independent exact JS conductor replay completed PASS (see accompanying script), including all 2048 unit classes and the local nonzero witness. The Python field construction completed PASS in the container. The additional PARI/GP script contains the independently verified polynomial; it checks the field discriminant, obtains a candidate class group, and if at most one cyclic invariant is divisible by 17, calls bnfcertify(B,1). According to the PARI manual, this latter variant unconditionally certifies that the true class group is a quotient of the candidate. A quotient cannot increase the dimension mod17; hence this suffices for (1) without certifying the entire class number or all fundamental units. If more than one candidate factor is divisible by 17, the script returns INCONCLUSIVE, not a counterexample. PARI is absent here and the GP script was not executed or syntax-tested; its output must be checked before inferring vanishing. The user's Mac may run it with gp -q bsd/heat-bad17-class-rank.gp. The computation can be expensive; no duration estimate or guaranteed completion is asserted.
+
+- HEAT-037 recorded as candidate specialized deduction, priority pending, not a claim of novelty for the original bad-prime descent. The exact character formula isolates a smaller remaining arithmetic computation.
+- No proof of the universal scalar C_(34,p)=1/2, no unconditional 17-primary vanishing from this run, no full base Sha finiteness, no absolute BSD, no full repository suite or proof-assistant verification. This stage gives an independent partial certificate for the exceptional prime, not a replacement for the missing all-prime reciprocity theorem.
