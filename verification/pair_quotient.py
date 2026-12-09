@@ -22,7 +22,10 @@ Status: proof sketch (weighted blow-up and quasi-smoothness of D to be written o
 """
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from itertools import combinations
+from itertools import combinations, permutations
+import numpy as np
+_rng = np.random.default_rng(1)
+TWISTS = [tuple([0]*6)] + [tuple(int(x) for x in _rng.integers(0, 6, 6)) for _ in range(12)]
 from persistence import persistent_characters
 
 
@@ -43,6 +46,9 @@ def covered(defo):
     P = persistent_characters(6, 6, defo)
     pairs = [(i, j) for i, j in combinations(range(6), 2) if all(mm[i] == mm[j] for mm in defo)]
     singles = [(k,) for k in range(6) if all(mm[k] in (0, 3) for mm in defo)]
+    # triple slot: W(D3) = S3 x (signs with product 1), invariants e1, e2 of squares and U = x_i x_j x_k;
+    # x_i^6 + x_j^6 + x_k^6 = e1^3 - 3 e1 e2 + 3 U^2, quadratic in the weight-3 coordinate U.
+    triples = [t for t in combinations(range(6), 3) if all(mm[t[0]] == mm[t[1]] == mm[t[2]] for mm in defo)]
     L = _subgroup(defo)
 
     def ok(a, sl):
@@ -50,22 +56,70 @@ def covered(defo):
         # the class is anti-invariant and its G-average vanishes (twisted swaps give the same sign).
         if len(sl) == 2:
             return (a[sl[0]] - a[sl[1]]) % 3 == 0 and a[sl[0]] != a[sl[1]]
+        if len(sl) == 3:
+            # sign group: equal parity; transpositions act on Omega by -1, so entries must be distinct
+            return sorted(a[i] for i in sl) == [1, 3, 5]
         return a[sl[0]] == 3
 
-    def swap(a, sl):
+    def signed_perms(sl):
+        """(permutation of positions, sign) for the slot's symmetric group; Omega picks up the sign."""
         if len(sl) == 1:
-            return a
-        b = list(a); b[sl[0]], b[sl[1]] = a[sl[1]], a[sl[0]]
+            return [({}, 1)]
+        out = []
+        for pm in permutations(range(len(sl))):
+            inv = sum(1 for x in range(len(pm)) for y in range(x + 1, len(pm)) if pm[x] > pm[y])
+            out.append(({sl[i]: sl[pm[i]] for i in range(len(sl))}, -1 if inv % 2 else 1))
+        return out
+
+    def act(a, mp):
+        b = list(a)
+        for src, dst in mp.items():
+            b[dst] = a[src]
         return tuple(b)
 
-    def separated(a, s1, s2):
-        orb = {a, swap(a, s1), swap(a, s2), swap(swap(a, s1), s2)}
-        return all(tuple((p - q) % 6 for p, q in zip(x, y)) not in L for x in orb for y in orb if x != y)
+    def coset_key(a):
+        # H-character of a: a modulo <monomials>; use the lexicographically least representative
+        return min(tuple((p - q) % 6 for p, q in zip(a, l)) for l in L)
 
+    # G-averages of e_a, projected to H-cosets (projection = keep the terms in a's coset)
+    vecs = {}
+    for s1, s2 in combinations(pairs + singles + triples, 2):
+        if set(s1) & set(s2):
+            continue
+        G1, G2 = signed_perms(s1), signed_perms(s2)
+        for a in P:
+            if not (ok(a, s1) and ok(a, s2)):
+                continue
+            key = coset_key(a)
+            # twisted groups t G t^-1 (t in mu_6^6) also act on X_s; their averages are
+            # sum sgn(sigma) prod t_i^((sigma a)_i - a_i) e_(sigma a)
+            for t in TWISTS:
+                v = {}
+                for m1, e1 in G1:
+                    for m2, e2 in G2:
+                        b = act(act(a, m1), m2)
+                        ph = sum(t[i]*(b[i] - a[i]) for i in range(6)) % 6
+                        v[b] = v.get(b, 0) + e1*e2*np.exp(2j*np.pi*ph/6)
+                w = {b: c for b, c in v.items() if abs(c) > 1e-9 and coset_key(b) == key}
+                if w:
+                    vecs.setdefault(key, []).append(w)
     cov = set()
-    for s1, s2 in combinations(pairs + singles, 2):
-        if not set(s1) & set(s2):
-            cov |= {a for a in P if ok(a, s1) and ok(a, s2) and separated(a, s1, s2)}
+    for key, ws in vecs.items():
+        chars = sorted({b for w in ws for b in w})
+        idx = {b: i for i, b in enumerate(chars)}
+        Mx = np.zeros((len(ws), len(chars)), complex)
+        for r, w in enumerate(ws):
+            for b, c in w.items():
+                Mx[r, idx[b]] = c
+        if np.linalg.matrix_rank(Mx) == len(chars):
+            cov |= set(chars)
+        else:
+            # characters whose unit vector lies in the row space
+            rk = np.linalg.matrix_rank(Mx)
+            for b in chars:
+                e = np.zeros(len(chars), complex); e[idx[b]] = 1
+                if np.linalg.matrix_rank(np.vstack([Mx, e])) == rk:
+                    cov.add(b)
     return set(P), cov
 
 

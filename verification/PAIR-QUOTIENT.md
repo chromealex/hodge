@@ -16,12 +16,17 @@ The Hodge numbers also match through Jac(alpha beta - R) = Jac(R). By the Lefsch
 
 | family | persistent | covered |
 |---|---|---|
-| Dwork pencil sum x^6 - 6t prod x | 1170 | **1080** (the 90 of type (1,1,3,3,5,5) by family I) |
-| Fermat + s0 x4^3x5^3 + s1 prod | 672 | 0 (all 672 by explicit cycles) |
-| Fermat + s1 U^2 + s2 V^2 + s3 UV | 540 | **360**; the other 180 by explicit cycles (I3, C3: 108, three_param_roles.py: 72), so **540/540** |
-| families of symmetric_families.py with persistent classes | 221 | 6 fully covered |
+| Dwork pencil sum x^6 - 6t prod x | 1170 | **1170** with triple slots and twisted groups (1080 with pair slots only) |
+| Fermat + s0 x4^3x5^3 + s1 prod | 672 | 384 (all 672 by explicit cycles) |
+| Fermat + s1 U^2 + s2 V^2 + s3 UV | 540 | **432**; the other 180 by explicit cycles (I3, C3: 108, three_param_roles.py: 72), so **540/540** |
+| families of symmetric_families.py with persistent classes | 221 | 15 fully covered |
 
 **Sign correction (found by the paper thread).** The swap x_i <-> x_j acts on Omega by -1. So for a_i = a_j the residue class is anti-invariant and its G-average vanishes; twisted swaps give the same sign. A pair slot therefore needs a_i = a_j mod 3 **and** a_i != a_j. The first version counted a_i = a_j too, and overstated Dwork (1170 instead of 1080) and the 2-parameter family (96 instead of 0).
+
+**Triple slots and twisted groups (second extension).**
+- *Triple slot:* x_i, x_j, x_k enter only through U = x_i x_j x_k and symmetric functions of the squares. The Weyl group W(D3) = S3 x (signs with product 1) is a reflection group with invariants e1, e2 (squares) and U, and x_i^6 + x_j^6 + x_k^6 = e1^3 - 3 e1 e2 + 3 U^2, quadratic in the weight-3 coordinate U. Transpositions act on Omega by -1, so a covered character must have the values (1, 3, 5) on the triple.
+- *Twisted groups:* for any torus element t of mu_6^6, t G t^-1 also acts on X_s (t maps X_s to another member and G preserves every member), and X_s/(t G t^-1) is isomorphic to X_(t^-1 s)/G. Its averages are sum sgn(sigma) prod t_i^((sigma a)_i - a_i) e_(sigma a). The script projects these vectors onto the H-cosets and counts a character as covered when its unit vector lies in their span (exact linear algebra over 13 twists).
+- With both extensions, Dwork is covered 1170/1170 by quotients and Lefschetz alone, so family I is not needed. The twisted-group step is new and should be double-checked.
 
 **Consequence for the main theorem.** 1080 of the 1170 Dwork classes come from the quotient and Lefschetz (1,1), on every smooth member. The remaining 90, of type (1,1,3,3,5,5), come from family I. The paper uses this hybrid.
 
