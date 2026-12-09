@@ -6788,3 +6788,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-07 — explicit Chow decomposition and transported elliptic heights
 
 **Status:** rational Chow correspondences from projected diagonals, exact adjoint products −delta_ab, and Kimura nilpotence identify the six-dimensional complement with three copies of h^1(E) tensor Lefschetz. Explicit six-cycle height determinant Reg_E^3 by Künnemann's abelian pairing and adjunction. Exact Betti model PASS. Does not determine the integral motivic regulator lattice, evaluate the leading quotient, or prove Sha finiteness. Published motive and height inputs prior art, specialized normalization novelty unverified. [Proof and handoff](theory-string-07-elliptic-height-correspondences.md).
+
+
+---
+
+## BSD-STRING-08 — certified auxiliary twist and nonzero higher Heegner height
+
+**Status:** exact interval central value of -15 twist of cubic CM form, sign +1, nonzero base-change derivative with Heegner hypothesis. Zhang's published higher-cycle theorem supplies nonzero height class in its modular Kuga-Sato setting. No actual transport to E^3, integral generator, common rational zeta element, new Sha closure or BSD proof. Certificate novelty unverified. [Proof and handoff](theory-string-08-heegner-auxiliary-twist.md).
