@@ -20,6 +20,9 @@ for nm in ('I','II','C'):
 types['PTS']=pr.BASE
 for nm in cl.LINES:
     types['L'+nm]=ce.fermat_characters(6,(lambda n:(lambda tt:(cl.fermat_family(n),cl.RELS)))(nm))[0]
+import block_types as bt
+for nm,f in bt.TYPES.items():
+    types[nm]=ce.fermat_characters(6,f)[0]
 PERMS=list(permutations(range(6)))
 role_sets={}
 for nm,ch in types.items():

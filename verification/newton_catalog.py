@@ -25,6 +25,8 @@ for nm in ('I','II','C'):
     G,rels=cs.families(Integer(0))[nm]; SRC[nm]=(G,rels)
 SRC['PTS']=isf.fermat_limit()
 for nm in cl.LINES: SRC['L'+nm]=(cl.fermat_family(nm),cl.RELS)
+import block_types as bt
+for k,f in bt.TYPES.items(): SRC[k]=f()
 TYPES={k:branches(*v) for k,v in SRC.items()}
 DEGS={k:[max(sum(e) for e in Poly(g,*X).monoms()) for g in TYPES[k][0]] for k in TYPES}
 CH={}
