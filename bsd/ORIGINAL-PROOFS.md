@@ -6781,3 +6781,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-06 — certified cubic CM central derivative
 
 **Status:** exact interval certificate gives level 18496, negative root number, L_K'(psi^3,2) in [9.89,10.21], central order one; tensor central order seven using established rank two. Classical Hecke theory and elementary Mellin/interval methods; specialized numerical certificate novelty unverified. No new Sha closure or regulator comparison. [Proof and handoff](theory-string-06-cubic-central-order.md).
+
+
+---
+
+## BSD-STRING-07 — explicit Chow decomposition and transported elliptic heights
+
+**Status:** rational Chow correspondences from projected diagonals, exact adjoint products −delta_ab, and Kimura nilpotence identify the six-dimensional complement with three copies of h^1(E) tensor Lefschetz. Explicit six-cycle height determinant Reg_E^3 by Künnemann's abelian pairing and adjunction. Exact Betti model PASS. Does not determine the integral motivic regulator lattice, evaluate the leading quotient, or prove Sha finiteness. Published motive and height inputs prior art, specialized normalization novelty unverified. [Proof and handoff](theory-string-07-elliptic-height-correspondences.md).
