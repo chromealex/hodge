@@ -18,33 +18,26 @@
 \newcommand{\Z}{\mathbb{Z}}
 \newcommand{\PP}{\mathbb{P}}
 \newcommand{\Hdg}{\mathrm{Hdg}}
-\title[Quadric bundles and the Hodge conjecture in dimension six]{Quadric bundles, joins of K3 surfaces and the Hodge conjecture\\ for special hypersurfaces of dimension six}
+\title[Complete intersections and the Hodge conjecture for quartic sixfolds]{Complete intersection cycles and the Hodge conjecture\\ for monomial deformations of the Fermat quartic sixfold}
 \author{Aleksandr Silaev}
 \address{Zillion Whales LLC}
-\date{December 2026. Draft, not externally reviewed.}
+\date{December 2026}
 \begin{document}
 \begin{abstract}
-For rationally connected sixfolds the Hodge conjecture is known in all degrees except the middle one, and there it is
-known essentially only when $\CH_1$ is small (cubic sixfolds, intersections of quadrics, Gushel--Mukai sixfolds). We give
-three sources of further examples among hypersurfaces $X\subset\PP^7$ that are not covered by these results.
-(A) If $d$ is even and $X=\{\sum x_i^d+\sum_{m\in S}s_mx^m=0\}$ has at least four coordinates that occur in $S$ only with
-exponent $0$ or $d/2$, the quotient of $X$ by the corresponding group $\mu_{d/2}^4$ is birational to a quadric-threefold
-bundle over $\PP^{\le3}$; Vial's fibration theorem and Laterveer's criterion, applied to the group projector, give the
-Hodge conjecture for the invariant part of $H^6(X)$. This works for every even $d$ (Fano, Calabi--Yau or general type)
-and, with $N-2$ coordinates, in every even dimension $N$.
-(B) For smooth quartics $f(x_0,\dots,x_3)$, $g(x_4,\dots,x_7)$ the Hodge conjecture for the quartic sixfold $f+g=0$ is
-equivalent to the algebraicity of Hodge classes in $T(Y_f)\otimes T(Y_g)$ for the quartic K3 surfaces $Y_f,Y_g$; by
-Buskin, Huybrechts and Varesco it holds unless the transcendental lattices are related by a Hodge similarity with
-non-square multiplier or have totally real multiplication of degree $>1$.
-(C) If $X$ has two disjoint ``quadric slots'' (a pair of coordinates entering symmetrically, or a coordinate entering
-only with exponent $0$ or $d/2$), a quotient of $X$ has middle homology equal to that of a fourfold $D$, which is Fano under
-a weight condition; Bloch--Srinivas on $D$ gives the Hodge conjecture for the invariant classes.
-(D) For each of the $183$ monomial Hodge-locus components of quartic sixfolds through the Fermat point, all $52419$
-persistent Hodge classes are algebraic on every smooth member: they are spanned by deformations of explicit complete
-intersection threefolds of degrees $\le2$ (Kloosterman's description of Hodge loci of complete-intersection classes).
-Mechanisms (A)--(C), together with Shioda--Katsura pieces with Fano supports, give a second, independent proof for $178$
-components, and they are what works for sextic sixfolds: $2584679$ of $2793771$ classes ($460$ of $771$ components).
-The methods are known; the contribution is their application and the bookkeeping.
+The Hodge conjecture for smooth quartic hypersurfaces $X\subset\PP^7$ is open: these sixfolds are Fano, but
+$h^{5,1}(X)=1$, and the known criteria in the middle degree (which need $\CH_1$ to be small) do not apply. We consider the
+$183$ components of the Hodge locus of quartic sixfolds that pass through the Fermat point and are smooth there with
+tangent space spanned by monomials. On every smooth member of each of these families all persistent Hodge classes
+($52419$ in total) are algebraic; in particular the very general member of each component satisfies the Hodge
+conjecture. The classes are spanned by deformations of explicit complete-intersection threefolds of degrees $\le2$ in the
+Fermat quartic, assembled from four kinds of blocks on disjoint sets of variables; their supports are computed with
+Villaflor Loyola's formula, and they deform along the whole family by Kloosterman's theorem on Hodge loci of
+complete-intersection classes. Three geometric mechanisms give a second, independent proof for $178$ of the $183$
+components and also work for other even degrees: (B) quotients that are quadric-threefold bundles (Vial's fibration
+theorem and Laterveer's criterion); (C) joins of quartic K3 surfaces (Shioda--Katsura, with Buskin, Huybrechts and
+Varesco); (D) two ``quadric slots'', which reduce the invariant middle cohomology to a Fano fourfold and Bloch--Srinivas.
+For sextic sixfolds (B)--(D) cover $2584679$ of the $2793771$ persistent classes, all classes on $460$ of $771$ components.
+The methods are known; the contribution is their application and the complete bookkeeping.
 \end{abstract}
 \maketitle
 
@@ -53,8 +46,8 @@ Let $Y$ be a smooth projective rationally connected variety of dimension six. Le
 Bloch--Srinivas \cite{BS} settles $H^4$ (the decomposition of the diagonal gives the Hodge conjecture for codimension-two
 cycles), hence $H^8$ by hard Lefschetz. The remaining case is $H^6$, where the decomposition of the diagonal only shows
 that $H^6(Y)$ comes from $H^4$ of a resolved divisor --- that is, from codimension-two classes on an arbitrary fivefold. In
-particular, being Fano gives nothing in the middle degree: the sextic sixfold in $\PP^7$ is Fano of index $2$ and the Hodge
-conjecture for it is open, as it is for quartic and quintic sixfolds.
+particular, being Fano gives nothing in the middle degree: quartic, quintic and sextic sixfolds in $\PP^7$ are Fano and the
+Hodge conjecture for them is open.
 
 The known positive results in the middle degree all go through a criterion of Laterveer \cite{Laterveer}
 (see Vial \cite[Thm.~7.1]{Vial}): \emph{if $\CH_0(Y_\Omega)_\Q$ is supported on a threefold and $\CH_1(Y_\Omega)_\Q$ on a fourfold,
@@ -65,49 +58,78 @@ Bai \cite{Bai}; the generalised Hodge conjecture, Fu--Moonen \cite{FM}), and var
 cellular varieties over bases of small dimension (Vial \cite[\S7]{Vial}). A quartic sixfold has $h^{5,1}=1$, so the
 criterion cannot apply to it directly.
 
-\subsection*{Results}
-Let $d=2h$ be even, $n=N+2$ with $N$ even, $S$ a set of monomials of degree $d$ in $x_0,\dots,x_{n-1}$,
-$X_s=\{\sum x_i^d+\sum_{m\in S}s_mx^m=0\}\subset\PP^{n-1}$, and $U$ the set of $s$ with $X_s$ smooth.
-A coordinate $j$ is \emph{even for $S$} if $m_j\in\{0,h\}$ for all $m\in S$.
+The other classical source of algebraic cycles in the middle degree is the variational one: if a complete intersection
+$Z\subset X_0$ has a class that stays Hodge along a family, then $Z$ deforms with it. For hypersurfaces this is now a
+theorem in the complete-intersection case: by Kloosterman \cite{Kloosterman} (see also Dan \cite{Dan}) the Hodge locus of
+the class of a complete intersection $Z=V(A_1,\dots,A_{k+1})\subset X\subset\PP^{2k+1}$ with $\deg A_i<\deg X$ is smooth, and
+near $X$ it is the locus of deformations of the pair $(X,Z)$. Our main result shows that, near the Fermat quartic sixfold,
+this is enough for an entire natural class of special families.
 
-\begin{mainA}[Theorem~\ref{thm:qb}, Corollary~\ref{cor:all}]
+\subsection*{Setting}
+Let $d$ be the degree, $n=N+2$ with $N$ even, $S$ a set of monomials of degree $d$ in $x_0,\dots,x_{n-1}$,
+$X_s=\{\sum x_i^d+\sum_{m\in S}s_mx^m=0\}\subset\PP^{n-1}$, and $U$ the set of $s$ with $X_s$ smooth. A character $a$ of
+the Fermat variety (\S\ref{sec:prelim}) is \emph{persistent} for $S$ if the rational span of its Galois orbit consists
+of Hodge classes for all $s$ near $0$; these are exactly the Hodge classes of the very general member. A
+\emph{monomial component} is a family $\{X_s\}$ that is an irreducible component of the Hodge locus through the Fermat
+point, smooth there with tangent space spanned by the monomials of $S$; for $(N,d)=(6,4)$ there are $183$ of them up to
+permutation of the variables, with $52419$ persistent classes in total (\S\ref{sec:atlas}).
+
+\subsection*{Results}
+\begin{mainA}[Theorem~\ref{thm:ci}, \S\ref{sec:atlas}]
+For every one of the $183$ monomial Hodge-locus components of quartic sixfolds through the Fermat point, all persistent
+Hodge classes are algebraic on every smooth member of the corresponding monomial family, and they are spanned by
+deformations of complete-intersection threefolds of multidegree $\le(2,2,2,2)$ in the Fermat quartic. In particular the
+very general member of each component satisfies the Hodge conjecture.
+\end{mainA}
+
+The cycles are listed in \S\ref{sec:ci}: complete intersections in the Fermat quartic built from four kinds of blocks
+(linear, quadratic, and two Aoki--Shioda type blocks in four variables), $14$ types in all; translating them by the
+diagonal group $\mu_4^8$ separates the individual characters. The proof is a finite computation (supports of the $5097$
+relabelled types, checked in characteristic $0$) plus Kloosterman's theorem and a spreading argument.
+
+Theorem A uses the very special geometry of the Fermat quartic. The rest of the paper gives three geometric mechanisms
+that need no cycles at the Fermat point, reprove Theorem A for $178$ of the $183$ components, and apply to other even
+degrees, in particular to sextic sixfolds, where we do not have a complete-intersection argument.
+A coordinate $j$ is \emph{even for $S$} if $d=2h$ and $m_j\in\{0,h\}$ for all $m\in S$.
+
+\begin{mainB}[Theorem~\ref{thm:qb}, Corollary~\ref{cor:all}]
 Let $J$ be a set of even coordinates with $|J|\ge\max(2,N-2)$ and $K=\mu_h^J$ acting on these coordinates. For every
 $s\in U$ with $\operatorname{rank}Q_0=|J|$ (an open set containing the Fermat point; $Q_0$ as in \S\ref{sec:bundle})
 every Hodge class in $H^N(X_s,\Q)^K$ is algebraic. The classes of $H^N(X_s,\Q)^K$ that are Hodge on all of $U$ are
 algebraic on every smooth member.
-\end{mainA}
+\end{mainB}
 
-\begin{mainB}[Theorem~\ref{thm:join}]
+\begin{mainC}[Theorem~\ref{thm:join}]
 Let $f,g$ be quartic forms in four variables defining smooth K3 surfaces $Y_f,Y_g\subset\PP^3$, and $X=\{f(x_0..x_3)+g(x_4..x_7)=0\}$.
 If every Hodge class in $T(Y_f)\otimes T(Y_g)$ is algebraic on $Y_f\times Y_g$, the Hodge conjecture holds for $X$.
 This is the case if $T(Y_f)\not\cong T(Y_g)$ as Hodge structures, or if they are Hodge isometric and $\mathrm{End}_\Hdg T$
 is $\Q$ or a CM field.
-\end{mainB}
+\end{mainC}
 
-\begin{mainC}[Theorem~\ref{thm:qs}]
+\begin{mainD}[Theorem~\ref{thm:qs}]
 Let $d=2k$ and let $X_s$ have two disjoint slots $\sigma_1,\sigma_2$: a pair slot $\{i,j\}$ ($m_i=m_j$ for all $m\in S$) or a
 single slot $q$ ($m_q\in\{0,k\}$ for all $m\in S$). Let $G$ be the slot group and assume the weight condition
 $d<\sum(\text{weights of the base coordinates})$. Then every $G$-invariant Hodge class of $X_s$ is algebraic for very
-general $s$, and persistent ones on every smooth member.
-\end{mainC}
-
-\begin{mainD}[Theorem~\ref{thm:ci}, \S\ref{sec:atlas}]
-For every one of the $183$ monomial Hodge-locus components of quartic sixfolds through the Fermat point, all persistent
-Hodge classes ($52419$ in total) are algebraic on every smooth member of the corresponding monomial family; in particular
-the very general member of each component satisfies the Hodge conjecture. Independently, Theorems A, C and the
-Shioda--Katsura criteria (Theorems~\ref{thm:j3}, \ref{thm:jf}) cover $52095$ classes and $178$ components. For sextic
-sixfolds the latter cover $2584679$ of $2793771$ persistent classes, all classes on $460$ of $771$ components.
+general $s$, and the persistent ones on every smooth member.
 \end{mainD}
 
-Theorem A is a direct application of Vial's fibration theorem; Theorem C (found in a parallel line of this project,
-\texttt{verification/diagonal}) reduces the middle cohomology of a quotient to that of a Fano fourfold and needs no
-information on $\CH_1$; it covers most of what Theorem A covers and much more. Theorem B combines the inductive structure of Shioda and
-Katsura with the algebraicity of Hodge isometries between K3 surfaces. We have not found either statement in the
-literature, but both are short consequences of known results and may be folklore. Their interest for us is that they
-are the first mechanism of our project that works in dimension six without assuming the Hodge conjecture for some
-auxiliary fourfold. For odd $d$ Theorem A does not apply ($x_j^d$ is not a square of a monomial).
+For quartic sixfolds, Theorems B and D together with the Shioda--Katsura criteria (Theorems~\ref{thm:j3}, \ref{thm:jf})
+cover $52095$ of the $52419$ persistent classes and all classes on $178$ of the $183$ components; the remaining $324$
+classes in $5$ components lie in components where the whole of $X$ is one block. For sextic sixfolds they cover $2584679$ of $2793771$ persistent classes, all classes on $460$ of $771$
+components (\S\ref{sec:atlas}).
 
-\section{Preliminaries}
+Theorem B is a direct application of Vial's fibration theorem. Theorem D reduces the middle cohomology of a quotient to
+that of a Fano fourfold and needs no information on $\CH_1$; it covers most of what Theorem B covers and much more.
+Theorem C combines the inductive structure of Shioda and Katsura with the algebraicity of Hodge isometries between K3
+surfaces. We have not found these statements in the literature, but all are short consequences of known results and
+may be folklore. For odd $d$ Theorems B and D do not apply ($x_j^d$ is not a square of a monomial).
+
+\emph{Computations.} All counts were done by computer and recomputed with independent code; the scripts are in the
+repository \texttt{github.com/chromealex/hodge} (directories \texttt{verification/semiregularity/quartic6},
+\texttt{verification/fano6}, \texttt{verification/diagonal}, \texttt{verification/derived},
+\texttt{verification/k3-quotients}; independent recounts in \texttt{verification/proofs-review}).
+
+\section{Preliminaries}\label{sec:prelim}
 \subsection{Fibrations} \emph{Theorem (Vial \cite[Thm.~6.10]{Vial}).} Let $f\colon Z\to B$ be a projective surjective
 morphism of complex varieties, $B$ quasi-projective, such that $\CH_i(Z_b)_\Q=\Q$ for all $i\le l$ and all closed points
 $b\in B$. Then for $i\le l$, $\CH_i(Z)_\Q$ is supported on a closed subset of dimension $\le i+\dim B$. No smoothness or
@@ -120,6 +142,91 @@ flatness is required, and the statement holds over a universal domain $\Omega$.
 $a\in\{1,\dots,d-1\}^n$, $\sum a_i\equiv0\pmod d$, of Hodge type $(N-q,q)$ with $q=\sum a_i/d-1$. The diagonal group
 $\{g\in(\Z/d)^n: g\cdot m\equiv0\ \forall m\in S\}$ acts on all $X_s$, with $g^*e_a=\zeta^{g\cdot a}e_a$; its isotypic
 parts are local systems over $U$ with constant Hodge numbers.
+
+\subsection{Spreading}
+Let $\pi\colon\mathcal X\to U$ be a monomial family as above. Hodge classes that are persistent are Hodge at every
+point of the universal cover of $U$ (the Hodge locus of a flat section is analytic), and the following lemma turns
+algebraicity near one point into algebraicity everywhere.
+
+\begin{lemma}[spreading]\label{lem:spread}
+Let $\pi\colon\mathcal X\to U$ be the smooth family, $\rho\colon\tilde U\to U$ the universal cover, and $\alpha$ a flat
+section of $\rho^*R^N\pi_*\Q$ that is Hodge at every point. If $\alpha_s$ is algebraic for all $s$ in a non-empty open
+subset $V\subset\tilde U$, then $\alpha_s$ is algebraic for every $s\in\tilde U$.
+\end{lemma}
+\begin{proof}
+Let $\mathcal H$ be the relative Hilbert scheme of $\mathcal X/U$ of subschemes of dimension $N/2$; it has countably many
+connected components $\mathcal H_k$, each projective over $U$. For a finite tuple $\kappa=(k_1,\dots,k_r)$ and rational
+numbers $c=(c_1,\dots,c_r)$ put $\mathcal H_\kappa=\mathcal H_{k_1}\times_U\dots\times_U\mathcal H_{k_r}$; this is still a
+countable family of schemes proper over $U$. Over $\mathcal H_\kappa$ the class $z_{\kappa,c}=\sum c_i[Z_i]$ of the universal
+cycles is a flat section of the pull-back of $R^N\pi_*\Q$. Pull everything back to $\tilde U$:
+$\tilde{\mathcal H}_\kappa=\mathcal H_\kappa\times_U\tilde U$ is proper over $\tilde U$; let $\tilde{\mathcal H}_{\kappa,c}^{\alpha}$ be
+the union of those connected components of $\tilde{\mathcal H}_\kappa$ on which $z_{\kappa,c}$ equals the pull-back of $\alpha$.
+On a connected component two flat sections that agree at one point agree everywhere, so this is a union of connected
+components, hence closed, and its image $I_{\kappa,c}\subset\tilde U$ is closed (properness). By hypothesis
+$V\subset\bigcup_{\kappa,c}I_{\kappa,c}$, a countable union of closed analytic subsets. By the Baire category theorem some
+$I_{\kappa,c}$ contains a non-empty open subset of $V$; being the image of a proper map whose components are
+locally of finite type over the connected manifold $\tilde U$, it is an analytic subset of $\tilde U$ with interior, hence
+equal to $\tilde U$ (identity theorem; $\tilde U$ is connected because $U$, the complement of a hypersurface in affine
+space, is connected). So for every $s\in\tilde U$ there is a point of $\tilde{\mathcal H}^{\alpha}_{\kappa,c}$ over $s$, i.e.\ an
+algebraic cycle on $X_s$ with class $\alpha_s$.
+\end{proof}
+
+\section{Complete-intersection cycles on quartic sixfolds}\label{sec:ci}
+The method of this section is folklore; the point is that it suffices for the whole quartic atlas.
+
+\emph{Hodge loci of complete-intersection classes.} Let $X\subset\PP^7$ be a smooth quartic and $Z=V(A_1,\dots,A_4)\subset X$
+a complete intersection threefold with $\deg A_i\le3$, so that $F=\sum A_iB_i$. By Kloosterman \cite[Lemma~4.12,
+Thm.~4.14]{Kloosterman} (see also Dan \cite{Dan}), the Hodge locus of $[Z]$ near $X$ is smooth, with tangent space
+$(A,B)_4$, and near $X$ it coincides with the branch of the locus of quartics containing a complete intersection of the
+same multidegree that consists of deformations of the pair $(X,Z)$ (not with the whole locus, which may be singular at
+points such as the Fermat quartic that contain several such complete intersections with different classes; see
+\cite[Remark~4.15]{Kloosterman}).
+Irreducibility of $Z$ is not needed.
+
+\emph{Blocks.} We use complete intersections in the Fermat quartic built from blocks on disjoint sets of variables
+($\zeta^4=-1$, $\iota^2=-1$):
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+block & equations $A$\\
+\midrule
+L $\{i,j\}$ & $x_i-\zeta x_j$\\
+Q $\{i,j\}$ & $x_i^2-\iota x_j^2$\\
+AS1 $(y_0;y_1,y_2;y_3)$ & $y_0^2-\sqrt2\,y_1y_2,\ \ y_1^2+y_2^2-\iota y_3^2$\\
+AS2 $\{y_0,y_3\mid y_1,y_2\}$ & $y_0y_3-\iota y_1y_2,\ \ y_0^2+y_3^2-\iota(y_1^2+y_2^2)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Partitioning the eight variables into pairs and quadruples gives $14$ types (LLLL, LLLQ, \dots, AS2+AS2), each with
+$F=\sum A_iB_i$ identically and $\dim Z=3$, $\max\deg A_i\le2$ (checked in characteristic $0$ over $\Q(\zeta_8)$). The
+\emph{support} of $[Z]$ is the set of characters $a$ with nonzero coefficient of $e_a$ in $[Z]$, computed by Villaflor
+Loyola's formula (the coefficient of $x^{3-a}$ in $\det\mathrm{Jac}(A,B)$) \cite{VL}; LLLL has the $3^4=81$ characters of a
+linear $\PP^3$, QQQQ a single character.
+
+\begin{theorem}\label{thm:ci}
+Let $S$ be a monomial component and $Z$ one of the complete intersections above, after a permutation of the variables,
+whose support is contained in the persistent set $P$ of $S$. Then every $e_a$ with $a$ in the support of $Z$ spans, with its
+Galois conjugates, rational classes that are algebraic on every smooth member $X_s$. For each of the $183$ components of the
+quartic sixfold atlas, the supports of such $Z$ cover $P$.
+\end{theorem}
+\begin{proof}
+(1) If the support of $[Z]$ lies in $P$, the flat transport of $[Z]$ is Hodge along the whole component, so the family lies
+in the Hodge locus of $[Z]$; by Kloosterman's theorem $Z$ deforms to $Z_s\subset X_s$ for $s$ near $0$, with $[Z_s]$ the flat
+transport of $[Z]$.
+(2) \emph{Linear spans of shifted cycles.} For $t\in\mu_4^8$ the translate $tZ$ is a complete intersection of the same type
+in the Fermat quartic, with $[tZ]=\sum_a\zeta_4^{t\cdot a}c_ae_a$: the same support, coefficients multiplied by the
+character $t\mapsto\zeta_4^{t\cdot a}$. Distinct characters of the finite group $\mu_4^8$ are linearly independent
+(Vandermonde/orthogonality), so $\sum_t\zeta_4^{-t\cdot b}[tZ]=4^8c_be_b$ and the $\C$-span of the $[tZ]$ contains each
+$e_b$ with $b$ in the support. Each $tZ$ deforms by (1), and the flat transports $e_b(s)$ lie in the span of the algebraic
+classes $[(tZ)_s]$. Rational Hodge classes spanned by Galois orbits of such $e_b$ are therefore algebraic for $s$ near $0$.
+(3) Lemma~\ref{lem:spread} extends this to every smooth member.
+(4) The covering statement is a finite computation: the $S_8$-relabellings of the $14$ supports give $5097$ distinct
+subsets; for every component, the union of those contained in $P$ is all of $P$. The supports were computed modulo
+$1009$ and $2017$ and, independently, in characteristic $0$ over $\Q(\zeta_8)$, with identical results; the coverage
+($52419/52419$, $183/183$) was recomputed independently. A second check, not using the period formula: for $817$ random
+relabellings of covering supports all monomials of the family lie in the tangent space $(A,B)_4$, as Kloosterman's
+lemma requires, while $100$ non-persistent controls violate it.
+\end{proof}
 
 \section{Quadric bundles}\label{sec:bundle}
 Let $J$ be a set of even coordinates, $r=|J|$, $K=K_J=\mu_h^J$ (acting by $x_j\mapsto\zeta_jx_j$, $j\in J$), and
@@ -150,7 +257,6 @@ vertex a point $v$ over a smooth quadric $Q'$ of dimension $r-2$, and $Q\setminu
 Localisation $\CH_i(v)\to\CH_i(Q)\to\CH_{i-1}(Q')\to0$ gives $\CH_0(Q)=\Q$ and $\CH_i(Q)_\Q\cong\CH_{i-1}(Q')_\Q=\Q$ for
 $1\le i$, $i-1<(r-2)/2$. Finally $l<(r-1)/2$ iff $r>N-3$ (and $0<(r-1)/2$ for $r\ge2$).
 \end{proof}
-
 
 \begin{theorem}[Criterion QB]\label{thm:qb}
 Let $J$ be a set of even coordinates with $|J|\ge\max(2,N-2)$, and $s\in U$ with $\operatorname{rank}Q_0=|J|$. Then every
@@ -193,32 +299,6 @@ $N=6$: $|J|\ge 4$, quadric threefold bundles over $\PP^{\le3}$. No condition on 
 $X_s$ may be Fano, Calabi--Yau or of general type.
 \end{remark}
 
-\begin{lemma}[spreading]\label{lem:spread}
-Let $\pi\colon\mathcal X\to U$ be the smooth family, $\rho\colon\tilde U\to U$ the universal cover, and $\alpha$ a flat
-section of $\rho^*R^N\pi_*\Q$ that is Hodge at every point. If $\alpha_s$ is algebraic for all $s$ in a non-empty open
-subset $V\subset\tilde U$, then $\alpha_s$ is algebraic for every $s\in\tilde U$.
-\end{lemma}
-\begin{proof}
-Let $\mathcal H$ be the relative Hilbert scheme of $\mathcal X/U$ of subschemes of dimension $N/2$; it has countably many
-connected components $\mathcal H_k$, each projective over $U$. For a finite tuple $\kappa=(k_1,\dots,k_r)$ and rational
-numbers $c=(c_1,\dots,c_r)$ put $\mathcal H_\kappa=\mathcal H_{k_1}\times_U\dots\times_U\mathcal H_{k_r}$; this is still a
-countable family of schemes proper over $U$. Over $\mathcal H_\kappa$ the class $z_{\kappa,c}=\sum c_i[Z_i]$ of the universal
-cycles is a flat section of the pull-back of $R^N\pi_*\Q$. Pull everything back to $\tilde U$:
-$\tilde{\mathcal H}_\kappa=\mathcal H_\kappa\times_U\tilde U$ is proper over $\tilde U$; let $\tilde{\mathcal H}_{\kappa,c}^{\alpha}$ be
-the union of those connected components of $\tilde{\mathcal H}_\kappa$ on which $z_{\kappa,c}$ equals the pull-back of $\alpha$.
-On a connected component two flat sections that agree at one point agree everywhere, so this is a union of connected
-components, hence closed, and its image $I_{\kappa,c}\subset\tilde U$ is closed (properness). By hypothesis
-$V\subset\bigcup_{\kappa,c}I_{\kappa,c}$, a countable union of closed analytic subsets. By the Baire category theorem some
-$I_{\kappa,c}$ contains a non-empty open subset of $V$; being the image of a proper map whose components are
-locally of finite type over the connected manifold $\tilde U$, it is an analytic subset of $\tilde U$ with interior, hence
-equal to $\tilde U$ (identity theorem; $\tilde U$ is connected because $U$, the complement of a hypersurface in affine
-space, is connected). So for every $s\in\tilde U$ there is a point of $\tilde{\mathcal H}^{\alpha}_{\kappa,c}$ over $s$, i.e.\ an
-algebraic cycle on $X_s$ with class $\alpha_s$.
-\end{proof}
-
-
-
-
 \begin{corollary}\label{cor:all}
 Let $a$ be a persistent character (the $\Q$-span of its Galois orbit is Hodge for all $s$ near the Fermat point) with
 $a_j=h$ for $j\in J$, $J$ as in Theorem~\ref{thm:qb}. Then these classes are algebraic on every smooth $X_s$.
@@ -235,10 +315,6 @@ $H^6(X_s)^K$ has no $(5,1)$-part, as Laterveer's criterion requires. For quartic
 character $(1,\dots,1)$, and a diagonal quotient kills it iff $(1,\dots,1)\notin\langle S,a\rangle$.
 \end{remark}
 
-\begin{remark}
-For $N=4$ the condition is $|J|\ge2$ (conic bundles over $\PP^3$) and the statement reduces to Bloch--Srinivas.
-\end{remark}
-
 \section{Joins of quartic K3 surfaces}\label{sec:join}
 For a form $f$ in $k$ variables put $Y_f=\{f=0\}\subset\PP^{k-1}$ and $S_f=\{f+u^4=0\}\subset\PP^k$. The rational map
 $S_f\times S_g\dashrightarrow X=\{f+g=0\}$, $([x:u],[y:v])\mapsto[v\,x:\zeta u\,y]$ with $\zeta^4=-1$, is the quotient by
@@ -253,7 +329,7 @@ Dimension check: the $\mu_4$-eigenspaces of $H^3(S_f)$ have dimension $20$ each,
 h^6_{\rm prim}$ of a quartic sixfold $(1+266+1107+266+1)$.
 
 \begin{theorem}\label{thm:join}
-Theorem B holds.
+Theorem C holds.
 \end{theorem}
 \begin{proof}
 For $f,g$ quartics in four variables, $N=6$: the first summand is $[H^3(S_f)\otimes H^3(S_g)]^{\mu_4}$ with $S_f,S_g$
@@ -333,8 +409,7 @@ applied to the Fano quotient $V_B/H$, and the constant piece is transported from
 $H^1\otimes H^1$ of two surfaces (Lefschetz $(1,1)$), the Fermat class being algebraic by Shioda ($d\le20$). The extension
 to every smooth member is Lemma~\ref{lem:spread}.
 \end{proof}
-Criterion JF is due to the K3-quotient line of this project (\texttt{verification/k3-quotients}, K3-2), reviewed in
-\texttt{verification/PROOFS-REVIEW.md}. In all our atlases every block piece has middle type, so K3 surfaces with
+Computations for criterion JF: \texttt{verification/k3-quotients}. In all our atlases every block piece has middle type, so K3 surfaces with
 $p_g=1$ never occur as supports.
 
 \section{Two quadric slots}\label{sec:qs}
@@ -370,65 +445,9 @@ invariant Hodge classes of $X_s$. The weight test is conservative for non-well-f
 For $d=4$ any two slots satisfy the weight condition (two single slots give a quartic fourfold $D\subset\PP^5$; the
 invariant characters are $b=(c,2,2)$ with $c$ a character of $D$, a bijection with $H^4_{\rm prim}(D)(-1)$). For $d=6$, two
 single slots give a sextic fourfold ($K_D=0$), which is excluded; one pair slot or one diagonal reflection on the base
-suffices. QS replaces the $\CH_1$-input of Theorem A by $\CH_0$ of a fourfold, which is why it reaches much further.
-Criterion and computations: \texttt{verification/diagonal} (Proposition QS); the logic and the counts were checked
-independently (\texttt{verification/proofs-review}).
+suffices. QS replaces the $\CH_1$-input of Theorem B by $\CH_0$ of a fourfold, which is why it reaches much further.
+Computations: \texttt{verification/diagonal}.
 \end{remark}
-
-\section{Complete-intersection cycles on quartic sixfolds}\label{sec:ci}
-This section is due to the semiregularity line of this project (\texttt{verification/semiregularity/quartic6}); the method
-is folklore, the point is that it suffices for the whole quartic atlas.
-
-\emph{Hodge loci of complete-intersection classes.} Let $X\subset\PP^7$ be a smooth quartic and $Z=V(A_1,\dots,A_4)\subset X$
-a complete intersection threefold with $\deg A_i\le3$, so that $F=\sum A_iB_i$. By Kloosterman \cite[Lemma~4.12,
-Thm.~4.14]{Kloosterman} (see also Dan \cite{Dan}), the Hodge locus of $[Z]$ near $X$ is smooth, with tangent space
-$(A,B)_4$, and coincides locally with the locus of quartics containing a complete intersection of the same type.
-Irreducibility of $Z$ is not needed.
-
-\emph{Blocks.} We use complete intersections in the Fermat quartic built from blocks on disjoint sets of variables
-($\zeta^4=-1$, $\iota^2=-1$):
-\begin{center}
-\begin{tabular}{ll}
-\toprule
-block & equations $A$\\
-\midrule
-L $\{i,j\}$ & $x_i-\zeta x_j$\\
-Q $\{i,j\}$ & $x_i^2-\iota x_j^2$\\
-AS1 $(y_0;y_1,y_2;y_3)$ & $y_0^2-\sqrt2\,y_1y_2,\ \ y_1^2+y_2^2-\iota y_3^2$\\
-AS2 $\{y_0,y_3\mid y_1,y_2\}$ & $y_0y_3-\iota y_1y_2,\ \ y_0^2+y_3^2-\iota(y_1^2+y_2^2)$\\
-\bottomrule
-\end{tabular}
-\end{center}
-Partitioning the eight variables into pairs and quadruples gives $14$ types (LLLL, LLLQ, \dots, AS2+AS2), each with
-$F=\sum A_iB_i$ identically and $\dim Z=3$, $\max\deg A_i\le2$ (checked in characteristic $0$ over $\Q(\zeta_8)$). The
-\emph{support} of $[Z]$ is the set of characters $a$ with nonzero coefficient of $e_a$ in $[Z]$, computed by Villaflor
-Loyola's formula (the coefficient of $x^{3-a}$ in $\det\mathrm{Jac}(A,B)$) \cite{VL}; LLLL has the $3^4=81$ characters of a
-linear $\PP^3$, QQQQ a single character.
-
-\begin{theorem}\label{thm:ci}
-Let $S$ be a monomial component and $Z$ one of the complete intersections above, after a permutation of the variables,
-whose support is contained in the persistent set $P$ of $S$. Then every $e_a$ with $a$ in the support of $Z$ spans, with its
-Galois conjugates, rational classes that are algebraic on every smooth member $X_s$. For each of the $183$ components of the
-quartic sixfold atlas, the supports of such $Z$ cover $P$.
-\end{theorem}
-\begin{proof}
-(1) If the support of $[Z]$ lies in $P$, the flat transport of $[Z]$ is Hodge along the whole component, so the family lies
-in the Hodge locus of $[Z]$; by Kloosterman's theorem $Z$ deforms to $Z_s\subset X_s$ for $s$ near $0$, with $[Z_s]$ the flat
-transport of $[Z]$.
-(2) \emph{Linear spans of shifted cycles.} For $t\in\mu_4^8$ the translate $tZ$ is a complete intersection of the same type
-in the Fermat quartic, with $[tZ]=\sum_a\zeta_4^{t\cdot a}c_ae_a$: the same support, coefficients multiplied by the
-character $t\mapsto\zeta_4^{t\cdot a}$. Distinct characters of the finite group $\mu_4^8$ are linearly independent
-(Vandermonde/orthogonality), so $\sum_t\zeta_4^{-t\cdot b}[tZ]=4^8c_be_b$ and the $\C$-span of the $[tZ]$ contains each
-$e_b$ with $b$ in the support. Each $tZ$ deforms by (1), and the flat transports $e_b(s)$ lie in the span of the algebraic
-classes $[(tZ)_s]$. Rational Hodge classes spanned by Galois orbits of such $e_b$ are therefore algebraic for $s$ near $0$.
-(3) Lemma~\ref{lem:spread} extends this to every smooth member.
-(4) The covering statement is a finite computation: the $S_8$-relabellings of the $14$ supports give $5097$ distinct
-subsets; for every component, the union of those contained in $P$ is all of $P$. The supports were computed modulo
-$1009$ and $2017$ and, independently, in characteristic $0$ over $\Q(\zeta_8)$, with identical results; the coverage
-($52419/52419$, $183/183$) was recomputed independently. A second check, not using the period formula: for $817$ random
-relabellings of covering supports all monomials of the family lie in the tangent space $(A,B)_4$, as Kloosterman's
-lemma requires, while $100$ non-persistent controls violate it.
-\end{proof}
 
 \section{The quartic and sextic sixfold atlases}\label{sec:atlas}
 The monomial components of the Hodge locus through the Fermat point (smooth there with tangent space spanned by monomials)
@@ -442,7 +461,7 @@ criterion & classes & components fully covered\\
 \midrule
 Shioda--Katsura pieces of dim $\le 2$ (J) & 31523 & 61\\
 Theorem~\ref{thm:j3} (J3) & 38451 & 119\\
-Theorem A (QB) & 9114 & --\\
+Theorem B (QB) & 9114 & --\\
 J $\cup$ QB & 34357 & 76\\
 J3 $\cup$ QB & 40365 & 126\\
 Theorem~\ref{thm:qs} (QS) & 46368 & 124\\
@@ -479,14 +498,14 @@ J $\cup$ QS $\cup$ JF & \textbf{2584679} & \textbf{460}\\
 \end{center}
 Status of the sextic counts: the QS count was recomputed independently with separate code (rank tests modulo a large
 prime) on all $771$ components, with no discrepancy in $|P|$ or in the QS count; the union J $\cup$ QS was then recomputed
-from these per-class results ($2308867$, $271$ components); adding Theorem A changes nothing. The JF column and the
+from these per-class results ($2308867$, $271$ components); adding Theorem B changes nothing. The JF column and the
 final union were recounted on all $771$ components with an independent implementation of JF (JF covers $2204161$ classes;
 no discrepancy with the original code), giving again $2584679$ classes and $460$ components.
 Of the classes not covered by J $\cup$ QS, $11454$ admit two single slots with $D$ a sextic fourfold ($K_D=0$); applying the
 fourfold criteria to $D$ could add some of them (not done). The Hodge-level test of \S\ref{sec:atlas} is passed by
 $2388899$ classes.
 
-\emph{Quintic sixfolds.} Theorems A and C do not apply ($d$ odd). J covers $4000$ of the $9904$ classes, and J $\cup$ JF
+\emph{Quintic sixfolds.} Theorems B and D do not apply ($d$ odd). J covers $4000$ of the $9904$ classes, and J $\cup$ JF
 covers $7120$, all classes on $4$ of $9$ components (not recounted). Of the rest, $1872$ classes have $6$-dimensional pieces
 and $576$ have $3$-dimensional pieces on quintic threefolds ($K=0$, level $1$).
 
@@ -494,7 +513,7 @@ and $576$ have $3$-dimensional pieces on quintic threefolds ($K=0$, level $1$).
 sixfolds (Laterveer, with $\CH_1=\Q$).
 
 \section{Scope}
-Theorem A never reaches classes that interact with the $(N-1,1)$-part, and Theorem B reduces to the open Hodge
+Theorem B never reaches classes that interact with the $(N-1,1)$-part, and Theorem C reduces to the open Hodge
 conjecture for products of K3 surfaces in the remaining cases. None of the methods touches the general quartic, quintic or sextic
 sixfold; Theorem~\ref{thm:ci} uses the very special geometry of the Fermat quartic (many complete intersections of low
 degree). Computations: \texttt{verification/fano6}, \texttt{verification/derived}, \texttt{verification/diagonal},
