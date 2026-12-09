@@ -20,6 +20,6 @@
 ## ATL-5. Role-covered P: HC on every Hodge-locus component through Fermat (ATLAS.md)
 - **Statement and proof.** See ATLAS.md. Ingredients: smooth HL of each CI type (hl_smooth / Kloosterman Thm 4.14), torus action on HL(P), and the persistent classes of Z being equal to P.
 - **What to check.**
-  - Step 3: the classes persistent on Z equal P(M). Z contains Phi_M, so they lie inside P(M); they contain P(M) by definition.
+  - Step 3: the classes persistent on Z equal P(M) for a component Z that contains Phi_M. For any other component only span(P) is claimed.
   - The torus-image step on a non-monomial Z.
 - **Count.** 20 families.

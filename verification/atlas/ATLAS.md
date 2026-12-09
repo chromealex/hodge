@@ -58,12 +58,12 @@ The two open families are not among the 72 components (they have T1 > S). For th
 
 ## Role-covered families: HC on every component through Fermat, known or not
 
-**Proposition.** Suppose P = P(M) is the union of the supports of roles. Each role is a Fermat CI surface Z_i with smooth Hodge locus (HL-SMOOTH.md) and support inside P. Let Z be any component of the Hodge locus HL(P) through Fermat: monomial, curved or non-reduced. Then the Hodge conjecture holds for the very general member of Z.
+**Proposition.** Suppose P = P(M) is the union of the supports of roles. Each role is a Fermat CI surface Z_i with smooth Hodge locus (HL-SMOOTH.md) and support inside P. Let Z be any component of the Hodge locus HL(P) through Fermat: monomial, curved or non-reduced. Then every class in span(P) is algebraic on every member of Z near Fermat, and hence on the very general member. If moreover Z contains Phi_M (at least one component does), then P is the set of all Hodge classes of the very general member of Z, and the Hodge conjecture holds for it.
 
 **Proof.**
 1. Each lambda_i = [Z_i] lies in span(P), so it stays Hodge on Z. Since HL(lambda_i) is smooth and equals the CI locus N_i near Fermat, Z_i deforms over Z near Fermat.
 2. The torus mu_6^6 fixes P as a set of characters, so it permutes the components of HL(P) through Fermat. The torus images t.Z_i are again roles with smooth HL and the same support. The span of the t.lambda_i is the span of the supports, which is P.
-3. The very general member of Z has exactly P as its Hodge classes, because Z contains Phi_M near Fermat.
+3. If Z contains Phi_M, the classes persistent on Z lie inside P(M) = P, and they contain P by definition.
 
 So this needs neither the components nor their completeness. **20 catalog families satisfy it:** 2 smooth components (Dwork, 2-param), 17 with T1 > S (singular or curved locus, see FORMAL.md) and 1 inconsistent family. For the 17, this gives HC on the hidden components that FORMAL.md only detects numerically.
 
