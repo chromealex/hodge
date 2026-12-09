@@ -47,5 +47,5 @@ New total: **40227 of 49081 classes, 62 of 221 families fully covered.** The oth
 ## Limits
 
 - The argument fails for blocks of 3 or more variables. The fixed part of H^2 of a surface, or of H^3 of a threefold, has no known algebraic realization.
-- Shioda's structure reduces 7854 of the 8854 remaining classes to joins, but only the binary case closes.
+- Of the 8854 remaining classes, 6978 lie in join-type families (blocks of size 3 or 4). Shioda's structure applies to them, but the step that closes the binary case does not.
 - Novelty has not been checked. The argument is a direct extension of Shioda's method for Fermat varieties.
