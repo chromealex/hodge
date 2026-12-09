@@ -6662,3 +6662,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## Bad-17 exact relative regulator reduction
 
 **Status:** exact arithmetic PASS; h(M)=1 inherited, R(M) and odd-character analytic product enclosed; eight norm-one units suffice for an unconditional certificate without full regulator or known norm index. Actual units missing; 17-primary closure NOT established. Classical relative regulator and class-number methods, specialized computation only; novelty unverified. [Proof and handoff](theory-heat-bad17-relative-regulator.md).
+
+
+---
+
+## Bad-17 Weber norm-unit certificate — closed independently
+
+**Status:** exact actual-unit certificate PASS, v17(h(L))=1 and Sha(E34/Q)[17^infty]=0, without GRH, using inherited CM descent and analytic intervals. Jaswal Lemma 8.6 already states the conclusion, so this is an independent proof/replay via a different explicit subgroup, not a claim of new theorem. Classical CM Weber reciprocity and elliptic-unit prior art; specialized alternative construction priority unverified. No full Sha finiteness or BSD. [Proof, verification and handoff](theory-heat-bad17-weber-certificate.md).
