@@ -2,7 +2,7 @@ import cypari2
 pari=cypari2.Pari(); pari.allocatemem(2*10**9); pari.set_real_precision(38); g=pari
 rows=[([0,0,0,-25,0],-280),([0,0,0,-93,308],-120),([1,0,1,-3264,71590],-3),(None,28)]
 import subprocess
-ac=open('cremona/allcurves').read().split('\n')
+ac=open('/tmp/rv/cremona/allcurves').read().split('\n')  # Cremona ecdata allcurves.00000-09999
 cur=[l for l in ac if l.startswith('1008 b 1 ')][0].split()[3]
 rows[3]=(eval(cur),28)
 for a,D in rows:
