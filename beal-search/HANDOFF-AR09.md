@@ -1,0 +1,7 @@
+# HANDOFF-AR09
+
+Base 0a2a64e8676a36b3b39a431baf4323c34c329690. For AR04 m=1,g=2, original z=2W with W=x+d, output (d,W,y). Exact fusion W=2^t K^(qr), q|t,r|(t+1), gcd(q,r)=1. If d=P^a odd prime power and original shared k=gcd(p,s)>1, odd-prime support lemma with v2(y-x)=1 forces k odd prime and x=(S-1)^k,y=(S+1)^k,S even. Factor W=S Q_k(S), D_k(S)=d, Q_k(S)=k mod S^2 and gcd(S,Q_k)=gcd(S,k). LTE gives v_k(Q_k)=1 when k|S. With L=qr the exact alternatives S=2^t F^L,Q=G^L or S=2^t k^b F^L,Q=kG^L,L|(b+1), plus k coprime L by FLT and AR08. Necessary size bounds and k=1 mod 8 in case A with even L. No proof of D prime power, no reduction of all original counterexamples to branch. Exponent fusion is amplification not descent. No new solved Beal signatures. Candidate dossier updated, PRIORITY UNRESOLVED, actual limited literature screen. Mac BNF untouched.
+
+Connector JS runtime executed verify() as stored: {"status":"PASS","fusion":13475,"fusionPass":80,"positiveSynthetic":37,"polynomial":553,"kDivides":74,"primeGap":15,"split":3871}. Exact BigInt, no independent Node/CAS/peer review. Positive synthetic controls concern paired power conditions, not genuine Beal outputs. Reproduce node beal-search/verifyAR09.mjs.
+
+Next AR10: investigate whether the factor Q_k(S) can be excluded as an Lth power (or k times one) using its polynomial shape, or change approach if no global mechanism extends this branch. No assumption that universal descent exists.
