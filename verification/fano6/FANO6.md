@@ -91,6 +91,49 @@ over a base of dimension <= 3. Not started beyond (i).
 Honest expectation: (ii) for a genuine quartic-sixfold quotient would be a new result on Chow groups (Bloch-type);
 the chance for a random component is low, but a quadric-bundle model would make it routine.
 
+## 5. Criterion QB: quadric-bundle quotients (unconditional; `quadric_bundle.py`)
+
+**Proposition QB.** Let d be even, h = d/2, X_s = {Σ x_i^d + Σ_{m∈S} s_m x^m = 0} ⊂ P^7 smooth, and J ⊂ {0..7} with
+|J| ≥ 4 such that every m ∈ S has m_j ∈ {0, h} for j ∈ J. Let K = μ_h^J act by x_j ↦ ζ x_j (j ∈ J), ζ^h = 1.
+Assume the constant quadratic form Q0(y) = Σ_{j∈J} y_j^2 + Σ_{m = x_j^h x_k^h, j,k∈J} s_m y_j y_k has rank ≥ 4
+(true near the Fermat point). Then every Hodge class in H^6(X_s, Q)^K is algebraic. In particular, every persistent
+character a with a_j = h for all j ∈ J gives algebraic classes on X_s.
+
+*Proof.* (1) Y = X_s/K is the hypersurface {G = 0} ⊂ P(1^{8−|J|}, h^{|J|}), y_j = x_j^h, and G has degree ≤ 2 in the y's:
+x_j^d = y_j^2, a monomial of S contributes y_j y_k, y_j·(x-part) or a pure x-part. (2) Let W → P^{7−|J|} be the
+weighted blow-up of P(1,…,h,…) along P(h^{|J|}) = {x = 0}: a P^{|J|}-bundle (coordinates y and a scaling t).
+The strict transform Ŷ = {Q0(y) + t·L_b(y) + t^2 c_b = 0} ⊂ W is projective, maps birationally onto Y and surjects onto
+B = P^{7−|J|} (dim ≤ 3); every closed fibre is a quadric of rank ≥ 4 in P^{|J|}, hence irreducible of dim ≥ 3 with
+CH_0 = CH_1 = Q (smooth: classical; rank 4 in P^4: cone over P^1×P^1, CH_k(cone) = CH_{k−1}(base)). Same over Ω.
+(3) Vial, Thm 6.10 (no smoothness or flatness needed): CH_0(Ŷ_Ω), CH_1(Ŷ_Ω) have niveau ≤ dim B ≤ 3; pushing forward,
+the same for Y_Ω; and CH_i(Y)_Q = CH_i(X_s)_Q^K (finite quotient). (4) Laterveer/Vial Thm 7.1 for the Chow motive
+(X_s, π_K), π_K = |K|^{-1} Σ_{g∈K} Γ_g: the decomposition of the projector π_K (instead of Δ) is obtained by the same
+Bloch–Srinivas iteration, using π_K∘π_K = π_K; it gives HC for π_K H^6(X_s) = H^6(X_s)^K. ∎
+Reviewer: check (4) (motivic form of Thm 7.1) and the fibre claim in (2) at points where L_b, c_b vanish.
+
+**Sanity.** H^6(X)^K has Hodge level ≤ 2: an invariant b has b_j = h on J, so Σb ≥ 4h + 4 > d + … — for d = 4,
+Σb ≥ 12 > 8: no (5,1). Consistent with §3.
+
+**Coverage, quartic sixfold atlas (d = 4):**
+
+| persistent classes | J | QB | QB not in J | J ∪ QB | components fully covered |
+|---|---|---|---|---|---|
+| 52419 | 31523 | 9114 | **2834** | 34357 | **76** (J alone: 61) |
+
+Example (component 22000000 10111000): with y1 = x1^2, y5..y7 = x5^2..x7^2 the quotient is
+y1^2 + s1 x0^2 y1 + y5^2 + y6^2 + y7^2 + (x0^4 + x2^4 + x3^4 + x4^4 + s2 x0x2x3x4) = 0, a quadric bundle over P^3.
+Per-component table: `qb_d4_n8.txt`.
+
+**What this does and does not do.** It is a genuinely sixfold-dimensional mechanism ("symmetry → quotient → quadric
+bundle over a ≤3-dimensional base → small CH_1 → HC"), the exact analogue of our fourfold engine, and unconditional.
+It covers only classes with ≥ 4 coordinates equal to d/2, so it never touches the K3/CY-type "hard" part
+(the (5,1) piece and classes mixing it). Novelty: the ingredients (Vial's fibration theorem, Laterveer) are known;
+the application to monomial/Fermat-type sixfold quotients — not found in a quick search; possibly folklore.
+
+Next for this route: (a) d = 6 sextic sixfolds (a_j = 3, m_j ∈ {0,3}; components on the Mac); (b) cubic bundles
+(d = 6, y = x^2, |J| ≥ 6, fibres cubic fivefolds, CH_1 = Q — needs care for singular cubics); (c) twisted J
+(diagonal reflections x_i ↦ c x_j from Lemma R give more "square" coordinates after a linear change).
+
 ## Sources
 - Vial, Algebraic cycles and fibrations, arXiv 1203.2650 (Thm 7.1, §7.2.2, Prop. 7.4–7.8).
 - Laterveer, Algebraic varieties with small Chow groups, J. Math. Kyoto Univ. 38 (1998) 673–694.
