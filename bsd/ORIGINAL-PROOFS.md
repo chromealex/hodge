@@ -115,6 +115,8 @@ The current tree contains 166 theory notes. This initial pass collects 16 select
 
 | HEAT-038 | Unconditional Sha(E34/Q)[p^inf]=0 for all good 5<=p<=1000 via lambda=2/mu=0 main-conjecture certificates (165 primes; p=19 minus sign; p=61 via 61-adic regulator) | Standard method (Rubin, Pollack-Rubin, Greenberg, Schneider/Perrin-Riou); complete verification for this curve is new to the project, no priority claimed. Does not use the Jaswal preprint. |
 
+| HEAT-039 | Audit of Jaswal Theorem 1.1(i),(ii): Sections 2-5 correct; value of C not determined; certificate direction needs only Fitting inclusion | Source audit, no priority. Unchecked: Burungale-Flach Prop 4.1 (inert generation), Theorem 8.2. |
+
 ## Collected proof arguments
 
 The following are complete selected argument sections from the source notes, not just theorem summaries. References and assumptions outside a selected section remain available at the immutable source link. Historical statements about source checks or experiments refer to the original stages, not a new verification today.
@@ -4479,3 +4481,16 @@ The independent exact JS conductor replay completed PASS (see accompanying scrip
 - Results. 163 of 165 primes certified directly. At p=19 the minus sign works ([t^2]L^-=16 mod 19, as in the earlier branch certificate). At p=61, c2 = 25*61 mod 61^2 and v_61(Reg_gamma)=1, so the Schneider/Perrin-Riou leading term gives #Sha[61^inf] <= 61^0. Previous branch values at p=7,11,19 are reproduced exactly.
 - Caveats. The ordinary main conjecture is cited via Pollack-Rubin's introduction (Rubin 1991). The p=61 regulator comes from PARI, with its normalization cross-checked at 6 primes.
 - For C_(34,p): this proves only the Sha side. C_(34,p) is nonzero if Jaswal Theorem 1.1(ii) holds. The value 1/2 is still conditional on Theorem 8.2 or on Tan's refined conjecture.
+
+---
+
+## HEAT-039. Audit of Jaswal Theorem 1.1
+
+**Status:** Source audit (Sections 2-5 of the preprint). No errors found. Not a new theorem.
+
+**Origin:** [theory-heat-jaswal-thm11-audit.md](theory-heat-jaswal-thm11-audit.md).
+
+- Theorem 1.1 proves q-independence of C_(n,p) and C!=0 iff Sha[p]=0. It does not prove C=1/2; that is Question 5.5 (Tan).
+- The direction Sha[p]!=0 => C=0 (and hence every M_2!=0 certificate) uses only the Fitting-ideal inclusion. The split case uses Kataoka 2022 Thm 1.4, whose hypotheses were checked. The inert case uses Kataoka-Sano + Kato.
+- The converse direction also needs equality: Kataoka/JLK in the split case, Burungale-Flach Prop 4.1 in the inert case (that one not checked against the source).
+- Theorem 8.2 (quaternion formula) is not audited. It is the remaining input for C_(34,p)=1/2 at the 689 primes of HEAT-036.
