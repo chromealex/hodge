@@ -6826,3 +6826,9 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-13 — harmonic obstruction to all degree-one mixed pencils
 
 **Status:** over the geometric generic Legendre plane, no three nonconstant ratios of linear forms satisfy the necessary square identity of STRING-12. Projective parity forces either an impossible infinity configuration or a triangle of matched branch-grid points whose slope ratio is never harmonic for transcendental t. Exact symbolic coefficient comparisons PASS (18/18). At least one coordinate must have plane degree ≥2 in this ansatz. Standard projective geometry; specialized priority unverified, no successful correspondence or Sha closure. [Proof and handoff](theory-string-13-linear-pencil-obstruction.md).
+
+---
+
+## BSD-STRING-14 — arbitrary line-pencil obstruction and quadratic branch matching
+
+**Status:** no triple of rational reparameterizations of line pencils of any degree satisfies the generic Legendre square relation. At least four odd branch lines are required per pencil; if exactly four, their cross-ratio is constant by a genus-one isogeny to E34. Parity geometry contradicts this. A reduced genuinely quadratic pencil must have a smooth marked conic, so at least two such quadratics with a shared smooth marked conic are necessary in the degree-at-most-two ansatz. Exact determinant and five nonconstant ratio checks PASS. Standard ingredients, specialization priority unverified, no successful correspondence or Sha closure. [Proof and handoff](theory-string-14-quadratic-branch-matching.md).
