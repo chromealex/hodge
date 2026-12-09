@@ -113,6 +113,8 @@ The current tree contains 166 theory notes. This initial pass collects 16 select
 
 | HEAT-037 | Exact bad-17 character-component descent and torsion-field reconstruction | Candidate specialized refinement of Jaswal Lemma 8.5; class-rank computation pending, priority pending. |
 
+| HEAT-038 | Unconditional Sha(E34/Q)[p^inf]=0 for all good 5<=p<=1000 via lambda=2/mu=0 main-conjecture certificates (165 primes; p=19 minus sign; p=61 via 61-adic regulator) | Standard method (Rubin, Pollack-Rubin, Greenberg, Schneider/Perrin-Riou); complete verification for this curve is new to the project, no priority claimed. Does not use the Jaswal preprint. |
+
 ## Collected proof arguments
 
 The following are complete selected argument sections from the source notes, not just theorem summaries. References and assumptions outside a selected section remain available at the immutable source link. Historical statements about source checks or experiments refer to the original stages, not a new verification today.
@@ -4463,3 +4465,17 @@ The independent exact JS conductor replay completed PASS (see accompanying scrip
 
 - HEAT-037 recorded as candidate specialized deduction, priority pending, not a claim of novelty for the original bad-prime descent. The exact character formula isolates a smaller remaining arithmetic computation.
 - No proof of the universal scalar C_(34,p)=1/2, no unconditional 17-primary vanishing from this run, no full base Sha finiteness, no absolute BSD, no full repository suite or proof-assistant verification. This stage gives an independent partial certificate for the exceptional prime, not a replacement for the missing all-prime reciprocity theorem.
+
+---
+
+## HEAT-038. Unconditional primary Sha vanishing for all good p<=1000
+
+**Status:** Proof modulo published theorems + exact computation. Standard method, no priority claimed.
+
+**Origin:** [theory-heat-sha-primary-census.md](theory-heat-sha-primary-census.md); code and outputs in [heat-sha-primary-census/](heat-sha-primary-census/).
+
+- Claim. Sha(E34/Q)[p^inf]=0 for every good prime 5<=p<=1000 (165 primes, all except the bad prime 17).
+- Method. If the cyclotomic p-adic L-function satisfies L=T^2*unit, then Sha[p^inf]=0. For ordinary p this is L_p; for supersingular p it is L^+ or L^-. The proof uses the CM main conjecture (Rubin; Pollack-Rubin Thm 7.3), no finite submodules (Greenberg; Pollack-Rubin) and injectivity of Sel(Q) into Sel(Q_infty)^Gamma. The criterion was checked by exact mod-p Mazur-Tate sums from twisted level-32 modular symbols, with B = 16*Neron verified numerically.
+- Results. 163 of 165 primes certified directly. At p=19 the minus sign works ([t^2]L^-=16 mod 19, as in the earlier branch certificate). At p=61, c2 = 25*61 mod 61^2 and v_61(Reg_gamma)=1, so the Schneider/Perrin-Riou leading term gives #Sha[61^inf] <= 61^0. Previous branch values at p=7,11,19 are reproduced exactly.
+- Caveats. The ordinary main conjecture is cited via Pollack-Rubin's introduction (Rubin 1991). The p=61 regulator comes from PARI, with its normalization cross-checked at 6 primes.
+- For C_(34,p): this proves only the Sha side. C_(34,p) is nonzero if Jaswal Theorem 1.1(ii) holds. The value 1/2 is still conditional on Theorem 8.2 or on Tan's refined conjecture.

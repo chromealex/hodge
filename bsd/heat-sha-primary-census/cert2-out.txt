@@ -1,0 +1,5 @@
+5 ord a_p=-2  mod p^2: c0=0 c1=0 c2=8  v(c2)=0
+7 ss- Theta2: low coeffs (deg<p-1) zero=1, [t^(p+1)]=6
+13 ord a_p=-6  mod p^2: c0=0 c1=0 c2=21  v(c2)=0
+19 ss- Theta2: low coeffs (deg<p-1) zero=1, [t^(p+1)]=9
+61 ord a_p=-10  mod p^2: c0=0 c1=0 c2=1525  v(c2)=1
