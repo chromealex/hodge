@@ -1,0 +1,240 @@
+{
+  "status": "PASS_POINT_FROBENIUS_AND_RANK_COUNTS",
+  "p": 3,
+  "knownStrictPoint": "P1-P2",
+  "rows": [
+    {
+      "ell": 11,
+      "qnorm": 121,
+      "point": [
+        8,
+        3
+      ],
+      "projection": [
+        4,
+        4
+      ],
+      "exactAuxiliaryRay3Part": true,
+      "classFrobeniusNonzero": true,
+      "predictedFirstDerivative": "NONZERO_IF_D1"
+    },
+    {
+      "ell": 23,
+      "qnorm": 529,
+      "point": [
+        1,
+        15
+      ],
+      "projection": [
+        1,
+        8
+      ],
+      "exactAuxiliaryRay3Part": true,
+      "classFrobeniusNonzero": true,
+      "predictedFirstDerivative": "NONZERO_IF_D1"
+    },
+    {
+      "ell": 47,
+      "qnorm": 2209,
+      "point": [
+        21,
+        42
+      ],
+      "projection": [
+        8,
+        10
+      ],
+      "exactAuxiliaryRay3Part": true,
+      "classFrobeniusNonzero": true,
+      "predictedFirstDerivative": "NONZERO_IF_D1"
+    },
+    {
+      "ell": 59,
+      "qnorm": 3481,
+      "point": [
+        44,
+        10
+      ],
+      "projection": null,
+      "exactAuxiliaryRay3Part": true,
+      "classFrobeniusNonzero": false,
+      "predictedFirstDerivative": "ZERO_FOR_ALL_D_GE1"
+    },
+    {
+      "ell": 71,
+      "qnorm": 5041,
+      "point": [
+        20,
+        28
+      ],
+      "projection": [
+        64,
+        62
+      ],
+      "exactAuxiliaryRay3Part": false,
+      "classFrobeniusNonzero": true,
+      "predictedFirstDerivative": "NONZERO_IF_D1"
+    },
+    {
+      "ell": 83,
+      "qnorm": 6889,
+      "point": [
+        79,
+        24
+      ],
+      "projection": [
+        78,
+        54
+      ],
+      "exactAuxiliaryRay3Part": true,
+      "classFrobeniusNonzero": true,
+      "predictedFirstDerivative": "NONZERO_IF_D1"
+    },
+    {
+      "ell": 107,
+      "qnorm": 11449,
+      "point": [
+        55,
+        90
+      ],
+      "projection": null,
+      "exactAuxiliaryRay3Part": false,
+      "classFrobeniusNonzero": false,
+      "predictedFirstDerivative": "ZERO_FOR_ALL_D_GE1"
+    },
+    {
+      "ell": 131,
+      "qnorm": 17161,
+      "point": [
+        31,
+        51
+      ],
+      "projection": null,
+      "exactAuxiliaryRay3Part": true,
+      "classFrobeniusNonzero": false,
+      "predictedFirstDerivative": "ZERO_FOR_ALL_D_GE1"
+    },
+    {
+      "ell": 167,
+      "qnorm": 27889,
+      "point": [
+        162,
+        12
+      ],
+      "projection": null,
+      "exactAuxiliaryRay3Part": true,
+      "classFrobeniusNonzero": false,
+      "predictedFirstDerivative": "ZERO_FOR_ALL_D_GE1"
+    },
+    {
+      "ell": 179,
+      "qnorm": 32041,
+      "point": [
+        162,
+        47
+      ],
+      "projection": [
+        101,
+        114
+      ],
+      "exactAuxiliaryRay3Part": false,
+      "classFrobeniusNonzero": true,
+      "predictedFirstDerivative": "NONZERO_IF_D1"
+    },
+    {
+      "ell": 191,
+      "qnorm": 36481,
+      "point": [
+        162,
+        106
+      ],
+      "projection": [
+        172,
+        4
+      ],
+      "exactAuxiliaryRay3Part": true,
+      "classFrobeniusNonzero": true,
+      "predictedFirstDerivative": "NONZERO_IF_D1"
+    },
+    {
+      "ell": 227,
+      "qnorm": 51529,
+      "point": [
+        162,
+        200
+      ],
+      "projection": [
+        99,
+        135
+      ],
+      "exactAuxiliaryRay3Part": true,
+      "classFrobeniusNonzero": true,
+      "predictedFirstDerivative": "NONZERO_IF_D1"
+    },
+    {
+      "ell": 239,
+      "qnorm": 57121,
+      "point": [
+        162,
+        104
+      ],
+      "projection": [
+        142,
+        161
+      ],
+      "exactAuxiliaryRay3Part": true,
+      "classFrobeniusNonzero": true,
+      "predictedFirstDerivative": "NONZERO_IF_D1"
+    },
+    {
+      "ell": 251,
+      "qnorm": 63001,
+      "point": [
+        162,
+        8
+      ],
+      "projection": null,
+      "exactAuxiliaryRay3Part": false,
+      "classFrobeniusNonzero": false,
+      "predictedFirstDerivative": "ZERO_FOR_ALL_D_GE1"
+    },
+    {
+      "ell": 263,
+      "qnorm": 69169,
+      "point": [
+        162,
+        175
+      ],
+      "projection": null,
+      "exactAuxiliaryRay3Part": true,
+      "classFrobeniusNonzero": false,
+      "predictedFirstDerivative": "ZERO_FOR_ALL_D_GE1"
+    }
+  ],
+  "checks": [
+    {
+      "fieldSize": 3,
+      "columns": 2,
+      "observed": 48,
+      "expected": 48
+    },
+    {
+      "fieldSize": 3,
+      "columns": 3,
+      "observed": 624,
+      "expected": 624
+    },
+    {
+      "fieldSize": 5,
+      "columns": 2,
+      "observed": 480,
+      "expected": 480
+    },
+    {
+      "fieldSize": 5,
+      "columns": 3,
+      "observed": 14880,
+      "expected": 14880
+    }
+  ]
+}

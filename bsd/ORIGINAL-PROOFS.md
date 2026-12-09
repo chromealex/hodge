@@ -6711,3 +6711,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## First Weber derivative: a rank-sensitive certificate
 
 **Status:** BSS finite-level Stark/Kolyvagin theory, first derivative at Gaussian (11) nonzero for p=3, 491520 actual ray classes replayed, proves faithful rank one independently of length bound. Previously closed prime; no new primary closure and no uniform nonvanishing. Published higher Fitting theory known, specialized Weber implementation and comparison priority unverified. [Proof and handoff](theory-heat-weber-first-derivative.md).
+
+
+---
+
+## Minimal Weber derivative criterion, split/inert correlation and negative point screen
+
+**Status:** exact minimal-index characterization using published BSS higher Fitting theorem; split Kummer/class independence versus inert perfect pairing, conditional positive density at actual rank d. Exact p=3 point-Frobenius positive and negative witnesses; negative ell=59 predicts derivative zero (not directly replayed). No new primary closure, no uniform rank bound. Classical inputs; specialized deductions novelty unverified. [Proof and handoff](theory-heat-weber-minimal-derivative.md).
