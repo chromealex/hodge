@@ -1,0 +1,5 @@
+# AR58-RUN-01 — Four shallow-scale exclusions
+
+User-reported execution on Mac Studio at e923946bbbcf2ef8344bf7a46c0a44a91ee3d97e. Reported BNF certified with trivial class group, tame flags [1,1], batch complete [[7,1,1],[11,1,1],[13,1,1],[17,1,1]]. The eight matrices/vectors are transcribed in ar58-run01.json; independently replayed exact modular linear identities and ranks in JavaScript: all four ranks 7, all 56 unit-column pairings 0 and eight separating pairings 1. Zero padding column omitted. No independent PARI execution or verification that the input matrices are actual complete unit logs. 
+
+Consequence under AR55/58 and the reported certified arithmetic: for fixed cores (A0,C0)=(2,3), p=3,r=5, q in {7,11,13,17}, no primitive positive solution of 8*a^15+B^q=243*c^15 has v_q(ac)=1. For q=7,11 only, previous AR55 runs also excluded v_q(ac)=0; hence any hypothetical primitive solution must satisfy q^2|ac. For q=13,17, the unit-ratio branch has not been established by this run. No deep-scale exclusion. No unrestricted signature eliminated. No general Beal proof. Reproduce node beal-search/verifyAR58Run01.mjs.
