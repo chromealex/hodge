@@ -3046,3 +3046,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR62 — Mod-7 two-occupied-disc bound
 
 **Status: PRIORITY UNRESOLVED.** Exact mod7 projective filter with three quotient disks, two already occupied by known non-solution rational points. AR61 common-zero Chabauty argument gives <=2 primitive positive solutions for fixed-core q11 conditional on AR55–59. Tzermias rank and known orbit credited; no actual annihilator or rational point enumeration, no complete exclusion, no Beal proof. See PROOF-AR62.md.
+
+
+## Candidate AR63 — Explicit Coleman exclusion of fixed-core q11
+
+**Status: PRIORITY UNRESOLVED; INDEPENDENT REVIEW REQUIRED.** Computed actual mod-7 Coleman logs via exact Frobenius reduction, with explicit precision proof and two truncations, and excluded all three AR62 disks using tangent evaluations and the rank-one logarithm line. Complete exclusion of primitive positive solutions of 8a^15+B^11=243c^15 conditional on the prior AR55–59 certified arithmetic and correctness of this computational certificate. Classical Coleman and Tzermias credited. No full (3,5,11) signature proof or Beal proof. See PROOF-AR63.md.
