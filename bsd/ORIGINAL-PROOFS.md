@@ -6808,3 +6808,9 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-10 — Albanese rank obstruction and horizontal ramification
 
 **Status:** any irreducible dominant correspondence component acting nontrivially on the CM plane must have generic fiber image generating all of E34^3 and geometric generic surface irregularity at least 5. Proof: disjoint Albanese factors and monodromy/projection-formula vanishing when the image generates only an abelian surface. Fiberwise étale/isogeny covers excluded. Standard inputs; novelty of specialization unverified, no referee review, no new Sha closure or actual correspondence. [Proof and handoff](theory-string-10-albanese-obstruction.md).
+
+---
+
+## BSD-STRING-11 — explicit common cover and square-class trace criterion
+
+**Status:** explicit degree-eight common cover with ample generic image in E34³ and q≥5 satisfies STRING-10 but has zero volume-form trace. For any dominant coordinate pullback, the trace on an integral component is nonzero exactly when g(u1)g(u2)g(u3) is a square in k(Y); this is a rational lift to the even-sign quotient. Nonzero f-projected trace still requires verification. Exact sign model PASS (16 subspaces, 128 character checks, 18 sample parity witnesses). Standard Kummer inputs; novelty of specialization unverified, no successful correspondence, no new Sha closure. [Proof and handoff](theory-string-11-square-class-trace.md).
