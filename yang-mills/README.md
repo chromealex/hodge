@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-17-NORMALIZED-SEPARATOR-OVERLAP.md](QM-17-NORMALIZED-SEPARATOR-OVERLAP.md) gives the sharp arbitrary-product-tilt two-wing angle bound through the normalized half-cylinder Gram overlap, with exact finite-cutoff spectral-tail separation. A strictly positive reversible two-state control has stationary gap 1/2 yet fixed rare-endpoint bridge correlation tending to one. The actual periodic-transverse Wilson cylinder is not a cubical DLR good-fibre bound. 428 finite control checks PASS; no continuum gate closure.
+
 [QM-16-DEFECT-ABSORBING-BISECTION.md](QM-16-DEFECT-ABSORBING-BISECTION.md) gives an explicit conditional finite-box gap criterion with no lower bound on bad intermediate fibres, using refreshable exterior witnesses that may overlap the split node. Var <= C h+(sqrt(A Var)+sqrt(B h))^2, so A<1 yields a quantitative positive gap. QM-9 supplies actual SU(2) witness probabilities for the indicated geometry; good-angle margins, root input and exceeding the QM-8 threshold remain unproved. 840 finite model checks PASS; no continuum gate closure.
 
 [QM-15-CONDITIONAL-PROJECTION-ANGLES.md](QM-15-CONDITIONAL-PROJECTION-ANGLES.md) records the standard two-projection gap 1-rho and a separator mixed-free-energy sufficient bound. Constructs a genuine adjacent-pair Wilson fibre exp(beta q dot r) with exact heat-bath gap 1-I2/I1~3/(2 beta), realizable even inside a good QM-9 outer boundary. This obstructs uniform microscopic worst-fibre recursion, not a macroscopic block gap. 406 checks PASS; no continuum gate closure.
