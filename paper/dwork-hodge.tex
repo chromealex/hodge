@@ -1,4 +1,5 @@
 \documentclass[11pt]{amsart}
+\usepackage{enumitem}
 \usepackage{amssymb,amsmath,amsthm}
 \usepackage[margin=1in]{geometry}
 \usepackage[hidelinks]{hyperref}
@@ -54,7 +55,7 @@ Our main result settles this for very general members of that deformation.
 
 \begin{theorem}\label{thm:main}
 Let $X_t=\{F_t=0\}\subset\PP^5$, with $F_t=\sum_{i=0}^5x_i^6-6t\prod_{i=0}^5x_i$ and $t^6\ne1$.
-\begin{enumerate}
+\begin{enumerate}[label=(\alph*)]
 \item There is a countable set $E\subset\C$ such that for $t\notin E$ every rational Hodge class on $X_t$ is algebraic: $H^{2,2}(X_t)\cap H^4(X_t,\Q)$ is spanned by $h^2$ and by $1170$ classes of algebraic surfaces.
 \item For every $t$ with $t^6\ne1$, the $1170$-dimensional space $P_t$ of primitive rational classes that remain of type $(2,2)$ under parallel transport along the whole pencil consists of algebraic classes.
 \end{enumerate}
@@ -151,7 +152,7 @@ A \emph{flat class} is a section of the pullback of $\mathcal H$ to $\widetilde 
 Let $P\subset H^0(\widetilde B,\mathcal H)$ be the $\Q$-space of persistent classes, and $P_t$ its value at (a lift of) $t$.
 
 \begin{proposition}\label{prop:persistent}
-\begin{enumerate}
+\begin{enumerate}[label=(\alph*)]
 \item $P_0\otimes\C=\bigoplus_{a\in\Pi}V_a$; in particular $\dim_\Q P=1170$.
 \item There is a countable set $E\subset B$ such that for $t\in B\setminus E$, the rational primitive Hodge classes of $X_t$ are exactly $P_t$.
 \end{enumerate}
@@ -315,6 +316,15 @@ Moreover $R/(A_1,A_2,A_3)$ is Cohen--Macaulay of dimension $3$, so $(A_1,A_2,A_3
 Finally, the cycle class of the fibers of a flat proper family of subschemes of $\mathcal X\times_BT\to T$ is locally constant in $T$.
 (As an independent sanity check, \texttt{paper/check\_flatness.py} verifies with Singular, over $\mathbb F_{1009}$, for $61$ values of $t$ including $t=0$ and all $200$ parameter branches defined over $\mathbb F_{1009}$, that the ideals have Krull dimension $3$, degree $12$, $6$, $12$, and are saturated.)
 \end{proof}
+
+
+\begin{remark}[Deformation without explicit parameters]\label{rem:Kl}
+The existence of the deformations, though not their explicit form, also follows from a general theorem.
+By Kloosterman \cite[Lemma~4.12, Thm.~4.14]{Kl} (see also \cite{Dan}), for a smooth hypersurface $Y\subset\PP^{2k+1}$ of degree $e$ containing a complete intersection $Z=\{P_1=\dots=P_{k+1}=0\}$ with $1\le\deg P_i\le e-1$ and $Y=\{\sum P_iQ_i=0\}$, the Hodge locus of $[Z]_\prim$ is smooth at $Y$ with tangent space $(P_1,\dots,P_{k+1},Q_1,\dots,Q_{k+1})_e$, and near $Y$ it coincides with the locus of hypersurfaces containing a complete intersection of the same multidegree.
+Since the map $(P,Q)\mapsto\sum P_iQ_i$ has this tangent space as the image of its differential, every one-parameter family through $Y$ inside the Hodge locus lifts locally to a family $(P(t),Q(t))$.
+Applied at $t=0$ to a surface whose class lies in $P_0$, this gives local deformations along the whole pencil.
+We keep the explicit families of Section~\ref{sec:families} because they are global (over finite \'etale covers of $B$) and their Fermat limits are what we compute with.
+\end{remark}
 
 \section{The rank of the constructed classes}\label{sec:rank}
 
@@ -516,6 +526,8 @@ Each script runs in under a few minutes with Python~3 and SymPy.
 \bibitem{BFLV} A.~P.~Braun, H.~Fortin, D.~Lopez Garcia, R.~Villaflor Loyola, \emph{More on $G$-flux and general Hodge cycles on the Fermat sextic}, arXiv:2401.00470.
 \bibitem{Katz} N.~M.~Katz, \emph{Another look at the Dwork family}, in: Algebra, Arithmetic, and Geometry (Manin Festschrift), Progr.\ Math.\ \textbf{270}, Birkh\"auser, 2009, 89--126.
 \bibitem{Deligne} P.~Deligne, \emph{Th\'eorie de Hodge III}, Publ.\ Math.\ IH\'ES \textbf{44} (1974), 5--77.
+\bibitem{Kl} R.~Kloosterman, \emph{Variational Hodge conjecture for complete intersections on hypersurfaces in projective space}, Rend.\ Sem.\ Mat.\ Univ.\ Padova, doi:10.4171/RSMUP/110, arXiv:2104.14845.
+\bibitem{Dan} A.~Dan, \emph{Noether--Lefschetz locus and a special case of the variational Hodge conjecture}, doi:10.1007/978-981-10-5648-2\_7, arXiv:1404.7519.
 \bibitem{ESDE} N.~M.~Katz, \emph{Exponential sums and differential equations}, Ann.\ of Math.\ Stud.\ \textbf{124}, 1990.
 \bibitem{BH} F.~Beukers, G.~Heckman, \emph{Monodromy for the hypergeometric function ${}_nF_{n-1}$}, Invent.\ Math.\ \textbf{95} (1989).
 \bibitem{MMRV} M.~Miranda, H.~Movasati, L.~Rufino, R.~Villaflor Loyola, \emph{Lengths of Hodge characters in Fermat varieties}, arXiv:2609.27301.

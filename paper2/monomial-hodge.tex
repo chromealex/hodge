@@ -1,4 +1,5 @@
 \documentclass[11pt]{amsart}
+\usepackage{enumitem}
 \usepackage{amssymb,amsmath,amsthm}
 \usepackage[margin=1in]{geometry}
 \usepackage[hidelinks]{hyperref}
@@ -100,7 +101,7 @@ Let $\widetilde B\to B$ be the universal cover and $\mathcal H$ the local system
 A flat rational class on $\widetilde B$ is \emph{persistent} if it is of type $(2,2)$ at every point; let $P$ be the space of persistent classes and $P_s$ its value at (a lift of) $s$.
 
 \begin{proposition}\label{prop:persistent}
-\begin{enumerate}
+\begin{enumerate}[label=(\alph*)]
 \item $P_0\otimes\C=\bigoplus_{a\in\Pi}V_a$.
 \item For $s$ outside a countable union of proper algebraic subsets of $B$, the rational primitive Hodge classes of $X_s$ are exactly $P_s$.
 \end{enumerate}
@@ -150,15 +151,28 @@ Each family below consists of forms $A_i,B_i$ whose coefficients are algebraic f
 
 \begin{lemma}\label{lem:existence}
 Let $\mathcal V\subset\C^2\times\C^N$ be an algebraic set of pairs $(s,\theta)$ such that $F_s=\sum A_i(\theta)B_i(\theta)$, where $A_i(\theta),B_i(\theta)$ are forms depending polynomially on $\theta$.
-Suppose that at a point $(0,\theta_0)\in\mathcal V$ the projection $\mathcal V\to\C^2$ is \'etale and $A_1(\theta_0),A_2(\theta_0),A_3(\theta_0)$ is a regular sequence.
-Then there is a Zariski-open dense $U\ni0$ in $\C^2$ and a finite \'etale cover $T\to U$ through $(0,\theta_0)$ over which $\{A_i(\theta)=0\}$ is a flat family of complete intersection surfaces in $X_s$.
+Suppose that at a point $(0,\theta_0)\in\mathcal V$ the projection $\mathcal V\to\C^2$ is \'etale and $A_1(\theta_0),A_2(\theta_0),A_3(\theta_0)$ is a regular sequence, and let $Z_0=\{A_i(\theta_0)=0\}\subset X_0$.
+Then there is a dense Zariski-open $U\subset B$ such that for every $s\in U$ and every path $\gamma$ in $B$ from $0$ to $s$, the parallel transport of $[Z_0]$ along $\gamma$ is the class of a complete intersection surface $\{A_i(\theta)=0\}\subset X_s$ with $(s,\theta)\in\mathcal V$.
 \end{lemma}
 \begin{proof}
-The irreducible component of $\mathcal V$ through $(0,\theta_0)$ has dimension $2$ and dominates $\C^2$; over a dense open set its projection is finite \'etale, and the open set may be taken to contain $0$ because the projection is \'etale there.
-The regular-sequence condition is open (upper semicontinuity of fiber dimension), and fiberwise regular sequences of constant degrees give flat families, as in \cite[Prop.~5.2]{Paper1}.
+Let $T$ be the irreducible component of $\mathcal V$ through $(0,\theta_0)$; it has dimension $2$ and dominates $\C^2$.
+The points of $T$ where $T\to\C^2$ is not \'etale, or where $A(\theta)$ is not a regular sequence, form a closed subset (the second condition is closed by upper semicontinuity of fiber dimension), and it does not contain $(0,\theta_0)$.
+So there is a dense Zariski-open $U\subset B$ over which $T_U\to U$ is finite \'etale and every fiber is a regular sequence; over $T_U$ the surfaces form a flat family (constant Koszul resolution, as in \cite[Prop.~5.2]{Paper1}), so their classes are flat along lifts of paths in $U$.
+Since $T\to\C^2$ is \'etale at $(0,\theta_0)$, there is a ball $\Delta\ni0$ and an analytic section $s\mapsto\theta(s)$ with $\theta(0)=\theta_0$, $(s,\theta(s))\in T$, and with $A(\theta(s))$ a regular sequence; the surfaces $\{A(\theta(s))=0\}$ form a flat family over $\Delta$, so their classes are the transports of $[Z_0]$ inside $\Delta$.
+Finally, $B\setminus U$ has real codimension $2$ in $B$, so $\gamma$ is homotopic in $B$, with fixed end points, to a path that stays in $\Delta$ until it reaches a point of $\Delta\cap U$ and then stays in $U$; lifting the second part to $T_U$ proves the claim.
 \end{proof}
 
 In the explicit cases below, $\mathcal V$ is given by polynomial equations in at most four auxiliary parameters; in the implicit cases we give the equations and the Jacobian at the Fermat point.
+
+
+\begin{remark}[Deformation via Kloosterman's theorem]\label{rem:Kl}
+For the implicit families, the \'etale condition of Lemma~\ref{lem:existence} can be replaced by a general theorem.
+By Kloosterman \cite[Lemma~4.12, Thm.~4.14]{Kl} (see also \cite{Dan}), if a smooth sextic $X_0=\{\sum A_iB_i=0\}\subset\PP^5$ contains the complete intersection $Z=\{A_1=A_2=A_3=0\}$ with $1\le\deg A_i\le5$, the Hodge locus of $[Z]_\prim$ is smooth at $X_0$ with tangent space $(A_1,A_2,A_3,B_1,B_2,B_3)_6$, which is the image of the differential of $(A,B)\mapsto\sum A_iB_i$.
+So if $[Z]_\prim$ is persistent, the whole family $X_s$ lies in this Hodge locus near $s=0$, and $Z$ deforms locally to complete intersections $Z_s\subset X_s$ whose classes are the parallel transports of $[Z]$; algebraicity on very general members then follows as in Section~\ref{sec:proofs}.
+In particular, once the support of $[Z]_\prim$ is known to lie in $\Pi$, no implicit-function computation is needed.
+We still give the Jacobian determinants, as an independent check.
+For the I-split limit, where $A_1$ is reducible, we rely only on Lemma~\ref{lem:existence}, since we have not checked that Kloosterman's argument covers reducible complete intersections.
+\end{remark}
 
 \subsection{The families}
 
@@ -203,7 +217,7 @@ At $s=0$, $\{R_0=0\}$ is the smooth cubic $4w^3+4v^3=(P+im)^3+(P-im)^3$, and we 
 A line $w=a_1P+b_1m$, $v=a_2P+b_2m$ lies on $\{R_s=0\}$ iff four polynomial equations hold; at the Fermat lines their Jacobian determinant is $324\,c\,\omega\neq0$.
 
 \begin{proposition}\label{prop:cover2}
-Each family above satisfies Lemma~\ref{lem:existence}. The Fermat characters reached by the classes of their Fermat limits, under all torus translates and the permutations preserving $\{m_1,m_2\}$ ($S_4\times S_2$), are all in $\Pi$ and together give all $672$ characters of $\Pi$:
+Each family above satisfies the hypotheses of Lemma~\ref{lem:existence}. The Fermat characters reached by the classes of their Fermat limits, under all torus translates and the permutations preserving $\{m_1,m_2\}$ ($S_4\times S_2$), are all in $\Pi$ and together give all $672$ characters of $\Pi$:
 II$_2$, II$_2'$, C$_2$ give $360$; I$_{2s}$ adds $72$; the $24$ roles of the I-split limit (I-split family and roles b, c) add $216$; the cubic-lines surfaces add the last $24$.
 \end{proposition}
 \begin{proof}
@@ -229,18 +243,23 @@ $S_\lambda$ is a flat family of complete intersections over the $\lambda$-cover 
 The cones $\{x_0^k+x_1^k+x_2^k=0\}$ and $\{x_3^k+x_4^k+x_5^k=0\}$ are integral in disjoint variables, so their product is integral, and $U-\lambda V$ does not vanish on it (take a point with $U\neq0$, $V=0$). So the three forms are a regular sequence for every $t$. The support computation is in Appendix~\ref{app:code}; a Singular check of the regular-sequence property and degrees ($27$, $75$) at many $t$ modulo a prime is also included.
 \end{proof}
 
-\section{Proofs of the theorems}
+\section{Proofs of the theorems}\label{sec:proofs}
 
 \begin{lemma}\label{lem:transport}
-Let $\mathcal S\to T$ be a family as in Lemma~\ref{lem:existence} or Proposition~\ref{prop:triple}, $g\in G$ and $\sigma$ an admissible permutation.
-Then $g\sigma\mathcal S$ is a flat family of surfaces on $X_s$ over the pullback of $T$ along $s\mapsto g\cdot s$, and the classes of its fibers define an element of $P$.
+Let $Z_0$ be the Fermat limit of a family of Proposition~\ref{prop:cover2} or~\ref{prop:triple}, $g\in G$ and $\sigma$ an admissible permutation, and suppose $[Z_0]_\prim\in P_0$.
+Then there is a dense Zariski-open $U_g\subset B$ such that every parallel transport of $g\sigma[Z_0]_\prim$ from $0$ to a point $s\in U_g$ is the primitive part of the class of an algebraic surface on $X_s$.
 \end{lemma}
 \begin{proof}
-As in \cite[Lemma~6.3]{Paper1}, using \eqref{eq:twist}. The open sets $U$ may be replaced by $\bigcap_{g}g^{-1}U\cap B$, still dense, open and containing $0$, and connected; the cover is finite \'etale over it, and parallel transport along paths in it lifts. A flat section that is algebraic, hence Hodge, on a dense open set is Hodge everywhere by analyticity, so it lies in $P$.
+Let $U$ be as in Lemma~\ref{lem:existence} (for Proposition~\ref{prop:triple}, the family is defined over all of $B$ and $U=B$), and $U_g=g^{-1}U$.
+By \eqref{eq:twist}, $x\mapsto g\sigma x$ is an isomorphism of the family $\{X_{g\cdot s}\}_{s\in B}$ onto $\{X_s\}_{s\in B}$ over the automorphism $s\mapsto g\cdot s$ of $B$, fixing $s=0$.
+So the transport of $g\sigma[Z_0]$ along a path $\gamma$ from $0$ to $s$ is $g\sigma$ applied to the transport of $[Z_0]$ along $g\cdot\gamma$, which ends at $g\cdot s\in U$; by Lemma~\ref{lem:existence} the latter is the class of a surface on $X_{g\cdot s}$, and its image under $g\sigma$ is a surface on $X_s$.
 \end{proof}
 
 \begin{proof}[Proof of Theorems~\ref{thm:A} and~\ref{thm:B}]
-By Lemma~\ref{lem:transport} and Propositions~\ref{prop:cover2}, \ref{prop:triple}, the values at $s=0$ of the flat algebraic sections span a subspace of $P_0\otimes\C$ containing every $V_a$, $a\in\Pi$ (the torus separates characters, as in \cite[Prop.~6.4]{Paper1}). By Proposition~\ref{prop:persistent}(a) this is all of $P_0\otimes\C$, so $P$ is spanned by flat sections that are algebraic on a dense open set of parameters. By Proposition~\ref{prop:persistent}(b), for very general $s$ the rational Hodge classes are $\Q h^2\oplus P_s$, all algebraic.
+By Propositions~\ref{prop:cover2} and~\ref{prop:triple}, the components of the classes $g\sigma[Z_0]_\prim$ span $\bigoplus_{a\in\Pi}V_a$ (the torus separates characters, as in \cite[Prop.~6.4]{Paper1}); in particular each such class is a rational class in $P_0\otimes\C\cap H^4(X_0,\Q)=P_0$, by Proposition~\ref{prop:persistent}(a), and finitely many of them form a basis $\lambda_1,\dots,\lambda_r$ of $P_0$.
+Let $U'$ be the intersection of the corresponding open sets $U_g$ of Lemma~\ref{lem:transport}.
+For $s\in U'$, every element of $P_s$ is a transport of a rational combination of the $\lambda_j$, hence algebraic.
+By Proposition~\ref{prop:persistent}(b), for $s$ outside a countable union of proper algebraic subsets of $B$ (now including $B\setminus U'$), the rational Hodge classes of $X_s$ are $\Q h^2\oplus P_s$, all algebraic.
 \end{proof}
 
 \section{Remarks}
@@ -264,9 +283,11 @@ All use exact arithmetic, except numerical cross-checks that are labeled as such
 \bibitem{Aoki} N.~Aoki, T.~Shioda, \emph{Generators of the N\'eron--Severi group of a Fermat surface}, Progr.\ Math.\ \textbf{35} (1983).
 \bibitem{CDK} E.~Cattani, P.~Deligne, A.~Kaplan, \emph{On the locus of Hodge classes}, J.\ Amer.\ Math.\ Soc.\ \textbf{8} (1995), 483--506.
 \bibitem{Katz} N.~M.~Katz, \emph{Another look at the Dwork family}, Progr.\ Math.\ \textbf{270}, Birkh\"auser, 2009.
+\bibitem{Kl} R.~Kloosterman, \emph{Variational Hodge conjecture for complete intersections on hypersurfaces in projective space}, Rend.\ Sem.\ Mat.\ Univ.\ Padova, doi:10.4171/RSMUP/110, arXiv:2104.14845.
+\bibitem{Dan} A.~Dan, \emph{Noether--Lefschetz locus and a special case of the variational Hodge conjecture}, doi:10.1007/978-981-10-5648-2\_7, arXiv:1404.7519.
 \bibitem{MMRV} M.~Miranda, H.~Movasati, L.~Rufino, R.~Villaflor Loyola, \emph{Lengths of Hodge characters in Fermat varieties}, arXiv:2609.27301.
 \bibitem{Mov} H.~Movasati, \emph{Why should one compute periods of algebraic cycles?}, arXiv:1602.06607.
-\bibitem{Odd199} \emph{The Hodge conjecture for Fermat fourfolds of odd degree at most 199}, arXiv:2608.18134.
+\bibitem{Odd199} R.~Jumagulov, \emph{The Hodge conjecture for Fermat fourfolds of odd degree at most 199}, arXiv:2608.18134.
 \bibitem{Paper1} A.~Silaev, \emph{The Hodge conjecture for a very general member of the sextic Dwork pencil}, preprint (2026).
 \bibitem{Ran} Z.~Ran, \emph{Cycles on Fermat hypersurfaces}, Compositio Math.\ \textbf{42} (1980), 121--142.
 \bibitem{Shioda} T.~Shioda, \emph{The Hodge conjecture for Fermat varieties}, Math.\ Ann.\ \textbf{245} (1979), 175--184.
