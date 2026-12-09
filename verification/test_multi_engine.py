@@ -38,5 +38,14 @@ class MultiEngine(unittest.TestCase):
         self.assertTrue(er.check_c())
 
 
+    def test_cubic_lines_complete(self):
+        import cubic_lines as cl
+        for nm in cl.LINES:
+            self.assertTrue(cl.fermat_identity(nm))
+            det, vals = cl.ift_det_exact(nm)
+            self.assertEqual((str(det), set(vals)), ('324*c*om', {0}))
+        self.assertEqual(cl.total_coverage(), (672, 672))
+
+
 if __name__ == '__main__':
     unittest.main()
