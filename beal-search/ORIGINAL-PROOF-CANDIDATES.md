@@ -2981,3 +2981,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR47 — General-base Kummer obstruction and joint split ray-class quotient
 
 **Status: PRIORITY UNRESOLVED.** Generalization of AR35–36 with q-adic loss and joint ramification/splitting conditions in PROOF-AR47.md. Classical Kummer and class-field inputs credited. Necessary arithmetic restriction only, no universal contradiction or Beal proof.
+
+
+## Candidate AR48 — Smaller-field character multiplicity and unit-generated obstruction to AR47 strategy
+
+**Status: PRIORITY UNRESOLVED.** Exact representation reduction and proof that the q-ramified-allowed ray condition is automatically realizable for fixed A,C,p and all sufficiently large q, independent of the Diophantine equation. Classical theory credited. See PROOF-AR48.md. No general Beal proof or new unrestricted exclusion.
