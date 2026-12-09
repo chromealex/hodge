@@ -6820,3 +6820,9 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-12 — rank-two square classes and modular parity
 
 **Status:** any dominant coordinate-pullback solution must have three distinct nonzero square classes in k(Y), hence cover degree exactly four; no coordinate may factor through the modular base (Kummer holomorphic 2-form and monodromy obstruction). For x-only rational functions the product must have the square class of m(x1)m(x2) over the rational modular quotient. Separated-coordinate and basic elliptic addition ansatz excluded. Standard tools; specialized novelty unverified; no actual successful correspondence, no new Sha closure. [Proof and handoff](theory-string-12-rank-two-square-classes.md).
+
+---
+
+## BSD-STRING-13 — harmonic obstruction to all degree-one mixed pencils
+
+**Status:** over the geometric generic Legendre plane, no three nonconstant ratios of linear forms satisfy the necessary square identity of STRING-12. Projective parity forces either an impossible infinity configuration or a triangle of matched branch-grid points whose slope ratio is never harmonic for transcendental t. Exact symbolic coefficient comparisons PASS (18/18). At least one coordinate must have plane degree ≥2 in this ansatz. Standard projective geometry; specialized priority unverified, no successful correspondence or Sha closure. [Proof and handoff](theory-string-13-linear-pencil-obstruction.md).
