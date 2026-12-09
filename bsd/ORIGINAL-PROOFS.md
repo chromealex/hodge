@@ -4483,7 +4483,7 @@ The independent exact JS conductor replay completed PASS (see accompanying scrip
 - Claim. Sha(E34/Q)[p^inf]=0 for every good prime 5<=p<=1000 (165 primes, all except the bad prime 17).
 - Method. If the cyclotomic p-adic L-function satisfies L=T^2*unit, then Sha[p^inf]=0. For ordinary p this is L_p; for supersingular p it is L^+ or L^-. The proof uses the CM main conjecture (Rubin; Pollack-Rubin Thm 7.3), no finite submodules (Greenberg; Pollack-Rubin) and injectivity of Sel(Q) into Sel(Q_infty)^Gamma. The criterion was checked by exact mod-p Mazur-Tate sums from twisted level-32 modular symbols, with B = 16*Neron verified numerically.
 - Results. 163 of 165 primes certified directly. At p=19 the minus sign works ([t^2]L^-=16 mod 19, as in the earlier branch certificate). At p=61, c2 = 25*61 mod 61^2 and v_61(Reg_gamma)=1, so the Schneider/Perrin-Riou leading term gives #Sha[61^inf] <= 61^0. Previous branch values at p=7,11,19 are reproduced exactly.
-- Caveats. The ordinary main conjecture is cited via Pollack-Rubin's introduction (Rubin 1991). The p=61 regulator comes from PARI, with its normalization cross-checked at 6 primes.
+- Caveats. The ordinary main conjecture is Rubin LNM 1716 Thm 12.3; the derivation chain is written out in theory-heat-finiteness-reduction.md (HEAT-041 addendum). The p=61 regulator comes from PARI, with its normalization cross-checked at 6 primes.
 - For C_(34,p): this proves only the Sha side. C_(34,p) is nonzero if Jaswal Theorem 1.1(ii) holds. The value 1/2 is still conditional on Theorem 8.2 or on Tan's refined conjecture.
 
 ---
@@ -4594,6 +4594,7 @@ The new task is an independently checked derivation or audit of the actual Hermi
 - Burungale-Flach Prop. 4.1 is used correctly. There are 4 gaps in exposition and citations, and no errors.
 - With exact j_q and S_q from HEAT-033/036: C_(34,p)=1/2 for every good p<=5000 (and 23 primes near 1e5). This is conditional only on preprint Thms 1.1(i) and 8.2, which we audited but which are not refereed.
 - Unconditional Sha(E34/Q)[p^inf]=0 is extended to all good p<=2000 (300 primes).
-- Reduction: finiteness of Sha(E34) is equivalent to [Sha[17^inf] finite] + [ord L_p=2 at every good p] + [v_p(c2)=v_p(Reg_gamma) for almost all p].
+- Reduction (corrected after review): [Sha[17^inf] finite] + [ord L_p=2 at every good p] + [v_p(c2)=v_p(Reg_gamma) for almost all p] together IMPLY that Sha(E34) is finite. This direction is unconditional. The converse needs Schneider's conjecture (nondegeneracy of the p-adic height at every p), which is not known for any rank-2 curve.
+- Rubin -> cyclotomic main conjecture over Q: now written out as a chain of citations (Rubin LNM 1716 Thm 12.3; Perrin-Riou 1984; Rubin 1991 Thm 4.4; Yager 1982), with the normalization check. Not re-proved.
 - "lambda_p=2 for almost all p" is heuristically false, because the expected number of p dividing the regulator grows like log log x. Example: p=61.
 - The concrete uniform route is to prove that C_(34,p) is the reduction of one rational number (Tan's refined Mazur-Tate conjecture). This is open.

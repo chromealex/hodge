@@ -52,14 +52,24 @@ Notation: for good ordinary p (p=1 mod 4) let L_p, c2(p), Reg_gamma(p) be as in 
 (c) lambda_p=2 and mu_p=0 iff Sha[p^inf]=0 and p does not divide Reg_gamma(p).
 This is Banwait, arXiv:2609.08431 (Sept 2026), Theorems A/B, for rank-two CM curves at split primes. It treats y^2=x^3+34x and four other curves, not the congruent number curve E34; its unit test is our c2 test. **Prior art: our HEAT-038 ordinary half is the same method; the new parts are E34, the supersingular half, and p=61.**
 
-**Theorem (conditional reduction).**
-Sha(E34/Q) is finite iff all of the following hold:
+**Theorem (conditional reduction; corrected after review).**
+(A) [Unconditional direction.] Assume:
 1. Sha[17^inf] is finite (bad prime; open, see HEAT-037);
-2. ord_T L_p = 2 for every good ordinary p, and ord_t L^± = 2 for one sign at every supersingular p (each implies Sha[p^inf] finite: (a) above; for signed, Pollack–Rubin + the signed analogue of Perrin-Riou's formula);
-3. for all but finitely many good p: v_p(c2(p)) = v_p(Reg_gamma(p)) (and the signed analogue).
-(2,3 are themselves consequences of finiteness, given (a),(b) and nonvanishing of the p-adic regulators, which is Schneider's conjecture.) p=2 and p=3 are already closed unconditionally (HEAT-028/029).
+2. ord_T L_p = 2 at every good ordinary p, and ord_t L^sign = 2 for one sign at every good supersingular p;
+3. v_p(c2(p)) = v_p(Reg_gamma(p)) for all but finitely many good p (and the signed analogue).
+Then Sha(E34/Q) is finite.
+Proof. For ordinary p, (a) gives Sha[p^inf] finite, and (b) with 3 gives Sha[p^inf]=0 for almost all p. For supersingular p, finiteness follows from Pollack-Rubin and the signed analogue of (a). p=2,3 are closed unconditionally (HEAT-028/029). A torsion group with finitely many nonzero primary parts, each finite, is finite. The only inputs are the main conjectures (Rubin; Pollack-Rubin) and the Schneider/Perrin-Riou leading-term formula, which is valid when the order of vanishing equals the rank.
+(B) [Converse, conditional.] If Sha(E34/Q) is finite AND the cyclotomic p-adic height pairing is nondegenerate at every good p (Schneider's conjecture; signed analogue at supersingular p), then 2 and 3 hold. Without Schneider's conjecture, finiteness of Sha does not imply 2: at a prime where Reg_gamma(p)=0, the order ord_T L_p exceeds 2 even if Sha[p^inf]=0. Nondegeneracy is known for rank-one CM curves (Bertrand). It is not known in rank 2 for any curve, so (B) is genuinely conditional. In our range Reg_gamma(p) != 0 is verified at every good p<=2000: it is a unit except at p=61, where v=1.
+So: finiteness of Sha(E34) <=> 1+2+3, where "<=" is a theorem and "=>" assumes Schneider's conjecture.
 
 **Why "lambda_p=2 for almost all p" is the wrong single condition.** Sha finite plus lambda_p=2 for almost all p is equivalent to Sha finite plus "p does not divide Reg_gamma(p) for almost all p". The latter is Banwait's open Question 1. Heuristically it is FALSE: if Reg_gamma(p)/p-unit behaves randomly mod p, the expected number of p<=x with p | Reg_gamma is about sum 1/p, roughly log log x, which is unbounded. Data: E34 has 1 such ordinary prime (61) below 2000. Banwait finds 3 among 8050 split primes below 30000 for five curves. Both are consistent with the log log x heuristic, which predicts about 1–2 per curve in this range. So the honest single condition is (3), the p-adic BSD unit statement for almost all p. That is a restatement, not a simplification.
+
+**Addendum: from Rubin to the cyclotomic main conjecture over Q (requested by review; cited, not re-proved).** The statement used in HEAT-038 for split p is char_Lambda(Sel_(p^inf)(E/Q_infty)^dual) = (L_MSD). It is Rubin, "Elliptic curves with complex multiplication and the conjecture of Birch and Swinnerton-Dyer", Arithmetic theory of elliptic curves (Cetraro 1997), LNM 1716 (1999), Theorem 12.3, which is stated for E/Q with CM and good ordinary p. Its proof consists of:
+(i) Sel_(p^inf)(E/Q_infty) = (Sel_P^inf + Sel_Pbar^inf over K Q_infty)^(Gal(KQ_infty/Q_infty)). Complex conjugation swaps the two branches, so projection to the P-branch is an isomorphism for odd p (Perrin-Riou, Mem. SMF 17 (1984), Ch. II, Lemme 9, Prop. 12, Th. 18; Rubin op. cit. p.66).
+(ii) The dual is Lambda-torsion (Rubin, Invent. Math. 103 (1991), Thm 4.4, using Rohrlich's nonvanishing).
+(iii) Rubin's two-variable main conjecture over K (Invent. Math. 103 (1991)) for the P-branch, specialized to the cyclotomic line.
+(iv) Restriction of the Katz-Yager two-variable L-function (Yager, Ann. Math. 115 (1982), Thm 1) to the cyclotomic line equals L_MSD up to a unit (Rubin op. cit. p.67).
+Normalization: L_MSD uses Neron-normalized modular symbols. Our B is 16 times those (checked in HEAT-038), and rho_E,p is irreducible for p>=5 (only 2-isogenies), so the ideals agree at every p>=5. This chain is also checked against the hypotheses in Banwait, arXiv:2609.08431, §3.4 (Step 2 of the proof of Thm 3.8), with the same references. We did not open LNM 1716 ourselves. Theorem numbers are as cited there.
 
 **What would prove "almost all p".** There is no known mechanism, which is the honest status.
 - In rank 0/1, uniformity in p comes from ONE global object: L(E,1)/Omega, or the Heegner point index. Its prime divisors are finite in number (Kolyvagin; Rubin for CM).
