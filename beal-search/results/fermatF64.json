@@ -1,0 +1,1322 @@
+{
+  "status": "PASS",
+  "pairGeometryChecks": 52920,
+  "unimodularChecks": 16,
+  "fixtureCount": 16,
+  "matchingChecks": 64,
+  "fixtures": [
+    {
+      "v": [
+        0,
+        1
+      ],
+      "w": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 124,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          "divisorDigits": 15,
+          "maxProductDigits": 138,
+          "pairGcdDigits": 74,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          "divisorDigits": 15,
+          "maxProductDigits": 143,
+          "pairGcdDigits": 74,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            0,
+            54,
+            0,
+            0,
+            0
+          ],
+          "divisorDigits": 26,
+          "maxProductDigits": 124,
+          "pairGcdDigits": 74,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            0,
+            54,
+            0,
+            0,
+            0
+          ],
+          "divisorDigits": 26,
+          "maxProductDigits": 128,
+          "pairGcdDigits": 74,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "v": [
+        0,
+        1
+      ],
+      "w": [
+        [
+          "729",
+          "1"
+        ],
+        [
+          "1",
+          "3200000"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 333,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            30,
+            54,
+            15,
+            0,
+            0
+          ],
+          "divisorDigits": 46,
+          "maxProductDigits": 438,
+          "pairGcdDigits": 293,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            66,
+            80,
+            15,
+            0,
+            0
+          ],
+          "divisorDigits": 69,
+          "maxProductDigits": 441,
+          "pairGcdDigits": 293,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            250,
+            78,
+            125,
+            0,
+            0
+          ],
+          "divisorDigits": 200,
+          "maxProductDigits": 384,
+          "pairGcdDigits": 293,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            260,
+            87,
+            125,
+            0,
+            0
+          ],
+          "divisorDigits": 208,
+          "maxProductDigits": 386,
+          "pairGcdDigits": 293,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "v": [
+        0,
+        1
+      ],
+      "w": [
+        [
+          "1",
+          "729"
+        ],
+        [
+          "3200000",
+          "1"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 263,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            40,
+            42,
+            20,
+            0,
+            0
+          ],
+          "divisorDigits": 47,
+          "maxProductDigits": 509,
+          "pairGcdDigits": 192,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            40,
+            42,
+            20,
+            0,
+            0
+          ],
+          "divisorDigits": 47,
+          "maxProductDigits": 543,
+          "pairGcdDigits": 192,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            40,
+            156,
+            20,
+            0,
+            0
+          ],
+          "divisorDigits": 101,
+          "maxProductDigits": 365,
+          "pairGcdDigits": 192,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            40,
+            156,
+            20,
+            0,
+            0
+          ],
+          "divisorDigits": 101,
+          "maxProductDigits": 382,
+          "pairGcdDigits": 192,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "v": [
+        0,
+        1
+      ],
+      "w": [
+        [
+          "9",
+          "20"
+        ],
+        [
+          "81",
+          "400"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 163,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            14,
+            24,
+            7,
+            0,
+            0
+          ],
+          "divisorDigits": 21,
+          "maxProductDigits": 168,
+          "pairGcdDigits": 121,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            25,
+            24,
+            7,
+            0,
+            0
+          ],
+          "divisorDigits": 24,
+          "maxProductDigits": 182,
+          "pairGcdDigits": 121,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            88,
+            24,
+            44,
+            0,
+            0
+          ],
+          "divisorDigits": 69,
+          "maxProductDigits": 165,
+          "pairGcdDigits": 121,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            93,
+            24,
+            44,
+            0,
+            0
+          ],
+          "divisorDigits": 71,
+          "maxProductDigits": 173,
+          "pairGcdDigits": 121,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "v": [
+        2,
+        1
+      ],
+      "w": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 162,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            10,
+            30,
+            5,
+            0,
+            0
+          ],
+          "divisorDigits": 21,
+          "maxProductDigits": 216,
+          "pairGcdDigits": 112,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            10,
+            30,
+            5,
+            0,
+            0
+          ],
+          "divisorDigits": 21,
+          "maxProductDigits": 221,
+          "pairGcdDigits": 112,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            10,
+            84,
+            5,
+            0,
+            0
+          ],
+          "divisorDigits": 47,
+          "maxProductDigits": 184,
+          "pairGcdDigits": 112,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            10,
+            84,
+            5,
+            0,
+            0
+          ],
+          "divisorDigits": 47,
+          "maxProductDigits": 188,
+          "pairGcdDigits": 112,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "v": [
+        2,
+        1
+      ],
+      "w": [
+        [
+          "729",
+          "1"
+        ],
+        [
+          "1",
+          "3200000"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 349,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            60,
+            36,
+            30,
+            0,
+            0
+          ],
+          "divisorDigits": 57,
+          "maxProductDigits": 511,
+          "pairGcdDigits": 297,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            95,
+            66,
+            30,
+            0,
+            0
+          ],
+          "divisorDigits": 82,
+          "maxProductDigits": 514,
+          "pairGcdDigits": 297,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            270,
+            66,
+            135,
+            0,
+            0
+          ],
+          "divisorDigits": 208,
+          "maxProductDigits": 420,
+          "pairGcdDigits": 297,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            278,
+            76,
+            135,
+            0,
+            0
+          ],
+          "divisorDigits": 215,
+          "maxProductDigits": 423,
+          "pairGcdDigits": 297,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "v": [
+        2,
+        1
+      ],
+      "w": [
+        [
+          "1",
+          "729"
+        ],
+        [
+          "3200000",
+          "1"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 322,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            50,
+            66,
+            25,
+            0,
+            0
+          ],
+          "divisorDigits": 65,
+          "maxProductDigits": 589,
+          "pairGcdDigits": 264,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            50,
+            66,
+            25,
+            0,
+            0
+          ],
+          "divisorDigits": 65,
+          "maxProductDigits": 623,
+          "pairGcdDigits": 264,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            50,
+            240,
+            25,
+            0,
+            0
+          ],
+          "divisorDigits": 148,
+          "maxProductDigits": 435,
+          "pairGcdDigits": 264,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            50,
+            240,
+            25,
+            0,
+            0
+          ],
+          "divisorDigits": 148,
+          "maxProductDigits": 451,
+          "pairGcdDigits": 264,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "v": [
+        2,
+        1
+      ],
+      "w": [
+        [
+          "9",
+          "20"
+        ],
+        [
+          "81",
+          "400"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 178,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            34,
+            28,
+            17,
+            0,
+            0
+          ],
+          "divisorDigits": 36,
+          "maxProductDigits": 225,
+          "pairGcdDigits": 132,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            61,
+            57,
+            17,
+            0,
+            0
+          ],
+          "divisorDigits": 58,
+          "maxProductDigits": 245,
+          "pairGcdDigits": 132,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            78,
+            44,
+            39,
+            0,
+            0
+          ],
+          "divisorDigits": 72,
+          "maxProductDigits": 198,
+          "pairGcdDigits": 132,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            82,
+            57,
+            39,
+            0,
+            0
+          ],
+          "divisorDigits": 80,
+          "maxProductDigits": 209,
+          "pairGcdDigits": 132,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "v": [
+        0,
+        -1
+      ],
+      "w": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 146,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            0,
+            18,
+            0,
+            0,
+            0
+          ],
+          "divisorDigits": 9,
+          "maxProductDigits": 146,
+          "pairGcdDigits": 107,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            0,
+            18,
+            0,
+            0,
+            0
+          ],
+          "divisorDigits": 9,
+          "maxProductDigits": 151,
+          "pairGcdDigits": 107,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            60,
+            18,
+            30,
+            0,
+            0
+          ],
+          "divisorDigits": 48,
+          "maxProductDigits": 146,
+          "pairGcdDigits": 107,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            60,
+            18,
+            30,
+            0,
+            0
+          ],
+          "divisorDigits": 48,
+          "maxProductDigits": 149,
+          "pairGcdDigits": 107,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "v": [
+        0,
+        -1
+      ],
+      "w": [
+        [
+          "729",
+          "1"
+        ],
+        [
+          "1",
+          "3200000"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 443,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            70,
+            42,
+            35,
+            0,
+            0
+          ],
+          "divisorDigits": 66,
+          "maxProductDigits": 549,
+          "pairGcdDigits": 404,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            110,
+            42,
+            35,
+            0,
+            0
+          ],
+          "divisorDigits": 78,
+          "maxProductDigits": 552,
+          "pairGcdDigits": 404,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            400,
+            42,
+            200,
+            0,
+            0
+          ],
+          "divisorDigits": 281,
+          "maxProductDigits": 495,
+          "pairGcdDigits": 404,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            414,
+            42,
+            200,
+            0,
+            0
+          ],
+          "divisorDigits": 285,
+          "maxProductDigits": 497,
+          "pairGcdDigits": 404,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "v": [
+        0,
+        -1
+      ],
+      "w": [
+        [
+          "1",
+          "729"
+        ],
+        [
+          "3200000",
+          "1"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 245,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            10,
+            60,
+            5,
+            0,
+            0
+          ],
+          "divisorDigits": 36,
+          "maxProductDigits": 433,
+          "pairGcdDigits": 181,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            10,
+            60,
+            5,
+            0,
+            0
+          ],
+          "divisorDigits": 36,
+          "maxProductDigits": 467,
+          "pairGcdDigits": 181,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            10,
+            174,
+            5,
+            0,
+            0
+          ],
+          "divisorDigits": 90,
+          "maxProductDigits": 322,
+          "pairGcdDigits": 181,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            10,
+            174,
+            5,
+            0,
+            0
+          ],
+          "divisorDigits": 90,
+          "maxProductDigits": 338,
+          "pairGcdDigits": 181,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "v": [
+        0,
+        -1
+      ],
+      "w": [
+        [
+          "9",
+          "20"
+        ],
+        [
+          "81",
+          "400"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 265,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            22,
+            42,
+            11,
+            0,
+            0
+          ],
+          "divisorDigits": 35,
+          "maxProductDigits": 266,
+          "pairGcdDigits": 227,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            57,
+            42,
+            11,
+            0,
+            0
+          ],
+          "divisorDigits": 45,
+          "maxProductDigits": 274,
+          "pairGcdDigits": 227,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            198,
+            42,
+            99,
+            0,
+            0
+          ],
+          "divisorDigits": 149,
+          "maxProductDigits": 266,
+          "pairGcdDigits": 227,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            208,
+            42,
+            99,
+            0,
+            0
+          ],
+          "divisorDigits": 152,
+          "maxProductDigits": 271,
+          "pairGcdDigits": 227,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "v": [
+        -2,
+        1
+      ],
+      "w": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 262,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            30,
+            36,
+            15,
+            0,
+            0
+          ],
+          "divisorDigits": 37,
+          "maxProductDigits": 291,
+          "pairGcdDigits": 219,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            30,
+            36,
+            15,
+            0,
+            0
+          ],
+          "divisorDigits": 37,
+          "maxProductDigits": 294,
+          "pairGcdDigits": 219,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            180,
+            66,
+            90,
+            0,
+            0
+          ],
+          "divisorDigits": 149,
+          "maxProductDigits": 273,
+          "pairGcdDigits": 219,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            180,
+            66,
+            90,
+            0,
+            0
+          ],
+          "divisorDigits": 149,
+          "maxProductDigits": 275,
+          "pairGcdDigits": 219,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "v": [
+        -2,
+        1
+      ],
+      "w": [
+        [
+          "729",
+          "1"
+        ],
+        [
+          "1",
+          "3200000"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 328,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            10,
+            60,
+            5,
+            0,
+            0
+          ],
+          "divisorDigits": 36,
+          "maxProductDigits": 360,
+          "pairGcdDigits": 283,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            40,
+            90,
+            5,
+            0,
+            0
+          ],
+          "divisorDigits": 59,
+          "maxProductDigits": 363,
+          "pairGcdDigits": 283,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            230,
+            90,
+            115,
+            0,
+            0
+          ],
+          "divisorDigits": 193,
+          "maxProductDigits": 342,
+          "pairGcdDigits": 283,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            238,
+            100,
+            115,
+            0,
+            0
+          ],
+          "divisorDigits": 200,
+          "maxProductDigits": 344,
+          "pairGcdDigits": 283,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "v": [
+        -2,
+        1
+      ],
+      "w": [
+        [
+          "1",
+          "729"
+        ],
+        [
+          "3200000",
+          "1"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 323,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            70,
+            30,
+            35,
+            0,
+            0
+          ],
+          "divisorDigits": 60,
+          "maxProductDigits": 593,
+          "pairGcdDigits": 268,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            70,
+            30,
+            35,
+            0,
+            0
+          ],
+          "divisorDigits": 60,
+          "maxProductDigits": 627,
+          "pairGcdDigits": 268,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            220,
+            84,
+            110,
+            0,
+            0
+          ],
+          "divisorDigits": 184,
+          "maxProductDigits": 439,
+          "pairGcdDigits": 268,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            220,
+            84,
+            110,
+            0,
+            0
+          ],
+          "divisorDigits": 184,
+          "maxProductDigits": 455,
+          "pairGcdDigits": 268,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "v": [
+        -2,
+        1
+      ],
+      "w": [
+        [
+          "9",
+          "20"
+        ],
+        [
+          "81",
+          "400"
+        ]
+      ],
+      "rows": 40,
+      "columns": 135,
+      "correctionRows": 6,
+      "minorDigits": 293,
+      "sets": [
+        {
+          "label": "S",
+          "mode": "coordinates",
+          "exponents": [
+            36,
+            40,
+            18,
+            0,
+            0
+          ],
+          "divisorDigits": 43,
+          "maxProductDigits": 302,
+          "pairGcdDigits": 251,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "S",
+          "mode": "entries",
+          "exponents": [
+            37,
+            40,
+            18,
+            0,
+            0
+          ],
+          "divisorDigits": 43,
+          "maxProductDigits": 314,
+          "pairGcdDigits": 251,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "coordinates",
+          "exponents": [
+            252,
+            40,
+            126,
+            0,
+            0
+          ],
+          "divisorDigits": 184,
+          "maxProductDigits": 297,
+          "pairGcdDigits": 251,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        },
+        {
+          "label": "J",
+          "mode": "entries",
+          "exponents": [
+            253,
+            40,
+            126,
+            0,
+            0
+          ],
+          "divisorDigits": 184,
+          "maxProductDigits": 303,
+          "pairGcdDigits": 251,
+          "residualAtLeast": "1073741824000000000000000000000000000000"
+        }
+      ]
+    }
+  ],
+  "scope": "Exact paired-column and support-assignment identities; no Beal exclusion"
+}
