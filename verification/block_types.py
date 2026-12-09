@@ -14,7 +14,10 @@ leftover Y = s uvw with s^2 = 3.
                  (PTS is the same with S = {0, 3}).
   QP:            chain on the pairs (x0, x1), (x2, x3): x^6 + y^6 = (x^3 + y^3)^2 - 2(xy)^3 and
                  (x0x1)^3 + (x2x3)^3 = (x0x1 + eta x2x3)(...), eta^3 = 1; pair factor A_S(x4, x5) with
-                 S = {0, 1, 3, 4}; A3 = (x0^3 + x1^3) + j (x2^3 + x3^3).
+                 S = {0, 1, 3, 4}; A3 = (x0^3 + x1^3) + j (x2^3 + x3^3). QP3: the same with S = {0, 2, 4}
+                 (A2 = x4^3 - q^3 x5^3, a factor x4^3 + i x5^3 up to the torus).
+  QZ:            the same chain, with the leftover squares paired with singles:
+                 A2 = (x0^3 + x1^3) + j x4^3, A3 = (x2^3 + x3^3) + k x5^3, j^2 = k^2 = -1.
 """
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -83,8 +86,19 @@ def chain_pair(S):
     return f
 
 
+def chain_singles():
+    def f(tt=None):
+        a, b = x0*x1, x2*x3
+        Y1, Y2 = x0**3 + x1**3, x2**3 + x3**3
+        k = symbols('k')
+        return ([a + eta*b, -2*(a*a - eta*a*b + eta**2*b*b), Y1 + j*x4**3, Y1 - j*x4**3, Y2 + k*x5**3, Y2 - k*x5**3],
+                {eta: eta**3 - 1, j: j**2 + 1, k: k**2 + 1})
+    return f
+
+
 TYPES.update({'CP1': triple_pair('C', (0,)), 'CP2': triple_pair('C', (0, 1)), 'CP3': triple_pair('C', (0, 2, 4)),
-              'TP1': triple_pair('T', (0,)), 'QP': chain_pair((0, 1, 3, 4))})
+              'TP1': triple_pair('T', (0,)), 'QP': chain_pair((0, 1, 3, 4)),
+              'QP3': chain_pair((0, 2, 4)), 'QZ': chain_singles()})
 
 
 def check_identities():

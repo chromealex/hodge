@@ -95,3 +95,26 @@ Shioda-Katsura split (x0, x1, x5 | x2, x3, x4) a class is (line class on one Fer
 a product. The persistent part needs the two sign choices of the glue variable coupled, i.e. two disjoint lines.
 Their image is two cones meeting in finitely many points: not a complete intersection, so outside the hl_smooth method.
 These classes need non-CI cycles (or a fixed-part argument for 1+5 joins), not more block types.
+
+## Chain types QP3, QZ and the atlas gap (`atlas_gap_types.py`)
+
+Two more chain variants, added to block_types.py:
+- **QP3**: chain x0x1 + eta x2x3 with the cube factor A_{0,2,4}(x4, x5) (degree 3), A3 = Y1 + j Y2.
+- **QZ**: the same chain, leftovers paired with singles: A2 = (x0^3 + x1^3) + j x4^3, A3 = (x2^3 + x3^3) + k x5^3.
+
+Both: hl_smooth SMOOTH on every branch (support 8, dim V = dim T = 340), ci_check dim 3.
+
+Effect on the 5 non-full atlas components (STRUCTURE-C.md §0), gap after base + fano-quotients:
+
+| component | \|P\| | gap before | gap now |
+|---|---|---|---|
+| dim 4: Dwork + x0^3x1^3 + x2^3x3^3 + x4^3x5^3 | 360 | 192 | **96** |
+| dim 5 (582) | 582 | 144 | 144 |
+| dim 5 (574) | 574 | 16 | 16 |
+| dim 7 | 432 | 32 | 32 |
+| dim 8 | 268 | 48 | 48 |
+
+In the dim-4 component the remaining 96 are (1,1,3,3,5,5) x48 and (1,2,3,3,4,5) x48. No other pair-factor or chain variant
+of the search helps there, nor in the 2 open catalog families (24 + 64 classes). A torus-subgroup-restricted CI search
+(A_i semi-invariant under subgroups of order 12 to 72 of the symmetry group of the open classes) on the catalog family
+{x2x3x4x5^3, x2^2x3^2x4^2, x0x1x4^2x5^2, x0^3x1^3} found no CI with support in P.
