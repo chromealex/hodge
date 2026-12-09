@@ -3056,3 +3056,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR64 — Uniform inert-cubic trace obstruction
 
 **Status: PRIORITY UNRESOLVED; depends on AR63 computational proof.** All cubic fields inert at 7 have the same three possible quotient reduction disks for Tr(z^11)=0. AR63 gives two explicit types of global triples; pure cubics exclude the -31 discriminant type and retain only single radical monomials. No new full fixed-core Beal exclusion without separate global descent. Mac replay AR63 archived. See PROOF-AR64.md.
+
+
+## Candidate AR65 — Direct cubic descent for restricted infinite signatures
+
+**Status: PRIORITY UNRESOLVED; depends on AR63 computational proof.** For C=D*c³, D=2,3,4,5, primes r>=5 distinct from11, exclude primitive positive A³+B^11=C^r under 11|AC. Elementary cubic class-number proof and explicit unit localization replace all AR55–59 degree15 arithmetic for this branch. Arbitrary D criterion given, unit branch open, no full signature or Beal proof. Classical class group and local arithmetic credited. See PROOF-AR65.md.
