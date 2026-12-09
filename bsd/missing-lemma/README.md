@@ -1,5 +1,7 @@
 # ML-001. Недостающая лемма для BSD в ранге 2: тождество Курихары–Тейта (KMT)
 
+> **CM control update:** [cyclotomic full-torsion criterion](../theory-heat-cm-cyclotomic-full-torsion.md) proves that a nonzero actual residual quadratic coefficient at a prime with full elementary p-primary reduction and spanning marked points implies base and cyclic-layer primary Sha vanishing, by rank-zero CM BSD. No use of Kim's non-CM hypotheses or Jaswal's ring-class theorem is needed. This closes the missing sufficient CM control implication in §7.4, not KMT1 itself or its uniform nonvanishing.
+
 > **Subsequent audit:** [normalized regulator theorem](../theory-heat-kurihara-normalized-regulator.md) proves the corrected local selection lemma's normalized nonvanishing and identifies it with the KMT2 Tate regulator (with precise index factors). It does not prove KMT2. The sign in the proposed lifted MT2_comp versus KMT2 must be reconciled in a common modular-symbol normalization.
 
 Дата: 2026-12-09. Ветка research/birch-swinnerton-dyer, папка bsd/missing-lemma/.
