@@ -1852,6 +1852,96 @@ DC 30/30, FC 15/15).
   - Mathematically the step is true.
 - **Q6-2:** WW-5 carries over to d = 5 without changes. H is a product of S_U, since all reflections are transpositions because d is prime. Linearity in e3 holds since its weight is 3 and 2·3 > 5. K_Z = deg A + deg B − Σw_Z is accounted for.
 
+## Yang–Mills PHYS-1..6 (PHYSICS-PROOFS.md, research/yang-mills 2776d9a), review 2026-12-09
+
+**Verdict: all six are CORRECT as stated. None of them proves (BP), (IR) or a mass gap on R⁴, and the text says so honestly.**
+
+- **PHYS-1 (scale lemma): correct.** It is the contrapositive bookkeeping of Step 3 of Theorem 3, which was already checked.
+  - m_* = κ/r ≤ M_F. If r < c₁/M_F, then the min in κ is the second term, which gives C ≥ 1/(e² z r M_F).
+  - Positivity G_F(t₀) > 0 for Sussman's limit is taken from the renormalization condition and was not checked by me.
+  - Replacing t₀ by a "nearby admissible" value requires continuity of G_F, or simply choose t₀ from the admissible set.
+- **PHYS-2 (twist eaters): correct, classical.**
+  - The quaternion computation PQ + QP = 2(p₀q₀ − p·q) + 2(p₀q + q₀p) and the case analysis are correct.
+  - Ad_{iσ3} = diag(−1,−1,1) and Ad_{iσ1} = diag(1,−1,−1). Every colour component is antiperiodic in at least one direction ⇒ −Δ ≥ (π/L)². The Weitzenböck formula with constant-Ad boundary conditions is valid.
+  - Precision: for flux 1 the gauge group is that of the nontrivial SO(3) bundle; "isotropy = centre" refers to SU(2)-lifts.
+- **PHYS-3 (GZ as Bakry–Émery): correct.**
+  - Symmetry of M(A) on d·A = 0 checked by hand: the difference is tr((∂·A)[c₁,c₂]).
+  - D²(−log det) = tr((M⁻¹K)²) = ‖X‖²_HS.
+  - Horizon blow-up: ⟨w,Xw⟩ = ⟨v,Kv⟩/⟨v,M_n v⟩ for w = M^{1/2}v/‖·‖.
+  - Brascamp–Lieb/BE on a convex domain is standard.
+  - The authors themselves state that a pointwise bound is false. Novelty is only in the formulation.
+- **PHYS-4 (RP with twist): correct.** The twisted plaquettes are (3,4)-plaquettes and are Θ-invariant, while the crossing plaquettes (1,ν) have b = +1. The negative coefficients enter only non-crossing terms, absorbed into F/ΘF and the plane weight. The rest is Osterwalder–Seiler.
+- **PHYS-5 (uniform decay ⇒ gap): correct.**
+  - At fixed j: ∫x^{n/2}dν ≤ K e^{−mna} for all even n ⇒ supp ν ⊂ [0, e^{−2ma}]. The prefactor K_j(F) drops out exactly.
+  - The x = 1 part equals the product of the means, by (D) as n → ∞.
+  - Limit bound on a dense admissible set ⇒ ν_F((0,m)) = 0.
+  - It needs (L) together with continuum time-translation invariance for OS reconstruction. That is a standard part of (L), worth stating explicitly.
+- **PHYS-6 (Gaussian BP with twist): correct.** Constants checked by hand:
+  - Spectral bound: 4sin²(πa/2L)/a² ≥ 4/L².
+  - Partition of unity: the true number of blocks changing across a link is ≤ 6 ≤ 8; 2·8·2·4 = 128, 128/ℓ² · L²/4 = 32L²/ℓ².
+  - Lions' lemma.
+  - Chaos step: I − Π^{⊗n} ≥ n⁻¹Σ(I−Π)_i.
+  - Part (b): Dirichlet bound 4/(n+1)²a⁻², at most 4 blocks per link.
+  - **Numerical check with my own code** (`proofs-review/ym_phys6_check.py`, scalar component, lattices up to 16×8×2×2 and 12×12×3×3, ℓ = 4a):
+    - twisted: best constant 0.28 (N=2) and 0.33 (N=3), independent of T and S. This is below the bound 2 + 32(L/ℓ)² = 10/20.
+    - untwisted: the ratio for the test functional from (b) grows like S² (0.26, 0.44, 0.71, 1.49 at S = 8, 12, 16, 24).
+  - Caveat for (b): "zero modes removed" makes the coordinates linearly constrained, and then conditioning on B^c is not the precision block Q_BB. It is cleaner to take a small mass m₀ → 0 or a functional orthogonal to constants. The test functional F = ⟨Qu,a⟩ itself is orthogonal to constants, and my numerical check runs without a mass.
+- **Overall:** all six are standard or classical facts and correct reformulations. The only candidates for formulation novelty are PHYS-3 and the PHYS-6 application, and in both the authors honestly flag prior art as open. No progress on the gap itself: (D) on the slab for the interacting measure remains open (the RG part of T2F).
+
+## Yang–Mills QM-0..QM-4 (HAMILTONIAN-QM-PROOFS.md, research/yang-mills a1e8c49), review 2026-12-09
+
+**Verdict: CORRECT.** All are standard or folklore (RK/stochastic form, Knabe), honestly labelled. No progress on the gap: (LBP_n) at n ≳ 3000/γ for all boundary conditions, uniformly in a, is open.
+
+- **QM-0:** correct (standard commutation of heat baths). *Precision:* adjacency *contains* the non-commutation graph; it is not "exactly" that graph.
+- **QM-1:** correct.
+  - Π_B g = g − ρ_B^{1/2}(ξ′)∫ρ_B^{1/2}g dν/Z_B is local on B∪∂B.
+  - Uniqueness of the ground state: f is measurable w.r.t. σ(U_{B^c}) for every B, under a measure equivalent to the product measure ⇒ measurable w.r.t. σ of the intersection ⇒ f is constant.
+  - (4) is exactly the definition of (BP).
+- **QM-2:** correct.
+  - The diagonal cancels.
+  - Non-neighbour pairs: commuting projections are ≥ 0.
+  - Neighbour pairs: {P,Q} ≥ −(P+Q) and the symmetry of 𝒩.
+  - N ≥ n+r > 2r gives a unique representative of y−x.
+  - Frustration-freeness is not even needed for the inequality.
+  - **Own numerical check** (`proofs-review/ym_qm2_check.py`): the *operator* inequality H² − (γ_n−θ_n)H ≥ 0 holds for random local projectors (rings of 9 qubits, 3-site, n = 3..6, 48 cases): min eigenvalue −9e−15, i.e. 0.
+- **QM-3:** θ_n reproduced: 2501.9/n (n=10), 2946.4/n (n=100), 2994.6/n (n=1000); for 𝒩₁, 215.8/n. The bound ≤ 3000/n is Σ‖v‖₁ = 4·125·6 = 3000.
+  - The identification of γ_n via fibres is correct: E_{Q_w}E_B = E_BE_{Q_w} = E_{Q_w} for B ⊂ Q_w, and the kernel on a fibre is the constants.
+  - The final "mass gap in a.e. pure phase" is conditional on Theorem 3 + Theorem A, both checked earlier.
+- **QM-4:** trivial contrapositive. **QM-5/6:** literature remarks, no claims.
+
+## ML-10: algebraic cycle S₁ for v on X_{5/3} (missing-lemma/cycle, main 99e4c62), review 2026-12-09
+
+**Verdict: CORRECT. Modulo one finite numerical step (below), V(X_{5/3}) contains a nonzero algebraic class.** Hence the Hodge conjecture holds for the Hodge class in V on Σx⁶ = 10Πx.
+
+1. **Exact identities: confirmed with my own code** (`proofs-review/ml10_S1_check.py`, sympy, from the table in CYCLE-FOUND.md): Σuᵢ = 1 and Πuᵢ = 10⁻⁶ hold identically. The rank of d log u is 2, so S₁ is a surface.
+2. **T is a cycle and h²·T = 0: correct.**
+   - At r = 0.1: |1−s|² ≥ 0.36 > 4c/r⁴ = 0.04, so the roots do not collide.
+   - T lies in the torus (all yᵢ ≠ 0), so it is disjoint from {x₀ = x₁ = 0}, which represents h².
+   - G acts freely on the torus part of X, so the intersection on X is |G|·(S₁·T).
+3. **H⁴(X,Q)^G = Qh² ⊕ V (rank 1 + 5): standard** (invariant Jacobian ring (Πx)^k, k = 0..4).
+   - Then [S̃₁]·T̃ = w·T̃ ≠ 0 ⇒ w ≠ 0.
+   - **Strengthening:** the claim "the V-component is exactly v" needs **no** numerics. V has Hodge numbers (1,1,1,1,1), so dim_C(V_C ∩ H^{2,2}) = 1, and the rational Hodge classes in V form a Q-space of dimension ≤ 1.
+   - So the rational algebraic w spans Hdg(V), and v (if it is a Hodge class, as found numerically) is proportional to w.
+   - Galois conjugates play no role: w is rational.
+4. **Intersection index: recomputed by my own method, not random Newton starts** (`ml10_S1_check.py`, `ml10_completeness.py`).
+   - The uᵢ are monomials in the units f = (t, t−1, t−τ, τ, τ−1). So |u_k| = r (k ∈ I) is a **linear** system in log|f| ∈ R⁵ and gives a line ℓ(s).
+   - A point of the line is realisable iff the triangles (|t|,|t−1|,1) and (|τ|,|τ−1|,1) exist and |t−τ| equals one of the two values.
+   - This reduces S₁ ∩ T to the roots of two functions of one variable, g_±(s).
+   - Results:
+     - For all 30 choices (i₀,i₅) and r = 0.08, 0.1, 0.13 there are exactly 2 roots (a conjugate pair of points). The small-root condition holds for exactly one pair. Both points have the same local sign, so the sum is **±2 in the parameter plane** (= ±2/deg on the image).
+     - **The branch's ±1 is reproduced**, with the two parameter points having the same image.
+   - The local signs are det[T_S (complex orientation), i·e_k] in coordinates w = log u_I. Transversality: det ≠ 0.
+5. **Closure of S₁:** no extra points in the torus. The order vectors of u along all 10 boundary divisors of M̄_{0,5} are nonzero, and no two are negatively proportional (checked). So no boundary stratum maps into Z°, and S̄₁ ∩ Z° = image of M_{0,5}.
+
+**What remains not fully rigorous.** In the 1-D problem the realisability interval is **compact and explicit** for most (i₀,i₅), e.g. (0,2): s ∈ [−1.63, 1.63].
+- The roots were found by a scan with step 4·10⁻⁷ (8·10⁶ points): 2 sign changes, and no near-zero minima of |g| without a sign change.
+- For a fully rigorous proof, one interval computation (mpmath.iv) on this one segment for one choice of (i₀,i₅) is enough. The 30 choices are only for control.
+- This is a finite, elementary step. It is much stronger than "random Newton starts".
+
+**Not checked / not needed:**
+- "S₁ exists only at ψ = 5/3": the branch checks this only at sample values of c. The conclusion does not need it.
+- Literature: a quick search found no such cycle. Prior art for the explicit cycle is not established. The arithmetic (DPVZ Asai) and the 1/π² link (Almkvist–Guillera) are known; the cycle itself is apparently new.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -1861,6 +1951,9 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-09: ML-10 cycle S1 at psi=5/3 CORRECT (exact identities, index +-2 in parameter plane by own reduction to a 1-D problem, closure without boundary points in the torus); V-component proportional to v automatically (h^{2,2}(V)=1). Missing: one interval computation on a compact segment.
+- 2026-12-09: YM QM-0..4 (a1e8c49) CORRECT, standard (Knabe/RK); theta_n and the operator inequality checked (ym_qm2_check.py).
+- 2026-12-09: YM PHYS-1..6 (2776d9a) all CORRECT, standard/classical; PHYS-6 checked numerically (ym_phys6_check.py); caveat PHYS-6(b) zero-mode conditioning. No progress on the gap.
 - 2026-12-09: quintic6 Q6-1/Q6-2 CORRECT; own recount of PFT 912 + LV 1872 (quintic6_check.py, lv_d5_own.py); fix citation for HC on A^N (Hdg=Lef, Murty/Milne instead of Moonen-Zarhin). Quintic sixfolds 9904/9904.
 - 2026-12-09: WW-11 (CR, last component) CORRECT; own run S-prime 16/16 FP, control 0/16; text fix (iff -> only =>) in step 1. Sextic sixfolds 771/771.
 - 2026-12-09: paper5 guillera-hodge: numerics and Euler factors confirmed (23/41); DPVZ Table 2.10/5.2 refined (#13 Q(√129)); GGKP only through the abstract (App. A and 1/π² not verified); novelty: soften "exactly" and "explicit".
