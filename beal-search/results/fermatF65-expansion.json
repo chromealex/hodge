@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": 29160,
+  "normalizedChecks": 29160,
+  "scope": "corrected row scaling by w1^(-beta1)*w2^(-beta2); finite binomial expansion on nonnegative shifted x; local units"
+}
