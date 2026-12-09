@@ -1,0 +1,7 @@
+0 1296*theta**4
+1 -4*(648*theta**4 + 2592*theta**3 + 2358*theta**2 + 1062*theta + 217)
+2 -9*(144*theta**4 - 1728*theta**3 - 3744*theta**2 - 2672*theta - 801)
+3 2*(2592*theta**4 + 5184*theta**3 - 8712*theta**2 - 11304*theta - 4667)
+4 -9*(144*theta**4 + 2304*theta**3 + 2304*theta**2 + 944*theta - 1)
+5 -4*(648*theta**4 - 1530*theta**2 - 1530*theta - 431)
+6 1296*(theta + 1)**4
