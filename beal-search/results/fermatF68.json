@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "periodChecks": 1610,
+  "dyadicChecks": 1610,
+  "stress": 88,
+  "endpoints": 1330,
+  "distinct": 720,
+  "scope": "exact integer AGM lower iterates and reciprocal inequalities; not L-values, modular degrees or analytic proof"
+}
