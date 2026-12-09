@@ -21,7 +21,7 @@ We add the previously unused type (1,2) cubic factorization at l=23,89,263, wher
 The new type-(1,2) sets:
  l=23: j4 {2,3,5,6,8,9}, j10 {2,5,6,9};
  l=89: j4 {2,3,5,6,8,9}, j10 all F11;
- l=263: j4 F11 except 0, j10 F11 except 1,10.
+ l=263: j4 F11 except 0, j10 all F11.
 These sharpen the original ordinary prime filters. Exact results using original primes 7,13,17,19,23,67,199,1123, and also using the strengthened sets, are the same:
  level1350: all 22 rational forms excluded for both j;
  level10800: 96 of 100 rational forms excluded for both j, four survive for j=4 only.
@@ -30,7 +30,7 @@ The surviving models in Cremona notation are
  10800o1 [0,0,0,-750,-8125],
  10800ba1 [0,0,0,-270,1755],
  10800bb1 [0,0,0,-30,-65].
-Their traces are computed in verifyAR81.mjs. No nonrational form or prime of a nonrational coefficient field is certified by this run. The newspace dimensions 26 and152 of AR67 leave dimensions 4 and52 outside the rational part. Do not equate 118 rational exclusions with exclusion of 118 arbitrary eigenforms of any coefficient field.
+Their traces are computed in verifyAR81.mjs. The extra type-(1,2) sets were independently reproduced in Python for both coefficient charts. No nonrational form or prime of a nonrational coefficient field is certified by this run. The newspace dimensions 26 and152 of AR67 leave dimensions 4 and52 outside the rational part. Do not equate 118 rational exclusions with exclusion of 118 arbitrary eigenforms of any coefficient field.
 
 ## 2. Persistent imprimitive projective class
 
