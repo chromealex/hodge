@@ -127,6 +127,8 @@ The current tree contains 166 theory notes. This initial pass collects 16 select
 
 | HEAT-045 | Transfer of mod-p nonvanishing methods (Ono-Skinner, Bruinier, Vatsal/Cornut, Finis/Hida, Michel-Venkatesh) to the Jaswal quaternion sums: all-or-nothing lemma in q; precise rank-2 break | Analysis, no new theorem. The lemma is an immediate consequence of Thms 1.1(i)+8.2. |
 
+| HEAT-046 | Integral form of the C_(34,p)=1/2 identity: (34/q)S_q = -N_q j_q^2 modulo the whole odd prime-to-N_q part of (q-1)/2, verified for all 4753 q<=1e5, including prime powers up to 3^7, 5^5, 7^4 and the primes 3, 17 | Numerical conjecture, no proof. Equivalent per prime to C_(34,p)=1/2, so no easier than finiteness of Sha. |
+
 ## Collected proof arguments
 
 The following are complete selected argument sections from the source notes, not just theorem summaries. References and assumptions outside a selected section remain available at the immutable source link. Historical statements about source checks or experiments refer to the original stages, not a new verification today.
@@ -5184,3 +5186,17 @@ Changed files: this note, heat-tame-kernel-addition-check.mjs, ORIGINAL-PROOFS.m
 
 
 Integration note: while this derivation was being prepared, the branch advanced to 495a369f6fe124eab347e43674a150eedaaefbc2 (parallel rank-two global-objects audit and full-modulus census). Its files and register entries are preserved. The parallel census is reported there, not independently rerun in this stage. No claim is made that our addition law proves its target (T).
+
+---
+
+## HEAT-046. Integral form of the identity behind C_(34,p)=1/2
+
+**Status:** Conjecture with strong numerical support. No proof. No priority claimed beyond noting that Jaswal works mod p only.
+
+**Origin:** [theory-heat-c34-integral-identity.md](theory-heat-c34-integral-identity.md); script [heat-c34-integral-identity-check.mjs](heat-c34-integral-identity-check.mjs).
+
+- With j_q defined by dividing by a composite m (Psi_m), the identity (34/q)S_q = -N_q j_q^2 holds mod m = (odd part of (q-1)/2 prime to N_q) for all 4753 primes q<=1e5, with 0 failures. The quaternion element lies in I^2 mod m.
+- Prime powers 3^2..3^7, 5^2..5^5, 7^2..7^4, 11^3, 13^3, 17^2, 19^3 and squares of many primes occur. This is not implied by the prime case, unlike the squarefree case (CRT).
+- The identity also holds at p=3 and at the bad prime p=17, both outside Jaswal's hypotheses.
+- Meaning: the tame scalar behaves like the reduction of a single rational number (1/2), as Tan's conjecture predicts. Proving the identity for all q would give Sha(E34)[p]=0 for all good p>=5. So it is a sharper reformulation, not an easier problem.
+- A reachable sub-goal: extend Jaswal Thm 1.1(i) (q-independence) to (Z/p^k)[G].
