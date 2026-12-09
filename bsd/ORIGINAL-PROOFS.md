@@ -6683,3 +6683,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## Faithful Weber component via Rubin–Gras and optimal residue test
 
 **Status:** good split p only; explicit Weber subgroup identified after p-localization with odd elliptic units; componentwise class-group length identity via published Rubin theorem. Three actual previous fixtures replayed, exact faithful length one. Chebotarev optimality for fixed p; no uniform length/rank bound or new primary closure. Standard ingredients known; novelty of specialized comparison not established. [Proof and handoff](theory-heat-weber-faithful-component.md).
+
+
+---
+
+## Higher division-field class quotient and local Weber obstruction
+
+**Status:** uniform in k for each good split p, with explicit point-local condition; all-level twisted class quotient splits abstractly into compulsory cyclic factor plus Sha[p^k] when t_p=0. Exact local witnesses 5,13,29,61 PASS; inherited primary certificates imply all-level cyclic quotients there, no new prime closed. Virtual-unit reflection shows primitive global character units can be locally p-th powers even when point localization is onto. Known level-one relation in De–Majumdar–Mondal; other ingredients classical, specialized higher-level deduction priority unverified. No uniform bound across p. [Proof and handoff](theory-heat-weber-higher-class-quotient.md).
