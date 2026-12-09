@@ -1,0 +1,4 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+c= [1, 4, 0, 2] w= [0, 3, 3] twist,E0 (degL,ord): [[(13, 2)], [(14, 0), (14, 1)]]
+c= [3, 4, 0, 3] w= [2, 1, 4] twist,E0 (degL,ord): [[(16, 2)], [(16, 3)]]
+c= [3, 4, 1, 2] w= [1, 1, 3] twist,E0 (degL,ord): [[(16, 2), (16, 1)], [(16, 0), (16, 1)]]
