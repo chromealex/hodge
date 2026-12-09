@@ -10,9 +10,9 @@
 
 | Ветка | Файл | Проверенная версия |
 |---|---|---|
-| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
-| research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
-| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
+| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
+| research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
+| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
 | main (Ходж) | — | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
 
 ---
@@ -1985,6 +1985,15 @@ DC 30/30, FC 15/15).
 
 **Not recomputed:** the sieve counts themselves (22/22 at 1350, 96/100 at 10800), and the additional type-(1,2) sets at l = 23, 89, 263. The nonrational forms (dimensions 4 and 52) are honestly marked as untested.
 
+## Scheduled pass 21:10 (2026-12-09): Beal c925ea0, BSD 19a5a4f, YM dec0462 — triage
+
+- **Beal AR82–AR88**, all of them necessary conditions or barriers with no claim of a closure. Quick checks with my own code (`proofs-review/beal_ar83_ar88_check.py`):
+  - **AR88:** h(Q(5^{1/3}, √−3)) = 1, bnfcertify = 1. ✓
+  - **AR83:** projective orders of Frob₇ and Frob₂₃ on E*[11] are 12 and 5. ✓ (a₇ = −1, a₂₃ = −8.) By Dickson, order 12 excludes Borel (orders | 10 or 11), split Cartan (| 10 or 2) and exceptional groups (≤ 5); order 5 excludes nonsplit Cartan (| 12 or 2). So the image contains SL₂, and with det = cyclotomic it is GL₂(F₁₁). ✓
+  - AR84–87: densities and the genus-5 descent not recomputed; queued.
+- **BSD:** Weber/bad-17 series (12 entries) and BSD-STRING-01..20, all labelled reductions and obstructions. Queued.
+- **YM** (872ba8e → dec0462): about 10 new sections (gauge orbit, flat orbit, cube seed obstruction, complex-coupling transport, wrapping, seam); all negative/limiting by their own labels. QM-0..4, QM-10, PHYS-1..6 were checked separately (see above). The rest is queued.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -1994,6 +2003,7 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-09 21:10 (scheduled): Beal c925ea0 — AR88 h=1 certified, AR83 GL2(F11) image confirmed; BSD 19a5a4f and YM dec0462 triage, queue extended.
 - 2026-12-10: Beal AR81 §2-3 CORRECT (identities, nonprimitive solution, 4 twists of E* conductor 5400; beal_ar81_check.py); sieve counts not recomputed.
 - 2026-12-10: YM QM-10 CORRECT (ordered limit; 8/n^2 confirmed, own constants and projections ym_qm10_check.py).
 - 2026-12-09: ML-10 completeness of S1∩T CLOSED by exact count (Laurent polynomials in q, sympy real_roots): 2 roots for all 30 tori. The cycle for v at psi=5/3 is proved.
