@@ -1969,6 +1969,22 @@ DC 30/30, FC 15/15).
   - Neumann Poincaré on a cube of side 1/n has constant 1/(π²n²). φ = sin² is C¹ at 0 and 1, so F ∈ H¹.
 - **Significance:** this is a negative, technical result. It shows that the QM-9 witnesses alone do not give a local gap uniform in β. It does not touch the physical regime.
 
+## Beal AR81 (feature/beal-search 21b4a24, 9d4417c): persistent imprimitive class, correction to AR69, review 2026-12-10
+
+**Verdict: §2–3 CORRECT.** The barrier is real: the AR69 sieve cannot give "4 zeros" at level 10800, j=4.
+
+**Own check** `proofs-review/beal_ar81_check.py` (PARI):
+- (X−2)³ = −3ε in Q(5^{1/3}), with ε = 1−4X+2X²; N(X−2) = −3.
+- The d=25 identity X² − 5/2 = −(81/250)ε⁴(X/(X−2))¹¹ holds exactly.
+- (A,Z,B) = (2·3⁷, 3⁷, −9) is an exact (nonprimitive, B < 0) solution of A³+B¹¹ = 5Z³.
+- E(2,1,5) = E*: y² = x³−30x+65, of conductor **5400**.
+- The four survivors 10800n1/o1/ba1/bb1 are **exactly** the twists of E* by 15, −5, 3, −1. All have conductor 10800, and |a_l| matches E* for all 7 ≤ l < 3000.
+- Traces of the fourth power with det 1 mod 11: t ∈ {4,7} → 7, t ∈ {1,10} → 10, never 2. ord₅(67) = 4, and 67 ≡ 1 mod 3 and mod 11. §3 is confirmed.
+
+**Logic.** The AR68/69 filters are invariant under projective scaling and admit both signs. A rational pair with denominators supported on {2,3,5}, a unit at all other l, with factor ε⁴·(11-th power), passes all of them at every good l. So the four twists necessarily survive. This is a correct and useful correction (negative result).
+
+**Not recomputed:** the sieve counts themselves (22/22 at 1350, 96/100 at 10800), and the additional type-(1,2) sets at l = 23, 89, 263. The nonrational forms (dimensions 4 and 52) are honestly marked as untested.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -1978,6 +1994,7 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-10: Beal AR81 §2-3 CORRECT (identities, nonprimitive solution, 4 twists of E* conductor 5400; beal_ar81_check.py); sieve counts not recomputed.
 - 2026-12-10: YM QM-10 CORRECT (ordered limit; 8/n^2 confirmed, own constants and projections ym_qm10_check.py).
 - 2026-12-09: ML-10 completeness of S1∩T CLOSED by exact count (Laurent polynomials in q, sympy real_roots): 2 roots for all 30 tori. The cycle for v at psi=5/3 is proved.
 - 2026-12-09: ML-10 cycle S1 at psi=5/3 CORRECT (exact identities, index +-2 in parameter plane by own reduction to a 1-D problem, closure without boundary points in the torus); V-component proportional to v automatically (h^{2,2}(V)=1). Missing: one interval computation on a compact segment.
