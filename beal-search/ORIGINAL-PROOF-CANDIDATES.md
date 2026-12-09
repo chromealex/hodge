@@ -3011,3 +3011,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR53 — Folded finite-log support bound and local-equation barrier
 
 **Status: PRIORITY UNRESOLVED.** CRT and rational numerator root bound extend forced mixed ramification to q<pr*((p-2)*(r-2)+1)/2 for q not dividing AC. Exact constant coefficient equals ordinary local qth-power condition; all residue ratios compatible with a q-adic solution. Classical finite log and elementary root bound credited. No global exclusion or Beal proof. See PROOF-AR53.md.
+
+
+## Candidate AR54 — Degree-pr mixed virtual-unit regulator certificate
+
+**Status: PRIORITY UNRESOLVED.** Explicit mixed gamma, commuting norm projections, degree-pr simultaneous local defect/unit-image test and specific mixed ideal-class obstruction, with full mixed class representation over L on nonmembership. Classical virtual-unit exact sequence and Dirichlet theorem credited. Conditional candidate test only; no actual class groups computed, no signature excluded, no Beal proof. See PROOF-AR54.md.
