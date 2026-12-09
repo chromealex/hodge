@@ -6886,3 +6886,9 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-ARITH-23 — supersingular Frobenius blocks and exact differential order
 
 **Status:** unconditional curve-ring lemma at inert p>=7: delta^p divisible by p, B=delta^p/p modulo p satisfies B(f^p g)=f^p B(g)-(delta f)^p g. Integral ordinary divided powers delta^(pl)/(pl)! reduce to (-1)^l B^l/l!, whose algebraic differential order is exactly pl for 1<=l<p. Thus a bounded-order ordinary differential operator cannot replace these blocks on all functions. No identification with the regularized Kronecker coefficients W_l(p), no uniform noncancellation theorem. Actual exact curve-ring replay PASS (656/656 at eight primes). Classical restricted Lie background, specialized priority unverified; direct Jaswal PDF unavailable this turn. No actual critical values or new Sha closures. [Proof and handoff](theory-arith-23-frobenius-operator.md).
+
+---
+
+## BSD-ARITH-24 — actual torsion poles and Frobenius components
+
+**Status:** actual Jaswal Section 6.2 rational input F(T) has exactly 2048 simple poles at every good odd prime, with all p Frobenius-basis components nonzero in T=x^(-2); no direct cancellation to a p-th power. Every consecutive block of 2048 fixed torsion moments contains a unit by Vandermonde. Actual E34 finite-field computation at p=271 enumerates 18496 torsion points, 8192 primitive points, 2048 unit orbits, 555008 nonzero component numerator factors, and 16 nonzero raw moment residues. No actual critical V_j or W_l computed, no new Sha closure. Later Teichmuller projection and ell_j may still cancel; no uniform arithmetic nonvanishing. Source rational input is prior art, specialized deductions priority unverified. [Proof and handoff](theory-arith-24-torsion-poles-frobenius.md).
