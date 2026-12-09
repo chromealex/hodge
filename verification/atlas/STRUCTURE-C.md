@@ -25,6 +25,8 @@ Coverage for each component, on the whole of Phi_T:
 | A beyond base ∪ FQ | **0 classes** (J, Q and PPP are subsumed here) |
 | total gap | **432 classes in 5 new components** |
 
+**Recount at 2f6ce39 (QP3, QZ):** 55092 of 55428 covered, 118/123 full. Open 336: dim 4 (Dwork + three x^3y^3) 96 (was 192); the others unchanged (144, 16, 32, 48). Own argument needed: 4 components, 96 + 96 + 32 + 48 = 272 classes.
+
 The five components that are not full (all new, none in the catalog; monomials written as exponent strings):
 
 | dim | \|P\| | gap | T | relation |
