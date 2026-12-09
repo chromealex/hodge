@@ -1,0 +1,7 @@
+# HANDOFF-AR32
+
+Base 722bbeca3fb490346bb44df894494ceaad403869. A^p+B^q=2^r, distinct odd prime labels, p|r. Exact split U-A=V^q, Q=W^q if p not dividing B; otherwise U-A=p^(q-1)V^q, Q=p W^q, B=p V W, p not dividing W; primes of W are 1 mod 2p. For p<q unramified case impossible by B=V^p mod U and both <U, then binomial contradiction. Thus p<q,p|r forces p|B and at least two primes in B. For p>q unramified, variable gap V^q handled by homogeneous truncated root J(U,V), CB=J mod U^k; U>S^q forces equality. Nonzero G(t)=C^q F(t)-P(t)^q has rational root U/V^q in lowest terms; strip zero powers, numerator U divides first nonzero coefficient. Bound U<=max(S^q,2^v2(H(0))) independent of V, fixed p,q. Exhausted finite unramified candidates for labels <=13. Ramified case and p not dividing r remain open; no unrestricted signature exclusion or Beal proof. Candidate dossier updated PRIORITY UNRESOLVED, actual limited literature search, no independent review. Mac BNF untouched.
+
+Connector exact BigInt verifier: {"status":"PASS","factors":600,"ramified":99,"unramified":501,"smallExclusion":118,"pairs":10,"coefficients":18,"formalChecks":28,"modular":75,"bounded":14187,"hits":0,"maxS":56,"rootNumeratorChecks":10}. No separate Node/CAS. Reproduce node beal-search/verifyAR32.mjs.
+
+Next AR33: investigate ramified branch p|B without pretending the gap is a qth power; alternatively eliminate p|r requirement. Focus on an actual global mechanism, not growing finite label coverage.
