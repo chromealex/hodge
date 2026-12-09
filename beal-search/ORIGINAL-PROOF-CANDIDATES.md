@@ -2991,3 +2991,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR49 — Mixed rectangle Kummer module and four-field character reduction
 
 **Status: PRIORITY UNRESOLVED.** Exact cross-factor identity, sufficient mixed nonpower criterion, character inclusion-exclusion, and unit-generated barrier in PROOF-AR49.md. No unrestricted signature exclusion or Beal proof. Classical inputs credited.
+
+
+## Candidate AR50 — Exact mixed wild depth and leading residue rank
+
+**Status: PRIORITY UNRESOLVED.** Application of classical Kummer depth to actual AR49 rectangles: shallow q|AC implies mixed injection without size bound, explicit conductor and one-break degree q^ord_(pr)(q) local subextension. Deep case splits; local equation compatible with shallow case. No general exclusion or Beal proof. See PROOF-AR50.md.
