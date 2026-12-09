@@ -16,11 +16,13 @@ The Hodge numbers also match through Jac(alpha beta - R) = Jac(R). By the Lefsch
 
 | family | persistent | covered |
 |---|---|---|
-| Dwork pencil sum x^6 - 6t prod x | 1170 | **1170** |
-| Fermat + s0 x4^3x5^3 + s1 prod | 672 | 96 (all 672 by explicit cycles) |
+| Dwork pencil sum x^6 - 6t prod x | 1170 | **1080** (the 90 of type (1,1,3,3,5,5) by family I) |
+| Fermat + s0 x4^3x5^3 + s1 prod | 672 | 0 (all 672 by explicit cycles) |
 | Fermat + s1 U^2 + s2 V^2 + s3 UV | 540 | **360**; the other 180 by explicit cycles (I3, C3: 108, three_param_roles.py: 72), so **540/540** |
-| families of symmetric_families.py with persistent classes | 221 | 10 fully covered |
+| families of symmetric_families.py with persistent classes | 221 | 6 fully covered |
 
-**Consequence for the main theorem.** All 1170 persistent classes of the Dwork pencil are covered. This gives a second proof of the Hodge conjecture for the very general member, independent of Villaflor's cycle-class formula: Taylor persistence criterion plus Lefschetz (1,1). It even gives algebraicity of all 1170 persistent classes on **every** smooth member, not only the very general one. Extra Hodge classes of special members are not covered.
+**Sign correction (found by the paper thread).** The swap x_i <-> x_j acts on Omega by -1. So for a_i = a_j the residue class is anti-invariant and its G-average vanishes; twisted swaps give the same sign. A pair slot therefore needs a_i = a_j mod 3 **and** a_i != a_j. The first version counted a_i = a_j too, and overstated Dwork (1170 instead of 1080) and the 2-parameter family (96 instead of 0).
+
+**Consequence for the main theorem.** 1080 of the 1170 Dwork classes come from the quotient and Lefschetz (1,1), on every smooth member. The remaining 90, of type (1,1,3,3,5,5), come from family I. The paper uses this hybrid.
 
 **Status:** the argument above is written out for the Dwork pencil in paper/ (paper thread). For the other families it is the same argument with mu_3 single slots. Separation uses only automorphisms of X_s: the torus elements fixing all monomials, plus the slot swaps. Specialist review is still needed. The coverage numbers are exact combinatorics.

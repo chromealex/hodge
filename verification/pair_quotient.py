@@ -46,7 +46,11 @@ def covered(defo):
     L = _subgroup(defo)
 
     def ok(a, sl):
-        return (a[sl[0]] - a[sl[1]]) % 3 == 0 if len(sl) == 2 else a[sl[0]] == 3
+        # pair: a_i = a_j mod 3 but a_i != a_j. The swap acts on Omega by -1, so for a_i = a_j
+        # the class is anti-invariant and its G-average vanishes (twisted swaps give the same sign).
+        if len(sl) == 2:
+            return (a[sl[0]] - a[sl[1]]) % 3 == 0 and a[sl[0]] != a[sl[1]]
+        return a[sl[0]] == 3
 
     def swap(a, sl):
         if len(sl) == 1:
