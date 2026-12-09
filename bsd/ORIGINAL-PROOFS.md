@@ -6850,3 +6850,9 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-17 — modular Jacobian identity and triangle obstruction
 
 **Status:** excludes the dominant distinct-quadratic-pencil triangle. Six singular marked conics give F=M H² and holomorphic volume trace forces homogeneous net Jacobian J=lambda H. The two modular infinity points must be basepoints; their joining line has multiplicity two in F. A marked double line contradicts J's multiplicity; two simple occurrences force the standard Cremona net, incompatible with the six target lines having no triple intersection. Exact SymPy identities PASS (4/4), preceding STRING-16 identities and Hessian independently replayed. Only the path remains at degree ≤2 in the dominant x-only ansatz. Standard Cremona geometry prior art; specialized priority unverified, no successful correspondence or Sha closure. [Proof and handoff](theory-string-17-triangle-jacobian-obstruction.md).
+
+---
+
+## BSD-STRING-18 — full path Jacobian and outer-basepoint obstruction
+
+**Status:** for a dominant distinct-pencil path, F=M H² of degrees 16,6,5 and the full homogeneous Jacobian including the modular derivative D=lambda H. Each of the two modular infinity points must belong to at least one of the two outer four-point base loci. If the opposite shared conic is nonzero at that point, the three incident outer chord lines must coincide with the three modular lines. Two exact SymPy identities and six local multiplicity cases PASS in the local runtime. The path is not closed; no nonzero correspondence or Sha closure. Standard trace/geometry inputs, specialized priority unverified. [Proof and handoff](theory-string-18-path-jacobian-obstruction.md).
