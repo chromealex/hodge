@@ -31,3 +31,10 @@ No statement of (B), or of any very-general Hodge-conjecture result for weighted
 - Flatness: Singular over F_109 (d=9, 26 values of t, 31 branches) and F_181 (d=15, 26 t, 26 branches): regular sequence, degree 27 / 75, saturated.
 - Villaflor at d=9: K = -1/9^7 from plane self-intersection 57; geometric lengths mod 73 and 109 match the formula, including nontrivial plane.triple = 9 and triple.triple' = 243.
 - Decision (user, 2026-12-08): no standalone note; write paper 2 once the two-parameter sextic family reaches 672/672, combined with these pencils.
+
+## Update (2026-12-09): two-parameter family complete, paper 2 drafted
+
+- The other line of work reached 672/672 for Fermat + s0 x4^3x5^3 + s1 prod (main 696ed78, verification/cubic_lines.py). Re-run here: cubic_lines.py total (672, 672); exact IFT determinant 324 c om.
+- Villaflor test extended to the new surface types (I-split limit, cubic-lines surfaces): paper2/check_villaflor_new.py, 25 more proper pairs, all agree (mod 109 and 157).
+- No literature found on Hodge classes or cycles for this two-parameter family; the searches above (Dwork, monomial deformations, Delsarte) cover it.
+- Draft: paper2/monomial-hodge.tex (+ PDF).
