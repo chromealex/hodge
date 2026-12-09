@@ -1,0 +1,32 @@
+# PROOF-AR53 — Folded finite-log root bound and local-equation barrier
+
+## Scope and theorem
+Use exactly AR49/AR52's hypotheses and notation, with q not dividing AC. Put N=pr, g=(p-2)(r-2), q=l*N+k, 1<=k<N. The AR52 conclusion (full global mixed rank d=(p-1)(r-1), mandatory ramification at every q prime) holds whenever 2*l-1<g. In particular it holds throughout max(p,r)<q<2N; for l=0 use AR52. For l>=1 the following is a new elementary bound on folded coefficients, uniform in every D in F_q*. It uses no search over A,B,C. It is not a nonexistence theorem for any Beal signature.
+
+## 1. Count of forbidden support coefficients
+Recall G in F_q[t]/(t^N-D), satisfying (1-t^q)G=a-b*t^q-L_q(t), and mixed splitting iff support(G) is contained in S={m mod N: p|m or r|m}. Here D=bar(A^p/C^r) is nonzero and L_q=sum_(j=1)^(q-1) t^j/j. Let I={m mod N: m not in S, m-k not in S}. Since k is prime to N, CRT gives exactly g=(p-2)(r-2) residues in I: modulo each prime exclude precisely 0 and k. In particular none is 0 or k. Represent these by 1<=m<N. If G has support in S then at each m in I the coefficient of (1-t^q)G vanishes, and neither a nor b contributes. Thus all of the following must vanish in F_q:
+ F_m(D)=sum_(j=0)^(l-1+indicator(m<k)) D^j/(m+jN).
+Indeed m+jN is in [1,q-1] precisely for these j; each contributes to coefficient m after reduction. For l>=1 all sums are nonempty.
+
+## 2. Rational numerator root bound
+For fixed D!=0 and integer h>=1 define the rational function over F_q
+ R_h(Z)=sum_(j=0)^(h-1) D^j/(Z+jN).
+Its numerator over common denominator product_(j=0)^(h-1)(Z+jN) is
+ P_h(Z)=sum_(j=0)^(h-1) D^j product_(i!=j)(Z+iN).
+It has degree <=h-1 and is not zero: evaluation at Z=-jN leaves exactly the nonzero term D^j product_(i!=j)((i-j)N), since N and all nonzero differences of indices are nonzero mod q. Here h<=l+1<=q. Thus at most h-1 distinct non-pole field elements can be zeros. All m in I with m<k correspond to h=l+1 and all m>k to h=l. Their denominators are nonzero by construction, and all m are distinct mod q since l>=1. Therefore at most l+(l-1)=2*l-1 of the g coefficients can vanish simultaneously, for any D. In particular at least g-(2*l-1) of these folded coefficients are nonzero when that number is positive. Each is incompatible with support(G) subset S. This proves the theorem, including D=1 (the singular normalized-factor case already justified in AR52). More quantitatively, each such coefficient requires a nonzero mixed G_m or G_(m-k); an individual mixed coefficient participates in at most two of these equations. Thus support size of the mixed part of G is at least ceil(max(0,g-2*l+1)/2). This is a support bound, not a local F_q rank bound: several Fourier terms can contribute to one residue direction.
+
+Since g is odd, the sufficient range is l<=(g-1)/2, equivalently q<N*(g+1)/2. For l=0 AR52 handles all primes q>max(p,r), including its exceptional (3,5,7). Examples of strict upper bounds: (3,5) 30; (3,7) 63; (5,7) 280; (5,11) 770; (7,11) 1771. No assertion for larger q from this bound.
+
+## 3. Exact constant coefficient and why it is not independent
+For D!=1 let j_m be the unique integer in [0,N-1] such that m+q*j_m is divisible by N. Multiplying the AR52 equation by (sum_(j=0)^(N-1)t^(q*j))/(1-D) gives
+ (1-D)*G_0 = a-b*D-K(D),
+ K(D)=sum_(m=1)^(q-1) D^((m+q*j_m)/N)/m.
+This is because the only constant terms from the multiplier sum times a or -b*t^q are a and -b*D. The formula is exact even when q>N. But G_0=0 is not a new independent condition on the original equation: for arbitrary q-adic unit bases A,C with D!=1, define the actual factor defects in their unramified radical completion. Their sum is delta(C^r-A^p), by the factorization and multiplicativity, and also N*G_0, by the root sum. For a rational q-unit u the defect equals (u^(q-1)-1)/q mod q, since arithmetic Frobenius fixes u. Thus
+ N*G_0 = FermatQuotient_q(C^r-A^p).
+Consequently a-b*D=K(D) is equivalent to C^r-A^p being a qth power in Q_q (unit case). It must not be counted as a second independent necessary condition. For D=1 and valuation of C^r-A^p a positive multiple of q, the same root-sum argument with normalized defects gives N*G_0=FermatQuotient_q((C^r-A^p)/q^valuation). Again zero is equivalent to the local qth-power criterion on the unit part, provided the valuation is a multiple of q. In the singular case the value at the exceptional root is not determined by the multiplied identity alone, so normalizing G_0=0 cannot by itself prove a necessary valuation condition.
+
+## 4. Explicit local realization for every D
+Fix distinct primes p,r,q as above, and any D in F_q*. There exist nonzero residue values A0,C0 with A0^p/C0^r=D: choose integers u,v with p*u-r*v=1 and use A0=D^u,C0=D^v. Choose a q-adic unit lift A. If D!=1 choose a q-adic unit B reducing to C0^r-A0^p, so B^q has that reduction. If D=1 choose B=q^h for any h>=1. In either case C^r=A^p+B^q has a q-adic unit solution C reducing to C0 by the simple-root Hensel lemma (r!=q). Thus every D is compatible with the local equation, also with the folded support restriction and all implied ramification. This is not a construction of positive integer solutions. It proves that excluding D solely using this local equation and its logically implied local constraints is impossible. No assertion that all global class fields or additional cross-prime conditions are compatible.
+
+## 5. Status / next
+The finite logarithm (Mirimanoff polynomial up to sign) is classical. Related literature: Jae Moon Kim, Mirimanoff's polynomial, Bernoulli numbers and Fermat quotients, Kangweon-Kyungki Math. J. 3 (1995), 143–152, https://www.kkms.org/kkms/vol03_2/03201.pdf (search excerpts, introduction and congruences); Daniel Evans, Irrationality of finite logarithms in a congruence-class adele ring, arXiv:2607.27774 (abstract, not full text). Neither limited search nor elementary proof establishes novelty. The combined folded-support theorem and exact local-equation barrier are recorded PRIORITY UNRESOLVED; CRT and rational polynomial root bounds are standard. No unrestricted signature eliminated. No Beal proof. Next: seek global constraints beyond local q-adic necessary conditions, e.g. a class-group or regulator obstruction sensitive to the actual mixed factors; extending the finite-log range alone cannot contradict the local equation. The folded criterion for q>=N*(g+1)/2 remains open in general.
