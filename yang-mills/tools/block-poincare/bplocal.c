@@ -80,7 +80,7 @@ static void meas(double *o){ int x[4]; double E=0,S=0,F=0,W=0; int ne=0,nw=0; do
   // lowest Dirichlet-type profile in direction 0 and 1
   double pr=sin(M_PI*(x[0]-O0+0.5)/R)*sin(M_PI*(x[1]-O0+0.5)/R);
   for(int mu=0;mu<4;mu++)for(int nu=mu+1;nu<4;nu++){ double e=plaq(s,mu,nu); E+=e; S+=pr*e; ne++;}
-  if(G==1) F+=pr*plaqsin(s,2,3);
+  if(G==1){ double p4=sin(M_PI*(x[0]-O0+0.5)/R)*sin(M_PI*(x[1]-O0+0.5)/R)*sin(M_PI*(x[2]-O0+0.5)/R)*sin(M_PI*(x[3]-O0+0.5)/R); F+=p4*plaqsin(s,0,1);}
  }
  o[0]=E/ne; o[1]=S/sqrt(ne); o[2]=F/sqrt(ne/6.0);
  // 2x2 Wilson loops in (2,3) plane inside region
@@ -89,7 +89,12 @@ static void meas(double *o){ int x[4]; double E=0,S=0,F=0,W=0; int ne=0,nw=0; do
   int path[8]={2,2,3,3,6,6,7,7};
   if(G==2){ Q P={1,0,0,0}; int y=s; for(int k=0;k<8;k++){int d=path[k]; if(d<4){P=qm(P,U[y*4+d]); y=nb[y*8+d];} else {int dd=d-4; y=nb[y*8+4+dd]; P=qm(P,qd(U[y*4+dd]));}} W+=P.a0; }
   else { double a=0; int y=s; for(int k=0;k<8;k++){int d=path[k]; if(d<4){a+=T[y*4+d]; y=nb[y*8+d];} else {int dd=d-4; y=nb[y*8+4+dd]; a-=T[y*4+dd];}} W+=cos(a);} nw++; }
- o[3]=W/nw; o[4]=0; }
+ o[3]=W/nw;
+ { int h=(N*l)/2; if(h<1)h=1; int c0[4]; for(int d=0;d<4;d++) c0[d]=O0+(N*l-h)/2; int y=idx(c0);
+   if(G==2){ Q P={1,0,0,0}; for(int k=0;k<h;k++){P=qm(P,U[y*4+0]);y=nb[y*8+0];} for(int k=0;k<h;k++){P=qm(P,U[y*4+1]);y=nb[y*8+1];}
+     for(int k=0;k<h;k++){y=nb[y*8+4+0];P=qm(P,qd(U[y*4+0]));} for(int k=0;k<h;k++){y=nb[y*8+4+1];P=qm(P,qd(U[y*4+1]));} o[4]=P.a0; }
+   else { double a=0; for(int k=0;k<h;k++){a+=T[y*4+0];y=nb[y*8+0];} for(int k=0;k<h;k++){a+=T[y*4+1];y=nb[y*8+1];}
+     for(int k=0;k<h;k++){y=nb[y*8+4+0];a-=T[y*4+0];} for(int k=0;k<h;k++){y=nb[y*8+4+1];a-=T[y*4+1];} o[4]=cos(a); } } }
 static double tauint(double *a,int n){ double m=0; for(int i=0;i<n;i++)m+=a[i]; m/=n; double c0=0; for(int i=0;i<n;i++)c0+=(a[i]-m)*(a[i]-m); c0/=n;
  if(c0<=0) return 0; double tau=0.5; for(int t=1;t<n/4;t++){ double c=0; for(int i=0;i+t<n;i++)c+=(a[i]-m)*(a[i+t]-m); c/=(n-t); tau+=c/c0; if(t>=6*tau) break;} return tau;}
 int main(int argc,char**argv){ if(argc<10){fprintf(stderr,"usage: G beta l N nin ntherm nunits seed bc(0 typical,1 cold,2 hot) [margin]\n");return 1;}
@@ -108,5 +113,5 @@ int main(int argc,char**argv){ if(argc<10){fprintf(stderr,"usage: G beta l N nin
  double *ob=malloc(sizeof(double)*NO*nu);
  for(int u=0;u<nu;u++){ for(int b=0;b<nbk;b++) block_local(bo[xr()%nbk],nin); double o[NO]; meas(o); for(int k=0;k<NO;k++) ob[k*nu+u]=o[k]; }
  printf("G=%d beta=%.3f l=%d N=%d nin=%d bc=%d units=%d <E>=%.5f",G,beta,l,N,nin,bc,nu,ob[0]);
- const char* nm[NO]={"E","Sk","Fk","W22","-"}; for(int k=0;k<4;k++){ if(k==2&&G==2) continue; printf("  tau[%s]=%.2f",nm[k],tauint(ob+k*nu,nu)); } printf("\n");
- if(getenv("TS")){ char fn[256]; snprintf(fn,sizeof fn,"lts_G%d_b%.2f_l%d_N%d_bc%d_s%s.txt",G,beta,l,N,bc,argv[8]); FILE*f=fopen(fn,"w"); for(int u=0;u<nu;u++){for(int k=0;k<4;k++)fprintf(f,"%.8g ",ob[k*nu+u]); fprintf(f,"\n");} fclose(f);} return 0;}
+ const char* nm[NO]={"E","Sk","Fk4","W22","Wbig"}; for(int k=0;k<5;k++){ if(k==2&&G==2) continue; printf("  tau[%s]=%.2f",nm[k],tauint(ob+k*nu,nu)); } printf("\n");
+ if(getenv("TS")){ char fn[256]; snprintf(fn,sizeof fn,"lts_G%d_b%.2f_l%d_N%d_bc%d_s%s.txt",G,beta,l,N,bc,argv[8]); FILE*f=fopen(fn,"w"); for(int u=0;u<nu;u++){for(int k=0;k<5;k++)fprintf(f,"%.8g ",ob[k*nu+u]); fprintf(f,"\n");} fclose(f);} return 0;}
