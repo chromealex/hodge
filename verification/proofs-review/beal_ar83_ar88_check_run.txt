@@ -1,0 +1,3 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+AR88 sextic field: [1, 1]
+AR83: [5400, [[7, -1, 12], [23, -8, 5]]]

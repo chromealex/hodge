@@ -1,0 +1,9 @@
+twisted T,S,N,ell 8 8 2 4 C_best 0.281 C_0 bound 10.0
+twisted T,S,N,ell 12 12 2 4 C_best 0.281 C_0 bound 10.0
+twisted T,S,N,ell 8 8 3 4 C_best 0.328 C_0 bound 20.0
+twisted T,S,N,ell 12 12 3 4 C_best 0.328 C_0 bound 20.0
+twisted T,S,N,ell 16 8 2 4 C_best 0.281 C_0 bound 10.0
+untwisted S 8 ratio Var/sum Var_B 0.26 lower bound (S/(2 pi (ell+4)))^2 0.03
+untwisted S 12 ratio Var/sum Var_B 0.44 lower bound (S/(2 pi (ell+4)))^2 0.06
+untwisted S 16 ratio Var/sum Var_B 0.71 lower bound (S/(2 pi (ell+4)))^2 0.10
+untwisted S 24 ratio Var/sum Var_B 1.49 lower bound (S/(2 pi (ell+4)))^2 0.23

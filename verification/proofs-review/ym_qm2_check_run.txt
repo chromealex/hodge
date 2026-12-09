@@ -1,0 +1,5 @@
+theta_n N_2 D=4 n=10: 2501.9/n
+theta_n N_2 D=4 n=100: 2946.4/n
+theta_n N_2 D=4 n=1000: 2994.6/n
+theta_n N_1 D=4 n=1000: 215.8/n
+min eigenvalue of H^2-(gamma-theta)H over 48 random cases: -9.27e-15

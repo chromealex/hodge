@@ -1,0 +1,9 @@
+[1, 1, -3]
+A^3+B^11-5Z^3 = 0
+E* = E(2,1,5): -3dAZ, d(dZ^3+A^3) = -30 65
+cond E* = 5400
+10800n1 conductor 10800 equals twist of E* by 15 : 1 | |a_l| equal for 7<=l<3000: 1
+10800o1 conductor 10800 equals twist of E* by -5 : 1 | |a_l| equal for 7<=l<3000: 1
+10800ba1 conductor 10800 equals twist of E* by 3 : 1 | |a_l| equal for 7<=l<3000: 1
+10800bb1 conductor 10800 equals twist of E* by -1 : 1 | |a_l| equal for 7<=l<3000: 1
+fourth-power traces mod 11 (det 1): {1: 10, 4: 7, 7: 7, 10: 10}  ord_5(67) = 4  67 mod 11,3: 1 1
