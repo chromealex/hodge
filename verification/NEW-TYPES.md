@@ -71,3 +71,27 @@ mu_3 / mu_2 quotients {y^2 + G = 0}, {z^3 + G = 0} where x0 enters only as x0^6)
 
 Status: the certificates are rigorous under the same standing assumptions as HL-SMOOTH.md (Villaflor formula for
 P_lambda, Taylor persistence criterion). Not reviewed by an expert.
+
+## Second pass on the 20 role-less families (negative results)
+
+1. **Fully symmetric CIs do not exist.** Smallest family (6 classes, generators (0,0,1,1,2,2), (0,2,1,2,0,1)): the needed characters
+   are annihilated by a torus subgroup H of order 432. The H-semi-invariant monomials of degree 1, 2 are single monomials,
+   and every one containing x0 is a pure power of x0. Since x0^6 must come from some A_i B_i, an H-invariant CI has a factor
+   x0^k, so it lies in {x0 = 0} and its class is a multiple of h^2.
+2. **Block constructions on the quotients give nothing new.** In these families some variables enter only as x^6 or as
+   x^2, x^3 (a0 = 3, a1, a4 in {2, 4} etc.), so the classes live on quotients y^2 + u^3 + v^3 + ... = 0. Writing the
+   cubic part as a Fermat cubic surface in quadrics and splitting y^2 + G as (y - iM)(y + iM) only reproduces C/P/CP
+   types (lines of the Fermat cubic surface are all of coordinate type, and its Picard group is spanned by lines,
+   so conics and twisted cubics add no new classes).
+3. **Planes.** Random Gauss-Newton search for planes on the Fermat sextic fourfold (3000 starts): 2871 solutions, all standard.
+4. **Random CIs.** Gauss-Newton from random starts for degrees (2,2,3), (2,2,2), (3,3,3) with a numerical Villaflor
+   support (FFT of det Jac on a 13^5 grid; checked against CP1). The solutions land on big components (pullbacks from
+   the quadric / cubic quotients, supports of size 1 to 144); none fits a role-less family. Too slow in the cloud to be
+   exhaustive.
+
+**Structural reason.** Example ((0,0,0,1,1,4), (0,1,3,0,1,1)), 8 classes: a0, a1, a5 even and a2 = 3. Under the
+Shioda-Katsura split (x0, x1, x5 | x2, x3, x4) a class is (line class on one Fermat surface) x (Aoki-Shioda class
+(2,2,3,5) on the other), glued by the extra variable. The image of (line) x (curve) is a CP1-type cone, but its support is
+a product. The persistent part needs the two sign choices of the glue variable coupled, i.e. two disjoint lines.
+Their image is two cones meeting in finitely many points: not a complete intersection, so outside the hl_smooth method.
+These classes need non-CI cycles (or a fixed-part argument for 1+5 joins), not more block types.
