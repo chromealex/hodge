@@ -11,3 +11,4 @@
 - 2026-12-09 evening: Section 8 (Theorem wq: LV/KN/CU/DC/FC = WW-5..7, reviewer-verified incl. sample recompute 105/105) -> sextic atlas 2788287/2793771, 730/771; residual 5484 classes, 41 comps.
 - Proposition FH (WW-8, reviewer: logic correct, count 1912 not recomputed) -> 2790199/2793771, 743/771; residual 3572 classes, 28 comps.
 - Proposition FP+JW (WW-9, weight-2 pencils, WW-10; reviewer: logic correct, counts not recomputed) -> 2793755/2793771, 770/771; one open component (16 classes).
+- Proposition CR (WW-11, reviewer-verified) + Theorem E: sextic sixfold atlas 2793771/2793771, 771/771 on every smooth member.

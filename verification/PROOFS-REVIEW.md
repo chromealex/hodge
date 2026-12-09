@@ -1776,6 +1776,63 @@ DC 30/30, FC 15/15).
 
 Полные числа (1912, 3076+96, 384 и итог 770/771) целиком не пересчитаны.
 
+## paper5/guillera-hodge.tex (Guillera points of the Dwork sextic), review 2026-12-09
+
+**Numerics: confirmed** with my own code.
+- `proofs-review/paper5_guillera_check.py` (mpmath, 70 digits) gives these kernels (ℓ0:ℓ2:ℓ4):
+  - (56:19:3) at w=(3/5)^6;
+  - (313:140:24) at −(3/4)^6;
+  - (3689:300:24) at −1/80^3.
+  - The control point gives an irrational kernel.
+- At ψ=5/3: v·v=114 and φ²=19·I. The Almkvist–Guillera sum matches to about 1e−70.
+- `proofs-review/paper5_euler_check.py` (PARI `hgmeulerfactor`, z=ψ^6=(5/3)^6) reproduces the Euler-factor pattern:
+  - three roots ±p² at **23 of 41** primes p≤200;
+  - for 11≤p≤89 the pattern split → 1 root + an irreducible quartic, inert → ≥3 roots holds without exceptions;
+  - the only deviation up to 200 is p=149, which is split but has 3 roots. It is accidental and outside the paper's stated range.
+- Caveat: with the normalisation z=w (or w·6^6) the pattern disappears (4/41), so the remark "z=ψ^6" in the text is essential.
+
+**DPVZ 1906.07384: the references are correct, but need refinement.**
+- These are the rows #11–13 of **Table 2.10**, not "Table 2". Fix the citation.
+- The fields and levels are in Table 5.2:
+  - #12 is d_F=76 (Q(√19)), level (8), conductor 304;
+  - #11 is d_F=193, level (1).
+- For the third point (−1/80^3) the paper writes "?". DPVZ has a candidate field Q(√129) for #13 (d_F=129) with an unknown level. It is worth citing this rather than leaving "?".
+- The claim "the Asai structure is not new" is honest and correct.
+
+**GGKP 2612.08930: confirmed only through the abstract page.** I could not read the full text: the arxiv rate limit hit three times.
+- The title, the authors, and the mechanism (splitting at the intersection of two Hodge divisors, 13 Hodge points plus 2 orphan operators) are correct.
+- The abstract mentions **neither** 1/π² **nor** Λ². The paper attributes to GGKP "relate this to Ramanujan-type formulas for 1/π²" and the construction "[App. A] involutions t↦1/(αβt)". These two attributions are **not verified**. Before sending, they must be checked against the full text, otherwise softened.
+
+**Novelty wording.** It is mostly honest: the draft line says "established numerically, not proved"; the statements are labelled Numerical observation; the Asai structure is credited to DPVZ. Fixes needed:
+1. The abstract says "exactly at the three parameters". Only nearby points and one control were checked, so this is an overclaim. Replace with "at the three parameters …; at nearby/control points none".
+2. "New here: Explicit rational Hodge classes …" should read "numerically identified rational Hodge classes", because there is no proof.
+3. Prop. `prop:two` (the two-identity criterion) is an exact statement. Its proof is not reviewed here. Only the numerics are confirmed.
+4. Cite Almkvist–Guillera 1009.5202 ("Ramanujan-like series for 1/π² and String Theory") as the earliest link between these points and CY geometry. It is cited as [AG]; it should be stated explicitly that the CY interpretation of the series is theirs.
+
+**Verdict:** no numerical errors. Two citation fixes (Table 2.10; Q(√129)). The attributions to GGKP App. A and 1/π² are unverified. Two novelty overclaims to soften.
+
+## WW-11 (weil-wall, CR: reduction by the cube coordinate, last component 16 classes), review 2026-12-09, main a0f00f3
+
+**Verdict: CORRECT.** Closes 771/771 sextic sixfold atlas components, modulo WW-9 (FP) and WW-3, which were reviewed earlier.
+
+- **Step 1** (completing the square, v' = x6^3 + L/2, X/μ3 ≅ Q ≅ X'/μ3): the identity is correct.
+  - The supports of F − L²/4 are {Fermat, x0²x1²x2², x0²x3²x4x5, x4³x5³}.
+  - *Text fix:* "X smooth ⇔ Q quasi-smooth" holds only as ⇒.
+  - The reason is the points with x6 = 0. There X is singular ⇔ F = ∂F = 0, while Q is singular ⇔ F = ∂F = 0 and L = 0.
+  - Q quasi-smooth ⇔ X' smooth is true. So X smooth ⇒ X' smooth, which is the only direction the argument needs.
+- **Step 2** (G_X-equivariance): correct.
+  - The monomials x4³x6³ and x5³x6³ force g4³ = g5³ = g6³ = ±1. So L, v and v' are multiplied by the same sign, and the lift to X' is diagonal (x6 ↦ ζx6, ζ³ = ε).
+  - The extra relations of G_X compared with G_{X'} are 3e4 + 3e6 and 3e5 + 3e6. In the slice a6 = 3 these give exactly the shift a ↦ a + 3e4 + 3e5.
+  - I checked independently that the set of 16 classes is closed under this shift, that a6 = 3 for all of them, and that a4, a5 ≠ 3.
+  - H⁶(X)^{μ3} = H⁶(Q) = H⁶(X')^{μ3} with Q coefficients. Pullback and pushforward of cycles along finite maps with Q coefficients are standard.
+- **Step 3: reproduced by my own code.** `proofs-review/weilwall_full_recount.py` (my FP, FH, LV, JW and quasi-smoothness checks, with Singular) on the input `ww11_sprime_input.txt.gz`:
+  - S' with the 16 classes: **16/16 closed, all via FP** (13 s).
+  - Control, the original 5-monomial component with the same classes: 0/16. This matches the old status of open.
+  - Also component 83 of the residual list: 96 classes, 80 closed (LV 64, FH 16), as claimed.
+- **Step 4:** correct, and simpler than written.
+  - FP + WW-3 give HC on *every* smooth X' in S', and X smooth ⇒ X' smooth. So for every c with (1 − c4²/4)(1 − c5²/4) ≠ 0 the transfer is direct, without "very general".
+  - The rest follows by specialization of a flat class, or directly, since X' stays smooth.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -1785,6 +1842,8 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-09: WW-11 (CR, last component) CORRECT; own run S-prime 16/16 FP, control 0/16; text fix (iff -> only =>) in step 1. Sextic sixfolds 771/771.
+- 2026-12-09: paper5 guillera-hodge: numerics and Euler factors confirmed (23/41); DPVZ Table 2.10/5.2 refined (#13 Q(√129)); GGKP only through the abstract (App. A and 1/π² not verified); novelty: soften "exactly" and "explicit".
 - 2026-12-09 ~20:10: weil-wall WW-8/9/10 выборочный пересчёт своим кодом: FH 52/52, FP 92/92 (принятые и отвергнутые), JW 24/24 — расхождений нет.
 - 2026-12-09 ~19:30: weil-wall WW-9 (FP), пучки по весу 2, WW-10 (JW): логика верна; счёт 770/771 не пересчитан.
 - 2026-12-09 ~18:35: weil-wall WW-8 (FH, кубические расслоения, 743/771): логика верна; поправка — в BS для W̃ особые слои отнести к члену на дивизоре; счёт 1912 не пересчитан.
