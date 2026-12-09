@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-16-DEFECT-ABSORBING-BISECTION.md](QM-16-DEFECT-ABSORBING-BISECTION.md) gives an explicit conditional finite-box gap criterion with no lower bound on bad intermediate fibres, using refreshable exterior witnesses that may overlap the split node. Var <= C h+(sqrt(A Var)+sqrt(B h))^2, so A<1 yields a quantitative positive gap. QM-9 supplies actual SU(2) witness probabilities for the indicated geometry; good-angle margins, root input and exceeding the QM-8 threshold remain unproved. 840 finite model checks PASS; no continuum gate closure.
+
 [QM-15-CONDITIONAL-PROJECTION-ANGLES.md](QM-15-CONDITIONAL-PROJECTION-ANGLES.md) records the standard two-projection gap 1-rho and a separator mixed-free-energy sufficient bound. Constructs a genuine adjacent-pair Wilson fibre exp(beta q dot r) with exact heat-bath gap 1-I2/I1~3/(2 beta), realizable even inside a good QM-9 outer boundary. This obstructs uniform microscopic worst-fibre recursion, not a macroscopic block gap. 406 checks PASS; no continuum gate closure.
 
 [QM-14-CONDITIONAL-SADDLE-COMPENSATION.md](QM-14-CONDITIONAL-SADDLE-COMPENSATION.md) exactly solves the one-link SU(2) Wilson conditional flow with frozen identity exterior. Its squared derivative moment is <=4 exp(12 beta-6s), whereas the QM-13 positive budget moment is >=2/(3 pi) exp(78s-12 beta-4). On logarithmic tuning and s=T/a^2 the former vanishes and the latter diverges. This is a restricted-flow obstruction, not a statement about the full coupled Gibbs flow. 180 checks PASS. Recommend returning primary effort to finite-box coercivity; no continuum gate closure.
