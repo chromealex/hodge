@@ -26,3 +26,25 @@ info: Beal/X3Yq.lean:250:0: 'Beal.x3_y7_ne_pow_two' depends on axioms: [propext,
 ✔ [2534/2536] Built Beal (1.2s)
 Build completed successfully (2536 jobs).
 ```
+
+## Atlas (2026-12-09)
+
+`lake build Atlas`: success, Atlas.Basic ~17 min (all 183 certificates), no `sorry`.
+```
+info: Atlas/Basic.lean:324:0: 'Atlas.atlas_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Atlas.all_valid._native.native_decide.ax_1_1,
+ Atlas.decA_encV_all._native.native_decide.ax_1_1,
+ Atlas.encV_lt_all._native.native_decide.ax_1_1,
+ Atlas.imgs_ok._native.native_decide.ax_1_1]
+info: Atlas/Basic.lean:325:0: 'Atlas.persistent_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Atlas.all_valid._native.native_decide.ax_1_1,
+ Atlas.decA_encV_all._native.native_decide.ax_1_1,
+ Atlas.encV_lt_all._native.native_decide.ax_1_1]
+✖ [2528/2530] Building Atlas (128ms)
+trace: .> LEAN_PATH=/home/user/hodge/lean/.lake/packages/Cli/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/batteries/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/Qq/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/aesop/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/plausible/.lake/build/lib/lean:/home/user/hodge/lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/user/hodge/lean/.lake/build/lib/lean /tmp/leantc/lean-4.36.0-linux/bin/lean /home/user/hodge/lean/Atlas.lean -o /home/user/hodge/lean/.lake/build/lib/lean/Atlas.olean -i /home/user/hodge/lean/.lake/build/lib/lean/Atlas.ilean -c /home/user/hodge/lean/.lake/build/ir/Atlas.c --setup /home/user/hodge/lean/.lake/build/ir/Atlas.setup.json --json
+'Atlas.atlas_count' depends on axioms: [propext, Classical.choice, Quot.sound, all_valid, decA_encV_all, encV_decA_all, encV_lt_all (native_decide)]
+```

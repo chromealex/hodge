@@ -1,4 +1,10 @@
-# Lean 4 formalisation: `A³ + B⁵ = 2ⁿ` and `A³ + B⁷ = 2ⁿ`
+# Lean 4 formalisations
+
+1. `Beal/`: `A³ + B⁵ = 2ⁿ` and `A³ + B⁷ = 2ⁿ` (paper `beal-search/paper/x3yq-2n.tex`).
+2. `Atlas/`: the quartic-sixfold atlas of `paper4/sixfolds.tex` (main): 183 components,
+   52419 persistent classes, all covered by complete-intersection supports (Theorem 3.1 (4)).
+
+# 1. `A³ + B⁵ = 2ⁿ` and `A³ + B⁷ = 2ⁿ`
 
 Formal check of Theorem 1 of `beal-search/paper/x3yq-2n.tex`:
 
@@ -50,7 +56,7 @@ already kill every residue `s ≠ 1` for `q = 5`, and `49, 43` for `q = 7`.
 So the descent in `ℚ(⁵√2)` / `ℚ(⁷√2)` (class numbers, units modulo cubes) can be dropped
 from the paper's proof.
 
-## Layout
+## Layout (Beal)
 
 * `Beal/Cyclic.lean` — `R[T]/(T^d - 2)` in coordinates (`mulC`, `powC`, `monoC`), compatibility
   with ring maps and scalars.
@@ -60,6 +66,31 @@ from the paper's proof.
 * `Beal/Reduce.lean` — reduction of a power relation modulo `m`.
 * `Beal/Axioms.lean` — external inputs.
 * `Beal/X3Yq.lean` — sieve, elementary lemmas, main theorems.
+
+# 2. Quartic-sixfold atlas (`Atlas/`)
+
+Definitions (`Atlas/Basic.lean`), all in `(ℤ/4)⁸`: `IsChar a` (all `aᵢ ≠ 0`), `deg a = ∑ aᵢ`
+(type `(3,3)` ⇔ `deg a = 16`), `LV S = AddSubgroup.closure` of the exponent vectors of `S`,
+`Persistent S a` ⇔ `a` is a character and every character of `a + L` and of `3a + L` has type
+`(3,3)`.  This is the definition of `verification/atlas-general/components.py` (`Setting.P`).
+
+Proved for every one of the 183 components:
+
+* `persistent_iff` — persistence equals an explicit finite check; `L` is certified by a BFS
+  spanning tree (every listed element is in `L`) plus closure under the generators (every
+  element of `L` is listed), using `4y = 0` for the negation step;
+* `atlas_cover` — every persistent character lies in `π·supp(t)` for one of the 14 CI types `t`
+  and a permutation `π` of the coordinates, with `π·supp(t)` entirely persistent.  Lean
+  enumerates all `14 · 8!` relabellings itself and finds the 5097 distinct ones of the paper;
+* `atlas_count` (`Atlas/Count.lean`) — `∑_c #{persistent characters} = 52419`.
+
+Inputs taken as data (`Atlas/Data.lean`, exported by `tools/export_atlas.py`): the list of the
+183 components (their completeness is the separate search of `atlas-general`), and the 14
+supports from Villaflor Loyola's period formula (not re-derived in Lean).  The geometric part
+of Theorem 3.1 (Kloosterman's theorem, spreading) is not formalised.
+
+No axioms besides Lean's standard ones and the `native_decide` certificates; the whole check
+takes ~17 min on one core.
 
 ## Build
 
