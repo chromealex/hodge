@@ -3041,3 +3041,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR61 — Three-disc Chabauty bound for fixed-core q11
 
 **Status: PRIORITY UNRESOLVED.** Exact mod31 projective filter, nonhyperelliptic trigonal quotient, and common-zero annihilator bound reduce AR60's at-most-13 to at-most-3 possible primitive positive solutions conditional on AR55–59 arithmetic. Tzermias genus/rank and classical Chabauty, Riemann-Roch, Strassmann credited. No actual rational-point determination or complete q11 exclusion. See PROOF-AR61.md. No Beal proof.
+
+
+## Candidate AR62 — Mod-7 two-occupied-disc bound
+
+**Status: PRIORITY UNRESOLVED.** Exact mod7 projective filter with three quotient disks, two already occupied by known non-solution rational points. AR61 common-zero Chabauty argument gives <=2 primitive positive solutions for fixed-core q11 conditional on AR55–59. Tzermias rank and known orbit credited; no actual annihilator or rational point enumeration, no complete exclusion, no Beal proof. See PROOF-AR62.md.
