@@ -1,0 +1,622 @@
+{
+  "status": "PASS",
+  "fixtureCount": 12,
+  "fixtures": [
+    {
+      "a": 9,
+      "b": 20,
+      "p": 3,
+      "q": 5,
+      "ell": 2,
+      "Q": 7,
+      "v": [
+        0,
+        1
+      ],
+      "w": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "columns": 135,
+      "rows": 40,
+      "correctionRows": 6,
+      "baseExponent": 28,
+      "supports": [
+        {
+          "prime": 2,
+          "full": 0,
+          "minor": 40,
+          "matching": 40,
+          "actual": 51
+        },
+        {
+          "prime": 3,
+          "full": 30,
+          "minor": 30,
+          "matching": 30,
+          "actual": 30
+        },
+        {
+          "prime": 5,
+          "full": 0,
+          "minor": 20,
+          "matching": 20,
+          "actual": 23
+        }
+      ],
+      "combinedDigits": 64,
+      "minorDigits": 146
+    },
+    {
+      "a": 9,
+      "b": 20,
+      "p": 3,
+      "q": 5,
+      "ell": 2,
+      "Q": 7,
+      "v": [
+        0,
+        1
+      ],
+      "w": [
+        [
+          "729",
+          "1"
+        ],
+        [
+          "1",
+          "3200000"
+        ]
+      ],
+      "columns": 135,
+      "rows": 40,
+      "correctionRows": 6,
+      "baseExponent": 28,
+      "supports": [
+        {
+          "prime": 2,
+          "full": 30,
+          "minor": 70,
+          "matching": 70,
+          "actual": 129
+        },
+        {
+          "prime": 3,
+          "full": 30,
+          "minor": 30,
+          "matching": 54,
+          "actual": 84
+        },
+        {
+          "prime": 5,
+          "full": 15,
+          "minor": 35,
+          "matching": 35,
+          "actual": 43
+        }
+      ],
+      "combinedDigits": 95,
+      "minorDigits": 300
+    },
+    {
+      "a": 9,
+      "b": 20,
+      "p": 3,
+      "q": 5,
+      "ell": 2,
+      "Q": 7,
+      "v": [
+        0,
+        1
+      ],
+      "w": [
+        [
+          "1",
+          "729"
+        ],
+        [
+          "3200000",
+          "1"
+        ]
+      ],
+      "columns": 135,
+      "rows": 40,
+      "correctionRows": 6,
+      "baseExponent": 28,
+      "supports": [
+        {
+          "prime": 2,
+          "full": 0,
+          "minor": 90,
+          "matching": 130,
+          "actual": 265
+        },
+        {
+          "prime": 3,
+          "full": 42,
+          "minor": 132,
+          "matching": 132,
+          "actual": 203
+        },
+        {
+          "prime": 5,
+          "full": 0,
+          "minor": 45,
+          "matching": 65,
+          "actual": 113
+        }
+      ],
+      "combinedDigits": 172,
+      "minorDigits": 468
+    },
+    {
+      "a": 9,
+      "b": 20,
+      "p": 3,
+      "q": 5,
+      "ell": 2,
+      "Q": 7,
+      "v": [
+        2,
+        1
+      ],
+      "w": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "columns": 135,
+      "rows": 40,
+      "correctionRows": 6,
+      "baseExponent": 28,
+      "supports": [
+        {
+          "prime": 2,
+          "full": 0,
+          "minor": 160,
+          "matching": 160,
+          "actual": 171
+        },
+        {
+          "prime": 3,
+          "full": 30,
+          "minor": 30,
+          "matching": 30,
+          "actual": 30
+        },
+        {
+          "prime": 5,
+          "full": 0,
+          "minor": 80,
+          "matching": 80,
+          "actual": 82
+        }
+      ],
+      "combinedDigits": 143,
+      "minorDigits": 222
+    },
+    {
+      "a": 9,
+      "b": 20,
+      "p": 3,
+      "q": 5,
+      "ell": 2,
+      "Q": 7,
+      "v": [
+        2,
+        1
+      ],
+      "w": [
+        [
+          "729",
+          "1"
+        ],
+        [
+          "1",
+          "3200000"
+        ]
+      ],
+      "columns": 135,
+      "rows": 40,
+      "correctionRows": 6,
+      "baseExponent": 28,
+      "supports": [
+        {
+          "prime": 2,
+          "full": 40,
+          "minor": 150,
+          "matching": 150,
+          "actual": 271
+        },
+        {
+          "prime": 3,
+          "full": 30,
+          "minor": 36,
+          "matching": 36,
+          "actual": 87
+        },
+        {
+          "prime": 5,
+          "full": 20,
+          "minor": 75,
+          "matching": 75,
+          "actual": 116
+        }
+      ],
+      "combinedDigits": 139,
+      "minorDigits": 504
+    },
+    {
+      "a": 9,
+      "b": 20,
+      "p": 3,
+      "q": 5,
+      "ell": 2,
+      "Q": 7,
+      "v": [
+        2,
+        1
+      ],
+      "w": [
+        [
+          "1",
+          "729"
+        ],
+        [
+          "3200000",
+          "1"
+        ]
+      ],
+      "columns": 135,
+      "rows": 40,
+      "correctionRows": 6,
+      "baseExponent": 28,
+      "supports": [
+        {
+          "prime": 2,
+          "full": 40,
+          "minor": 250,
+          "matching": 270,
+          "actual": 291
+        },
+        {
+          "prime": 3,
+          "full": 60,
+          "minor": 60,
+          "matching": 66,
+          "actual": 91
+        },
+        {
+          "prime": 5,
+          "full": 20,
+          "minor": 125,
+          "matching": 135,
+          "actual": 141
+        }
+      ],
+      "combinedDigits": 231,
+      "minorDigits": 554
+    },
+    {
+      "a": 9,
+      "b": 20,
+      "p": 3,
+      "q": 5,
+      "ell": 2,
+      "Q": 7,
+      "v": [
+        0,
+        -1
+      ],
+      "w": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "columns": 135,
+      "rows": 40,
+      "correctionRows": 6,
+      "baseExponent": 28,
+      "supports": [
+        {
+          "prime": 2,
+          "full": 0,
+          "minor": 50,
+          "matching": 60,
+          "actual": 60
+        },
+        {
+          "prime": 3,
+          "full": 0,
+          "minor": 0,
+          "matching": 18,
+          "actual": 18
+        },
+        {
+          "prime": 5,
+          "full": 0,
+          "minor": 25,
+          "matching": 30,
+          "actual": 31
+        }
+      ],
+      "combinedDigits": 72,
+      "minorDigits": 146
+    },
+    {
+      "a": 9,
+      "b": 20,
+      "p": 3,
+      "q": 5,
+      "ell": 2,
+      "Q": 7,
+      "v": [
+        0,
+        -1
+      ],
+      "w": [
+        [
+          "729",
+          "1"
+        ],
+        [
+          "1",
+          "3200000"
+        ]
+      ],
+      "columns": 135,
+      "rows": 40,
+      "correctionRows": 6,
+      "baseExponent": 28,
+      "supports": [
+        {
+          "prime": 2,
+          "full": 70,
+          "minor": 380,
+          "matching": 390,
+          "actual": 579
+        },
+        {
+          "prime": 3,
+          "full": 30,
+          "minor": 30,
+          "matching": 42,
+          "actual": 43
+        },
+        {
+          "prime": 5,
+          "full": 35,
+          "minor": 190,
+          "matching": 195,
+          "actual": 265
+        }
+      ],
+      "combinedDigits": 298,
+      "minorDigits": 482
+    },
+    {
+      "a": 9,
+      "b": 20,
+      "p": 3,
+      "q": 5,
+      "ell": 2,
+      "Q": 7,
+      "v": [
+        0,
+        -1
+      ],
+      "w": [
+        [
+          "1",
+          "729"
+        ],
+        [
+          "3200000",
+          "1"
+        ]
+      ],
+      "columns": 135,
+      "rows": 40,
+      "correctionRows": 6,
+      "baseExponent": 28,
+      "supports": [
+        {
+          "prime": 2,
+          "full": 0,
+          "minor": 30,
+          "matching": 40,
+          "actual": 140
+        },
+        {
+          "prime": 3,
+          "full": 48,
+          "minor": 138,
+          "matching": 156,
+          "actual": 162
+        },
+        {
+          "prime": 5,
+          "full": 0,
+          "minor": 15,
+          "matching": 20,
+          "actual": 40
+        }
+      ],
+      "combinedDigits": 125,
+      "minorDigits": 220
+    },
+    {
+      "a": 9,
+      "b": 20,
+      "p": 3,
+      "q": 5,
+      "ell": 2,
+      "Q": 7,
+      "v": [
+        -2,
+        1
+      ],
+      "w": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "columns": 135,
+      "rows": 40,
+      "correctionRows": 6,
+      "baseExponent": 28,
+      "supports": [
+        {
+          "prime": 2,
+          "full": 30,
+          "minor": 240,
+          "matching": 250,
+          "actual": 281
+        },
+        {
+          "prime": 3,
+          "full": 30,
+          "minor": 30,
+          "matching": 36,
+          "actual": 36
+        },
+        {
+          "prime": 5,
+          "full": 15,
+          "minor": 120,
+          "matching": 125,
+          "actual": 137
+        }
+      ],
+      "combinedDigits": 204,
+      "minorDigits": 296
+    },
+    {
+      "a": 9,
+      "b": 20,
+      "p": 3,
+      "q": 5,
+      "ell": 2,
+      "Q": 7,
+      "v": [
+        -2,
+        1
+      ],
+      "w": [
+        [
+          "729",
+          "1"
+        ],
+        [
+          "1",
+          "3200000"
+        ]
+      ],
+      "columns": 135,
+      "rows": 40,
+      "correctionRows": 6,
+      "baseExponent": 28,
+      "supports": [
+        {
+          "prime": 2,
+          "full": 10,
+          "minor": 60,
+          "matching": 60,
+          "actual": 118
+        },
+        {
+          "prime": 3,
+          "full": 30,
+          "minor": 30,
+          "matching": 60,
+          "actual": 93
+        },
+        {
+          "prime": 5,
+          "full": 5,
+          "minor": 30,
+          "matching": 30,
+          "actual": 36
+        }
+      ],
+      "combinedDigits": 92,
+      "minorDigits": 285
+    },
+    {
+      "a": 9,
+      "b": 20,
+      "p": 3,
+      "q": 5,
+      "ell": 2,
+      "Q": 7,
+      "v": [
+        -2,
+        1
+      ],
+      "w": [
+        [
+          "1",
+          "729"
+        ],
+        [
+          "3200000",
+          "1"
+        ]
+      ],
+      "columns": 135,
+      "rows": 40,
+      "correctionRows": 6,
+      "baseExponent": 28,
+      "supports": [
+        {
+          "prime": 2,
+          "full": 40,
+          "minor": 260,
+          "matching": 300,
+          "actual": 333
+        },
+        {
+          "prime": 3,
+          "full": 30,
+          "minor": 60,
+          "matching": 60,
+          "actual": 116
+        },
+        {
+          "prime": 5,
+          "full": 20,
+          "minor": 130,
+          "matching": 150,
+          "actual": 162
+        }
+      ],
+      "combinedDigits": 248,
+      "minorDigits": 603
+    }
+  ],
+  "binomialChecks": 30900,
+  "positiveFull": 11,
+  "positiveMatching": 12,
+  "matchingImproves": 9
+}
