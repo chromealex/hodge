@@ -1,0 +1,87 @@
+# BSD heat — actual cyclotomic products and the nontrivial relative unit
+
+Continuation of HEAT-025 at cd35535175021875baa1f778d8ac8a9d8298e644. This stage returns to actual CM elliptic curves rather than synthetic matrices. We compute exact twisted central-value products at the first two layers of the ordinary cyclotomic line for E34 and E210, determine the factor at the ramified prime 2 in the number-field period convention, and exhibit actual finite layers where the remaining relative p-unit is not one. This is not a general rank-two converse, absolute BSD proof, or evaluation of the full two-variable limit.
+
+## 1. Scope and source audit
+
+Let E_D:y^2=x^3-D^2*x, K=Q(i), (D,p)=(34,5),(210,13). Inherit the previous independently certified algebraic and complex ranks two over Q, trivial base p-primary Sha, factor-16 canonical plus-modular-symbol normalization, integral ordinary unit quadratic series, and rank, point-rigidity and exact primary Sha results of HEAT-018--020 for the two-variable pro-p tower K_infty/K. The present stage does not repeat the proof of the Manin-vector rank certificate or independently validate every external Iwasawa theorem used there. In particular exact primary Sha vanishing on cyclic subextensions of K is an inherited HEAT-020 conclusion. Only the actual central products on the cyclotomic line are evaluated now.
+
+Known inputs: Birch--Stevens' modular-symbol formula (publisher HTML of Petridis and Risager, Arithmetic statistics of modular symbols, https://link.springer.com/article/10.1007/s00222-017-0784-7, and indexed Theorem 2.4 of the Harvard Math 258 notes Modular symbols (continued), https://bpb-us-e1.wpmucdn.com/sites/harvard.edu/dist/a/189/files/2023/01/MODULAR-SYMBOLS-CONTINUED.pdf#page=5). Direct opening of that PDF failed this turn; we use the retrieved statement, not an asserted fresh visual PDF audit. Checked 2026-12-09. For formal groups, Silverman, Arithmetic of Elliptic Curves, Ch. IV Section 7 and V Theorem 3.1, and indexed discussion in Alvaro Lozano-Robledo, Uniform boundedness and potential supersingular reduction, https://alozano.clas.uconn.edu/wp-content/uploads/sites/490/2014/01/lozano-robledo_uniform_supersingular_v1.pdf#page=5, state the standard height-two property and the leading degree p^2 in the reduced multiplication series. The characteristic-two criterion j=0 is the supersingular case (indexed section 3.2 at https://users.cs.utah.edu/~snagy/courses/cs4440/texts/smart.pdf#page=42). Only indexed excerpts were retrieved for these PDFs; the local minimality argument below is supplied explicitly. Artin factorization, conductor-discriminant and invariance of minimal differentials under unramified extension are standard. No exhaustive novelty or independent specialist audit was conducted. These classical tools are not claimed as new.
+
+Existing project inputs: theory-rank-two-canonical-quotient.md gives B_D=16 times the full-real-Neron-period normalized symbol, and the saturated rank-two lattice and canonical ordinary coefficient data. theory-rank-two-cyclotomic-coleman-limit.md previously calculated E34's exact first three adjacent relative cyclotomic ratios, including r_1=121 and r_2=22465352338736884201. We reproduce the first two; their rediscovery is not a new result. The actual E210 products, the explicit minimal differential over K and the comparison below are the new contributions of this stage relative to the project notes inspected. Scientific priority is pending, not asserted. The earlier finite-jet result HEAT-025 remains valid; no coefficients of a synthetic model are assigned to either actual curve.
+
+## 2. Exact cyclotomic critical-value calculation
+
+Let Q_n/Q denote the degree d=p^n finite cyclotomic layer. Denote by q_F the BSD-normalized complex quotient for a totally real field in the same relative-height convention as HEAT-021:
+    q_F=L^*(E/F,1)*sqrt(|Delta_F|)/(Omega_(E/F)*Reg_rel(E/F)).
+Write r_n=q_(Q_n)/q_(Q_(n-1)) and R_n=q_(Q_n)/q_Q. These ratios are well-defined since the previous base and tower rank certificates give order two over all Q_n and the actual point group is unchanged. No assertion about rationality of the absolute q_Q is used.
+
+For exact-order-p^n Dirichlet characters on the principal units (trivial on the finite Teichmuller group), the primitive conductor is m_n=p^(n+1). The integer symbol sum B_D(a/m_n) in the inherited normalization is formed from the level-32 plus Manin vector via the primitive quadratic twist of discriminant 4D. Write
+    H_n(Z)=sum_(j=0)^(p^n-1) b_j Z^j,
+    b_j=sum_(a mod m_n, p not divide a, a in class j) B_D(a/m_n).
+The class j is the discrete logarithm of the principal-unit part of a relative to 1+p, modulo p^n. It is computed by raising a to p-1 and multiplying the resulting discrete log by the inverse of p-1 modulo p^n. The values H_n(zeta) at primitive p^n-th roots give exactly the character-weighted symbol sums, not the ordinary regularized distribution. For these primitive characters Birch--Stevens gives
+    H_n(zeta)/16=tau(chi)*L(E,chi^(-1),1)/Omega_R.
+The possible inverse labeling does not affect a full primitive product. Here Omega_R is the full real Neron period from the previous normalization proof, not an independently chosen period at each twist.
+
+The conductor-discriminant ratio at the adjacent layer is m_n^phi(p^n). The product of the Gauss sums is m_n^(phi(p^n)/2), by inverse-character pairing; the characters are even and none is self-inverse. The unchanged free lattice makes the adjacent relative regulator ratio p^2. The real period ratio is Omega_R^phi(p^n), because good reduction at p and unramified extension elsewhere preserve the base minimal differential. Artin factorization therefore gives the exact equality, also established in the earlier E34 note,
+    r_n = Norm_(Q(zeta)/Q)(H_n(zeta))/(16^phi(p^n)*p^2).    (1)
+In particular this is a rational number, computed by the determinant of multiplication by H_n in the integral cyclotomic quotient. The inherited ordinary unit-quadratic certificate gives r_n in 1+p^n Z_p and the tail precision
+    R_infty/R_n in 1+p^(n+1) Z_p.
+Here R_infty denotes the limit along Q's ONE-variable cyclotomic line, not the cofinal two-variable limit U_infty of HEAT-024. The first-layer values in Section 3 already suffice for the nonidentity result without using the tail precision.
+
+## 3. Executed exact arithmetic
+
+The companion script reuses the certified 48-coordinate Manin vector, computes the exact twisted integer symbols using continued fractions and Jacobi symbols, and checks central vanishing and the character-bin sum. It constructs the full integer multiplication matrices modulo the monic cyclotomic polynomial and uses fraction-free Bareiss elimination, checking each exact division. The two first-layer raw bin vectors, in order of exponents of 1+p, are
+    E34:  [-48,-48,64,-32,64];
+    E210: [-416,64,-416,320,576,-224,144,-432,-432,144,-224,576,320].
+The exact results are:
+    E34, p=5:
+       r_1=121=11^2,
+       r_2=22465352338736884201,
+       R_2=71 mod125.
+    E210, p=13:
+       r_1=6876568063755625=5^4*389^2*8527^2,
+       r_2=1015 mod2197,
+       R_2=365 mod2197.
+The exact positive integer r_2 for E210 is emitted in full by the script; no rounding or approximate L-value is used to get its residue. The script certifies denominator one for all four adjacent ratios and the congruence modulo p^n, and factors both first-layer integers by exact trial division. The respective first-layer r_1 residues modulo p^3 are 121 and 1548. Matrix dimensions are 4,20,12,156. Both completed replays PASS. The E34 values agree with the older independent replay; the E210 values are actual new data here. This computation gives critical-value products on the cyclotomic line, not the full two-variable measure or its matrix B(Y).
+
+## 4. Determine the previously unspecified finite period correction
+
+We use the exact period convention of HEAT-021: each complex place contributes integral |omega wedge conjugate(omega)|, with the finite correction if the fixed differential is not locally minimal. We now show that the short equation over Q is globally minimal and that a globally minimal model over K is
+    E'_D: y'^2=x'^3+(D/2)^2*x',
+obtained by x=(1+i)^2*x', y=(1+i)^3*y'. Its differential is omega'=(1+i)*omega under this isomorphism. The equation is integral because D is even squarefree. The discriminants of the two equations are 64 D^6 and -64(D/2)^6, respectively; the latter equals the former divided by (1+i)^12=-64. At any odd bad place the valuation is 6, since the base extension K/Q is unramified there, so the equation is minimal; at every other odd place it has good reduction. At the prime over 2 the normalized Gaussian valuation of the original discriminant is 24, and that of the new equation is 12.
+
+It remains to exclude reduction of the valuation 12 to zero (good reduction). The following elementary local argument proves this over both Q_2 and Q_2(i). Suppose E with j=1728 and full rational 2-torsion had good reduction over one of these fields. Since j reduces to zero in characteristic two, the reduction would be supersingular. In particular its geometric 2-torsion has no nonidentity point, and the formal group has height two. All three nonzero rational 2-torsion points would then belong to the formal group over the maximal ideal. In a formal parameter T, [2](T)/T has constant 2 and its reduction begins in degree 3 with unit coefficient, by the height-two property. Weierstrass preparation makes this series a unit times a distinguished degree-three polynomial whose constant term has valuation v(2). The three distinct nonzero torsion parameters would be all its roots and each would have integral valuation at least one, so their product would have valuation at least three. But v(2) is one over Q_2 and two over Q_2(i). This is a contradiction. Thus neither field permits good reduction. Since integral discriminant valuations of isomorphic equations differ by multiples of 12, the displayed equation over K with valuation 12 is minimal at 2, and the original rational equation, of rational 2-valuation 12, is minimal over Q.
+
+The full real period for the rational equation is 2*Omega_infty, where Omega_infty is the positive real generator of its square lattice Omega_infty*Z[i] (as in HEAT-021/022). Indeed the real locus of this curve has two components, each with period Omega_infty for the absolute invariant differential. Equivalently in the rectangular uniformization the two real components are the two horizontal circles of real length Omega_infty. The complex period for the original differential at K's one complex place is 2*Omega_infty^2. Replacing the differential by the globally minimal omega' multiplies its complex period by |1+i|^2=2. Consequently
+    Omega_K=4*Omega_infty^2=Omega_R^2.
+In the notation of HEAT-022 the constant c_K is therefore exactly 4, not merely a rational p-unit, and the geometric constant v=2/c_K of HEAT-024 equals 1/2. In particular the geometric limit factor 1/<v> there is <2>, the principal-unit part of 2. This calculation uses the full-real and complex-period conventions stated above; changing conventions independently would change the powers of two. At all finite layers inside K_infty the minimal model over K remains minimal by good reduction at the ramified p-places and unramifiedness at every other finite place. No Tate-algorithm implementation is claimed: the local argument gives the required minimality directly.
+
+## 5. Transfer the actual critical-value data to the CM tower
+
+Let L_n=K Q_n, a cyclic degree d=p^n extension of K within the two-variable tower. This notation in this note refers to the CYCLIC line, not the full square layer of HEAT-020. Since the (-1)-quadratic twist of E_D is Q-isomorphic to E_D, Artin formalism gives L(E/L_n,s)=L(E/Q_n,s)^2 and the same identity at the base K/Q. The rank/leading coefficient conventions are consistent: analytic rank four over K and over L_n, and rank two over Q and Q_n. The first nonzero Taylor coefficient of the square is the square of the first nonzero Taylor coefficient, with no derivative-factorial discrepancy.
+
+The discriminants of K and Q_n are coprime, since they are supported at 2 and p respectively. Thus the conductor-discriminant formula, or the coprime discriminant compositum identity, gives
+    |Delta_(L_n)|=4^d * |Delta_(Q_n)|^2.
+The relative regulator ratios are d^4 over K and d^2 over Q by equality of the actual point groups. The CM period ratio is Omega_K^(d-1)=Omega_R^(2(d-1)), by the preceding minimality argument. Taking the ratio of the two BSD-normalized expressions proves the exact identity
+    Q_(L_n)/Q_K = 2^(d-1) * R_n^2.                         (2)
+By HEAT-020 the primary Sha group at p is trivial in this cyclic extension (b=0), so this is precisely U(L_n), not merely its quotient by a nonzero p-power. The same conclusion follows at the level of valuations from (1)--(2). In the one-branch notation of HEAT-022, Deuring factorization identifies the individual Hecke central values on the norm-pullback characters with the rational twists; thus their normalized product satisfies
+    R(C_cyc,n)=2^(d-1)*R_n.
+In this last equation R(C_cyc,n) denotes the normalized one-branch critical-value product of HEAT-023, while R_n denotes the real-line relative quotient from Section 2; they are not the same object. Indeed the inverse Gauss products remove half the local conductor sum, the primitive valuation normalization is p^(2n), and Omega_R/Omega_infty=2. Equation (2) is independently proved above and does not rely on that one-branch calculation.
+
+In particular the first cyclic layer has EXACT relative units:
+    E34: U(L_1)=2^4*121^2=234256, which is 6 mod25;
+    E210: U(L_1)=2^12*6876568063755625^2
+                 =193688323422059665222777729600000000,
+                 which is 92 mod169.
+The latter integer contains the odd factors 5^8*389^4*8527^4. These actual units are not one and do not even equal one modulo p^2; they are nevertheless positive rational norms and equal one modulo p, as predicted by HEAT-022. The result is not just a synthetic countermodel to a proposed implication. At the second cyclic layer the actual relative units are 106 mod125 for E34 and 1444 mod2197 for E210. Along the cyclotomic line the limit of U(L_n) exists, by HEAT-023 or the earlier ordinary norm theorem, with these same residues modulo p^3. The cyclic line is not cofinal in K_infty, so these residues are NOT certified residues of the full two-variable U_infty of HEAT-024.
+
+This forces a change of research target: it is false that U(L)=1 for every finite subextension of the tower, where U was normalized only by the chosen p-primary Sha order. One must not attempt to prove arbitrarily high congruences to one for such a fixed L. The actual positive odd factors in (2) are compatible with other-primary Sha and Tamagawa contributions in the full relative BSD formula, but do not by themselves determine those arithmetic contributions. In particular we do NOT infer from the analytic factor 11^4 in the first E34 CM layer that its 11-primary Sha has that exact order, without an independent arithmetic proof and a Tamagawa comparison. The normalized quantity in the full BSD conjecture divides by the full finite Sha order and local factors, not just one primary order. The proof of (2) therefore supplies no counterexample to BSD, and leaves the full relative formula unresolved.
+
+## 6. Handoff and limits
+
+- Executed exact symbol norms at two actual curves and two cyclotomic levels, including the new E210 products. The previous Manin vector and factor-16 normalization are inherited. No full independent Manin rank re-derivation was run. The script includes the local discriminant checks and verifies the exact first CM-layer values and second-layer residues. It computes the full enormous E210 second adjacent integer without estimating it numerically. PASS. Initial final-replay assertion used an incorrect value for (1+i)^12; corrected to -64 before the successful run. The critical-value norms had already been computed successfully without that added check.
+- Established the explicit Gaussian minimal differential by the height-two 2-torsion argument and fixed the factor c_K=4 in the stated convention. Established the exact CM cyclotomic-line relative quotient (2), and genuine nonidentity of both first-layer U values.
+- No computation of all other p-power character directions, no actual two-variable higher Katz coefficients, no evaluation of D_infty(f) or U_infty for the full square tower, no higher-field Sha computation at primes other than the chosen p, no full Node suite or independent proof-assistant verification. We do not represent the partial calculation as fulfillment of the full two-variable evaluation goal.
+- HEAT-026 registered in ORIGINAL-PROOFS.md as candidate application, priority pending. The published modular-symbol and formal-group facts are excluded from novelty, and the previous E34 calculation is explicitly acknowledged.
+- Next useful arithmetic target: independently certify the other-primary contributions in the first cyclic layers, or compute actual normalized Hecke values in noncyclotomic directions by algebraic Eisenstein reciprocity. The general rank-sensitive complex comparison and the absolute base BSD leading term remain unresolved; further formal norm identities alone do not prove them.
