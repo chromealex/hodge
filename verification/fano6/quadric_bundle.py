@@ -17,8 +17,11 @@ from components import Setting
 from coverage_j import covered_J
 
 
-def qb_mask(st, S, Pidx, minJ=4):
+def qb_mask(st, S, Pidx, minJ=None):
     d = st.d
+    if minJ is None:                              # dimension N = n-2: base dim n-1-|J| <= 3 and fibre CH_i = Q for i <= (N-4)/2
+        minJ = 2 if st.n == 6 else st.n - 4
+    assert d % 2 == 0, 'QB needs even d'
     h = d // 2
     S = np.array(S)
     goodcol = np.isin(S, [0, h]).all(0)          # coordinates where every monomial has exponent 0 or d/2
