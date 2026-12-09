@@ -1,0 +1,35 @@
+[
+  {
+    "p": 5,
+    "primitive": "2",
+    "plus": "29",
+    "minus": "10",
+    "plusValuation": 0,
+    "minusValuation": 1,
+    "conventionIndependentUpper": 1,
+    "exactRhoLength": 1,
+    "shaCriterion": "PASS_WITH_INHERITED_GRAS_AND_DESCENT"
+  },
+  {
+    "p": 13,
+    "primitive": "2",
+    "plus": "2104",
+    "minus": "1807",
+    "plusValuation": 0,
+    "minusValuation": 1,
+    "conventionIndependentUpper": 1,
+    "exactRhoLength": 1,
+    "shaCriterion": "PASS_WITH_INHERITED_GRAS_AND_DESCENT"
+  },
+  {
+    "p": 29,
+    "primitive": "2",
+    "plus": "7045",
+    "minus": "8526",
+    "plusValuation": 0,
+    "minusValuation": 1,
+    "conventionIndependentUpper": 1,
+    "exactRhoLength": 1,
+    "shaCriterion": "PASS_WITH_INHERITED_GRAS_AND_DESCENT"
+  }
+]

@@ -6676,3 +6676,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## Uniform Weber half-period relative index identity
 
 **Status:** exact family identity R_U/A=8^((p-1)/2) for good split p, also recovers bad-17 factor; finite-field-only sufficient certificate. Three existing prime fixtures PASS, no new prime closed. Classical CM and Kronecker limit formula prior art; specialized normalization priority unverified. No uniform bound on the faithful class-group component, no proof of BSD. [Proof and handoff](theory-heat-weber-general-split.md).
+
+
+---
+
+## Faithful Weber component via Rubin–Gras and optimal residue test
+
+**Status:** good split p only; explicit Weber subgroup identified after p-localization with odd elliptic units; componentwise class-group length identity via published Rubin theorem. Three actual previous fixtures replayed, exact faithful length one. Chebotarev optimality for fixed p; no uniform length/rank bound or new primary closure. Standard ingredients known; novelty of specialized comparison not established. [Proof and handoff](theory-heat-weber-faithful-component.md).
