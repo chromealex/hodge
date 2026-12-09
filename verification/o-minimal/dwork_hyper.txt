@@ -1,0 +1,12 @@
+('atypical', 'atypical', (0, 1, 1, 1, 0), False, False, 2) 120
+('atypical', 'atypical', (1, 1, 1, 1, 1), True, True, 2) 1
+('atypical', 'typical', (0, 1, 1, 1, 0), False, True, 1) 120
+('atypical', 'typical', (0, 1, 2, 1, 0), False, True, 1) 40
+('constant', 'flat', (0, 1, 1, 1, 0), False, True, None) 30
+('persistent', 'persistent', (0, 0, 1, 0, 0), False, True, 0) 360
+('persistent', 'persistent', (0, 0, 2, 0, 0), False, True, 0) 720
+('persistent', 'persistent', (0, 0, 3, 0, 0), False, True, 0) 90
+('typical', 'typical', (0, 0, 1, 1, 0), False, False, 1) 80
+('typical', 'typical', (0, 1, 1, 0, 0), False, False, 1) 160
+('typical', 'typical', (0, 1, 2, 1, 0), True, True, 1) 30
+{'atypical': 121, 'flat': 30, 'typical': 430, 'persistent': 1170}

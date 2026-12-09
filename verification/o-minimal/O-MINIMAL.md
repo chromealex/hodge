@@ -94,38 +94,77 @@ complex values for the coordinates, an independent real-form check is not needed
 - *flat at Fermat*: c(W) > 0 but no m in S acts on W at Fermat. (A lower bound only: the Higgs field may be non-zero at
   other points.)
 
-### Dwork pencil (S = {x0...x5}, dim 1): exact split of the 1751 (2,2)-directions
+**Warning (found in §5 below).** The *atypical* verdict "c(W) > dim Z" is only valid when the generic Mumford–Tate group
+acts on W through the full unitary/orthogonal group of the piece. When the piece is self-dual up to a twist, or a tensor
+product (joins, Thom–Sebastiani), the jump locus has much smaller codimension than c(W) and is often typical and dense.
+The Green "typical" verdicts are rigorous (Lemma OM-2); the "atypical" column of `pieces.txt` / `summary22.txt` is an
+upper bound only. §5 redoes the two cases that matter with the actual monodromy.
 
-| kind | pieces | (2,2)-directions |
+### All 123 components (`summary22.txt`, Fermat-point counts)
+
+- **4 components are "all typical"** at Fermat: every non-persistent (2,2)-direction lies in a Green-typical piece.
+  Example: the binary-block family Fermat + s x0^3 x1^3 (1337 persistent, 414 typical) and S = {x0^4x1^2, x0^2x1^4}
+  (1201, 550).
+- 3 components (dims 7, 8, 9) have no Green-typical piece. This is **not** evidence of atypicality: see §5.2, the dim-9
+  one is a product of three ball quotients and its Hodge locus is dense.
+
+## 5. Actual monodromy (answering "remove the big-monodromy condition")
+
+### 5.1 Dwork pencil: Katz + Beukers–Heckman (`dwork_hyper.py`, `dwork_hyper.txt`)
+
+Katz (Another look at the Dwork family, §5): the eigen-piece of the class of a (mod (1,...,1)) is hypergeometric with
+alpha = {r/6 : r not in {a_i - 1}}, beta = multiset {(a_i - 1)/6} minus one copy of each distinct value; rank =
+6 - #{distinct a_i} = chain length (asserted for every piece). A varying piece is primitive with infinite monodromy, so by
+Beukers–Heckman G^0 = SL (unitary over Q(zeta_6)) unless alpha and beta are both symmetric under x -> s - x for one s,
+in which case G^0 = SO/Sp. Codimension of the jump locus in the period domain of that group: h40 + h31 of V in the
+self-dual case, c(W) otherwise; on a curve, typical iff <= 1. (2,2)-directions:
+
+| piece | group | jump codim | (2,2)-dirs | verdict |
+|---|---|---|---|---|
+| rank 2, (3,1)+(2,2) | U(1,1) | 1 | 240 | typical, dense (CM points of a Shimura curve) |
+| rank 4 real, (3,1)+(2,2)^2+(1,3) | SO(2,2) | 1 | 30 | typical, dense |
+| rank 3, (3,1)+(2,2)+(1,3), self-dual up to twist | SO(2,1) | 1 | 120 | **typical, dense** (was "atypical" in §3) |
+| rank 3, (3,1)+(2,2)+(1,3), 10 pairs (2,2)^2 | SO, self-dual | 1 | 40 | **typical, dense** |
+| rank 3, (3,1)+(2,2)+(1,3), not self-dual | U(2,1) | 2 | 120 | atypical (Zilber–Pink: finitely many z) |
+| invariant rank 5, (1,1,1,1,1) | SO(5) (repo stage 136) | 2 | 1 | atypical |
+| rank 3 with alpha, beta interlacing (R = {1,3,5}) | finite | — | 30 | isotrivial, no jumps |
+| persistent | — | — | 1170 | — |
+
+Total 430 + 121 + 30 = 581 = 580 non-invariant + 1 invariant (matches README stages 31–32). So **430 of the 580
+non-invariant directions jump on a dense set of z**, 120 only atypically. The README/stage 76 proof (reviewed) makes all
+non-invariant Hodge classes algebraic on every smooth fiber anyway, so this is a structural explanation, not a new result.
+The 120 SL3-type pieces are the only non-invariant ones where Zilber–Pink would predict finitely many jump points.
+
+### 5.2 The dim-9 component Z_605: a product of three ball quotients (OM-4 RETRACTED)
+
+S = {x^4y^2, x^3y^3, x^2y^4} on the three blocks (x0,x1), (x2,x5), (x3,x4): Z_605 is the triple join
+F = f(x0,x1) + g(x2,x5) + h(x3,x4) of three binary sextics, each with 3 = dim M_{0,6} moduli. By Thom–Sebastiani
+H^4_prim(X) = sum over (j1,j2,j3), j1+j2+j3 = 0 mod 6, of H~(f)_{j1} ⊗ H~(g)_{j2} ⊗ H~(h)_{j3}, where H~(f)_j is the
+j-eigenspace of H^1 of the cyclic cover C_f : z^6 = f (j != 0, dim 4) or the Tate space H^0_prim(f = 0) (j = 0, dim 5).
+The pieces of `pieces.py` are exactly these (block sums a0+a1 mod 6).
+
+- j = 2, 4: H^1(z^3 = f), six branch points of weight 1/3: Deligne–Mostow, period map M_{0,6} -> B^3 is a local
+  isomorphism, lattice arithmetic (INT holds). j = 3: genus-2 curves y^2 = f, Sp4. j = 1, 5: h^{1,0} = 0, constant.
+- So the generic Mumford–Tate algebra of Z_605 is (su(1,3) + sp4)^3 (Goursat: non-isomorphic simple factors) plus
+  centre: **level 1**, not >= 3. BKU's "typical locus empty" does not apply inside Z_605.
+- Example of a dense typical family: the piece (0,2,4) carries a Hodge class iff H^1(C_g)_2 and H^1(C_h)_2 are isogenous
+  (Q(zeta_3)-Hodge structures). In B^3 x B^3 this is a Hecke translate of the diagonal, codim 3; Z_605 -> B^3_g x B^3_h is
+  a local isomorphism, so the jump locus has codim 3 in Z_605 = codim in the period domain: **typical**, with infinitely
+  many components (Hecke translates), dense. So OM-4 ("everything atypical, finitely many maximal sub-loci") is false;
+  the c(W) = 60 count was wrong because the group on that piece is U(1,3) x U(3,1) acting on a tensor product, not
+  U(V).
+
+**What is true instead (OM-7).** Split the 1146 non-persistent (2,2)-directions of Z_605 by the number of zero blocks:
+
+| pieces (up to conj) | (2,2)-dirs | Hodge classes there are |
 |---|---|---|
-| persistent | 375 | 1170 |
-| typical (U(1,1)-type: V of type (3,1)+(2,2), 120 pairs; K3-type self-conjugate (3,1)+(2,2)^2+(1,3), 15) | 135 | 270 |
-| atypical non-invariant (c = 2) | 130 | 280 |
-| atypical invariant block (1,1,1,1,1), c = 2 | 1 | 1 |
-| flat at Fermat (c = 2 > 1, so also atypical) | 15 | 30 |
+| one zero block: (0,2,4), (0,3,3) | 420 | H^0_prim(f = 0) ⊗ H^{1,1}-type classes of the sextic surface {g + h = 0} ⊂ P^3: cones p * D over curves D (Lefschetz (1,1)) — **algebraic on every smooth member** |
+| no zero block: (1,2,3), (2,2,2), (2,5,5), (3,4,5) | 726 | via Shioda–Katsura, Hodge classes in H^1(C_f) ⊗ H^1(C_g) ⊗ H^1(C_h) ⊗ H^1(F_6) on a product of four curves (F_6 the Fermat sextic curve) |
 
-Check: 270 + 280 + 30 = 580 = the "580 possible non-invariant mixed (2,2) directions" of README stages 31–32, and the
-invariant block contributes the one remaining direction. Reading:
-
-- 270 directions jump on a **dense** set of Dwork parameters (rank-2 hypergeometric pieces, i.e. Shimura-curve type; the
-  jump points are their CM points). This is consistent with, and explains, why the repo needed a *uniform* geometric
-  argument (Hesse elliptic / K3 quotients, stages 31–76) for the non-invariant part rather than a point-by-point one.
-- The invariant block is atypical (c = 2 > 1). Zilber–Pink predicts finitely many z with an invariant Hodge class; this
-  is the same expectation that the stage 78/96/250 and cm-points/EFFECTIVE.md results address. o-minimality gives no
-  new information on points beyond BBU, which the repo already uses.
-
-### All 123 components (`summary22.txt`)
-
-- **4 components are "all typical"**: every non-persistent (2,2)-direction lies in a typical piece. Example: the
-  binary-block family Fermat + s x0^3 x1^3 (1337 persistent, 414 typical, nothing atypical) and the 2-dim family
-  S = {x0^4x1^2, x0^2x1^4} (1201 persistent, 550 typical). For these, beyond the very general member, HC needs a uniform
-  argument on a dense family of jump loci (join/curve structure: these are the Deligne–Mostow-type cyclic-cover pieces).
-- **3 components have no typical piece at all** (dims 7, 8, 9, |P| = 432, 637, 605; all S start with x0^4x1^2, x0^3x1^3,
-  x0^2x1^4). For the dim-9 one (|P| = 605) *every* non-persistent piece is atypical (c > 9). So, granting big monodromy on
-  each piece, every Hodge class that is not generic on this component appears only on finitely many maximal
-  positive-dimensional sub-loci (BKU) and on isolated points (finitely many under Zilber–Pink). This is the cleanest case
-  in which the o-minimal theory reduces "HC on all members of a component" to finitely many sub-families plus points.
-- 120 components have at least one typical piece; 107 have undecided pieces, 118 have atypical pieces.
+So HC on *all* members of Z_605 reduces to HC for degree-4 Hodge classes on products C_f x C_g x C_h x F_6 of
+mu_6-curves (abelian-variety Hodge classes, including Weil-type ones; cf. the abelian6 thread). The first row needs the
+cone description of the j = 0 pieces (as in JOIN-BLOCKS.md) to be surjective onto those characters: standard for joins,
+to be checked by the reviewer.
 
 ## 4. Honest limits
 
