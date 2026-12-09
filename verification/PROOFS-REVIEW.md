@@ -1933,7 +1933,14 @@ DC 30/30, FC 15/15).
    - The local signs are det[T_S (complex orientation), i·e_k] in coordinates w = log u_I. Transversality: det ≠ 0.
 5. **Closure of S₁:** no extra points in the torus. The order vectors of u along all 10 boundary divisors of M̄_{0,5} are nonzero, and no two are negatively proportional (checked). So no boundary stratum maps into Z°, and S̄₁ ∩ Z° = image of M_{0,5}.
 
-**What remains not fully rigorous.** In the 1-D problem the realisability interval is **compact and explicit** for most (i₀,i₅), e.g. (0,2): s ∈ [−1.63, 1.63].
+**UPDATE (exact count, `ml10_interval.py`):** the gap is **closed**.
+- With r = 1/10 we have log(10r) = 0, so on the line log|f| = s·k we can substitute q = e^{s/den}. Then |f_j|² are powers of q, and Y₁ = (Im t)², Y₂ = (Im τ)², P = (x₁−x₂)²+Y₁+Y₂−|t−τ|² and h = P² − 4Y₁Y₂ are **Laurent polynomials in q**.
+- S₁∩T ⟺ q > 0, Y₁,Y₂ ≥ 0, h(q) = 0, with branch sign(P).
+- Exact isolation of the real roots (sympy) gives, for **all 30** (i₀,i₅), **exactly 2** admissible roots q. These are algebraic numbers, e.g. (√6±√2)/2 and 0.91322/1.09503.
+- Each root gives a conjugate pair (t,τ), and exactly one of the pairs satisfies the small-root condition (margin |u_{i5}| ≈ 0.007 vs |u_{i0}| ≈ 1.39).
+- With nonzero local signs (transversality), S₁·T = ±2 in the parameter plane, ≠ 0. **The conclusion of ML-10 is proved** (given the standard facts in items 2–3).
+
+**What remained before the update.** In the 1-D problem the realisability interval is **compact and explicit** for most (i₀,i₅), e.g. (0,2): s ∈ [−1.63, 1.63].
 - The roots were found by a scan with step 4·10⁻⁷ (8·10⁶ points): 2 sign changes, and no near-zero minima of |g| without a sign change.
 - For a fully rigorous proof, one interval computation (mpmath.iv) on this one segment for one choice of (i₀,i₅) is enough. The 30 choices are only for control.
 - This is a finite, elementary step. It is much stronger than "random Newton starts".
@@ -1951,6 +1958,7 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-09: ML-10 completeness of S1∩T CLOSED by exact count (Laurent polynomials in q, sympy real_roots): 2 roots for all 30 tori. The cycle for v at psi=5/3 is proved.
 - 2026-12-09: ML-10 cycle S1 at psi=5/3 CORRECT (exact identities, index +-2 in parameter plane by own reduction to a 1-D problem, closure without boundary points in the torus); V-component proportional to v automatically (h^{2,2}(V)=1). Missing: one interval computation on a compact segment.
 - 2026-12-09: YM QM-0..4 (a1e8c49) CORRECT, standard (Knabe/RK); theta_n and the operator inequality checked (ym_qm2_check.py).
 - 2026-12-09: YM PHYS-1..6 (2776d9a) all CORRECT, standard/classical; PHYS-6 checked numerically (ym_phys6_check.py); caveat PHYS-6(b) zero-mode conditioning. No progress on the gap.
