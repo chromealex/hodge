@@ -2971,3 +2971,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR45 — Signed simultaneous descent for dyadic (3,7)
 
 **Status: PRIORITY UNRESOLVED.** Specific exact class/unit certificate and joint residue reduction to one genus-six twist in PROOF-AR45.md; classical tools credited. Remaining s=1 unresolved; no claim of general Beal proof.
+
+
+## Candidate AR46 — Uniform gap-logarithm and linked-depth theorem
+
+**Status: PRIORITY UNRESOLVED.** Specialized generalization of AR39–44 to arbitrary coprime exponents, rational twists and local primes. Classical Neron, logarithm and Strassmann theory credited. See PROOF-AR46.md for full proof and rank-dependent limitations. No general Beal proof or new unrestricted signature exclusion.
