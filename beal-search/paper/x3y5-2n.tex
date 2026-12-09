@@ -1,0 +1,270 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\OO}{\mathcal{O}}
+
+\title{The equation $x^3+y^5=2^n$}
+\author{Aleksandr Silaev}
+\address{Zillion Whales LLC}
+\date{DRAFT, \today}
+
+\begin{abstract}
+We prove that the equation $A^3+B^5=2^n$ has no solutions in coprime integers $A,B$ with $|A|,|B|>1$ and $n\ge 2$.
+Equivalently, the generalized Fermat equation of signature $(3,5,n)$ has no primitive solution whose third term is a power of two.
+The cases $3\mid n$ and $5\mid n$ follow from known results on signatures $(3,3,5)$ and $(5,5,3)$.
+For $\gcd(n,15)=1$ we combine a descent in the pure fields $\Q(\sqrt[3]{2})$ and $\Q(\sqrt[5]{2})$ with a sieve modulo $9$, $25$ and $29$.
+This reduces the problem to $n\equiv 1\pmod{15}$ and to rational points on the genus four curve $C:x^3+y^5=2$ that lie in the $2$-adic residue disc of the point at infinity.
+We show that $J(C)(\Q)$ has rank exactly $2$, using a $(1-\zeta_3)$-descent and an explicit divisor of degree $3$.
+A uniform $2$-adic Chabauty--Coleman estimate then excludes that disc for all $n$ at once.
+\end{abstract}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+
+The generalized Fermat equation
+\begin{equation}\label{eq:gfe}
+x^p+y^q=z^r,\qquad \gcd(x,y,z)=1,\qquad \tfrac1p+\tfrac1q+\tfrac1r<1
+\end{equation}
+has finitely many primitive solutions for each fixed signature $(p,q,r)$ by Darmon and Granville \cite{DG}.
+The Beal conjecture predicts that there are none with $\min(p,q,r)\ge 3$.
+Among signatures with three pairwise distinct exponents $\ge 3$, very few are completely solved; see the survey of Ratcliffe and Grechuk \cite{RG}.
+For signature $(3,5,r)$ the case $r=7$ has partial results by Dahmen and Siksek \cite{DS}, and the case $(5,p,3)$ has been studied by Pacetti and Villagra Torcomian \cite{PVT}.
+Their unconditional nonexistence results do not apply when the term raised to the varying exponent is even and divisible by neither $3$ nor $5$, which is exactly the situation below.
+
+In this note we fix the third term to be a power of $2$ and let the exponent vary.
+
+\begin{theorem}\label{thm:main}
+There are no integers $A,B,n$ with $\gcd(A,B)=1$, $|A|>1$, $|B|>1$, $n\ge 2$ and
+\[
+A^3+B^5=2^n.
+\]
+\end{theorem}
+
+Signs are arbitrary, so the theorem also covers $A^3-B^5=\pm 2^n$.
+In the language of \eqref{eq:gfe} it says that no primitive solution of signature $(3,5,r)$, for any $r\ge 2$, has $z$ equal to a power of $2$ (up to sign), apart from the trivial $1+1=2$.
+
+\begin{remark}
+For $n=1$ the equation $A^3+B^5=2$ asks for the integral points of the curve $C$ below other than $(1,1)$.
+Our argument treats only the residue disc at infinity, so we do not settle $n=1$; it is not a Beal-type case.
+\end{remark}
+
+\subsection*{Strategy}
+Section~\ref{sec:known} disposes of $3\mid n$ and $5\mid n$ using theorems of Bruin and of Poonen.
+For $\gcd(n,15)=1$, factoring $2^n-A^3$ in $\Q(\sqrt[3]2)$ and $2^n-B^5$ in $\Q(\sqrt[5]2)$ (Section~\ref{sec:descent}) gives power relations with a finite set of unit labels.
+A joint sieve modulo $9,25,29$ leaves only $n\equiv1\pmod{15}$ and one label.
+Writing $n=15k+1$ with $k\ge1$, the point $(A/2^{5k},B/2^{3k})$ is a rational point on
+\[
+C:\; x^3+y^5=2
+\]
+whose parameter $t=x/y^2$ has $2$-adic valuation $k\ge 1$.
+Section~\ref{sec:rank} shows $\operatorname{rank}J(\Q)=2$, and Section~\ref{sec:chabauty} shows that no rational point other than $\infty$ lies in the disc $v_2(t)\ge1$.
+
+All computations are elementary or use PARI/GP \cite{PARI}; scripts are listed in Section~\ref{sec:comp}.
+
+\section{The cases $3\mid n$ and $5\mid n$}\label{sec:known}
+
+A solution has $A,B$ odd, since $A^3+B^5$ is even and $\gcd(A,B)=1$.
+
+If $n=3m$, then $(2^m)^3+(-A)^3=B^5$ is a primitive solution of $x^3+y^3=z^5$ with $xyz\ne0$ and $|z|>1$.
+Bruin \cite{Bruin} proved that there are none; see also \cite[Theorem~1.1]{BBF} for the signed statement.
+
+If $n=5m$, then $(2^m)^5+(-B)^5=A^3$ is a primitive solution of $x^5+y^5=z^3$ with $|xy|>1$, excluded by Poonen \cite{Poonen}; cf.\ \cite[Theorem~1.6(ii)]{KL}.
+(Darmon and Merel \cite{DM} treat the general equation $x^n+y^n=z^3$.)
+
+From now on $\gcd(n,15)=1$.
+
+\section{Descent in two pure fields}\label{sec:descent}
+
+\subsection{Arithmetic of the fields}
+Let $F_3=\Q(\theta)$, $\theta^3=2$, and $F_5=\Q(\phi)$, $\phi^5=2$.
+The polynomials $T^p-2$ are Eisenstein at $2$, and $(T+2)^p-2$ is Eisenstein at $p$ for $p=3,5$, so $\OO_{F_3}=\Z[\theta]$ and $\OO_{F_5}=\Z[\phi]$, with discriminants $-108$ and $50000$.
+Minkowski's bound is $<3$ for $F_3$ and $<14$ for $F_5$.
+The prime of norm $2$ in $F_3$ is $(\theta)$.
+In $F_5$ the primes of norm at most $13$ are generated by
+\[
+\phi,\quad 1-\phi^2,\quad -1-\phi^2,\quad 1-\phi^3,\quad -1+\phi^2-\phi^4
+\]
+of norms $2,3,5,7,13$, and they are the only ones.
+Hence $h(F_3)=h(F_5)=1$.
+
+Put $\varepsilon=\theta-1$ and $U=1+\phi+\phi^2+\phi^3+\phi^4$, $V=1+\phi+\phi^3$; all three have norm $1$.
+An exhaustive check modulo $25$ (resp.\ $9$) shows that $\varepsilon^e$ is not a fifth power in $\OO_{F_3}/25$ for $e\not\equiv0\pmod 5$, and $U^aV^b$ is not a cube in $\OO_{F_5}/9$ for $(a,b)\not\equiv(0,0)\pmod3$.
+Since the unit ranks are $1$ and $2$ and the roots of unity are $\pm1$, it follows that $\varepsilon$ generates $\OO_{F_3}^\times/(\OO_{F_3}^{\times})^5$ and $U,V$ generate $\OO_{F_5}^\times/(\OO_{F_5}^\times)^3$.
+
+\subsection{Coprimality}
+\begin{lemma}
+If $A^3+B^5=2^n$ with $\gcd(A,B)=1$ and $\gcd(n,15)=1$, then $3\nmid B$ and $5\nmid A$.
+\end{lemma}
+\begin{proof}
+Suppose $p\mid B$ with $p=3$ (the case $p=5$, $p\mid A$ is identical).
+Then $2^n\equiv A^3\pmod{p^2}$ with $p\nmid A$.
+Raising to the power $p-1$ gives $2^{n(p-1)}\equiv1\pmod{p^2}$.
+Since $2^{p-1}\not\equiv1\pmod{p^2}$ for $p=3,5$, the order of $2$ modulo $p^2$ is $p(p-1)$, so $p\mid n$, a contradiction.
+\end{proof}
+
+\subsection{Power relations}
+Let $u=\theta^n$.
+Since $3\nmid n$, $N_{F_3/\Q}(u-A)=2^n-A^3=B^5$.
+In the Galois closure, two conjugates of $u-A$ have a common prime factor only above $3$ or above primes dividing both $A$ and $2$; neither occurs because $A$ is odd and $3\nmid B$.
+So the ideal $(u-A)$ is a fifth power, hence $u-A=\pm\varepsilon^{e}\beta^5$ with $\beta\in\OO_{F_3}$.
+The same argument in $F_5$ with $v=\phi^n$ gives $v-B=\pm U^aV^b\gamma^3$ with $\gamma\in\OO_{F_5}$.
+Signs are absorbed since the exponents are odd.
+
+Write $n=15k+s$ with $s\in\{1,2,4,7,8,11,13,14\}$ and $x=A/2^{5k}$, $y=B/2^{3k}$.
+Then
+\begin{equation}\label{eq:twisted}
+x^3+y^5=2^s,\qquad \theta^s-x=\varepsilon^e(\beta/2^k)^5,\qquad \phi^s-y=U^aV^b(\gamma/2^k)^3,
+\end{equation}
+where $e\in\Z/5$ and $(a,b)\in(\Z/3)^2$; there are $45$ labels $(e,a,b)$, and the label does not depend on $k$.
+
+\subsection{The sieve}
+For each $s$ and each label we test whether \eqref{eq:twisted} has a solution modulo $m\in\{9,25,29\}$, with $x,y$ running over all residues (units and non-units).
+Modulo $9$ we use the cube condition in $\OO_{F_5}/9$, modulo $25$ the fifth-power condition in $\OO_{F_3}/25$, and modulo $29$ both conditions, using
+\[
+T^3-2\equiv(T+3)(T^2-3T+9),\qquad T^5-2\equiv(T+8)(T^2+10T+6)(T^2+11T+6)\pmod{29}.
+\]
+The numbers of surviving labels after the moduli $9$, $25$, $29$ are:
+\begin{center}
+\begin{tabular}{c|cccccccc}
+$s$ & 1 & 2 & 4 & 7 & 8 & 11 & 13 & 14\\\hline
+survivors & 5,1,1 & 0 & 0 & 0 & 0 & 0 & 5,1,0 & 0
+\end{tabular}
+\end{center}
+The single survivor for $s=1$ is $(e,a,b)=(1,2,0)$; it is the label of the point $(1,1)$.
+
+\begin{proposition}\label{prop:reduce}
+A solution as in Theorem~\ref{thm:main} with $\gcd(n,15)=1$ has $n=15k+1$ with $k\ge1$, and $(x,y)=(A/2^{5k},B/2^{3k})\in C(\Q)$ with $v_2(x/y^2)=k$.
+\end{proposition}
+\begin{proof}
+Only $s=1$ survives the sieve. Then $n\ge2$ forces $k\ge1$.
+Since $A,B$ are odd, $v_2(x)=-5k$ and $v_2(y)=-3k$, so $t=x/y^2$ has $v_2(t)=k$.
+\end{proof}
+
+\section{The Mordell--Weil rank of $J(C)$}\label{sec:rank}
+
+The curve $C:x^3+y^5=2$ is smooth of genus $4$ with one point $\infty$ at infinity. Let $J$ be its Jacobian.
+
+\subsection{Lower bound}
+One checks
+\[
+y^5+(-y^2+y-1)^3-2=-(y^3-y^2-1)(y^3-3y^2+3y-3).
+\]
+Let $y_1,y_2,y_3$ be the roots of $y^3-y^2-1$ and $x_i=-y_i^2+y_i-1$.
+Then $Q_i=(x_i,y_i)\in C$ and $D=Q_1+Q_2+Q_3-3\infty$ is a rational divisor.
+Let $P=(1,1)-\infty$.
+In Section~\ref{sec:chabauty} we show that $P$ and $D$ have $\Q_2$-linearly independent logarithms, so $\operatorname{rank}J(\Q)\ge2$.
+
+\subsection{Upper bound by $(1-\zeta_3)$-descent}
+Replacing $x$ by $-z$, $C$ is the cyclic triple cover $z^3=f(y)$ with $f(y)=y^5-2$.
+Let $K=\Q(\zeta_3)$ and $\varphi=1-\zeta_3\in\operatorname{End}_K(J)$.
+Since $f$ is irreducible over $K$ and $3\nmid\deg f$, $J(K)[\varphi]=0$; as complex conjugation anticommutes with $\zeta_3-\zeta_3^{-1}$, we get
+\[
+\operatorname{rank}J(\Q)=\dim_{\F_3}J(K)/\varphi J(K).
+\]
+Let $L=K[T]/(f(T))=\Q(\zeta_3,\sqrt[5]2)$, of degree $10$.
+By Poonen--Schaefer \cite{PS} and Schaefer \cite{Schaefer}, $y-T$ induces an injection
+\[
+J(K)/\varphi J(K)\hookrightarrow \operatorname{Sel}^{\varphi}\subseteq H:=\ker\bigl(N:L(S,3)\to K^\times/K^{\times3}\bigr),
+\]
+where $S$ is the set of primes above $2,3,5$, and $\operatorname{Sel}^{\varphi}$ is cut out by local conditions.
+PARI gives $h(L)=1$ (certified with \texttt{bnfcertify}) and trivial $S$-class group, so $\dim L(S,3)=9$, and the norm map has rank $4$, so $\dim H=5$.
+At the unique prime $v$ of $K$ above $3$, $f$ factors over $K_v$ into factors of degrees $1$ and $4$, so the local image $J(K_v)/\varphi J(K_v)$ has dimension $\dim J(K_v)[\varphi]+g=1+4=5$.
+Images of $K_v$-points and of $K_v$-rational sums of conjugate points over the unramified quadratic extension span a subspace of dimension $5$, hence the whole local image.
+Imposing only this local condition at $3$ already gives
+\[
+\dim_{\F_3}\{h\in H:\ \operatorname{res}_v(h)\in\operatorname{im}\delta_v\}=2.
+\]
+Thus $\operatorname{rank}J(\Q)\le2$, and with the lower bound, $\operatorname{rank}J(\Q)=2$.
+
+\section{Chabauty--Coleman in the disc at infinity}\label{sec:chabauty}
+
+\subsection{Local coordinates}
+Put $t=x/y^2$, $z=1/y$.
+Then $z+t^3=2z^6$, and writing $z=-t^3h$ we get $h=1-2t^{15}h^6$, which has a unique solution $h\in1+2t^{15}\Z_2[[t]]$ for $t\in 2\Z_2$ (and in fact for $|t|_2\le 1$ after scaling, see below).
+A basis of holomorphic differentials is $y^2\omega,\ x\omega,\ y\omega,\ \omega$ with $\omega=dx/y^4$; their orders at $\infty$ are $0,1,3,6$.
+In terms of $Z=2t^{15}$ and $D_t=t\,\frac{d}{dt}$, they are $t^{d-1}c_d(Z)\,dt$ for $d=1,2,4,7$, where
+\[
+c_1=c_2=-5-2D_t(h)/h,\quad c_4=5h+2D_t(h),\quad c_7=-5h^2-2hD_t(h)
+\]
+are power series in $Z$ with integer coefficients $c_{d,j}$, and $c_{d,0}=-5,-5,5,-5$.
+Their formal integrals are
+\[
+I_d(t)=\sum_{j\ge0}c_{d,j}\,2^j\,\frac{t^{d+15j}}{d+15j}.
+\]
+Over $\Q_2(2^{1/15})$, the change of variables $X=x/2^{1/3}$, $Y=y/2^{1/5}$ identifies $C$ with $X^3+Y^5=1$, which has good reduction at $2$.
+The points $P$, $Q_i$, and every point with $t\in 2\Z_2$ lie in the residue disc of $\infty$ for this model, so $I_d$ computes the abelian logarithm $\log_J$ on the classes of these divisors.
+
+\subsection{The two known classes}
+The $t_i=y_i^2-2y_i$ are roots of $t^3+t^2+4t+3$, which is irreducible modulo $2$, so $t_i$ are $2$-adic units, and $\sum_i I_d(t_i)$ is computed from the power sums $T_m=\sum t_i^m$, which satisfy $T_0=3$, $T_1=-1$, $T_2=-7$, $T_m=-T_{m-1}-4T_{m-2}-3T_{m-3}$.
+Truncating at $j=64$ (the tail has valuation $>32$ after scaling by $16$) gives, in rows $d=1,2,4,7$,
+\begin{align*}
+16\log P&\equiv(3458258796,\,1213994500,\,3503815292,\,2951802896)\pmod{2^{32}},\\
+16\log D&\equiv(2227984764,\,3367585588,\,3561350060,\,689771568)\pmod{2^{32}}.
+\end{align*}
+For the $2\times2$ minors $M_{ab}=\log_aP\log_bD-\log_bP\log_aD$ on rows $\{1,4,7\}$ one finds
+\[
+v_2(M_{14})=v_2(M_{17})=v_2(M_{47})=-1.
+\]
+In particular $P,D$ are independent, so $\operatorname{rank}J(\Q)=2$, and $\log P,\log D$ span $\log J(\Q)\otimes\Q_2$.
+
+\subsection{The disc is empty}
+\begin{proposition}\label{prop:disc}
+The only point of $C(\Q)$ with $t\in2\Z_2$ is $\infty$.
+\end{proposition}
+\begin{proof}
+Let $Q\in C(\Q)$ with $k=v_2(t(Q))\ge1$.
+For $j\ge1$ the $j$-th term of $I_d$ has valuation larger than the $j=0$ term, since $d+15j<2^{15j}$.
+Hence $v_2(I_d(t))=dk-v_2(d)$, i.e.\ the valuations of $\log_1Q,\log_4Q,\log_7Q$ are $k$, $4k-2$, $7k$.
+Since the rank is $2$, the determinant of $(\log P,\log D,\log Q)$ on rows $1,4,7$ vanishes.
+Expanding along the last column, its three terms have valuations
+\[
+v_2(M_{47})+k=k-1,\qquad v_2(M_{17})+4k-2=4k-3,\qquad v_2(M_{14})+7k=7k-1.
+\]
+For $k\ge1$ the first is strictly the smallest, so the determinant has valuation $k-1$ and is nonzero, a contradiction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Combine Section~\ref{sec:known}, Proposition~\ref{prop:reduce} and Proposition~\ref{prop:disc}.
+\end{proof}
+
+\section{Computations}\label{sec:comp}
+All scripts are in the repository \url{https://github.com/chromealex/hodge}, branches \texttt{feature/beal-search} (directory \texttt{beal-search}) and \texttt{main} (directory \texttt{verification/proofs-review}).
+\begin{itemize}
+\item Class numbers, units and the 45-label sieve: \texttt{verifyAR44.mjs}; independent re-implementation \texttt{beal\_ar42\_ar44\_sieve\_check.py}.
+\item Descent bound $\operatorname{rank}J(\Q)\le2$: \texttt{PROOF-AR40.md}, \texttt{PROOF-AR40-INDEPENDENT.md}; independent PARI checks \texttt{beal\_ar40\_descent\_check.py} and \texttt{dyadic37/desc37.py}.
+\item Logarithms and minors: \texttt{verifyAR43.mjs}; independent recomputation \texttt{beal\_ar43\_logs.py}.
+\end{itemize}
+
+\section{Outlook}
+The same method reduces $A^3+B^7=2^n$ to a single twist $x^3+y^7=2$ of genus $6$; finishing it requires a rank bound and a second explicit divisor.
+
+\begin{thebibliography}{99}
+\bibitem{BBF} M.~A. Bennett, C.~Bruni, N.~Freitas, \emph{Sums of two cubes as twisted perfect powers, revisited}, Algebra Number Theory 12 (2018), 959--999.
+\bibitem{Bruin} N.~Bruin, \emph{On powers as sums of two cubes}, ANTS IV, LNCS 1838 (2000), 169--184.
+\bibitem{DG} H.~Darmon, A.~Granville, \emph{On the equations $z^m=F(x,y)$ and $Ax^p+By^q=Cz^r$}, Bull. London Math. Soc. 27 (1995), 513--543.
+\bibitem{DM} H.~Darmon, L.~Merel, \emph{Winding quotients and some variants of Fermat's Last Theorem}, J. reine angew. Math. 490 (1997), 81--100.
+\bibitem{DS} S.~Dahmen, S.~Siksek, \emph{Perfect powers expressible as sums of two fifth or seventh powers}, Acta Arith. 164 (2014); and working paper on $x^5+y^3=z^7$ (2024). \textit{[check exact reference]}
+\bibitem{KL} O.~Kihel, C.~Levesque, \emph{On a few Diophantine equations related to Fermat's Last Theorem}, Canad. Math. Bull. 45 (2002), 247--256.
+\bibitem{PARI} The PARI~Group, \emph{PARI/GP}, Univ. Bordeaux.
+\bibitem{PS} B.~Poonen, E.~F. Schaefer, \emph{Explicit descent for Jacobians of cyclic covers of the projective line}, J. reine angew. Math. 488 (1997), 141--188.
+\bibitem{Poonen} B.~Poonen, \emph{Some Diophantine equations of the form $x^n+y^n=z^m$}, Acta Arith. 86 (1998), 193--205.
+\bibitem{PVT} A.~Pacetti, L.~Villagra Torcomian, \emph{On the generalized Fermat equation of signature $(5,p,3)$}, arXiv:2512.17845.
+\bibitem{RG} A.~Ratcliffe, B.~Grechuk, \emph{Generalised Fermat equation: a survey of solved cases}, Expo. Math. 43 (2025), 125688.
+\bibitem{Schaefer} E.~F. Schaefer, \emph{Computing a Selmer group of a Jacobian using functions on the curve}, Math. Ann. 310 (1998), 447--471; corrected version arXiv:1507.08325.
+\bibitem{Coleman} R.~F. Coleman, \emph{Effective Chabauty}, Duke Math. J. 52 (1985), 765--770.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,11 @@
+n=7 s=1  deg L=14 disc=[-1, 1; 2, 12; 3, 7; 7, 14] Cl=[]
+primes of L over 3 (e,f): [[2, 1], [2, 6]]  S-class group 1
+dim L(S,3) = 12
+local cube-quotient dims at primes over 3: [4, 14]
+rank of norm map: 5  rank loc3 on L(S,3): 11
+quadratic-point divisors used: 27
+added global images of P and D: 2
+local points over K_3: 167 tries 30000
+local image rank at 3: 7
+global P,D in Sel? coords: [Mod(0, 3), Mod(0, 3), Mod(0, 3), Mod(0, 3), Mod(0, 3), Mod(0, 3), Mod(0, 3), Mod(0, 3), Mod(0, 3), Mod(0, 3), Mod(0, 3), Mod(0, 3), Mod(0, 3), Mod(0, 3), Mod(0, 3), Mod(0, 3), Mod(0, 3), Mod(2, 3), Mod(1, 3), Mod(0, 3), Mod(2, 3), Mod(1, 3), Mod(2, 3)]
+Selmer upper bound dim = 2  => rank J(Q) <= 2
