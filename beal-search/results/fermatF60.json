@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "cubeGaps": 478,
+  "generalBounds": 1522,
+  "distinctBounds": 1522,
+  "distinctSignatureChecks": 720,
+  "modelChanges": 50,
+  "localTriples": 5,
+  "jointValuationChecks": 75
+}
