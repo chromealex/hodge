@@ -69,6 +69,8 @@ The current tree contains 166 theory notes. This initial pass collects 16 select
 
 | HEAT-015 | Marked cup isotropy, class-group kernel and local duality rank certificate | Candidate application; Tate duality and class field theory known. Priority pending. |
 
+| HEAT-016 | Maximal CM subfield of marked Kummer tower and CM induction obstruction | Candidate application; CM characterization, induction and Katz theory known. Priority pending. |
+
 ## Collected proof arguments
 
 The following are complete selected argument sections from the source notes, not just theorem summaries. References and assumptions outside a selected section remain available at the immutable source link. Historical statements about source checks or experiments refer to the original stages, not a new verification today.
@@ -2489,3 +2491,67 @@ These are rigorous existence certificates in the enlarged restricted-ramificatio
 - Constructed provably nonzero adjacent obstructions on enlarged S', explicitly accounting for the enlargement cost. No concrete q_i or field-specific Hilbert symbol evaluated.
 - Exact finite linear-algebra replay: 6,144 checks PASS in JavaScript, p=3,5,7,13, local duality toy models of dimensions 1 through 6, 64 deterministic fixtures each. Tests verify rank, annihilator, reciprocity and support-bound identities for arbitrary subspaces, not global arithmetic. Full Node suite and independent proof-assistant verification not run.
 - HEAT-015 recorded in ORIGINAL-PROOFS.md as candidate application, priority pending. The classical duality and Hilbert symbol statements are excluded from novelty. Next: compute actual original-S localization images for a specific curve, or leave this finite descent approach if no analytic connection emerges. No proof of BSD or RH.
+
+
+---
+
+## HEAT-016. Maximal CM subfield of marked Kummer tower and CM induction obstruction
+
+**Status:** Candidate application — priority pending. Standard CM and induction theory excluded from novelty; no p-adic or complex rank order proved.
+
+**Origin:** [theory-heat-maximal-cm-induction-obstruction.md](theory-heat-maximal-cm-induction-obstruction.md), from 8e97db4d9394083f860f5e639cae84d2350436e6.
+
+Continuation of HEAT-015 at 8e97db4d9394083f860f5e639cae84d2350436e6. This is a field-theoretic obstruction to a particular proposed passage from the mixed Selmer calculation to p-adic Hecke L-functions. It does not rule out nonabelian Iwasawa theory, other constructions of p-adic L-functions, or a complex rank converse by a different method.
+
+### 1. Hypotheses and literature
+
+Keep E_D:y^2=x^3-D^2*x over Q, K=Q(i), p>=5 a good split auxiliary prime and two marked rational points P,Q with the full split affine image at every p-power level as in HEAT-006. For N>=1 put R=Z/p^N, U=R^*, M_N=K(E[p^N],p^(-N)P,p^(-N)Q), T_N=K(E[p^N]). Write G_N=Gal(M_N/Q) and H_N=Gal(M_N/K). These fields are normal over Q since the curve and marked points are rational. The full image assumption gives H_N=R^4 semidirect (U x U), with independent scalar multiplication of the two rank-two translation rows. Write V_N=R^4 for the translation subgroup, and D_N for the kernel of (u,v)->uv in U x U.
+
+The standard characterization of CM fields by the embedding-independent complex conjugation and its centrality in a Galois closure is used below. Literature check 2026-12-09: Hida, The Iwasawa mu-invariant of p-adic Hecke L-functions, Ann. of Math. 172 (2010), 41–137, DOI 10.4007/annals.2010.172.41 (publisher abstract); Büyükboduk and Sakamoto, L-Invariants, p-Adic Heights, and Factorization of p-Adic L-Functions, IMRN 2023(4), 2867ff, DOI 10.1093/imrn/rnab322, introduction and Section 5.2 (retrieved HTML), describe the CM-field and ordinary hypotheses for Katz constructions and their factorization. Of particular relevance is Hara and Ochiai, On the p-adic L-function and Iwasawa main conjecture for an Artin motive over a CM field, J. Math. Soc. Japan 78 (2026), 751–797, DOI 10.2969/jmsj/94589458, https://www.jstage.jst.go.jp/article/jmath/78/3/78_751/_article/-char/en (publisher abstract): their construction includes a p-unramified Artin representation hypothesis and other technical conditions. The abstract alone is not a full theorem audit; we do not assert that every other construction of a p-adic L-function has that restriction. Searches also retrieved the standard CM characterization (Galois groups associated with CM-fields, DOI 10.1017/S0017089500009046, indexed Lemma 1.1; not a full PDF inspection). The existing CM main conjecture and infinitesimal lifting calculations in BSD-007, and the Bockstein work in BSD-010, are not repeated. The candidate deduction here is the precise maximal CM subfield of the marked full-image extension and the resulting obstruction to monomial induction of its translation-sensitive twists from CM subfields. General CM theory, Weil pairing, induction, and Katz theory are established, not new. No exhaustive proof or priority audit; no PDF was analyzed as a document.
+
+### 2. Maximal CM subfield at every finite level
+
+Let j be the actual complex conjugation in G_N. It interchanges the two distinct CM eigenspaces of E[p^N], because it acts on i by i->-i. Hence conjugation by j swaps the scalar coordinates (u,v) of H_N/V_N. On V_N it swaps the rows up to fixed invertible scalar factors; the proof below does not depend on these factors or the affine choice of division-point origins.
+
+Let J_N be the normal subgroup of G_N generated by all commutators [j,g], g in G_N, where [a,b]=aba^(-1)b^(-1). It lies in H_N, since G_N/H_N has order two. Its image in U x U is exactly D_N: the commutator with an element of scalar coordinates (u,v) has coordinates (v/u,u/v), and every (a,a^(-1)) occurs. To prove containment in the inverse image of D_N even after normal closure, note that the product of scalar coordinates is preserved by conjugation by G_N. Equivalently it is the determinant on the torsion module and defines a character on H_N extending to G_N via the cyclotomic character.
+
+In particular J_N contains some lift k of the scalar pair (-1,-1). Such an element acts on the translation group V_N by negation, regardless of its translation part. For every w in V_N the commutator [k,w] is the translation -2w. Since J_N is normal, [k,w] lies in J_N. Since p is odd, multiplication by -2 is a bijection on R^4. Thus V_N is contained in J_N. Together with its scalar image, this proves exactly
+    J_N = V_N semidirect D_N
+where the right-hand side means the full inverse image of D_N in H_N. It is also the kernel on H_N of the determinant uv.
+
+By the Weil pairing M_N contains mu_(p^N), and the action of H_N on these roots of unity is precisely its torsion determinant. Therefore
+    M_N^(J_N) = K(mu_(p^N)).                              (1)
+The right-hand side is a cyclotomic CM field (indeed Q(mu_(4*p^N))) and is Galois over Q. Its degree over K is phi(p^N), since K and Q(mu_(p^N)) are linearly disjoint (their intersection would be K, which is ramified at 2 whereas the cyclotomic field of odd prime-power conductor is not).
+
+We explain why (1) is the maximal CM subfield, including possibly nonnormal subfields. Any CM subfield F of M_N has CM normal closure inside M_N. One direct justification is the embedding characterization: every conjugate of F has an involution induced by the same complex conjugation on the algebraic closure, and each embedding of the compositum intertwines this involution with complex conjugation. This involution is nontrivial on the compositum, which is totally imaginary, and its fixed field is totally real since all embeddings carry fixed elements to real elements. Thus the normal closure is CM. Complex conjugation is central in the Galois group of a Galois CM field by that same embedding characterization. Hence all [j,g] and their conjugates act trivially on the normal closure of F. It follows that F is contained in M_N^(J_N). Conversely (1) is CM and is contained in M_N. This proves
+    maximal CM subfield of M_N = K(mu_(p^N)).
+No numerical number-field computation is involved.
+
+The analogous torsion-field calculation is obtained by projecting away V_N: the maximal CM subfield of T_N is also K(mu_(p^N)). Its degree over K is phi(p^N), whereas [T_N:K]=phi(p^N)^2. In particular T_N is not CM under the stated full image. The degree-p fields A_L,B'_J and degree-p^2 composita C_LJ at N=1 from HEAT-011 are not CM: if they were, their degrees over K would divide p-1, which is impossible. The union of the M_N has no finite CM subfield outside the union of K(mu_(p^N)), since every finite subextension of the increasing union lies in some finite stage. This is not a statement that all subfields of that infinite union are Galois.
+
+### 3. No CM-field monomial realization of translation-sensitive irreducibles
+
+At a fixed level N consider a finite-dimensional complex representation rho of the absolute Galois group of K which factors through H_N and is nontrivial on V_N. Suppose it is isomorphic to an induced one-dimensional finite-order character Ind_(G_F)^(G_K) theta for a finite CM field F containing K (inside the same algebraic closure), where G_F denotes the absolute Galois subgroup. We do not initially assume F is contained in M_N.
+
+In an induced representation, the group permutes the coset lines indexed by G_K/G_F. An element acting as identity must fix each line; in particular it belongs to G_F. Thus the kernel of rho, containing G_(M_N), is contained in G_F, and F is contained in M_N by Galois correspondence. Restriction of the action of G_(M_N) on the identity coset line also shows theta is trivial on G_(M_N). Therefore the inducing character factors through the subgroup H_F=Gal(M_N/F) of H_N. By the maximal CM result H_F contains J_N and hence V_N and a lift k of (-1,-1). The commutators [k,w]=-2w exhaust V_N. Every one-dimensional character of H_F is trivial on its commutator subgroup, hence theta is trivial on V_N.
+
+Because V_N is normal in H_N, the induced representation is also trivial on V_N: the action on each coset line is through a conjugate of theta evaluated on an element of V_N. This contradicts the hypothesis on rho. We conclude that no such monomial realization exists. In particular this applies at N=1 to every double-row irreducible tau_L tensor tau_J in HEAT-010/011, since each factor is nontrivial on its translation row. It also applies to the single-row augmentation twists. Their explicit complex monomial induction over the torsion field T_1 from HEAT-011 is valid, but T_1 is not CM; there is no replacement by a single inducing finite-order Hecke character over a CM field.
+
+More narrowly, any linear combination of induced characters from CM intermediate fields inside M_N with one-dimensional inducing characters factoring through their subgroups is trivial on the translation action in the representation-ring sense (inflated from H_N/V_N). Therefore such a virtual expression cannot equal a translation-sensitive irreducible. This does not exclude arbitrary virtual Brauer inductions through fields outside M_N, cancellation among larger representations, or other constructions using nonabelian Iwasawa algebras.
+
+### 4. A separate ramification obstruction at the same prime
+
+At N=1, for each place of K above p, the good ordinary CM representation E[p] has inertia characters the mod-p cyclotomic character and the trivial character, on the two different lines (as in HEAT-015). The cyclotomic character on inertia of Q_p is surjective onto F_p^*. Consequently there exists inertia g with u!=1 at one of these places (or v!=1 at the conjugate place). The character formula of HEAT-010 gives tau_L(U,u)=0 for u!=1, independently of translations. Hence the trace of tau_L tensor tau_J on that inertia element is zero, while its dimension is (p-1)^2>0. The element cannot act as the identity. Thus the finite Artin representation used for every mixed twist is ramified at p (in fact at both primes of K over p by swapping the rows). This excludes a direct invocation of a theorem requiring the Artin representation itself to be p-unramified, such as the construction described in the Hara–Ochiai abstract cited above. This does not show that a ramified twist lacks a p-adic L-function; other hypotheses or theories may apply.
+
+### 5. Consequences for the research plan
+
+The four-factor isogeny of HEAT-012 and exact Selmer obstruction formulas of HEAT-013--015 remain intact. They yield arithmetic information. However the complex Hecke factorization over T_1 in HEAT-011 cannot simply be converted into a product of the usual Katz functions by treating T_1 as a CM field, and a monomial replacement through a CM intermediate field cannot fix this. The ordinary hypothesis for E over K alone is not sufficient to apply every CM Hecke main conjecture to these twists. The two obstructions are precise and are independent of any unknown central zero. In particular neither an analytic upper bound nor a p-adic central order for Y_LJ has been proved in this stage. Even a suitable main conjecture relating the twisted Selmer module to a p-adic L-function would need a further comparison with the complex order to prove BSD.
+
+A viable next direction, if pursuing this family, must either establish an applicable p-ramified Artin-twist Iwasawa theory (including control and interpolation hypotheses) or return to the original elliptic curve over K where known CM Iwasawa theory applies and seek genuinely new central-derivative information. Do not equate p-adic and complex orders, and do not assume the existence or nonvanishing of the missing p-adic functions. No proof of BSD or RH.
+
+### 6. Handoff and checks
+
+- Proved the maximal CM subfield identity uniformly at every level under full image, including nonnormal CM subfields.
+- Proved the single-character induction obstruction for any finite CM inducing field and the p-ramification obstruction for the mixed Artin representation.
+- Exact finite group arithmetic replay in JavaScript: p=3,5,7,13 and N=1,2, 55,728 checks PASS of the scalar commutator image, determinant fibers, (-1,-1) lift in the row-swap model and translation commutator formula. The model uses a pure row swap; the proof also covers affine origins and conjugation scalars. p=3,7 are algebraic fixtures only, not CM-split applications. Tests do not verify a specific number field or analytic theorem. Full Node suite and independent formal proof checking not run.
+- Added HEAT-016 to ORIGINAL-PROOFS.md as candidate application, priority pending. No new claim for general CM characterization or Hecke induction.
