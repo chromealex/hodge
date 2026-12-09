@@ -3001,3 +3001,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR51 — Complete shallow mixed moment filtration
 
 **Status: PRIORITY UNRESOLVED.** Exact local qth-power criterion via truncated moments, orbit formula for degree and every upper break, conductor-discriminant count, and pairwise Hilbert reciprocity barrier for the actual mixed factors. Classical Kummer and character inputs credited. No general exclusion or Beal proof. See PROOF-AR51.md.
+
+
+## Candidate AR52 — Finite-logarithm mixed-support theorem in the q-unit branch
+
+**Status: PRIORITY UNRESOLVED.** Exact normalized Frobenius-defect polynomial including the singular q|B case; universal full mixed injection and ramification at every q prime for max(p,r)<q<pr, q not dividing AC; exact local break/rank criterion for all q>max(p,r). Classical finite logarithm and local field inputs credited. No unrestricted signature exclusion or Beal proof. See PROOF-AR52.md.
