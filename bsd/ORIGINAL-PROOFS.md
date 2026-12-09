@@ -6774,3 +6774,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-05 — CM attractor lattice and elliptic tensor leading term
 
 **Status:** exact rational CM projector, saturated product charge plane with pairing 4, four-plane lattice index 256, and L(U,s)=L_K(psi^3,s)L(E,s-1)^3; known E34 analytic rank gives order 6+r_3. Same normalized classical charges for E1 and E34 despite different analytic ranks, so entropy alone cannot detect rank. Exact lattice/point-count Euler factor checks PASS. Cubic central order/value and regulator comparison not computed. Classical CM/attractor inputs; specialized deductions novelty unverified. No new Sha closure. [Proof and handoff](theory-string-05-cm-attractor-tensor.md).
+
+
+---
+
+## BSD-STRING-06 — certified cubic CM central derivative
+
+**Status:** exact interval certificate gives level 18496, negative root number, L_K'(psi^3,2) in [9.89,10.21], central order one; tensor central order seven using established rank two. Classical Hecke theory and elementary Mellin/interval methods; specialized numerical certificate novelty unverified. No new Sha closure or regulator comparison. [Proof and handoff](theory-string-06-cubic-central-order.md).
