@@ -3066,3 +3066,28 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR66 — Singular quadratic localization and fifteen trace twists
 
 **Status: PRIORITY UNRESOLVED; depends on AR63 computational proof.** In AR65's restricted infinite signatures, exclude 11|B via the quadratic local factor and hence force 11 not dividing ABC. Exact mod121/67 filters reduce remaining nonzero unit classes to ten in the D2/4 field, three for D3, two for D5, hence at most fifteen smooth plane trace twists independent of r. Classical descent and twisting credited. Rational points not determined; no full signature or Beal proof. See PROOF-AR66.md.
+
+
+## Candidate AR67 — Two-level modular reduction for core 5
+
+**Status: PRIORITY UNRESOLVED; MODULAR SIEVE NOT EXECUTED.** The enlarged coefficient equation A³+B^11=d Z³ for d=5,25 gives an irreducible Frey mod11 representation and exact lowered level 1350 or10800 after a quadratic sign choice. Exact trace sets and newspace dimensions computed; GP common-prime sieve prepared. Classical Frey, Tate, isogeny and level-lowering results credited. No completed family exclusion, no Beal proof. See PROOF-AR67.md.
+
+
+## Candidate AR68 — CM boundary obstruction and simultaneous Hecke bounds
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** Corrects AR67 all-form objective: two genuine CM boundary forms at level10800 survive the relaxed trace test. Conditional on residual CM and 11 not dividing B, every prime divisor of B is +/-1 mod33; combining with AR66 excludes unit class j=10 for r=5 in that branch only. Exact projective trace filter and rational Hecke characteristic-polynomial upper-bound method implemented; GP unexecuted. Classical CM and Hecke theory credited. See PROOF-AR68.md.
+
+
+## Candidate AR69 — Joint cubic-unit and modular trace exclusion of CM candidates
+
+**Status: PRIORITY UNRESOLVED; CONDITIONAL ON AR63/66.** Exact mod67 Frey traces restrict both CM residual candidates to the rational or pure-radical boundary classes, where the global unit character forces j=0. Thus the CM branch is excluded for all r in the D5 scope, not just r5. Joint fixed-j trace filters at67,199,1123 and exact simultaneous Hecke zero-test script prepared; actual newforms not computed. No full family or Beal proof yet. Classical inputs credited. See PROOF-AR69.md.
+
+
+## Candidate AR70 — Two-sided singular odd-localization obstruction
+
+**Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ONLY.** For arbitrary distinct odd p,r,q with q|B and p,r not dividing B, both actual marginal virtual units have even trace-zero q-adic localization. Odd-kernel dimension bounded by h+c-rho; finite logarithm forces nonpower for s>q and all s>=5 distinct11 when q11. With AR64 on inert cubic side this forces two independent defects, not a contradiction. No uniform class/regulator exclusion, no new full family or Beal proof. AR69 certificate remains unverified. See PROOF-AR70.md.
+
+
+## Candidate AR71 — Coupled singular affine profile and mixed nonpower
+
+**Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ONLY.** A single degree-pr root ideal has the two marginal ideals as norms. The entire singular local log, including the exceptional normalized component, is a universal affine profile with one shared scalar. The mixed class is nonzero for q<pr without requiring q>max(p,r); a third independent class/regulator defect follows, together with a common-scalar image test. Refines AR49/52/54/70, no claim of novelty of standard projectors or Selmer sequence. No universal global incompatibility, no new family closure or Beal proof. See PROOF-AR71.md.
