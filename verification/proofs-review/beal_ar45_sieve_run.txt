@@ -1,0 +1,20 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+h(Q(2^(1/7))) = 1  certify = 1
+unit exponent matrix of U1,U2,U3 on fundamental units, det: [1, 1]
+t-1 in Q(2^(1/3)): [1, 1]~
+nonzero unit labels that are cubes mod 9: []
+nonzero e with (t-1)^e a 7th power mod 49: []
+s= 1: after 9: 7, after 49: 1  [(1, 1, 2, 0)]
+s= 2: after 9: 0, after 49: 0  []
+s= 4: after 9: 0, after 49: 0  []
+s= 5: after 9: 0, after 49: 0  []
+s= 8: after 9: 0, after 49: 0  []
+s=10: after 9: 0, after 49: 0  []
+s=11: after 9: 7, after 49: 1  [(2, 1, 2, 1)]
+s=13: after 9: 0, after 49: 0  []
+s=16: after 9: 0, after 49: 0  []
+s=17: after 9: 7, after 49: 0  []
+s=19: after 9: 0, after 49: 0  []
+s=20: after 9: 0, after 49: 0  []
+s=11, e=2: residues x mod 43 passing all three roots: []
+Wieferich: 2^2 mod 9 = 4  2^6 mod 49 = 15

@@ -1,0 +1,8 @@
+PARI stack size set to 6000000000 bytes, maximum size set to 6000001024
+deg 15 sign [1, 7] Cl [] time 0
+q=7: rank of fund. units in (O/q^2)^*/q = 7 of 7
+q=11: rank of fund. units in (O/q^2)^*/q = 7 of 7
+q=13: rank of fund. units in (O/q^2)^*/q = 7 of 7
+q=17: rank of fund. units in (O/q^2)^*/q = 7 of 7
+bnfcertify...
+bnfcertify = 1 time 315

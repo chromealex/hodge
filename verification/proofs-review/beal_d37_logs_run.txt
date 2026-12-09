@@ -1,0 +1,18 @@
+param check x^3+y^7-2 (scaled) vanishes to high order: True
+rows d = [1, 2, 4, 5, 8, 11]
+quartic mod 2 irreducible: True
+v2 log P: [-2, -1, -2, 0, -3, -3]
+v2 log D: [2, 0, 0, 2, -1, -1]
+v2 M_12 = -2
+v2 M_14 = -2
+v2 M_15 = 0
+v2 M_45 = 2
+v2 M_18 = -3
+v2 M_24 = -2
+k=1 term valuations [3, 2, 3] unique min
+k=2 term valuations [4, 6, 8] unique min
+k=3 term valuations [5, 10, 13] unique min
+k=4 term valuations [6, 14, 18] unique min
+k=5 term valuations [7, 18, 23] unique min
+k=6 term valuations [8, 22, 28] unique min
+k=7 term valuations [9, 26, 33] unique min
