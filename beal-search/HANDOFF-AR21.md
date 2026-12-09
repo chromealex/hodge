@@ -1,0 +1,7 @@
+# HANDOFF-AR21
+
+Base ba028e75d217c7529255064e86c8c18a6f73cf3b. Signed weighted extension UV=XZ, Y=sU+eps*tV, eps=±1. Exact square discriminant Y²-4eps st XZ plus weighted integrality/positivity tests. Recover pairwise coprime A,B,C,D with X=AB,Z=CD,U=BC,V=AD; g=gcd(C-eps tA,sC+A), gB=C-eps tA,gD=sC+A, g|(1+eps st), gcd(g,AC)=1. Independent sufficient descent I: t,g exact pth powers, and C<Z (+) or gB<Z (-); II: s,g exact rth powers and g<C (automatic +). X and Z have original labels p,r>=3, Y need not be a power. Signed branch removes real balance obstruction but still requires exact square and integrality and power/height conditions. Ordinary control 33+7=40, 55-2*24=7, 55*24=33*40; hidden 6+5=11 and 3+5=8. No actual Beal solution, no universal existence, no solved signatures. Full candidate dossier updated; PRIORITY UNRESOLVED, limited web search and no independent review.
+
+Connector exact BigInt verify() executed as stored: {"status":"PASS","generated":6046,"plus":1807,"minus":4239,"balancedMinus":1091,"nonunit":4329,"gNonunit":1514,"quadratic":6046,"inputs":14944,"direct":518,"controls":1}. No separate Node/CAS. Reproduce node beal-search/verifyAR21.mjs. Mac BNF untouched.
+
+Next AR22: investigate whether a nondegenerate signed weighted certificate can be constructed from arbitrary primitive Beal data, avoiding circular choices of weights that assume the smaller power identity. Distinguish sufficient condition from existence and consider a different global method if it cannot be forced.
