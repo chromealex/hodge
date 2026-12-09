@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "residueChecks": 18432,
+  "compatibleResidues": 9903,
+  "incompatibleResidues": 8529,
+  "reductionChecks": 237744,
+  "triples": 90,
+  "lifts": 2781,
+  "blocked": 8469,
+  "scaleChecks": 5562,
+  "unitChecks": 38416,
+  "nonconstantUnitPairs": [
+    "-1,0,1,-1,1,-1",
+    "-1,1,-1,-1,0,1",
+    "0,-1,1,1,-1,-1",
+    "0,1,1,1,0,1",
+    "1,-1,-1,0,-1,1",
+    "1,0,1,0,1,1"
+  ],
+  "kernelChecks": 50625,
+  "scope": "exact generalized CRT, symbolic unit identities, kernel-lattice regressions; no Beal exclusion or descent"
+}
