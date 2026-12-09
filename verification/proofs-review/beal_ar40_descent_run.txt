@@ -1,0 +1,13 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+L disc -607500000000 sign [0, 5] Cl []
+bnfcertify: 1
+primes over 2,3,5: f-values [[[5, 2]], [[2, 1], [2, 4]], [[5, 2]]]
+S-class group 1  #S-units gens 4  fund units 4
+dim of unit/S-unit part mod cubes (if Cl_S[3]=0 this is dim L(S,3)): 9
+local cube-quotient dims at v|3: [4, 10] (expect 4 and 10)
+rank of full coordinate matrix of L(S,3) basis (should be 9 = injective): 9
+rank of norm map: 4
+s=1: local points 132, local image rank 5 (expect 5), Selmer bound dim 2
+s=4: local points 131, local image rank 5 (expect 5), Selmer bound dim 2
+s=8: local points 103, local image rank 5 (expect 5), Selmer bound dim 2
+s=13: local points 122, local image rank 5 (expect 5), Selmer bound dim 2

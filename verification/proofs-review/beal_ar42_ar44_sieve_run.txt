@@ -1,0 +1,15 @@
+eps^e fifth power mod 25 for e=1..4: [False, False, False, False]
+U^aV^c cube mod 9 for (a,c)!=0: []
+s= 1: labels after 9,25,29: 5,1,1  remaining [(1, 2, 0)]
+s= 2: labels after 9,25,29: 0,0,0  remaining []
+s= 4: labels after 9,25,29: 0,0,0  remaining []
+s= 7: labels after 9,25,29: 0,0,0  remaining []
+s= 8: labels after 9,25,29: 0,0,0  remaining []
+s=11: labels after 9,25,29: 0,0,0  remaining []
+s=13: labels after 9,25,29: 5,1,0  remaining []
+s=14: labels after 9,25,29: 0,0,0  remaining []
+Q(2^(1/3)): h=1 certify=1
+Q(2^(1/5)): h=1 certify=1
+U,V exponents on fund. units (mod 3 must be invertible matrix): [[0, -1; -1, -1], -1]
+t-1 vs fund unit of Q(2^(1/3)): [1, 1]~
+Wieferich: 2^2 mod 9 = 4  2^4 mod 25 = 16
