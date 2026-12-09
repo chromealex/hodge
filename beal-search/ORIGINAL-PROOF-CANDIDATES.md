@@ -3096,3 +3096,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR72 — Split-support affine ray obstruction
 
 **Status: PRIORITY UNRESOLVED; NECESSARY CONDITIONS ONLY.** The full common factor splits locally at all primes over AC. Exact ray quotient kernel characterizes simultaneous global virtual-unit compatibility with these splitting conditions, including q-class lifts. Folded harmonic recurrence and explicit two-principal-ideal certificate for fixed cores implemented. Classical ray exact sequence and CRT credited. GP unexecuted, no actual new ray groups, no new full family closure or Beal proof. See PROOF-AR72.md.
+
+
+## Candidate AR73 — Chebotarev detecting sets and full-support compatibility barrier
+
+**Status: PRIORITY UNRESOLVED; NO FULL EXCLUSION.** For fixed cores with nonempty affine compatible family not containing zero, construct simultaneous detecting primes by Kummer duality and Chebotarev; possible scales have density zero. Cyclotomic scalar-action argument gives split primes in arbitrary unit progressions modulo q^k, permitting infinitely many full-support AR72 test-passing prime-scale pairs if a core profile is compatible. This is a conditional barrier, not actual Beal solutions or a concrete compatible field, and does not disprove a universal core-only separator. Classical Kummer and Chebotarev credited. No actual ray/Chebotarev field computations. See PROOF-AR73.md.
