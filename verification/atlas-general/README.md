@@ -45,8 +45,12 @@ Subgroups are handled through annihilators L^⊥ ⊂ (Z/d)^n (Euclid over Z, wor
 
 Lists: `components_d{d}_n{n}.pkl` (S as exponent vectors, |S|, |P|); logs `run_d{d}_n{n}.log`.
 
-Observation: d = 7 has no monomial component at all (prime degree, n = 6). d = 9 has only the three families
-x^3y^3z^3 and its two extensions. For d = 5 the 4 components are Fermat + x0..x4 and three others.
+Observation: for d = 7 and d = 11 (prime, n = 6) there is no component that is smooth at Fermat with monomial tangent
+space S = T1. This is a statement about the S = T1 framework, not about Hodge loci in general: e.g. for d = 7 the join
+f1(x0,x1)+f2(x2,x3)+f3(x4,x5) keeps 216 classes, but T1(P) has 72 monomials (x3x4x5^5 is first-order Hodge because
+x3x5^6 ∈ J), so c(L) ≠ L and P dies (reviewer, proofs-review/atlas_general_d7_check.py). Those join loci through
+Fermat are not smooth-with-monomial-tangent there. The small counts for d = 5 and d = 9 are the same effect.
+d = 9: the three components are x^3y^3z^3 and its two extensions.
 
 ## 3. Coverage criteria that work for every d (fourfolds)
 
@@ -59,21 +63,31 @@ Hodge classes of X_s are algebraic.
 **J (Shioda–Katsura pieces, generalizes JOIN-BLOCKS and fano-quotients J) — `coverage_j.py`.** All non-Fermat block
 pieces of dimension ≤ 1, or of dimension 2 and type (1,1) on the whole block coset. The constant part is handled as
 in JOIN-BLOCKS.md, but instead of E^N we use: at the Fermat point the class is the Fermat class a of X_0, which is
-algebraic for d < 21 (Shioda 1979), and the constant (isotrivial) abelian part carries algebraicity to every s.
+algebraic for d ≤ 20 in every dimension (Shioda, Math. Ann. 245 (1979); as Thm 2.7 in Notes on the Hodge conjecture for
+Fermat varieties, Experimental Results 2021 / arXiv 2101.04739; for d = 9 also Aoki, d = p²; for d prime or 4 also Ran), and the constant (isotrivial) abelian part carries algebraicity to every s.
 
-| d | components | classes | F | J | F ∪ J | fully covered components |
-|---|---|---|---|---|---|---|
-| 6 | 123 | 55428 | 46992 | 39644 | 51338 | 102 (the d=6-specific tools give 118) |
-| 8 | 39 | 27625 | 18421 | 17119 | 22013 | 18 |
-| 9 | 3 | 2020 | 1660 | 1836 | **2020** | **3 / 3** |
-| 10 | 18 | 38490 | 23266 | 28344 | 31442 | 10 |
+**PQ (pair quotient, generalizes pair_quotient.py to even d = 2k) — `coverage_pq.py`.** Slots: pairs with m_i = m_j
+(invariants x_i x_j and x_i^k + x_j^k, x_i^d + x_j^d = p² − 2w^k) and single coordinates with exponents in {0, k}.
+Two slots give X/G = {αβ = R}, H⁴_prim(X/G) = H²_prim(D)(−1), Lefschetz (1,1) on the surface D. Twisted groups
+separate characters (exact rank test). Triple slots of pair_quotient.py are special to d = 6 and not used.
+
+| d | components | classes | F | J | PQ | F ∪ J ∪ PQ | fully covered components |
+|---|---|---|---|---|---|---|---|
+| 6 | 123 | 55428 | 46992 | 39644 | 23174 | 54026 | 112 (d=6-specific tools: 118) |
+| 8 | 39 | 27625 | 18421 | 17119 | 21617 | 25993 | **31** |
+| 9 | 3 | 2020 | 1660 | 1836 | — | **2020** | **3 / 3** |
+| 10 | 18 | 38490 | 23266 | 28344 | 28842 | 35530 | **11** |
+
+Open for d = 8 (8 components): 221111, 311111 (Dwork-like single monomials), 440000+113111, 222110+000440,
+440000+202211+000044, 421100+042200+004400, 440000+112211+000044, 440000+222200+111122+004400+000044.
+Open for d = 10 (7): 331111, 421111, 422200, 222220, 550000+004222, 222211+000055, 550000+222211+000055.
 
 Per-component tables: `coverage_d{d}_n6.txt`.
 
 **Consequence (conditional only on the standing assumptions of ATL-1 and the review of F/J):**
 - nonic fourfolds: HC holds for the very general member of all 3 monomial Hodge-locus components through Fermat;
-- septic fourfolds: there is no monomial component through Fermat (statement is vacuous);
-- d = 8: 18 of 39, d = 10: 10 of 18 components fully covered.
+- septic and endecic fourfolds: no Hodge-locus component through Fermat is smooth there with S = T1 (the statement is vacuous; non-smooth/non-monomial loci such as joins exist);
+- d = 8: 31 of 39, d = 10: 11 of 18 components fully covered (F ∪ J ∪ PQ).
 
 ## 4. Known results (honest)
 
@@ -86,6 +100,6 @@ Per-component tables: `coverage_d{d}_n6.txt`.
 
 ## 5. Next
 
-- generalize the pair quotient (even d: invariants x_i x_j and x_i^{d/2} + x_j^{d/2}) and the CI roles (hl_smooth) to d = 8, 10;
+- generalize the CI roles (hl_smooth) to d = 8, 10 for the open Dwork-like components;
 - d = 11, 12 fourfolds and d = 3, 4, 5 sixfolds (heavy: on the user's Mac);
 - a structural statement for prime d (why d = 7 gives nothing).

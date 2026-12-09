@@ -17,4 +17,5 @@
   the inductive correspondences can be inverted up to a nonzero factor"; the (1,1)-surface piece contraction step.
 
 ## AG-5. Consequences
-- HC for the very general member of all 3 monomial components through Fermat of nonic fourfolds; none exist for d = 7.
+- HC for the very general member of all 3 smooth monomial (S = T1) components through Fermat of nonic fourfolds; none of this kind for d = 7, 11.
+- J input made precise: Shioda's theorem 'HC for X_m^n for all n if m <= 20' (Math. Ann. 245, 1979; Thm 2.7 of arXiv 2101.04739), Aoki for m = p^2.
