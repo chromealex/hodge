@@ -67,6 +67,8 @@ The current tree contains 166 theory notes. This initial pass collects 16 select
 
 | HEAT-014 | Adjacent marked Kummer cup obstructions and refined Selmer loss bound | Candidate application; generalized Bockstein/Massey framework known. Priority pending. |
 
+| HEAT-015 | Marked cup isotropy, class-group kernel and local duality rank certificate | Candidate application; Tate duality and class field theory known. Priority pending. |
+
 ## Collected proof arguments
 
 The following are complete selected argument sections from the source notes, not just theorem summaries. References and assumptions outside a selected section remain available at the immutable source link. Historical statements about source checks or experiments refer to the original stages, not a new verification today.
@@ -2407,3 +2409,83 @@ This bound is on arithmetic rank and the p-Selmer dimension. The right side has 
 - Exact JavaScript checks at p=3,5,7,13 verified the truncated exponential and logarithm identities, the independently substituted affine action, and adjacent coefficients. 79,212 scalar/vector identity checks PASS. The two-variable edge checks are elementary coefficient consistency checks, not actual cohomology computations. p=3,7 are algebraic fixtures only. No class group, Hilbert symbol, global Selmer matrix or exceptional local condition was computed. Full Node suite and independent proof-assistant verification not run.
 - HEAT-014 added to ORIGINAL-PROOFS.md as candidate application, priority pending; established generalized Bockstein and Massey theory excluded from novelty.
 - Next: do not count merely proposed cup obstructions as nonzero. Construct actual Kummer representatives over the fixed torsion field, evaluate certified cup-map ranks (including restricted-ramification issues), and impose the exceptional local Selmer conditions. Alternatively, redirect to a genuine analytic mechanism if rank computations do not offer such a bridge. No proof of BSD or RH.
+
+
+---
+
+## HEAT-015. Marked cup isotropy, class-group kernel and local duality rank certificate
+
+**Status:** Candidate application — priority pending. Classical local/global duality and Hilbert symbols are established.
+
+**Origin:** [theory-heat-marked-cup-duality.md](theory-heat-marked-cup-duality.md), from 751152e075fb0356ede867c985e9ad9b57fa4862.
+
+Continuation of HEAT-014 at 751152e075fb0356ede867c985e9ad9b57fa4862. This stage establishes a vanishing result for cups of marked classes, a class-group description of what local symbols can miss, and an exact rank criterion for the cross-character cup maps on the original ramification set. It also constructs provably nonzero adjacent obstructions after enlarging that set, but does not use this enlargement to claim an improvement of the original numerical rank bound. No BSD or RH proof.
+
+### 1. Hypotheses and sources
+
+Retain E_D:y^2=x^3-D^2*x over Q, K=Q(i), fixed good split auxiliary prime p>=5, and two marked rational points P,Q with full first-level split affine image as in HEAT-010--014. Write E[p]=F_p(u) direct sum F_p(v), T=K(E[p]), Delta=Gal(T/K)=(F_p^*)^2, and omega=u*v, the mod-p cyclotomic character by the Weil pairing. Use the same S as HEAT-013, containing all archimedean places, primes over p, and ramification and bad-reduction support. Write H^i_S for restricted-ramification Galois cohomology. Let B be the span of the two first-row Kummer classes of P,Q in H^1_S(K,F_p(u)), and C the corresponding second-row span in H^1_S(K,F_p(v)). The full image gives dimension two for each span. In HEAT-014, b is a nonzero element of B and c is a nonzero element of C.
+
+Known inputs checked 2026-12-09: T. Fisher, The Cassels–Tate pairing and the Platonic solids, Journal of Number Theory, DOI 10.1016/S0022-314X(02)00038-0, https://doi.org/10.1016/S0022-314X(02)00038-0, Lemmas 2.3–2.4 (retrieved text), states local annihilator properties for unramified classes and dual-isogeny Kummer images. For the Brauer injection see K. Kedlaya, Class Field Theory, Theorem 7.2.13, https://kskedlaya.org/cft/sec_ideles-cohom2.html (retrieved HTML). K. Cesnavicius, Poitou–Tate without restrictions on the order, https://www.imo.universite-paris-saclay.fr/~kestutis.cesnavicius/poitou-tate.pdf, Theorem 5.1 and Example 5.4, printed pp.22–23, actual PDF pages 21–22 visually inspected, gives the relevant global duality and class-group kernel formula. Ordinary reduction of CM elliptic curves at good split primes and the connected-etale inertia characters are standard; A. Lozano-Robledo, Uniform boundedness, indexed Lemma 8.2, https://alozano.clas.uconn.edu/wp-content/uploads/sites/490/2014/01/lozano-robledo_ramification_bounds_v30.pdf, retrieved excerpt only, gives the ordinary inertia description. No complete source audit for that last excerpt. Generalized Bockstein theory remains the established input cited in HEAT-014. These classical duality and linear algebra ingredients are not claimed as new. Candidate contribution is their specific application to the marked mixed-module obstruction and the explicit rank and auxiliary-prime certificates below. Priority pending; no exhaustive specialist audit.
+
+### 2. The marked classes have vanishing pairwise local cups
+
+Let k=K_w for any finite place. Because p splits in the CM ring Z[i], the two eigenvalues of i on E[p] are distinct roots of X^2+1 modulo p. The two idempotent projectors can be represented by polynomials in the endomorphism i with integer coefficients, reduced modulo p. The Kummer image of E(k)/pE(k) is preserved by these endomorphisms by functoriality. Thus each projection of each marked Kummer class, regarded as an E[p]-valued class on its own line, is itself in the local Kummer image. This is stronger than merely knowing that the original unprojected class is in the image.
+
+Local Tate duality for the self-dual isogeny [p] and the principal polarization says that the Kummer image is its own annihilator for the cup pairing induced by the Weil pairing. The restriction of the Weil pairing to the product of the two distinct lines is perfect and identifies their tensor with mu_p. Therefore, for any b_0 in B and c_0 in C,
+    loc_w(b_0 cup c_0)=0 in H^2(k,mu_p).
+This is a vanishing of the individual cross cup, not just of the sum of two cross terms for unprojected points.
+
+We also show that all same-row marked cups vanish locally. For w not over p, the formal group E_1(k) is a CM-stable open subgroup of E(k) on which multiplication by p is an automorphism. The finite quotient E(k)/E_1(k) has p-torsion equivariantly isomorphic to E(k)[p]: lift a p-torsion coset and subtract the unique p-division in E_1(k) of its p-multiple. Its quotient modulo p has the same dimension in each of the two CM eigenspaces as its p-torsion. To see the eigenspace equality, restrict the finite group to its p-primary part and use the two idempotents of Z_p[i]=Z_p x Z_p; the equality of dimensions of A[p] and A/pA holds separately for each finite abelian p-group. Each line in E(k)[p] has dimension at most one. Hence each projected local Kummer image has dimension at most one, so two marked classes in the same row are proportional there. Graded commutativity of cup product in degree one, with p odd, makes the self-cup into the tensor-square character zero, and hence all same-row local cups zero.
+
+For w over p, k=Q_p since p splits in K. E has good ordinary reduction by CM and the good split prime hypothesis. Its two residual inertia characters are the nontrivial mod-p cyclotomic character and the trivial character (the connected-etale ordinary sequence, and p>=5). In particular u and v restrict differently to inertia. Local Tate duality identifies H^2(k,F_p(u^2)) with the dual of H^0(k,F_p(v/u)); the latter is zero. Similarly H^2(k,F_p(v^2))=0. Thus the same-row cups vanish here too, without assuming any nonvanishing of the local marked Kummer images at p. The complex place contributes zero.
+
+Restrict to T, where all coefficient characters are trivial and mu_p is contained in the field. Choosing a primitive p-th root identifies each coefficient line with mu_p. Every local cup just proved zero remains zero under restriction to any completion of T. The identification H^2(T,mu_p)=Br(T)[p] in absolute cohomology and the Brauer-Hasse-Noether injection therefore give zero globally after restriction. Since [T:K]=(p-1)^2 is prime to p, restriction on absolute H^2 over K is injective by corestriction. In conclusion every pairwise cup of the four marked directions is zero in absolute cohomology (with the matching tensor character), and every corresponding Hilbert symbol over T is trivial. This is a theoretical vanishing result, not a numerical symbol calculation.
+
+### 3. Restricted-ramification kernel and unconditional cross-cup vanishing
+
+The previous conclusion by itself does not imply zero in H^2_S. Define
+    K_chi = ker(H^2_S(K,F_p(chi)) -> sum_(w in S) H^2(K_w,F_p(chi))).
+Poitou-Tate duality identifies K_chi with the F_p-linear dual of the strict kernel
+    ker(H^1_S(K,F_p(omega/chi)) -> sum_(w in S) H^1(K_w,F_p(omega/chi))).
+For the strict kernel restrict to T. The degree of T/K is prime to p, so inflation-restriction identifies H^1 with the Delta-invariant twisted Hom space as in HEAT-013. The local restriction to T at each place is likewise injective because its degree divides (p-1)^2. The strict homomorphisms over T are unramified everywhere and vanish on the decomposition groups of all finite places in S_T. By abelian class field theory they factor exactly through Cl(O_(T,S_T))/p. Put A=Cl(O_(T,S_T))/p as an F_p[Delta]-module. The restriction condition on a homomorphism f:A->F_p is
+    f(delta*a)=(omega/chi)(delta) f(a).
+Thus the strict kernel has dimension dim A_(omega/chi), where A_eta is the eta-isotypic eigenspace of the actual class-group action. Consequently
+    dim K_chi = dim A_(omega/chi).                          (1)
+This derivation does not assume a K(pi,1) comparison for arbitrary etale sheaves.
+
+In particular for chi=omega the dual coefficient is trivial over K itself. Its strict kernel consists of unramified cyclic p-characters of K with S split, and is zero since Z[i] has class number one. It follows that
+    B cup C = 0 in H^2_S(K,mu_p).                           (2)
+This is unconditional under the stage hypotheses and holds for the original S or any finite enlargement. Same-row cups land in K_(u^2) and K_(v^2), of dimensions dim A_(v/u) and dim A_(u/v), respectively. They vanish in restricted cohomology if the indicated eigenspaces are zero; in particular this holds if c_T=0. No claim is made that c_T or those eigenspaces vanish in an actual fixture. These kernels cannot be evaluated by local Hilbert symbols alone.
+
+As a result, choosing candidate h entries in HEAT-014's D_k^1 only from the marked spans of the matching coefficients never yields a nonzero local symbol. Cross cups are actually zero in H^2_S; same-row cups can at most reveal the specified class-group kernels, and do not supply a local-symbol certificate. This delimits the proposed marked-only method.
+
+### 4. Exact rank criterion for an opposite-character cup map
+
+For fixed b in B consider the map
+    C_b:H^1_S(K,F_p(v)) -> H^2_S(K,mu_p), h -> b cup h.
+Let U and V' be the localization images in the sums over S of the local H^1 with coefficients u and v, respectively. All complex terms in degree one vanish. These are finite-dimensional dual ambient spaces under the sum of the perfect local cup pairings. Outside S the two global classes are unramified and the unramified subspaces are exact annihilators; equivalently use the finite-S Poitou-Tate exact sequence. Thus V'=U^perp. Put b_w=loc_w b and S_b={w in S finite:b_w!=0}. Let W_b be the direct sum of the independent one-dimensional lines F_p b_w supported at their individual places in the u-local ambient space. Then dim W_b=|S_b| and loc(b) belongs to W_b intersect U. The individual local invariant values of C_b(h) form exactly the restriction of the functional given by loc(h) in V' to W_b, in the basis of b_w. The annihilator of that image in W_b is W_b intersect (V')^perp=W_b intersect U. Hence its dimension is
+    rank C_b = |S_b| - dim(W_b intersect U).               (3)
+Equality here uses injectivity of H^2_S(K,mu_p) into the local sum, established in Section 3 using class number one. The local invariant coordinates satisfy the reciprocity sum zero; the formula explains this constraint because the total vector loc(b) is in U. In particular rank C_b<=max(0,|S_b|-1). It vanishes when b is supported at at most one place, and is positive exactly when some individually supported multiple of b_w is absent from the global localization image U. Identical statements hold with u,v and b,c exchanged.
+
+This is an exact rank criterion for the cross-character component of the adjacent map D_(p-1)^1: in the u torsion summand, source e_(p-2,1) has coefficient v and its b-edge to e_(p-1,1) has coefficient omega. In the v torsion summand, source e_(1,p-2) has coefficient u and its c-edge to e_(1,p-1) has coefficient omega. Each is a projection of D_(p-1)^1 restricted to the indicated source summand. Because the two z-summands are independent, their ranks add as a lower bound for rank D_(p-1)^1. Thus HEAT-014 implies
+    rank Y(K) <= B_T - 2 - rank C_b - rank C_c,
+where C_c uses the opposite-character domain H^1_S(K,F_p(u)).
+The two ranks are exact if U,V' and the localized marked vectors are given; no actual global localization matrix was calculated here and no strictly positive rank for the original S is asserted. This bound does not require the marked-only classes to have any nonzero cups. They are in the kernel by (2).
+
+### 5. Provably nonzero auxiliary-prime obstructions, with the cost stated
+
+There is a way to certify nonzero ranks without numerically searching for a symbol, but it changes the ramification set and must not be used to claim a free improvement of HEAT-014.
+
+By full affine image and Chebotarev over K choose any n distinct finite places q_i outside S whose Frobenius has u=v=1 and b,c both nonzero. These are available in positive density: the scalar identities and the two nonzero translation projections occur in the full affine image, and are conjugacy invariant conditions. Each q_i splits completely in T. Since K is a PID, take a generator pi_i of its prime ideal, with valuation one at q_i and zero at other finite places. Let S'=S union {q_i}. The Kummer class h_i of pi_i lies in H^1_(S')(K,mu_p). At q_i all three characters u,v,omega are locally trivial, and b and c are nonzero unramified characters. Local reciprocity (or the local Hilbert symbol between an unramified character and a uniformizer) gives nonzero inv(b cup h_i) and inv(c cup h_i) after identifying their local target lines with mu_p. More precisely an unramified character evaluates on a uniformizer through its nonzero value on Frobenius, up to reciprocity convention and chosen nonzero line identifications. At every q_j with j!=i both classes are unramified, so the cup is zero. This proves independent local certificate vectors for the n inputs in each of the two torsion summands.
+
+In W_v, the source e_(1,p-1) has coefficient omega and its only available adjacent edge is b to e_(2,p-1), coefficient u*omega. In W_u, the source e_(p-1,1) has coefficient omega and its only available adjacent edge is c to e_(p-1,2), coefficient v*omega. Both source degrees are p. Thus in H^1_(S') we get
+    rank D_p^1 >= 2n.
+These are rigorous existence certificates in the enlarged restricted-ramification group, not computed prime identities or numerical Hilbert symbols. The dimension constant B_T in HEAT-014 increases by 2n*(p-1)^2 from the finite-place term alone because every q_i splits in T, while the S-class group quotient can shrink. Its actual change depends on the classes of the primes. We cannot simply subtract 2n from the original bound or conclude an improvement by adjoining primes. Actual Selmer conditions at q_i would also exclude extra ramified classes. This exercise identifies why auxiliary-prime nonvanishing is not by itself a solution to the original fixed-S problem.
+
+### 6. Handoff
+
+- Proved local pairwise marked-cup vanishing in all characters, absolute global vanishing, exact class-group eigenspace description of the restricted kernel, and unconditional restricted cross-cup vanishing since K has class number one.
+- Derived exact local-duality rank criterion (3) and its contribution to HEAT-014 on the original S. No actual numerical rank for the fixed S has been computed.
+- Constructed provably nonzero adjacent obstructions on enlarged S', explicitly accounting for the enlargement cost. No concrete q_i or field-specific Hilbert symbol evaluated.
+- Exact finite linear-algebra replay: 6,144 checks PASS in JavaScript, p=3,5,7,13, local duality toy models of dimensions 1 through 6, 64 deterministic fixtures each. Tests verify rank, annihilator, reciprocity and support-bound identities for arbitrary subspaces, not global arithmetic. Full Node suite and independent proof-assistant verification not run.
+- HEAT-015 recorded in ORIGINAL-PROOFS.md as candidate application, priority pending. The classical duality and Hilbert symbol statements are excluded from novelty. Next: compute actual original-S localization images for a specific curve, or leave this finite descent approach if no analytic connection emerges. No proof of BSD or RH.
