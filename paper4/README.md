@@ -12,3 +12,4 @@
 - Proposition FH (WW-8, reviewer: logic correct, count 1912 not recomputed) -> 2790199/2793771, 743/771; residual 3572 classes, 28 comps.
 - Proposition FP+JW (WW-9, weight-2 pencils, WW-10; reviewer: logic correct, counts not recomputed) -> 2793755/2793771, 770/771; one open component (16 classes).
 - Proposition CR (WW-11, reviewer-verified) + Theorem E: sextic sixfold atlas 2793771/2793771, 771/771 on every smooth member.
+- Proposition quintic (Q6-1/Q6-2, reviewer-verified with own recount; HC on A^N via Murty/Milne): quintic sixfolds 9904/9904, 9/9; in Theorem E.
