@@ -125,6 +125,8 @@ The current tree contains 166 theory notes. This initial pass collects 16 select
 | HEAT-043 | Surjective tame corestriction without assuming Sha finite; exact finite-quotient growth, even residual order and parity bounds | Candidate specialized deduction, priority pending; standard duality and parity inputs. |
 | HEAT-044 | Projective cyclic specialization of actual multiconductor theta; finite-order lower bound and quantitative witness count | Candidate specialized deduction, priority pending; multiconductor construction already present in Jaswal. |
 
+| HEAT-045 | Transfer of mod-p nonvanishing methods (Ono-Skinner, Bruinier, Vatsal/Cornut, Finis/Hida, Michel-Venkatesh) to the Jaswal quaternion sums: all-or-nothing lemma in q; precise rank-2 break | Analysis, no new theorem. The lemma is an immediate consequence of Thms 1.1(i)+8.2. |
+
 ## Collected proof arguments
 
 The following are complete selected argument sections from the source notes, not just theorem summaries. References and assumptions outside a selected section remain available at the immutable source link. Historical statements about source checks or experiments refer to the original stages, not a new verification today.
@@ -4783,3 +4785,14 @@ Source check 2026-12-09: Jaswal, Tame theta elements and the Tate–Shafarevich 
 
 Changed files: this note, heat-tame-projective-control-check.mjs, ORIGINAL-PROOFS.md. The exact JS model function used to generate the committed test file was executed in the connector runtime: {"status":"PASS","checks":8408,"forms":3992,"models":28}. Checks include all nonzero binary quadratics over F_5,F_7,F_11,F_13, sample ternary degree-d products, and truncated group-ring substitutions. These are algebra fixtures, not actual multiconductor CM values. The stored .mjs was not separately run and the full repository suite was not run. No new unconditional prime of Sha vanishing, no proof of finiteness and no proof of absolute BSD. The next useful task is to produce a normalization-controlled actual mixed coefficient or prove an identity forcing it nonzero uniformly, not more model tests. Bad-17 remains pending unless separately certified.
 
+---
+
+## HEAT-045. Mod-p nonvanishing transfer: where rank 2 breaks
+
+**Status:** Analysis. No new theorem. No priority claimed.
+
+**Origin:** [theory-heat-modp-nonvanishing-transfer.md](theory-heat-modp-nonvanishing-transfer.md).
+
+- Lemma: for fixed p, S_q = -2(34/q) C_p N_q j_q^2 mod p. So S_q mod p is either zero for all q, or nonzero for every q with j_q != 0. Varying the auxiliary datum at fixed p (Ono-Skinner, Bruinier, Vatsal/Cornut, Finis/Hida) therefore cannot prove C_p != 0. Characteristic-0 equidistribution (Michel-Venkatesh) does not see mod-p divisibility.
+- Break: in ranks 0 and 1, uniformity in p comes from a fixed global nonzero number or point (L(E,1)/Omega, a Heegner point index). In rank 2, C_p is an intrinsically mod-p tame second derivative with no known characteristic-0 lift. The conjectural lift #Sha*Tam/32 is Tan's conjecture, and proving it would need a rank-2 mod-p Gross-Zagier comparison, which does not exist.
+- Concrete target: prove (34/q)S_q = N_q j_(q,p)^2 mod p for all admissible (p,q), with S_q a p-independent integer. This requires a p-independent meaning for j_(q,p)^2.
