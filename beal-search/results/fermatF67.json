@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "triples": 1255,
+  "quotientModels": 3765,
+  "dyadicCases": 3765,
+  "dyadicHigh": 1255,
+  "oddValuations": 12573,
+  "productIdentities": 1255,
+  "signatureEndpoints": 2660,
+  "distinctEndpoints": 1440,
+  "scope": "exact integral-model formulas and endpoint arithmetic; not a computation of minimal models at 2 or a proof of Beal"
+}
