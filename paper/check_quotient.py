@@ -1,4 +1,5 @@
-"""Rank of the classes reached by the pair-quotient (Lefschetz) argument on the sextic Dwork pencil,
+"""Ranks of the classes reached by the reflection-group quotient (Lefschetz) argument on the sextic Dwork pencil:
+(1) pair groups D3 x D3 -> 1080 characters; (2) triple groups W(D3) x W(D3) and torus conjugates -> the 90 {1,1,3,3,5,5}.
 using only automorphisms that exist on EVERY member: W (product-one torus mod scalars) and S6.
 
 For a pairing sigma = ({i,j},{k,l}) let G_sigma = D3 x D3 (swap and (om, om^-1) on each pair).
@@ -67,5 +68,72 @@ def main():
     print('persistent', len(Pi), 'vectors', len(vecs), 'rank', len(pivots))
     return len(pivots), len(Pi)
 
+
+# ---- Triple groups W(D3)xW(D3) and their torus conjugates: the 90 characters {1,1,3,3,5,5} ----
+def triples():
+    import itertools
+    PR=2**61-1
+    for g in range(2,100):
+        z=pow(g,(PR-1)//6,PR)
+        if pow(z,2,PR)!=1 and pow(z,3,PR)!=1: break
+    P=sorted(set(itertools.permutations((1,1,3,3,5,5))))
+    idx={a:i for i,a in enumerate(P)}
+    def psign(p):
+        s=1
+        for i in range(len(p)):
+            for j in range(i+1,len(p)):
+                if p[i]>p[j]: s=-s
+        return s
+    def tri_avg(vals,t):
+        # vals: values a on triple positions 0,1,2; element x_m -> s_m t_m t_{p(m)}^-1 x_{p(m)}
+        # pulls back monomial; returns {new vals tuple: coef}
+        out={}
+        for p in itertools.permutations(range(3)):
+            for s in itertools.product((1,-1),repeat=3):
+                if s[0]*s[1]*s[2]!=1: continue
+                coef=psign(p); e=0
+                for m in range(3):
+                    coef*=s[m]**vals[m]; e+=(t[m]-t[p[m]])*vals[m]
+                b=[0]*3
+                for m in range(3): b[p[m]]=vals[m]
+                b=tuple(b); out[b]=(out.get(b,0)+coef*pow(z,e%6,PR))%PR
+        return {b:v for b,v in out.items() if v}
+    def bk(a):
+        return min(t for t in (tuple((x+k)%6 for x in a) for k in range(6)) if 0 not in t)
+    pivots={}
+    def add(v):
+        v=dict(v)
+        while v:
+            p=min(v)
+            if p not in pivots:
+                inv=pow(v[p],PR-2,PR); pivots[p]={q:c*inv%PR for q,c in v.items()}; return
+            row,c=pivots[p],v[p]
+            for q,rc in row.items():
+                v[q]=(v.get(q,0)-c*rc)%PR
+                if v[q]==0: del v[q]
+    nv=0; untw=None
+    for T1 in itertools.combinations(range(6),3):
+        if 0 not in T1: continue
+        T2=tuple(k for k in range(6) if k not in T1)
+        for a in P:
+            v1=tuple(a[k] for k in T1); v2=tuple(a[k] for k in T2)
+            if sorted(v1)!=[1,3,5] or sorted(v2)!=[1,3,5]: continue
+            A1=[tri_avg(v1,(0,)+tw) for tw in itertools.product(range(6),repeat=2)]
+            A2=[tri_avg(v2,(0,)+tw) for tw in itertools.product(range(6),repeat=2)]
+            for d1 in A1:
+                for d2 in A2:
+                    byb={}
+                    for b1,c1 in d1.items():
+                        for b2,c2 in d2.items():
+                            b=[0]*6
+                            for m in range(3): b[T1[m]]=b1[m]; b[T2[m]]=b2[m]
+                            b=tuple(b)
+                            byb.setdefault(bk(b),{})[idx[b]]=c1*c2%PR
+                    for part in byb.values(): add(part); nv+=1
+        pass
+    print('vectors',nv,'rank on the 90:',len(pivots))
+    return len(pivots)
+
 if __name__ == '__main__':
     main()
+    triples()
