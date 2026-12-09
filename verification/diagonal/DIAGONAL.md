@@ -3,7 +3,7 @@
 Thread "Проверить разложение диагонали", 2026-12-09. Status: first pass, NOT independently reviewed.
 Files: `coverage_qs.py` (criterion QS), `coverage_d4_n8.txt` (quartic sixfolds; produced under the old name
 coverage_qb.py), `residual_d4.py/.txt`, `union_d4.py/.txt` (J3 ∪ QS ∪ fano6-QB), Mac results for d = 6 in
-`/Volumes/KINGSTON/Hodge/diagonal-results/` (qb_d6_n8_part0..19.txt). Dossier: PROOFS.md.
+`data/` (components_d6_n8.pkl.gz, SHA256SUMS.txt, Mac outputs qb_d6_n8_part0..19.txt); recount: `sh run_qs_d6.sh [parts]`. Dossier: PROOFS.md.
 
 **Naming.** fano6/FANO6.md §5 has a criterion called QB (quadric bundle, ≥ 4 *single* slots, Vial fibrations +
 Laterveer, CH_1). The criterion here is different and stronger; it is called **QS (two quadric slots)**: it needs only two
