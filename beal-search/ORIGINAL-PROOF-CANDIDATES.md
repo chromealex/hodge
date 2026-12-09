@@ -2976,3 +2976,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR46 — Uniform gap-logarithm and linked-depth theorem
 
 **Status: PRIORITY UNRESOLVED.** Specialized generalization of AR39–44 to arbitrary coprime exponents, rational twists and local primes. Classical Neron, logarithm and Strassmann theory credited. See PROOF-AR46.md for full proof and rank-dependent limitations. No general Beal proof or new unrestricted signature exclusion.
+
+
+## Candidate AR47 — General-base Kummer obstruction and joint split ray-class quotient
+
+**Status: PRIORITY UNRESOLVED.** Generalization of AR35–36 with q-adic loss and joint ramification/splitting conditions in PROOF-AR47.md. Classical Kummer and class-field inputs credited. Necessary arithmetic restriction only, no universal contradiction or Beal proof.
