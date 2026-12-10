@@ -1,0 +1,1633 @@
+{
+  "status": "PASS_EXACT_REVERSED_CONTROL_INPUTS",
+  "primes": 146,
+  "pointCounts": 146,
+  "splitChecks": 438,
+  "formalAmbiguityCases": 100,
+  "rows": [
+    {
+      "p": 5,
+      "pointCount": 8,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 13,
+      "pointCount": 20,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 29,
+      "pointCount": 40,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 37,
+      "pointCount": 40,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 41,
+      "pointCount": 52,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 53,
+      "pointCount": 68,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 61,
+      "pointCount": 72,
+      "primitiveLog": true,
+      "leadingValuation": 1,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 73,
+      "pointCount": 68,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 89,
+      "pointCount": 80,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 97,
+      "pointCount": 116,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 101,
+      "pointCount": 100,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 109,
+      "pointCount": 104,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 113,
+      "pointCount": 100,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 137,
+      "pointCount": 160,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 149,
+      "pointCount": 164,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 157,
+      "pointCount": 180,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 173,
+      "pointCount": 200,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 181,
+      "pointCount": 200,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 193,
+      "pointCount": 180,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 197,
+      "pointCount": 200,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 229,
+      "pointCount": 260,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 233,
+      "pointCount": 260,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 241,
+      "pointCount": 212,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 257,
+      "pointCount": 256,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 269,
+      "pointCount": 296,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 277,
+      "pointCount": 296,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 281,
+      "pointCount": 272,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 293,
+      "pointCount": 260,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 313,
+      "pointCount": 340,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 317,
+      "pointCount": 296,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 337,
+      "pointCount": 356,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 349,
+      "pointCount": 340,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 353,
+      "pointCount": 320,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 373,
+      "pointCount": 388,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 389,
+      "pointCount": 356,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 397,
+      "pointCount": 360,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 401,
+      "pointCount": 404,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 409,
+      "pointCount": 416,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 421,
+      "pointCount": 452,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 433,
+      "pointCount": 400,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 449,
+      "pointCount": 436,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 457,
+      "pointCount": 416,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 461,
+      "pointCount": 500,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 509,
+      "pointCount": 500,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 521,
+      "pointCount": 500,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 541,
+      "pointCount": 584,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 557,
+      "pointCount": 596,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 569,
+      "pointCount": 544,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 577,
+      "pointCount": 576,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 593,
+      "pointCount": 640,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 601,
+      "pointCount": 612,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 613,
+      "pointCount": 580,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 617,
+      "pointCount": 580,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 641,
+      "pointCount": 692,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 653,
+      "pointCount": 680,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 661,
+      "pointCount": 612,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 673,
+      "pointCount": 628,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 677,
+      "pointCount": 680,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 701,
+      "pointCount": 692,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 709,
+      "pointCount": 680,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 733,
+      "pointCount": 788,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 757,
+      "pointCount": 740,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 761,
+      "pointCount": 800,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 769,
+      "pointCount": 720,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 773,
+      "pointCount": 740,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 797,
+      "pointCount": 820,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 809,
+      "pointCount": 820,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 821,
+      "pointCount": 872,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 829,
+      "pointCount": 884,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 853,
+      "pointCount": 808,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 857,
+      "pointCount": 916,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 877,
+      "pointCount": 936,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 881,
+      "pointCount": 932,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 929,
+      "pointCount": 884,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 937,
+      "pointCount": 976,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 941,
+      "pointCount": 1000,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 953,
+      "pointCount": 928,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 977,
+      "pointCount": 1040,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 997,
+      "pointCount": 936,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1009,
+      "pointCount": 980,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1013,
+      "pointCount": 968,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1021,
+      "pointCount": 1044,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1033,
+      "pointCount": 1040,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1049,
+      "pointCount": 1060,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1061,
+      "pointCount": 1000,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1069,
+      "pointCount": 1044,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1093,
+      "pointCount": 1160,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1097,
+      "pointCount": 1040,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1109,
+      "pointCount": 1060,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1117,
+      "pointCount": 1160,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1129,
+      "pointCount": 1076,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1153,
+      "pointCount": 1220,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1181,
+      "pointCount": 1172,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1193,
+      "pointCount": 1220,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1201,
+      "pointCount": 1252,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1213,
+      "pointCount": 1160,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1217,
+      "pointCount": 1156,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1229,
+      "pointCount": 1160,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1237,
+      "pointCount": 1220,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1249,
+      "pointCount": 1280,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1277,
+      "pointCount": 1300,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1289,
+      "pointCount": 1220,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1297,
+      "pointCount": 1300,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1301,
+      "pointCount": 1252,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1321,
+      "pointCount": 1332,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1361,
+      "pointCount": 1424,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1373,
+      "pointCount": 1300,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1381,
+      "pointCount": 1412,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1409,
+      "pointCount": 1360,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1429,
+      "pointCount": 1476,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1433,
+      "pointCount": 1508,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1453,
+      "pointCount": 1460,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1481,
+      "pointCount": 1552,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1489,
+      "pointCount": 1556,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1493,
+      "pointCount": 1480,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1549,
+      "pointCount": 1620,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1553,
+      "pointCount": 1508,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1597,
+      "pointCount": 1556,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1601,
+      "pointCount": 1604,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1609,
+      "pointCount": 1604,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1613,
+      "pointCount": 1588,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1621,
+      "pointCount": 1544,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1637,
+      "pointCount": 1576,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1657,
+      "pointCount": 1696,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1669,
+      "pointCount": 1640,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1693,
+      "pointCount": 1768,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1697,
+      "pointCount": 1780,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1709,
+      "pointCount": 1780,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1721,
+      "pointCount": 1744,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1733,
+      "pointCount": 1700,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1741,
+      "pointCount": 1800,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1753,
+      "pointCount": 1808,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1777,
+      "pointCount": 1856,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1789,
+      "pointCount": 1780,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1801,
+      "pointCount": 1872,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1861,
+      "pointCount": 1924,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1873,
+      "pointCount": 1940,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1877,
+      "pointCount": 1960,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1889,
+      "pointCount": 1856,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1901,
+      "pointCount": 1832,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1913,
+      "pointCount": 2000,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1933,
+      "pointCount": 1960,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1949,
+      "pointCount": 1864,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1973,
+      "pointCount": 2020,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1993,
+      "pointCount": 2080,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    },
+    {
+      "p": 1997,
+      "pointCount": 1940,
+      "primitiveLog": true,
+      "leadingValuation": 0,
+      "baseStrictRank": 1
+    }
+  ],
+  "examples": [
+    {
+      "p": 5,
+      "classIndexExponent": 0,
+      "auxValuation": 0,
+      "missingExponent": 0
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 0,
+      "auxValuation": 1,
+      "missingExponent": -1
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 0,
+      "auxValuation": 2,
+      "missingExponent": -2
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 0,
+      "auxValuation": 3,
+      "missingExponent": -3
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 0,
+      "auxValuation": 4,
+      "missingExponent": -4
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 1,
+      "auxValuation": 0,
+      "missingExponent": 2
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 1,
+      "auxValuation": 1,
+      "missingExponent": 1
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 1,
+      "auxValuation": 2,
+      "missingExponent": 0
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 1,
+      "auxValuation": 3,
+      "missingExponent": -1
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 1,
+      "auxValuation": 4,
+      "missingExponent": -2
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 2,
+      "auxValuation": 0,
+      "missingExponent": 4
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 2,
+      "auxValuation": 1,
+      "missingExponent": 3
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 2,
+      "auxValuation": 2,
+      "missingExponent": 2
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 2,
+      "auxValuation": 3,
+      "missingExponent": 1
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 2,
+      "auxValuation": 4,
+      "missingExponent": 0
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 3,
+      "auxValuation": 0,
+      "missingExponent": 6
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 3,
+      "auxValuation": 1,
+      "missingExponent": 5
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 3,
+      "auxValuation": 2,
+      "missingExponent": 4
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 3,
+      "auxValuation": 3,
+      "missingExponent": 3
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 3,
+      "auxValuation": 4,
+      "missingExponent": 2
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 4,
+      "auxValuation": 0,
+      "missingExponent": 8
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 4,
+      "auxValuation": 1,
+      "missingExponent": 7
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 4,
+      "auxValuation": 2,
+      "missingExponent": 6
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 4,
+      "auxValuation": 3,
+      "missingExponent": 5
+    },
+    {
+      "p": 5,
+      "classIndexExponent": 4,
+      "auxValuation": 4,
+      "missingExponent": 4
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 0,
+      "auxValuation": 0,
+      "missingExponent": 0
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 0,
+      "auxValuation": 1,
+      "missingExponent": -1
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 0,
+      "auxValuation": 2,
+      "missingExponent": -2
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 0,
+      "auxValuation": 3,
+      "missingExponent": -3
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 0,
+      "auxValuation": 4,
+      "missingExponent": -4
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 1,
+      "auxValuation": 0,
+      "missingExponent": 2
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 1,
+      "auxValuation": 1,
+      "missingExponent": 1
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 1,
+      "auxValuation": 2,
+      "missingExponent": 0
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 1,
+      "auxValuation": 3,
+      "missingExponent": -1
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 1,
+      "auxValuation": 4,
+      "missingExponent": -2
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 2,
+      "auxValuation": 0,
+      "missingExponent": 4
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 2,
+      "auxValuation": 1,
+      "missingExponent": 3
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 2,
+      "auxValuation": 2,
+      "missingExponent": 2
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 2,
+      "auxValuation": 3,
+      "missingExponent": 1
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 2,
+      "auxValuation": 4,
+      "missingExponent": 0
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 3,
+      "auxValuation": 0,
+      "missingExponent": 6
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 3,
+      "auxValuation": 1,
+      "missingExponent": 5
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 3,
+      "auxValuation": 2,
+      "missingExponent": 4
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 3,
+      "auxValuation": 3,
+      "missingExponent": 3
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 3,
+      "auxValuation": 4,
+      "missingExponent": 2
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 4,
+      "auxValuation": 0,
+      "missingExponent": 8
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 4,
+      "auxValuation": 1,
+      "missingExponent": 7
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 4,
+      "auxValuation": 2,
+      "missingExponent": 6
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 4,
+      "auxValuation": 3,
+      "missingExponent": 5
+    },
+    {
+      "p": 13,
+      "classIndexExponent": 4,
+      "auxValuation": 4,
+      "missingExponent": 4
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 0,
+      "auxValuation": 0,
+      "missingExponent": 0
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 0,
+      "auxValuation": 1,
+      "missingExponent": -1
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 0,
+      "auxValuation": 2,
+      "missingExponent": -2
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 0,
+      "auxValuation": 3,
+      "missingExponent": -3
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 0,
+      "auxValuation": 4,
+      "missingExponent": -4
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 1,
+      "auxValuation": 0,
+      "missingExponent": 2
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 1,
+      "auxValuation": 1,
+      "missingExponent": 1
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 1,
+      "auxValuation": 2,
+      "missingExponent": 0
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 1,
+      "auxValuation": 3,
+      "missingExponent": -1
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 1,
+      "auxValuation": 4,
+      "missingExponent": -2
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 2,
+      "auxValuation": 0,
+      "missingExponent": 4
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 2,
+      "auxValuation": 1,
+      "missingExponent": 3
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 2,
+      "auxValuation": 2,
+      "missingExponent": 2
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 2,
+      "auxValuation": 3,
+      "missingExponent": 1
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 2,
+      "auxValuation": 4,
+      "missingExponent": 0
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 3,
+      "auxValuation": 0,
+      "missingExponent": 6
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 3,
+      "auxValuation": 1,
+      "missingExponent": 5
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 3,
+      "auxValuation": 2,
+      "missingExponent": 4
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 3,
+      "auxValuation": 3,
+      "missingExponent": 3
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 3,
+      "auxValuation": 4,
+      "missingExponent": 2
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 4,
+      "auxValuation": 0,
+      "missingExponent": 8
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 4,
+      "auxValuation": 1,
+      "missingExponent": 7
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 4,
+      "auxValuation": 2,
+      "missingExponent": 6
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 4,
+      "auxValuation": 3,
+      "missingExponent": 5
+    },
+    {
+      "p": 61,
+      "classIndexExponent": 4,
+      "auxValuation": 4,
+      "missingExponent": 4
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 0,
+      "auxValuation": 0,
+      "missingExponent": 0
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 0,
+      "auxValuation": 1,
+      "missingExponent": -1
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 0,
+      "auxValuation": 2,
+      "missingExponent": -2
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 0,
+      "auxValuation": 3,
+      "missingExponent": -3
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 0,
+      "auxValuation": 4,
+      "missingExponent": -4
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 1,
+      "auxValuation": 0,
+      "missingExponent": 2
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 1,
+      "auxValuation": 1,
+      "missingExponent": 1
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 1,
+      "auxValuation": 2,
+      "missingExponent": 0
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 1,
+      "auxValuation": 3,
+      "missingExponent": -1
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 1,
+      "auxValuation": 4,
+      "missingExponent": -2
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 2,
+      "auxValuation": 0,
+      "missingExponent": 4
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 2,
+      "auxValuation": 1,
+      "missingExponent": 3
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 2,
+      "auxValuation": 2,
+      "missingExponent": 2
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 2,
+      "auxValuation": 3,
+      "missingExponent": 1
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 2,
+      "auxValuation": 4,
+      "missingExponent": 0
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 3,
+      "auxValuation": 0,
+      "missingExponent": 6
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 3,
+      "auxValuation": 1,
+      "missingExponent": 5
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 3,
+      "auxValuation": 2,
+      "missingExponent": 4
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 3,
+      "auxValuation": 3,
+      "missingExponent": 3
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 3,
+      "auxValuation": 4,
+      "missingExponent": 2
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 4,
+      "auxValuation": 0,
+      "missingExponent": 8
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 4,
+      "auxValuation": 1,
+      "missingExponent": 7
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 4,
+      "auxValuation": 2,
+      "missingExponent": 6
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 4,
+      "auxValuation": 3,
+      "missingExponent": 5
+    },
+    {
+      "p": 997,
+      "classIndexExponent": 4,
+      "auxValuation": 4,
+      "missingExponent": 4
+    }
+  ]
+}

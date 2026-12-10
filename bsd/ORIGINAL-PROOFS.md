@@ -7045,3 +7045,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-43 — global class comparison and integral strict difference
 
 **Status:** combined the BKS cyclotomic derivative and Calonge Fabregat Rubin-class formulas under their stated hypotheses and compatible scalar conventions. For rescaled directions v=adj(A)L, u=adj(A+i^-1 B)L proved v-u=i^-1(j/p)w and det(v,u)=i^-1(j/p)z. Under the inherited unit q_p, difference generates the primitive strict line and index equals the local logarithm defect. Exact replay at 146 primes: 145 index one, p=997 index 997, all differences primitive. No computation of raw Euler-system classes or their integral normalization, no independent complex comparison or new Sha closure. Prior class formulas; specialized lattice deduction novelty unverified. [Proof and handoff](theory-string-43-global-class-lattice.md).
+
+
+---
+
+## BSD-STRING-44 — reversed integral control and vertical exponent
+
+**Status:** audited Castella author revision dated 2026-12-08, Prop. 6.2.1 and (6.7). Under prior Sha-free/nonanomalous/primitive inputs and source auxiliary hypotheses, base reversed groups are exactly rank-one compact/divisible discrete lattices; exact control and Nakayama give X free, complementary cone duality gives compact specialization isomorphism and M free. The normalized integral diagonal class index a is reduced to 2a=v_pi(F_aux(0))+d, with missing exponent d at the vertical height-one prime erased by inverting p. No actual index computed. 146 independently recomputed point counts, 438 local splits, 100 formal ambiguity cases PASS. Specialized application novelty unverified; no new Sha closure or BSD proof. [Proof and handoff](theory-string-44-reversed-integral-control.md).
