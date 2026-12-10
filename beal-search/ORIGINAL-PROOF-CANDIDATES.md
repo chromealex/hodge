@@ -3196,3 +3196,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR94 — Full jet determinant and uniform conditional disk bound
 
 **Status: PRIORITY UNRESOLVED; EXACT JET CERTIFICATE AND CONDITIONAL DISK BOUND.** The 15 by 15 Taylor matrix for simultaneous differential pullbacks at t=-2,U=1 has nonzero determinants 46,112,1006,8117 modulo 67,199,1123,11551 respectively. If the logarithm span has dimension <=14, any normalized nonzero annihilator gives a nonzero analytic function, with at least one unit derivative coefficient among degrees 0..14. Strassmann then bounds the known residue branch by 15 rational points per prime; no specific annihilator or rank bound certified, other disks not covered. Classical techniques credited; novelty not established. See PROOF-AR94.md.
+
+
+## Candidate AR95 — Complete split-prime coverage and conditional global bound
+
+**Status: PRIORITY UNRESOLVED; GLOBAL CONDITIONAL QUANTITATIVE BOUND ONLY.** At 67 every one of 242 projective reduction points lies in one of 121 regular branches over each t=38,65; no exceptional poles or zero coordinates. Two normalized jet determinants 36,46 certify every branch. Saturation of the annihilator lattice modulo 67 and its full dimension imply a Strassmann bound ell+1 per branch when logarithm span dimension ell<=14. Consequently #T(Q)<=242(r+1) for rank r<=14, including <=1936 if AR92 R_high=0. Rank/class conditions not certified, no point classification or Beal exclusion. Classical tools credited; novelty not established. See PROOF-AR95.md.
