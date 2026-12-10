@@ -1,0 +1,38 @@
+name: Beal AR129 unit saturation and S parity
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar129-unit-parity.yml'
+      - 'beal-search/ar129-unit-parity.gp'
+      - 'beal-search/verifyAR129.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: node beal-search/verifyAR129.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          name: ar123-matrix
+          run-id: 48549342177
+          github-token: ${{ github.token }}
+          path: /tmp/ar123
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Verify exact S-prime parities
+        run: |
+          set -euo pipefail
+          f="$(find /tmp/ar123 -name ar123-matrix.gpbin -type f)"
+          test -f "$f"
+          { cat beal-search/ar121-localization.gp beal-search/ar129-unit-parity.gp; printf '\nar129_replay("%s");\nquit();\n' "$f"; } | gp -f -q -s 256M -D parisizemax=3000000000 2>&1 | tee ar129-replay.log
+          grep -Fx AR129_REPLAY_COMPLETE ar129-replay.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar129-replay
+          path: ar129-replay.log

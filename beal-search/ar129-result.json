@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "unitBlockRank": 17,
+  "unitMinorRowsZeroBased": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "fullRank": 22,
+  "unitIndexOdd": true,
+  "ordinaryClassParityCertified": false,
+  "sParityRankNotYetReplayed": true,
+  "syntheticIntervalTests": [
+    {
+      "pass": true,
+      "indexBound": "5",
+      "oddMultiplier": "1"
+    },
+    {
+      "pass": false,
+      "indexBound": "5",
+      "oddMultiplier": "1"
+    },
+    {
+      "pass": true,
+      "indexBound": "5",
+      "oddMultiplier": "3"
+    }
+  ],
+  "rigorousAnalyticEnclosureAvailable": false
+}
