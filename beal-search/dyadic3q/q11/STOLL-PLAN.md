@@ -28,3 +28,27 @@ Step 2 (open, main work): condition 2 for discs with class in pi(Gamma): need th
 - Stable reduction at 3 (MCLF): genus-0 (inseparable) component over |y|>=1 and genus-10 Artin-Schreier component over v(y)>=3/22,
   splitting field of degree 66. P0 and inf lie over the genus-0 part; the naive parameters T=y^7/z^2 and s=z/y^4 have radius 1 and
   do not reach P0 (|T|=|s|=1), so a better disc coordinate (from the semistable model) is needed for the tiny integral inf->P0.
+
+## 2026-12-10 (later): Step 2 done numerically -- condition 2 holds on all sampled Q3-points (stoll2/)
+- Disc coordinate: C(K_v) (K_v=Q3(zeta3)) and C(Q3) lie in ONE residue disc of the stable model (the one containing inf, P0, D,
+  and the z=0 points y^11=2). Parameter T=(z-a)/y^4, a=-2^(1/3) (a = 1-c, c Eisenstein). w=1/y solves w = T^3 + 3aT^2 w^4 + 3a^2 T w^8
+  (Newton); omega_{i,j} = y^i dy/z^j (j=1: i<=2; j=2: i<=6) become power series in T with coefficients in Z[a]; observed
+  v(c_n) >= (n+1)/22 + 0.13 (disc radius 3^(1/22), matches MCLF genus-10 component at v(y)=3/22). tser.py, logs11.py.
+- Checks: log(W - inf) = 0 to 3^-34 for the 3-torsion points W=(theta,0) (all 11 at once, algebra Q[a][theta]/(theta^11-2));
+  log(P0-inf), log(D-4inf) in Q3^10 (a-components vanish to 3^-34); log(zeta P) = zeta^-j log P (chk_tors.py, kvlogs.py).
+- C(Q3) = {z in Z3, z = 0,2 mod 3} u {z = r^-11, r in 3Z3} u {inf} (y = (z^3+2)^(1/11) unique); no Q3/K_v-points with v(y)>0.
+- Lambda = log J(K_v) (twisted so zeta acts linearly): O-span of logs of 89 explicit elements (K_v-points, near-inf points,
+  traces of points over deg 2/3 extensions: extpts.py, extinf.py). Their delta-images span an 11-dim subspace My of the 12-dim
+  local image; My contains im(sigma) (4-dim) and pi(Gamma). Missing direction irrelevant: im sigma in My.
+- rho: J(K_v)/phi -> Lambda/phi Lambda (F3^10) computed on My, consistent on all generators; rank 10, ker rho|My 1-dim,
+  ker rho ∩ im sigma = 0.
+- cond2.py: for each Q3-point x: class delta(x) either outside im sigma (all z = 0 mod 3) or in pi(Gamma); then iterate
+  phi-division of log(i(x)+gamma) in Lambda, choosing gamma in <P0,D> at each level. Result: every sampled x != P0 ends at a
+  level m with class outside rho(im sigma) => q(i(x)+Gamma) ∩ im sigma ⊆ pi(Gamma). Levels: z=-1+3^k u and r with v(r)=k end at
+  level 2k-1 (Lemma 3.7 pattern); generic points at level 1, 3 or 5. 61 ok, 26 excluded, P0 itself deep (as it must).
+- => Stoll Thm 2.1 (phi = 1-zeta3, Remark 2.2) gives i(C(Q)) ⊆ saturation of Gamma, hence (complex conjugation) in Q-span of
+  P0, D; then chab11.py (2-adic Chabauty, reviewer-checked) closes q=11 WITHOUT rank assumption -- pending rigor:
+  TODO R1: prove the disc statement / convergence of T-series on the whole disc (or use explicit coefficient bounds);
+  TODO R2: local constancy radii (Cor 3.2 / Lemma 3.7 for phi) to pass from samples to all of C(Q3), incl. neighbourhoods
+           of inf and P0 (linear term of log at inf/P0 decides level-(2k-1) class);
+  TODO R3: exactness of Lambda (index 3^8..3^9 vs precision 3^37) and of rho.
