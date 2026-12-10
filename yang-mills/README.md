@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-57-REGULARIZED-COMMUTATOR-PHYSICAL-FRAME.md](QM-57-REGULARIZED-COMMUTATOR-PHYSICAL-FRAME.md) constructs an almost-everywhere spanning gauge-equivariant regularized commutator frame, with delta- and volume-uniform collective covariance bounds and fixed-link low-band degeneracy tail <=4 C2(1+6 beta) exp(2a Lambda)t. Fractional inverse moments p<1. No physical gap or continuum gate closure. 50583 geometry controls PASS.
+
 [QM-56-TWO-SLICE-COLLECTIVE-COVARIANCE.md](QM-56-TWO-SLICE-COLLECTIVE-COVARIANCE.md) uses exact fixed-opposite-slice Haar integration by parts to prove K v_X <= 66 ||c||^2/beta and the physical-low-band weighted covariance upper 22(1+exp(2a Lambda))||c||^2/beta, uniformly in volume and support. Also deterministic full tangent-frame bounds. No physical coercivity or continuum gate closure. 259460 auxiliary controls PASS.
 
 [QM-55-HOLONOMY-ADAPTIVE-COLLECTIVE-COVARIANCE.md](QM-55-HOLONOMY-ADAPTIVE-COLLECTIVE-COVARIANCE.md) proves a volume-uniform vacuum posterior covariance operator upper 33/beta for bounded-incidence holonomy-adaptive divergence-free fields, including physical Wilson-loop directions. Low-band extension retains a support-size term; no continuum gate closure. 1552 geometry controls PASS.
