@@ -3186,3 +3186,58 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR92 — Complete second local image and unramified Kummer reflection
 
 **Status: PRIORITY UNRESOLVED; EXACT LOCAL IMAGE AND GLOBAL CHARACTER EXCLUSION.** At the degree-two prime above 11, b=epsilon/4 has b^120=(100,44) mod121; the normalized square-root coefficient (8,6) is nonsquare. Passing to an unramified quadratic extension and taking norms of explicit point differences constructs all eleven classes in the depth-6 unit image, equal to J(H2)/phi by the local index. Combined with AR91, weights 1..5 give everywhere-unramified Kummer classes; equivariant Kummer duality yields d_k<=c(1-k), hence d_1=0 unconditionally by class number one of K. Rank<=min(11+r11-c(1),7+2R_high), with R_high=sum of class components 6..9 of F0, still unknown. Exact Python fixtures executed PASS, AR91 replay PASS. No class-group computation, no rank<5, no full family exclusion. Classical index and reflection tools credited; novelty of specific application not established. See PROOF-AR92.md.
+
+
+## Candidate AR93 — Exact rational-image reconstruction and constrained Chabauty tangent
+
+**Status: PRIORITY UNRESOLVED; EXACT BIJECTION AND LOCAL CRITERION ONLY.** The rationality condition Y=(t-X)/(t+X), t rational, gives U^11=epsilon(t^3+5)/(t+X)^3 and the inverse projective point z=1/(X U^4(t+X)). Thus the trace-curve point problem is equivalent to a one-parameter restricted genus-five image. The explicit simultaneous Abel-Jacobi tangent gives a sufficient local isolation test against the logarithm span; AR92 rank bounds meet standard restriction-of-scalars dimension thresholds under stated class conditions. No computed logarithm span, transversality or global classification. Classical Chabauty credited; novelty not established. See PROOF-AR93.md.
+
+
+## Candidate AR94 — Full jet determinant and uniform conditional disk bound
+
+**Status: PRIORITY UNRESOLVED; EXACT JET CERTIFICATE AND CONDITIONAL DISK BOUND.** The 15 by 15 Taylor matrix for simultaneous differential pullbacks at t=-2,U=1 has nonzero determinants 46,112,1006,8117 modulo 67,199,1123,11551 respectively. If the logarithm span has dimension <=14, any normalized nonzero annihilator gives a nonzero analytic function, with at least one unit derivative coefficient among degrees 0..14. Strassmann then bounds the known residue branch by 15 rational points per prime; no specific annihilator or rank bound certified, other disks not covered. Classical techniques credited; novelty not established. See PROOF-AR94.md.
+
+
+## Candidate AR95 — Complete split-prime coverage and conditional global bound
+
+**Status: PRIORITY UNRESOLVED; GLOBAL CONDITIONAL QUANTITATIVE BOUND ONLY.** At 67 every one of 242 projective reduction points lies in one of 121 regular branches over each t=38,65; no exceptional poles or zero coordinates. Two normalized jet determinants 36,46 certify every branch. Saturation of the annihilator lattice modulo 67 and its full dimension imply a Strassmann bound ell+1 per branch when logarithm span dimension ell<=14. Consequently #T(Q)<=242(r+1) for rank r<=14, including <=1936 if AR92 R_high=0. Rank/class conditions not certified, no point classification or Beal exclusion. Classical tools credited; novelty not established. See PROOF-AR95.md.
+
+
+## Candidate AR96 — Mixed-character rank bound and smaller even-class certificate
+
+**Status: PRIORITY UNRESOLVED; PROVED CONDITIONAL RANK INEQUALITY, NO CLASS CERTIFICATE.** The degree-15 fixed field F+ supplies e=c(2)+c(4)+c(6)+c(8) by norm transfer. Combining AR89 unit bounds for d2,d4 with AR92 reflection for d3,d5 gives r<=9+H+e, hence r<=min(7+2n,11+n,9+n+e). Certified n<=5,e=0 or n<=4,e<=1 suffices for AR95. A new GP driver uses quotient-only bnfcertify(B,1), sufficient for 11-rank upper bounds; NOT RUN. No class numbers or rank certified, no family closure. Classical tools credited; novelty not established. See PROOF-AR96.md.
+
+
+## Candidate AR97 — Reflection within F0 eliminates the degree-30 certification requirement conditionally
+
+**Status: PRIORITY UNRESOLVED; PROVED CLASS/RANK INEQUALITY, NO CLASS CERTIFICATE.** The archimedean unit multiplicities of F0 and Kummer reflection, together with explicit cyclotomic units in even weights 2,4,6,8 having nonzero degree-one local images, give c(1-j)<=1+c(j). The trivial-weight epsilon local test gives c(1)=0. Hence H<=2+e, n<=4+2e, and rank J(E)<=11+2e. Certified e<=1 in the degree-15 field alone suffices for AR95; e=0 gives <=2904 points and e<=1 gives <=3388. No e computed, no classification or family closure. Classical reflection credited; novelty not established. See PROOF-AR97.md.
+
+
+## Candidate AR98 — Explicit mixed unit removes reflection defects
+
+**Status: PRIORITY UNRESOLVED; PROVED RANK INEQUALITY, NO CLASS CERTIFICATE.** Two integral elements of norm -89 vanish at the same prime (89,X-21,t-55), so their ratio is a global unit. Its projected local logarithm directions together with AR97 cyclotomic units have determinants 8,4,7,2 in weights 2,4,6,8. Reflection now gives c(1-j)<=c(j), H<=e, n<=2e and rank J(E)<=7+2e. Degree-15 certified e<=3 suffices for AR95; e=0 also forces trivial 11-class group in degree 30. Exact Python verifier run PASS. No class number, actual rank or family closure. Classical reflection credited; novelty not established. See PROOF-AR98.md.
+
+
+## Candidate AR99 — Degree-one generator reduction for the 11-class quotient
+
+**Status: PRIORITY UNRESOLVED; EXACT GENERATOR REDUCTION, NO CLASS CERTIFICATE YET.** In F+=E Q(zeta11+zeta11^-1), norm transfer to the class-number-one subfields removes primes not split in the quintic field, cubic-inert primes, and replaces degree-two primes by degree-one primes. Minkowski bounds the remaining rational primes by 209554437. This does not certify e<=3. Added a bounded CI certificate path and strict log parser; no class rank asserted from setup alone. Classical tools credited. See PROOF-AR99.md.
+
+
+### AR99-RUN-01 — certified numerical consequence of AR98/95
+
+GitHub Actions run 48492059520, job 148965089865, completed SUCCESS. Actual GP output PROVISIONAL_CYC [] and CLASS_GROUP_QUOTIENT_CERTIFIED 1, expected discriminant verified. Hence Cl(F+)=0 unconditionally; by AR97/98 Cl(F0)[11]=0, 1<=rank J(E)<=7, and AR95 gives #T(Q)<=1936, subject to correctness of the preceding proofs. No exact rank or rational point classification, and prior conditional Beal reduction/nonrational forms remain open. See AR99-RUN-01.md and ar99-class15-certified.log.
+
+
+## Candidate AR100 — Shared logarithm-space jet budget across split-prime disks
+
+**Status: PRIORITY UNRESOLVED; CERTIFIED FINITE PREFIX-JET TEST AND GLOBAL UPPER BOUND, NO CLASSIFICATION.** At 67 the 242 disks form 22 rows of 11 branches. For each of two normalized row templates all 43758 prefix-jet collections of length eight have rank eight over F67 (87516 total). If ell<=7 is the common simultaneous logarithm span dimension, the sum of initial derivative jets lying in its reduction is <=ell per row. Strassmann bounds each disk by one plus its initial jet length, giving #T(Q)<=242+22ell<=396 by AR99; at least 88 disks have bound one, identities not determined. No actual annihilator, exact rank or Beal family closure. Classical tools credited; novelty not established. See PROOF-AR100.md.
+
+
+## Candidate AR101 — Exact nonrational orbit exclusion at 1350 and simultaneous local descent
+
+**Status: PRIORITY UNRESOLVED; CONDITIONAL EVEN-B BRANCH EXCLUDED.** Actual PARI CI run 48493728086/job 148970716001 enumerates all 26 dimensions at level 1350 (22 rational and two quadratic orbits), with no survivor for j=4 or10. Conditional on previous descent/level lowering, the entire even-B branch is excluded. Level10800 was still running when recorded. At 98473 all three Jacobian reductions have cyclic phi-primary length three and first evaluation zero; twelve exact second invariants for four admissible t values give constant triples 10,4,8,7, compatible with the explicit abelian unit. No classification or additional family exclusion from this local test. Classical tools credited; novelty not established. See AR101-RUN-01.md.
+
+
+## Candidate AR102 — Explicit third-layer line and incompatibility of equal second classes
+
+**Status: PRIORITY UNRESOLVED; EXACT AMBIENT THIRD-LAYER BASIS AND PAIRWISE NECESSARY CONDITION.** The AR98 unit projected to weight eight and transformed by the ratio of cubic conjugates has logs (4,4,3) at 98473; it spans the one-dimensional minus weight-eight virtual-unit space by AR99. Absolute second invariants at five t residues are 9,8,2,6,5 in all three embeddings. Exact 165 Cantor shifts PASS. Each of the five regular 121-branch fibers partitions into eleven cosets; distinct cosets cannot contain rational points of equal global second descent class. At t=-2 mod p, 110 branches require a nonzero global second class in the localization kernel, not yet proved impossible. No unconditional individual disk exclusion or family closure. See PROOF-AR102.md.

@@ -1,0 +1,3 @@
+Base: 4c0c3753. Added PROOF-AR100.md, verifyAR100.mjs and updated originality registry. Shared log-space jet budget yields 396 rather than 1936 points. Equivalent JS arithmetic PASS on 87516 collections; standalone Node not run. Reproduce node beal-search/verifyAR100.mjs. No actual log basis or point classification. Next determine the common log space or higher descent constraints and identify actual surviving disks. Earlier Beal conditional reduction and nonrational forms remain open.
+
+Concurrent update cb809a40 (Mac logs cert22/cert26 and archived originals) preserved; stage replayed on top of that commit.
