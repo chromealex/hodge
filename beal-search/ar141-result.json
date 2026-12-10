@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "previousAudits": {
+    "prime215359": {
+      "job": 149264274265,
+      "count": 33,
+      "maxOddPower": 1
+    },
+    "prime239713": {
+      "job": 149264274281,
+      "count": 33,
+      "maxOddPower": 1
+    },
+    "classQuotient": {
+      "job": 149161839913,
+      "status": "cancelled",
+      "certified": false
+    }
+  },
+  "scanBound": 30000000,
+  "splitCandidates": 21,
+  "records": [
+    {
+      "p": 9082261,
+      "roots": [
+        1065519,
+        1395470,
+        6621272
+      ],
+      "profileMasks": [
+        1876,
+        1607,
+        480
+      ],
+      "matchingU": [
+        4457,
+        4365,
+        4474
+      ],
+      "order": "61896462434895675608959310966844416",
+      "depth": 5,
+      "weight6": [
+        0,
+        0,
+        0
+      ],
+      "accepted": false,
+      "profileCensusCompleted": false
+    },
+    {
+      "p": 15540823,
+      "roots": [
+        8760388,
+        9754164,
+        12567094
+      ],
+      "profileMasks": [
+        99,
+        694,
+        657
+      ],
+      "matchingU": [
+        7641,
+        7469,
+        7537
+      ],
+      "order": "906495204856057633108583851234014208",
+      "depth": 5,
+      "weight6": [
+        10,
+        2,
+        10
+      ],
+      "accepted": true,
+      "projectiveParameters": 15540824,
+      "singular": 3,
+      "matchingBranches": [
+        {
+          "t": 15540821,
+          "us": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "idealCertificate": "pending"
+    },
+    {
+      "p": 20789407,
+      "roots": [
+        1092544,
+        4637283,
+        15059580
+      ],
+      "profileMasks": [
+        1517,
+        869,
+        373
+      ],
+      "matchingU": [
+        10118,
+        10123,
+        10206
+      ],
+      "order": "3878098172507398622091087393818063872",
+      "depth": 5,
+      "weight6": [
+        2,
+        7,
+        2
+      ],
+      "accepted": true,
+      "projectiveParameters": 20789408,
+      "singular": 3,
+      "matchingBranches": [
+        {
+          "t": 20789405,
+          "us": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "idealCertificate": "pending"
+    }
+  ],
+  "current": {
+    "B": "subset M4",
+    "mod11DimensionUpper": 1,
+    "occupiedDisksAt980893Upper": 1,
+    "tracePointUpper": 7,
+    "primitiveQuadrupleUpper": 6
+  },
+  "conditionalAfterEitherAudit": {
+    "B": "subset M5=11 J(E)",
+    "mod11DimensionUpper": 0,
+    "indexDivisibility": "11^k for k independent point differences",
+    "pointUpperUnchanged": 7
+  },
+  "classParityCertified": false
+}

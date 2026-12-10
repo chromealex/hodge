@@ -1,0 +1,60 @@
+name: Beal AR141 final even-layer audit
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar141-final-layer.yml'
+      - 'beal-search/verifyAR141.cpp'
+      - 'beal-search/ar141-final-layer.gp'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  finite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -euo pipefail
+          c++ -std=c++17 -O3 -Wall -Wextra beal-search/verifyAR141.cpp -o /tmp/ar141
+          /tmp/ar141 9082261 | tee rejected.log
+          grep -Fx H6_ZERO rejected.log
+          /tmp/ar141 15540823 | tee finite1.log
+          grep -Fx 'MATCH 15540821 1 1 1' finite1.log
+          grep -Fx AR141_FINITE_COMPLETE finite1.log
+          /tmp/ar141 20789407 | tee finite2.log
+          grep -Fx 'MATCH 20789405 1 1 1' finite2.log
+          grep -Fx AR141_FINITE_COMPLETE finite2.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar141-finite
+          path: |
+            rejected.log
+            finite1.log
+            finite2.log
+  audit:
+    needs: finite
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        prime: [15540823, 20789407]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Verify odd principal powers for all 33 primes
+        env:
+          P: ${{ matrix.prime }}
+        run: |
+          set -euo pipefail
+          { cat beal-search/ar121-localization.gp beal-search/ar128-prime-audit.gp beal-search/ar141-final-layer.gp; printf '\nar141_run(%s);\nquit();\n' "$P"; } | gp -f -q -s 256M -D parisizemax=3000000000 2>&1 | tee ar141-audit.log
+          grep -Fx "AR141_COMPLETE $P" ar141-audit.log
+          test "$(grep -c '^AR141_VERIFIED_IDEAL ' ar141-audit.log)" -eq 33
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar141-audit-${{ matrix.prime }}
+          path: ar141-audit.log
