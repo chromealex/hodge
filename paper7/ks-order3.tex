@@ -1,0 +1,179 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,amsmath,amsthm,mathtools}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\cM}{\mathcal{M}}
+\title[K3 surfaces with an order three automorphism]{The Kuga--Satake Hodge conjecture and finite-dimensional motives\\ for K3 surfaces with three isolated fixed points of an order three automorphism}
+\author{Aleksandr Silaev}
+\address{Zillion Whales LLC}
+\date{December 2026}
+\begin{document}
+\begin{abstract}
+By Artebani--Sarti, the moduli space of K3 surfaces with a non-symplectic automorphism of order three has three
+irreducible components $\cM_{0,1}$, $\cM_{0,2}$ (dimension $9$) and $\cM_{3,0}$ (dimension $6$). Bolognesi and Laterveer
+proved that every surface whose fixed locus contains a curve (the closures of $\cM_{0,1}$ and $\cM_{0,2}$) has
+finite-dimensional Chow motive and satisfies the Kuga--Satake Hodge conjecture, and left the component $\cM_{3,0}$, where the
+fixed locus consists of three points, open. We observe that the transcendental lattice $T(3,0)=U\oplus U(3)\oplus A_2^{5}$
+is, equivariantly for the automorphism, a sublattice of index $3$ of $T(3,1)=U\oplus U\oplus A_2^{5}$. Consequently every
+$S\in\cM_{3,0}$ is isogenous, in the sense of \v{S}afarevi\v{c}, to a K3 surface $S'$ carrying an order three automorphism
+whose fixed locus contains a curve. Combined with the theorems of Buskin and Huybrechts on isogenous K3 surfaces, this gives
+the Kuga--Satake Hodge conjecture and Kimura finite-dimensionality for all K3 surfaces in $\cM_{3,0}$, hence for all K3
+surfaces with a non-symplectic automorphism of order three.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+Let $S$ be a complex K3 surface and $\sigma$ a non-symplectic automorphism of order three,
+$\sigma^*\omega_S=\zeta\omega_S$, $\zeta=e^{2\pi i/3}$. The fixed locus of $\sigma$ consists of $n$ isolated points and $k$
+smooth curves, and the invariant lattice $N(\sigma)=H^2(S,\Z)^{\sigma}$ and its orthogonal complement
+$T(\sigma)$ depend only on $(n,k)$ \cite{AS}. Write $\cM_{n,k}$ for the corresponding moduli space. By
+\cite[Thm.~5.6]{AS} the moduli space has exactly three irreducible components, the closures of $\cM_{0,1}$, $\cM_{0,2}$ and
+$\cM_{3,0}$, of dimensions $9,9,6$; the general member of $\cM_{3,0}$ is a $(2,3)$ complete intersection in $\mathbb{P}^4$
+\cite[Prop.~4.7]{AS}.
+
+Bolognesi and Laterveer \cite{BL} proved that if the fixed locus of $\sigma$ contains a curve, then $S$ has
+finite-dimensional motive in the sense of Kimura \cite[Cor.~6.1]{BL}, and the Kuga--Satake Hodge conjecture
+\cite[Conj.~4.2]{BL} holds for $\cM_{0,1}$ and $\cM_{0,2}$ \cite[Prop.~6.2, 6.4]{BL}. About the remaining component they
+write that they tried in vain to treat $\cM_{3,0}$, since their method passes through cubic fourfolds that are not known to be
+Kimura finite-dimensional \cite[Rem.~6.7]{BL}. The purpose of this note is to close this case by a lattice-theoretic remark.
+
+\begin{theorem}\label{thm:main}
+Let $S$ be a K3 surface in $\cM_{3,0}$. Then
+\begin{enumerate}
+\item there is a K3 surface $S'$ with a non-symplectic automorphism $\sigma'$ of order three whose fixed locus contains a
+curve, and a Hodge isometry $H^2(S,\Q)\cong H^2(S',\Q)$; if $S$ is very general, $S'\in\cM_{3,1}$ and the isometry
+restricts to an embedding $T(S)\subset T(S')$ of index $3$;
+\item $S$ has finite-dimensional Chow motive;
+\item the Kuga--Satake Hodge conjecture holds for $H^2(S,\Q)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}
+Every K3 surface with a non-symplectic automorphism of order three has finite-dimensional motive and satisfies the
+Kuga--Satake Hodge conjecture. In particular, by \cite[Thm.~3.5]{Fl}, the Hodge conjecture for all powers $S^m$ of such a
+surface follows from the Hodge conjecture for the powers of its Kuga--Satake variety.
+\end{corollary}
+
+The Kuga--Satake variety of a very general $S\in\cM_{3,0}$ is isogenous to a power of the half twist of $T(S)$ in the sense
+of van Geemen \cite{vG}, an abelian sevenfold with multiplication by $\Z[\zeta]$ of signature $(1,6)$; the Hodge conjecture
+for its powers is not known, so the Hodge conjecture for $S^m$ remains open.
+
+\section{Lattices}
+All lattices are even; $A_2$ is the negative definite root lattice, $U$ the hyperbolic plane, and $L(m)$ denotes $L$ with
+form multiplied by $m$. By \cite[Table~2]{AS},
+\[
+T(3,0)=U\oplus U(3)\oplus A_2^{5},\qquad N(3,0)=U(3)\oplus E_6^{*}(3),\qquad
+T(3,1)=U\oplus U\oplus A_2^{5},\qquad N(3,1)=U(3)\oplus A_2^{3}.
+\]
+Both $T$'s have rank $14$, signature $(2,12)$ and are $3$-elementary, with discriminant groups $(\Z/3)^7$ and $(\Z/3)^5$.
+On $A_2$ with basis $a,b$ ($a^2=b^2=-2$, $ab=1$) let $r$ be the rotation $a\mapsto b$, $b\mapsto -a-b$; it is an isometry
+with $r^2+r+1=0$, and it acts trivially on $A_2^*/A_2$ because $(1-r)A_2^*\subset A_2$.
+
+\begin{lemma}\label{lem:lattice}
+\begin{enumerate}
+\item $U\oplus U(3)\cong A_2(-1)\oplus A_2$.
+\item $U\oplus U$ contains $A_2(-1)\oplus A_2$ as a sublattice of index $3$, and the isometry $r\oplus r$ extends to an
+isometry of $U\oplus U$.
+\end{enumerate}
+Consequently, with $\rho=r^{\oplus 7}$, there is a $\rho$-equivariant isometric embedding $T(3,0)\hookrightarrow T(3,1)$
+of index $3$, where $\rho$ has no non-zero fixed vectors and acts trivially on both discriminant groups.
+\end{lemma}
+\begin{proof}
+Explicit bases. Let $e_1,f_1,e_2,f_2$ be the standard basis of $U\oplus U(3)$ ($e_1f_1=1$, $e_2f_2=3$). The vectors
+\[
+(-2,-2,-1,1),\ (1,1,0,-1)\ \text{and}\ (-2,-1,-1,1),\ (1,-1,0,0)
+\]
+(coordinates in $e_1,f_1,e_2,f_2$) have Gram matrices $\begin{psmallmatrix}2&-1\\-1&2\end{psmallmatrix}$ and
+$\begin{psmallmatrix}-2&1\\1&-2\end{psmallmatrix}$, are mutually orthogonal, and form a basis (the determinant of the
+coordinate matrix is $\pm1$). In $U\oplus U$ the vectors $(-3,-1,-2,1),(0,0,1,1)$ and $(-3,-1,-2,2),(0,1,1,-1)$ span
+$A_2(-1)\oplus A_2$ with coordinate determinant $\pm3$, and the matrix of $r\oplus r$ in the basis $e_1,f_1,e_2,f_2$ is
+integral. These identities are checked by the script \texttt{isogeny\_m30\_m31.py} in the accompanying repository. Since
+$A_2(-1)\oplus A_2$ and $A_2^5$ are $\rho$-stable and $\rho$ is trivial on discriminant groups, every overlattice is
+$\rho$-stable, so the embedding $T(3,0)\cong A_2(-1)\oplus A_2^6\subset T(3,1)$ is $\rho$-equivariant.
+\end{proof}
+
+\begin{remark}
+By uniqueness of the order three isometry attached to $(n,k)$ \cite[Cor.~5.3]{AS}, $\rho$ is conjugate to $\sigma^*|_T$ on
+both lattices. The rational statement can also be seen via Hermitian forms: a $\Z[\zeta]$-lattice of rank $r$ with quadratic
+form $b=\mathrm{Tr}\,h$ satisfies $|\mathrm{disc}\,b|=3^r(\det h)^2$, so $\det h=1$ and $1/3$ respectively; since
+$3=N(\sqrt{-3})$, Landherr's theorem gives $T(3,0)_\Q\cong T(3,1)_\Q$ as Hermitian spaces over $\Q(\sqrt{-3})$ of signature
+$(1,6)$. In particular the two six-dimensional ball quotients are commensurable. The Deligne--Mostow ball for
+$6\times\tfrac16+3\times\tfrac13$, a stratum of Kond\=o's ball for genus four curves \cite{Ko}, belongs to $\cM_{3,1}$, not to
+$\cM_{3,0}$.
+\end{remark}
+
+\section{Proof of Theorem~\ref{thm:main}}
+\subsection*{The isogenous surface}
+Let $S\in\cM_{3,0}$ with marking $H^2(S,\Z)\cong\Lambda_{K3}$, $N(\sigma)=N(3,0)$, $T:=N(\sigma)^\perp\cong T(3,0)$, and period
+$\ell=H^{2,0}(S)$, a line in the $\zeta$-eigenspace of $\rho=\sigma^*|_T$ with $(\ell,\bar\ell)>0$. By
+Lemma~\ref{lem:lattice} there is a $\rho$-stable overlattice $T'\supset T$ of index $3$ with $T'\cong T(3,1)$. Embed $T'$
+primitively in $\Lambda_{K3}$ (unique, \cite[Prop.~3.2]{AS}); then $N':=T'^\perp\cong N(3,1)$. By surjectivity of the period map
+there is a K3 surface $S'$ with a marking for which $H^{2,0}(S')=\ell\subset T'\otimes\C=T\otimes\C$. The identity of
+$T\otimes\Q=T'\otimes\Q$ is a Hodge isometry; since $H^2(S,\Q)\cong H^2(S',\Q)$, Witt cancellation gives
+$N(3,0)_\Q\cong N'_\Q$, and the sum is a Hodge isometry $H^2(S,\Q)\cong H^2(S',\Q)$.
+
+\subsection*{The automorphism of $S'$}
+Let $\tilde\rho=\rho\oplus\mathrm{id}_{N'}$; it is integral because $\rho$ is trivial on $A_{T'}\cong A_{N'}$, and it is a
+Hodge isometry. Let $R$ be the set of roots of $\mathrm{NS}(S')$ orthogonal to $N'$; then $W(R)$ commutes with the action on
+$N'$ and $\tilde\rho$ normalises $W(R)$. Since $N'$ is hyperbolic, a general element $x\in N'_{\mathbb R}$ lies in the component of the
+positive cone of $S'$ containing the K\"ahler cone and on no wall $\delta^\perp$ with $\delta\notin R$; let $C$ be a
+chamber of the Weyl group $W(\mathrm{NS}(S'))$ with $x\in\bar C$. Replacing the marking of $S'$ by its composition with an
+element of $W(\mathrm{NS}(S'))$ (which changes neither $\ell$ nor the Hodge isometry up to an algebraic reflection), we may
+assume that $C$ is the K\"ahler chamber. Since
+$\tilde\rho(x)=x$, both $C$ and $\tilde\rho(C)$ are chambers containing $x$ in their closure, and $W(R)$ acts simply
+transitively on these; choose $w\in W(R)$ with $w\tilde\rho(C)=C$. By the strong Torelli theorem $w\tilde\rho=\sigma'^*$ for
+an automorphism $\sigma'$ of $S'$, non-symplectic since it multiplies $\ell$ by $\zeta$. Moreover $(w\tilde\rho)^3\in W(R)$
+preserves $C$, hence is the identity, so $\sigma'$ has order three. Its invariant lattice contains $N'\cong N(3,1)$. If it has
+rank $8$ it equals $N'$ (both are primitive), so $(n,k)=(3,1)$; otherwise it has rank $>8$, and by \cite[Table~1--2]{AS} the
+only type with $k=0$ has invariant lattice of rank $8$. In all cases the fixed locus of $\sigma'$ contains a curve. If $S$ is
+very general, $\ell$ is very general in the ball, $R=\emptyset$, $\mathrm{NS}(S')=N'$ and $S'\in\cM_{3,1}$, which proves (1).
+
+\subsection*{Motives}
+By Buskin \cite{Bu} the Hodge isometry $H^2(S,\Q)\cong H^2(S',\Q)$ is induced by an algebraic cycle, and by Huybrechts
+\cite{Hu} isogenous K3 surfaces have isomorphic Chow motives, $h(S)\cong h(S')$. Since the fixed locus of $\sigma'$ contains a
+curve, $S'$ has finite-dimensional motive by \cite[Cor.~6.1]{BL}; hence so does $S$. This proves (2).
+
+\subsection*{Kuga--Satake}
+The Kuga--Satake variety depends, up to isogeny, only on the rational quadratic space $T(S)_\Q$ with its Hodge structure, so
+$KS(S)\sim KS(S')$. For $S'$ in the closure of $\cM_{0,1}$ or $\cM_{0,2}$ the Kuga--Satake Hodge conjecture holds: it holds on
+the open strata \cite[Prop.~6.2, 6.4]{BL}, and it specialises. Indeed, over a finite cover of the base of a smooth family of
+K3 surfaces (after simultaneous resolution of the $A_2$-points), the Kuga--Satake construction can be carried out in families
+and the relevant Hodge class is a flat section; if it is algebraic on the very general fibre, then by countability of relative
+Hilbert schemes it is the class of a relative cycle over a finite cover of a dense open set, and specialisation of cycles makes
+it algebraic on every fibre. Composing the Kuga--Satake correspondence of $S'$ with the algebraic isometry of \cite{Bu} and the
+isogeny $KS(S)\sim KS(S')$ gives (3) for $S$. \qed
+
+\begin{remark}
+For very general $S\in\cM_{3,0}$ the inclusion $T(S)\subset T(S')$ has index $3$ with cyclic quotient, so $S$ is a moduli
+space of twisted sheaves on $S'$ for a Brauer class of order $3$ and $D^b(S)\cong D^b(S',\alpha)$; this gives $h(S)\cong
+h(S')$ also via Huybrechts and Fu--Vial, as in the proof of \cite[Prop.~6.4]{BL}.
+\end{remark}
+
+\begin{thebibliography}{99}
+\bibitem{AS} M.~Artebani, A.~Sarti, \emph{Non-symplectic automorphisms of order 3 on K3 surfaces}, Math. Ann. \textbf{342}
+(2008), 903--921, arXiv:0801.3101.
+\bibitem{BL} M.~Bolognesi, R.~Laterveer, \emph{A 9-dimensional family of K3 surfaces with finite-dimensional motive},
+Rend. Circ. Mat. Palermo (2024), arXiv:2310.11981.
+\bibitem{Bu} N.~Buskin, \emph{Every rational Hodge isometry between two K3 surfaces is algebraic}, J. Reine Angew. Math.
+\textbf{755} (2019), 127--150.
+\bibitem{Fl} S.~Floccari, \emph{K3 surfaces associated with varieties of generalized Kummer type}, arXiv:2501.02315.
+\bibitem{Hu} D.~Huybrechts, \emph{Motives of isogenous K3 surfaces}, Comment. Math. Helv. \textbf{94} (2019), 445--458,
+arXiv:1705.04063.
+\bibitem{Ki} S.-I.~Kimura, \emph{Chow groups are finite dimensional, in some sense}, Math. Ann. \textbf{331} (2005), 173--201.
+\bibitem{Ko} S.~Kond\=o, \emph{The moduli space of curves of genus 4 and Deligne--Mostow's complex reflection groups},
+Adv. Stud. Pure Math. \textbf{36} (2002), 383--400.
+\bibitem{vG} B.~van Geemen, \emph{Half twists of Hodge structures of CM-type}, J. Math. Soc. Japan \textbf{53} (2001),
+813--833.
+\bibitem{vGI} B.~van Geemen, E.~Izadi, \emph{Half twists and the cohomology of hypersurfaces}, Math. Z. \textbf{242} (2002),
+279--301.
+\end{thebibliography}
+\end{document}
