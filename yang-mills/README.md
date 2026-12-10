@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-65-NONABELIAN-BOCHNER-AND-COVARIANT-CURL.md](QM-65-NONABELIAN-BOCHNER-AND-COVARIANT-CURL.md) proves a pointwise non-Abelian invariant-function Hessian floor 1/3 times the gradient energy, retains covariant curl in the actual vacuum Bochner decomposition and identifies the adverse covariance as conditional midpoint-generator fluctuation. Refines the known strong-coupling bound; weak-coupling derivative-weighted defect and covariance budgets remain open. 170014 geometry controls PASS; no continuum gate closure.
+
 [QM-64-VACUUM-POINCARE-AND-HORIZONTAL-CURVATURE-OBSTRUCTION.md](QM-64-VACUUM-POINCARE-AND-HORIZONTAL-CURVATURE-OBSTRUCTION.md) derives actual vacuum and fixed-posterior Poincare constants 1/(2-20 beta) for beta<1/10 via free-slab limits and an explicit physical transfer gap in that known strong-coupling regime. For beta>1/5 an even-torus frustrated center configuration has negative vacuum Bakry-Emery curvature in a nonzero invariant-gradient direction. No weak-coupling or continuum gate closure. 31135 geometry controls PASS.
 
 [QM-63-RESPONSE-COMPLETENESS-CENTER-AND-DIVERGENCE.md](QM-63-RESPONSE-COMPLETENESS-CENTER-AND-DIVERGENCE.md) proves center-charge blindness of contractible holonomy responses (including all their time translates), an additional direct-span obstruction for all Haar-divergence-free fields even in the neutral sector, and exact weighted divergence cost for complete half-density response extensions. No uniform inverse or gap; 65765 auxiliary controls PASS; no continuum gate closure.
