@@ -1,0 +1,17 @@
+name: Beal AR142 bad-prime logarithmic saturation flags
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar142-saturation.yml'
+      - 'beal-search/verifyAR142.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 beal-search/verifyAR142.py
