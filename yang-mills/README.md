@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-48-WILSON-COMMUTATOR-ALL-SPIN-CONTRACTION.md](QM-48-WILSON-COMMUTATOR-ALL-SPIN-CONTRACTION.md) strengthens QM-9 to a two-center commutator moment bound in exact Wilson vacuum fibres, proving uniform absolute normalized-character loss delta_beta=1/[64 C2^2(1+6 beta)^2] across all nontrivial SU(2) irreps and exponential suppression of genuine disjoint-witness character products. Auxiliary central convolution contracts; no physical-transfer comparison or continuum gate closure. 121683 controls PASS.
+
 [QM-47-SPATIAL-STAPLE-VACUUM-COMPARISON.md](QM-47-SPATIAL-STAPLE-VACUUM-COMPARISON.md) uses the exact Wilson vacuum equation and common spherical caps on aligned staple exteriors to improve the one-sided physical energy comparison to exponent 2m beta/h0 for m plaquette-independent links. For h0=3.9, m<=5 and the inherited trajectory, translation-averaged fixed-energy-band conditional variances vanish by QM-39. Also applicable in Abelian form, not a collective gap or continuum gate closure. 21381 controls PASS.
 
 [QM-46-TWO-BOUNDARY-RECONSTRUCTION-AUDIT.md](QM-46-TWO-BOUNDARY-RECONSTRUCTION-AUDIT.md) proves the optimal additive endpoint prediction bound B_n<=tanh(na H_a), exact posterior-pair and Hellinger lower forms for Wilson, and a positive finite but volume-degenerate explicit bound. A high-girth Ramanujan graph family with strictly positive reversible positive-spectrum transfers shows no uniform converse from a one-sided gap, even at fixed physical time; abstract counterexample, not Wilson. 4977 controls PASS; no continuum gate closure.
