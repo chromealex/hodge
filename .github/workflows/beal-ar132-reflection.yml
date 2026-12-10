@@ -1,0 +1,53 @@
+name: Beal AR132 degree-six parity and optional degree-66 certificate
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar132-reflection.yml'
+      - 'beal-search/ar132-reflection.gp'
+      - 'beal-search/verifyAR132.mjs'
+  workflow_dispatch:
+    inputs:
+      degree66:
+        description: "Attempt degree-66 ordinary class quotient certification"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  small:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: node beal-search/verifyAR132.mjs
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Independent degree-six check
+        run: |
+          set -euo pipefail
+          { cat beal-search/ar132-reflection.gp; printf '\nar132_run(0);\nquit();\n'; } | gp -f -q -s 256M -D parisizemax=3000000000 2>&1 | tee ar132-small.log
+          grep -Fx AR132_DEG6_ODD_CLASS_CERTIFIED ar132-small.log
+          grep -Fx 'AR132_COMPLETE 0' ar132-small.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar132-small
+          path: ar132-small.log
+  large:
+    if: github.event_name == 'workflow_dispatch' && inputs.degree66
+    needs: small
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Attempt rigorous ordinary class upper bound
+        run: |
+          set -euo pipefail
+          { cat beal-search/ar132-reflection.gp; printf '\nar132_run(1);\nquit();\n'; } | gp -f -q -s 256M -D parisizemax=4000000000 2>&1 | tee ar132-large.log
+          grep -Fx 'AR132_COMPLETE 1' ar132-large.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar132-large
+          path: ar132-large.log

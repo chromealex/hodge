@@ -1,0 +1,54 @@
+# AR132 — Exact 2-rank reflection into a degree-66 field
+
+## Scope and status
+Retain AR119–131. At last observation unconditional class-certification jobs 149100704531 and 149161839913 were still running; AR130's 90-ideal audit job 149195254196 and AR131 arithmetic workflow 48560092174 were queued. No new class parity certificate for L is claimed. AR132 strengthens AR128's lower bound to an exact S-rank formula in a smaller extension.
+
+Write E=Q(X), X^3=5, e=1-4X+2X^2, L=E(alpha), alpha^11=e/4, F=E(zeta_11), M=L F, K=L(sqrt(-11)), F2=E(sqrt(-11)). Here F2 is a number field, not the finite field F_2. Their absolute degrees are 3,33,30,330,66,6 respectively. In this note S_A for any number field A denotes all primes above 2,3,11. Write C(A) for the F_2 space of Kummer classes whose quadratic extensions are unramified at every finite place, split at every real place and split at S_A. Its dimension c(A) is the S-class 2-rank by ordinary class field theory. For L, including primes at 2 does not change AR125's C_S, because every ordinary unramified real-split character splits there. By completed AR129, c(L) also equals the ordinary class 2-rank of L.
+
+## 1. The degree-six base has odd class number, unconditionally
+
+The quadratic extension F2/E is obtained by adjoining sqrt(-11), whose rational quadratic discriminant is -11. It ramifies at exactly both primes over 11 (E is unramified at 11), and at the unique real place. It is unramified at every other finite place by base change. Hence t=3 in Chevalley's ambiguous class number formula. The class number of E is 1 (AR65), and U_E/U_E^2 has basis -1,e (AR121). At the real place all norms from F2 are positive; -1 is not a norm. At the linear 11 place X=3 mod11, so e=7 mod11, a nonsquare. In the totally ramified local quadratic extension there, the residue of the norm of any unit is a square. Thus e is not a local norm. The two obstruction bits, real sign and the nonsquare residue at that 11 place, are independent on U_E/U_E^2. The unit norm index is exactly 4: it is at least 4 by these obstructions and at most 4 because every square is a norm. Chevalley's formula for ordinary classes (including the infinite ramification) gives
+
+    |Cl(F2)^Gal(F2/E)| = 1 * 2^(3-1)/4 = 1.
+
+A nonzero finite 2-primary class group under an involution has a nonzero fixed element of order 2, since on its nonzero 2-torsion space the involution minus identity has square zero. Therefore h(F2) is odd, and c(F2)=0. This proof does not compute its exact class number. The absolute discriminant is 675^2*11^3=606436875 by the coprime-discriminant compositum formula. An independent small GP check is prepared; no new GP computation is claimed yet.
+
+## 2. Decompose the complete character space over M
+
+As in AR128, G=Gal(M/E)=C11 semidirect H with H=Gal(M/L)=C10. Let sigma generate C11 and h generate H with h sigma h^-1=sigma^2. Set H0=<h^2>, of order 5. The fixed fields M^H0=K and F^H0=F2 follow from the unique quadratic subfield of Q(zeta_11).
+
+For a Galois extension B/A of odd degree, restriction identifies C(A) with C(B)^Gal(B/A). Indeed norm and restriction compose to the odd-degree power on A squareclasses, and restriction of norm equals the sum of conjugates on B squareclasses. The norm of an everywhere-unramified class has even finite valuations, and at S and real places the norms of the local squareclasses are squares. In this use all dyadic primes lie in S; hence no dyadic unramified-unit norm subtlety is needed. Conversely restriction preserves unramifiedness and local splitting by base change. This proves the claimed identification, including the inverse on invariants.
+
+The trace operator N=1+sigma+...+sigma^10 on C(M) is an idempotent over F_2 because 11 is odd; it commutes with H. Decompose C(M)=U direct sum W with U=image(N)=C(M)^C11 and W=ker(N). The preceding odd-degree argument identifies U with C(F). On W, Phi_11(sigma)=0, and Phi_11 is irreducible over F_2 (ord_11(2)=10). Hence W is a vector space over A=F_(2^10)=F_2[T]/Phi_11. The action of h is semilinear for the Frobenius T->T^2, and h^10=1. Standard Galois descent of vector spaces gives W=A tensor_(F_2) W^H and dim_A W=dim_(F_2) W^H. No averaging by an even group order is used.
+
+## 3. Exact descent of the H-invariant trace-zero space
+
+We prove W^H=restriction(C(L)), not just the inclusion from AR128. The latter inclusion and injectivity follow as in AR128: a class split at L's real place cannot become square in M unless trivial, since the unique quadratic subextension is L(sqrt(-11)); its norm down to E is square because h_E=1, it is positive and square at both dyadic places.
+
+For the converse, take a nonzero b in W^H. Let N_b=M(sqrt(b)). Since b is H-invariant, N_b/L is Galois and its group is a central extension of C10 by C2, hence abelian, either C20 or C10 times C2. At the unique real embedding of L, complex conjugation on N_b is of order two and projects to the nonidentity order-two element of H, because M contains the imaginary cyclotomic field. This rules out C20, in which the unique order-two element would project trivially. Thus there are two quadratic subextensions other than L(sqrt(-11)), each of which composes with M to give N_b. Exactly one is split at the real place, since their squareclasses differ by -11. Choose its squareclass a in L. Then a is positive at the real place and restricts to b.
+
+The trace-zero condition says that restriction of N_(L/E)(a) to M is square: the eleven E-embeddings of L in M are represented by sigma^i. The only possible nontrivial squareclass of E killed in M is -11. Indeed the commutator subgroup of G is C11 (the action by 2 is nontrivial), and G has a unique quotient of order two. Its quadratic field is E(sqrt(-11)). But N_(L/E)(a) is positive at E's unique real place, since a is positive and all other contributions are complex norm factors. Therefore N_(L/E)(a) is square in E.
+
+At all primes outside 2,3,11, M/L is unramified (base change of the cyclotomic extension), and N_b/M is unramified, so the quadratic subextension defined by a is unramified. At 2 and 3, M/L is again unramified and N_b/M is split by hypothesis, giving unramifiedness of a. At 3 it is actually split: the local M/L degree is the order of 3^f modulo 11 for f=1 or 5, hence odd (5 or 1), and a becomes square after this odd extension.
+
+At 11 there are the three L primes in AR119:
+    above the linear E prime: a degree-one root factor (e_rel,f_rel)=(1,1) and the cyclotomic factor (10,1);
+    above the degree-two E prime: the single factor (11,1).
+At the cyclotomic factor, the completion already contains zeta_11, so M/L splits and a is locally square. The square relative norm of a now forces even valuation at the other two primes individually: both relative residue degrees are one, and the cyclotomic factor has even valuation. At either of these other primes the local M/L extension is cyclic with unique quadratic subextension obtained by sqrt(-11), because the completion of L there has odd absolute ramification index (1 or 11), and odd local degree over the corresponding E completion. The valuation of -11 is odd; this quadratic squareclass is ramified and has odd valuation. Since a becomes square in M locally but has even valuation, it must already be square. In particular it is unramified and split at all three 11 primes.
+
+We have now shown a is unramified at all finite places and split at the real place. By AR125's principal ideal extension argument, it splits at the two dyadic primes as well. Hence a lies in C(L), proving the equality of invariant spaces. This proof uses the real sign and the two separate norm valuation conditions at 11; a naive descent through the even-degree extension M/L would not suffice.
+
+## 4. Exact S-rank identities
+
+It follows that dim W=10 c(L). By Galois descent, a basis of W^H is an A-basis of W, with h acting on coefficients as Frobenius. The fixed field of h^2 on A is F_4, so dim_(F_2) W^H0=2 c(L). Meanwhile U^H0 is identified with C(F)^Gal(F/F2)=C(F2), of dimension zero by sections 1–2. By odd-degree restriction from K to M (degree 5), we obtain
+
+    c(M) = c(F)+10 c(L),
+    c(K) = c(F2)+2 c(L) = 2 c(L).
+
+In addition c(F) is a multiple of 4: its invariants under Gal(F/F2)=C5 are zero, and the nontrivial cyclotomic polynomial Phi_5 is irreducible over F_2 since ord_5(2)=4. The central result for this stage is the exact evenness and doubling of the S-class rank of K of degree 66, instead of the prior sufficient degree-330 bound. Any certified upper bound c(K)<=1 proves c(L)=0, implying global rank one by AR127 and the retained conditional AR122 closure. A certified upper bound of one on the ordinary class 2-rank of K suffices as well since C(K) is a subspace of its ordinary unramified character space. No such bound has been computed. Degree 66 may be more expensive than the original degree-33 class computation; no speedup claimed. The smaller degree-six class parity theorem is unconditional, but it does not by itself prove parity of L.
+
+## 5. Verification and limitations
+
+Exact finite arithmetic replayed in the connector runtime: order of 2,3,4 mod11, Rabin irreducibility test for Phi_11, enumeration of the F_2 and F_4 fixed fields inside F_1024, independent local unit norm obstructions, and discriminant arithmetic. The first exploratory verifier had an incorrect literal decimal discriminant; corrected by exact multiplication and reran successfully. These checks supplement, not replace, the mathematical descent proof. The new GP driver independently checks the degree-six field, its discriminant, and certified odd ordinary class number via bnfcertify(B,1). A manual optional workflow prepares the degree-66 ordinary class quotient check, but no such computation is launched automatically. A successful bound 0 or 1 suffices; otherwise no class parity conclusion. Standalone Node and new GP CI not yet executed at publication. Rank J(E) remains 1..7; the AR127 branch exclusion and previous caps unchanged. No new complete Beal family exclusion.
+
+Prior art: Chevalley's ambiguous class number formula, as in Franz Lemmermeyer, "The Ambiguous Class Number Formula Revisited", arXiv:1309.1071 (formula checked); standard Galois descent on vector spaces, Keith Conrad, "Galois descent", https://kconrad.math.uconn.edu/blurbs/galoistheory/galoisdescent.pdf; and classical Galois module rank congruences, "On the Galois module structure of ideal class groups", Nagoya Math. J., DOI 10.1017/S0027763000008072. These are standard ingredients. The exact S-split local descent in this field specialization is priority unresolved; no exhaustive novelty audit or independent review of prior stages. Next inspect ongoing unconditional degree-33 certificate and the optional alternative only if computationally justified.
