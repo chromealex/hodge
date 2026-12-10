@@ -5594,6 +5594,22 @@ Files: bsd/heat-bad17-analytic-product.py, bsd/heat-bad17-unit-places-check.mjs,
 
 ---
 
+## HEAT-051. Tame derivative DΘ_q of the CM theta element: exact residue, identity S_q = −(DΘ_q)² on 312 pairs, sign law V_q ≡ (q/17)·j_q
+
+**Status:** exact census (0 exceptions) + new conjectural sign law + formal proposition + negative result on the rank-1 route. No proof of the sign law. Unreviewed.
+
+**Origin:** [theory-heat-theta-derivative-reciprocity.md](theory-heat-theta-derivative-reciprocity.md); heat-theta-derivative/ (dtheta.py, jq.mjs, data).
+
+- Definition: DΘ_q = D_q = Π^{-1} Σ_{k<(q−1)/2} k·θ_{g^k}(τ_q) (Jaswal 2612.00903 Lemma 7.6); V_q = D_q/((ψ_34(λ)−1)√(−1−4i)). The identity "S_q = −(DΘ_q)²" means exactly −(34/q)S_q/N_q ≡ Ṽ_q·c(Ṽ_q) mod 𝔭.
+- New exact algorithm: c = (34q·Σζ^k θ̂_{g^k})^p ∈ O_K[ζ_p], recognised from its p−1 embeddings; residue of D̂_q is the p-th root of −δ_1/p (c = Σδ_i(ζ−1)^i). Built-in checks δ_0 ≡ 0 mod p², δ_i ≡ 0 mod p.
+- Census: 312 pairs (p ≤ 97, q ≤ 7937): checks 312/312, identity 312/312 (= independent end-to-end check of Jaswal Thm 8.2 at 312 pairs, previously 10).
+- New: Ṽ_q ∈ F_p always (Jaswal proves only ±); **sign law Ṽ_q ≡ (q/17)·j_q** in all 293 rows with j_q ≢ 0 (and Ṽ ≡ 0 in the 19 rows with j ≡ 0); stable under b → q−b (30/30, both sides change sign).
+- Proposition (formal): sign law at one admissible q with j_q ≢ 0 ⟹ M_2(A_q) = −N_q j_q²/2 ≢ 0 ⟹ (Fitting inclusion) Sha(E34)[p] = 0. Bypasses Jaswal Thm 1.1(i) and Thm 8.2.
+- Rank-1 route over Q(i): **ruled out**. j_q = ⟨[i]P1, P2⟩ is a rank-2 derived regulator, and E(K)⊗O_𝔭 has rank 2 in each eigen-component. The sign law is an anticyclotomic tame Mazur–Tate (Bertolini–Darmon) leading-term identity in rank 2. A proof for all p would give Sha(E34)[p] = 0 for all p ≥ 5, p ≠ 17 (open).
+- Conditional on the unrefereed preprint 2612.00903v1 §7 (Thm 7.2, Lemmas 7.5–7.6, Prop. 7.9) and, for Sha, the Fitting inclusion.
+
+---
+
 ## ML-001. Missing lemma for rank 2: Kurihara–Tate identity KMT2 (and KMT1 for CM); gap in HEAT-048
 
 **Status:** conjecture with numerical evidence + conditional reduction (proof sketch, Lemma C′ unchecked) + error report on HEAT-048. Details: [missing-lemma/README.md](missing-lemma/README.md). Not externally verified.
