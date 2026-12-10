@@ -1,0 +1,7 @@
+(a) fixed points of (1/z,1/w) on E_mu: [(1, 1, [1/4]), (1, -1, [-1/4]), (-1, 1, [-1/4]), (-1, -1, [1/4])]
+(b) S1 I2 at s=1/4  Gysin pairing rank = 2
+(b) S1 I2 at s=-1/4  Gysin pairing rank = 2
+(b) S2 I2 at s=8t  Gysin pairing rank = 2
+(b) S2 I4 at s=4t  Gysin pairing rank = 6
+    extra H^3 from non-coincident reducible fibres: 12  -> dim H^3 >= 16
+(c) h11 >= 19+3+9 = 31 ; chi=48 => h21 = h11-24 >= 7 ; dim H^3 = 2+2h21 >= 16
