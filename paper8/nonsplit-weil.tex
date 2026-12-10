@@ -1,0 +1,394 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,amsmath,amsthm,mathtools,booktabs}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Nm}{\operatorname{Nm}}
+\newcommand{\Hg}{\operatorname{Hg}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\disc}{\operatorname{disc}}
+\title[Non-split Weil sixfolds from cyclic covers]{Discriminants of Weil structures on cyclic covers and families of non-split abelian sixfolds of Weil type satisfying the Hodge conjecture}
+\author{Aleksandr Silaev}
+\address{Zillion Whales LLC, Paphos, Cyprus}
+\date{December 2026}
+\begin{document}
+\begin{abstract}
+Markman proved that Weil classes on abelian sixfolds of \emph{split} Weil type are algebraic; for non-split
+discriminant the question is open. We compute the discriminant of the Weil structure on the primitive part of the
+Jacobian of a cyclic cover $y^n=\prod_{i}(x-b_i)^{a_i}$ of $\PP^1$: up to norms from the imaginary quadratic field $K$ it
+equals $(-1)^{g/2}\,d_F^{\,N-2}\,\Nm_{F/\Q}\prod_i(1-\zeta_n^{a_i})$, where $F=\Q(\zeta_n)^+$ and $N$ is the number of
+branch points. In particular the covers treated by Schoen, whose exponents pair off as $a,-a$, always give split Weil
+structures. We list all cyclic covers whose primitive part is a Weil sixfold. For $N=5$ every family is split for a suitable
+polarization. There remain thirteen families that are non-split for every polarization: one Shimura curve
+($n=18$, $N=4$) and twelve five-dimensional families ($n=6$, $N=8$). For these thirteen families we show by an elementary
+argument (symmetric powers, projective rigidity of $N$ hyperplanes in $\PP^{N-2}$, and the inductive structure of Fermat
+varieties) that the Weil classes are algebraic on every member. The Hodge conjecture therefore holds for the Hodge-generic
+member.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+Let $A$ be a complex abelian variety of dimension $2m$ with an action of an imaginary quadratic field
+$K=\Q(\sqrt{-\delta})$ such that $K$ acts on $H^{1,0}(A)$ with eigenvalues $\sqrt{-\delta}$ and $-\sqrt{-\delta}$ each of
+multiplicity $m$. Then $W=\bigwedge^{2m}_K H^1(A,\Q)\subset H^{2m}(A,\Q)$ is a $2$-dimensional space of Hodge classes, the
+\emph{Weil classes} \cite{Weil,vG}. A polarization compatible with $K$ gives a $K$-hermitian form $H$ of signature
+$(m,m)$, and its discriminant $\det_K H\in\Q^*/\Nm K^*$ is an invariant; $(A,K,H)$ is called \emph{split} if
+$\det_K H\equiv(-1)^m$ \cite{vG}. Markman proved that Weil classes are algebraic for all abelian fourfolds of Weil type
+\cite{Mar1} and for abelian sixfolds of split Weil type \cite{Mar2}; with Moonen--Zarhin this gives the Hodge conjecture
+for abelian varieties of dimension at most~$5$. For sixfolds of non-split Weil type the algebraicity of Weil classes is open
+\cite[Question~11.4]{Mar2}; the non-split locus is a $9$-dimensional Shimura variety for $\mathrm{SU}(3,3)$.
+
+Cyclic covers of $\PP^1$ are the classical source of explicit Weil classes \cite{Sch88,Sch98,Koike}. Schoen proved
+algebraicity when the exponents are \emph{simple}, i.e.\ pair off as $\{a,-a\}$ modulo $n$, and the field is the full
+cyclotomic field. A recent preprint of H.~Li \cite{Li} treats balanced ramified cyclic families by the same Fermat-character
+method. As far as we know the discriminants of these Weil structures have not been computed. This note computes them in
+closed form. The formula shows that the classical examples are all split, and it isolates the non-split ones.
+
+Let $C:\ y^n=\prod_{i=0}^{N-1}(x-b_i)^{a_i}$ with $\sum a_i\equiv 0 \pmod n$, all $a_i\not\equiv 0$ and $\gcd(n,a_0,\dots,a_{N-1})=1$, and let $A\subset J(C)$ be the
+\emph{new part}, on which $\mu_n$ acts through primitive characters. Then $L=\Q(\zeta_n)$ acts on $A$, $\dim_L
+H^1(A,\Q)=N-2$, and we write $F=L^+$.
+
+\begin{maintheorem}[Discriminant formula, \S\ref{sec:disc}]\label{thmA}
+Suppose $K\subset L$ is imaginary quadratic and $(A,K)$ is of Weil type, $\dim A=g$. For the hermitian form $H$ attached
+to the canonical principal polarization of $J(C)$,
+\[
+\det\nolimits_K H\ \equiv\ (-1)^{g/2}\, d_F^{\,N-2}\,\Nm_{F/\Q}(P_a)\pmod{\Nm_{K/\Q}K^*},\qquad
+P_a=\prod_{i=0}^{N-1}\bigl(1-\zeta_n^{a_i}\bigr)\in F,
+\]
+where $d_F=\disc(F/\Q)$. Moreover $\Nm_{F/\Q}(P_a)>0$.
+\end{maintheorem}
+
+\begin{corollary}\label{cor:intro}
+\begin{enumerate}
+\item If $N-2$ is even (or $F=\Q$) and the exponents are simple in Schoen's sense, then $(A,K)$ is split.
+\item For $n=6$, $K=\Q(\sqrt{-3})$: $(A,K)$ is non-split if and only if an odd number of exponents equal $3$.
+\item For $n\in\{3,4\}$ the Weil structure is always split.
+\end{enumerate}
+\end{corollary}
+
+\begin{maintheorem}[Classification and algebraicity, \S\S\ref{sec:class}--\ref{sec:hg}]\label{thmB}
+The new part of a single cyclic cover is an abelian sixfold of Weil type for an imaginary quadratic $K\subset L$
+exactly in the cases $(N;n)\in\{(4;7,9,14,18),\ (5;8,12),\ (8;3,4,6)\}$; up to permutations and units there are
+$13$, $65$ and $36$ such families. Among them:
+\begin{enumerate}
+\item every family with $N=5$ is split for a suitable polarization (for the $19$ families that are non-split for the
+canonical one, replace $E$ by $E(\lambda\,\cdot,\cdot)$ with $\lambda=3+\sqrt3$);
+\item exactly $13$ families are non-split for \emph{every} polarization: the Shimura curve
+$y^{18}=x(x-1)^4(x-t)^4$ ($K=\Q(\sqrt{-3})$, $\End^0=\Q(\zeta_{18})$ generically, $\det_K H\equiv-2$), and the twelve
+$5$-dimensional families with $n=6$, $N=8$ listed in Table~\ref{tab:n6}.
+\end{enumerate}
+For all $114$ families the Weil classes are algebraic on every member. For the thirteen non-split families (and all
+families with $N\le5$) the Hodge ring of the Hodge-generic member is generated by divisor classes and Weil classes, so
+the Hodge conjecture holds for it.
+\end{maintheorem}
+
+The proof of algebraicity uses neither Markman's theorem nor any CM input. Only the Lefschetz $(1,1)$ theorem, the
+inductive structure of Fermat varieties \cite{SK,Shi79,Ran} and two elementary geometric facts are needed. The first is that
+$\Sym^{N-2}$ of a cyclic cover is birational to a $\mu_n$-cover of $\PP^{N-2}$ branched along $N$ osculating hyperplanes
+of a rational normal curve. The second is that $N$ hyperplanes in general position in $\PP^{N-2}$ are projectively rigid. The
+one-dimensional case ($N=4$, via $\Sym^2$) goes back in spirit to Schoen \cite{Sch88}. For $N=8$ we use $\Sym^6$ and a
+Fermat sixfold.
+
+The thirteen families do not answer Markman's question: they are subvarieties of dimension $\le 5$ of the $9$-dimensional
+non-split Shimura variety. They show that a non-split discriminant is not in itself an obstruction to the algebraicity of
+Weil classes, and they give explicit test cases for any approach to the general case.
+
+\section{Weil type and discriminants}\label{sec:prelim}
+
+Let $V=H^1(A,\Q)$ with its $K$-action and polarization $E$ satisfying $E(\alpha x,y)=E(x,\bar\alpha y)$. Then
+$H(x,y)=E(\iota x,y)+\sqrt{-\delta}\,E(x,y)$, $\iota=\sqrt{-\delta}$, is $K$-hermitian. Its signature is $(m,m)$ in the
+Weil case, and $\det_K H\in\Q^*/\Nm K^*$ does not depend on the $K$-basis.
+
+\begin{lemma}\label{lem:pol}
+Suppose $\End^0(A)\supseteq L\supseteq K$, $\dim_L V=r$, and $F=L^+$. Replacing $E$ by $E_\lambda(x,y)=E(\lambda x,y)$
+with $\lambda\in F$ totally positive gives another polarization with the same $K$-signature, and
+$\det_K H_\lambda=\Nm_{F/\Q}(\lambda)^r\det_K H$. In particular, if $r$ is even or $F=\Q$, the class of $\det_K H$ is
+independent of the polarization. If $r$ is odd, it changes by the classes of $\Nm_{F/\Q}(\lambda)$.
+\end{lemma}
+\begin{proof}
+On $V\otimes_\Q\C=\bigoplus_\sigma V_\sigma$ (embeddings $\sigma$ of $L$) multiplication by $\lambda$ is the scalar
+$\sigma(\lambda)>0$ on $V_\sigma$, so signatures are unchanged. Over $K$, $V$ is $L\otimes_K$ of an $r$-dimensional space,
+and $\det_K$ of multiplication by $\lambda$ is $\Nm_{L/K}(\lambda)^r=\Nm_{F/\Q}(\lambda)^r$.
+\end{proof}
+
+By ``non-split'' we mean non-split for every polarization compatible with $K$. Markman's theorem \cite{Mar2} applies as
+soon as one compatible polarization is split.
+
+\section{Cyclic covers}\label{sec:class}
+
+For $C:y^n=\prod_{i<N}(x-b_i)^{a_i}$ as above let $\sigma(x,y)=(x,\zeta_n y)$. For $j\in(\Z/n)^*$ let $V_j\subset
+H^1(C,\C)$ be the eigenspace where $\sigma^*$ acts by $\zeta_n^j$. Then $\dim V_j=N-2$ and
+\[
+h^{1,0}_j=\dim V_j\cap H^{1,0}=\sum_i\Bigl\langle \frac{j a_i}{n}\Bigr\rangle-1,
+\]
+the classical Chevalley--Weil count \cite{DM}. The new part $A$ has $H^1(A,\C)=\bigoplus_{j\in(\Z/n)^*}V_j$, so
+$\dim A=(N-2)\varphi(n)/2$ and $L=\Q(\zeta_n)$ acts. For an imaginary quadratic $K\subset L$ let $\Gamma_K\subset(\Z/n)^*$
+be the subgroup fixing $K$. Then $(A,K)$ is of Weil type iff $\sum_{j\in\Gamma_K}h^{1,0}_j=g/2$.
+
+\begin{proposition}\label{prop:class}
+$\dim A=6$ with $K\subset L$ imaginary quadratic iff $(N;n)$ is one of $(4;7,9,14,18)$, $(5;8,12)$, $(8;3,4,6)$. Up to
+the action of $S_N$ and of $(\Z/n)^*$ there are respectively $13$, $65$ and $36$ families of Weil type with non-constant
+period map.
+\end{proposition}
+\begin{proof}
+$(N-2)\varphi(n)=12$ with $N\ge 4$ (for $N=3$ the family is a point) gives $\varphi(n)\in\{6,4,2\}$ with $N=4,5,8$. The
+fields $\Q(\zeta_5)=\Q(\zeta_{10})$ have no imaginary quadratic subfield. The counts are a finite enumeration
+(\S\ref{sec:comp}). For $N=4$ the signatures over $F$ are $(2,0),(1,1),(0,2)$. For $N=5$ they are $(1,2),(2,1)$. For $N=8$ the signature is $(3,3)$.
+\end{proof}
+
+\section{The discriminant formula}\label{sec:disc}
+
+\subsection{Twisted intersection numbers}
+Order the branch points on the real line, $b_0<b_1<\dots<b_{N-2}$, with $b_{N-1}=\infty$, and let $\Delta_k$
+($1\le k\le N-2$) be the regularized lift of the segment $[b_{k-1},b_k]$. Write $d_i=\zeta_n^{ja_i}$. The closed cycles
+$Z_k=(1-\sigma^{a_{k-1}})(1-\sigma^{a_k})\tilde\Delta_k$ span $H_1(C,\Q)$ over $\Q[\sigma]$, and their $V_j$-components are
+$(1-d_{k-1})(1-d_k)\,\Delta_k$. By Kita--Yoshida \cite{KY} (see also \cite{CM}) the intersection pairing of the twisted
+cycles is the tridiagonal matrix
+\[
+G_{kk}=-\frac{1-d_{k-1}d_k}{(1-d_{k-1})(1-d_k)},\qquad G_{k,k+1}=\frac{d_k}{d_k-1},\qquad G_{k+1,k}=\frac{1}{d_k-1},
+\]
+and $E(x,y)=\sum_j \langle x_j,y_{-j}\rangle_G$. We checked that this is the topological intersection form, with the same
+discriminant class, on $19$ families, using an independent triangulated model of the cover (\S\ref{sec:comp}).
+
+\begin{lemma}[continuant]\label{lem:cont}
+Let $D_k=\det(G_{pq})_{1\le p,q\le k}$. Then $D_k=(-1)^k\,(1-d_0d_1\cdots d_k)\big/\prod_{i=0}^{k}(1-d_i)$.
+\end{lemma}
+\begin{proof}
+$D_k=G_{kk}D_{k-1}-G_{k,k-1}G_{k-1,k}D_{k-2}$ with $G_{k,k-1}G_{k-1,k}=d_{k-1}/(d_{k-1}-1)^2$. Put $x=d_{k-1}$,
+$y=d_k$, $q=d_0\cdots d_{k-2}$. After clearing denominators, the induction step is the identity
+$(1-xy)(1-qx)-x(1-y)(1-q)=(1-x)(1-qxy)$.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{thmA}}
+Take $k=N-2$. Since $\prod_{i<N}d_i=1$ we have $1-d_0\cdots d_{N-2}=1-\bar d_{N-1}$, hence
+\[
+\det G=(-1)^N\,\frac{(1-d_{N-1})(1-\bar d_{N-1})}{P^{(j)}},\qquad P^{(j)}=\prod_{i<N}(1-\zeta_n^{ja_i}).
+\]
+\emph{Reality and sign.} For $0<c<n$, $\arg(1-\zeta_n^{c})=\pi(c/n-1/2)$, so
+$\arg P^{(j)}=\pi\bigl(\sum_i\langle ja_i/n\rangle-N/2\bigr)\in\pi\Z$. Thus $P^{(j)}=\sigma_j(P_a)$ is real. Its sign
+$(-1)^{h^{1,0}_j+1-N/2}$ is the sign contributed by the signature of $iG$ on $V_j$, so the signs cancel against
+$(-1)^{g/2}$ in the definition of splitness. This gives $\Nm_{F/\Q}(P_a)>0$.
+
+\emph{From $L$ to $K$.} The form $iG$ on $V_1$ is the specialization at $\sigma_1$ of an $L$-hermitian form $h_L$ on an
+$L$-space of dimension $r=N-2$, and $H=\Tr_{L/K}(c\,h_L)$ for a constant $c\in L$ with $c\bar c\in F$ independent of the
+family. For a trace form, $\det_K\Tr_{L/K}(h_L)=\Nm_{L/K}(\det_L h_L)\cdot\disc(L/K)^r$ modulo norms. Since $L=K\otimes_\Q F$,
+$\disc(L/K)\equiv d_F$. The numerator $(1-d_{N-1})(1-\bar d_{N-1})$ is a norm from $L$ to $F$. After applying
+$\Nm_{L/K}$, which restricts to $\Nm_{F/\Q}$ on $F$, it becomes a norm from $K$. Finally $1/P\equiv P$ modulo squares, and
+$(2\sqrt{-\delta})^{2k}\equiv(-1)^k$ modulo $\Nm K^*$ because $\delta=\Nm(\sqrt{-\delta})$. Collecting,
+$\det_K H\equiv(-1)^{g/2}d_F^{\,r}\Nm_{F/\Q}(P_a)$. \qed
+
+\begin{remark}
+The factor $d_F^{\,r}$ is a square when $r$ is even or $F=\Q$. This covers the cases $N=4$ and $N=8$ of
+Proposition~\ref{prop:class}. For $N=5$, $n=12$, $K=\Q(i)$ it is visible: without it the formula disagrees with the direct
+computation in $25$ of the $52$ families with $n=12$, always by the class of $3=d_F$ modulo squares.
+\end{remark}
+
+\begin{proof}[Proof of Corollary~\ref{cor:intro}]
+(1) $(1-\zeta^a)(1-\zeta^{-a})=\Nm_{L/F}(1-\zeta^a)$, which becomes a norm from $K$ after $\Nm_{F/\Q}$, and
+$(1-\zeta^{n/2})^2=4$. (2) For $n=6$, $1-\zeta_6^{\pm1}$ are units, $(1-\zeta_3)(1-\zeta_3^{-1})=3=\Nm(\sqrt{-3})$ and
+$1-\zeta_6^3=2$, so $P_a=2^{c_3}3^{(c_2+c_4)/2}$, where $c_k$ is the number of exponents equal to $k$. Since $2$ is inert
+in $\Q(\sqrt{-3})$, $P_a$ is a norm iff $c_3$ is even. (3) For $n=3$, $P_a$ is a power of $3$. For $n=4$, $P_a$ is a power
+of $2=\Nm(1+i)$.
+\end{proof}
+
+Corollary~\ref{cor:intro}(1) explains why non-split examples never appear in \cite{Sch88,Koike,Li}.
+
+\section{Algebraicity of the Weil classes}\label{sec:alg}
+
+Let $r=N-2$ and let $\chi$ range over a $\Gamma_K$-coset $J\subset(\Z/n)^*$. Over $\C$,
+\[
+W\otimes\C=\bigotimes_{j\in J}\textstyle\bigwedge^{r}V_j\ \oplus\ \bigotimes_{j\in -J}\bigwedge^{r}V_j .
+\]
+
+\begin{proposition}[symmetric power trick]\label{prop:sym}
+Let $G_r=\{(\zeta^{c_1},\dots,\zeta^{c_r}):\sum c_k\equiv0\}\rtimes S_r$ act on $C^r$. Then $C^r/G_r$ is birational to
+the $\mu_n$-cover $Y_b:\ w^n=\prod_{i<N}\ell_{b_i}^{a_i}$ of $\PP^r=\Sym^r\PP^1$, where $\ell_p$ is the hyperplane of
+divisors containing $p$ (osculating the rational normal curve). Because $N=r+2$ hyperplanes in general position in
+$\PP^r$ are projectively rigid, $Y_b$ is isomorphic, after taking an $n$-th root of a constant, to the fixed variety
+$Y:\ w^n=\prod_i U_i^{a_i}$, $\sum_i U_i=0$. This $Y$ is a quotient of the Fermat variety $X^r_n\subset\PP^{r+1}$.
+\end{proposition}
+\begin{proof}
+The function field of $C^r/G_r$ is generated by the elementary symmetric functions of the $x_k$ and by $w=\prod y_k$, and
+$w^n=\prod_k\prod_i(x_k-b_i)^{a_i}=\prod_i\ell_{b_i}^{a_i}$. Any $r+1$ of the forms $\ell_{b_i}$ are independent
+(Vandermonde), so there is a unique relation $\sum c_i\ell_{b_i}=0$ with all $c_i\neq0$, and $U_i=c_i\ell_{b_i}$ works.
+Both $C^r/G_r$ and $X^r_n/H$ (for the appropriate $H\subset\mu_n^{r+2}$) are normal and finite and birational over
+$Y$, hence isomorphic to its normalization.
+\end{proof}
+
+Consequently $H^r(C^r)^{G_r}\cong H^r(X^r_n)^H$ by an algebraic correspondence. Since $G_r$-invariant tensors in
+$V_j^{\otimes r}$ are exactly $\bigwedge^rV_j$, the line $\bigwedge^rV_j$ maps to the one-dimensional character space
+$H^r(X^r_n)_{ja}$, $ja=(ja_0,\dots,ja_{N-1})$. The addition map $s:C^{r}\to J(C)$ sends $\bigotimes_{j\in J}\bigwedge^rV_j$
+injectively to $W$. Hence:
+
+\begin{corollary}\label{cor:reduce}
+$W(A_b)$ is algebraic for every $b$ if the class of type $\bigotimes_{j\in J}(ja)$ on $\prod_{j\in J}X^r_n$ is algebraic,
+together with its Galois conjugates. This is a fixed class, independent of $b$.
+\end{corollary}
+
+\subsection{Decomposition into divisors}
+We use the inductive structure of Fermat varieties \cite{SK}: $X^{r}\times X^{s}$ and $X^{r+s}$ are related by blow-ups
+and a $\mu_n$-quotient, and a character $(\alpha_0,\dots,\alpha_{r+s+1})$ of $X^{r+s}$ corresponds to
+$(\alpha_0,\dots,\alpha_r,c)\otimes(\alpha_{r+1},\dots,\alpha_{r+s+1},-c)$ with $c=-(\alpha_0+\dots+\alpha_r)\neq0$. A
+character of the Fermat curve $X^1_n$ is \emph{holomorphic} if $\sum\langle\alpha_i/n\rangle=1$. Two curve characters
+$\alpha,\beta$ form a \emph{Hodge pair} if for every $u\in(\Z/n)^*$ exactly one of $u\alpha,u\beta$ is holomorphic. Then
+$\alpha\otimes\beta$ and all its conjugates are of type $(1,1)$ on $X^1\times X^1$, hence algebraic by Lefschetz.
+
+\begin{proposition}\label{prop:dec}
+For each of the $114$ families of Proposition~\ref{prop:class} the class of Corollary~\ref{cor:reduce} is algebraic.
+\begin{itemize}
+\item $N=4,5$: split each character $ja$, $j\in J$, into curve characters by \cite{SK} (two for $N=4$, $|J|=3$; three for
+$N=5$, $|J|=2$). For some choice of splittings the resulting six curve characters admit a perfect matching into Hodge
+pairs, for every Galois conjugate $u\cdot(ja)_{j\in J}$. The class is then an exterior product of three divisor classes
+on a product of six Fermat curves, pushed forward.
+\item $N=8$ ($J=\{1\}$, $X^6_n$, $n\in\{3,4,6\}$): $a$ decomposes as a disjoint union of Hodge characters of lengths $2$
+and $4$. These are points and $(1,1)$-classes on Fermat surfaces, and the join construction \cite{Shi79,Ran} gives an
+algebraic cycle with non-zero $a$-component. Alternatively use Shioda's theorem that the Hodge conjecture holds for
+Fermat varieties of degree $n\le 20$ \cite{Shi79}.
+\end{itemize}
+\end{proposition}
+
+\begin{example}
+For $y^{18}=x(x-1)^4(x-t)^4$ we have $J=\{1,7,13\}$ and $a=(1,4,4,9)$. The six curve characters
+$(1,4,13),(4,9,5),(7,10,1),(10,9,17),(13,16,7),(16,9,11)$ match into the Hodge pairs
+$\{(1,4,13),(10,9,17)\}$, $\{(4,9,5),(13,16,7)\}$, $\{(7,10,1),(16,9,11)\}$. For $n=6$,
+$a=(1,1,1,3,4,4,5,5)=(1,5)+(1,5)+(1,3,4,4)$.
+\end{example}
+
+\section{The Hodge-generic member}\label{sec:hg}
+
+\begin{proposition}\label{prop:hg}
+For each family with $N\le5$ and each of the twelve non-split families with $N=8$, the Hodge group of the Hodge-generic member has derived group
+$\mathrm{Res}_{F/\Q}\mathrm{SU}(h_L)$. Its Hodge ring is generated by divisor classes and $W$. The exceptional
+(non-Lefschetz) part is exactly $W\subset H^{6}$.
+\end{proposition}
+\begin{proof}[Sketch]
+By André \cite{An}, the connected monodromy group $\mathrm{Mon}^0$ is normal in $\Hg^{\mathrm{der}}$. The monodromy is that
+of a Lauricella system $F_D$ \cite{DM}. It is irreducible because all $ja_i/n\notin\Z$, and the period map is
+non-constant. For $N=8$, an adjacent pair with $a_{k-1}+a_k\equiv0$ gives a unipotent transvection in $\mathrm{Mon}^0$,
+and the real Lie algebra generated by its conjugates under the reflection monodromies of the other collisions has
+dimension $35=\dim\mathfrak{su}(3,3)$ (for all $12$ families). For $N=5$, the hyperbolic parts of products of reflections
+generate $\mathfrak{sl}_3(\C)$ in all $65$ cases. For $N=4$ the period domain is a curve and $\mathrm{SU}(1,1)$ at the
+indefinite place forces $\mathrm{SL}_2$ at all places by $\Q$-simplicity. The centre is the torus generated by the Galois
+orbit of $(2h^{1,0}_j-r)_j$ (rank $2,1,0$ for $N=4,5,8$). The ring of invariants of the resulting group in
+$\bigwedge^\bullet H^1$ was computed by weight-space linear algebra. In $H^6$ it has dimension $9$, $6$ and $3$ with
+divisor parts $7$, $4$ and $1$ respectively. All other degrees are spanned by divisor products.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thmB}]
+The classification is Proposition~\ref{prop:class}. Splitness follows from Theorem~\ref{thmA} combined with
+Lemma~\ref{lem:pol}. For $N=5$ the $19$ families that are non-split for the
+canonical polarization all have $n=12$, and $\lambda=3+\sqrt3$ (totally positive, norm $6$) makes each of them split
+(checked case by case). For $N=4$ ($r=2$) and $N=8$ ($F=\Q$) the class is polarization-independent, and Theorem~\ref{thmA}
+leaves exactly the $13$ families named. For the generic member, $\End^0=L$ by Proposition~\ref{prop:hg}, so $K$ is the
+only imaginary quadratic subfield acting. Algebraicity on every member is Corollary~\ref{cor:reduce} together with
+Proposition~\ref{prop:dec}, and the Hodge conjecture for the generic member follows from Proposition~\ref{prop:hg}.
+\end{proof}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lll}
+\toprule
+$a$ ($n=6$, $N=8$) & $-\det_K H$ & $\Nm(P_a)$\\
+\midrule
+$(1,1,1,3,4,4,5,5)$ & $2^9 3^6$ & $2\cdot 3$\\
+$(1,1,2,2,3,5,5,5)$ & $2^9 3^6$ & $2\cdot 3$\\
+$(1,1,2,3,4,4,4,5)$ & $2^9 3^8$ & $2\cdot3^2$\\
+$(1,1,3,3,3,4,4,5)$ & $2^{15}3^5$ & $2^3\cdot 3$\\
+$(1,2,2,2,3,4,5,5)$ & $2^9 3^9$ & $2\cdot3^2$\\
+$(1,2,2,3,3,3,5,5)$ & $2^{15}3^6$ & $2^3\cdot 3$\\
+$(1,2,2,3,4,4,4,4)$ & $2^9 3^{10}$ & $2\cdot 3^3$\\
+$(1,2,3,3,3,4,4,4)$ & $2^{15}3^7$ & $2^3\cdot 3^2$\\
+$(1,3,3,3,3,3,4,4)$ & $2^{21}3^4$ & $2^5\cdot 3$\\
+$(2,2,2,2,3,4,4,5)$ & $2^9 3^{10}$ & $2\cdot 3^3$\\
+$(2,2,2,3,3,3,4,5)$ & $2^{15}3^7$ & $2^3\cdot3^2$\\
+$(2,2,3,3,3,3,3,5)$ & $2^{19}3^5$ & $2^5\cdot 3$\\
+\bottomrule
+\end{tabular}
+\caption{The twelve non-split $5$-dimensional families $y^6=\prod_{i=0}^{6}(x-b_i)^{a_i}$ (exponent $a_7$ at $\infty$),
+$K=\Q(\sqrt{-3})$. Column 2: direct Kita--Yoshida computation. Column 3: $P_a=2^{c_3}3^{(c_2+c_4)/2}$.}\label{tab:n6}
+\end{table}
+
+\section{Computations}\label{sec:comp}
+
+All statements that rest on finite computations are reproduced by scripts in the public repository
+\url{https://github.com/chromealex/hodge}, directory \texttt{verification/abelian6/}:
+enumeration and discriminants by Kita--Yoshida (\texttt{ab6\_010\_*}, \texttt{ab6\_012\_*}, \texttt{ab6\_014\_*});
+an independent topological model (explicit $\Delta$-complex of the cover and exact cup product) on $13+6$ families;
+Theorem~\ref{thmA} against the direct computation on $13+36+65=114$ families (\texttt{ab6\_013\_disc\_formula.py},
+\texttt{ab6\_014\_five\_points.py}); Hodge-pair matchings and Fermat decompositions; the monodromy Lie algebras; and
+invariant rings (\texttt{hodge\_engine.py}). The Lie-algebra dimensions are numerical ranks with a large gap. For the
+twelve $N=8$ families the dimension $35$ was confirmed independently by an exact computation in the Gassner
+representation.
+
+\section{Related work and open questions}
+Schoen \cite{Sch88} introduced the method of transporting Weil classes on cyclic covers to Fermat varieties. His
+Theorem~2.0 needs simple exponents and $K=L$, and Corollary~\ref{cor:intro}(1) shows that this forces the split case.
+Schoen's addendum \cite{Sch98} treats Prym varieties of étale $\mu_3$-covers. Koike \cite{Koike} treats $K=\Q(i)$ with
+trivial discriminant. Li \cite{Li} proves algebraicity for balanced ramified cyclic families but does not compute
+discriminants. Patel--Zhang \cite{PZ} treat generalized Prym varieties of étale abelian covers. A single non-split sixfold
+with $K=\Q(\sqrt{-3})$ and discriminant class $[-2]$ appears in an unrefereed preprint \cite{Sage}. Our contribution is
+the closed discriminant formula and the resulting list of non-split families. The new ingredients are the passage from
+$\Sym^2$ to $\Sym^{N-2}$ via rigidity of $N$ hyperplanes, and the observation that the subfield case $K\subsetneq L$
+($N=4$, $n=18$) produces a non-split Shimura curve.
+
+Open: (i) Do the twelve $5$-dimensional families lie on distinct components of the non-split Shimura variety? (ii) Do
+covers with several eigen-orbits, or abelian covers in the sense of \cite{PZ}, give positive-dimensional non-split families
+of larger dimension, ideally the whole $9$-dimensional locus? (iii) The identification in \S\ref{sec:disc} of the
+Kita--Yoshida pairing with the topological intersection form on the closed cycles $Z_k$ is standard, but we have checked
+the precise normalization only computationally.
+
+\section*{Methods and use of AI tools}
+The computations, the literature search and a first draft of the arguments were produced with the AI assistant Claude
+Opus 5.5 (Anthropic) working under the author's direction. Every finite statement is backed by the scripts above. The
+proofs are checked by a separate, independent run of the assistant acting as a strict referee, with its own code
+(the discriminant formula and the case $N=5$ are still under this check). The author takes full
+responsibility for the content.
+
+\begin{thebibliography}{99}
+\bibitem{An} Y.~André, \emph{Mumford--Tate groups of mixed Hodge structures and the theorem of the fixed part},
+Compositio Math.\ \textbf{82} (1992), 1--24.
+\bibitem{CM} K.~Cho, K.~Matsumoto, \emph{Intersection theory for twisted cohomologies and twisted Riemann's period
+relations I}, Nagoya Math.\ J.\ \textbf{139} (1995), 67--86.
+\bibitem{DM} P.~Deligne, G.~D.~Mostow, \emph{Monodromy of hypergeometric functions and non-lattice integral monodromy},
+Publ.\ Math.\ IHÉS \textbf{63} (1986), 5--89.
+\bibitem{KY} M.~Kita, M.~Yoshida, \emph{Intersection theory for twisted cycles}, Math.\ Nachr.\ \textbf{166} (1994),
+287--304.
+\bibitem{Koike} K.~Koike, \emph{Algebraicity of some Weil Hodge cycles}, arXiv:math/0211304.
+\bibitem{Li} H.~Li, preprint, Zenodo record 24054697 (2026).
+\bibitem{Mar1} E.~Markman, \emph{Cycles on abelian $2n$-folds of Weil type from secant sheaves on abelian $n$-folds},
+arXiv:2502.03415.
+\bibitem{Mar2} E.~Markman, \emph{Secant sheaves and Weil classes on abelian varieties}, arXiv:2509.23403.
+\bibitem{PZ} D.~Patel, Y.~Zhang, \emph{Algebraicity of Hodge classes on some generalized Prym varieties},
+arXiv:2506.13729.
+\bibitem{Ran} Z.~Ran, \emph{Cycles on Fermat hypersurfaces}, Compositio Math.\ \textbf{42} (1980), 121--142.
+\bibitem{Sage} Sage, preprint, Zenodo record 24154914 (2026).
+\bibitem{Sch88} C.~Schoen, \emph{Hodge classes on self-products of a variety with an automorphism}, Compositio Math.\
+\textbf{65} (1988), 3--32.
+\bibitem{Sch98} C.~Schoen, \emph{Addendum to: Hodge classes on self-products of a variety with an automorphism},
+Compositio Math.\ \textbf{114} (1998), 329--336.
+\bibitem{Shi79} T.~Shioda, \emph{The Hodge conjecture for Fermat varieties}, Math.\ Ann.\ \textbf{245} (1979), 175--184.
+\bibitem{SK} T.~Shioda, T.~Katsura, \emph{On Fermat varieties}, Tôhoku Math.\ J.\ \textbf{31} (1979), 97--115.
+\bibitem{vG} B.~van Geemen, \emph{An introduction to the Hodge conjecture for abelian varieties}, in: Algebraic cycles
+and Hodge theory, Lecture Notes in Math.\ \textbf{1594}, Springer, 1994, 233--252.
+\bibitem{Weil} A.~Weil, \emph{Abelian varieties and the Hodge ring}, Collected Papers III, 421--429.
+\end{thebibliography}
+\end{document}
