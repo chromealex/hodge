@@ -6996,3 +6996,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-36 — integral skew-Hermitian classification
 
 **Status:** exactly four minimal skew-Hermitian congruence classes for the inherited exceptional module, represented by diag(e1*s*h,e2*s), e1,e2 in {1,2}; proved augmentation paired Bockstein squareclasses determine full unmarked congruence. Exact height residues conditionally select (2,2) under specified Schneider normalization; actual normalization comparison not independently completed. 48 synthetic exact Gram-Schmidt checks PASS. Classical local Hermitian theory; specialization priority unverified. No canonical zeta element, complex/p-adic comparison or new Sha closure. [Proof and handoff](theory-string-36-hermitian-classification.md).
+
+
+---
+
+## BSD-STRING-37 — marked Hermitian lifting and height normalization
+
+**Status:** exact normalization audit (Stein–Wuthrich PDF pages 1770,1774,1776; Burns–Venjakob comparison) supports class (2,2) under canonical Kummer/duality identifications of STRING-35. Proved lifting of any specified integral augmentation isometry to a full strict presentation congruence preserving its marking, and exact characterization of determinant multipliers with constant one. 48 synthetic exact cases PASS. No independent full audit of Nekovar's theorem, actual cochain isometry or zeta-element normalization; no new Sha closure or BSD proof. Specialized marked-lifting deduction novelty unverified. [Proof and handoff](theory-string-37-marked-height-lift.md).

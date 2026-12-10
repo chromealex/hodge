@@ -1,0 +1,20 @@
+{
+  "status": "PASS_EXACT_MARKED_HERMITIAN_LIFT",
+  "syntheticCases": 48,
+  "modulus": 226981,
+  "logOverP": 39041,
+  "B0": [
+    201186,
+    10946,
+    10946,
+    21830
+  ],
+  "determinant": 66063,
+  "unitResidue": 8,
+  "detOverPResidue": 46,
+  "otherRelativeResidue": 24,
+  "selectedClass": [
+    2,
+    2
+  ]
+}
