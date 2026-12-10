@@ -1,0 +1,108 @@
+{
+  "status": "PASS_COMMON_RATIONAL_HEIGHT_SEQUENCE",
+  "p": 5,
+  "rows": [
+    {
+      "k": 0,
+      "multiple": 8,
+      "precision": 4,
+      "heights": [
+        4,
+        92,
+        64
+      ]
+    },
+    {
+      "k": 1,
+      "multiple": 40,
+      "precision": 6,
+      "heights": [
+        4,
+        92,
+        64
+      ]
+    },
+    {
+      "k": 2,
+      "multiple": 200,
+      "precision": 8,
+      "heights": [
+        4,
+        92,
+        64
+      ]
+    },
+    {
+      "k": 3,
+      "multiple": 1000,
+      "precision": 10,
+      "heights": [
+        4,
+        92,
+        64
+      ]
+    },
+    {
+      "k": 4,
+      "multiple": 5000,
+      "precision": 12,
+      "heights": [
+        4,
+        92,
+        64
+      ]
+    },
+    {
+      "k": 5,
+      "multiple": 25000,
+      "precision": 14,
+      "heights": [
+        4,
+        92,
+        64
+      ]
+    }
+  ],
+  "direct": [
+    {
+      "n": 8,
+      "points": [
+        {
+          "numeratorBits": 279,
+          "yNumeratorBits": 418,
+          "denominatorBits": 136
+        },
+        {
+          "numeratorBits": 232,
+          "yNumeratorBits": 348,
+          "denominatorBits": 113
+        },
+        {
+          "numeratorBits": 640,
+          "yNumeratorBits": 960,
+          "denominatorBits": 316
+        }
+      ]
+    },
+    {
+      "n": 40,
+      "points": [
+        {
+          "numeratorBits": 6968,
+          "yNumeratorBits": 10452,
+          "denominatorBits": 3481
+        },
+        {
+          "numeratorBits": 5801,
+          "yNumeratorBits": 8701,
+          "denominatorBits": 2898
+        },
+        {
+          "numeratorBits": 15988,
+          "yNumeratorBits": 23980,
+          "denominatorBits": 7991
+        }
+      ]
+    }
+  ]
+}
