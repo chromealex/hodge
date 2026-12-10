@@ -1,0 +1,1 @@
+done d=6 B=10 part=0 cnt=85766121 hits=0
