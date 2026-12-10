@@ -3221,3 +3221,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR99 — Degree-one generator reduction for the 11-class quotient
 
 **Status: PRIORITY UNRESOLVED; EXACT GENERATOR REDUCTION, NO CLASS CERTIFICATE YET.** In F+=E Q(zeta11+zeta11^-1), norm transfer to the class-number-one subfields removes primes not split in the quintic field, cubic-inert primes, and replaces degree-two primes by degree-one primes. Minkowski bounds the remaining rational primes by 209554437. This does not certify e<=3. Added a bounded CI certificate path and strict log parser; no class rank asserted from setup alone. Classical tools credited. See PROOF-AR99.md.
+
+
+### AR99-RUN-01 — certified numerical consequence of AR98/95
+
+GitHub Actions run 48492059520, job 148965089865, completed SUCCESS. Actual GP output PROVISIONAL_CYC [] and CLASS_GROUP_QUOTIENT_CERTIFIED 1, expected discriminant verified. Hence Cl(F+)=0 unconditionally; by AR97/98 Cl(F0)[11]=0, 1<=rank J(E)<=7, and AR95 gives #T(Q)<=1936, subject to correctness of the preceding proofs. No exact rank or rational point classification, and prior conditional Beal reduction/nonrational forms remain open. See AR99-RUN-01.md and ar99-class15-certified.log.
