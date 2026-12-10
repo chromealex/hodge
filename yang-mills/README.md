@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-40-GOOD-DOMAIN-SPECTRAL-COMPRESSION.md](QM-40-GOOD-DOMAIN-SPECTRAL-COMPRESSION.md) proves O(d) all-eigenvalue comparison and O(d/a) bounded-energy and physical-time good-domain comparison for the actual QM-39 physical Wilson transfer, with correct top normalization and center sectors. Classical flat winding holonomies remain in the good domain, so curvature-only deterministic coercivity cannot suffice. No good-domain gap or continuum gate closure. 28339 controls PASS.
+
 [QM-39-PERSISTENT-LINE-PHYSICAL-LOW-BAND.md](QM-39-PERSISTENT-LINE-PHYSICAL-LOW-BAND.md) converts the QM-38 rectangular persistent-event chessboard estimate to a bound on the compression of the actual normalized physical Wilson transfer. It proves energy-relative and exponentially strong fixed-physical-energy-band exclusion of instantaneous cancellation-line events, simultaneously over all spatial lines with no line-count multiplier on the energy coefficient. No coercivity on the good complement or continuum gate closure. 159574 controls PASS.
 
 [QM-38-SHEET-CANCELLATION-TAIL.md](QM-38-SHEET-CANCELLATION-TAIL.md) proves a finite-volume Wilson sheet large-deviation estimate via site-reflection positivity and an exact anisotropic chessboard tiling. The gauge-invariant near-cancellation exterior at fixed positive density is exponentially suppressed at sheet-area times beta; the mean amplitude deficit is O(log(beta)/beta) with exponentially small exceptional probability. No energy-relative or physical transfer gap. 72598 controls PASS; no continuum gate closure.
