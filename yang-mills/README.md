@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-26-SURFACE-BUDGET-LOCAL-GAP.md](QM-26-SURFACE-BUDGET-LOCAL-GAP.md) sharpens QM-15's generic angle estimate to rho<=tanh(Delta/4), obtains a finite-cutoff Wilson local conditional block gap lower exp(-2 beta C) with interface-order C=O((nb)^3), and computes the exact unintegrated root split log cross-ratio 12 beta nb(nb+1)^2 for every exterior, even QM-25 good ones. This obstructs the raw cross-ratio route, not the physical gap or integrated thick-overlap route. 7834 finite controls PASS; no continuum gate closure.
+
 [QM-25-DIRECTIONAL-BLOCK-WITNESS-ENERGY.md](QM-25-DIRECTIONAL-BLOCK-WITNESS-ENERGY.md) returns to QM-9's physical-size block geometry, replicates disjoint conditional commutator witnesses on each face block (p_b<=2^(-floor(b/2)^3)), and sharpens the weighted energy bound using normal-slice mass and directed-pair counting. For uniform weights n=50,L=1,b=6 the modified-event upper coefficient is <0.000013695. Not the same event as QM-9; no good-fibre gap or continuum gate closure. 795456 geometry/combinatorial checks PASS.
 
 [QM-24-WILSON-STAR-RELATIVE-ENERGY.md](QM-24-WILSON-STAR-RELATIVE-ENERGY.md) proves the strict QM-23 joint-energy margin J<=5.5<H> on the unscaled single-link spectral band [0,1] via triangular witness-graph alignment propagation and bounded noncommutation degree. The specified actual Wilson star defect form obeys D_star<=0.94 H on this band for beta>=3, N>=7, with asymptotic upper coefficient 11/12. Not all bad fibres, not QM-8 physical-size block D_bad or physical transfer. Group-independent; 1017 controls PASS; no continuum gate closure.
