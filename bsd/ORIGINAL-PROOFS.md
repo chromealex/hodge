@@ -5610,6 +5610,21 @@ Files: bsd/heat-bad17-analytic-product.py, bsd/heat-bad17-unit-places-check.mjs,
 
 ---
 
+## HEAT-052. Step 1 for E34 (global rank-2 class): candidate comparison, CM Kolyvagin primes, tame fine line, task DH-1
+
+**Status:** survey + four short lemmas (elementary or conditional on cited theorems) + small exact census. No new Sha closure, no BSD claim. Unreviewed.
+
+**Origin:** [rank2-global-class/README.md](rank2-global-class/README.md); script rank2-global-class/kolyvagin_params.py (log saved).
+
+- Lemma 1: for E34, p≡1 mod 4, p≥5, p≠17, under Castella 2204.09608 Thm B auxiliary hypotheses: κ_p≠0 ⇔ Sha[p^∞] finite (res_p≠0 because P=(−16,120) has nonzero formal log). The generalised Kato class is a witness, not a source.
+- Lemma 2: E34 (CM, j=1728) has no multiplicative prime ⇒ BSV/Venerucci exceptional-zero rank-2 formulas never apply.
+- Lemma 3: ℓ≡3 mod 4, p odd, p | ℓ+1: a_ℓ=0, E(F_{ℓ²})=E[ℓ+1]; Frob_ℓ has eigenvalues ±1 on E[p] (conjugate to complex conjugation if the image contains the split Cartan); E(F_ℓ)[p^∞] cyclic, so the tame map E(Q)/p→E(F_ℓ)/p has rank ≤1 (observed =1 at 16 tested (ℓ,p)); kernel = "tame fine line" t(Q)P−t(P)Q. One ℓ≡−1 mod M serves all p | M. Census: (a) for all ℓ<20000, 0 failures.
+- Lemma 4 (conditional on Kolyvagin's structure theorem for the CM image over F≠Q(i)): F with 2,17 split and rank E34^F=1; one nonzero ν=1 derived Heegner class mod p ⇒ Sha(E34)[p^∞] finite.
+- Verdict: Castella's κ_p is closest in form but tautological; derived Heegner classes are closest to a global object (algebraic, Darmon 1992 refined conjecture gives a uniform leading-term formula = Heegner analogue of (T_q)).
+- Task DH-1: compute κ_ℓ for (p,F,ℓ) = (5, Q(√−111), 19) and (13, Q(√−55), 103); test whether κ_ℓ lies on the tame fine line (predicted 2P−Q mod 5, 4P−Q mod 13).
+
+---
+
 ## ML-001. Missing lemma for rank 2: Kurihara–Tate identity KMT2 (and KMT1 for CM); gap in HEAT-048
 
 **Status:** conjecture with numerical evidence + conditional reduction (proof sketch, Lemma C′ unchecked) + error report on HEAT-048. Details: [missing-lemma/README.md](missing-lemma/README.md). Not externally verified.
