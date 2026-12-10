@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-47-SPATIAL-STAPLE-VACUUM-COMPARISON.md](QM-47-SPATIAL-STAPLE-VACUUM-COMPARISON.md) uses the exact Wilson vacuum equation and common spherical caps on aligned staple exteriors to improve the one-sided physical energy comparison to exponent 2m beta/h0 for m plaquette-independent links. For h0=3.9, m<=5 and the inherited trajectory, translation-averaged fixed-energy-band conditional variances vanish by QM-39. Also applicable in Abelian form, not a collective gap or continuum gate closure. 21381 controls PASS.
+
 [QM-46-TWO-BOUNDARY-RECONSTRUCTION-AUDIT.md](QM-46-TWO-BOUNDARY-RECONSTRUCTION-AUDIT.md) proves the optimal additive endpoint prediction bound B_n<=tanh(na H_a), exact posterior-pair and Hellinger lower forms for Wilson, and a positive finite but volume-degenerate explicit bound. A high-girth Ramanujan graph family with strictly positive reversible positive-spectrum transfers shows no uniform converse from a one-sided gap, even at fixed physical time; abstract counterexample, not Wilson. 4977 controls PASS; no continuum gate closure.
 
 [QM-45-WILSON-CYLINDER-COLLECTIVE-SWEEP.md](QM-45-WILSON-CYLINDER-COLLECTIVE-SWEEP.md) cancels the unknown vacuum in fixed-endpoint temporal-gauge cylinders and proves exact six-color conditional factorization and a volume/thickness-uniform bounded physical-form comparison to the marginal palindromic sweep and lifted resolvent. Detectability comparison constant 202; fixed-endpoint gap alone cannot imply midpoint gap. No comparison to the single-slice vacuum generator or continuum gate closure. 578486 controls PASS.
