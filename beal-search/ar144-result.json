@@ -1,0 +1,566 @@
+{
+  "status": "PASS",
+  "directions": [
+    {
+      "k": 6,
+      "linear": [
+        3,
+        6
+      ],
+      "quadratic": [
+        10,
+        8
+      ],
+      "abelian": [
+        0,
+        0
+      ],
+      "quadraticMinor": null
+    },
+    {
+      "k": 7,
+      "linear": [
+        7,
+        3
+      ],
+      "quadratic": [
+        8,
+        4
+      ],
+      "abelian": [
+        5,
+        10
+      ],
+      "quadraticMinor": 5
+    },
+    {
+      "k": 8,
+      "linear": [
+        1,
+        2
+      ],
+      "quadratic": [
+        7,
+        10
+      ],
+      "abelian": [
+        0,
+        0
+      ],
+      "quadraticMinor": null
+    },
+    {
+      "k": 9,
+      "linear": [
+        6,
+        1
+      ],
+      "quadratic": [
+        2,
+        5
+      ],
+      "abelian": [
+        9,
+        7
+      ],
+      "quadraticMinor": 2
+    }
+  ],
+  "local": [
+    {
+      "kind": 0,
+      "e": [
+        117,
+        0
+      ],
+      "b": [
+        120,
+        0
+      ],
+      "alpha": [
+        10,
+        0
+      ],
+      "c": [
+        8,
+        0
+      ],
+      "rows": [
+        {
+          "y": [
+            1,
+            0
+          ],
+          "U": [
+            7,
+            0
+          ],
+          "Y": [
+            34,
+            0
+          ],
+          "row": [
+            7,
+            8,
+            8,
+            9,
+            2
+          ],
+          "eval": [
+            2,
+            4
+          ]
+        },
+        {
+          "y": [
+            2,
+            0
+          ],
+          "U": [
+            9,
+            0
+          ],
+          "Y": [
+            101,
+            0
+          ],
+          "row": [
+            10,
+            1,
+            6,
+            2,
+            10
+          ],
+          "eval": [
+            6,
+            1
+          ]
+        },
+        {
+          "y": [
+            3,
+            0
+          ],
+          "U": [
+            5,
+            0
+          ],
+          "Y": [
+            47,
+            0
+          ],
+          "row": [
+            9,
+            6,
+            9,
+            9,
+            3
+          ],
+          "eval": [
+            10,
+            9
+          ]
+        },
+        {
+          "y": [
+            4,
+            0
+          ],
+          "U": [
+            6,
+            0
+          ],
+          "Y": [
+            114,
+            0
+          ],
+          "row": [
+            7,
+            10,
+            7,
+            4,
+            6
+          ],
+          "eval": [
+            6,
+            1
+          ]
+        },
+        {
+          "y": [
+            5,
+            0
+          ],
+          "U": [
+            1,
+            0
+          ],
+          "Y": [
+            71,
+            0
+          ],
+          "row": [
+            9,
+            10,
+            3,
+            5,
+            4
+          ],
+          "eval": [
+            8,
+            5
+          ]
+        }
+      ],
+      "pointCount": 10,
+      "unitPointLogRank": 5,
+      "tangentBasisRank": 5,
+      "tangentCoefficients": [
+        5,
+        5,
+        3,
+        8,
+        3
+      ],
+      "evalC": [
+        10,
+        9
+      ],
+      "evalP": [
+        3,
+        6
+      ],
+      "evalTorsion": null,
+      "torsionMinor": null,
+      "firstLayerRatio": 7
+    },
+    {
+      "kind": 1,
+      "e": [
+        60,
+        113
+      ],
+      "b": [
+        15,
+        119
+      ],
+      "alpha": [
+        6,
+        2
+      ],
+      "c": [
+        9,
+        4
+      ],
+      "rows": [
+        {
+          "y": [
+            0,
+            1
+          ],
+          "U": [
+            0,
+            3
+          ],
+          "Y": [
+            44,
+            45
+          ],
+          "row": [
+            3,
+            0,
+            0,
+            10,
+            2,
+            2,
+            1,
+            0,
+            0,
+            9
+          ],
+          "eval": [
+            3,
+            10
+          ]
+        },
+        {
+          "y": [
+            0,
+            2
+          ],
+          "U": [
+            4,
+            6
+          ],
+          "Y": [
+            22,
+            68
+          ],
+          "row": [
+            1,
+            9,
+            8,
+            5,
+            5,
+            7,
+            0,
+            1,
+            4,
+            5
+          ],
+          "eval": [
+            2,
+            1
+          ]
+        },
+        {
+          "y": [
+            0,
+            3
+          ],
+          "U": [
+            7,
+            0
+          ],
+          "Y": [
+            110,
+            80
+          ],
+          "row": [
+            5,
+            5,
+            1,
+            1,
+            1,
+            1,
+            8,
+            8,
+            3,
+            3
+          ],
+          "eval": [
+            9,
+            9
+          ]
+        },
+        {
+          "y": [
+            0,
+            4
+          ],
+          "U": [
+            9,
+            7
+          ],
+          "Y": [
+            88,
+            48
+          ],
+          "row": [
+            5,
+            6,
+            7,
+            7,
+            2,
+            9,
+            2,
+            2,
+            1,
+            10
+          ],
+          "eval": [
+            1,
+            2
+          ]
+        },
+        {
+          "y": [
+            0,
+            5
+          ],
+          "U": [
+            10,
+            5
+          ],
+          "Y": [
+            0,
+            16
+          ],
+          "row": [
+            10,
+            9,
+            0,
+            9,
+            3,
+            8,
+            9,
+            0,
+            6,
+            3
+          ],
+          "eval": [
+            9,
+            4
+          ]
+        },
+        {
+          "y": [
+            1,
+            0
+          ],
+          "U": [
+            2,
+            8
+          ],
+          "Y": [
+            100,
+            110
+          ],
+          "row": [
+            2,
+            8,
+            3,
+            6,
+            5,
+            3,
+            6,
+            0,
+            3,
+            1
+          ],
+          "eval": [
+            0,
+            9
+          ]
+        },
+        {
+          "y": [
+            1,
+            2
+          ],
+          "U": [
+            7,
+            6
+          ],
+          "Y": [
+            12,
+            2
+          ],
+          "row": [
+            9,
+            1,
+            1,
+            0,
+            1,
+            4,
+            1,
+            2,
+            7,
+            2
+          ],
+          "eval": [
+            10,
+            3
+          ]
+        },
+        {
+          "y": [
+            1,
+            3
+          ],
+          "U": [
+            8,
+            8
+          ],
+          "Y": [
+            56,
+            113
+          ],
+          "row": [
+            9,
+            4,
+            9,
+            3,
+            10,
+            4,
+            3,
+            5,
+            7,
+            6
+          ],
+          "eval": [
+            3,
+            3
+          ]
+        },
+        {
+          "y": [
+            1,
+            4
+          ],
+          "U": [
+            8,
+            1
+          ],
+          "Y": [
+            23,
+            4
+          ],
+          "row": [
+            1,
+            1,
+            9,
+            4,
+            5,
+            10,
+            6,
+            4,
+            0,
+            3
+          ],
+          "eval": [
+            0,
+            1
+          ]
+        }
+      ],
+      "pointCount": 118,
+      "unitPointLogRank": 9,
+      "tangentBasisRank": 10,
+      "tangentCoefficients": [
+        2,
+        8,
+        9,
+        5,
+        2,
+        4,
+        9,
+        8,
+        8
+      ],
+      "evalC": [
+        9,
+        2
+      ],
+      "evalP": [
+        1,
+        8
+      ],
+      "evalTorsion": [
+        4,
+        2
+      ],
+      "torsionMinor": 3,
+      "firstLayerRatio": 7
+    }
+  ],
+  "exactQuadraticLogLocalizationKernelUpper": 0,
+  "containingLatticeKernelComputed": false,
+  "depthIdentity": "v11_global([Q-P]) = v11(t+2)-1 for nonzero eligible Q-P",
+  "primitiveFirstLayer": "7*( (t+2)/11^(s+1) mod11 ) * P",
+  "firstLayerCompatible": true,
+  "globalImageUpperComputed": false,
+  "tracePointUpper": 7,
+  "primitiveQuadrupleUpper": 6,
+  "classParityCertified": false
+}
