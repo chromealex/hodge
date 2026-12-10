@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-66-DIAGONAL-BOCHNER-ELIMINATION.md](QM-66-DIAGONAL-BOCHNER-ELIMINATION.md) exactly absorbs diagonal vacuum posterior covariance and diagonal plaquette Hessians into single-link conditional generator squares, proves arbitrary-beta fibre gap >=(2/pi^2) exp(-4 beta) with aligned-staple improvement, and a volume-uniform relative diagonal gradient covariance bound. Mixed collective budget and weak-coupling coercivity remain open. 8164 auxiliary controls PASS; no continuum gate closure.
+
 [QM-65-NONABELIAN-BOCHNER-AND-COVARIANT-CURL.md](QM-65-NONABELIAN-BOCHNER-AND-COVARIANT-CURL.md) proves a pointwise non-Abelian invariant-function Hessian floor 1/3 times the gradient energy, retains covariant curl in the actual vacuum Bochner decomposition and identifies the adverse covariance as conditional midpoint-generator fluctuation. Refines the known strong-coupling bound; weak-coupling derivative-weighted defect and covariance budgets remain open. 170014 geometry controls PASS; no continuum gate closure.
 
 [QM-64-VACUUM-POINCARE-AND-HORIZONTAL-CURVATURE-OBSTRUCTION.md](QM-64-VACUUM-POINCARE-AND-HORIZONTAL-CURVATURE-OBSTRUCTION.md) derives actual vacuum and fixed-posterior Poincare constants 1/(2-20 beta) for beta<1/10 via free-slab limits and an explicit physical transfer gap in that known strong-coupling regime. For beta>1/5 an even-torus frustrated center configuration has negative vacuum Bakry-Emery curvature in a nonzero invariant-gradient direction. No weak-coupling or continuum gate closure. 31135 geometry controls PASS.
