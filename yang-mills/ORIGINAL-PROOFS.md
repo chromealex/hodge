@@ -15306,3 +15306,41 @@ proof route: the Wilson action is a Lyapunov function of U <- conj(V)/|V| (each 
 a Łojasiewicz/Morse estimate (nondegenerate minimum modulo gauge, FP gap); away from it, no critical points below an energy
 threshold on the twisted torus (flat SU(2) connections with 't Hooft flux are only twist eaters; lattice version to be checked);
 locality of healing from the finite speed of the chromatic dynamics plus energy dissipation.
+
+# RDH-1…RDH-4 — Healing of excursions for the zero-temperature twisted Wilson dynamics
+
+Date: 2026-12-10. Route note (RU): `OT-LIPSCHITZ-TRANSPORT.md` §10. Code: `tools/ot/dp_heatbath.py`, `tools/ot/plateau.py`. PROOF REVIEW OPEN.
+
+RDH-1 (Lyapunov identity; proved). For U_l <- conj(V_l)/|V_l| (V_l = twist-signed staple sum, V_l != 0), the local weight Re(U_l V_l) is maximised
+on S^3 by Cauchy–Schwarz in R^4, and S decreases by exactly |V_l|(1 - cos theta_l), theta_l = d(U_l^old, conj(V_l)/|V_l|). Links of one chromatic
+class share no plaquette, so a class update decreases S by the sum of these terms. Hence S is nonincreasing,
+sum_{t,l} |V_l|(1 - cos theta_l) <= S(0) - inf S, and every omega-limit point (compactness; update continuous where V != 0) is coordinatewise
+optimal: U_l = conj(V_l)/|V_l| for all l, a critical point of S. []
+
+RDH-2 (local exponential stability, volume-uniform; proved modulo the gauge-frame technicality of OT-A4). The linearisation of one zero-T sweep at
+the twisted vacuum is the deterministic Gauss–Seidel matrix G of the vacuum Hessian H (OT-A5 with z = 0). With twist ker H = gauge directions
+(no torons; OT-A6), so by OT-A2 the H-seminorm contracts by q_0 < 1 per sweep. With Taylor remainder O(|x|^3) in horizontal coordinates
+(FP gap from the twist controls the horizontal projection) and sup control from the Duhamel kernel of DP-3(a): there are eta_0 > 0, q < 1
+independent of the volume such that max_p E_p <= eta_0 implies S_exc(t+1) <= q S_exc(t) and max_p E_p stays <= C eta_0. []
+
+RDH-3 (numerics: no metastable states for the Wilson action at fixed N; slow instantons). Fully random starts reach the twisted vacuum in every
+trial: N=3 (M=4,6,8: 6/6, 14/14, 6/6), N=5 (M=6: 6/6), N=7 (M=6: 8/8). Sweeps until max E_p < 0.01: medians 11/68/75 (N=3), 54 (N=5),
+198 (N=7), maximum 841. The long tails are lattice instantons: in a slow N=7 run S sits on a plateau 18.9–19.0 (continuum instanton
+action in these units 2 pi^2 = 19.74) for ~600 sweeps while max E_p grows from 0.039 to 0.19 (shrinking), then collapses to S = 0
+("falling through the lattice"). This matches the negative a^2 coefficient of the Wilson instanton action (García Pérez,
+González-Arroyo, Snippe, van Baal, hep-lat/9309009): no Wilson local minima in Q != 0, collapse time growing like (rho/a)^4 <= N^4.
+Consequence: at fixed N_c, RDH is consistent with all data, with healing time T(E, N_c) independent of beta.
+Caveat: absence of metastable states is a Wilson lattice artefact. In the continuum (and for over-improved actions) R^2 x T^2 with 't Hooft flux
+has stable BPS instantons and Q = 1/2 fractional instantons (González-Arroyo–Montero; Tanizaki–Ünsal), so the DP/RDH mechanism cannot be uniform
+as N_c -> infinity; there one must handle topological sectors (the physics of confinement on R^2 x T^2). The present chain is a top-level
+(fixed N_c) statement only.
+
+RDH-4 (numerics: healing time of local excursions). M=12, N=3, random R^4 block (all directions): sweeps to max E_p < 0.01: R = 1,2,3,4 ->
+median 2, 4, 10, 13.5 (max 2, 4, 37, 132).
+
+Remaining open statement RDH-3'. For fixed N_c there is T(E, N_c) < infinity such that from any configuration on the twisted slab whose excess
+energy in a region is <= E (and which is in the linear regime outside it), the zero-T chromatic dynamics, perturbed by noise of size <= eta_1 per
+link per sweep, enters the linear regime within T(E, N_c) sweeps without the region growing by more than c_0 T. (Finite propagation speed of
+the chromatic sweep gives the spatial part.) Proof route: RDH-1 + RDH-2 + classification of coordinatewise-optimal critical points of the
+twisted lattice Wilson action below energy E (only twist eaters at zero energy; lattice instanton saddles must be shown non-minimal, as the
+numerics indicate) + a Łojasiewicz inequality on the compact finite-volume quotient, localised by finite speed.

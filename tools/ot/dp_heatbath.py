@@ -88,7 +88,7 @@ elif mode == 'heal':
                 x = tuple((c[i] + dx[i]) % dims[i] for i in range(4))
                 q = rng.standard_normal(4); U[mu][x] = q / np.linalg.norm(q)
         S0 = sum(v.sum() for v in energies(U).values()); hist = [S0]; tgood = -1
-        for t in range(400):
+        for t in range(int(os.environ.get("TMAX","400"))):
             update(U, None); en = energies(U); hist.append(sum(v.sum() for v in en.values()))
             if tgood < 0 and max(v.max() for v in en.values()) < 1e-2: tgood = t + 1
             if hist[-1] < 1e-10: break
