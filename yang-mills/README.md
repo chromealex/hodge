@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-37-O4-INVARIANT-MASS-SCALE.md](QM-37-O4-INVARIANT-MASS-SCALE.md) realizes the exact periodic 2D O(4) spin model in a special Wilson conditional strip geometry, and conditionally on the explicitly attributed September 2026 O(4) preprint inputs derives invariant-sector order bounds through separated pairs of vector block tests. The external mass scale divided by a vanishes on the inherited 4D logarithmic tuning (exponent 11/(3 pi)-1>0); not a joint finite-strip or 4D gap result. External spectral theorems not independently verified or covered by the cited Lean scope. 8553 controls PASS; no continuum gate closure.
+
 [QM-36-FIXED-WIDTH-RELATIVE-SPECTRUM.md](QM-36-FIXED-WIDTH-RELATIVE-SPECTRUM.md) proves fixed-m Hilbert-Schmidt convergence of the exact coupled-strip quotient transfer to a Gaussian path-Laplacian operator, and the invariant scalar gap limit 1-exp[-2 arcosh(2-cos(pi/m))]. The ordered-limit dimensionless energy is ~2 pi/m, so no width-independent ordered-limit gap; no joint logarithmic-tuning limit or full physical gap. 3668 limiting algebra controls PASS; no continuum gate closure.
 
 [QM-35-TWO-STRIP-RELATIVE-SPECTRUM.md](QM-35-TWO-STRIP-RELATIVE-SPECTRUM.md) computes the exact untwisted two-strip invariant relative transfer M C^2 M, proves Hilbert-Schmidt convergence of the rescaled e^-beta kernel to the odd Mehler operator, and derives the relative gap limit 4 sqrt(3)-6. Fixed microscopic width and restricted row symmetry sector; not a full row or physical gap, not arbitrary bridge tilts or physical-width control. 12 finite-quadrature assertions PASS; no continuum gate closure.
