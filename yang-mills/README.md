@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-63-RESPONSE-COMPLETENESS-CENTER-AND-DIVERGENCE.md](QM-63-RESPONSE-COMPLETENESS-CENTER-AND-DIVERGENCE.md) proves center-charge blindness of contractible holonomy responses (including all their time translates), an additional direct-span obstruction for all Haar-divergence-free fields even in the neutral sector, and exact weighted divergence cost for complete half-density response extensions. No uniform inverse or gap; 65765 auxiliary controls PASS; no continuum gate closure.
+
 [QM-62-WILSON-DEFORMATION-SUM-RULE.md](QM-62-WILSON-DEFORMATION-SUM-RULE.md) derives an exact double-commutator and stationary correlation sum rule for a collective adaptive gauge-invariant Wilson two-slice deformation response, sum over all integer lags <=68 beta ||c||^2, plus O(beta/n^2) correlation and low-band effective-force estimates. The response is a coboundary; no general physical clustering, exterior remainder bound or continuum gate closure. 28864 auxiliary controls PASS.
 
 [QM-61-GAUGE-INVARIANT-COHERENT-POSTERIOR-OBSTRUCTION.md](QM-61-GAUGE-INVARIANT-COHERENT-POSTERIOR-OBSTRUCTION.md) bounds the vertical exterior remainder by innovation, and constructs an auxiliary smooth invariant plaquette mixture with the Wilson temporal kernel, extensive horizontal posterior covariance and exponentially slow physical mode. Nonlocal spatial weight, NOT a Wilson counterexample; requires actual spatial dynamics for a gap. 37127 auxiliary controls PASS; no continuum gate closure.
