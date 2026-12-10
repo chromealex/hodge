@@ -675,7 +675,7 @@ J $\cup$ QB & 1555211 & 179\\
 QS & 1620824 & 73\\
 J $\cup$ QS & 2308867 & 271\\
 J $\cup$ QS $\cup$ JF & 2584679 & 460\\
-complete intersections alone & 2134645 & 34\\
+complete intersections alone & 2135365 & 34\\
 J $\cup$ QS $\cup$ JF $\cup$ complete intersections & 2686051 & 499\\
 $\cup$ PFT (Theorem~\ref{thm:pft}) & 2740143 & 590\\
 $\cup$ LV, KN, CU (Theorem~\ref{thm:wq}) & 2778411 & 700\\
@@ -697,8 +697,10 @@ needs $\deg A_i\le5$). Blocks: pairs $\prod_{z\in T}(x_i-zx_j)$ with $T\subset\{
 AS1 ($y_0^2=\sqrt[3]2\,y_1y_2$, $y_1^3+y_2^3=\iota y_3^3$), AS2 ($y_0y_3=-y_1y_2$, $y_0^3+y_3^3=\iota(y_1^3+y_2^3)$) and a Hesse
 block ($y_0y_1y_2=c\,y_3^3$, $3c^2=-1$, $y_0^2+y_1^2+y_2^2=0$); and a six-variable block
 $y_0y_1y_2-\iota y_3y_4y_5$, $y_0^2+y_1^2+y_2^2$, $y_3^2+y_4^2+y_5^2$. Supports were computed with Villaflor Loyola's
-formula and checked to be products of the block supports. The count for complete intersections alone ($2134645$
-classes, $34$ components) was recomputed independently; the unions in the last two rows were computed once, on the
+formula and checked to be products of the block supports. The count for complete intersections alone ($2135365$
+classes, $34$ components) was recomputed independently without the six-variable block ($2134645$; that block adds
+$144$ classes on each of $5$ components), and the full count was checked by a Lean formalisation
+(\texttt{lean/Atlas/SexticCI.lean}, branch \texttt{feature/beal-search} of the repository); the unions in the last two rows were computed once, on the
 $311$ components not closed by the other criteria. PFT was run on the remaining $107720$ classes; an independent
 implementation reproduced it exactly on a sample of $40$ components ($5816$ of $13152$ classes), but the full run was
 not repeated.

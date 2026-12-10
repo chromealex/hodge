@@ -1,0 +1,10 @@
+(1) a_n annihilated by AESZ 258 for n<60: True  first: [1, 80, 24336, 11398400]
+    g first coeffs [1, 4, 20, 112, 676] ; a_n = f_2n g_2n for n<60: True
+    CT F^(2n) = a_n for n<=4: True
+(2) CT H^n vs C(n,n/2)^2: [1, 0, 4, 0, 36, 0, 400, 0, 4900] [1, 0, 4, 0, 36, 0, 400, 0, 4900]
+    affine singular fibres mu: [-1/4, 0, 1/4]
+    E'_r singular at mu(r) in {0,+-1/4,inf}: r = [1/8] + r=0, r=1/4 (mu=inf)
+(3) H(sigma) * H = 16: True ; M(M(z)) = 1/z: True
+(4) j(E_mu) == j(Legendre, 16 mu^2): True
+    Phi_2(j(E'_r), j(E'_{1/(32r)})) == 0: True
+    control r -> 1/(16r): False
