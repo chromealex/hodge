@@ -12888,3 +12888,106 @@ Auxiliary finite-algebra controls: 200 deterministic random mod-two constraint s
 
 Changed files: this proof/handoff, qm71-test.mjs, README.md roadmap, ORIGINAL-PROOFS.md dossier entry. Reproduce auxiliary controls: node yang-mills/qm71-test.mjs.
 
+
+# OT-1…OT-4 — Optimal transport / Otto–Bakry–Émery curvature: reductions and witnesses
+
+Date: 2026-12-10. Route note (RU): `OPTIMAL-TRANSPORT-ROUTE.md`. Code: `tools/ot/orbit_witness.py`.
+Status: PROOF REVIEW OPEN. Conventions: SU(2) Wilson weight exp(-beta S), S = sum_p (1 - Re tr U_p / 2);
+Lie algebra basis e_a = i sigma_a with |e_a| = 1, so SU(2) is the unit S^3, Ric = 2, K(e_a,e_b) = |[e_a,e_b]|^2/4 = 1.
+M = SU(2)^E with the product bi-invariant metric, mu_beta = Z^{-1} exp(-beta S) dvol_M.
+
+## OT-1. Wasserstein curvature is pointwise and is inherited by blocks
+
+Fact (Otto–Villani; von Renesse–Sturm 2005; Lott–Villani/Sturm 2006). On a compact smooth Riemannian
+manifold, Ent(.|mu) is K-displacement convex on (P_2, W_2) iff Ric + Hess V >= K pointwise, mu = e^{-V}vol.
+
+Lemma OT-1a (inheritance). If mu_beta is CD(K,inf) on M, then for every set of links B and every
+frozen exterior configuration, the conditional law of U_B satisfies CD(K,inf) on SU(2)^B, hence
+Poincaré and log-Sobolev with constant K.
+Proof. {U_{E\B} fixed} is a product factor, totally geodesic, with Ric_M restricted = Ric_{SU(2)^B};
+the conditional potential is the restriction of beta S, whose Hessian is the restriction of Hess(beta S).
+Apply the pointwise criterion at each point. []
+
+Corollary OT-1b. A uniform-in-(a, volume) OT curvature K > 0 yields a uniform local block gap >= K under
+all boundary conditions, contradicting QM-10 (local block gap <= 8/n^2 in the iterated limit). Moreover
+any CD(K,inf) bound in lattice units must satisfy K <= Poincaré gap ~ (a/xi)^2 (SQ-2), so K -> 0 in the
+continuum: a pointwise curvature cannot carry the physical scale.
+
+Lemma OT-1c (twist-eater witness). Let L be odd, d in {3,4}, U_l = e_mu (= i sigma_mu) for links in
+directions mu = 1,2,3 and U_l = I in direction 4. Every plaquette is central (spatial ones = -I), so U is a
+critical point of S; its holonomies do not commute, so the gauge action is free modulo the centre.
+At a central-plaquette critical point, Hess S (Z,Z) = sum_p s_p |omega_p(Z)|^2 with s_p = tr U_p/2 and
+omega_p(Z) = Ad(U_1)Z_1 + Ad(U_1U_2)Z_2 - Ad(U_1U_2)Z_3 - Ad(U_1U_2U_3^{-1})Z_4 (BCH: the second-order
+term is a commutator and drops out of tr). Numerically lambda_min(Hess S) = -11 (L=3), -11.618 (L=5),
+-12 (L=2, reducible). Hence CD(K,inf) with K >= 0 forces beta <= 2/|lambda_min| ~ 0.172 (L=5), tending to
+1/6 if lambda_min -> -12. Since Ric_M = 2 is constant, this is a necessary condition for Bakry–Émery on M,
+sharpening the one-link witness of SQ-3b (beta < 1/(d-1)). Together with SZZ (sufficient beta < 1/12 in our
+normalisation) the total-space BE threshold lies in [1/12, ~0.17]. Open: prove lambda_min -> -12 analytically.
+
+## OT-2. Curvature of the gauge-orbit space (Singer–Mondal) is linear in beta
+
+Let G = gauge group (mod centre), acting freely and isometrically on the open set M* of irreducible
+configurations; B = M*/G with the quotient metric and the pushforward nu_beta = p_# mu_beta. Then
+nu_beta = exp(-beta S - Psi) dvol_B with Psi = -log vol(G.x) = -1/2 log det(D_x^T D_x), D_x the covariant
+gauge differential (Faddeev–Popov operator D^T D).
+
+Lemma OT-2a. For a horizontal unit vector X at x in M*,
+   Ric_inf^B(X,X) = Ric_M^hor(X) + 3 sum_k |A_X nu_k|^2 + Hess Psi (X,X) + beta Hess_M S (X,X),
+where nu_k is an orthonormal vertical basis, Ric_M^hor(X) = sum_j K_M(X,Y_j) over horizontal Y_j, and A is
+O'Neill's tensor. The first three terms do not depend on beta.
+Proof. O'Neill: K_B(X,Y) = K_M(X,Y) + 3|A_X Y|^2 for horizontal X,Y; sum over Y_j and use
+sum_j |A_X Y_j|^2 = sum_k |A_X nu_k|^2 (skew-adjointness <A_X Y, nu> = -<Y, A_X nu>). For G-invariant f,
+horizontal geodesics project to geodesics, so Hess_B f (X,X) = Hess_M f (X,X). Psi is G-invariant and
+beta-independent. []
+Remarks. (i) Lott 2003 Thm 2 gives Ric_inf^B >= Ric_inf^M (horizontal), so every total-space BE result
+(SZZ) passes to B. (ii) U(1): horizontal distribution integrable and orbit volume constant, so the A-term
+and Psi vanish — the quotient gain is the only non-abelian OT effect found. (iii) Psi is exactly the
+Gribov–Zwanziger/Faddeev–Popov curvature of PHYS-3.
+
+Computation OT-2b (twist eater, X = horizontal minimiser of Hess_M S; A_X nu via the Killing-field formula
+nabla_X xi^* = -1/2 [X_l, Ad(U_l^{-1})xi_u] on links leaving u and -1/2 [X_l, xi_u] on links entering u;
+Hess Psi by central differences along the geodesic U e^{tX}):
+
+  d L  lambda_hor  Ric_M^hor  3|A_X|^2  HessPsi   c0     beta_q = c0/|lambda|
+  3 3   -11.000     1.335      2.712    -0.117   3.930   0.357
+  3 5   -11.618     1.333      3.115    -0.247   4.202   0.362
+  4 3   -11.000     1.495      1.886    -0.050   3.331   0.303
+  4 5   -11.618     1.499      1.959    -0.078   3.381   0.291
+
+The FP operator has gap 2 (L=3), 0.764 (L=5), so all beta-independent terms are controlled by exponentially
+decaying Green functions and c0 is volume-stable. Conclusion: CD(0,inf) on the orbit space fails for
+beta > ~0.29 (d=4); the quotient improves the BE threshold by a factor ~1.7, while the scaling window is
+beta ~ 2.3. Status: identity OT-2a proved; numbers OT-2b unreviewed (independent code check wanted).
+
+Heuristic OT-2H (Hamiltonian/Mondal version). For H = (g^2/2)(-Delta_B) + (2/g^2) S with ground state
+Psi_0 = e^{-V/2}, at a maximum x* of V: Delta V(x*) = (4/g^2) E_0 - (8/g^4) S(x*). If S(x*) >= c n with c
+independent of g (n = number of links; E_0 = O(n)), Ric_scal + Delta V < 0 at x* for small g, so the
+pointwise orbit-space BE condition fails at weak coupling: the lattice orbit-space Ricci is O(1) per
+direction, Hess V is O(1/g^2). The hypothesis S(x*) >= c n is not proved.
+
+## OT-3. Lipschitz transport = multiscale Bakry–Émery; perturbative blindness
+
+Lemma OT-3a (standard). If mu = T_# gamma, gamma has Poincaré constant C_gamma and T is L-Lipschitz
+(link-wise metric), then mu has Poincaré constant <= L^2 C_gamma; with the local Langevin generator and
+Davies–Gaffney bounds this gives exponential clustering at rate ~ 1/sqrt(L^2 C_gamma) (lattice units).
+A uniform such T from a massive Gaussian is impossible for 4D U(1) at weak coupling (power-law photon
+correlations), so the statement passes the abelian filter; it is stronger than BP.
+
+Lemma OT-3b (perturbative blindness). In Lie-algebra coordinates around the vacuum with any linear gauge
+fixing, write mu = e^{-W} gamma_m with gamma_m the Gaussian of covariance (beta(-Delta_gf + m^2))^{-1}.
+Then Hess W(0) = -beta m^2 Id < 0 for every m > 0, so W is not convex and Caffarelli's contraction
+theorem never applies with a massive reference; with m = 0 it yields no gap. Heat-flow/Brownian/
+Polchinski maps (Kim–Milman, Mikulincer–Shenfeld 2201.01382, Shenfeld 2205.01642, Bauerschmidt–Bodineau)
+bound Lip(T) by exp(-int lambda_t dt), lambda_t a Hessian lower bound of the renormalised potential;
+any mass must come from scales >= xi where the effective theory is strongly coupled: this is Hypothesis SC
+/ SQ-T1. No new mechanism.
+
+## OT-4. Discrete entropic/Ollivier curvature of block dynamics
+
+Positive Ollivier curvature of the physical-block heat-bath = W_1 contraction of one block update = a
+Dobrushin-type uniqueness condition at scale ell; it implies BP and is strictly stronger. Known
+Erbar–Maas curvature bounds for interacting systems (Erbar–Henderson–Menz–Tetali 1602.05414) are in the
+weak-interaction regime. Same target as SC; fails for U(1) (Coulomb correlations), as it should.
+
+Verdict: OT does not bypass BP/QM-10. Route closed unless T2F-I2 is reformulated as a Lipschitz bound of
+the RG map.
