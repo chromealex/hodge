@@ -15344,3 +15344,41 @@ link per sweep, enters the linear regime within T(E, N_c) sweeps without the reg
 the chromatic sweep gives the spatial part.) Proof route: RDH-1 + RDH-2 + classification of coordinatewise-optimal critical points of the
 twisted lattice Wilson action below energy E (only twist eaters at zero energy; lattice instanton saddles must be shown non-minimal, as the
 numerics indicate) + a Łojasiewicz inequality on the compact finite-volume quotient, localised by finite speed.
+
+---
+
+## RDH-5, RDH-6: low-action critical points of the twisted Wilson action (thread: YM optimal transport)
+
+Status: numerics + explicit formula; PROOF REVIEW OPEN. Files: yang-mills/OT-LIPSCHITZ-TRANSPORT.md §11,
+tools/ot/critpts.py, tools/ot/abelian_flux.py.
+
+Setting: SU(2) Wilson action S = Σ_p (1 − ε_p Re P_p) (quaternion real part = ½ tr), slab Z_M² × T_N², N odd,
+ε_p = −1 on all torus plaquettes ('t Hooft flux).
+
+**Level 0.** Zero-action configurations: torus links anticommute (unique orbit iσ₁, iσ₂), R²-holonomies central;
+4 isolated gauge orbits, nondegenerate (H¹ of a nontrivial rank-1 local system on T² vanishes; no torons).
+
+**RDH-5 (abelian smeared flux).** Let A_θ: torus links e^{iσ₃a} with raw plaquette angle ψ = π(N²+1)/N²
+(so ε_p P_p = e^{iσ₃π/N²} uniformly; the flux π realises the twist abelianly), R²-links e^{iσ₃θ/M}.
+A_θ is critical with S = M²N²(1 − cos(π/N²)). In the left-trivialised Hessian the charged (charge-2) sector
+separates and its lowest eigenvalue is
+  λ_min(θ) = λ_LLL(N) + min_{k∈Z} Σ_{μ=0,1} 2(1 − cos((2θ + 2πk)/M)),
+λ_LLL(N) = −0.7496, −0.2588, −0.1302, −0.0783 for N = 3, 5, 7, 9 (→ −2π/N²).
+(i) θ = 0: index 2 for all M (Nielsen–Olesen; matches Atiyah–Bott index for U(2) degree 1 on T²).
+(ii) θ = π/2 maximises the KK term, 4(1 − cos(π/M)); if this exceeds |λ_LLL(N)| then A_θ is a local minimum
+modulo gauge and flat holonomy moduli (numerically: action constant along moduli, quadratic growth elsewhere).
+Threshold M_c(N): 5, 8, 12, 15 for N = 3, 5, 7, 9; M_c ≈ √π N.
+Checks: dense Hessian, N = 3: M = 2, 3, 4 no negative eigenvalues; M = 6: λ_min = −0.21372 (formula −0.2137);
+M = 1: index 2 for N = 3, 5, 7, 9. Newton search from cooled random starts (M = 2, N = 3) converges to points on
+this family (index 0, same S = 2.1711, nontrivial Polyakov loops).
+To prove: the charged-sector decoupling and the formula (separation of variables in x0, x1; the 2D lattice
+W-operator spectrum); λ_LLL(N) < 0 for all odd N with λ_LLL ~ −2π/N².
+
+Consequence: "no metastable states except the vacuum" (RDH-3′) is FALSE on short slabs M ≤ M_c(N); the
+counterexamples are global (action ∝ M², stabilised by non-local Polyakov loops). On Z² × T_N² and for M > M_c(N)
+the homogeneous abelian state is a saddle for every holonomy. Corrected target:
+
+**RDH-6 (open).** On Z² × T_N² (or M > M_c(N)), finite-action local excitations of the twist-eater vacuum have no
+stable critical points below E₀(N); in particular abelian flux domains of size R (stable in the bulk for R ≲ N by
+finite-size gap) collapse through their walls. Evidence: 86/86 zero-T healings from random starts, blob healing
+at M = 12.
