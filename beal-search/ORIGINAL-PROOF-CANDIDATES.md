@@ -3430,3 +3430,20 @@ At p215359 and239713, exact complete 33-bit Kummer profile census leaves only t=
 
 ## AR141 — Completed third layer and finite fifth-layer target
 Both AR140 exact audits PASS, all66 ideals principal; B⊂M4 and only P disk at980893 now certified. AR123 class quotient cancelled, no parity. Standalone C++ scan to30m gives21 split primes, three depth>=5; 9082261 rejected H6=0. At15540823 and20789407 exact full profiles leave only P, v11(J order)=5, nonzero weight6 vectors (10,2,10),(2,7,2). If either new 33-ideal exact audit succeeds, B⊂M5=11J(E), hence zero mod11 difference image and index divisible by11^k. This is not B=0; quotient by11 need not be trace difference. Actual finite C++ runs PASS, new audits pending. No new point cap or rank, no novelty claim. See PROOF-AR141.md.
+
+## AR-Q11S — x^3+y^11=2^n unconditional modulo one class-group certificate (Stoll 3-adic method, R1–R3 closed), 2026-12-10
+
+**Status: DERIVED; not yet reviewed.** Full text: beal-search/dyadic3q/q11/stoll2/STOLL-RIGOR.md; scripts lat3.py, r2check.py (+txt), rigor/.
+
+Statement. Assuming the class group / S-units of L=Q(zeta3,2^(1/11)) computed by bnfinit are correct (GRH; bnfcertify running),
+every rational point of C: x^3+y^11=2 maps into the saturation of Gamma=<P0-inf, D-4inf>, hence A^3+B^11=2^r has no coprime solutions
+with |A|,|B|>1 (with the reviewer-checked 2-adic Chabauty chab11.py).
+
+Correction. The earlier "Step 2 done numerically" used a lattice Lambda' of index 3 in log J(K_v): the old rho was nonzero on
+J(K_v)[phi] (computed exactly, rigor/tors.py, rhotors.py) and the generators reached 11 of 12 dimensions. Fixed by a point over the
+totally ramified cubic K_v(2^(1/3)) with v(y)=1/6 whose log is a tiny integral around (0,-2^(1/3)) (div y kills the base point).
+With 83 generators: 12/12, ker rho = torsion exactly, Lambda exact by Nakayama. Condition 2 proved for ALL of C(Q3) by three regions:
+z in 3Z3 (Kummer class constant = delta(W1-inf), outside im sigma), z in -1+3Z3 and near infinity (leading-term lemma: level 2k-1,
+class of phi*beta outside rho(im sigma); higher terms in phi^(2k) Lambda since Lambda contains 3^2 Z^20). A priori coefficient bound
+v(c_n) >= 1+(n+3i-29)/22 for the T-series via omega=(3/11)y^(i-10)z^(2-j)dz; Hensel uniqueness on the disc. Old 88-point sample
+rerun with the corrected lattice: identical verdicts (cond3.txt).

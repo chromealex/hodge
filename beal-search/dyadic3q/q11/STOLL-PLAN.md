@@ -52,3 +52,8 @@ Step 2 (open, main work): condition 2 for discs with class in pi(Gamma): need th
   TODO R2: local constancy radii (Cor 3.2 / Lemma 3.7 for phi) to pass from samples to all of C(Q3), incl. neighbourhoods
            of inf and P0 (linear term of log at inf/P0 decides level-(2k-1) class);
   TODO R3: exactness of Lambda (index 3^8..3^9 vs precision 3^37) and of rho.
+
+## 2026-12-10 evening: R1-R3 closed, see stoll2/STOLL-RIGOR.md
+- The "Step 2 done numerically" lattice was incomplete (index 3; rho nonzero on J(K_v)[phi]). Fixed with a 12th generator over K_v(2^(1/3)).
+- Condition 2 now proved for all of C(Q3) (regions z in 3Z3, z in -1+3Z3, near infinity; no sampling needed).
+- Only remaining dependency: Cl(L), L = Q(zeta3, 2^(1/11)) (degree 22), currently under GRH; bnfcertify on the Mac.

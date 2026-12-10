@@ -1,0 +1,7 @@
+3^8*Bm^-1 integral ?: False
+Region B (P0):  beta in Lambda: False   phi*beta in Lambda: True
+   class of phi*beta in Lambda/phi: (0, 0, 0, 0, 0, 1, 0, 0, 0, 1)  zero? False   in rho(ImS)? False   in rho(piGamma)? False
+Region C (inf):  beta in Lambda: False   phi*beta in Lambda: True
+   class of phi*beta in Lambda/phi: (0, 0, 0, 0, 0, 0, 0, 0, 0, 2)  zero? False   in rho(ImS)? False   in rho(piGamma)? False
+Region A: delta(W1-inf) in ImS? False   in My: True
+dim piGamma 2  dim ImS 4
