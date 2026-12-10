@@ -8811,3 +8811,188 @@ Date 2026-12-10. Full text: STOCHASTIC-QUANTIZATION-PROOFS.md (EN), route and nu
 - Numerics (evidence): SD-projected Wilson coupling of APE+double-link blocked SU(2) links on 32^4, beta 2.2–2.5, b = 2,4,8: approximate collapse in ell·sqrt(sigma); beta_eff = 0.165 at ell·sqrt(sigma) ≈ 3.75; 1/3 crossed at ≈ 2.8, 1/12 extrapolated at ≈ 4.7.
 
 Prior art: SZZ (2204.12737, 2401.13299), Cao–Nissim–Sheffield (2509.04688), Nissim (2510.22788), Piazza–Shen (2610.35286), Bauerschmidt–Bodineau (1907.12308), Otto–Reznikoff, GOVW. SQ-3a is folklore-level; the explicit SU(2) bare window SQ-3b and the heat-bath form of SQ-5 were not found stated in this form (search 2026-12-10). No novelty claimed for SQ-1, SQ-2.
+
+---
+
+# QM-24 — strict low-band energy fraction for Wilson star defects
+
+Baseline b4f4ebb0fbaf4f5a840a5ddffaa18b111cd38e49, 2026-12-10. Follow QM-23, section 4. We obtain the previously missing uniform strict relative energy margin for its specific star family, on an actual Wilson single-link heat-bath spectral band. This does not concern the physical transfer Hamiltonian, all bad exteriors, or the physical-size block energy in QM-8.
+
+## 1. Statement
+
+On a periodic four-dimensional lattice of side N>=7 let h_t=I-E_t be the single-link heat-bath projections in the original finite Wilson measure and H=sum_t h_t. Use the six witness corners W_t, events J_t, p=(1+exp(2 beta))^-1, C_6(p), and D_star=sum_t 1_{J_t}h_t of QM-23. For f in L2, put h=<f,Hf>, J=sum_t sum_{e in W_t}||h_e h_t f||^2, d=6h-J. Then
+    <f,H^2 f> >= 19h-36d.                                      (1)
+For any f in spectral band [0,L] of H, with 0<=L<19, this yields
+    J <= [6-(19-L)/36]h,
+    <f,D_star f> <= [p^3+sqrt(C_6(p)[6-(19-L)/36])]^2 h.       (2)
+In particular L=1 and beta>=3 imply D_star <= 0.94 H as a quadratic-form comparison on the band. The coefficient from (2) tends to 11/12 for L=1 as beta tends to infinity, uniformly in volume. All statements restrict to the gauge-invariant space; no translation-invariance of f is assumed.
+
+## 2. Local excitation alignment and its propagation
+
+Let g_t=h_t f. Then sum_t||g_t||^2=h. For each orientation nu identify the remaining three axes with E_1,E_2,E_3. The witness displacements V consist of the six ordered roots E_i-E_j (i!=j). Let V_r be the integer triples with coordinate sum zero and max absolute coordinate r, embedded in those transverse axes. The graph distance from zero in V is exactly max absolute coordinate: a step transfers one unit from a negative to a positive coordinate, and the total positive mass equals the max absolute coordinate for a triple of sum zero. Thus every v in V_r has a word of length r in V. There are exactly 6r such triples for r>=1: the integer boundary of the hexagon, or the difference of the counts 1+3r(r+1) and 1+3(r-1)r. For r=1,2,3 all 36 displacements are distinct mod N, nonzero, and none is a transverse nearest-neighbour displacement, because they have coordinate sum zero mod N. Hence t and t+v share no plaquette, and their projections commute. These claims hold for N>=7.
+
+For commuting projections, Re<g_t,g_e>=||h_e h_t f||^2>=0. Since the witness graph is symmetric and 6-regular,
+    sum_t sum_{v in V} ||g_t-g_{t+v}||^2 = 12h-2J=2d.           (3)
+Each sum over t includes all orientations with the appropriate embedded displacement.
+
+For a fixed orientation and displacement v in V_r choose a path of r steps a_1,...,a_r in V. Telescoping and Cauchy-Schwarz, then summing over all central links of this orientation and translating the summation index at each intermediate step, give
+    sum_t ||g_t-g_{t+v}||^2 <= r sum_{j=1}^r sum_t ||g_t-g_{t+a_j}||^2.
+Choose a path for every v in V_r. Average the path family over all six permutations of the three transverse coordinates: each permuted family still covers V_r exactly, and the permutation group acts transitively on the six ordered root steps. Thus the average multiplicity of each root step is |V_r| r/6=r^2. The preceding inequality summed over v has the same left hand side for every permuted family. This averaging acts only on the list of paths, not on f or on the Wilson configuration. Sum also over orientations and use (3):
+    sum_t sum_{v in V_r} ||g_t-g_{t+v}||^2 <= 2 r^3 d.
+Summing r=1,2,3 bounds the total by 72d. The identity
+    2 Re<g_t,g_{t+v}>=||g_t||^2+||g_{t+v}||^2-||g_t-g_{t+v}||^2
+and translation of the index yield
+    sum_t sum_{v in V_1 union V_2 union V_3} Re<g_t,g_{t+v}>
+       >=36h-36d.                                             (4)
+
+## 3. Spectral budget
+
+Expand ||H f||^2=h+sum_{t!=e} Re<g_t,g_e>, with ordered pairs. A link belongs to six plaquettes and has at most 18 other links sharing a plaquette. For each such exceptional ordered pair use Re<g_t,g_e>>=-(||g_t||^2+||g_e||^2)/2. Their total is >=-18h by the symmetric degree bound. Every other pair commutes and contributes nonnegatively. The retained 36 directed displacements per link in (4) are nonexceptional and distinct. Dropping only the remaining nonnegative terms gives (1). No spatial covariance of the projection family, weak-field condition, or pre-existing spectral gap has been used.
+
+The spectral theorem gives ||H f||^2<=L h for f in [0,L]. Therefore d>=(19-L)h/36, which proves the first part of (2). The case h=0 is harmless since D_star<=H. Apply QM-23 (B) to obtain the second part. At L=1, J<=11h/2. For beta>=3, p<1/400 (exp(6)>399). C_6 is a polynomial with positive coefficients, and its value at 1/400 is less than 0.17 by direct rational arithmetic. Hence the coefficient is at most ((1/400)^3+sqrt(5.5*0.17))^2<0.94. Direct evaluation with the full polynomial at 1/400 gives 0.933296177637651. At p=0, C_6(0)=1/6 and the upper coefficient is 11/12. For a fixed sufficiently small L one can retain the sharper (2). This is an upper coefficient, not a claim that the actual defect energy ratio attains it.
+
+## 4. Significance and limits
+
+QM-23's requirement of J<6h by a uniform relative amount is now proved. For the explicit J_t family and the unscaled microscopic heat bath, a definite fraction of the energy of every low-band state is outside the indicated defects, independently of volume and beta>=3. Unlike a probability estimate or a norm-localization estimate, this is a genuine relative quadratic-form estimate of the type asked for in QM-23 section 4.
+
+It is not the QM-8 bound for the full weighted physical-size block D_bad: the current h_t are single-link projections and J_t cover only the explicitly constructed negative-corner star family, not all poorly conditioned fibres. Also 0.94 may be far too large for the finite-size threshold gamma(1-delta)^2>tau_n even if analogous block estimates were available. The mechanism behind (1) is bounded noncommutation degree and propagation of alignment on a triangular root lattice, independent of the gauge group. It supplies no intrinsically non-Abelian gap mechanism; it also applies to suitable Abelian controls. No good-fibre gap, scale-uniform BP, physical transfer bridge, IR, SSC or historical continuum gate is closed. Next target: a geometric classification of other obstructing exteriors and a defect-energy argument at the physical block scale, with a threshold-compatible margin, rather than equating microscopic heat-bath energy with physical mass.
+
+## 5. Prior art and diagnostics
+
+Projection anticommutator estimates, finite-size gap methods and bounded-degree locality are established. Related literature inspected in this turn: Lemm and Mozgunov, Spectral gaps of frustration-free spin systems with boundary, J. Math. Phys. 60 (2019), DOI 10.1063/1.5089773 (introduction excerpt); Anshu, Arad and Vidick, Simple proof of the detectability lemma and spectral gap amplification, Phys. Rev. B 93, 205142 (2016), DOI 10.1103/PhysRevB.93.205142 (publisher abstract). QM-7/8 already use projection anticommutator bookkeeping. The candidate technical increment is the alignment-propagation budget (1) for the precise six-corner witness graph and its application (2) to the QM-23 Wilson defect energy. No originality claim or independent proof verification; specialist prior-art audit remains open.
+
+Actually executed deterministic JS diagnostics (seed 20261210): 576 geometry checks for 36 retained offsets across four orientations and four lattice sizes; 240 root-ring vector path comparison checks for random and smooth vector fields; 200 finite two-dimensional projection family checks of (1) with at most one noncommuting adjacent pair and additional commuting identity/zero terms; one explicit constant check. 1017 total PASS. Worst observed vector-bound violation 0; evaluated coefficient 0.933296177637651. These are geometry and model controls, not Wilson Monte Carlo or independent proof certification. Full repository suite not run. Companion qm24-test.mjs reproduces the controls.
+
+
+---
+
+# LE-1/LE-2 — master loop equations vs the finite-cube criterion; rigorous Eguchi–Kawai reduction at strong coupling
+
+Baseline 36589a1, 2026-12-10. Route document: LOOP-EQUATIONS-ROUTE.md (RU). Normalization in this entry: SU(N), measure proportional to exp(N beta sum_p Re Tr Q_p) times Haar (as in Jafarov arXiv:1610.03821 and Shen–Zhu–Zhu arXiv:2204.12737). For SU(2) our branch's beta equals 4 times this beta. No continuum gate is affected.
+
+## LE-1 (negative, structural; not a no-go theorem for all methods)
+
+Every published uniqueness/decay result derived from master loop equations (Chatterjee 1502.07719, Jafarov 1610.03821, Basu–Ganguly 1608.04379, Shen–Zhu–Zhu 2204.12737, Cao–Nissim–Sheffield 2505.16585, Nissim 2510.22788, Lemoine 2606.28945) bounds the deformation (action-gradient) and splitting terms in absolute value by the diagonal Casimir term. This is a one-site comparison: for Shen–Zhu–Zhu it is literally Bakry–Emery Ric = N/2 versus |Hess S| <= 8 N beta (d-1), i.e. the case n=1 of (LBP_n) of QM-3, uniform in boundary conditions. The threshold beta < 1/(16(d-1)) is beta_ours < 1/12 for SU(2), d=4, against the scaling window beta_ours ~ 2.3. Loop equations are the identities mu(L F)=0 for the same reversible dynamics whose local cube gap is bounded by 8/n^2 on good boundaries in the iterated weak-coupling limit (QM-10); hence no argument that only uses loop equations as consequences of that dynamics can produce a larger local cube gap. The only non-Abelian terms (splittings) enter with both signs and are O(1/beta) at weak coupling. Status: analysis of proof mechanisms, not a theorem excluding every use of loop equations.
+
+## LE-2 Theorem (rigorous Eguchi–Kawai reduction at strong coupling)
+
+Let d >= 2, N >= 2 and let nu_N be the single-site Eguchi–Kawai law on SU(N)^d,
+    nu_N(dU) propto exp( N beta sum_{mu<nu} Re Tr(U_mu U_nu U_mu^* U_nu^*) ) prod_mu dU_mu.
+For a lattice loop sequence s=(l_1,...,l_k) in Z^d let w(l) be the word obtained by reading the oriented edges of l (U_mu for a step +e_mu, U_mu^* for -e_mu) and put
+    phi^EK_N(s) = E_{nu_N} prod_i ( Tr w(l_i) / N ).
+Let beta_1(d)>0 be the uniqueness radius of Jafarov's Lemma 9.2 for the large-N limiting SU(N) master loop equation, and suppose 0 <= beta < min( 1/(16(d-1)), beta_1(d) ) (assumption on Lemma 9.2 below). Then for every loop sequence s, phi^EK_N(s) -> f_0(s), the Jafarov/Shen–Zhu–Zhu large-N master field of SU(N) lattice Yang–Mills on Z^d. In particular single-site EK and the infinite lattice have the same planar Wilson loops in this regime.
+
+## Proof
+
+Step 1 (Poincare inequality). Use the bi-invariant metric |X|^2 = -Tr X^2 on su(N); Ric = (N/2)|X|^2 (this is Shen–Zhu–Zhu's constant (N+2)/2 - 1). Geodesics of the product metric through U are t -> (e^{t X_mu} U_mu)_mu. For one term g = Re Tr(U_mu U_nu U_mu^* U_nu^*) along such a curve, the second derivative is a sum over ordered pairs (i,j) of the four factors of traces Tr(A Y_i B Y_j C) with A,B,C unitary and Y in {±X_mu, ±X_nu}; |Tr(A Y B Z C)| <= |Y|_HS |Z|_HS. Hence |g''| <= (2|X_mu| + 2|X_nu|)^2 <= 8(|X_mu|^2+|X_nu|^2). Summing over mu<nu (each mu in d-1 pairs): |Hess S| <= 8 N beta (d-1) |X|^2. Bakry–Emery on the compact manifold SU(N)^d with potential -S gives the Poincare inequality with constant K = N(1/2 - 8 beta (d-1)) > 0.
+For F = Re or Im of Tr w / N with word length n and n_mu occurrences of letter mu, |dF(X)| <= (1/N) sum_occ |Tr(A X_mu B)| <= (1/sqrt N) sum_mu n_mu |X_mu|, so |grad F|^2 <= n^2/N and
+    Var_{nu_N}( Tr w / N ) <= 2 n^2 / ( N^2 (1/2 - 8 beta (d-1)) ).        (1)
+
+Step 2 (center symmetry). The map U_mu -> omega U_mu with omega = e^{2 pi i k/N} I preserves Haar measure and every plaquette term, independently for each mu. Hence E Tr w = 0 whenever the net exponent vector v(w) (number of U_mu minus number of U_mu^*) is not 0 mod N. For |w| < N this holds iff v(w) != 0, i.e. iff the lattice path read by w is not closed.
+
+Step 3 (Schwinger–Dyson identity). For each direction mu apply Haar integration by parts in U_mu to prod_i Tr w(l_i), with the orthonormal basis of su(N) and the identity sum_a (X^a)_{ij}(X^a)_{kl} = -(delta_il delta_jk - delta_ij delta_kl /N). Exactly as in Jafarov's derivation (Section 4 of 1610.03821), each occurrence of U_mu^{±1} gives: (a) the Casimir term; (b) for every other occurrence of U_mu^{±1} in the same word a splitting term (products of two traces) and in another word a merger term with coefficient 1/N^2; (c) for every nu != mu, the two staple insertions from the plaquette terms containing U_mu, with coefficient beta/2 and the signs of Jafarov's deformations/expansions; (d) the 1/N^2 trace-removal corrections. In Z^d the identity at a link e involves exactly the occurrences of e; the plaquettes containing e are exactly the 2(d-1) staples of (c), and the inserted staple word is the word of the deformed lattice loop. Summing the EK identity over mu therefore gives
+    (EK sum over mu) = (Jafarov's identity summed over all edges e and components, with E_{Z^d} replaced by E_{nu_N}) + R_N(s),
+where R_N(s) collects the splitting and merger terms between two occurrences of the same letter at DIFFERENT lattice edges. Splitting at different edges x != y produces a factor Tr a / N whose word a reads the lattice path from x to y, with v(a) = y - x != 0. Since E Tr a = 0 (Step 2, N > |s|) and every trace product is bounded by 1, each such term is bounded by sqrt(Var(Tr a / N)) = O(|s|/N) by (1). Merger terms carry 1/N^2. There are at most |s|^2 pairs, so |R_N(s)| <= C(beta,d) |s|^3 / N.
+
+Step 4 (limit). |phi^EK_N(s)| <= 1. By a diagonal argument over the countable set of loop sequences every subsequence has a further subsequence converging pointwise to some f with f(empty)=1, |f| <= 1. Passing to the limit in Step 3, f satisfies the large-N limiting master loop equation summed over all edges of all components (the 1/N^2 terms drop):
+    (sum_e m_e(s)) f(s) = sum_e [ splittings + (beta/2)(deformations + expansions) at e ],
+which is a convex combination, with weights m_e(s)/sum_e m_e(s), of the single-edge equations m_e f(s) = [ ... at e ].
+
+Step 5 (uniqueness). Assumption on Lemma 9.2: its contraction estimate bounds, for each fixed edge e and with a constant c < 1 independent of e, the right side of the single-edge equation divided by m_e, applied to the difference g of two candidate solutions, in the weighted norm used there. A convex combination of such maps has the same constant c, so the difference g of f and f_0 (f_0 also satisfies the summed equation) obeys ||g|| <= c ||g||, g = 0. Hence f = f_0 for every subsequential limit, which proves convergence of the whole sequence. QED, modulo the verification of the stated form of Lemma 9.2.
+
+## Limits
+
+Strong coupling only; no statement on the mass gap, the continuum, or fixed N. The twist is not needed in this regime; the same scheme should apply to TEK (twist phases enter as z^{projected area} and preserve every estimate since |z|=1), not written out. Breakdown of naive EK at weak coupling (Bhanot–Heller–Neuberger 1982) shows the regime restriction is essential for the untwisted model.
+
+## Prior art / review
+
+Eguchi–Kawai, PRL 48 (1982) 1063, give the heuristic loop-equation argument, valid under unbroken center symmetry and factorization; González-Arroyo–Okawa PRD 27 (1983) 2397 for TEK. Searches on 2026-12-10 (arXiv/web, abstracts) found no rigorous probabilistic statement; a 2026 Zenodo deposit by L. Eriksson on "all-coupling TEK ... Bakry–Emery large-N factorization" was seen only as a title listing and is unaudited, possibly overlapping. CANDIDATE / PRIOR ART OPEN; PROOF REVIEW OPEN (especially Step 3 bookkeeping and Step 5 form of Lemma 9.2). No numerical test was run.
+
+---
+
+# QM-25 — replicated non-Abelian boundary witnesses and directional block-energy budget
+
+Baseline 36589a12c60895f836dc459996e83418b9a6bb09, 2026-12-10. Return to QM-9's actual physical-size closed-cube block dynamics, rather than identify QM-24's microscopic energy with it. Improve the energy-defect estimate for a modified class of boundary events. No good-fibre gap or continuum gate is proved.
+
+## 1. Geometry and replicated witnesses
+
+Use QM-9's closed cubes with integer fine side b>=2 and stride b; periodic block index side M>=2n+1, n>=4. H=sum_x P_x, P_x=I-E_x. Noncommuting offsets are contained in the 80 nonzero offsets of infinity norm <=1. For a window R_w=w+[0,n-1]^4 use the lower normal face in direction 1, Y_w=w+{-1}x[0,n-1]^3, m=n^3. The fine coordinate normal to the window is -1 at the witness loops, as in QM-9. In each witness block place K=floor(b/2)^3 pairs of tangential plaquette loops in planes (2,3) and (2,4), with anchor tangential offsets in {0,2,...,2(floor(b/2)-1)}^3. Each pair has seven distinct links and two private opposite links. Different pairs have disjoint link sets, since their unit vertex boxes are disjoint. They are all exterior to the window, lie in the witness block, and are in the Markov blanket of the window (each tangential link has its normal-translated counterpart at coordinate zero).
+
+Use QM-9's conditional commutator anti-concentration with its C*=12 C0^(5/3), and set t=1/[4 sqrt(C*) (1+6 beta)]. Each individual pair's bad event (commutator chord norm <=t) has conditional probability <=1/16 given all links except its two private links. For any j distinct pairs, the conditional probability of their simultaneous bad events given the witness-block exterior is <=16^-j: sequentially condition on the complement of each private pair, using measurability of all the other events, and apply the tower property. No independence of the Wilson law is asserted. Define J_{w,y} to mean at least ceil(K/2) pairs in block y are bad. By the subset union bound
+    E_y J_{w,y} <= binom(K,ceil(K/2)) 16^-ceil(K/2) <= 2^-K = p_b.
+All J_{w,y} are exterior to the window union. Define J_w to mean at least ceil(m/2) of its m witness blocks have J_{w,y}=1. This differs from QM-9's single-pair per block event; it is not claimed to contain every bad event of QM-9 or QM-22. Its commutator threshold is 25 times QM-9's example threshold. On U(1) all commutators are trivial, so its good set is empty.
+
+## 2. Directional multiplicity estimate
+
+Use arbitrary nonnegative translated weights c(k) on [0,n-1]^4, s=sum c>0, W_w=sum_x c(x-w)P_x, D_bad=sum_w J_w W_w. Put
+    s_j=sum_{k:k_1=j} c(k), omega=max_j s_j/s.
+For x in R_w, y in Y_w can have infinity distance <=1 only if x_1-w_1=0. At most 3^3=27 choices of y are near x. Thus J_w <= (m/2-27)^-1 sum_{y far from x} J_{w,y}. As in QM-9, with h=<f,Hf> and S=sum_{w,x,y far} c(x-w)||P_y P_x f||^2, the conditional split through E_y and Minkowski give
+    <f,D_bad f> <= (sqrt(p_b m s h)+sqrt(S))^2/(m/2-27).          (1)
+For clarity, ||J_{w,y} E_y P_x f||^2<=p_b||P_x f||^2 and the other summand is bounded by ||P_y P_x f||. The event commutes with P_x because it is exterior to x, and far P_x,P_y commute.
+
+Fix an ordered pair (x,y). Its contribution can occur only when x_1-y_1 modulo M lies in {1,...,n}, with unique k_1=x_1-y_1-1 in [0,n-1]. Sum of its weights over windows is at most s_{k_1}<=omega s: possible k=x-w are a subset of that layer, and each occurs only once. The reverse directed pair cannot occur, since M>=2n+1 and the reversed normal offset is not in {1,...,n}. Because far pairs commute, ||P_y P_x f||^2=||P_x P_y f||^2. The selected directed pairs thus account for at most half the full ordered commuting-pair sum, before multiplication by the weight bound. Expand H^2, subtract H, and bound each potentially negative ordered pair via Re<P_x f,P_y f>>=-(||P_x f||^2+||P_y f||^2)/2. The exceptional graph has degree at most 80, so the full far ordered sum is <=<f,(H^2+79H)f>. This proves
+    S <= (omega s/2) <f,(H^2+79H)f>.                           (2)
+In particular on spectral band [0,L] of H, (1)-(2) imply the QM-8 weighted relative-energy bound for this explicit J_w:
+    <f,D_bad f> <= delta s h,
+    delta=min(1,(sqrt(p_b n^3)+sqrt(omega (L+79)/2))^2/(n^3/2-27)).  (3)
+No spatial covariance of f or prior global gap is assumed. The estimate holds on the invariant observable space. The improvement over QM-9 is the normal-slice weight and directed-pair factor 1/2, in addition to the smaller near count. For weights with omega=O(1/n) and p_b=o(n^-4), the coefficient is O(n^-4) for fixed L; at fixed n and b->infinity, p_b tends to zero. Do not equate the uniform weight illustration with the optimized QM-7 weights or their finite-size threshold.
+
+## 3. Numerical constants and limits
+
+For n=50, L=1, uniform weights omega=1/50, b=6 gives K=27 and p_b<=2^-27. Formula (3) yields delta<=0.000013694281145 (rounded upwards), with limiting upper coefficient 0.000012805531990 as b grows. QM-9's old example n=50, p=10^-4, alpha=1/2 gives 0.002495122609 before upward rounding. The approximately 182-fold comparison involves DIFFERENT bad events and uniform weights in the new example, not a same-event operator domination. For general weights use actual omega and compute the corresponding QM-7 threshold. The same-event geometric refinement alone also applies to QM-9's original single-pair events with p_b replaced by p=10^-4. The stronger witness field improves control of widespread small commutators, not all badly conditioned fibres.
+
+The estimates remain valid at fixed physical block size along the Wilson cutoff trajectory b=ell/a. A uniform conditional gap on the new good set, at the relevant cutoff trajectory, exceeding tau_n/(1-delta)^2, remains OPEN. Replication of microscopic witnesses is still a UV condition; QM-10's ordered-limit Gaussian obstruction can be extended to these disjoint pairs by assigning private links rotations of order beta^-1/2 at fixed b. There is no assertion of a physical-scale coercivity estimate or a continuum gate closure. The block result is a stronger version of a previously available energy-defect route, not a new bridge to the physical Hamiltonian.
+
+## 4. Prior art and checks
+
+Lemm and Xiang, Quantitatively improved finite-size criteria for spectral gaps, arXiv:2112.07756 (abstract inspected); Hartarsky, Bisection for kinetically constrained models revisited, ECP 26 (2021), DOI 10.1214/21-ECP434 (abstract indexed). Weighted windows, conditional subset bounds and projection anticommutator budgets are standard or inherited. Candidate incremental result is the directional multiplicity refinement of QM-9 and the replicated actual boundary geometry; no priority or independent correctness claim. Specialist novelty review remains open.
+
+Executed deterministic JS controls: 14,560 witness-link incidence checks across b=2,...,16; 753,520 ordered weight-incidence enumerations for n=2,...,6 on side 2n+1 with uniform and product weights; 26,864 accumulated offset-weight and reverse-direction checks; 512 binomial checks. All 795,456 passed, plus evaluation of the constants above. An initial JS parse error (negative exponent parentheses) was corrected before the successful run. These are geometry/combinatorics diagnostics, not Wilson simulations or independent proof verification. No full repository suite run. qm25-test.mjs reproduces the controls.
+
+
+---
+
+# QM-26 — surface-budget local Wilson gap and sharp raw separator obstruction
+
+Baseline 7b678222e128f1ae9fa2a8e9c8d39d735bdb7831, 2026-12-10; mathematical predecessor QM-25 at 54607b91. Directly address the local conditional block gap. Obtain a finite-cutoff lower bound depending on interface rather than volume and prove that the raw no-overlap cross-ratio is exactly maximal even for good outer boundaries. Neither is a uniform weak-coupling gap theorem.
+
+## 1. Sharp cross-ratio angle comparison
+
+Let a strictly positive continuous density K(x,y) on a product of compact spaces with full-support probability reference measures define a joint law after normalization. Define Delta as the supremum of the absolute log cross-ratio K(x,y)K(x',y')/[K(x,y')K(x',y)]. This includes integrated-overlap densities of QM-15 at finite cutoff. The maximal correlation rho between the two variable groups obeys
+    rho <= tanh(Delta/4).
+To see this, compare any two conditional x-laws given y,y'. Their likelihood ratio has infimum a and supremum b with a<=1<=b and b/a<=exp(Delta). Its expectation under the denominator law is one. Convexity of the positive part bounds total variation by (1-a)(b-1)/(b-a), with the constant-ratio case handled separately. Maximizing over a,b with fixed upper ratio R gives (sqrt(R)-1)/(sqrt(R)+1), attained at a=1/sqrt(R), b=sqrt(R). Thus either direction's conditional expectation contracts the oscillation of bounded real functions by q=tanh(Delta/4). Let T be conditional expectation from x-functions to y-functions and T* its adjoint in the marginal L2 spaces. T*T contracts oscillation by q^2. The kernels with respect to marginal laws are continuous and bounded, hence T is Hilbert-Schmidt and T*T compact. Each eigenfunction with nonzero eigenvalue has a continuous bounded representative. On the centered subspace a nonzero such eigenfunction has positive oscillation, so its eigenvalue is <=q^2. The real centered operator norm follows by the compact spectral theorem, also giving the complex norm by complexification. Therefore rho<=q. This is the classical Birkhoff/Dobrushin contraction mechanism, not a novelty claim. A two-spin law proportional to exp(t xy), x,y in {-1,1}, saturates rho=tanh(t), Delta=4t for t>=0.
+
+For the two conditional heat-bath projections, the angle identity of QM-15 yields gap >=1-rho (also when a centered wing is trivial). In particular
+    gamma_pair >= 2/(1+exp(Delta/2)).
+This strengthens the exp(-Delta) minorization lower in QM-15; it applies to the actual positive marginal kernel with arbitrary fixed exterior, but still requires bounding Delta.
+
+## 2. Wilson rectangular ownership and balanced surface budget
+
+Fix a nonwrapping window Q=[0,nb]^4 of fine vertices, integer b>=2, n>=2, on a periodic fine lattice of side >=(2n+1)b. The conditional law of the free links with both endpoints in Q is the finite Wilson law with all others frozen. For the n^4 original closed cube updates B_k, assign every free positive link with base x to the unique cell k_i=min(n-1,floor(x_i/b)). The assigned core C_k is a subset of B_k; the cores partition all free links. For any f the conditional variance energy of B_k is >= that of C_k by nested conditional expectation ranges. It is enough to bound the unweighted core-update gap.
+
+Take a node of consecutive cells forming a rectangular box with side counts l=(l_1,...,l_4). Split it into two disjoint unions of cores by cutting a longest coordinate i into floor(l_i/2) and ceil(l_i/2) parts. Freeze every free link outside this node. A plaquette involving links in both children must have its plane contain i and its base coordinate in direction i equal the cutting coordinate minus one; each of its other base coordinates lies in the node's transverse base range. Indeed the only distinct positive-link bases of a plaquette are x, x+e_j, x+e_k. To involve both sides requires the two adjacent base coordinates across the cut, and a base on the right has the same transverse coordinates as the plaquette base. The transverse base range has at most b*l_j+1 sites. Thus the number of crossing terms is bounded by
+    K(l,i)=3 product_(j!=i)(b*l_j+1).
+This remains true for nodes touching the outer face and terms involving frozen variables. Each crossing term has real trace in [-1,1] and contributes at most 4 beta to the absolute log cross-ratio. Terms touching only one child cancel. Consequently the two-child angle lemma proves a conditional gap >=1-tanh(beta K(l,i))>=exp(-2 beta K(l,i)), uniform in EVERY exterior, good or bad.
+
+Iterate conditional variance inequalities through the disjoint binary tree and use the tower property. A leaf is a single core, with coefficient one. With cost C(l)=0 for unit sides and otherwise
+    C(l)=K(l,i)+max(C(l_left),C(l_right)),
+the product of inverse local margins on any root-to-leaf path is at most exp(2 beta C(l)). Since every core leaf occurs once,
+    Var_Q f <= exp(2 beta C(n,n,n,n)) sum_k E Var_Ck f
+             <= exp(2 beta C(n,n,n,n)) sum_k E Var_Bk f.
+Hence the actual conditional block gap satisfies gamma_Q>=exp(-2 beta C(n,n,n,n)) for all exterior data. This includes gauge-invariant restrictions. For n a power of two, after each cycle of four longest-side cuts the largest side halves. At a cycle of side q>=2, at most four cuts each cost <=3(bq+1)^3. Since b>=2, bq+1<=5bq/4 and summing the geometric series gives C<=12(5/4)^3(8/7)(nb)^3<27(nb)^3. Thus gamma_Q>=exp(-54 beta (nb)^3). This is an interface-order exponent, not a cutoff-uniform lower. The exact recursion works at any n; n=50,b=6 gives C=177381324 for the displayed upper cost. The bound is intentionally conservative and far below QM-8's threshold.
+
+## 3. Exact obstruction to improving the unintegrated cross-ratio
+
+For the root Q, split the cores by an interior plane x_i=c, c an integer multiple of b, 0<c<nb. Every crossing plaquette is wholly inside Q: a plaquette not wholly inside the rectangular vertex box contains at most one free link. For each of the three transverse directions j, crossing plaquettes have base x_i=c-1, x_j in [0,nb-1], and the two other coordinates in [0,nb]. Thus their exact count is K_exact=3nb(nb+1)^2. Each has three positive-oriented underlying links owned by the left child and one by the right (orientation inverses do not change a central sign). Choose x and x' to set all left links to +1 and -1 respectively; similarly y and y' on the right. Every crossing plaquette then has trace equal to the product of the two signs. Its log-weight mixed difference is exactly 4 beta. Noncrossing terms cancel, including those depending on the arbitrary fixed outer boundary. Therefore the raw joint density on the disjoint children satisfies EXACTLY
+    Delta_raw=4 beta K_exact=12 beta nb(nb+1)^2.
+This holds for every outer boundary including the QM-25 good event, at every finite beta, and the same supremum is approached on positive-measure neighborhoods by continuity. It is a statement on the raw wing density, not on its gauge quotient, a typical-field metric, or an integrated thick overlap. It does NOT upper-bound the actual conditional gap. The center-sign construction also works for U(1). It demonstrates that the improved sharp generic cross-ratio lemma cannot produce a cutoff-uniform margin on this unintegrated split by bounding Delta_raw more cleverly. At fixed physical block size b=ell/a and beta logarithmic, the exact Delta_raw diverges. Good microscopic noncommutativity on the external face cannot reduce this raw supremum.
+
+## 4. Decision and novelty audit
+
+The local finite-cutoff gap is quantitatively positive with an interface-order cost, but neither this fact nor the raw obstruction resolves the good-fibre gap at physical cutoff tuning. Stop optimizing the unintegrated worst-case cross-ratio. The next nonperturbative target must concern the kernel AFTER integrating a thick physical overlap, or the physical gauge-invariant low-band conditional correlation itself. A bound on the integrated mixed free energy of order one with adequate margin, or an all-function angle estimate bypassing that stronger requirement, would be relevant. No such estimate is proved. No BP, IR, SSC or continuum gate closed. This work does not claim massless Yang-Mills either.
+
+Prior art: the Birkhoff contraction theorem with tanh(Delta/4) is established (Eckstein, Hilbert's projective metric for functions of bounded growth and exponential convergence of Sinkhorn's algorithm, DOI 10.1007/s00440-025-01366-9, theorem 2.1 inspected); total variation contraction and conditional-expectation bisection are standard. The candidate technical contribution is their explicit interface-cost application to owned Wilson cores and the exact central-sign raw separator obstruction independent of exterior. Priority not established and no independent proof review.
+
+## 5. Diagnostics
+
+Executed deterministic JS controls: 300 random positive finite joint matrices (80 power iterations per matrix, each checking the tested correlation against the bound), 5400 conditional TV comparisons, 101 binary sharpness checks, 1948 recursive cut-count checks for n=2,...,5 and b=2,3, eight finite recursion checks, and 77 exact root count/parity checks for n=2,...,12 and b=2,...,8. All 7834 counted checks passed (300 matrix checks counted by model, not by power iteration). These are finite-model and geometry diagnostics, not independent analytic certification or Wilson Monte Carlo. Full repository suite not run. Companion qm26-test.mjs reproduces the controls.
