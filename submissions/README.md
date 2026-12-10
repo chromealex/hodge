@@ -14,7 +14,7 @@
 | 4 | Dwork + монoмиальные деформации четырёхмерных (paper) | manuscripta mathematica (Springer) | `manuscripta-dwork/` | 15 | подано, MAMA-S-26-00516 |
 | 5 | Шестимерные (paper4) | Experimental Mathematics (Taylor & Francis) | `expmath-sixfolds/` | 15 | подано, ID 266616738 |
 | 6 | K3 с автоморфизмом порядка 3, компонента M_{3,0}: Куга–Сатаке и Кимура (paper7) | **Rendiconti del Circolo Matematico di Palermo** (Springer; выбор пользователя — Comptes Rendus требует аффилиации с университетом/НИИ) | `rcmp-k3/` | 4 | готово, рецензент ОК — подаёт пользователь (журнал: не более 2 статей от автора в год) |
-| 7 | Дискриминанты структур Вейля на циклических накрытиях, нерасщеплённые вейлевы 6-мерные (paper8) | **Geometriae Dedicata** (Springer) | `geomded-weil/` | 7 | НЕ подавать до вердикта рецензента по AB6-013/AB6-014; дописать названия ссылок [Li], [Sage] |
+| 7 | Дискриминанты структур Вейля на циклических накрытиях, нерасщеплённые вейлевы 6-мерные (paper8) | **Geometriae Dedicata** (Springer) | `geomded-weil/` | 7 | готово, рецензент ОК (AB6-013) — подаёт пользователь |
 
 Почему не другие: CNTP (Communications in Number Theory and Physics) требует, чтобы статья сначала была на arXiv, поэтому пока не подходит.
 
