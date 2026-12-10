@@ -1,0 +1,3 @@
+self-dual: True  factor 1/68719476736
+leading coeff factored: (256*z - 1)*(512*z + 1)**2*(1024*z - 1)  at 1/512: -2
+B symmetric True  T^2 = True  omega(Tx,y)=-omega(x,Ty): True  charpoly (lambda**2 + 648)**2
