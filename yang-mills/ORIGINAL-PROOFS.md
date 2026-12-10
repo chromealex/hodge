@@ -8894,6 +8894,9 @@ Strong coupling only; no statement on the mass gap, the continuum, or fixed N. T
 ## Prior art / review
 
 Eguchi–Kawai, PRL 48 (1982) 1063, give the heuristic loop-equation argument, valid under unbroken center symmetry and factorization; González-Arroyo–Okawa PRD 27 (1983) 2397 for TEK. Searches on 2026-12-10 (arXiv/web, abstracts) found no rigorous probabilistic statement; a 2026 Zenodo deposit by L. Eriksson on "all-coupling TEK ... Bakry–Emery large-N factorization" was seen only as a title listing and is unaudited, possibly overlapping. CANDIDATE / PRIOR ART OPEN; PROOF REVIEW OPEN (especially Step 3 bookkeeping and Step 5 form of Lemma 9.2). No numerical test was run.
+
+---
+
 # QM-25 — replicated non-Abelian boundary witnesses and directional block-energy budget
 
 Baseline 36589a12c60895f836dc459996e83418b9a6bb09, 2026-12-10. Return to QM-9's actual physical-size closed-cube block dynamics, rather than identify QM-24's microscopic energy with it. Improve the energy-defect estimate for a modified class of boundary events. No good-fibre gap or continuum gate is proved.
