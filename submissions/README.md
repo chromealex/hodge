@@ -10,7 +10,7 @@
 |---|--------|--------|-------|------|
 | 1 | ψ=5/3: алгебраический цикл для атипичного класса (paper5) | The Ramanujan Journal (Springer) | `ramanujan-guillera/` | 8 |
 | 2 | CM в неподвижной точке, AESZ 258 (paper6) | Journal of Number Theory (Elsevier) | `jnt-cm/` | 10 |
-| 3 | x^3+y^5=2^n и x^3+y^7=2^n (Beal) | Acta Arithmetica (IMPAN) | `acta-beal/` | 8 |
+| 3 | x^3+y^5=2^n и x^3+y^7=2^n (Beal) — ЖДЁТ q=11, не подавать | Acta Arithmetica (IMPAN) | `acta-beal/` | 8 |
 | 4 | Dwork + монoмиальные деформации четырёхмерных (paper) | manuscripta mathematica (Springer) | `manuscripta-dwork/` | 15 |
 | 5 | Шестимерные (paper4) | Experimental Mathematics (Taylor & Francis) | `expmath-sixfolds/` | 15 |
 
@@ -20,7 +20,7 @@
 - Добавлены e-mail автора, MSC 2020, ключевые слова, раздел «Statements and Declarations» (Springer) / «Declarations».
 - paper5: аннотация сокращена до ≤250 слов (убрана фраза про Asai/DPVZ, в тексте она осталась).
 - Beal: формат Acta (12pt, ширина текста 13,5 см), библиография по алфавиту; убрана ссылка-заглушка «[check exact reference]» на Dahmen–Siksek (она не про сигнатуру (3,5,7)), вместо неё Chocian arXiv:2609.26996.
-- Упоминаний ИИ в текстах нет (по желанию автора) — см. раздел «Важно про ИИ» ниже.
+- По решению автора (2026-12-10) во все статьи добавлено раскрытие использования ИИ (Springer/Acta/T&F — абзац «Use of AI tools» в декларациях; JNT — отдельный раздел по форме Elsevier) и по фразе в каждое письмо.
 
 ## Общие шаги для каждого журнала
 1. Создать аккаунт в системе журнала (одна учётка Springer подходит для Ramanujan J и manuscripta; Elsevier — отдельная; Acta — EditFlow ef.msp.org; T&F — своя).
@@ -44,4 +44,4 @@
 - Taylor & Francis (Exp. Math.): тоже требует указывать использование генеративного ИИ.
 - Репозиторий github.com/chromealex/hodge, на который ссылаются все статьи, публичный; в истории коммитов есть подписи Claude (Co-Authored-By).
 
-Готовый абзац для раскрытия (если решите добавить), `letters/ai-disclosure.txt`.
+Раскрытие уже вставлено в PDF и письма. В формах журналов, где есть вопрос про ИИ, отвечать «да» и вставлять текст из `letters/ai-disclosure.txt`.

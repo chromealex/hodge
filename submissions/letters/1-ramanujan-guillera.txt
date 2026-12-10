@@ -8,6 +8,8 @@ The Almkvist-Guillera series for 1/pi^2 at z = 10^-6 corresponds to the rational
 
 I believe the paper fits the scope of the journal because it links Ramanujan-type series for 1/pi^2 to Hodge theory and algebraic cycles. All computations can be reproduced with the scripts in the public repository https://github.com/chromealex/hodge.
 
+An AI system (Claude, Anthropic) was used to assist with computations, literature searches, drafting and re-checking; this is declared in the manuscript, and I take full responsibility for its content.
+
 The manuscript has not been published and is not under consideration for publication elsewhere. Two related manuscripts on Hodge classes of monomial deformations of Fermat hypersurfaces (with different results) have been submitted to other journals.
 
 Sincerely,

@@ -8,6 +8,8 @@ The paper proves that A^3+B^5=2^n and A^3+B^7=2^n have no solutions in coprime i
 
 All computations (class groups, units, sieves, descents, Coleman integrals) can be reproduced with the PARI/GP and JavaScript scripts in the public repository https://github.com/chromealex/hodge, where independent re-implementations of the key steps are also provided.
 
+An AI system (Claude, Anthropic) was used to assist with computations, literature searches, drafting and re-checking; this is declared in the manuscript, and I take full responsibility for its content.
+
 The manuscript has not been published and is not under consideration for publication elsewhere.
 
 Sincerely,

@@ -8,6 +8,12 @@ STAT_SPRINGER = r"""
 \textbf{Funding.} No external funding was received for this work.\\
 \textbf{Data and code availability.} All scripts used for the computations are publicly available in the repository \url{https://github.com/chromealex/hodge}.
 """
+AI = r"""\textbf{Use of AI tools.} The computations, literature searches, parts of the text and independent re-checks of the proofs in this work were carried out with the assistance of an AI system (Claude, Anthropic). The scripts that reproduce all computations are publicly available in the repository cited above. The author takes full responsibility for the content of the manuscript.
+"""
+AI_ELS = r"""
+\section*{Declaration of generative AI and AI-assisted technologies in the research and writing process}
+\noindent During the preparation of this work the author used Claude (Anthropic) for computations, literature searches, drafting parts of the text and independent re-checks of the proofs. The scripts that reproduce all computations are publicly available in the repository cited above. The author takes full responsibility for the content of the publication.
+"""
 STAT_PLAIN = r"""
 \section*{Declarations}
 \noindent The author has no competing interests to declare. No external funding was received for this work.
@@ -26,7 +32,7 @@ P = {
    subs=[(" The Euler factors agree with the Asai structure conjectured by Demb\\'el\\'e--Panchishkin--Voight--Zudilin.", "")]),
  "jnt-cm": dict(src="paper6/cm-fixed-point.tex", out="cm-fixed-point-jnt",
    msc="14J32, 11G15, 14D07, 32G20",
-   kw="Calabi--Yau operators, complex multiplication, AESZ 258, Hodge conjecture, Schoen threefolds", stat=STAT_PLAIN),
+   kw="Calabi--Yau operators, complex multiplication, AESZ 258, Hodge conjecture, Schoen threefolds", stat=STAT_PLAIN, elsevier=True),
  "acta-beal": dict(src="BEAL", out="x3yq-2n-acta",
    msc="11D41, 11G30, 14G05",
    kw="generalized Fermat equation, Chabauty--Coleman method, descent, superelliptic curves", stat=STAT_PLAIN, acta=True),
@@ -42,7 +48,8 @@ def build(key, d):
     t = re.sub(r"\\date\{[^}]*\}", r"\\date{}", t, count=1) if "DRAFT" in t or r"\today" in t else t
     meta = "\\subjclass[2020]{%s}\n\\keywords{%s}\n" % (d["msc"], d["kw"])
     t = t.replace(r"\begin{document}", meta + r"\begin{document}", 1)
-    t = t.replace(r"\begin{thebibliography}", d["stat"] + "\n" + r"\begin{thebibliography}", 1)
+    stat = d["stat"] + (AI_ELS if d.get("elsevier") else "\n\\smallskip\n\\noindent " + AI)
+    t = t.replace(r"\begin{thebibliography}", stat + "\n" + r"\begin{thebibliography}", 1)
     if r"\usepackage{hyperref}" not in t and "hyperref" not in t:
         t = t.replace(r"\begin{document}", "\\usepackage[hidelinks]{hyperref}\n\\begin{document}",1)
     if d.get("acta"):

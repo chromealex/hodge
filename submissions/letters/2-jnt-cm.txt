@@ -8,6 +8,8 @@ The paper proves that if a fourth-order Calabi-Yau operator with irreducible rat
 
 The results concern complex multiplication, Euler factors and arithmetic of Calabi-Yau motives, and I believe they suit the journal. All computations can be reproduced with the scripts in the public repository https://github.com/chromealex/hodge.
 
+An AI system (Claude, Anthropic) was used to assist with computations, literature searches, drafting and re-checking; this is declared in the manuscript, and I take full responsibility for its content.
+
 The manuscript has not been published and is not under consideration for publication elsewhere.
 
 Sincerely,

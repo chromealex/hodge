@@ -8,6 +8,8 @@ For the sextic Dwork pencil, a two-parameter sextic family and two weighted Dwor
 
 All counts and cycle-class computations can be reproduced with the scripts in the public repository https://github.com/chromealex/hodge.
 
+An AI system (Claude, Anthropic) was used to assist with computations, literature searches, drafting and re-checking; this is declared in the manuscript, and I take full responsibility for its content.
+
 The manuscript has not been published and is not under consideration for publication elsewhere. A related manuscript on monomial deformations of Fermat sixfolds, which uses some of the same tools but proves different results, has been submitted to another journal.
 
 Sincerely,
