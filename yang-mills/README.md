@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-49-WILSON-ANGULAR-COMMUTATOR-UPDATE.md](QM-49-WILSON-ANGULAR-COMMUTATOR-UPDATE.md) constructs gauge-covariant conditional angular updates (Haar commutator or squared centralized QM-48 witness law), proves their exact vacuum marginal physical-form comparison and bounded acceleration to fixed physical time with uniform coefficient 1/2. Haar angular fibre gap 8/9; marginal kernel consists of constants at fixed cutoff, but no quantitative physical-scale marginal coercivity or continuum gate closure. 37822 controls PASS.
+
 [QM-48-WILSON-COMMUTATOR-ALL-SPIN-CONTRACTION.md](QM-48-WILSON-COMMUTATOR-ALL-SPIN-CONTRACTION.md) strengthens QM-9 to a two-center commutator moment bound in exact Wilson vacuum fibres, proving uniform absolute normalized-character loss delta_beta=1/[64 C2^2(1+6 beta)^2] across all nontrivial SU(2) irreps and exponential suppression of genuine disjoint-witness character products. Auxiliary central convolution contracts; no physical-transfer comparison or continuum gate closure. 121683 controls PASS.
 
 [QM-47-SPATIAL-STAPLE-VACUUM-COMPARISON.md](QM-47-SPATIAL-STAPLE-VACUUM-COMPARISON.md) uses the exact Wilson vacuum equation and common spherical caps on aligned staple exteriors to improve the one-sided physical energy comparison to exponent 2m beta/h0 for m plaquette-independent links. For h0=3.9, m<=5 and the inherited trajectory, translation-averaged fixed-energy-band conditional variances vanish by QM-39. Also applicable in Abelian form, not a collective gap or continuum gate closure. 21381 controls PASS.
