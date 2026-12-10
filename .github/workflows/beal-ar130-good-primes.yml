@@ -1,0 +1,29 @@
+name: Beal AR130 verified good-prime Kummer profiles
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar130-good-primes.yml'
+      - 'beal-search/ar130-good-primes.gp'
+      - 'beal-search/verifyAR130.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: node beal-search/verifyAR130.mjs
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Exact odd principal powers
+        run: |
+          set -euo pipefail
+          { cat beal-search/ar121-localization.gp beal-search/ar128-prime-audit.gp beal-search/ar130-good-primes.gp; printf '\nar130_run();\nquit();\n'; } | gp -f -q -s 256M -D parisizemax=3000000000 2>&1 | tee ar130-audit.log
+          grep -Fx AR130_ALL_COMPLETE ar130-audit.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar130-audit
+          path: ar130-audit.log
