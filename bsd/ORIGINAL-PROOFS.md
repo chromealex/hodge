@@ -5626,6 +5626,22 @@ Files: bsd/heat-bad17-analytic-product.py, bsd/heat-bad17-unit-places-check.mjs,
 
 ---
 
+## HEAT-053. Sign law Ṽ_q ≡ (q/17)·j_q: reality of Ṽ (proved), projection Lemma P (proved), one constant c_p per prime with sign (conditional), c_p = 1 open
+
+**Status:** two new proofs (Theorem A, Lemma P), one conditional theorem (Theorem B), census of c_p. The law for all p is NOT proved, and it cannot be with present tools: c_p = 1 for all p implies Sha(E34)[p] = 0 for all p ≥ 5. Unreviewed.
+
+**Origin:** [heat-sign-law/README.md](heat-sign-law/README.md); scripts heat-sign-law/lemmaP_check.py, cpcheck.py; census data heat-theta-derivative/pairsL.json, trowsL.json, jrowsL.json, batchL.log.
+
+- **Theorem A (proved, from Jaswal Lemmas 7.6–7.7, Cor. 7.8):** c(Ṽ_q) = Ṽ_q, so Ṽ_q ∈ F_p. In the chain B → B_1 → −B of the proof of Prop. 7.9, the factors are f_17 = (1+4i)/√17 · w̄/w = −1 and f_q = −1. Jaswal states only ±.
+- **Lemma P (proved via Jaswal Lemmas 7.3/7.4; 52 numerical checks to 1e−31):** π_q(Θ_{qℓ}) = (ℓ/17)·(ψ(λ_ℓ)σ_u⁻¹ − σ_ℓ)·Θ_q, u ≡ (x − B_Q y)⁻² mod q, α_{λ_ℓ} = x+iy. Key points: γ = γ_Qγ_q⁻¹ ∈ Γ(2) has j(γ,z_q) = α_{λ_ℓ}², hence (17q)² | γ_3 and γ_4 is a square mod 17; the terms with ℓ | k give (17/ℓ)θ_{a/ℓ}.
+- **Lemma T (claimed, verbatim extension):** Jaswal Thm 7.2(ii) and Lemma 7.5 hold for conductor qℓ: A_{qℓ} = Θ_{qℓ}Θ̄^ι_{qℓ}/(qℓ s_34). Proof unchanged with H | 17qℓ. Not written line by line; for the reviewer.
+- **Theorem B (conditional on Jaswal §§2–5, esp. Prop. 5.2, and Lemma T):** there is c_p ∈ F_p, independent of q, with Ṽ_q ≡ c_p·(q/17)·j_q for every admissible q. Also c_p² = 2C_{34,p}, and c_p = 0 ⇔ Sha[p] ≠ 0. Proof: by Lemma P the linear form of Θ_{qℓ} is ((ℓ/17)Ṽ_q, (q/17)Ṽ_ℓ). Its square is A_{qℓ} mod I³ (Lemma T + Theorem A). Prop. 5.2 makes it proportional to (j_q t_q + j_ℓ t_ℓ)². Proportional linear forms then give (q/17)Ṽ_q/j_q = (ℓ/17)Ṽ_ℓ/j_ℓ. The factor (q/17) is the crosswise (ℓ/17) of Lemma P.
+- **Consequence:** the sign law at one admissible q with j_q ≢ 0 gives it at all q for that p. Hence the HEAT-051 census proves the law for all q at every p ≤ 97, p ≠ 17, conditionally as in B.
+- **Census of c_p (one q per p):** p ≤ 97: c_p = +1 (HEAT-051, 312 rows). 101 ≤ p ≤ 199: run in progress; first 8 primes (101, 103, 107, 127, 131, 137, 139, 163) give c_p = +1 and Ṽ real.
+- **Open (C):** c_p = 1. It is equivalent to C_{34,p} = 1/2 plus a fixed sign (orientation of the basis P1, P2). For all p it implies Sha(E34)[p] = 0, which is open (the rank-2 barrier, HEAT-045/051). No global object reduces to c_p for every p.
+
+---
+
 ## ML-001. Missing lemma for rank 2: Kurihara–Tate identity KMT2 (and KMT1 for CM); gap in HEAT-048
 
 **Status:** conjecture with numerical evidence + conditional reduction (proof sketch, Lemma C′ unchecked) + error report on HEAT-048. Details: [missing-lemma/README.md](missing-lemma/README.md). Not externally verified.
