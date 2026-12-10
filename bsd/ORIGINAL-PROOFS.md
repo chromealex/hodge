@@ -6905,3 +6905,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-23 — rational localisation and exact two-point integral test
 
 **Status:** rational localisation nonzero at every good prime by the formal logarithm of a nontorsion rational point; Castella's conditional-on-hypotheses equivalence concerns finiteness, not triviality of primary Sha. Exact division-polynomial replay: two-point span surjects on the local completion at all 666 good primes 5–5000; individual failures at 13 and 109. Classical formal groups, division polynomials and published Kato-class theorem; specialised residue calculation novelty unverified. No new Sha closure. [Proof and handoff](theory-string-23-local-primitivity.md).
+
+
+---
+
+## BSD-STRING-24 — strict finite Selmer sequence and transcendental direction
+
+**Status:** exact independence of P,Q by full 2-descent; at primes with primitive local image, strict finite Selmer has exact quotient Sha[p^n] by a cyclic Kummer kernel of order p^n, without assuming Sha finite (applies to 666 certified primes). At every good prime the strict Mordell-Weil line has transcendental slope by the p-adic analytic subgroup theorem and CM conjugation. Thus fixed algebraic-coordinate combinations of the two Kummer classes cannot yield a nonzero strict class. Classical inputs and known logarithmic wedge line; specialized deductions novelty unverified. No new Sha closure or Kato nonvanishing. [Proof and handoff](theory-string-24-strict-selmer.md).
