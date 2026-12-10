@@ -1,0 +1,29 @@
+name: Beal AR134 unconditional generation bound limitation
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar134-bound.yml'
+      - 'beal-search/verifyAR134.mjs'
+      - 'beal-search/ar134-small-census.gp'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: node beal-search/verifyAR134.mjs
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Independent small norm census
+        run: |
+          set -euo pipefail
+          { cat beal-search/ar134-small-census.gp; printf '\nar134_small();\nquit();\n'; } | gp -f -q -s 256M -D parisizemax=3000000000 2>&1 | tee ar134-small.log
+          grep -Fx AR134_GP_SMALL_COMPLETE ar134-small.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar134-small
+          path: ar134-small.log
