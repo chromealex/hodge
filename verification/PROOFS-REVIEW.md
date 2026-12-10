@@ -10,9 +10,9 @@
 
 | Ветка | Файл | Проверенная версия |
 |---|---|---|
-| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
-| research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
-| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
+| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
+| research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | 37beaea (BSD-STRING-23..42 triage, p=61 tower queued for Mac); earlier 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
+| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
 | main (Ходж) | — | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
 
 ---
@@ -2153,6 +2153,12 @@ DC 30/30, FC 15/15).
 - **Содержательно.** Формула Ruggiero ⇔ δ < 1; проверка до 2³⁰ — скромная, Ruggiero проверял до 10⁷. Утверждение sup δ < 1 — открытая задача того же рода, что и сама гипотеза Коллатца, и статья это честно говорит. Вычеты — прямое следствие тождества и цепной дроби log₂6. Как заметка годится; как результат для журнала — слабо. Проверку несложно продолжить (например, до 2⁴⁰ на Mac).
 - Беглый поиск (arXiv 2501.04032 и др.): формулу с log₂6 никто не доказывал и не проверял дальше 10⁷.
 
+## Плановый проход 09:10 (2026-12-10): Beal ac8fdfe, BSD 37beaea, YM 66f5434 — триаж
+
+- **Beal AR93–AR111** (+100 строк). Все записи помечены самой веткой «PRIORITY UNRESOLVED» или «NO NEW UNCONDITIONAL EXCLUSION»: решёта и оценки ранга для кривой следа, конечные проверки при p = 67, 98473, 980893. Отдельно стоит AR99-RUN-01: Cl(F+) = 0 сертифицировано (CI), откуда 1 ≤ rank J(E) ≤ 7 и #T(Q) ≤ 1936 при условии AR95/97/98. Новых безусловных исключений нет. В очередь: AR97/98 (рефлексия, явная единица) и AR95, если ветка закроет ранг. Отдельно уже проверено: q = 11 (ac8e2e5, раздел выше).
+- **BSD-STRING-23..42** (+161 строка). Основное: исключительный простой 61 для E34 (μ = 0, λ = 4; структура Ш в циклотомической башне Z/61^{m+1} ⊕ Z/61^m), всё условно на CM main conjecture, Greenberg, Pottharst/Nekovář и Calonge Fabregat. Остальное — высотные аппроксимации и нормировки. Ветка сама отмечает пересечение с препринтом Wappler 2026. Пересчёт при p = 61 (mspadicinit) в облаке не идёт (известно с прошлых проходов) → только на Mac, в очередь.
+- **YM QM-21..46, PHYS-7..10, ENT-1..4** (+1796 строк). Модельные утверждения; у всех явно сказано, что они не о физическом переходном операторе. Выборочно проверил QM-42 §1: оценка −AΔ_j + B|X_i×X_j|² ≥ 2√(AB)|X_i| (двумерный осциллятор) и раскладка A = 1/4, B = 1/2 по шести упорядоченным парам дают K ≥ −½Δ + √2Σ|X_i| — ВЕРНО; это классический приём Саймона для x²y². LE/SQ проверены отдельно (b58147b). Продвижения к щели нет.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -2162,6 +2168,7 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-10 09:10 плановый: триаж Beal AR93–111 (всё unresolved), BSD-STRING-23..42 (p=61 условно), YM QM-21..46 (модельные; QM-42 §1 верно). Ошибок не найдено.
 - 2026-12-10: Collatz log6-note: δ-рекорды до 2³⁰ и вычеты mod 31/106 воспроизведены своим кодом; тождество классическое (Lagarias/Eliahou), новизна низкая.
 - 2026-12-10: Beal q=11 (ac8e2e5): условная Шабоути ВЕРНА (свой beal_q11_chabauty_check.py, 100 троек в диске v(T)≥1); добавлен диск P (r=1): 73 тройки → при rank=2 точки с T∈Z₂ только ∞, P. Решето s=1 и 3-спуск не пересчитаны.
 - 2026-12-10: paper6 902d0ee: исправления Steps 1, 5 ВЕРНЫ, Theorem C доказана; правки текста: подсчёт слоёв 2a+1−3 для dim V′ = 12 ровно, π¹_E в проекторе π_{V′}.
