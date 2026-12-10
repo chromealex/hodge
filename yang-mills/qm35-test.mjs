@@ -1,0 +1,10 @@
+// QM-35 midpoint-quadrature spectral controls, not certified enclosures.
+const rho=2-Math.sqrt(3),n=160,L=12,dx=L/n;
+function i0e(z){z=Math.abs(z);if(z<50){let t=1,s=1;for(let k=1;k<300;k++){t*=z*z/(4*k*k);s+=t;if(t<1e-16*s)break;}return Math.exp(-z)*s;}let s=1,t=1;for(let k=1;k<=12;k++){t*=((2*k-1)**2)/(8*z*k);s+=t;}return s/Math.sqrt(2*Math.PI*z);}
+function i1e(z){if(z<50){let t=z/2,s=t;for(let k=1;k<300;k++){t*=z*z/(4*k*(k+1));s+=t;if(t<1e-16*s)break;}return Math.exp(-z)*s;}let s=1,t=1;for(let k=1;k<=12;k++){t*=-(4-(2*k-1)**2)/(8*z*k);s+=t;}return s/Math.sqrt(2*Math.PI*z);}
+const xs=Array.from({length:n},(_,i)=>(i+.5)*dx);
+const limit=(x,y)=>Math.exp(-(x*x+y*y)/4)*(Math.exp(-((x-y)**2)/4)-Math.exp(-((x+y)**2)/4))/(2*Math.sqrt(Math.PI));
+function kern(b,x,y){const t=x/Math.sqrt(b),p=y/Math.sqrt(b);if(t>=Math.PI||p>=Math.PI)return 0;const z1=2*b*Math.abs(Math.cos((t-p)/2)),z2=2*b*Math.abs(Math.cos((t+p)/2));return Math.exp(b*(Math.cos(t)+Math.cos(p)-2)/2)*(Math.exp(z1-2*b)*i0e(z1)-Math.exp(z2-2*b)*i0e(z2))/(2*Math.PI*Math.sqrt(b)*i1e(b)**2);}
+function eig(A){const dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0),norm=a=>Math.sqrt(dot(a,a)),mul=a=>A.map(r=>dot(r,a));const out=[],vec=[];for(let j=0;j<3;j++){let v=xs.map(x=>Math.sin((j+1)*x)*Math.exp(-x*x/10));for(let it=0;it<100;it++){let u=mul(v);for(const q of vec){const c=dot(q,u);u=u.map((x,i)=>x-c*q[i]);}let z=norm(u);if(z<1e-16)throw Error("zero");v=u.map(x=>x/z);}let e=dot(v,mul(v));out.push(e);vec.push(v);}return out;}
+let rows=[];const A0=xs.map(x=>xs.map(y=>limit(x,y)*dx)),e0=eig(A0);if(Math.abs(e0[1]/e0[0]-rho*rho)>1e-9||Math.abs(e0[0]-rho**1.5)>1e-9)throw Error("limit eigen");let prev=Infinity;for(let b of [2,5,10,20,50,100,200,500,1000]){const A=xs.map(x=>xs.map(y=>kern(b,x,y)*dx));const e=eig(A);const hs=Math.sqrt(A.reduce((s,r,i)=>s+r.reduce((z,v,j)=>z+(v-A0[i][j])**2,0),0));if(hs>prev+1e-8)throw Error("convergence trend");prev=hs;rows.push({beta:b,ratio:e[1]/e[0],top:e[0],hs});}
+if(Math.abs(rows.at(-1).ratio-rho*rho)>.0001)throw Error("large beta ratio");console.log(JSON.stringify({status:"PASS",grid:n,limit:e0,ratio:rho*rho,gap:1-rho*rho,rows}));
