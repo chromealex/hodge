@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-50-WILSON-RANDOM-AXIS-COERCIVITY.md](QM-50-WILSON-RANDOM-AXIS-COERCIVITY.md) proves all-degree Haar random-axis coercivity through zonal Gram kernels, polynomial reference-axis dispersion for the Wilson deleted-target-coupling fibre, and an explicit positive finite-volume marginal angular gap via weighted comparison. The exp(-12 beta) and volume density-comparison losses make the bound physically degenerate; no continuum gate closure. 164577 controls PASS.
+
 [QM-49-WILSON-ANGULAR-COMMUTATOR-UPDATE.md](QM-49-WILSON-ANGULAR-COMMUTATOR-UPDATE.md) constructs gauge-covariant conditional angular updates (Haar commutator or squared centralized QM-48 witness law), proves their exact vacuum marginal physical-form comparison and bounded acceleration to fixed physical time with uniform coefficient 1/2. Haar angular fibre gap 8/9; marginal kernel consists of constants at fixed cutoff, but no quantitative physical-scale marginal coercivity or continuum gate closure. 37822 controls PASS.
 
 [QM-48-WILSON-COMMUTATOR-ALL-SPIN-CONTRACTION.md](QM-48-WILSON-COMMUTATOR-ALL-SPIN-CONTRACTION.md) strengthens QM-9 to a two-center commutator moment bound in exact Wilson vacuum fibres, proving uniform absolute normalized-character loss delta_beta=1/[64 C2^2(1+6 beta)^2] across all nontrivial SU(2) irreps and exponential suppression of genuine disjoint-witness character products. Auxiliary central convolution contracts; no physical-transfer comparison or continuum gate closure. 121683 controls PASS.
