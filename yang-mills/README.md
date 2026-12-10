@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-61-GAUGE-INVARIANT-COHERENT-POSTERIOR-OBSTRUCTION.md](QM-61-GAUGE-INVARIANT-COHERENT-POSTERIOR-OBSTRUCTION.md) bounds the vertical exterior remainder by innovation, and constructs an auxiliary smooth invariant plaquette mixture with the Wilson temporal kernel, extensive horizontal posterior covariance and exponentially slow physical mode. Nonlocal spatial weight, NOT a Wilson counterexample; requires actual spatial dynamics for a gap. 37127 auxiliary controls PASS; no continuum gate closure.
+
 [QM-60-CONDITIONAL-INNOVATION-ANTILOCALIZATION.md](QM-60-CONDITIONAL-INNOVATION-ANTILOCALIZATION.md) decomposes the original physical gradient into conditional innovation and exterior-mixture components. Future-color first-order orthogonality and strengthened private-edge conditioning give a volume-uniform inverse-frame innovation energy <=2 A_beta beta^2 expm1(2a Lambda) per color, plus a quadratic weak-witness tail. Coherent exterior remainder remains open; no physical gap or continuum gate closure. 317748 auxiliary controls PASS.
 
 [QM-59-COLOR-FRAME-RESOLVENT-AND-LOCALIZATION-OBSTRUCTION.md](QM-59-COLOR-FRAME-RESOLVENT-AND-LOCALIZATION-OBSTRUCTION.md) proves tilt-uniform conditional S^3 Poincare with C=pi^2/2 and a color-frame inverse-weighted resolvent approximation with collective gradient energy <=physical transfer defect. This controls lifted approximants, not original physical gradients; explicit quadratic-tail localization obstruction. No compressed gap or continuum gate closure. 91812 auxiliary controls PASS.
