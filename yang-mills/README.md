@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-56-TWO-SLICE-COLLECTIVE-COVARIANCE.md](QM-56-TWO-SLICE-COLLECTIVE-COVARIANCE.md) uses exact fixed-opposite-slice Haar integration by parts to prove K v_X <= 66 ||c||^2/beta and the physical-low-band weighted covariance upper 22(1+exp(2a Lambda))||c||^2/beta, uniformly in volume and support. Also deterministic full tangent-frame bounds. No physical coercivity or continuum gate closure. 259460 auxiliary controls PASS.
+
 [QM-55-HOLONOMY-ADAPTIVE-COLLECTIVE-COVARIANCE.md](QM-55-HOLONOMY-ADAPTIVE-COLLECTIVE-COVARIANCE.md) proves a volume-uniform vacuum posterior covariance operator upper 33/beta for bounded-incidence holonomy-adaptive divergence-free fields, including physical Wilson-loop directions. Low-band extension retains a support-size term; no continuum gate closure. 1552 geometry controls PASS.
 
 [QM-54-TANGENTIAL-POSTERIOR-GAUGE-WARD.md](QM-54-TANGENTIAL-POSTERIOR-GAUGE-WARD.md) proves a fixed-link physical-low-band tangential posterior trace upper 9/beta+(exp(2a Lambda)-1)/2 using the exact score and weighted integration by parts. The full posterior covariance restricted to gauge-orbit tangents satisfies an exact nearest-neighbor vertex Ward identity; physical scores are horizontal. No physical transverse coercivity or continuum gate closure. 40616 controls PASS.
