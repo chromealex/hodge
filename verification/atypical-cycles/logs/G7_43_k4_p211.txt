@@ -1,0 +1,4 @@
+DONE types=333 scanned=333
+block 0: 240 configs
+block 1: 1802188 configs
+types=333 scanned=333

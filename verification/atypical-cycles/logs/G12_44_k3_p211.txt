@@ -1,0 +1,4 @@
+DONE types=783 scanned=783
+block 0: 456 configs
+block 1: 2784 configs
+types=783 scanned=783
