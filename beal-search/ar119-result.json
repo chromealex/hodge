@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "absolutePolynomial": [
+    "1",
+    "-420006",
+    "112500900012",
+    "-8"
+  ],
+  "absoluteDiscriminant": "2731584319212134142722454848204472818022340408711680000000000000000000000",
+  "p11": {
+    "b": 120,
+    "b2": [
+      15,
+      119
+    ],
+    "linearRootResidue": 3,
+    "quadraticLog": [
+      9,
+      4
+    ],
+    "linearFactorDegrees": [
+      1,
+      10
+    ],
+    "linearImage": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "quadraticFactorDegrees": [
+      11
+    ]
+  },
+  "p3": {
+    "normalizedPolynomial": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "factors": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        2,
+        2,
+        1
+      ]
+    ],
+    "localTorsionSquareclasses": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "completionDegree": 3
+  },
+  "p2": [
+    {
+      "degree": 1,
+      "localSquareKernel": 10,
+      "image": 5
+    },
+    {
+      "degree": 2,
+      "localSquareKernel": 20,
+      "image": 10
+    }
+  ],
+  "relativeDiscriminantNorm": "2^30*11^31",
+  "ambientNormKernelDimension": "18 + S-class 2-rank",
+  "localQuotientDimension": 18,
+  "rankBoundUnchanged": 7
+}

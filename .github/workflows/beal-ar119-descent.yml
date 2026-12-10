@@ -1,0 +1,46 @@
+name: Beal AR119 degree-33 field and class certificate
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar119-descent.yml'
+      - 'beal-search/ar119-field.gp'
+      - 'beal-search/ar119-class.gp'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  field:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Verify field independently
+        run: |
+          set -euo pipefail
+          gp -f -q -s 256M -D parisizemax=3000000000 beal-search/ar119-field.gp 2>&1 | tee ar119-field.log
+          grep -Fx AR119_FIELD_COMPLETE ar119-field.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar119-field-log
+          path: ar119-field.log
+  class:
+    needs: field
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Attempt unconditional class certificate
+        run: |
+          set -euo pipefail
+          gp -f -q -s 256M -D parisizemax=6000000000 beal-search/ar119-class.gp 2>&1 | tee ar119-class.log
+          grep -Fx 'AR119_CLASS_CERTIFIED 1' ar119-class.log
+          grep -Fx AR119_CLASS_COMPLETE ar119-class.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar119-class-log
+          path: ar119-class.log
