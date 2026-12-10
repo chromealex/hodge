@@ -1,0 +1,79 @@
+{
+  "status": "PASS_EXACT_SEN_OBSTRUCTION",
+  "p": 61,
+  "senWeightValuation": "-1/2",
+  "pThetaSquaredModP": 22,
+  "syntheticChecks": 7,
+  "rows": [
+    {
+      "lift": 0,
+      "pTheta": [
+        55144,
+        116693,
+        4149,
+        171837
+      ],
+      "pThetaSquaredModP2": 83
+    },
+    {
+      "lift": 1,
+      "pTheta": [
+        170495,
+        112972,
+        193920,
+        56486
+      ],
+      "pThetaSquaredModP2": 22
+    },
+    {
+      "lift": 17,
+      "pTheta": [
+        200263,
+        53436,
+        52522,
+        26718
+      ],
+      "pThetaSquaredModP2": 2767
+    },
+    {
+      "lift": 60,
+      "pTheta": [
+        166774,
+        120414,
+        41359,
+        60207
+      ],
+      "pThetaSquaredModP2": 144
+    },
+    {
+      "lift": 61,
+      "pTheta": [
+        55144,
+        116693,
+        4149,
+        171837
+      ],
+      "pThetaSquaredModP2": 83
+    },
+    {
+      "lift": 231,
+      "pTheta": [
+        144448,
+        165066,
+        33917,
+        82533
+      ],
+      "pThetaSquaredModP2": 876
+    },
+    {
+      "lift": 3720,
+      "pTheta": [
+        166774,
+        120414,
+        41359,
+        60207
+      ],
+      "pThetaSquaredModP2": 144
+    }
+  ]
+}

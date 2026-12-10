@@ -6968,3 +6968,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-32 — self-dual exceptional tower and ambiguous Sha
 
 **Status:** from STRING-31 and perfect Galois-invariant Cassels–Tate pairings, proved exact b=c in Eisenstein factor g=T²+bT+c; c/61=39 mod 61, ramified quadratic field Q_61(sqrt(-39*61)). At every strict pair m<n, ambiguous primary Sha is Z/61^(m+1) direct sum Z/61^m, quotient by restriction cyclic order 61; corestriction surjective and both cyclic Tate cohomology groups order 61. Compatible perfect alternating form on the rank-two arithmetic Tate lattice. 84 synthetic norm/elementary-divisor checks PASS. Classical pairing inputs; specialized deductions novelty unverified. No new base Sha closure or real/p-adic comparison. [Proof and handoff](theory-string-32-self-dual-tower.md).
+
+
+---
+
+## BSD-STRING-33 — Sen obstruction for the exceptional arithmetic Tate lattice
+
+**Status:** inherited Eisenstein norm-one quadratic at 61 gives Sen weights +/-theta with v_61(theta)=-1/2 and 61*theta²=22 mod 61. The actual rationalized primary-Sha Tate lattice, with its inflated cyclotomic action, cannot be a subquotient of any Hodge–Tate geometric representation, even after finite extension or Tate twist. Tensor words have only zero-exponent characters as Hodge–Tate pieces; determinant loses nontrivial action. Seven synthetic exact log checks PASS. Classical Sen/comparison theorem inputs; specialized priority unverified. Does not obstruct derived Iwasawa cohomology or solve complex/p-adic comparison. No new Sha closure. [Proof and handoff](theory-string-33-sen-obstruction.md).
