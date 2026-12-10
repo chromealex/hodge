@@ -58,3 +58,8 @@
 - Обзор статуса и заявлений осени 2026: https://vibemathlab.com/guide/is-the-collatz-conjecture-solved, https://vibemathlab.com/news/collatz-conjecture-m-cycles-130-density-claim-2026-12
 - Инцидент с ядром Lean: https://gigazine.net/gsc_news/en/20260803-collatz-lean-kernel-bug/
 - arXiv 2603.11066, 2603.25753
+
+## 6. Эксперименты в треде (10 дек. 2026)
+- Слои: S(n) = log2 n + (1+log2 3)·K(n) + δ, 0 ≤ δ ≤ 0.33 для нечётных n < 5000 (K = число нечётных шагов). Рисунок odd-steps-5000-layers.png.
+- Двоичная запись: хвост из t единиц => ровно t−1 шагов с v=1 (рост). binary-27.png.
+- Системы счисления: последние цифры значений Сиракузского отображения равномерны по mod 5, 7, 10, 2^k; mod 3 цифра 0 не встречается, n mod 3 = 2^{-v} mod 3 (кодирует чётность v прошлого шага); mod 9 сильно неравномерно. Т.е. структура видна только по 2 (будущее) и 3 (прошлое). bases-27.png.
