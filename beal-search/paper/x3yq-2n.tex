@@ -389,10 +389,10 @@ For example, $A^3+B^q=4$ has no such solution for all primes $q\equiv\pm3\pmod 8
 As before $A$ and $B$ are odd. If $q\mid n$, then $(2^{n/q})^q+(-B)^q=A^3$ with $|B|>1$, which is excluded by Darmon and Merel \cite{DM}. Assume $q\nmid n$.
 
 \emph{Frey curve.} Following Bennett, Vatsal and Yazdani \cite{BVY} (signature $(q,q,3)$) put
-\[
-E=E_{A,n}:\ Y^2+3A\,XY+2^n\,Y=X^3,\qquad
-c_4=9A(9A^3-8\cdot2^n),\quad \Delta=-27\cdot2^{3n}\,B^q .
-\]
+\begin{gather*}
+E=E_{A,n}:\ Y^2+3A\,XY+2^n\,Y=X^3,\\
+c_4=9A(9A^3-8\cdot2^n),\qquad \Delta=-27\cdot2^{3n}\,B^q .
+\end{gather*}
 The point $(0,0)$ has order $3$. Since $A$ is odd, $c_4$ is odd and $E$ has split multiplicative reduction at $2$ with $v_2(\Delta)=3n$; at every prime $\ell\ge5$ dividing $B$ the reduction is multiplicative with $q\mid v_\ell(\Delta)$.
 The trivial solution $A=B=n=1$ gives $E_0=E_{1,1}$, of conductor $54$, $j=9261/8$, $v_2(\Delta_0)=3$.
 
@@ -415,7 +415,7 @@ Hence $\phi$ is symplectic, and $\bigl(\frac nq\bigr)=1$.
 \end{proof}
 
 \begin{table}[ht]
-\centering\small\setlength{\tabcolsep}{3pt}
+\centering\footnotesize\setlength{\tabcolsep}{2pt}
 \begin{tabular}{c|cccccccc|cccc}
 $(A,n)\bmod(3,6)$ & $(0,0)$&$(0,2)$&$(0,3)$&$(0,5)$&$(1,1)$&$(1,3)$&$(2,0)$&$(2,4)$ & $(0,1)$&$(0,4)$&$(1,5)$&$(2,2)$\\\hline
 $\tilde\Delta\bmod 9$ & 8&5&8&5&1&7&7&1 & 2&2&4&4\\
