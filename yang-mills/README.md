@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-59-COLOR-FRAME-RESOLVENT-AND-LOCALIZATION-OBSTRUCTION.md](QM-59-COLOR-FRAME-RESOLVENT-AND-LOCALIZATION-OBSTRUCTION.md) proves tilt-uniform conditional S^3 Poincare with C=pi^2/2 and a color-frame inverse-weighted resolvent approximation with collective gradient energy <=physical transfer defect. This controls lifted approximants, not original physical gradients; explicit quadratic-tail localization obstruction. No compressed gap or continuum gate closure. 91812 auxiliary controls PASS.
+
 [QM-58-REDUNDANT-FRAME-DERIVATIVE-WEIGHTED-CONTROL.md](QM-58-REDUNDANT-FRAME-DERIVATIVE-WEIGHTED-CONTROL.md) constructs two redundant transported holonomy pairs with exclusive private links and proves the quadratic fixed-link conditional degeneracy tail, first inverse moment and derivative-weighted inverse frame bound O(beta^(5/2) sqrt(a Lambda)) in the physical low band. Local weighted gradient comparison only, no collective Poincare or continuum gate closure. 233834 geometry controls PASS.
 
 [QM-57-REGULARIZED-COMMUTATOR-PHYSICAL-FRAME.md](QM-57-REGULARIZED-COMMUTATOR-PHYSICAL-FRAME.md) constructs an almost-everywhere spanning gauge-equivariant regularized commutator frame, with delta- and volume-uniform collective covariance bounds and fixed-link low-band degeneracy tail <=4 C2(1+6 beta) exp(2a Lambda)t. Fractional inverse moments p<1. No physical gap or continuum gate closure. 50583 geometry controls PASS.
