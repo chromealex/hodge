@@ -1,0 +1,118 @@
+% Addendum to "Complex multiplication at regular fixed points of self-dual Calabi--Yau operators ..."
+% New section, to be inserted before "Conclusion" (after Theorem C and its remark).
+% Uses the notation and labels of the submitted text: thm:A, thm:C, prop:h3, sec:geom.
+% Requires in the preamble:  \DeclareMathOperator{\Gal}{Gal}  (provided below if absent).
+\providecommand{\Gal}{\operatorname{Gal}}
+\providecommand{\Hdg}{\mathrm{Hdg}}
+
+\section{The Tate conjecture for $\hat X\times\hat X$ and the full Hodge conjecture}\label{sec:tate}
+
+Throughout, $\hat X=\hat X_{t_*}$ with $t_*=\sqrt2/32$, defined over $F=\Q(\sqrt2)$, $H^3(\hat X)=V\oplus V'$ as in Proposition~\ref{prop:h3}, and $K=\Q(\sqrt{-2})=\Q[\Gamma_*|_V]$ (Theorem~\ref{thm:C}). Recall that $V'\cong\bigoplus_p H^1(E_p)(-1)^{a_p-1}$, where $E_p$ is the smooth fibre over $s\in\{\pm\tfrac14,8t_*,4t_*\}$. Theorem~\ref{thm:C} makes two Hodge classes in $V\otimes V(3)$ algebraic, namely $\omega$ and $B$. Here we ask whether these, together with the obvious classes, account for \emph{all} Hodge classes on $\hat X\times\hat X$. The Hodge conjecture for $\hat X$ itself is known: $\hat X$ is a threefold with $h^{2,0}=0$.
+
+\subsection{Reduction to the endomorphism algebra}
+
+\begin{lemma}\label{lem:Dlist}
+Let $V$ be a polarisable rational Hodge structure of weight $3$, rank $4$ and Hodge numbers $(1,1,1,1)$, with $K\subset D:=\End_{\Hdg}(V)$ for an imaginary quadratic field $K$. Then exactly one of the following holds:
+\begin{enumerate}
+\item $D=K$, and $V$ is simple;
+\item $D=L$ is a quartic CM field containing $K$, and $V$ is of CM type;
+\item $D=K\times K$ and $V=W_{3,0}\oplus W_{2,1}$, with summands of types $(3,0)+(0,3)$ and $(2,1)+(1,2)$, both with CM by $K$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+$D$ is semisimple because $V$ is polarisable. Suppose $V$ is simple. Then $D$ is a division algebra and $V$ is a $D$-vector space, so $\dim_\Q D$ divides $4$. Since $D\supseteq K$, $\dim D\in\{2,4\}$. If $D$ were a quaternion algebra, $D\otimes\C\cong M_2(\C)$ would commute with the Hodge decomposition. Every $V^{p,q}$ would then be an $M_2(\C)$-module, hence of even dimension, contradicting $h^{3,0}=1$. So if $\dim D=4$, $D=L$ is a field and $V$ is a one-dimensional $L$-vector space. Then $\mathrm{MT}(V)\subset\mathrm{Res}_{L/\Q}\mathbb G_m$ and $V$ is of CM type. Suppose instead $V$ is not simple. A rational sub-Hodge structure of weight $3$ has rank $2$ and type $(3,0)+(0,3)$ or $(2,1)+(1,2)$. Hence $V=W_{3,0}\oplus W_{2,1}$ and $\Hom_{\Hdg}(W_{3,0},W_{2,1})=0$. So $D=\End W_{3,0}\times\End W_{2,1}$. The field $K$ embeds diagonally, so both factors are $K$ and $D=K\times K$.
+\end{proof}
+
+\begin{proposition}\label{prop:HCred}
+If $\End_{\Hdg}(V)=K$, then the Hodge conjecture holds for $\hat X\times\hat X$.
+\end{proposition}
+
+\begin{proof}
+Since $H^1(\hat X)=H^5(\hat X)=0$, $H^{2k}(\hat X^2)$ is the sum of the $H^a\otimes H^b$ with $a,b$ even, plus $H^3\otimes H^3$ when $2k=6$. The even cohomology of $\hat X$ is spanned by algebraic classes: divisors, since $h^{2,0}=0$, and curves, since the Hodge conjecture holds in degree $2\dim-2$. So the classes in $H^a\otimes H^b$ are products of algebraic classes. Write $H^3\otimes H^3(3)=V\otimes V\oplus V\otimes V'\oplus V'\otimes V\oplus V'\otimes V'$, all twisted by $(3)$.
+(i) By the polarisation, the Hodge classes in $V\otimes V(3)$ correspond to $\End_{\Hdg}(V)=\Q\cdot1+\Q\cdot T$. These are the classes of $\pi_V$ and $(\pi_V\times\pi_V)_*[\Gamma]$, which are algebraic by the proof of Theorem~\ref{thm:C}.
+(ii) The Hodge classes in $V\otimes V'(3)$ form $\bigoplus_p\Hom_{\Hdg}(H^1(E_p)(-1),V)^{a_p-1}$. This is zero because $V$ is simple of rank $4$ (Lemma~\ref{lem:Dlist}(1)). The same holds for $V'\otimes V$.
+(iii) $V'\otimes V'(3)\cong\bigoplus H^1(E_p)\otimes H^1(E_q)(1)$. Its Hodge classes are divisor classes on $E_p\times E_q$ (Lefschetz $(1,1)$). They are carried to $\hat X^2$ by the algebraic correspondence $\Gamma_C\times\Gamma_C$ of the proof of Theorem~\ref{thm:C}. Since $\Gamma_{C*}\pi^1\colon H^1(\tilde E)(-1)\to V'$ is an isomorphism, this accounts for all Hodge classes in $V'\otimes V'(3)$.
+\end{proof}
+
+By Lemma~\ref{lem:Dlist}, the hypothesis of Proposition~\ref{prop:HCred} fails exactly when $V$ is of CM type, i.e.\ when $z_*$ is a CM point of the Shimura curve for $\mathrm{GU}_K(1,1)$. The LLL search of Section~3 finds no third class in $V\otimes V(3)$; the LLL rows have norm about $10^{22}$. We now prove the $\ell$-adic analogue unconditionally.
+
+\subsection{Euler factors}
+
+\begin{lemma}\label{lem:trace}
+Let $p\equiv1\pmod 8$, so that $\sqrt2,i\in\mathbb F_p$, and let $q=p^n$. The singular values $s\in\{0,\infty,\pm\tfrac14,8t_*,4t_*\}$ remain distinct modulo every odd prime, and $V_\ell=H^1(\PP^1_{\bar F},j_*\mathcal W_\ell)$ with $\mathcal W=\mathcal F\otimes\phi_{t_*}^*\mathcal G$ is unramified at every $\mathfrak p\mid p$. Moreover
+\[
+\operatorname{tr}(\mathrm{Frob}_q\mid V_\ell)=-\sum_{s\in\PP^1(\mathbb F_q)}\operatorname{tr}\bigl(\mathrm{Frob}_q\mid(j_*\mathcal W)_s\bigr).
+\]
+The stalk traces are as follows. At smooth$\times$smooth fibres the trace is $a_1(s)\,a_2(t_*/s)$, where $a_1(\mu)=-\sum_{z\in\PP^1(\mathbb F_q)}\chi\bigl(z^2-4\mu^2(z^2+1)^2\bigr)$ and $a_2(r)=a_1(r/(1-4r))$. Where one factor is a split fibre $I_n$ (all components are defined over $\mathbb F_p$ because $i\in\mathbb F_p$), the trace is that of the other factor. At $s=0,\infty$ ($I_n\times I_m$, local monodromy $J_2\otimes J_2$, invariants spanned by $e_1\otimes e_1$ and $e_1\otimes e_2-e_2\otimes e_1$) it is $1+q$.
+\end{lemma}
+
+\begin{proof}
+This is the Grothendieck--Lefschetz trace formula for $j_*\mathcal W$ on $\PP^1$, using $H^0=H^2=0$. The ramification is tame for $p>2$. The stalks are computed as in the proof of Proposition~\ref{prop:h3}.
+\end{proof}
+
+All stalk traces are integers independent of $\ell$. Hence the characteristic polynomial $P_{\mathfrak p}(x)$ of $\mathrm{Frob}_{\mathfrak p}$ on $V_\ell$ lies in $\Z[x]$ and is independent of $\ell$, for all $\mathfrak p$ outside $2$ and a finite set. A smooth model of $\hat X$ over $\mathcal O_{F,S}$ is not needed for this. Table~\ref{tab:euler} lists $P_p(x)=x^4-a_px^3+c_px^2-p^3a_px+p^6$, with $c_p$ obtained from the count over $\mathbb F_{p^2}$.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{rrrcl}
+\toprule
+$p$ & $a_p$ & $c_p$ & irreducible over $\Q$ & $\Q(\pi_p)$ (reduced polynomial), $\operatorname{disc}$\\
+\midrule
+17 & $-108$ & $6086$ & yes & $x^4-12x^2+49$, \ $43264$\\
+41 & $84$ & $-69290$ & yes & $x^4+52x^2+625$, \ $665856$\\
+73 & $132$ & $-438730$ & yes & $x^4-264x^2+17689$, \ $17977600$\\
+89 & $-540$ & $1236566$ & yes & $x^4-480x^2+58081$, \ $59228416$\\
+97 & $-140$ & $-865434$ & yes & $x^4-64x^2+1089$, \ $1081600$\\
+113 & $1764$ & $2336614$ & no & ---\\
+\bottomrule
+\end{tabular}
+\caption{Euler factors of $V$ at $z_*=1/512$ from exact point counts on the Schoen model.}\label{tab:euler}
+\end{table}
+
+We checked the table in four ways.
+(a) Every root has absolute value exactly $p^{3/2}$; the trace formula does not impose this.
+(b) For $p\le 89$ the polynomials agree coefficient by coefficient with the Euler factors obtained from the $p$-adic Frobenius structure of the operator AESZ~258 at $z=1/512$. For all six primes the unit root agrees with Dwork's unit-root formula.
+(c) Over $K$ each $P_p$ splits into two conjugate quadratic factors, as Theorem~\ref{thm:C} requires.
+(d) The only cyclotomic factor of $\mathrm{Res}_x(P_p(x),P_p(xy))$ is $y-1$, so no ratio of roots is a root of unity.
+From (d) we get the following: for $p\in\{17,41,73,89,97\}$ and every $f\ge1$, the polynomial with roots $\alpha_i^f$ is irreducible over $\Q$, its roots are distinct, and $\Q(\alpha^f)=\Q(\alpha)$. The five fields $\Q(\pi_p)$ are pairwise non-isomorphic.
+
+\subsection{The Tate conjecture}
+
+\begin{theorem}\label{thm:D}
+Let $F'/F$ be a finite extension, $G'=\Gal(\bar F/F')$ and $\ell$ a prime. Then
+\begin{enumerate}
+\item $\End_{G'}(V_\ell)=K\otimes\Q_\ell$;
+\item $\Hom_{G'}(H^1(E)(-1)_\ell,V_\ell)=\Hom_{G'}(V_\ell,H^1(E)(-1)_\ell)=0$ for every elliptic curve $E/F'$ with good reduction above $17,\dots,97$;
+\item the Tate conjecture holds for $\hat X\times\hat X$ over $F'$: for every $k$, the $G'$-invariants in $H^{2k}(\hat X^2_{\bar F},\Q_\ell(k))$ are spanned by classes of algebraic cycles defined over $F'$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Enlarging $F'$ is harmless, because averaging over $\Gal(F''/F')$ takes cycles over $F''$ to cycles over $F'$. So we may assume that $\Gamma$, generators of $H^2$ and $H^4$, and the curves $E_p$ are defined over $F'$. Choose $p\ne q$ in $\{17,41,73,89,97\}$, both different from $\ell$. For $\mathfrak p\mid p$ in $F'$ with residue degree $f$, the element $\Phi:=\mathrm{Frob}_{\mathfrak p}=\mathrm{Frob}_p^f$ acts on $V_\ell$ as a regular semisimple element.
+
+(1) Let $C=\End_{G'}(V_\ell)$. Since $\Gamma$ is defined over $F'$, $C\supseteq K_\ell:=K\otimes\Q_\ell$. Since $C$ commutes with $\Phi$, $C\subseteq\Q_\ell[\Phi]$, so $C$ is commutative. Over $\bar\Q_\ell$ write $V=L_1\oplus\dots\oplus L_4$ as the sum of the eigenlines of $\Phi$. Then $C\otimes\bar\Q_\ell$ consists of the operators that are constant on the blocks of some partition of $\{L_i\}$. Because $T\in C$, the $L_i$ lie in the two $T$-eigenspaces $V_\sigma,V_{\bar\sigma}$, and $K_\ell$ gives the partition $2+2$. Suppose $C\ne K_\ell$. Then one of $V_\sigma,V_{\bar\sigma}$ is a direct sum of $G'$-stable lines. The polarisation is $G'$-equivariant up to $\chi_\ell^{-3}$, and $T$ is anti-self-adjoint, so $V_{\bar\sigma}\cong V_\sigma^\vee(-3)$. Hence both split, and $V_\ell\otimes\bar\Q_\ell$ is a sum of four $G'$-stable lines. So $\rho(G')$ is abelian and semisimple. By the remark after Lemma~\ref{lem:trace} it is rational. It is Hodge--Tate, so it is locally algebraic \cite{Waldschmidt,Henniart}. By Serre \cite[Ch.~II--III]{SerreAbelian}, $\rho\cong\varphi_\ell$ for a $\Q$-linear representation $\varphi\colon S_{\mathfrak m}\to\mathrm{GL}(V_0)$ of a Serre torus, with $\mathrm{Frob}_{\mathfrak p}\mapsto\varphi(F_{\mathfrak p})$ and $F_{\mathfrak p}\in S_{\mathfrak m}(\Q)$. The $\Q$-algebra $A\subset\End_\Q(V_0)\cong M_4(\Q)$ generated by $\varphi(S_{\mathfrak m}(\Q))$ is commutative and semisimple, so $\dim A\le4$. It contains $\Q[\varphi(F_{\mathfrak p})]\cong\Q(\alpha_p^f)$, which has dimension $4$. Hence $A\cong\Q(\pi_p)$, and in the same way $A\cong\Q(\pi_q)$. This contradicts Table~\ref{tab:euler}.
+
+(2) The image of a nonzero map is a $G'$-subquotient $W$ of $V_\ell$, and also a quotient (or subrepresentation) of $H^1(E)(-1)$. The eigenvalues of $\Phi$ on $W$ would be roots both of the irreducible quartic $P^{(f)}_p$ and of a quadratic polynomial in $\Z[x]$. This is impossible.
+
+(3) Repeat the proof of Proposition~\ref{prop:HCred} with Hodge classes replaced by Tate classes. The even parts are algebraic over $F'$. The invariants in $V\otimes V(3)$ form $\End_{G'}(V_\ell)=K_\ell$, which is spanned by $\pi_V$ and $\Gamma$. The parts $V\otimes V'$ and $V'\otimes V$ vanish by (2). The curves $E_p$ have good reduction at all odd primes: their parameters $8t_*,4t_*$ and $\pm4t_*$ (in $r$) avoid the singular values modulo every odd $p$. Finally, by Faltings \cite{Faltings} the invariants in $V'\otimes V'(3)$ are $\Hom(E_q,E_p)\otimes\Q_\ell$, and these are algebraic.
+\end{proof}
+
+\begin{theorem}\label{thm:E}
+The following are equivalent:
+\begin{enumerate}
+\item the Hodge conjecture for $\hat X\times\hat X$;
+\item $\End_{\Hdg}(V)=K$, i.e.\ the rational Hodge classes in $V\otimes V(3)$ are spanned by $\omega$ and $B$, and $V\otimes V'$ has none;
+\item $V$ is not of CM type, i.e.\ $\mathrm{MT}(V)$ is not a torus;
+\item every Hodge class on $\hat X\times\hat X$ is absolutely Hodge.
+\end{enumerate}
+Moreover, they follow from the Mumford--Tate conjecture for $V$.
+\end{theorem}
+
+\begin{proof}
+(2)$\Leftrightarrow$(3) is Lemma~\ref{lem:Dlist}, and (2)$\Rightarrow$(1) is Proposition~\ref{prop:HCred}. (1)$\Rightarrow$(4) holds because algebraic classes are absolutely Hodge. For (4)$\Rightarrow$(2), an absolutely Hodge class becomes a Tate class over a finite extension, so $\End_{\Hdg}(V)\otimes\Q_\ell\subseteq\End_{G'}(V_\ell)=K_\ell$ by Theorem~\ref{thm:D}. If the Mumford--Tate conjecture holds, $\End_{\Hdg}(V)\otimes\Q_\ell$ is the commutant of $\mathrm{MT}(V)_{\Q_\ell}=G_\ell^\circ$, which is $K_\ell$.
+\end{proof}
+
+\begin{remark}
+If the Hodge conjecture failed at $z_*$, the failure would therefore also be a counterexample to Deligne's absolute Hodge conjecture and to the Mumford--Tate conjecture for an explicit Calabi--Yau threefold over $\Q(\sqrt2)$. Theorem~\ref{thm:D} shows that $V$ is not of CM type on the Galois side. What remains for an unconditional proof is the transcendence statement that $z_*$ is not a CM point for $V$. If $V$ were of CM type, every ratio $\int_\gamma\Omega/\int_{\gamma'}\Omega$ of periods of the algebraic $3$-form over rational cycles would be algebraic. A possible route is to show that $V$ is an abelian motive. One would consider the rank-$4$ structure of K3 type $V\otimes_KH^1(E_{\sqrt{-2}})$, where $E_{\sqrt{-2}}$ is the CM curve with $j=8000$; it is cut out by an algebraic projector built from $\Gamma$. One would then apply Andr\'e's Kuga--Satake argument \cite{Andre} in a family that preserves the $K$-structure. Then Deligne's theorem would give (4).
+\end{remark}
