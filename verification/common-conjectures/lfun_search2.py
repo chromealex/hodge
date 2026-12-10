@@ -8,7 +8,7 @@ BITS = int(sys.argv[1]) if len(sys.argv) > 1 else 32
 P(f'default(realbitprecision,{BITS})')
 U = {int(k): v[0] for k, v in json.load(open('u_split_3000.json')).items()}
 AA = {int(k): v[1] for k, v in json.load(open('u_split_3000.json')).items()}
-for f in glob.glob('u_split_30000.txt'):
+for f in glob.glob('u_split_40000.txt'):
     for line in open(f):
         p, u = map(int, line.split()); U.setdefault(p, u)
 INERT = {int(k): v for k, v in json.load(open('inert_3000.json')).items()}
