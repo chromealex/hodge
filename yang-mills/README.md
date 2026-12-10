@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-70-COLLECTIVE-MEAN-SOFT-MODE-FILTER.md](QM-70-COLLECTIVE-MEAN-SOFT-MODE-FILTER.md) derives an exact projected compact Wilson force relation and flat normalized conditional-mean Jacobian, then computes the QM-67/69 regularized boundary covariance and residual mean in the transverse Gaussian comparison. Uniform boundary remainder <=sqrt(eta)/beta^(3/2) coexists with exact leading Bochner cancellation and a gapless global-color singlet. Nonlinear infrared margin remains open. 39250 auxiliary controls PASS; no continuum gate closure.
+
 [QM-69-BOUNDARY-INNOVATION-AND-LOCAL-FIELD-COST.md](QM-69-BOUNDARY-INNOVATION-AND-LOCAL-FIELD-COST.md) constructs an all-direction boundary conditional innovation divergence with collective low-frequency energy <=eta sum |b_l|^2 E min(pi^2/2,100/|h_l|^2), and passes its comparison with the residual local staple/second-slice mean covariance to actual physical gradients. No bound on the collective mean remainder or continuum gate closure. 26605 auxiliary controls PASS.
 
 [QM-68-TEMPORAL-WARD-LOW-FREQUENCY-BOUND.md](QM-68-TEMPORAL-WARD-LOW-FREQUENCY-BOUND.md) derives exact temporal-tail Ward current orthogonality and a ramp estimate on the low-frequency covariance remainder G_U^T B_eta G_U <=72 sqrt(eta)/beta^(3/2) I for eta<=beta, uniformly in volume. Vertical generator norm only; no physical horizontal remainder control or continuum gate closure. 33180 auxiliary controls PASS.
