@@ -3341,3 +3341,21 @@ GitHub Actions run 48492059520, job 148965089865, completed SUCCESS. Actual GP o
 ## Candidate AR122 — Conditional complete point classification at rank one, rank-two cap two
 
 **Status: EXACT CONDITIONAL CERTIFICATE; RANK HYPOTHESIS NOT PROVED; PRIORITY UNRESOLVED.** AR88 first image dim1 implies dim M1/11J(E)=r-1. In 158268 Frey-filtered disks the full relative primary reduction vectors have unique zero (P), 13637 individual necessary-condition failures, and 144630 nonzero rows on 144589 projective lines: 41 doubles, all others singleton. The quotient by known log ell has rank2 tangent/offset planes in every non-P disk, rank1 at P; every tangent nonzero. Thus actual log-span dimension1 forces T_F(Q)={P}, excluding restricted D=5 family if rank1 under previous assumptions. For rank<=2 the 41 mod11 double-line pairs have stacked log-plane rank4, so at most one non-P disk occupied, and no such disk if P disk has two points; hence <=2 points and <=1 primitive reduced quadruple. Actual standalone Node replay PASS. Independent AR121 idealstar selftest CI SUCCESS; class/global CI still running at last observation. No exact rank or completed family exclusion; rank1..7 and previous caps98/97 unchanged. See PROOF-AR122.md.
+
+
+## Candidate AR123 — Darmon program audit: uniform-in-q reduction of x^3+y^q=2^n to the conductor-54 curve E0 (Frey–Mazur wall)
+
+**Status: DERIVED (Bennett–Vatsal–Yazdani method applied to their excluded case p=2); PRIORITY UNRESOLVED; no independent review.** Full text and survey: beal-search/darmon/DARMON-PROGRAM.md; replay: beal-search/darmon/dp1_check.py (cypari2).
+
+Statement. Let q>=11 prime, x,y coprime, |y|>1, n>=1, q not dividing n, x^3+y^q=2^n. With the (q,q,3) Frey curve E_{x,n}: Y^2+3xXY+2^nY=X^3 (Delta=-27*2^{3n}*y^q, (0,0) of order 3) and E0=E_{1,1}=[1,-1,1,1,-1] (conductor 54, j=9261/8, non-CM):
+1. 3 does not divide y and (x mod 3, n mod 6) lies in {(0,0),(0,2),(0,3),(0,5),(1,1),(1,3),(2,0),(2,4)} (all other classes give Serre level 18, S_2^new(18)=0);
+2. rho_{E,q} ~ rho_{E0,q} (the other level-54 newform has a_2=-1, while E_{x,n} is always split multiplicative at 2);
+3. every prime l|y satisfies q | (l+1)^2-a_l(E0)^2, hence l>=(sqrt q-1)^2 (q=11: l in {19,79,97,...}; q=13: l>=107);
+4. the isomorphism is symplectic iff n is a square mod q (Kraus–Oesterlé at 2).
+Case q|n: Darmon–Merel (x^q+y^q=z^3).
+
+Proof. Modularity; irreducibility for q>=11 since a q-isogeny plus rational 3-torsion gives a noncuspidal point of X_0(3q)(Q), none for q>=11 (Kenku list); Ribet removes l|y (q|v_l(Delta)) and keeps 2 (q does not divide 3n); conductor exponent at 3 by class (finite 3-adic classification, sampled exhaustively in dp1_check.py, consistent with BVY epsilon_3 table); a_2 matching at 2||N; trace congruence at multiplicative l; Kraus–Oesterlé criterion.
+
+Corollary (conditional). Frey–Mazur for E0 with constant C implies x^3+y^q=2^n has no solutions with |x|,|y|>1 for all primes q>max(C,7): an isogeny to E0 forces conductor 54, so y=±1, and x^3±1=2^n gives only x=n=1.
+
+Verdict recorded: Darmon's program (Frey hyperelliptic curves / Frey abelian varieties over Q(zeta_r)^+) degenerates to the elliptic Frey curve over Q for our family because the fixed exponent is 3. The trivial solution's Frey curve E0 is non-CM and is congruent to every hypothetical solution symplectically and locally at 2 and 3 (Kodaira II, v3(Delta)=3, e=12 for all admissible classes). No infinite family of q is closed unconditionally; uniformity is equivalent to Frey–Mazur for the single curve E0. Literature screened 2026-12-10: Darmon Duke 2000; Billerey–Chen–Dieulefait–Freitas arXiv 2205.15861 (r=3 blocked by Catalan; r=5 conditional on Darmon's large image conjecture); Chen–Koutsianas arXiv 2210.02316; arXiv 2504.01967 (effective Darmon program); arXiv 2509.23540, 2503.21568, 2605.02632; Bennett–Vatsal–Yazdani Compositio 140 (2004) Thm 1.3 excludes exactly p=2=1^3+3^0. Open refinement R1: Freitas–Kraus symplectic criterion at 3 (e=12) could exclude all n with (n/q)=-1 uniformly; not done.
