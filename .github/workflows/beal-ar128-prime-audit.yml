@@ -1,0 +1,67 @@
+name: Beal AR128 exact prime-ideal audit (GRH generation bound)
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar128-prime-audit.yml'
+      - 'beal-search/ar128-prime-audit.gp'
+      - 'beal-search/verifyAR128.mjs'
+  workflow_dispatch:
+    inputs:
+      full_audit:
+        description: "Run the four full conditional-generation shards"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: node beal-search/verifyAR128.mjs
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Small exact principalization test
+        run: |
+          set -euo pipefail
+          { cat beal-search/ar121-localization.gp beal-search/ar128-prime-audit.gp; printf '\nar128_run(2,67);\nquit();\n'; } | gp -f -q -s 256M -D parisizemax=3000000000 2>&1 | tee ar128-selftest.log
+          grep -Fx 'AR128_RANGE_COMPLETE [2, 67]' ar128-selftest.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar128-selftest
+          path: ar128-selftest.log
+  full:
+    if: github.event_name == 'workflow_dispatch' && inputs.full_audit
+    needs: selftest
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - lo: 2
+            hi: 30000
+          - lo: 30001
+            hi: 60000
+          - lo: 60001
+            hi: 90000
+          - lo: 90001
+            hi: 113179
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Check odd principal powers for shard
+        env:
+          LO: ${{ matrix.lo }}
+          HI: ${{ matrix.hi }}
+        run: |
+          set -euo pipefail
+          { cat beal-search/ar121-localization.gp beal-search/ar128-prime-audit.gp; printf '\nar128_run(%s,%s);\nquit();\n' "$LO" "$HI"; } | gp -f -q -s 256M -D parisizemax=3000000000 2>&1 | tee ar128-shard.log
+          grep -Fx "AR128_RANGE_COMPLETE [$LO, $HI]" ar128-shard.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar128-shard-${{ matrix.lo }}
+          path: ar128-shard.log

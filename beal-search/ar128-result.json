@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "orderOf2Modulo11": 10,
+  "phi11Irreducible": true,
+  "orbit": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1023
+  ],
+  "rootFieldDegree": 33,
+  "normalClosureOverE": 110,
+  "hiddenClassAmplification": 10,
+  "oneClassUnramifiedExtensionDegree": 1024,
+  "oneClassGaloisOverF": 11264,
+  "oneClassGaloisOverE": 112640,
+  "conditionalPrimeBound": 113179,
+  "shards": [
+    {
+      "lo": 2,
+      "hi": 30000,
+      "primes": 3245
+    },
+    {
+      "lo": 30001,
+      "hi": 60000,
+      "primes": 2812
+    },
+    {
+      "lo": 60001,
+      "hi": 90000,
+      "primes": 2656
+    },
+    {
+      "lo": 90001,
+      "hi": 113179,
+      "primes": 2015
+    }
+  ],
+  "unconditionalClassCertificate": false
+}
