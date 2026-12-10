@@ -15266,3 +15266,43 @@ Plausible mechanism: deterministic healing of local excitations of the zero-temp
 (Balaban-type) thresholds since one bad link shifts neighbouring staples by O(1/6) > delta. Next: DP-1 numerics (factorisation of
 joint bad-point frequencies across sweeps), DP-2 deterministic healing lemma in finite volume.
 With N_c = 3: 1 - q_0 ~ 0.04 (proved) or ~0.44 (observed), so the requirement is C sqrt(eps) < 0.04, i.e. beta >~ 10^3 C^4.
+
+# DP-1…DP-4 — Attack on Lemma DP (dynamic Peierls) for the T2F top level
+
+Date: 2026-12-10. Route note (RU): `OT-LIPSCHITZ-TRANSPORT.md` §9. Code: `tools/ot/dp_heatbath.py`. PROOF REVIEW OPEN.
+
+DP-1 (numerics, chromatic Kennedy–Pendleton heat bath, M=6, N=3, 1500 sweeps, beta = 8, 32, 128; bad = plaquette energy > k<E_p>):
+P(bad at t+tau | bad at t) equals p within statistics for tau = 1, 2, 5 (k=3: p ~ 0.029, conditional ~ 0.029; k=4: p ~ 0.007,
+conditional ~ 0.0076); same-time neighbour pair ratios P(both)/p^2 in [1.2, 2.3]. No persistence; joint frequencies factorise.
+
+DP-2 (numerics, zero-temperature chromatic dynamics U <- conj(V)/|V|): with twist, 66/66 perturbations heal to the twisted vacuum
+(single random vertex: max E_p < 0.01 after 2 sweeps; fully random lattices M = 4, 6, 8: median 11 / 68 / 75 sweeps, max 368).
+Without twist: one of 8 random starts stuck at S = 4.9, and 2^4 blobs relax only algebraically (massless modes).
+
+DP-3 (linear regime; proved modulo the gauge-frame technicality of OT-A4).
+Let x be the deviation from the twisted vacuum in gauge-invariant (horizontal, locally gauge-fixed) coordinates, x_t = G x_{t-1} + B z_t/sqrt(kappa_0) + N(x_{t-1}, z_t),
+|N| <= C(|x|^2 + |z|^2/kappa_0) locally (Taylor, OT-A5), and assume the horizontal kernel bound |(P_h G^n)_{xy}| <= C_0 q_0^n e^{-d(x,y)/r}
+(OT-A2 + Combes–Thomas; FP gap from the twist). Put K((t,x),(s,y)) = C_0 q_0^{t-s} e^{-d(x,y)/r}, S_K = sup sum K < infinity, and
+Phi(t,x) = sum_{(s,y) <= (t,x)} K |z_{s,y}| / sqrt(kappa_0).
+(a) Stability. If Phi <= eta <= eta_0 everywhere on a space-time region and the configuration enters it from the vacuum (backward
+iteration from the vacuum), then |x(t,x)| <= 2 C_0 Phi(t,x) there. Proof: Duhamel, kernel bound, and |z|/sqrt(kappa_0) <= Phi/K_min;
+the quadratic remainder is absorbed for eta_0 small (bootstrap). []
+(b) Product bound. For any k space-time points and u^2 >= C S_K^2,
+P(Phi(t_j,x_j) > u for all j) <= exp(-c k u^2 / S_K^2).
+Proof. sum_j Phi_j^2 = w^T Q w with w = (|z|)/sqrt(kappa_0)·sqrt(kappa_0) the vector of noise norms and Q = W^T W, W the k x (space-time) weight matrix;
+||Q|| <= S_K^2 (Schur), tr Q <= k S_K^2, ||Q||_F^2 <= ||Q|| tr Q. Centre |z| (sub-Gaussian), bound the mean part deterministically,
+and apply Hanson–Wright to the centred part with t = k u^2/2. []
+With bad := deviation > delta and u = delta sqrt(kappa_0)/(2C_0), delta = beta^{-1/4}: in the linear regime P(k bad points) <= (e^{-c sqrt(beta)})^k,
+i.e. (H2) of OT-A7 with eps = C(delta^2 + 1/beta) + e^{-c sqrt beta} (good points from OT-A5).
+
+DP-4 (reduction). DP follows from DP-3 and
+Hypothesis RDH (robust deterministic healing). There are T(R) <= C R^D and spreading radius C such that: if at time t_0 the set of
+points outside the linear regime is contained in a region R and all noise in the space-time C-neighbourhood of R x [t_0, t_0 + T]
+satisfies Phi <= eta_0, then the configuration re-enters the linear regime within T sweeps and never leaves the C-neighbourhood of R.
+Proof of reduction. Each excursion is seeded by a point with Phi > eta_0 (probability e^{-c sqrt beta} with product bounds by DP-3(b))
+and, by RDH, covers at most K_h space-time points; the union bound over seed sets gives P(k bad points) <= (C e^{-c sqrt beta})^{k/K_h}. []
+Status of RDH: numerically supported (DP-2: no metastable states with twist; single seeds heal in 2 sweeps), not proved. Suggested
+proof route: the Wilson action is a Lyapunov function of U <- conj(V)/|V| (each update maximises the local weight); near the vacuum,
+a Łojasiewicz/Morse estimate (nondegenerate minimum modulo gauge, FP gap); away from it, no critical points below an energy
+threshold on the twisted torus (flat SU(2) connections with 't Hooft flux are only twist eaters; lattice version to be checked);
+locality of healing from the finite speed of the chromatic dynamics plus energy dissipation.
