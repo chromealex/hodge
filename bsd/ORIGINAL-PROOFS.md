@@ -7066,3 +7066,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-96 — Kummer detection versus elliptic-unit primitivity
 
 **Status:** independent source audit of De–Majumdar–Mondal Theorem 2.4 and Ohshita pp.19,22. Proved two-prime evaluation splitting with independently prescribable CM-character directions; invertible evaluation on the rank-two Mordell–Weil subspace leaves a kernel isomorphic to the residual Sha quotient. A naive equivariant determinant-to-reflected-class map is ruled out without compensating character factors. Standard ingredients, specialized synthesis novelty unverified; no actual derivative or class-group calculation, no new Sha closure, no BSD proof. STRING-46–95 chat notes have not been independently audited or imported. [Proof and handoff](theory-string-96-kummer-detection-barrier.md).
+
+
+---
+
+## BSD-STRING-46–95 — reconstructed research archive (retrospective)
+
+**Status:** All 50 previously uncommitted conversation stages have now been migrated as a numbered technical digest with formulas, source references to verify, conditional hypotheses, negative results, and handoff. This supersedes the missing-notes status recorded at STRING-96; the migration does not certify the stages or their historical numerical claims. No independent source audit or test replay was performed for this import. No new Sha closure or BSD proof; novelty of specialized results remains unverified. [Archive and handoff](theory-string-46-95-research-archive.md). Import commit: `875d0849eb08c0abad4a75a808fe372bc906ea85`.
