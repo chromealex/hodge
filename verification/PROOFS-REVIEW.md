@@ -2026,6 +2026,7 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-10 03:10 and 06:10 (scheduled): no new commits in the tracked files since 00:10 (Beal c94d3c4, BSD 3c6e549, YM 39c86e8); queue unchanged.
 - 2026-12-10 00:10 (scheduled): Beal c94d3c4 — h(Q(zeta33))=1, eps/4 is an 11-th power at the degree-1 prime (AR90/91) confirmed; BSD 3c6e549, YM 39c86e8 triage.
 - 2026-12-10: new-atlases NA-2 CORRECT, quartic eightfolds 895513/895513, 697/697 reproduced by own code (quartic8_ci_recount.py, Singular supports + own P + own designs); NA-1 atlas not re-enumerated.
 - 2026-12-09 21:10 (scheduled): Beal c925ea0 — AR88 h=1 certified, AR83 GL2(F11) image confirmed; BSD 19a5a4f and YM dec0462 triage, queue extended.
