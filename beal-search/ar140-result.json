@@ -1,0 +1,440 @@
+{
+  "status": "PASS",
+  "records": [
+    {
+      "p": 215359,
+      "census": {
+        "p": 215359,
+        "xs": [
+          7997,
+          42125,
+          165237
+        ],
+        "z": 43359,
+        "fields": [
+          {
+            "X": 7997,
+            "e": 164144,
+            "a": 42399,
+            "b": 41036,
+            "theta": [
+              178506,
+              54553,
+              75630,
+              185036,
+              207097,
+              125318,
+              155592,
+              192853,
+              169334,
+              133878,
+              29716
+            ],
+            "mask": 928,
+            "matchingUValues": 97
+          },
+          {
+            "X": 42125,
+            "e": 177149,
+            "a": 33355,
+            "b": 98127,
+            "theta": [
+              164839,
+              135068,
+              156125,
+              44428,
+              182756,
+              198358,
+              27498,
+              58358,
+              91631,
+              85697,
+              147396
+            ],
+            "mask": 1808,
+            "matchingUValues": 98
+          },
+          {
+            "X": 165237,
+            "e": 89428,
+            "a": 141081,
+            "b": 22357,
+            "theta": [
+              82647,
+              132872,
+              128439,
+              18220,
+              64168,
+              37391,
+              13817,
+              177924,
+              16618,
+              164007,
+              25333
+            ],
+            "mask": 427,
+            "matchingUValues": 98
+          }
+        ],
+        "surviving": [
+          {
+            "t": 215357,
+            "us": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "regular": 215357,
+        "singular": 3,
+        "local": 1,
+        "allProfilesReplayed": true
+      },
+      "local": {
+        "p": 215359,
+        "xs": [
+          7997,
+          42125,
+          165237
+        ],
+        "z": 43359,
+        "z3": 192393,
+        "cycle": [
+          1,
+          2,
+          0
+        ],
+        "primitiveGenerator": 3,
+        "directions": [
+          {
+            "k": 8,
+            "L": [
+              1,
+              9,
+              6
+            ],
+            "H": [
+              3,
+              5,
+              3
+            ]
+          },
+          {
+            "k": 6,
+            "L": [
+              2,
+              0,
+              1
+            ],
+            "H": [
+              10,
+              10,
+              2
+            ]
+          }
+        ],
+        "counts": [
+          {
+            "X": 7997,
+            "c": 150164,
+            "cs": [
+              -38,
+              108,
+              -102,
+              -238,
+              -104,
+              216,
+              -118,
+              62,
+              -56,
+              116,
+              154
+            ],
+            "order": "462331378034182444455298048",
+            "v": 3
+          },
+          {
+            "X": 42125,
+            "c": 100848,
+            "cs": [
+              -38,
+              108,
+              -102,
+              -238,
+              -104,
+              216,
+              -118,
+              62,
+              -56,
+              116,
+              154
+            ],
+            "order": "462331378034182444455298048",
+            "v": 3
+          },
+          {
+            "X": 165237,
+            "c": 84403,
+            "cs": [
+              -38,
+              108,
+              -102,
+              -238,
+              -104,
+              216,
+              -118,
+              62,
+              -56,
+              116,
+              154
+            ],
+            "order": "462331378034182444455298048",
+            "v": 3
+          }
+        ],
+        "phiTorsionLength": 3
+      },
+      "requiredOddPrincipalPrimeIdeals": 33,
+      "idealCertificate": "pending"
+    },
+    {
+      "p": 239713,
+      "census": {
+        "p": 239713,
+        "xs": [
+          13660,
+          99419,
+          126634
+        ],
+        "z": 193141,
+        "fields": [
+          {
+            "X": 13660,
+            "e": 143133,
+            "a": 171815,
+            "b": 215568,
+            "theta": [
+              183878,
+              180709,
+              104169,
+              192739,
+              52290,
+              234200,
+              18813,
+              231692,
+              81158,
+              104208,
+              54422
+            ],
+            "mask": 1145,
+            "matchingUValues": 124
+          },
+          {
+            "X": 99419,
+            "e": 184615,
+            "a": 118225,
+            "b": 106082,
+            "theta": [
+              56935,
+              128386,
+              208280,
+              210098,
+              160891,
+              173015,
+              58202,
+              91060,
+              156076,
+              45827,
+              149508
+            ],
+            "mask": 407,
+            "matchingUValues": 130
+          },
+          {
+            "X": 126634,
+            "e": 151681,
+            "a": 190862,
+            "b": 217705,
+            "theta": [
+              14972,
+              49133,
+              78222,
+              203190,
+              185421,
+              234013,
+              98109,
+              37145,
+              91781,
+              137484,
+              69095
+            ],
+            "mask": 1839,
+            "matchingUValues": 118
+          }
+        ],
+        "surviving": [
+          {
+            "t": 239711,
+            "us": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "regular": 239711,
+        "singular": 3,
+        "local": 1,
+        "allProfilesReplayed": true
+      },
+      "local": {
+        "p": 239713,
+        "xs": [
+          13660,
+          99419,
+          126634
+        ],
+        "z": 193141,
+        "z3": 40406,
+        "cycle": [
+          2,
+          0,
+          1
+        ],
+        "primitiveGenerator": 13,
+        "directions": [
+          {
+            "k": 8,
+            "L": [
+              1,
+              3,
+              10
+            ],
+            "H": [
+              7,
+              2,
+              2
+            ]
+          },
+          {
+            "k": 6,
+            "L": [
+              5,
+              10,
+              0
+            ],
+            "H": [
+              1,
+              5,
+              5
+            ]
+          }
+        ],
+        "counts": [
+          {
+            "X": 13660,
+            "c": 111138,
+            "cs": [
+              -12,
+              -58,
+              -104,
+              96,
+              -170,
+              -34,
+              90,
+              -270,
+              84,
+              140,
+              238
+            ],
+            "order": "791040626630696704339100672",
+            "v": 3
+          },
+          {
+            "X": 99419,
+            "c": 48950,
+            "cs": [
+              -12,
+              -58,
+              -104,
+              96,
+              -170,
+              -34,
+              90,
+              -270,
+              84,
+              140,
+              238
+            ],
+            "order": "791040626630696704339100672",
+            "v": 3
+          },
+          {
+            "X": 126634,
+            "c": 6328,
+            "cs": [
+              -12,
+              -58,
+              -104,
+              96,
+              -170,
+              -34,
+              90,
+              -270,
+              84,
+              140,
+              238
+            ],
+            "order": "791040626630696704339100672",
+            "v": 3
+          }
+        ],
+        "phiTorsionLength": 3
+      },
+      "requiredOddPrincipalPrimeIdeals": 33,
+      "idealCertificate": "pending"
+    }
+  ],
+  "ifEitherIdealAuditSucceeds": {
+    "traceDifferenceSubgroup": "B subset M4",
+    "mod11DimensionUpper": 1,
+    "occupiedDisksAt980893Upper": 1,
+    "saturationIndexDivisor": [
+      {
+        "distinctAdditionalPoints": 0,
+        "minimum11PowerDivisor": "1"
+      },
+      {
+        "distinctAdditionalPoints": 1,
+        "minimum11PowerDivisor": "1"
+      },
+      {
+        "distinctAdditionalPoints": 2,
+        "minimum11PowerDivisor": "11"
+      },
+      {
+        "distinctAdditionalPoints": 3,
+        "minimum11PowerDivisor": "121"
+      },
+      {
+        "distinctAdditionalPoints": 4,
+        "minimum11PowerDivisor": "1331"
+      },
+      {
+        "distinctAdditionalPoints": 5,
+        "minimum11PowerDivisor": "14641"
+      },
+      {
+        "distinctAdditionalPoints": 6,
+        "minimum11PowerDivisor": "161051"
+      }
+    ]
+  },
+  "current": {
+    "tracePointUpper": 7,
+    "primitiveQuadrupleUpper": 6,
+    "FreyOccupiedDisksAt980893Upper": 3,
+    "classParityCertified": false
+  }
+}

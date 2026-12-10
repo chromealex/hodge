@@ -1,0 +1,42 @@
+name: Beal AR140 fully split even-layer audit
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar140-even-layer.yml'
+      - 'beal-search/ar140-even-layer.gp'
+      - 'beal-search/verifyAR140.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  finite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: node beal-search/verifyAR140.mjs
+  audit:
+    needs: finite
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        prime: [215359, 239713]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Verify odd principal powers for all 33 primes
+        env:
+          P: ${{ matrix.prime }}
+        run: |
+          set -euo pipefail
+          { cat beal-search/ar121-localization.gp beal-search/ar128-prime-audit.gp beal-search/ar140-even-layer.gp; printf '\nar140_run(%s);\nquit();\n' "$P"; } | gp -f -q -s 256M -D parisizemax=3000000000 2>&1 | tee ar140-audit.log
+          grep -Fx "AR140_COMPLETE $P" ar140-audit.log
+          test "$(grep -c '^AR140_VERIFIED_IDEAL ' ar140-audit.log)" -eq 33
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar140-audit-${{ matrix.prime }}
+          path: ar140-audit.log

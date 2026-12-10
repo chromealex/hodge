@@ -3424,3 +3424,6 @@ AR130/134 one-disk certificate at241. Exact maximal curve counts over F_(241^2) 
 
 ## AR139 — Single shared label after odd-layer vanishing
 AR138 implies on B the additive vector (u1,u2,u3,y1,y2) factors through third scalar k. Complete AR107 table 7656 rows: only P survives k=0, 695 rejected; 6960 nonzero rows form 6773 labels, histogram sizes1/2/3 =6591/177/5. Thus at most four occupied regular trace disks. Exact signed Frey traces on all five triples leave at most one per triple, and a passing double gives relaxed maximum three disks including P. Actual JS PASS; no global point cap improvement (7/6), no rank/saturation/class parity proof. Classical methods, specialization priority unresolved. See PROOF-AR139.md.
+
+## AR140 — Fully split even-layer criterion
+At p215359 and239713, exact complete 33-bit Kummer profile census leaves only t=-2, U=(1,1,1); exact Jacobi norms give rational phi^3 torsion, and weight8 localizations [3,5,3],[7,2,2] are nonzero. If either complete exact audit of 33 odd principal powers succeeds, AR130 forces all trace differences to reduce zero there, so B⊂M3 then B⊂M4 via AR138. Image B mod11 dimension ≤1, only P disk at980893 by AR139. New audits prepared, not yet observed; no unconditional new global disk/point bound, no rank or class parity. Classical methods, specialization priority unresolved. See PROOF-AR140.md.
