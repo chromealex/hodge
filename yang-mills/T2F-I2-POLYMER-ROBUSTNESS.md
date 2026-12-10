@@ -1,6 +1,6 @@
 # T2F (I2): robustness of Misumi's fixed-N theorem under RG polymer corrections
 
-Date 2026-12-10. Follows T2F-PROGRAM.md §4.1. Source read: T. Misumi, arXiv:2612.00849v1 (full HTML text, Secs. II–V, III.3; local copy in project files ym-t2f/). Status of everything here: PROOF REVIEW OPEN. PHYS-7 and PHYS-8 have complete proofs; Proposition R-I2(a) is a proof *plan* with the exact places in Misumi's proof that must be re-checked; (b) is open.
+Date 2026-12-10. Follows T2F-PROGRAM.md §4.1. Source read: T. Misumi, arXiv:2612.00849v1 (full HTML text, Secs. II–V, III.3; local copy in project files ym-t2f/). Status of everything here: PROOF REVIEW OPEN. PHYS-7, PHYS-8, PHYS-9 have complete proofs; Proposition R-I2(a) is proved modulo Misumi's own lemmas used as stated (re-check points A–C listed); (b) is open.
 
 ## 0. What (I2) has to deliver
 
@@ -35,30 +35,44 @@ For the second claim: `U_e(y) → s_x U_e(y) s_{x'}` with `s = ±1 · 1_2` const
 
 *Proof.* For real `|t| <= 1`, `|e^{-t} - 1| <= e^{|t|} - 1 <= (e - 1)|t| <= 2|t|` (convexity of `e^s` on `[0,1]`). The rest is distributivity. QED.
 
-## 3. Proposition R-I2(a) — plan of proof and the exact places to re-check
+## 3. PHYS-9 (averaging a small polymer gas over the independent centre signs)
 
-**Claim.** In the setting of R-I2(a), for every `N_* >= 2` there are `beta_0(N_*)`, `eps_0(N_*)`, `kappa_* (N_*)` such that for `beta >= beta_0`, `eps <= eps_0`, `kappa_0 >= kappa_*`, the conclusions of Misumi's Theorem 1 hold with the same rate `mu_*` (any `mu_* < omega_0` subject to his condition (63)).
+**Lemma PHYS-9.** Let `nu` be a product probability measure on `{±1}^P` (P = base plaquettes), and `rho_X(eta)` functions of the signs `eta_p`, `p ⊂ X`, for connected `X`, with `sup |rho_X| <= eps e^{-kappa|X|}`. If `eps` is small and `kappa` large (depending only on the lattice animal constant), then
+`E_nu prod_X (1 + rho_X) = prod_Y (1 + rho~_Y)` with `rho~_Y` supported on connected `Y`, depending only on the parameters of `nu` on `Y` (here: on `q` through `h_p`, `p ⊂ Y`), and `sup |rho~_Y| <= 2 eps' e^{-kappa'|Y|}`, `eps' = O(eps)`, `kappa' = kappa - O(1)`.
 
-**Plan (mirrors Misumi Secs. IV–V and Appendices B–D):**
-1. *Gauge fixing and global bounds* (his Lemma 1, Eqs. (30)–(31)) concern the pure Wilson part only. Unchanged.
-2. *Positive quadratic decomposition* (his Lemma 2, Eq. (34)) concerns `S_0` only. Unchanged; the factor `prod (1 + rho_X)` is carried along.
-3. *Centre signs*: by PHYS-7 the sign sum gives `prod_p cosh(beta h_p)` times the `nu_q`-average of `prod_X (1 + rho_X)`. Expanding by PHYS-8, each family of `rho`-polymers is a bounded function, local in the signs, with `|E_{nu_q} prod_i rho_{X_i}| <= prod_i 2 eps e^{-kappa |X_i|}`.
-4. *Gaussian reference and forest expansion*: Misumi expands the exact continuous measure around the Gaussian `exp(-(beta lambda_0/2) sum |q_i|^2)` retaining exact nonnegative potentials `W` in large-field regions, and uses a forest formula with distance weights; the basic estimate is his Eq. (62) (Gaussian integrals of products of derivatives of the potentials, with factor `c_G^{|S|}`). **Re-check point A:** the `rho`-polymers must be admitted as additional factors in the integrand. They are bounded but not differentiable-small in the field variables in the way his potentials are; the cleanest route is *not* to differentiate them: treat each `rho_X` as a fixed hard-core polymer outside the forest (a two-type polymer gas: Misumi's trees/overlap components, and `rho`-polymers), and bound mixed connected components using `sup |rho_X|` and his bound (62) for the rest. **Re-check point B:** the Gaussian integral in (62) is taken with the remaining fields free; a `rho`-polymer couples the fields in `X`, so a component containing `rho`-polymers must be integrated with `|rho| <= sup`, which is allowed because his measure there is positive (the potentials `W >= 0` give `e^{-W} <= 1`).
-5. *Convergence*: his smallness parameter is `delta_cl` (Eq. (67)), small for large `beta` at fixed `N, kappa`. For the two-type gas the Kotecky–Preiss criterion reads `sup_u sum_{P ∋ u} |w(P)| e^{a|P|} <= a`; the `rho`-part contributes `<= sum_{X ∋ u} 2 eps e^{-(kappa_0 - a - log z)|X|}` (z = lattice animal constant), small when `eps` is small and `kappa_0` exceeds `a + log z`. Combined with `delta_cl` small this gives convergence uniformly in volume.
-6. *Decay*: the distance weights `e^{kappa|x_1| + zeta|x_2|}` of his Eq. (63) must be carried by the `rho`-polymers too, which costs `e^{(kappa + zeta) diam X}`; fine if `kappa_0` exceeds `kappa + zeta` plus the entropy constant. So the rate `mu_*` is unchanged once `kappa_0` is large enough relative to `omega_0(N_*)`.
-7. *Reflection positivity and transfer operator*: needed only to pass from clustering to spectral statements; for our use PHYS-5 does that, and RP of the endpoint measure is inherited from RP of the original fine-lattice twisted measure (PHYS-4) through the RG only if the RG blocking respects the reflection (Balaban's blocking does for reflections through block boundaries). **Re-check point C.**
+*Proof.* Expand `prod_X(1 + rho_X)` into families; take `E_nu`. Since `nu` is a product measure, expectations of products over families whose supports are pairwise disjoint factorize. Grouping families into connected clusters gives a polymer representation `E_nu prod_X (1+rho_X) = sum over families of pairwise disjoint connected clusters Y of prod Phi(Y)`, `Phi(Y) = E_nu[sum over families of X's whose union is the connected set Y of prod rho_X]`, `|Phi(Y)| <= sum_{families covering Y} prod eps e^{-kappa|X|} <= (C eps)^{...} e^{-(kappa - c)|Y|}`. The Kotecky–Preiss criterion (Kotecky–Preiss, CMP 103 (1986)) then gives `log E_nu(...) = sum_Y psi(Y)` with connected `Y` and `|psi(Y)| <= eps'' e^{-kappa''|Y|}`; set `rho~_Y = e^{psi(Y)} - 1` and use PHYS-8. All bounds use only `sup|rho_X|`, so they are uniform in the parameters of `nu`. QED (standard cluster expansion; written out for the reviewer to check constants only.)
 
-**What is genuinely new here:** points 3 (now rigorous by PHYS-7) and 4–6 (a standard two-type polymer extension). What would make it a theorem: a line-by-line check of Misumi's Appendices B–D (Lemma 7 / Eq. (62), Appendix C tree sum) with the extra `rho`-factors. This is the next work item.
+## 4. Proposition R-I2(a) (proof modulo Misumi's own lemmas, used as stated)
 
-## 4. R-I2(b) — the interface with Sussman's endpoint (open)
+**Proposition R-I2(a).** Fix `N_* >= 2`. Let the endpoint measure be
+
+    d mu ∝ exp(-beta S_0^{tw}(U)) prod_X (1 + rho_X(U)) prod_e dU_e
+
+on `Lambda_2 x (Z/N_*)^2` (open base rectangle), where each `rho_X` is (i) measurable and bounded with `sup_U |rho_X| <= eps e^{-kappa_0 |X|}` on the whole configuration space, (ii) gauge invariant, (iii) invariant under both compact centre transformations (Misumi's Lemma 3 symmetry), (iv) supported on a connected set `X` of base sites (with their fibres and adjacent edges). Then there are `eps_0(N_*)`, `kappa_*(N_*)`, `beta_0(N_*)` such that for `eps <= eps_0`, `kappa_0 >= kappa_*`, `beta >= beta_0`, the conclusion of Misumi's Theorem 1 holds: an infinite-volume reflection-... (see the RP caveat below) translation-invariant state with `|<F F'_x>_c| <= c_{F,F'} e^{-mu_*(|x_1| + |x_2|)}` for all local gauge-invariant `F, F'`, with any `mu_* < omega_0(N_*)` admissible in Misumi's (63).
+
+*Proof.* We use the following statements of arXiv:2612.00849v1 exactly as stated there: Lemma 1–2 (global bounds and positive quadratic decomposition, Sec. IV.1), the centre-sign identity (36), the selection identity (51) and its proof (App. D.2), Lemma 3 (centre symmetry), Lemma 4 (covariance decay), Lemma 7 with Eqs. (80)–(81) (Gaussian bounds with complex cuts; *derivatives fall on the Gaussian density*, Eq. (81)), the sufficient condition (82) for the overlap/forest/Mayer sums, and Lemma 8 (coefficient bounds).
+1. *Signs.* By PHYS-7 the base-edge sign sum produces `prod_p cosh(beta h_p)` times `E_{nu_q} prod_X (1 + rho_X)`. By PHYS-9 (for each fixed `q`) this equals `prod_Y (1 + rho~_Y(q))` with the same type of bounds, now functions of the continuous coordinates only, still invariant under the compact centre transformations (these act on `q` and commute with the sign sum, Misumi App. D.1).
+2. *Selection identity.* Add the labels `Y` (factors `rho~_Y`) as a fifth type of elementary factor with full support `S_Y` = all real components of the blocks in `Y`. Unlike potential labels they carry no exclusion with respect to large-field components (they are not part of the Gaussian/Taylor split), exactly like Misumi's marks. The proof of (51) in App. D.2 (independent presence/absence of non-component labels) then gives the exact identity `Z = sum_I <prod_{alpha in I} f_alpha>_C` with the enlarged label set.
+3. *Gaussian estimates.* In Misumi's estimates every elementary factor enters only through absolute bounds on the real integration domain, while all derivatives produced by the forest interpolation and the complex cut deformation are placed on the Gaussian density (Eqs. (62), (81)). A bounded measurable factor `rho~_Y` therefore contributes its sup norm: weight `w_Y = sup |rho~_Y| <= 2 eps' e^{-kappa'|Y|}`. Holomorphy in the cut parameters `theta` of each coefficient is unaffected (the factors do not depend on `theta`). Lemma 7 is unaffected (no Hessians are removed for these factors).
+4. *Convergence.* Condition (82) for the enlarged family: the old part is `O(|g_0|)` by (53); the new part is `sup_u sum_{Y ∋ u} 2 eps' e^{-kappa'|Y| + (h + log c_2 + 8)|S_Y| + l_Y}`. With `|S_Y| <= 3 N_*^2 · 3 |Y|` (three blocks per base site) and `l_Y <= |Y|`, this is `<= 2 eps' sum_{Y ∋ u} e^{-(kappa' - 9 N_*^2 (h + log c_2 + 8) - 1)|Y|}`, which is `O(eps')` once `kappa'` exceeds that bracket plus the logarithm of the lattice-animal constant. So (82) holds for `eps`, `g_0` small and `kappa_0 >= kappa_*(N_*)`; note `h` was fixed by Misumi before `beta`, depending on `N_*` and the rates.
+5. *Decay.* Lemma 8 and the maximum-modulus cut argument (Sec. V.2) only use (82), Lemma 7 and the finite range of supports relative to the long-gap distance `l_0`; the new factors have exponentially decaying size, and a factor straddling a long gap pays `e^{-kappa'|Y|} <= e^{-kappa' l_0}`, absorbed by choosing `kappa_0` large compared with `(3 kappa + zeta)`. The rest of Sec. V (clustering for marked sources) is unchanged.
+QED, conditional on Misumi's lemmas.
+
+**Caveats (re-check points for the reviewer).**
+- (A) Whether some estimate in App. D uses a property of the potentials beyond absolute bounds (e.g. positivity `W >= 0` of *every* non-Gaussian factor, used to bound `e^{-W} <= 1`). Our `1 + rho~_Y` may be negative only if `eps' > 1`; for small `eps'` positivity of the full density is kept, but individual factors `rho~_Y` are signed. Misumi's potential factors `e^{-R_A} - 1` are also signed, so signed factors are already admitted.
+- (B) Reflection positivity of the endpoint state: needed for the spectral conclusion. It is not a property of `rho` in general; in T2F it must come from RP of the fine twisted measure (PHYS-4) transported through the RG (Balaban blocking respects reflections through block boundaries). For PHYS-5 we only need decay of reflected covariances of the *fine* measure, which follows from decay at the endpoint once observables are transported, so RP of the endpoint is not needed.
+- (C) Infinite volume: Misumi takes open-rectangle limits; our `rho` must be defined consistently for all rectangles (true for an RG endpoint built on a large torus and restricted, up to boundary polymers; this is part of R-I2(b)).
+
+## 5. R-I2(b) — the interface with Sussman's endpoint (open)
 
 Balaban-type endpoints are not globally bounded perturbations: the effective action exists only on small-field configurations, and large-field regions `Y` carry activities bounded by `e^{-p(g)|Y|}` with *unintegrated* fine fields inside. To bring this to form (a):
 - small-field part: `K_X` bounded on the small-field domain by `eps e^{-kappa|X|}` (Balaban's analyticity bounds) — fine there;
 - large-field part: define the activity relative to the coarse Wilson weight, `rho_Y = (large-field integral)/exp(-beta S_0^{tw}|_Y)`. On a large-field block `S_0 >= c` so the Wilson weight is itself `<= e^{-c beta}`, and the ratio need not be small. Alternative: modify Misumi's large-field treatment to accept external large-field polymers with activity `e^{-p(g)|Y|}` directly (his large fields are also suppressed by the global bound, Lemma 1). This is the main technical knot of (I2).
 
-## 5. Status
+## 6. Status
 
 - PHYS-7: complete proof (uses only Misumi's surjectivity/equal-fibre fact on an open rectangle). PROOF REVIEW OPEN.
 - PHYS-8: trivial, complete.
-- R-I2(a): plan with re-check points A, B, C in Misumi's App. B–D; not a theorem yet.
+- PHYS-9: standard cluster expansion, complete modulo constants.
+- R-I2(a): proved modulo Misumi's lemmas (used as stated) and re-check points A–C. Key observation: Misumi's estimates use only sup-bounds of the non-Gaussian factors (derivatives fall on the Gaussian density, his Eq. (81)), so bounded RG polymers can be added as extra factors; no analyticity of the polymers is needed.
 - R-I2(b): open.

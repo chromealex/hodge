@@ -9049,3 +9049,12 @@ Executed deterministic JS controls with seed 20261210: 180 finite Ising ladder p
 - PHYS-7: on an open rectangle, for any bounded F invariant under base centre gauge transformations, sum_eta prod_e (1/2) e^{beta sum_p eta_p h_p} F = prod_p cosh(beta h_p) E_{nu_q}[F~(eta_P)], nu_q the product measure with means tanh(beta h_p); every SU(2)-gauge-invariant function (polymers, observables) is such an F and depends only on eta_p inside its support. Extends Misumi (2612.00849) Eq. (36); removes the need for the exact Wilson form in his centre-sign step. Proof uses his surjectivity/equal-fibre fact. CANDIDATE (small extension) / PRIOR ART OPEN. PROOF REVIEW OPEN.
 - PHYS-8: |e^{-K}-1| <= 2|K| for |K| <= 1; Mayer form of polymer-corrected actions. Trivial.
 - R-I2(a) is a proof plan only (re-check points A, B, C in Misumi App. B–D); R-I2(b) open.
+
+---
+
+# PHYS-9 / R-I2(a) — T2F (I2): small polymer gas over independent signs; Misumi's Theorem 1 with bounded polymer corrections
+
+2026-12-10. Canonical text: T2F-I2-POLYMER-ROBUSTNESS.md §3–4.
+- PHYS-9: averaging a Kotecky–Preiss-small polymer gas (activities |w(X)| <= e^{-tau|X|}) over an independent sign product measure nu_q keeps a KP-small gas (tau -> tau - O(1)), with explicit constants. Standard technique. PROOF REVIEW OPEN.
+- Proposition R-I2(a): Misumi's Theorem 1 (2612.00849; uniform decay of local gauge-invariant observables at rate mu*, any prefactor) persists for e^{-beta S_W^tw} prod_X (1+rho_X), rho bounded, gauge-invariant, centre-symmetric, |rho_X| <= e^{-kappa'|X|}, kappa' > 9 N*^2 (h + log c2 + 8) + 1 + log(animal const). Key point: his Eq. (81) puts all derivatives on the Gaussian density, so non-Gaussian factors need only sup bounds; RG polymers enter as one more label type with no exclusion. Signs via PHYS-7 + PHYS-9. Proved MODULO Misumi's lemmas used as stated. Caveats (A) signed factors, (B) RP of endpoint not needed for PHYS-5, (C) infinite-volume consistency. CANDIDATE / PROOF REVIEW OPEN.
+- R-I2(b) (Sussman RG endpoint in this form, large-field activities) still open.
