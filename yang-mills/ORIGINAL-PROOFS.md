@@ -15203,3 +15203,66 @@ horizontal projection (needs FP gap; twist eaters give FP gap 0.76–2, OT-2b) a
 Scope: on R^4 there is no tree-level mass and the margin in (i) vanishes, so OT-A4 is specific to T2F (and similar
 massive-at-tree-level settings); it would give a non-cluster-expansion proof of Misumi's Theorem 1 that composes with
 RG maps (OT-6).
+
+# OT-A5…OT-A7 and Lemma DP — small fields, twisted Gaussian gauge field, rare-insertion products
+
+Date: 2026-12-10. Route note (RU): `OT-LIPSCHITZ-TRANSPORT.md` §8. Code: `tools/ot/gauge_gs_twist.py`. PROOF REVIEW OPEN.
+
+## OT-A5 (small-field comparison of site laws)
+
+SU(2) link update. With V = sum of the (twist-signed) staples of link l, a quaternion, the conditional law is von Mises–Fisher
+on S^3: density prop. to exp(beta <U, conj V>_{R^4}) = exp(kappa <U, Vt^{-1}>), kappa = beta|V|, Vt = V/|V|. Site map:
+U = Vt^{-1} R_kappa(z), z ~ N(0, I_3), R_kappa(z) = (cos theta, sin theta z/|z|), theta = F_kappa^{-1}(F_chi3(|z|)), F_kappa the CDF of
+the vMF polar angle (density prop. to sin^2 theta e^{kappa cos theta}).
+Small-field set Sigma_delta(l): every plaquette meeting the staples of l has |U_p - eps_p I| <= delta (eps_p the twist sign);
+then in a local axial gauge on that finite neighbourhood all links there are within C delta of the twist-eater values
+(standard: link deviations <= C(size) x plaquette deviations on a tree-gauge cube), and |V| >= 2(d-1) - C delta = 6 - C delta.
+Lemma. On Sigma_delta(l), in left-trivialised coordinates,
+   |A_{lm}(x, z) - A^G_{lm}| <= C (delta + |z| / sqrt(beta)),   |b_l(x, z) - kappa_0^{-1/2} I| <= C kappa_0^{-1/2} (delta + (1 + |z|^2)/kappa_0),
+with A^G the Gaussian (vacuum Hessian H) Gibbs influences, kappa_0 = beta H_ll = 6 beta, C independent of beta.
+Proof. A = Ad(R_kappa(z)^{-1}) A_0(x), where A_0(x) is the derivative of x -> Vt(x)^{-1} (a smooth function on the compact set
+{|V| >= 5}); A_0(x*) = A^G at the vacuum (the linearisation of the vMF mode map is the Gaussian conditional-mean map, since
+both are the derivative of the same staple-sum map), so |A_0(x) - A^G| <= C delta by Taylor. Ad(R^{-1}) = I + O(theta) and
+theta <= C|z|/sqrt(kappa) on {|z| <= sqrt(kappa)} (and trivially bounded otherwise, which is absorbed in C|z|/sqrt(beta)).
+For b: R_kappa(z) = exp(z/sqrt(kappa) (1 + O((1+|z|^2)/kappa))) from the large-kappa expansion of F_kappa^{-1} ∘ F_chi3, and
+kappa = kappa_0 (1 + O(delta)). []
+Moments off Sigma_delta: |A| + |b| <= C/|V| (derivative of V/|V|), and |V| (sum of six unit quaternions, conditioned on the rest)
+has density O(|V|^3) near 0 in R^4, so E|V|^{-p} < infinity for p < 4.
+
+## OT-A6 (Gaussian twisted gauge field; numerics)
+
+H = sum_p B_p^T B_p on Z_M^2 x T_N^2 (adjoint, left-trivialised; background i sigma_1, i sigma_2 in the torus directions, all
+torus plaquettes at the twisted vacuum), no gauge fixing. Results: dim ker H = 3 #sites exactly with twist (pure gauge; no
+torons), extra zero modes without twist (M=4: 441 vs 432); lambda_+ = 1 = 2(1 - cos(pi/3)) for N=3. Chromatic (2 parities x 4
+directions) Gauss–Seidel H-seminorm contraction per sweep (asymptotic, random start, 10 decades): twisted N=3: 0.569/0.579/0.557
+at M=8/16/24 (proved bound 0.960 at M=4); N=5: 0.825/0.810 at M=8/16. Untwisted: 0.713/0.919/0.962 (N=3), 0.722/0.920 (N=5) -> 1.
+Entrywise Dobrushin row sum = 3 in all cases.
+
+## OT-A7 (coherent products with rare local insertions)
+
+Chromatic scan: each colour class has no two links in a common plaquette, so each sweep is a product of c finite-range steps and
+G_t = D_x Psi_t has finite range R_c. Write G_t = G^G + Delta_t, Delta_t = sum_x Delta_{t,x} with Delta_{t,x} supported in the
+R_c-neighbourhood of x and determined by the site data at x.
+Lemma. Assume (H1) entrywise |((G^G)^n)_{ly}| <= C_0 q_0^n e^{-d(l,y)/r} for all n (from OT-A2 + Combes–Thomas), and (H2)
+E prod_{j=1}^k |Delta_{t_j, x_j}|^2 <= eps^k for all distinct space-time points (t_j, x_j) (t_1 < ... < t_k allowed equal? no:
+one insertion per chosen time after regrouping by times; points at equal time are absorbed into Delta_t's local pieces).
+Then for r' > r, || (G_s ... G_1)_{li} ||_{L^2} <= C_0 (q_0 + C_0 K_{r,r'} R_c^D sqrt(eps))^s e^{-d(i,l)/r'}, with
+K_{r,r'} = sup_y sum_x e^{-(d(y,x))(1/r - 1/r')} finite.
+Proof. Expand prod_t (G^G + Delta_t) as a sum over k, times t_1 < ... < t_k and positions x_1..x_k of
+P = (G^G)^{n_k} Delta_{t_k x_k} ... Delta_{t_1 x_1} (G^G)^{n_0}, n_0 + ... + n_k = s - k. The G^G factors are deterministic;
+bound each entry by (H1), multiply kernels and sum over intermediate positions using e^{-a/r} e^{-b/r} <= e^{-(a+b)/r'} e^{-(a+b)(1/r-1/r')}
+and the triangle inequality, which keeps the rate r' through any number of insertions at the cost K R_c^D per insertion.
+By (H2) and Cauchy–Schwarz-free factorisation ||P_{li}||_{L^2} <= (deterministic bound) eps^{k/2}. Minkowski over patterns and the
+binomial sum give the claim. []
+Consequence. If C_0 K R_c^D sqrt(eps) < 1 - q_0, criterion LD (OT-A3) holds, hence clustering and gap at the T2F top level.
+
+## Lemma DP (dynamic Peierls) — OPEN, the only remaining input
+
+Statement. For the stationary chromatic heat-bath chain of the fixed-N_c twisted model, beta >= beta_0(N_c), delta = beta^{-1/4}:
+for all distinct space-time points, E prod_j |Delta_{t_j,x_j}|^2 <= (C(delta^2 + 1/beta) + C e^{-c beta delta^2})^k.
+Status. On good points the bound follows from OT-A5 because the noise z at (t,x) is independent of the past; on bad points from the
+moment bound of OT-A5. Missing: joint rarity of bad points at different times (single-time = equilibrium Peierls, standard).
+Plausible mechanism: deterministic healing of local excitations of the zero-temperature twisted Wilson dynamics, with graded
+(Balaban-type) thresholds since one bad link shifts neighbouring staples by O(1/6) > delta. Next: DP-1 numerics (factorisation of
+joint bad-point frequencies across sweeps), DP-2 deterministic healing lemma in finite volume.
+With N_c = 3: 1 - q_0 ~ 0.04 (proved) or ~0.44 (observed), so the requirement is C sqrt(eps) < 0.04, i.e. beta >~ 10^3 C^4.
