@@ -7003,3 +7003,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-37 — marked Hermitian lifting and height normalization
 
 **Status:** exact normalization audit (Stein–Wuthrich PDF pages 1770,1774,1776; Burns–Venjakob comparison) supports class (2,2) under canonical Kummer/duality identifications of STRING-35. Proved lifting of any specified integral augmentation isometry to a full strict presentation congruence preserving its marking, and exact characterization of determinant multipliers with constant one. 48 synthetic exact cases PASS. No independent full audit of Nekovar's theorem, actual cochain isometry or zeta-element normalization; no new Sha closure or BSD proof. Specialized marked-lifting deduction novelty unverified. [Proof and handoff](theory-string-37-marked-height-lift.md).
+
+
+---
+
+## BSD-STRING-38 — leading scalar by cyclotomic traces
+
+**Status:** exact Lagrange trace reconstruction of c2 modulo p^n from nontrivial finite characters, optimal local trace-precision bound for independent errors via different, and second-digit identity using low-level moments plus c_(p+1) mod p. Executed independent C replay at 5,13,61 (PASS; raw c2 residues 8,21,1525). No new digits or Sha closure, no common zeta element or complex comparison. Classical interpolation and trace duality; specialization novelty unverified. [Proof and handoff](theory-string-38-trace-leading.md).

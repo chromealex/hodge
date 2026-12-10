@@ -1,0 +1,42 @@
+{
+  "status": "PASS_EXACT_TRACE_LEADING",
+  "cases": [
+    {
+      "p": 5,
+      "ap": -2,
+      "alpha": 13,
+      "low": [
+        0,
+        10,
+        8
+      ],
+      "high": 4,
+      "c2": 8
+    },
+    {
+      "p": 13,
+      "ap": -6,
+      "alpha": 137,
+      "low": [
+        0,
+        130,
+        99
+      ],
+      "high": 2,
+      "c2": 21
+    },
+    {
+      "p": 61,
+      "ap": -10,
+      "alpha": 3345,
+      "low": [
+        0,
+        2135,
+        2928
+      ],
+      "high": 51,
+      "c2": 1525
+    }
+  ],
+  "lowerTermsZero": true
+}
