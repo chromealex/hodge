@@ -1,0 +1,17 @@
+name: Beal AR135 one-disk Chabauty certificate
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar135-one-disk.yml'
+      - 'beal-search/verifyAR135.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node beal-search/verifyAR135.mjs
