@@ -1,0 +1,24 @@
+To the Editors of Research in Number Theory
+
+Dear Editors,
+
+I submit the manuscript "An algebraic cycle at a Guillera point of the Dwork pencil and the arithmetic of its Asai motive" for consideration in Research in Number Theory.
+
+The Almkvist-Guillera series for 1/pi^2 lives at the rational fibre X: sum x_i^6 = 10 prod x_i of the Dwork pencil of sextic fourfolds. The rank-five block V of its middle cohomology has dense monodromy, so a Hodge class in V is atypical. The manuscript contains three results.
+
+1. A cycle. We construct an explicit rational surface on X modulo the Dwork group (the image of M_{0,5} under a monomial map with coefficients +-1/10) whose class has a nonzero component in V. Hence V contains a rational Hodge class, and the Hodge conjecture holds for it.
+
+2. The Galois representation. Using the cycle we prove that, for every prime l, V_l = Q_l(-2) + As(rho) (x) mu, where rho is an irreducible, odd Galois representation of weight (2,4) over K = Q(sqrt 19). Consequently L(V,s) has meromorphic continuation and a functional equation (via potential automorphy). This proves, at this point, the Galois-side version of the Asai structure predicted by Dembele, Panchishkin, Voight and Zudilin, and shows that the Hodge class cannot come from Hirzebruch-Zagier-type special cycles.
+
+3. Special values. Through the spin lift, the class becomes real multiplication by Z[sqrt 19] on a Calabi-Yau threefold motive U, which descends to Q. Numerically, L(U,s) has conductor 2^10 * 19^4 and root number +1, L(U,2) is nonzero, and L(U,2) equals pi^4 times an explicit Deligne period times 2^8 * 5^5 / (3^7 * 19^2) to 32 digits, in agreement with Deligne's conjecture. We also give the resulting conditional Bloch-Kato prediction. We are not aware of an earlier check of Deligne's conjecture for a Hilbert modular motive of non-parallel weight realised in a Calabi-Yau threefold.
+
+Theorems on the cycle and on the Galois structure are proved; all numerical statements are labelled as such. All computations can be reproduced with the scripts in the public repository https://github.com/chromealex/hodge. The manuscript has not been posted on arXiv.
+
+An AI system (Claude Opus 5.5, Anthropic) was used to assist with computations, literature searches, drafting and re-checking; this is documented in the manuscript (section "Methods and use of AI tools" and the Statements and Declarations), and I take full responsibility for its content.
+
+The manuscript has not been published and is not under consideration for publication elsewhere. Related manuscripts with different results are under consideration at other journals: on Hodge classes of monomial deformations of Fermat fourfolds (manuscripta mathematica), on a CM point of the Calabi-Yau operator AESZ 258 (Journal of Number Theory) and on Fermat sixfolds (Experimental Mathematics).
+
+Sincerely,
+Aleksandr Silaev
+Zillion Whales LLC, Paphos, Cyprus
+chrome.alex@gmail.com

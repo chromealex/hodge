@@ -32,7 +32,7 @@
 * Параллельно: Бил (`feature/beal-search`), BSD (`research/birch-swinnerton-dyer`),
   Янг–Миллс (`research/yang-mills`), Коллатц (`research/collatz`, разведка), P vs NP (`complexity/` в main, только аудиты).
 * Честный итог на сегодня: узлы уровня Clay во всех ветках упираются в одну открытую лемму без метода
-  (ROADMAP-TREES.md §5). Реальный выход — статьи о частных случаях; пять статей готовы, четыре поданы.
+  (ROADMAP-TREES.md §5). Реальный выход — статьи о частных случаях; пять статей готовы, три на рецензии, paper5 (отказ Ramanujan J) усилена и готовится в RNT, Бил ждёт q = 11.
 
 Одобренная пользователем дорожная карта (2026-12-10 ~07:24 UTC):
 1. Ходж: AESZ 258 (сделано, подано в JNT) + циклы в точках Гильеры w = −(3/4)^6, −1/80^3;
@@ -159,7 +159,7 @@ C-1 (сертифицированная граница m-циклов > 133, Mac
 
 | Статья | Журнал | ID / статус (10.12) | Что ждём | Что добавить при доработке |
 |---|---|---|---|---|
-| paper5, цикл при ψ = 5/3 (`submissions/ramanujan-guillera/`) | The Ramanujan Journal (Springer SNAPP) | подано 11:11 UTC, статус Technical Check | техпроверка → рецензия | правки рецензента paper5 (DPVZ = Table 2.10/5.2, смягчить «exactly»/«explicit», атрибуция GGKP не сверена с полным текстом) |
+| paper5, цикл при ψ = 5/3 (`submissions/rnt-guillera/`, старая копия `submissions/ramanujan-guillera/`) | Ramanujan J — **desk reject 2026-12-10 17:33 UTC** (Ono: новизна, бэклог) → **Research in Number Theory** (Springer SNAPP) | статья усилена (main): новые §7 «Galois structure» (HZ-1/2a/2, теорема) и §8 «L-функция U и гипотеза Делиня» (CC-7, BK-1..5, численно), RM no-go в «Earlier attempts»; пакет `/mnt/project-files/journal-submissions/rnt-guillera/` (FORM-VALUES.md); НЕ подано | проверка рецензентом §§7–8 → подача пользователем | правки рецензента paper5 из прошлого прохода (DPVZ = Table 2.10/5.2, смягчить «exactly»/«explicit», GGKP) |
 | Объединённая статья о Дворке (`submissions/manuscripta-dwork/`) | manuscripta mathematica (Editorial Manager) | **MAMA-S-26-00516**, подано 11:33 UTC, запрошен редактор S. Schreieder | рецензия | текстовые замечания `paper/REFEREE-REPORT.md` |
 | paper6, AESZ 258 (`submissions/jnt-cm/`) | J. Number Theory (Elsevier) | подано пользователем в своём браузере ~11:48 UTC; ID — в аккаунте пользователя (здесь не записан); пользователь должен был подтвердить учётку по почте | рецензия | **`paper6-addendum/`**: новый §7 (Тейт для X̂×X̂ безусловно, HC ⇔ V не CM), библиография, правки аннотации/введения/заключения — список в `paper6-addendum/CHANGES.md` |
 | paper4, шестимерники (`submissions/expmath-sixfolds/`) | Experimental Mathematics (Taylor & Francis) | **Submission ID 266616738**, подано 12:00 UTC | рецензия | указать версию ИИ: **«Claude Opus 5.5»** (T&F требует версию, в тексте сейчас «Claude, Anthropic»); имя в профиле и в статье различается — сверить с пользователем |

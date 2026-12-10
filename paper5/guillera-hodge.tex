@@ -17,7 +17,7 @@
 \newcommand{\R}{\mathbb{R}}
 \DeclareMathOperator{\End}{End}
 
-\title[An atypical algebraic class on the Dwork sextic]{An algebraic cycle for an atypical Hodge class on the Dwork sextic fourfold, and Hodge classes of real-multiplication type at the Guillera points}
+\title[An algebraic cycle at a Guillera point]{An algebraic cycle at a Guillera point of the Dwork pencil and the arithmetic of its Asai motive}
 \author{Aleksandr Silaev}
 \address{Zillion Whales LLC}
 \date{December 2026}
@@ -25,7 +25,7 @@
 \begin{document}
 \sloppy
 \begin{abstract}
-Let $X_\psi\subset\mathbb{P}^5$ be the Dwork pencil $\sum x_i^6=6\psi\prod x_i$, and let $V\subset H^4(X_\psi,\Q)$ be the rank-five block invariant under the Dwork group, with Hodge numbers $(1,1,1,1,1)$. For a very general fibre $V$ contains no Hodge class. We give numerical evidence, to 35--60 digits, that $V$ contains a rational Hodge class at the three parameters $w=\psi^{-6}\in\{(3/5)^6,\,-(3/4)^6,\,-1/80^3\}$ where Guillera-type Ramanujan series for $1/\pi^2$ exist, and none at nearby control points. At the rational fibre $\sum x_i^6=10\prod x_i$ ($\psi=5/3$) we write the class explicitly, $v=\gamma_1-15\gamma_2+6\gamma_3+\gamma_4$ with $v^2=114=6\cdot 19$, in a rational basis of vanishing-type cycles. We reduce its existence to two explicit identities between $\pi$ and the Taylor coefficients of a $\Gamma$-normalised hypergeometric series, of which the Almkvist--Guillera series is one component. Through the spin isomorphism $V\otimes\varepsilon\cong\Lambda^2_0U$ with the Almkvist--van Straten--Zudilin Calabi--Yau operator, the class corresponds to an integral endomorphism $\varphi$ of the weight-three Hodge structure with $\varphi^2=19$, i.e.\ to \emph{real multiplication} by $\Z[\sqrt{19}]$, not to a rational splitting. This distinguishes these points from the split ``Hodge points'' recently certified by Gaiur--Golyshev--Kerr--Pichon-Pharabod. The Euler factors agree with the Asai structure conjectured by Demb\'el\'e--Panchishkin--Voight--Zudilin. Finally, we construct an explicit rational surface $S_1$ on $\sum x_i^6=10\prod x_i$ modulo the Dwork group: the image of $\mathcal{M}_{0,5}$ under a monomial map in the units $t,t-1,t-\tau,\tau,\tau-1$ with coefficients $\pm1/10$. Its class has a nonzero component in $V$. Since $h^{2,2}(V)=1$, this proves that $V$ contains a nonzero rational Hodge class on this fibre and that every such class is algebraic. In other words, the Hodge conjecture holds for this atypical class. For the other two Guillera points no cycle is known.
+Let $X\subset\mathbb{P}^5$ be the sextic fourfold $\sum x_i^6=10\prod x_i$, the fibre $\psi=5/3$ of the Dwork pencil, and let $V\subset H^4(X,\Q)$ be the rank-five block invariant under the Dwork group, with Hodge numbers $(1,1,1,1,1)$. Its monodromy is Zariski dense in $SO(V)$, so Hodge classes in $V$ are atypical. The parameter $\psi=5/3$ is the first Guillera point: the Almkvist--Guillera series for $1/\pi^2$ lives there. We construct an explicit rational surface on $X/G$, the image of $\mathcal{M}_{0,5}$ under a monomial map, whose class has a nonzero component in $V$. Hence $V$ contains a rational Hodge class and it is algebraic. We then use the cycle to determine the arithmetic of $V$: for every $\ell$ the Galois representation splits as $\Q_\ell(-2)\oplus\mathrm{As}_{K/\Q}(\rho)\otimes\mu$ with $K=\Q(\sqrt{19})$ and $\rho$ irreducible, odd, of weight $(2,4)$; consequently $L(V,s)$ has meromorphic continuation and a functional equation. Through the spin lift, the class corresponds to real multiplication by $\Z[\sqrt{19}]$ on a Calabi--Yau threefold motive $U$, which descends to $\Q$. Numerically, $L(U,s)$ has conductor $2^{10}\cdot19^4$ and root number $+1$, $L(U,2)\neq0$, and $L(U,2)$ equals $\pi^4$ times an explicit Deligne period times $2^8\,5^5/(3^7\,19^2)$ to $32$ digits, in agreement with Deligne's conjecture. We also record numerical Hodge classes at nine further Guillera-type points.
 \end{abstract}
 \maketitle
 
@@ -35,7 +35,7 @@ The Dwork pencil
 \[
 X_\psi:\ x_0^6+\dots+x_5^6-6\psi\,x_0x_1\cdots x_5=0\subset\mathbb{P}^5
 \]
-is a one-parameter family of Calabi--Yau fourfolds. Its middle cohomology splits under the Dwork group $G\cong(\mu_6)^6_{\prod=1}/\mu_6$ of order $6^4$. The Hodge classes of the non-invariant part that persist over the whole pencil are known to be algebraic (via explicit cycles and Fano quotient arguments). The $G$-invariant part $V=H^4(X_\psi,\Q)^G$ has rank $5$ and Hodge numbers $(1,1,1,1,1)$; it is the variation of Hodge structure of the hypergeometric operator with $\alpha=(\tfrac16,\tfrac13,\tfrac12,\tfrac23,\tfrac56)$, $\beta=(1,\dots,1)$, with holomorphic period $\sum_n \frac{(6n)!}{n!^6}\,(6\psi)^{-6n}$. Its monodromy is Zariski dense in $SO(V)$ (Beukers--Heckman), so the Hodge classes in $V$ are atypical: they occur on a countable set of fibres, and whether they are algebraic is a genuinely open instance of the Hodge conjecture.
+is a one-parameter family of Calabi--Yau fourfolds. Its middle cohomology splits under the Dwork group $G\cong(\mu_6)^6_{\prod=1}/\mu_6$ of order $6^4$. The Hodge classes of the non-invariant part that persist over the whole pencil are known to be algebraic (via explicit cycles and Fano quotient arguments). The $G$-invariant part $V=H^4(X_\psi,\Q)^G$ has rank $5$ and Hodge numbers $(1,1,1,1,1)$; it is the variation of Hodge structure of the hypergeometric operator with $\alpha=(\tfrac16,\tfrac13,\tfrac12,\tfrac23,\tfrac56)$, $\beta=(1,\dots,1)$, with holomorphic period $\sum_n \frac{(6n)!}{n!^6}\,(6\psi)^{-6n}$. Its monodromy is Zariski dense in $SO(V)$ (Beukers--Heckman \cite{BH}), so the Hodge classes in $V$ are atypical: they occur on a countable set of fibres, and whether they are algebraic is a genuinely open instance of the Hodge conjecture.
 
 Throughout we put $w=\psi^{-6}$; then $\frac{(6n)!}{n!^6}(6\psi)^{-6n}=\frac{(6n)!}{n!^6}(w/6^6)^n$, and $w$ is the usual hypergeometric parameter.
 
@@ -75,13 +75,42 @@ u_5&=-\tfrac1{10}\tfrac{t^4(\tau-1)^2}{(t-1)(t-\tau)^2\tau^2}
 satisfies $\sum u_i=1$ and $\prod u_i=10^{-6}$ identically, so its image closure $S_1$ is a rational surface on $Z$. Let $\tilde S_1=\pi^{-1}(S_1)\subset X$. The $V$-component of $[\tilde S_1]$ is nonzero. Consequently $V(X)\cap H^{2,2}$ is a $\Q$-line spanned by an algebraic class, so the Hodge conjecture holds for the Hodge classes of $V(X)$. Numerically this line is $\Q v$.
 \end{theorem}
 
+The cycle has arithmetic consequences. Let $V_\ell$ be the $\ell$-adic realisation of $V$, a representation of $G_\Q=\mathrm{Gal}(\bar\Q/\Q)$.
+
+\begin{theorem}[\S\ref{sec:galois}]\label{thm:galois}
+Let $K=\Q(\sqrt{19})$. For every prime $\ell$,
+\[
+V_\ell\cong\Q_\ell(-2)\oplus V'_\ell,\qquad V'_\ell(2)\cong\mathrm{As}_{K/\Q}(\rho)\otimes\mu,
+\]
+where $\mu$ is a character of finite order and $\rho\colon G_K\to GL_2(\bar\Q_\ell)$ is absolutely irreducible, odd at both real places, with Hodge--Tate weights $\{0,3\}$ and $\{0,1\}$ at the two embeddings of $K$ (weight $(2,4)$). The representation $V'_\ell$ is irreducible, it has no Tate classes over any finite extension, and $L(V,s)=\zeta(s-2)\,L(V',s)$ has meromorphic continuation to $\C$ and satisfies the expected functional equation.
+\end{theorem}
+
+The theorem uses the cycle in an essential way: without it one only knows the Euler factors at finitely many primes. It matches the Asai structure conjectured by Demb\'el\'e, Panchishkin, Voight and Zudilin \cite{DPVZ} (their row \#12), and it shows that the Hodge class lives in the Tate summand $\Q(-2)$ and cannot come from Hirzebruch--Zagier-type special cycles, which live in Asai parts (Remark~\ref{rem:hz}).
+
+On the weight-three side, $V\otimes\varepsilon\cong\Lambda^2_0U$ for the motive $U$ of a Calabi--Yau operator of Almkvist--van Straten--Zudilin \cite{AvSZ}, evaluated at $x_0=(28\sqrt{19}-125)/(28\sqrt{19}+125)\in K$. The Hodge class becomes an integral endomorphism $\varphi$ of $U$ with $\varphi^2=19$, i.e.\ real multiplication (Proposition~\ref{prop:rm}). The twist of $U$ by an explicit Hecke character descends to a motive $U_\Q$ over $\Q$ of rank four and weight three.
+
+\begin{observation}[\S\ref{sec:lfun}]\label{obs:lfun}
+The $L$-function $L(U_\Q,s)$, with the local factors of \S\ref{sec:lfun}, satisfies $\Lambda(s)=\Lambda(4-s)$ for $\Lambda(s)=N^{s/2}\Gamma_\C(s)\Gamma_\C(s-1)L(U_\Q,s)$, $N=2^{10}\cdot19^4$, to the working precision ($28$ bits from $39\,837$ coefficients). Its only critical value is the central one,
+\[
+L(U_\Q,2)=1.20899980507267727129393193092567\ldots\neq0,
+\]
+and
+\[
+L(U_\Q,2)=\frac{2^8\cdot5^5}{3^7\cdot19^2}\,\pi^4\,x_0\,D^+(x_0)
+\]
+to $32$ digits, where $D^+(x_0)$ is the determinant of the periods of $(\Omega,\theta\Omega)$ over an explicit integral basis of $H_3(U)^+$. This is Deligne's conjecture \cite{Del} for $L(U_\Q,2)$, numerically.
+\end{observation}
+
+We are not aware of an earlier check of Deligne's conjecture for a motive of this kind, a Hilbert modular form of non-parallel weight over a real quadratic field realised in a Calabi--Yau threefold; for rigid Calabi--Yau threefolds over $\Q$ such checks go back to Cynk and van Straten \cite{CvS} and Yang \cite{Yang}. By the conjecture of Beilinson and Bloch, $L(U_\Q,2)\neq0$ predicts that the part of $CH^2_{\hom}$ cut out by $U$ is torsion; the Bloch--Kato conjecture predicts, under explicit normalisation assumptions, that the Tate--Shafarevich group of $U_\Q(2)$ has no $p$-part for $p\ge5$, $p\neq19$ (Remark~\ref{rem:bk}).
+
 \subsection*{Relation to the literature; what is new}
 \begin{itemize}
-\item \emph{Arithmetic.} Demb\'el\'e, Panchishkin, Voight and Zudilin \cite{DPVZ} list these three points (Table~2.10, rows 11--13; fields and levels in Table~5.2) among the specialisations of hypergeometric motives whose $L$-function they conjecture to be $L(\chi,s-2)$ times the Asai $L$-function of a Hilbert modular form of weight $(2,4)$. For $w=(3/5)^6$ the field is $\Q(\sqrt{19})$ (discriminant $76$, level $(8)$), for $w=-(3/4)^6$ it is $\Q(\sqrt{193})$, level $(1)$; for $w=-1/80^3$ they give the candidate field $\Q(\sqrt{129})$ with unknown level. Our Euler factors (\S\ref{sec:arith}) agree with this. The Asai structure is therefore \emph{not} new. The extra Tate class it predicts is the $\ell$-adic shadow of the Hodge class found here.
+\item \emph{Arithmetic.} Demb\'el\'e, Panchishkin, Voight and Zudilin \cite{DPVZ} list these three points (Table~2.10, rows 11--13; fields and levels in Table~5.2) among the specialisations of hypergeometric motives whose $L$-function they conjecture to be $L(\chi,s-2)$ times the Asai $L$-function of a Hilbert modular form of weight $(2,4)$. For $w=(3/5)^6$ the field is $\Q(\sqrt{19})$ (discriminant $76$, level $(8)$), for $w=-(3/4)^6$ it is $\Q(\sqrt{193})$, level $(1)$; for $w=-1/80^3$ they give the candidate field $\Q(\sqrt{129})$ with unknown level. Our Euler factors (\S\ref{sec:arith}) agree with this. The Asai shape of the $L$-function is therefore not new as a prediction; what is new is that the cycle proves the corresponding decomposition of the Galois representation (Theorem~\ref{thm:galois}), and that the extra Tate class it predicts is the class of an explicit surface.
 \item \emph{Mechanism.} Gaiur, Golyshev, Kerr and Pichon-Pharabod \cite{GGKP} prove that a number of fourth-order Calabi--Yau operators have fibres where the variation \emph{splits} rationally. Such a splitting produces an extra Hodge class in the five-dimensional $\Lambda^2_0$, i.e.\ a Hodge point of the kind studied here; the link between such points and Ramanujan-type series for $1/\pi^2$ goes back to Almkvist and Guillera \cite{AG}. Our points are of a different type. The weight-three structure $U$ with $\Lambda^2_0U\cong V\otimes\varepsilon$ does not split over $\Q$; instead it has real multiplication by $\Z[\sqrt{19}]$ (Proposition~\ref{prop:rm}). The methods of \cite{GGKP} produce endomorphisms $T$ with $T^2=1$ and do not apply directly (\S\ref{sec:rm}).
 \item \emph{New here (to our knowledge).} Numerically identified rational Hodge classes in $V$ for the sextic family at all three Guillera points, and in the analogous rank-five blocks of six other hypergeometric families at seven further DPVZ points (\S\ref{sec:other}); the explicit integral RM matrix; a two-identity criterion (Proposition~\ref{prop:two}); and, above all, the explicit surface $S_1$ of Theorem~\ref{thm:cycle}. We found no earlier cycle of this kind in the literature.
+\item \emph{Arithmetic of the motive.} Theorem~\ref{thm:galois} turns the conjectural Asai structure of \cite{DPVZ} at this point into a theorem (up to modularity over $K$ itself, which remains numerical), and Observation~\ref{obs:lfun} determines the conductor and the root number and checks Deligne's conjecture at the critical point.
 \end{itemize}
-Theorem~\ref{thm:cycle} is proved. Everything else (the classes at $w=-(3/4)^6$ and $-1/80^3$, the identification of the algebraic class with $v$, the RM structure) is numerical, at 35--65 digits.
+Theorems~\ref{thm:cycle} and~\ref{thm:galois} are proved. Everything else (the classes at the other Guillera points, the identification of the algebraic class with $v$, the RM matrix, the $L$-function of $U_\Q$ and its special value) is numerical, at 32--65 digits, and is labelled as such.
 
 \section{A rational basis for the invariant periods}\label{sec:basis}
 
@@ -205,6 +234,63 @@ $S_1+S_2$ is a limit of surfaces in a family defined for all $\psi$, so its $V$-
 Why the class in $V$ spans everything: $V$ has Hodge numbers $(1,1,1,1,1)$, so $\dim_\C V_\C\cap H^{2,2}=1$ and the rational Hodge classes in $V$ form a $\Q$-space of dimension at most one. The algebraic class $\alpha w\neq0$ therefore spans it. This needs no numerics. Only the statement that it is proportional to the explicit $v$ of Observation~\ref{obs:v} uses the period computation. The class is defined over $\Q$, which matches the trivial character in \S\ref{sec:arith}. The numerical coincidence $10=6\psi=\binom52$ suggests that $S_1$ comes from a binomial identity on $\mathcal{M}_{0,5}$; we have not found the analogous surfaces at $w=-(3/4)^6$ and $-1/80^3$ (scans of $5$-point supports in degree $5$ and of $\le4$-point supports in degree $6$ are empty).
 \end{remark}
 
+\section{Galois structure of $V$}\label{sec:galois}
+
+In this section $\ell$ is any prime, $V_\ell=V\otimes\Q_\ell$ is the $\ell$-adic realisation (the $G$-isotypic part of $H^4_{\mathrm{et}}(X_{\bar\Q},\Q_\ell)$; $G$ is defined over $\Q$), and $B$ is the cup-product pairing. The bad primes of $V$ are contained in $\{2,3,5,7,19\}$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:galois}]
+(a) \emph{The Tate summand.} The surface $S_1$, hence $\tilde S_1$, is defined over $\Q$, so its cycle class in $H^4(X_{\bar\Q},\Q_\ell(2))$ is $G_\Q$-invariant. The projection to $V_\ell$ is $G_\Q$-equivariant and, by Theorem~\ref{thm:cycle}, the image $v_\ell$ is nonzero. So $\mathrm{Frob}_p\,v_\ell=p^2v_\ell$ for all good $p$.
+
+(b) \emph{The complement.} $B$ is $G_\Q$-equivariant with values in $\Q_\ell(-4)$ and $B(v_\ell,v_\ell)\neq0$ (the class of a Hodge class in $V$ has nonzero self-intersection, since $B$ is definite on the real points of $V\cap H^{2,2}$). Hence $V'_\ell:=v_\ell^\perp$ is $G_\Q$-stable, $V_\ell=\Q_\ell v_\ell\oplus V'_\ell$, and $G_\Q$ acts on $V'_\ell(2)$ through $O(V'_\ell(2),B)\cong O_4$.
+
+(c) \emph{The determinant.} $\delta=\det V'_\ell(2)$ is a quadratic character unramified outside $\{2,3,5,7,19\}$, so $\delta=(d/\cdot)$ with $d\mid 2\cdot3\cdot5\cdot7\cdot19$ up to sign: $64$ possibilities. By (a), $\det(\mathrm{Frob}_p\mid V)=p^{2}\det(\mathrm{Frob}_p\mid V')$, and $\det(1-\mathrm{Frob}_pT\mid V)$ is the Euler factor of the hypergeometric motive $H(\tfrac16,\tfrac13,\tfrac12,\tfrac23,\tfrac56;1^5\mid z)$ at $z=\psi^6$ (Katz; Beukers--Cohen--Mellit \cite{BCM}; the absence of a twist was confirmed by counting points on $X/G$), computable exactly. At the $73$ good primes $p<400$ one finds $\delta(p)=(76/p)$, and the $64$ candidates are already separated by these primes. Hence $\delta=\varepsilon_K$ is the character of $K=\Q(\sqrt{19})$.
+
+(d) \emph{Asai shape.} Since $O_4=\bigl((SL_2\times SL_2)/\mu_2\bigr)\rtimes\Z/2$ with $SO_4$ the kernel of $\det$, $G_K$ maps to $SO_4$ and $G_\Q\smallsetminus G_K$ swaps the two factors. Projective representations of $G_K$ lift to $GL_2$ (Tate; for geometric $\ell$-adic representations see Wintenberger \cite{Win} and Patrikis \cite{Pat}), so $V'_\ell(2)|_{G_K}\cong\rho\otimes\rho'$, and conjugation by an element of $G_\Q\smallsetminus G_K$ identifies $\rho'$ with $\rho^c$ up to a character. The standard description of $O_4$-valued representations then gives $V'_\ell(2)\cong\mathrm{As}_{K/\Q}(\rho)\otimes\mu$.
+
+(e) \emph{Weights.} The Hodge numbers of $V'$ are $h^{4,0}=h^{3,1}=h^{1,3}=h^{0,4}=1$, so at each embedding the Hodge--Tate weights of $V'_\ell$ are $\{0,1,3,4\}$. If $\rho$ has weights $\{a,a+m\}$ and $\{b,b+n\}$ at the two embeddings, $\rho\otimes\rho^c$ has weights $\{a+b,a+b+m,a+b+n,a+b+m+n\}$; hence $\{m,n\}=\{1,3\}$.
+
+(f) \emph{Irreducibility.} A reducible $\rho$ would have algebraic Hecke characters of the real quadratic field $K$ as subquotients; their infinity types are parallel, forcing $m=n$, contrary to (e). The same argument applies on every open subgroup, so $\rho$ is absolutely irreducible.
+
+(g) \emph{Oddness.} Let $c\in G_K$ be a complex conjugation and $\tilde c$ its conjugate at the other real place, so $\rho^c(c)=\rho(\tilde c)$. Complex conjugation acts on $V'\otimes\C$ by swapping $H^{p,q}$ and $H^{q,p}$, and $V'$ has no $(2,2)$-part, so $\mathrm{tr}(c\mid V')=0$; thus $\rho(c)$ and $\rho(\tilde c)$ are not both scalar. Suppose $\rho$ is not dihedral. Using $\mathrm{ad}=1\oplus\mathrm{ad}^0$ and comparing Hodge--Tate weights ($\{-3,0,3\}$ and $\{-1,0,1\}$ for $\mathrm{ad}^0\rho$ at the two embeddings, reversed for $\mathrm{ad}^0\rho^c$), one checks that $\mathrm{Hom}_{G_K}(V'_\ell(2),V'_\ell(2)\otimes m')$ is nonzero only for $m'=1$, and is then a line. The cycle pairing and $\omega_\rho\otimes\omega_{\rho^c}$ ($\omega$ the symplectic forms) give two invariant nondegenerate forms with multipliers $1$ and $\det\rho\cdot\det\rho^c\cdot\mu^2$, so the latter is trivial on $G_K$ and $\det\rho(c)\det\rho(\tilde c)=1$. If $\rho(c)$ were scalar, $\rho(\tilde c)$ would not be, and the product of determinants would be $-1$. Hence $\det\rho(c)=-1$ at both places. If $\rho$ is dihedral, $\rho\cong\mathrm{Ind}_L^K\phi$ with $L$ totally imaginary (over a real place of $L$ an algebraic $\phi$ would give equal weights), and $\rho(c)$ swaps the two lines, so again $\det\rho(c)=-1$.
+
+(h) \emph{No Tate classes; irreducibility of $V'$.} An invariant in $\rho\otimes\rho^c\otimes\mu$ over an open subgroup would give $\rho^c\cong\rho^\vee\otimes\mu^{-1}$ there; but the weight gap of $\rho^c$ at an embedding is that of $\rho$ at the other one, $1\neq3$. For the same reason, by Goursat's lemma the identity component of the Zariski closure of the image of $(\rho,\rho^c)$ contains $SL_2\times SL_2$ in the non-dihedral case (a central torus is excluded because $\mathrm{ad}^0\rho$ has weights $\{-3,0,3\}$, a non-central one would make $\rho$ dihedral), so $\rho\otimes\rho^c$ is irreducible and so is $V'_\ell$.
+
+(i) \emph{$L$-functions.} The system $\{V'_\ell(2)\}_\ell$ is weakly compatible, pure, regular (Hodge--Tate weights $-2,-1,1,2$), irreducible, and essentially self-dual for the orthogonal cycle pairing with trivial multiplier, which has the right parity. By Barnet-Lamb--Gee--Geraghty--Taylor \cite[Thm.~C]{BLGGT} it is potentially automorphic, and $L(V',s)$ has meromorphic continuation and the expected functional equation. In the dihedral case $\rho$ is automorphic by automorphic induction, and Asai's theory \cite{Asai} applies. Also $\rho$ itself, being odd, regular and irreducible, is potentially modular by Taylor \cite{Tay}.
+\end{proof}
+
+\begin{remark}\label{rem:hz}
+By (h) and $V'\otimes\C\cap H^{2,2}=0$, any algebraic class in $V$ lies in the Tate summand. Special cycles of Hirzebruch--Zagier or Kuga--Sato type over the Hilbert modular surface of $K$ produce Tate classes in Asai parts, i.e.\ poles of $L(\mathrm{As}\,\rho\otimes\chi,s)$, and there are none. Moreover the period domain of $V$ (Hodge numbers $(1,1,1,1,1)$) is not Hermitian symmetric. So the cycle $S_1$ is not explained by Shimura-variety constructions. Conceptually (\S\ref{sec:rm}): if $U=\mathrm{Ind}_K^\Q W$, then $\Lambda^2U=\mathrm{Ind}_K^\Q(\Lambda^2W)\oplus\mathrm{As}(W)\otimes(\mathrm{sign})$ and $\mathrm{Ind}_K^\Q\Lambda^2W\cong\Q(-3)\otimes(1\oplus\varepsilon_K)$; the summand $1$ is the polarisation of $U$, and the summand $\varepsilon_K$, ``the difference of the polarisations of $W$ and $W^c$'', becomes $\Q(-2)v$ after the twist by $\varepsilon$. This is the analogue of a Humbert divisor on an abelian surface with real multiplication, without a Shimura variety. It also predicts $K=\Q(\sqrt{\det V\cdot q(v)})=\Q(\sqrt{6\cdot114})=\Q(\sqrt{19})$, in agreement with (c).
+\end{remark}
+
+\begin{remark}
+Modularity of $\rho$ over $K$ itself is not proved. Numerically $\rho$ is the Galois representation of the Hilbert newform of weight $(2,4)$ and level $(8)$ over $K$ listed in \cite[Table~5.2, row~12]{DPVZ}.
+\end{remark}
+
+\section{The $L$-function of $U$ and Deligne's conjecture}\label{sec:lfun}
+
+\subsection*{Descent and local factors}
+Let $U_{x_0}$ be the weight-three motive of the operator of \S\ref{sec:rm} at $x_0\in K$, i.e.\ the relevant part of $H^3$ of the Hadamard (fibre-product) threefold over $x_0$, defined over $K$; its Frobenius traces are computed from the Hadamard structure as convolutions of traces of the two elliptic families $L_{1/6}$, $L_{1/3}$. Let $\beta=19+4\sqrt{19}$ (totally positive, of norm $57$) and let $\chi_\beta$ be the corresponding quadratic Hecke character of $K$. Numerically, at all split primes $p<4.8\cdot10^5$ the traces of $U_{x_0}\otimes\chi_\beta$ at the two primes over $p$ agree, so $U_{x_0}\otimes\chi_\beta$ descends to $G_\Q$; we fix the descent up to Dirichlet twists by the minimal twist $\chi_{30}$ and write $U_\Q$. Its local factors are:
+\begin{itemize}
+\item at split $p$: $\det(1-\mathrm{Frob}_\mathfrak{p}T\mid U_{x_0}\otimes\chi_\beta\chi_{30})$;
+\item at inert $p\ge7$: $1+a_V(p)\,T^2+p^6T^4$, with $a_V(p)$ read off from $V$ via $\Lambda^2_0$;
+\item $1$ at $2$ and at $19$; $1+4T+39T^2+108T^3+729T^4$ at $3$; $(1+125T^2)^2$ at $5$.
+\end{itemize}
+The exponent $4$ at $19$ comes from $\chi_\beta$: $x_0\equiv-1$ modulo the prime $\mathfrak q$ over $19$ is a smooth fibre, so $U_{x_0}$ has good reduction at $\mathfrak q$, but $\chi_\beta$ is tamely ramified at $\mathfrak q$ ($v_\mathfrak q(\beta)=1$), and no twist by a Dirichlet character composed with the norm removes this. The exponent $10$ at $2$ is $\mathrm{disc}(K)^2$ times the level $(8)$ of \cite{DPVZ}, an independent consistency check. The local factor at $3$ and the sign of the inert factors were fixed by the functional equation test; the test fails for the opposite sign, for $w=-1$ and for the neighbouring twists.
+
+\subsection*{Functional equation and the central value}
+With these factors, the functional equation of Observation~\ref{obs:lfun} holds to the working precision (PARI \texttt{lfuncheckfeq}, $-27$ at $28$ bits; with $4.8\cdot10^5$ primes, $-103$ at $110$ bits). Since $U$ has Hodge numbers $(1,1,1,1)$, the $\Gamma$-factor is $\Gamma_\C(s)\Gamma_\C(s-1)$, and an integer $s$ is critical iff neither $\Gamma_\C(s)\Gamma_\C(s-1)$ nor $\Gamma_\C(4-s)\Gamma_\C(3-s)$ has a pole there, i.e.\ iff $s=2$. Hence Beilinson's conjecture at $s=2$ reduces to Deligne's conjecture (the regulator is empty since $L(U_\Q,2)\neq0$), while $s=3,4$ would require motivic cohomology classes of ranks $1$ and $2$ for which no construction is known. Numerically $L(U_\Q,3)=0.8166636855756\ldots$ and $L(U_\Q,4)=0.9470281350004\ldots$ are not in $\Q(\sqrt{19})\cdot\pi^k\cdot\{1,x_0D^+,x_0D^-,x_0^2D^+D^-\}$ for $|k|\le10$, as expected.
+
+\subsection*{The Deligne period}
+On the lattice $\Lambda=\langle e,M_1e,M_1^2e,M_0M_1e\rangle$ of Proposition~\ref{prop:rm} complex conjugation at $x_0$ acts by the integral matrix
+\[
+A=\begin{pmatrix}1&0&0&0\\6&0&0&-1\\-9&-3&-1&3\\6&-1&0&0\end{pmatrix},\qquad A^2=1,
+\]
+(residual $4\cdot10^{-65}$), with $\Lambda^+=\langle(1,0,0,0),(0,-1,0,1)\rangle$. Let $D^\pm(x)=\det\bigl(\int_{\gamma_i}\Omega,\int_{\gamma_i}\theta\Omega\bigr)_{i=1,2}$ over a basis of $\Lambda^\pm$, $\theta=x\,d/dx$, with $\Omega$ normalised so that its period over $e$ is the Hadamard product $F=f_{1/6}\star f_{1/3}$ of \S\ref{sec:rm} ($F(x_0)=0.99207\ldots$). Then $D^+(x_0)=-1.0254913689189144523028\ldots$. Transporting $\Lambda$ to the conjugate point $x_0^\sigma=1/x_0$ gives the same matrix $A$ and $D^\pm(1/x_0)=x_0^2D^\pm(x_0)$ (residual $6\cdot10^{-40}$), so $x_0D^\pm(x_0)$ is $\mathrm{Gal}(K/\Q)$-invariant: the factor $x_0$ in Observation~\ref{obs:lfun} is the $K$-rationality correction of the period, not a fitted constant. Among $L(U_\Q,2)/(\pi^kx_0D^\pm)$, $|k|\le8$, over $\Q$ and $\Q(\sqrt d)$, $d\mid2\cdot3\cdot5\cdot19$, only the sign $+$ and $k=4$ give a number recognised as rational, namely $2^8\cdot5^5/(3^7\cdot19^2)$. The sign $+$ is expected: $\chi_\beta$ and $\chi_{30}$ are even.
+
+\begin{remark}[Bloch--Kato]\label{rem:bk}
+The rational factor involves only $2,3,5,19$. Assume (N0) the Bloch--Kato conjecture for $U_\Q(2)$ at $p\ge5$ (Fontaine--Laffaille applies since the weights span $3<p-1$) and the exactness of Observation~\ref{obs:lfun}; (N1) $e$ is a primitive integral cycle and $\Omega$ is integral away from $2,3,19$; (N2) $[H_3(Y,\Z)_U:\Lambda]$ is a $\{2,3\}$-number; (N3) at the primes $\mathfrak p\mid5$, where $1-x_0$ has valuation $3$ and the local monodromy $M_1$ at $x=1$ has exponents $\pm\tfrac12,\pm\tfrac16$ and $M_1^3=-1$, the integral Fontaine--Laffaille lattice is generated by $(1-x)^{5/3}\,\Omega\wedge\theta\Omega$ (the rule of exponents); (N4) the Tamagawa factor at $2$ is prime to $p$. Under these assumptions $v_5$ of the period correction is exactly $5$ and cancels $5^5$ (the $5$-part of the Gauss sum of $\chi_{30}$ is the same $\sqrt{1-x}$ and is not counted twice); for $p\ge7$, $p\neq19$, all normalisations are $p$-units. The Tamagawa factor at $19$ is a $p$-unit for odd $p$ (inertia acts by the scalar $-1$), and $H^0(\Q,U_\Q[p](2))=0$ for all $p$, since the gcd of $\ell^4P_\ell(\ell^{-2})$ over two disjoint sets of primes $\ell<3000$ is $1$. Hence Bloch--Kato predicts that the $p$-part of the Tate--Shafarevich group of $U_\Q(2)$ is trivial for all $p\ge5$, $p\neq19$. The parts at $2,3,19$ are not determined by this method.
+\end{remark}
+
 \section{Other hypergeometric families}\label{sec:other}
 The same test applies to every five-dimensional hypergeometric motive of weight $4$ with $\alpha=\{\tfrac12\}\cup S$, $\beta=0$, where $S$ runs over the $14$ Galois-stable $4$-element multisets of the Calabi--Yau list (Hodge numbers $(1,1,1,1,1)$; the sextic block $V$ is $S=\{\tfrac13,\tfrac23,\tfrac16,\tfrac56\}$). We scanned rational parameters $z$ (normalised as in \cite{DPVZ}) by the Euler-factor signature of \S\ref{sec:arith} (at least three roots $\pm p^2$ at a positive proportion of primes $p\le113$, confirmed for $127\le p\le250$), over $|a|,b\le1500$, powers $\pm(a/b)^k$ and $\pm\{2,3,5,7\}$-units of height $\le10^{10}$, $5.7$ million values per family in all, and then computed the kernel of Proposition~\ref{prop:two} (with the corresponding $\Gamma$-normalised series) at $70$ digits.
 
@@ -238,6 +324,7 @@ By the Hodge conjecture there should be an algebraic $2$-cycle on $X$, with rati
 \item planes: $46\,858$ planes spanned by integral eigenspaces of elements of $G\rtimes S_6$, all $9631$ classes, tested over $\mathbb{F}_{1801}$ and $\mathbb{F}_{2161}$. None lies on $X$. The positive control $\psi=0$ finds $12$ planes;
 \item correspondences on the Hadamard threefold induced by isogenies of fibres, $E_1(t)\sim_aE_1(t')$ and $E_2(x/t)\sim_bE_2(x/t')$ together with crossed versions, for $a,b\le60$ (including $19,38,57$). They give no component at $x_0$;
 \item the CM mechanism: graphs of $\sqrt{-2}$ on $E_u\times E_u$, $j(E_u)=8000$, pushed forward. The same construction at other CM points would produce Tate classes, and none are seen;
+\item correspondences of the Hadamard (Schoen-type) model $Y_x$ that respect its fibration: these form a finite group, and an involution of the base fixing $x_0$ would have to permute $\{0,\pm1,\infty\}$; by the local monodromies (order $6$ at $x=1$ against $3$ elsewhere) only the identity and the uniform $Y_x\to Y_{1/x}$ remain. So the real multiplication, if algebraic, is not fibred. Fibre isogenies of degree $\le60$ in one factor and arbitrary in the other also give nothing at the other two Guillera points;
 \item the $3+3$ Hesse fibration $X\dashrightarrow$ (pairs of plane cubics). The isogeny curves $\Phi_d(j_H(\mu),j_H(\mu'))=0$ for prime $d\le47$ do not split over the base at $t=\psi^2=25/9$. Composite $d$ were not tested.
 \end{enumerate}
 
@@ -245,11 +332,13 @@ By the Hodge conjecture there should be an algebraic $2$-cycle on $X$, with rati
 \begin{enumerate}
 \item\label{prob:identities} Prove the two identities of Proposition~\ref{prop:two} analytically. At $w=(3/5)^6$ the existence of a rational solution now follows from Theorem~\ref{thm:cycle} and Proposition~\ref{prop:two}, but a direct proof would explain the $1/\pi^2$ series. A natural route is an analogue of \cite[Prop.~2.3]{GGKP} at the level of $V$, where the splitting $\Q v\oplus v^\perp$ \emph{is} rational: a two-parameter extension of the sextic with two Hodge divisors through the point.
 \item\label{prob:cycle} Find cycles at the other two Guillera points $w=-(3/4)^6$ and $w=-1/80^3$, and explain $S_1$ conceptually: how does a rational surface defined over $\Q$ produce real multiplication by $\Q(\sqrt{19})$ on $U$?
+\item Prove the modularity of $\rho$ over $K$ (identification with \cite[Table~5.2, \#12]{DPVZ}), compute the local factors of $U_\Q$ at $2$ and $3$ from geometry, and make Remark~\ref{rem:bk} unconditional at $p=5$.
+\item Construct the real multiplication $\varphi$ of $U$ algebraically (a correspondence on $Y_{x_0}\times Y_{x_0}$, necessarily not fibred).
 \item Confirm the real multiplication field at $w=-1/80^3$ (DPVZ suggest $\Q(\sqrt{129})$), and determine the type (split or RM) of the Hodge points of Observation~\ref{obs:ten}; find cycles there.
 \end{enumerate}
 
 \subsection*{Reproducibility}
-{\sloppy Scripts are in the repository \texttt{verification/missing-lemma/} and \texttt{verification/missing-lemma/cycle/}: \texttt{verify\_point.py}, \texttt{intersection\_form.py}, \texttt{hodge\_point\_test.py}, \texttt{rm\_phi\_exact.py}, \texttt{frobenius\_5\_3.gp}, \texttt{isog\_corr.gp}, \texttt{split33.gp}, \texttt{planes\_inv.py}; for the cycle \texttt{fp/cycle\_S1\_exact.py}, \texttt{fp/torus\_S1.py}, \texttt{fp/torus\_S1S2.py}, and the reviewer's \texttt{verification/proofs-review/ml10\_S1\_check.py}, \texttt{ml10\_completeness.py}, \texttt{ml10\_interval.py}.\par}
+{\sloppy Scripts are in the repository \texttt{verification/missing-lemma/} and \texttt{verification/missing-lemma/cycle/}: \texttt{verify\_point.py}, \texttt{intersection\_form.py}, \texttt{hodge\_point\_test.py}, \texttt{rm\_phi\_exact.py}, \texttt{frobenius\_5\_3.gp}, \texttt{isog\_corr.gp}, \texttt{split33.gp}, \texttt{planes\_inv.py}; for the cycle \texttt{fp/cycle\_S1\_exact.py}, \texttt{fp/torus\_S1.py}, \texttt{fp/torus\_S1S2.py}, and the reviewer's \texttt{verification/proofs-review/ml10\_S1\_check.py}, \texttt{ml10\_completeness.py}, \texttt{ml10\_interval.py}; for \S\S\ref{sec:galois}--\ref{sec:lfun} \texttt{verification/hz-5-3/det\_vprime.py}, \texttt{verification/common-conjectures/lfun\_final.py}, \texttt{verification/beilinson-5-3/} (\texttt{fast\_trace.py}, \texttt{lval.py}, \texttt{periods\_conj.py}, \texttt{torsion\_check.py}) and \texttt{verification/proofs-review/hz1\_det\_check.py}, \texttt{bk\_torsion\_gcd\_check.py}.\par}
 
 \begin{thebibliography}{99}
 \bibitem{AG} G.~Almkvist, J.~Guillera, \emph{Ramanujan-like series for $1/\pi^2$ and string theory}, Exp.\ Math.\ 21 (2012); arXiv:1009.5202.
@@ -258,5 +347,16 @@ By the Hodge conjecture there should be an algebraic $2$-cycle on $X$, with rati
 \bibitem{DPVZ} L.~Demb\'el\'e, A.~Panchishkin, J.~Voight, W.~Zudilin, \emph{Special hypergeometric motives and their $L$-functions: Asai recognition}, Exp.\ Math.\ 31 (2022); arXiv:1906.07384.
 \bibitem{GGKP} Gaiur, Golyshev, Kerr, Pichon-Pharabod, \emph{Hodge points from two-parameter Calabi--Yau motives}, arXiv:2612.08930.
 \bibitem{ROW12} \emph{pi2-lean}: a Lean~4 formalisation of the Almkvist--Guillera series, github.com/NERV-WMY/pi2-lean (2026), unrefereed.
+\bibitem{Asai} T.~Asai, \emph{On certain Dirichlet series associated with Hilbert modular forms and Rankin's method}, Math.\ Ann.\ 226 (1977), 81--94.
+\bibitem{BLGGT} T.~Barnet-Lamb, T.~Gee, D.~Geraghty, R.~Taylor, \emph{Potential automorphy and change of weight}, Ann.\ of Math.\ (2) 179 (2014), 501--609.
+\bibitem{BCM} F.~Beukers, H.~Cohen, A.~Mellit, \emph{Finite hypergeometric functions}, Pure Appl.\ Math.\ Q.\ 11 (2015), 559--589.
+\bibitem{BH} F.~Beukers, G.~Heckman, \emph{Monodromy for the hypergeometric function ${}_nF_{n-1}$}, Invent.\ Math.\ 95 (1989), 325--354.
+\bibitem{BK} S.~Bloch, K.~Kato, \emph{$L$-functions and Tamagawa numbers of motives}, in: The Grothendieck Festschrift I, Progr.\ Math.\ 86, Birkh\"auser, 1990, 333--400.
+\bibitem{CvS} S.~Cynk, D.~van Straten, \emph{Periods of rigid double octic Calabi--Yau threefolds}, Ann.\ Polon.\ Math.\ 123 (2019), 243--258.
+\bibitem{Del} P.~Deligne, \emph{Valeurs de fonctions $L$ et p\'eriodes d'int\'egrales}, Proc.\ Sympos.\ Pure Math.\ 33, Part 2, AMS, 1979, 313--346.
+\bibitem{Pat} S.~Patrikis, \emph{Variations on a theorem of Tate}, Mem.\ Amer.\ Math.\ Soc.\ 258 (2019), no.~1238.
+\bibitem{Tay} R.~Taylor, \emph{On the meromorphic continuation of degree two $L$-functions}, Doc.\ Math.\ Extra Vol.\ (2006), 729--779.
+\bibitem{Win} J.-P.~Wintenberger, \emph{Rel\`evement selon une isog\'enie de syst\`emes $\ell$-adiques de repr\'esentations galoisiennes associ\'es aux motifs}, Invent.\ Math.\ 120 (1995), 215--240.
+\bibitem{Yang} W.~Yang, \emph{Deligne's conjecture and mirror symmetry}, Nucl.\ Phys.\ B (2021), 115245; arXiv:2001.03283.
 \end{thebibliography}
 \end{document}

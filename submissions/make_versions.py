@@ -26,10 +26,12 @@ P = {
  "expmath-sixfolds": dict(src="paper4/sixfolds.tex", out="sixfolds-expmath",
    msc="14C30, 14C25, 14J70, 14J45",
    kw="Hodge conjecture, Fermat sixfolds, Hodge loci, complete intersection cycles, Fano quotients", stat=STAT_PLAIN),
- "ramanujan-guillera": dict(src="paper5/guillera-hodge.tex", out="guillera-hodge-ramanujan",
-   msc="14C30, 14C25, 14J32, 33C20, 11Y60",
-   kw="Hodge conjecture, Dwork pencil, atypical Hodge classes, Ramanujan-type series for $1/\\pi^2$, real multiplication, Calabi--Yau operators", stat=STAT_SPRINGER,
-   subs=[(" The Euler factors agree with the Asai structure conjectured by Demb\\'el\\'e--Panchishkin--Voight--Zudilin.", "")]),
+ # Ramanujan J desk-rejected 2026-12-10 (copy kept in submissions/ramanujan-guillera/); resubmission -> RNT
+ "rnt-guillera": dict(src="paper5/guillera-hodge.tex", out="guillera-hodge-rnt",
+   msc="14C30, 14C25, 11F41, 11G40, 14J32, 11F80",
+   kw="Hodge conjecture, atypical Hodge classes, Dwork pencil, Asai L-functions, Deligne's conjecture, Calabi--Yau operators", stat=STAT_SPRINGER,
+   ai_version="Claude Opus 5.5, Anthropic",
+   subs=[("\\subsection*{Reproducibility}", "\\subsection*{Methods and use of AI tools}\nThe computations (period integrals, Frobenius traces, $L$-function evaluations, exact algebra), the literature searches, parts of the text and independent re-checks of the proofs were carried out with the assistance of an AI system (Claude Opus 5.5, Anthropic). All results were checked by independent scripts, which are listed below and are publicly available. The author takes full responsibility for the content of the manuscript.\n\n\\subsection*{Reproducibility}")]),
  "jnt-cm": dict(src="paper6/cm-fixed-point.tex", out="cm-fixed-point-jnt",
    msc="14J32, 11G15, 14D07, 32G20",
    kw="Calabi--Yau operators, complex multiplication, AESZ 258, Hodge conjecture, Schoen threefolds", stat=STAT_PLAIN, elsevier=True),
@@ -48,7 +50,8 @@ def build(key, d):
     t = re.sub(r"\\date\{[^}]*\}", r"\\date{}", t, count=1) if "DRAFT" in t or r"\today" in t else t
     meta = "\\subjclass[2020]{%s}\n\\keywords{%s}\n" % (d["msc"], d["kw"])
     t = t.replace(r"\begin{document}", meta + r"\begin{document}", 1)
-    stat = d["stat"] + (AI_ELS if d.get("elsevier") else "\n\\smallskip\n\\noindent " + AI)
+    ai = AI.replace("(Claude, Anthropic)", "(%s)" % d["ai_version"]) if d.get("ai_version") else AI
+    stat = d["stat"] + (AI_ELS if d.get("elsevier") else "\n\\smallskip\n\\noindent " + ai)
     t = t.replace(r"\begin{thebibliography}", stat + "\n" + r"\begin{thebibliography}", 1)
     if r"\usepackage{hyperref}" not in t and "hyperref" not in t:
         t = t.replace(r"\begin{document}", "\\usepackage[hidelinks]{hyperref}\n\\begin{document}",1)

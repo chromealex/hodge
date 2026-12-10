@@ -8,7 +8,7 @@
 
 | # | Статья | Журнал | Папка | Стр. |
 |---|--------|--------|-------|------|
-| 1 | ψ=5/3: алгебраический цикл для атипичного класса (paper5) | The Ramanujan Journal (Springer) | `ramanujan-guillera/` | 8 |
+| 1 | ψ=5/3: цикл + Galois-структура + L-функция и Делинь (paper5, усилена 2026-12-10) | ~~The Ramanujan Journal~~ (desk reject 2026-12-10) → **Research in Number Theory** (Springer) | `rnt-guillera/` | 12 |
 | 2 | CM в неподвижной точке, AESZ 258 (paper6) | Journal of Number Theory (Elsevier) | `jnt-cm/` | 10 |
 | 3 | x^3+y^5=2^n и x^3+y^7=2^n (Beal) — ЖДЁТ q=11, не подавать | Acta Arithmetica (IMPAN) | `acta-beal/` | 8 |
 | 4 | Dwork + монoмиальные деформации четырёхмерных (paper) | manuscripta mathematica (Springer) | `manuscripta-dwork/` | 15 |
@@ -31,7 +31,8 @@
 6. Рекомендуемые рецензенты — по желанию (не Movasati/Villaflor/Kloosterman: им уже отправляли статьи).
 
 ## По журналам
-- **The Ramanujan Journal** — link.springer.com/journal/11139 → «Submit manuscript» (Editorial Manager). Нужны исходники (.tex без подпапок) + PDF; аннотация 150–250 слов; 4–6 ключевых слов; MSC; раздел Statements and Declarations — есть. Плата за публикацию не обязательна (Open Choice — по желанию).
+- **Research in Number Theory** — link.springer.com/journal/40993 → «Submit manuscript» (SNAPP). LaTeX-исходник + PDF обязательно; аннотация 150–250 слов; 4–6 ключевых слов; MSC; Statements and Declarations; ИИ — в разделе Methods (в статье есть «Methods and use of AI tools»); arXiv рекомендуется, но не обязателен; Open Choice по желанию.
+- **The Ramanujan Journal** (отказ 2026-12-10) — link.springer.com/journal/11139 → «Submit manuscript» (Editorial Manager). Нужны исходники (.tex без подпапок) + PDF; аннотация 150–250 слов; 4–6 ключевых слов; MSC; раздел Statements and Declarations — есть. Плата за публикацию не обязательна (Open Choice — по желанию).
 - **Journal of Number Theory** — sciencedirect.com/journal/journal-of-number-theory → «Submit your article» (Editorial Manager). Первичная подача — PDF в любом формате. Elsevier требует отдельный раздел «Declaration of generative AI…» при существенном использовании ИИ.
 - **Acta Arithmetica** — ef.msp.org/submit/impan_ActaArith. PDF; 12pt, ширина 13,5 см; аннотация ≤200 слов; MSC и ключевые слова; ссылки по алфавиту. Плата не нужна (Open Access — 400 € по желанию на стадии корректуры). После принятия — .tex и передача авторских прав.
 - **manuscripta mathematica** — link.springer.com/journal/229 → «Submit manuscript». Первичная подача — один PDF (исходники — только после принятия). Аннотация 150–250 слов, Statements and Declarations — есть.
