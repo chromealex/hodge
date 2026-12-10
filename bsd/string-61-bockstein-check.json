@@ -1,0 +1,314 @@
+{
+  "status": "PASS_EXACT_BOCKSTEIN_DESCENT",
+  "syntheticCases": 28,
+  "cases": [
+    {
+      "lift": 0,
+      "level": 0,
+      "shaLength": 0,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 1,
+      "cokernelExponents": [
+        0,
+        1
+      ]
+    },
+    {
+      "lift": 0,
+      "level": 1,
+      "shaLength": 2,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 3,
+      "cokernelExponents": [
+        1,
+        2
+      ]
+    },
+    {
+      "lift": 0,
+      "level": 2,
+      "shaLength": 4,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 5,
+      "cokernelExponents": [
+        2,
+        3
+      ]
+    },
+    {
+      "lift": 0,
+      "level": 3,
+      "shaLength": 6,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 7,
+      "cokernelExponents": [
+        3,
+        4
+      ]
+    },
+    {
+      "lift": 0,
+      "level": 4,
+      "shaLength": 8,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 9,
+      "cokernelExponents": [
+        4,
+        5
+      ]
+    },
+    {
+      "lift": 0,
+      "level": 5,
+      "shaLength": 10,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 11,
+      "cokernelExponents": [
+        5,
+        6
+      ]
+    },
+    {
+      "lift": 0,
+      "level": 6,
+      "shaLength": 12,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 13,
+      "cokernelExponents": [
+        6,
+        7
+      ]
+    },
+    {
+      "lift": 1,
+      "level": 0,
+      "shaLength": 0,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 1,
+      "cokernelExponents": [
+        0,
+        1
+      ]
+    },
+    {
+      "lift": 1,
+      "level": 1,
+      "shaLength": 2,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 3,
+      "cokernelExponents": [
+        1,
+        2
+      ]
+    },
+    {
+      "lift": 1,
+      "level": 2,
+      "shaLength": 4,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 5,
+      "cokernelExponents": [
+        2,
+        3
+      ]
+    },
+    {
+      "lift": 1,
+      "level": 3,
+      "shaLength": 6,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 7,
+      "cokernelExponents": [
+        3,
+        4
+      ]
+    },
+    {
+      "lift": 1,
+      "level": 4,
+      "shaLength": 8,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 9,
+      "cokernelExponents": [
+        4,
+        5
+      ]
+    },
+    {
+      "lift": 1,
+      "level": 5,
+      "shaLength": 10,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 11,
+      "cokernelExponents": [
+        5,
+        6
+      ]
+    },
+    {
+      "lift": 1,
+      "level": 6,
+      "shaLength": 12,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 13,
+      "cokernelExponents": [
+        6,
+        7
+      ]
+    },
+    {
+      "lift": 17,
+      "level": 0,
+      "shaLength": 0,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 1,
+      "cokernelExponents": [
+        0,
+        1
+      ]
+    },
+    {
+      "lift": 17,
+      "level": 1,
+      "shaLength": 2,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 3,
+      "cokernelExponents": [
+        1,
+        2
+      ]
+    },
+    {
+      "lift": 17,
+      "level": 2,
+      "shaLength": 4,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 5,
+      "cokernelExponents": [
+        2,
+        3
+      ]
+    },
+    {
+      "lift": 17,
+      "level": 3,
+      "shaLength": 6,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 7,
+      "cokernelExponents": [
+        3,
+        4
+      ]
+    },
+    {
+      "lift": 17,
+      "level": 4,
+      "shaLength": 8,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 9,
+      "cokernelExponents": [
+        4,
+        5
+      ]
+    },
+    {
+      "lift": 17,
+      "level": 5,
+      "shaLength": 10,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 11,
+      "cokernelExponents": [
+        5,
+        6
+      ]
+    },
+    {
+      "lift": 17,
+      "level": 6,
+      "shaLength": 12,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 13,
+      "cokernelExponents": [
+        6,
+        7
+      ]
+    },
+    {
+      "lift": 60,
+      "level": 0,
+      "shaLength": 0,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 1,
+      "cokernelExponents": [
+        0,
+        1
+      ]
+    },
+    {
+      "lift": 60,
+      "level": 1,
+      "shaLength": 2,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 3,
+      "cokernelExponents": [
+        1,
+        2
+      ]
+    },
+    {
+      "lift": 60,
+      "level": 2,
+      "shaLength": 4,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 5,
+      "cokernelExponents": [
+        2,
+        3
+      ]
+    },
+    {
+      "lift": 60,
+      "level": 3,
+      "shaLength": 6,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 7,
+      "cokernelExponents": [
+        3,
+        4
+      ]
+    },
+    {
+      "lift": 60,
+      "level": 4,
+      "shaLength": 8,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 9,
+      "cokernelExponents": [
+        4,
+        5
+      ]
+    },
+    {
+      "lift": 60,
+      "level": 5,
+      "shaLength": 10,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 11,
+      "cokernelExponents": [
+        5,
+        6
+      ]
+    },
+    {
+      "lift": 60,
+      "level": 6,
+      "shaLength": 12,
+      "bocksteinFreeIndexValuation": 1,
+      "leadingValuation": 13,
+      "cokernelExponents": [
+        6,
+        7
+      ]
+    }
+  ]
+}

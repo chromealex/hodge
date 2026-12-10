@@ -6975,3 +6975,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-33 — Sen obstruction for the exceptional arithmetic Tate lattice
 
 **Status:** inherited Eisenstein norm-one quadratic at 61 gives Sen weights +/-theta with v_61(theta)=-1/2 and 61*theta²=22 mod 61. The actual rationalized primary-Sha Tate lattice, with its inflated cyclotomic action, cannot be a subquotient of any Hodge–Tate geometric representation, even after finite extension or Tate twist. Tensor words have only zero-exponent characters as Hodge–Tate pieces; determinant loses nontrivial action. Seven synthetic exact log checks PASS. Classical Sen/comparison theorem inputs; specialized priority unverified. Does not obstruct derived Iwasawa cohomology or solve complex/p-adic comparison. No new Sha closure. [Proof and handoff](theory-string-33-sen-obstruction.md).
+
+
+---
+
+## BSD-STRING-34 — derived augmentation and integral Bockstein defect
+
+**Status:** explicit two-term free resolution of inherited exceptional Iwasawa module over each subgroup algebra. Augmentation Bockstein is inclusion of ker T, with free-part elementary divisors 1,61 and full cokernel Z/61^n plus Z/61^(n+1); extension by the order-61 defect nonsplit for n>=1. Leading determinant valuation 2n+1 equals finite Sha length 2n plus free Bockstein length 1. 28 synthetic matrix cases PASS. Classical Bockstein/height formalism; specialized deductions novelty unverified. No integral identification with global Selmer complex, no canonical scalar zeta element or new Sha closure. [Proof and handoff](theory-string-34-bockstein-descent.md).
