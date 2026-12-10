@@ -1,0 +1,1 @@
+AR119 cancelled; provisional S 2-rank zero, uncertified. AR121 global running at last check. Separate ordinary quotient upper certificate and verified virtual image rank lower certificate prepared. Bound 23+c_upper-R. No new rank result. GP code not locally executed.
