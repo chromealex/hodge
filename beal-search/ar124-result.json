@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "search": {
+    "coefficientBound": 12,
+    "k": [
+      1,
+      10
+    ],
+    "tested": 156240,
+    "survivors": [
+      {
+        "k": 1,
+        "a": 1,
+        "b": 0,
+        "c": 0,
+        "N": "507",
+        "v": [
+          0,
+          1,
+          0
+        ],
+        "s": "13",
+        "relativeNorm": [
+          "163",
+          "96",
+          "56"
+        ]
+      }
+    ]
+  },
+  "baseUnramifiedTest": {
+    "columns": [
+      "-1",
+      "epsilon",
+      "X-2",
+      "-4-X+2X^2",
+      "11/(-4-X+2X^2)",
+      "3*(r-1)"
+    ],
+    "rows": [
+      "real sign",
+      "dyadic depth 11 (linear)",
+      "3 linear valuation",
+      "3 quintic valuation",
+      "11 linear valuation",
+      "11 degree-two valuation"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "rank": 6,
+    "kernelDimension": 0
+  },
+  "currentRankBounds": [
+    1,
+    7
+  ]
+}

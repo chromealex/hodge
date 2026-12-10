@@ -1,0 +1,27 @@
+name: Beal AR124 unramified class character selftest
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar124-characters.yml'
+      - 'beal-search/ar124-characters.gp'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Verify unramified character profiles
+        run: |
+          set -euo pipefail
+          { cat beal-search/ar121-localization.gp beal-search/ar123-quotient.gp beal-search/ar124-characters.gp; printf '\nar124_selftest();\nquit();\n'; } | gp -f -q -s 256M -D parisizemax=3000000000 2>&1 | tee ar124-selftest.log
+          grep -Fx AR124_SELFTEST_COMPLETE ar124-selftest.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar124-selftest
+          path: ar124-selftest.log
