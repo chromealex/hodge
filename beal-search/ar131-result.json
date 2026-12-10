@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "certifiedModulus": "484",
+  "conditionalModulus": "270488310860445436",
+  "certifiedMinimumZ": "243",
+  "conditionalMinimumZ": "135244155430222719",
+  "lowerC": [
+    {
+      "r": 7,
+      "certifiedLowerC": 3,
+      "pendingLowerC": 177
+    },
+    {
+      "r": 13,
+      "certifiedLowerC": 1,
+      "pendingLowerC": 13
+    },
+    {
+      "r": 19,
+      "certifiedLowerC": 1,
+      "pendingLowerC": 5
+    },
+    {
+      "r": 31,
+      "certifiedLowerC": 1,
+      "pendingLowerC": 3
+    },
+    {
+      "r": 37,
+      "certifiedLowerC": 1,
+      "pendingLowerC": 3
+    },
+    {
+      "r": 43,
+      "certifiedLowerC": 1,
+      "pendingLowerC": 3
+    },
+    {
+      "r": 61,
+      "certifiedLowerC": 1,
+      "pendingLowerC": 3
+    },
+    {
+      "r": 67,
+      "certifiedLowerC": 1,
+      "pendingLowerC": 3
+    },
+    {
+      "r": 73,
+      "certifiedLowerC": 1,
+      "pendingLowerC": 3
+    },
+    {
+      "r": 79,
+      "certifiedLowerC": 1,
+      "pendingLowerC": 1
+    }
+  ],
+  "conditionalC1MinK": 25,
+  "heightExponents": {
+    "base18s": 503118,
+    "coefficientHeight": 26136,
+    "primeProduct": 3267
+  },
+  "globalClassParityCertified": false
+}

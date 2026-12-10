@@ -1,0 +1,17 @@
+name: Beal AR131 fixed-support height bounds arithmetic
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar131-height.yml'
+      - 'beal-search/verifyAR131.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node beal-search/verifyAR131.mjs
