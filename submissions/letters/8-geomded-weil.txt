@@ -1,0 +1,18 @@
+To the Editors of Geometriae Dedicata
+
+Dear Editors,
+
+I submit the manuscript "Discriminants of Weil structures on cyclic covers and families of non-split abelian sixfolds of Weil type satisfying the Hodge conjecture" for consideration in Geometriae Dedicata.
+
+Markman recently proved that Weil classes on abelian sixfolds of split Weil type are algebraic. For non-split sixfolds the question is open (Markman, Question 11.4). The manuscript computes the discriminant of the Weil structure on the primitive part of the Jacobian of a cyclic cover y^n = prod (x - b_i)^{a_i} of P^1 by a closed formula. In particular, the covers treated by Schoen always give split structures. It then lists all cyclic covers whose primitive part is a Weil sixfold and finds thirteen families that are non-split for every polarization: one Shimura curve and twelve five-dimensional families. For these families an elementary argument (symmetric powers, projective rigidity of hyperplane arrangements and the inductive structure of Fermat varieties) shows that the Weil classes are algebraic on every member. This gives explicit families of non-split abelian sixfolds of Weil type on which the Hodge conjecture holds.
+
+All finite computations can be reproduced with the scripts in the public repository https://github.com/chromealex/hodge. The manuscript has not been posted on arXiv.
+
+An AI system (Claude Opus 5.5, Anthropic) was used to assist with computations, literature searches, drafting and an independent re-check of the proofs; this is documented in the manuscript (section "Methods and use of AI tools"), and I take full responsibility for its content.
+
+The manuscript has not been published and is not under consideration for publication elsewhere.
+
+Sincerely,
+Aleksandr Silaev
+Zillion Whales LLC, Paphos, Cyprus
+chrome.alex@gmail.com

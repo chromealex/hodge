@@ -1,0 +1,18 @@
+To the Editors-in-Chief of Rendiconti del Circolo Matematico di Palermo
+
+Dear Editors,
+
+I submit the short note "The Kuga-Satake Hodge conjecture and finite-dimensional motives for K3 surfaces with three isolated fixed points of an order three automorphism" for consideration in Rendiconti del Circolo Matematico di Palermo.
+
+By Artebani-Sarti, K3 surfaces with a non-symplectic automorphism of order three form three irreducible families M_{0,1}, M_{0,2} and M_{3,0}. In their paper in this journal (Rend. Circ. Mat. Palermo, 2024), Bolognesi and Laterveer proved Kimura finite-dimensionality and the Kuga-Satake Hodge conjecture for the first two families and left the six-dimensional family M_{3,0} open. The note closes this case. The transcendental lattice U + U(3) + A_2^5 of M_{3,0} is, equivariantly for the automorphism, a sublattice of index 3 of the lattice U + U + A_2^5 of a family covered by Bolognesi-Laterveer. Hence every surface in M_{3,0} is isogenous to one of theirs, and the theorems of Buskin and Huybrechts transfer both properties. As a result, every K3 surface with a non-symplectic automorphism of order three has finite-dimensional motive and satisfies the Kuga-Satake Hodge conjecture.
+
+Since the note completes a result published in this journal, I hope it is of interest to its readers. The lattice embedding is checked by a short script in the public repository https://github.com/chromealex/hodge (folder paper7). The manuscript has not been posted on arXiv.
+
+An AI system (Claude Opus 5.5, Anthropic) was used to assist with the lattice computations, literature searches, drafting and an independent re-check of the proof; this is documented in the manuscript (section "Methods and use of AI tools"), and I take full responsibility for its content.
+
+The manuscript has not been published and is not under consideration for publication elsewhere.
+
+Sincerely,
+Aleksandr Silaev
+Zillion Whales LLC, Paphos, Cyprus
+chrome.alex@gmail.com

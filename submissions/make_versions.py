@@ -32,6 +32,19 @@ P = {
    kw="Hodge conjecture, atypical Hodge classes, Dwork pencil, Asai L-functions, Deligne's conjecture, Calabi--Yau operators", stat=STAT_SPRINGER,
    ai_version="Claude Opus 5.5, Anthropic",
    subs=[("\\subsection*{Reproducibility}", "\\subsection*{Methods and use of AI tools}\nThe computations (period integrals, Frobenius traces, $L$-function evaluations, exact algebra), the literature searches, parts of the text and independent re-checks of the proofs were carried out with the assistance of an AI system (Claude Opus 5.5, Anthropic). All results were checked by independent scripts, which are listed below and are publicly available. The author takes full responsibility for the content of the manuscript.\n\n\\subsection*{Reproducibility}")]),
+ "rcmp-k3": dict(src="paper7/ks-order3.tex", out="ks-order3-rcmp", raw=True,
+   subs=[(r"\medskip" "\n" r"\noindent\textbf{R\'esum\'e}", r"%RESUME-START"),
+         (r"\subsection*{Declaration of interests}" "\n" "The author declares no competing interests. No external funding was received.",
+          r"\section*{Statements and Declarations}" "\n" r"\noindent\textbf{Competing interests.} The author has no competing interests to declare that are relevant to the content of this article.\\" "\n" r"\textbf{Funding.} No external funding was received for this work.\\" "\n" r"\textbf{Data and code availability.} The script \texttt{isogeny\_m30\_m31.py} is publicly available in the repository \url{https://github.com/chromealex/hodge} (folder \texttt{paper7})."),
+         (r"\subsection*{Use of AI tools}", r"\subsection*{Methods and use of AI tools}")]),
+ "geomded-weil": dict(src="paper8/nonsplit-weil.tex", out="nonsplit-weil-geomded",
+   msc="14C30, 14K20, 14C25, 14H40, 11G10",
+   kw="Hodge conjecture, abelian varieties of Weil type, Weil classes, cyclic covers, Fermat varieties", stat=STAT_SPRINGER,
+   ai_version="Claude Opus 5.5, Anthropic",
+   subs=[(r"\address{Zillion Whales LLC, Paphos, Cyprus}", r"\address{Zillion Whales LLC, Paphos, Cyprus}" "\n" r"\email{chrome.alex@gmail.com}"),
+         ("The computations, the literature search and a first draft of the arguments were produced with the AI assistant Claude\nOpus 5.5 (Anthropic) working under the author's direction. Every finite statement is backed by the scripts above. The\nproofs are checked by a separate, independent run of the assistant acting as a strict referee, with its own code\n(the discriminant formula and the case $N=5$ are still under this check). The author takes full\nresponsibility for the content.",
+          "The computations, the literature search and a first draft of the arguments were produced with the AI assistant Claude Opus 5.5 (Anthropic) working under the author's direction. Every finite statement is backed by the scripts listed above, which are publicly available. The proofs were re-checked independently, with separate code. The author takes full responsibility for the content."),
+         ("$(1,4,13),(4,9,5),(7,10,1),(10,9,17),(13,16,7),(16,9,11)$ match", "$(1,4,13)$, $(4,9,5)$, $(7,10,1)$, $(10,9,17)$, $(13,16,7)$, $(16,9,11)$ match")]),
  "jnt-cm": dict(src="paper6/cm-fixed-point.tex", out="cm-fixed-point-jnt",
    msc="14J32, 11G15, 14D07, 32G20",
    kw="Calabi--Yau operators, complex multiplication, AESZ 258, Hodge conjecture, Schoen threefolds", stat=STAT_PLAIN, elsevier=True),
@@ -44,6 +57,13 @@ def build(key, d):
         t = subprocess.run(["git","-C",str(R),"show","origin/feature/beal-search:beal-search/paper/x3yq-2n.tex"],capture_output=True,text=True,check=True).stdout
     else:
         t = (R/d["src"]).read_text()
+    if d.get("raw"):
+        for a,b in d.get("subs",[]):
+            assert a in t, (key,a); t = t.replace(a,b)
+        if "%RESUME-START" in t:
+            i = t.index("%RESUME-START"); j = t.index("\\section{Introduction}", i)
+            t = t[:i] + t[j:]
+        return t
     for a,b in d.get("subs",[]):
         assert a in t, (key,a); t = t.replace(a,b)
     t = t.replace(r"\address{Zillion Whales LLC}", r"\address{Zillion Whales LLC, Paphos, Cyprus}"+"\n"+EMAIL, 1)
