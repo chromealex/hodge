@@ -6926,3 +6926,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-26 — exact CM sigma simplification and the exceptional prime 61
 
 **Status:** at every good split prime, extra automorphism and canonical ordinary splitting give E2=0 and sigma(t)=t+O(t^5), yielding exact normalized height residues mod p^3 without Frobenius computation. Independent Python Fraction replay at 61 gives determinant 35990 mod 61^3, valuation one, also proves 61-saturation. Separate C modular-symbol replay gives raw c2=1525 mod 61^2; exact twist period factor 16 using the known base L-ratio. Published ordinary CM main conjecture and Schneider/Perrin-Riou leading-term formula reproduce the already-known 61-primary vanishing, removing the previous PARI regulator dependence. No new prime beyond HEAT census; no all-prime estimate or complex BSD proof. Classical inputs; specialized replay priority unverified. [Proof and handoff](theory-string-26-exceptional-ordinary.md).
+
+
+---
+
+## BSD-STRING-27 — fast exact regulator and uniform-gap barrier
+
+**Status:** exact ordinary CM leading-term gap equals finite primary Sha length on a saturated lattice; clarified index-square correction and circularity of a uniform bound without independent input. Specialized Harvey/CM sigma formula computes H mod p³ via division-free parity-normalized recurrences in Z/p⁴. Executed 146 good split primes through 2000, 438 scaling checks, exceptional 61 result independently replayed; compared to inherited HEAT analytic table, 0 discrepancies in zero pattern. No new primary closure or uniform estimate. Classical methods; specialization novelty unverified. [Proof and handoff](theory-string-27-fast-height-gap.md).
