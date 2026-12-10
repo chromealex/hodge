@@ -7073,3 +7073,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-46–95 — reconstructed research archive (retrospective)
 
 **Status:** All 50 previously uncommitted conversation stages have now been migrated as a numbered technical digest with formulas, source references to verify, conditional hypotheses, negative results, and handoff. This supersedes the missing-notes status recorded at STRING-96; the migration does not certify the stages or their historical numerical claims. No independent source audit or test replay was performed for this import. No new Sha closure or BSD proof; novelty of specialized results remains unverified. [Archive and handoff](theory-string-46-95-research-archive.md). Import commit: `875d0849eb08c0abad4a75a808fe372bc906ea85`.
+
+
+---
+
+## BSD-STRING-97 — integral Tate pairing and two-prime obstruction
+
+**Status:** visually audited Ohshita pp.19–21 and Cornut §1.4.7 p.13. Corrected STRING-95 equation (3) to include the higher derivative ideal with index r+i. For compatible dual Selmer conditions the singular localization image is the orthogonal complement of the primal evaluation image by Poitou–Tate. Unit two-point detection determinant forces both dual singular evaluations to vanish. For nonorthogonal outside conditions the exact defect equation is Bz=−c. Three-prime reduction gives h(x)z3=0 with h annihilating the known rational directions. Synthetic replay PASS: 480 invertible F5 matrices, 12000 two-prime, 60000 three-prime, 1200 higher-modulus cases. Actual elliptic-unit derivative, outside-prime defect and p-adic local-condition/character-lift compatibility not computed. Classical duality and linear algebra, specialized novelty unverified. No new Sha closure or BSD proof. [Proof and handoff](theory-string-97-tate-pairing-obstruction.md).
