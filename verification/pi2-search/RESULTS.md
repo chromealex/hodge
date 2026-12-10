@@ -113,3 +113,9 @@ Cooper (level-n sequences), Almkvist's "CY, Ramanujan, Guillera" survey papers, 
 * AG 1201.5233 entries missed by the scan: the lattice test at #355, z0 = −1/(108·324), gives no relation
   (score 0.998). Either that table row was garbled in our reading of the source, or the series there has another
   form. Unresolved.
+
+## 8. Quadratic fields (2026-12-10, quad/)
+Systematic search for z0 in Q(sqrt d), d<=40, z0 = +-(S-unit)*eps^-k*(1|sqrt d), k<=30,
+in 14 hypergeometric families + #28, #182, #205, A*alpha, 7.18 (~5M tests each, 6-dim
+supercongruence LLL). Only hit: Guillera's known sqrt5 point. Negative within this shape.
+Literature: AG 1201.5233 says it is the only known non-rational z0. See quad/README.md.
