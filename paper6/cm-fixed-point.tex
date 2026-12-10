@@ -25,7 +25,7 @@
 
 \begin{document}
 \begin{abstract}
-Let $L$ be a fourth-order Calabi--Yau operator whose monodromy is irreducible and defined over $\Q$, and suppose that $L$ is invariant under an involution $z\mapsto c/z$ of the base combined with a gauge factor $g(z)$ with $g^2\in\Q(z)$. We prove that at every \emph{regular} fixed point $z_*$ (neither singular nor an apparent singularity) the weight-three Hodge structure $V_{z_*}$ carries a rational endomorphism $T$ with $T^2=r<0$ that is anti-self-adjoint for the polarisation. Hence $V_{z_*}$ has complex multiplication by an imaginary quadratic field of signature $(1,1)$, and $V_{z_*}^{\otimes 2}$ contains a rational Hodge class in $\mathrm{Sym}^2$ that is not a multiple of the polarisation. At apparent fixed points the argument breaks down, consistent with the rank-two attractors found there in the literature. Among the 118 fourth-order AESZ operators we examined, exactly one is self-dual in this sense: AESZ~258 (4.52), with $c=2^{-18}$ and $g=z^{-1/2}$. We prove that it is irreducible and that its fixed point $z_*=1/512$ is regular. Using the rational monodromy matrices based at $z_*$, we compute the intertwiner exactly and obtain $T^2=-648$, so the CM field is $\Q(\sqrt{-2})$. Periods to $60$ digits and Euler factors (trace zero exactly at primes inert in $\Q(\sqrt{-2})$) confirm this.
+Let $L$ be a fourth-order Calabi--Yau operator whose monodromy is irreducible and defined over $\Q$, and suppose that $L$ is invariant under an involution $z\mapsto c/z$ of the base combined with a gauge factor $g(z)$ with $g^2\in\Q(z)$. We prove that at every \emph{regular} fixed point $z_*$ (neither singular nor an apparent singularity) the weight-three Hodge structure $V_{z_*}$ carries a rational endomorphism $T$ with $T^2=r<0$ that is anti-self-adjoint for the polarisation. Hence $V_{z_*}$ has complex multiplication by an imaginary quadratic field of signature $(1,1)$, and $V_{z_*}^{\otimes 2}$ contains a rational Hodge class in $\mathrm{Sym}^2$ that is not a multiple of the polarisation. At apparent fixed points the argument breaks down, consistent with the rank-two attractors found there in the literature. Among the 118 fourth-order AESZ operators we examined, exactly one is self-dual in this sense: AESZ~258 (4.52), with $c=2^{-18}$ and $g=z^{-1/2}$. We prove that it is irreducible and that its fixed point $z_*=1/512$ is regular. Using the rational monodromy matrices based at $z_*$, we compute the intertwiner exactly and obtain $T^2=-648$, so the CM field is $\Q(\sqrt{-2})$. Periods to $60$ digits and Euler factors (trace zero exactly at primes inert in $\Q(\sqrt{-2})$) confirm this. Finally, AESZ~258 has a geometric realisation: after $z=t^2$ it is a Hadamard product of two families of elliptic curves, i.e.\ a Schoen-type fibre product of rational elliptic surfaces with $\chi=48$. The involution lifts to an algebraic correspondence (an automorphism times a Landen $2$-isogeny). This makes the CM class at $z=1/512$ algebraic and gives $K=\Q(\sqrt{-2})$ with no numerical input.
 \end{abstract}
 \maketitle
 
@@ -164,6 +164,33 @@ The only non-rigorous input to Theorem~\ref{thm:B} is the identification of the 
 \begin{remark}
 In the language of type II flux compactifications, $\Lambda^2$-classes correspond to supersymmetric flux vacua \cite{DKP}. The class here lives in $\mathrm{Sym}^2$ and has no such interpretation. It is of ``Weil type'': the $K$-eigenspaces are $H^{3,0}\oplus H^{1,2}$ and $H^{2,1}\oplus H^{0,3}$.
 \end{remark}
+
+
+\section{Geometric realisation and algebraicity}
+
+The following is proved in \texttt{verification/hodge-points/aesz/GEOMETRY-258.md}, with exact checks in \texttt{geometry\_258.py} and independent re-verification in \texttt{verification/proofs-review/aesz258\_geometry\_check.py}.
+
+\begin{proposition}
+The holomorphic period of AESZ~258 is $\sum a_nz^n$ with $a_n=f_{2n}g_{2n}$, where
+$f(t)=\sum\binom{2n}{n}^2t^{2n}={}_2F_1(\tfrac12,\tfrac12;1;16t^2)$ and $g(t)=(1-4t)^{-1}f\bigl(t/(1-4t)\bigr)$.
+Equivalently, $a_n=\binom{2n}n^2\sum_k\binom{2n}{2k}\binom{2k}k^216^{n-k}$.
+\end{proposition}
+
+Let $E_\mu:\ zw=\mu(z^2+1)(w^2+1)\subset\PP^1\times\PP^1$, with period $f(\mu)$, and $E'_r=E_{r/(1-4r)}$, with period $g(r)$. Put $X_t=\{(s,P,Q): P\in E_s,\ Q\in E'_{t/s}\}$, the fibre product of two rational elliptic surfaces over the $s$-line. Its torus period is $(f\star g)(t)=\sum a_nt^{2n}$. Blowing up the $24$ nodes over $s=0,\infty$ gives a smooth projective Calabi--Yau threefold $\hat X_t$ with $\chi=48$ and $H^3(\hat X_t)=H^1(\PP^1,j_*(R^1\otimes R^1))$ of rank $4$, which is the local system of $L$ pulled back to $t=\sqrt z$.
+
+\begin{theorem}\label{thm:C}
+Let $t_*=2^{-9/2}$, so that $z_*=t_*^2=1/512$. The map
+\[
+\Psi(s,P,Q)=\bigl(1/(16s),\ \sigma P,\ \psi_{t_*/s}Q\bigr),
+\]
+where $\sigma(z,w)=(Mz,Mw)$ with $M(z)=i(z-i)/(z+i)$ and $\psi_r$ is the Landen $2$-isogeny $E'_r\to E'_{1/(32r)}$, is a rational self-map of $\hat X_{t_*}$. Its graph closure induces on $H^3$ a rational multiple of the endomorphism $T$ of Theorem~\ref{thm:B}, with $\Psi_*^2=\mp2$. Consequently:
+\begin{enumerate}
+\item the Hodge class $B\in\mathrm{Sym}^2H^3(\hat X_{t_*})(3)\subset H^6(\hat X_{t_*}\times\hat X_{t_*},\Q)$ is algebraic, so the Hodge conjecture holds for it;
+\item $T^2\in-2(\Q^\times)^2$, i.e.\ $K=\Q(\sqrt{-2})$ unconditionally.
+\end{enumerate}
+\end{theorem}
+
+\noindent The fibre $\hat X_{t_*}$ is defined over $\Q(\sqrt2)$, and $X_t\cong X_{-t}$, so the construction depends only on $z=t^2$. In particular, the remark on the numerical identification of the monodromy matrices is no longer needed for the field $K$.
 
 \begin{thebibliography}{9}
 \bibitem{BEKK} K.~B\"onisch, A.~Klemm, A.~Kidambi, et al., \emph{Rank-two attractors and Deligne's conjecture}, arXiv:2204.06506.
