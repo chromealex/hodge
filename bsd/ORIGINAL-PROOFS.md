@@ -7143,3 +7143,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-106 — mirror radicands and finite-precision local rigidity
 
 **Status:** established the completion decomposition of the affine degree-p fields, the mirror Kummer correspondence with the conjugate CM character, and the explicit pth-power test modulo (zeta_p−1)^(p+1) with trace condition. Exact local replay PASS: 409 binomial, 4756 trace and 27 affine-orbit checks. No global radicands or class groups computed, no uniform bound. User audit of STRING-101 accepted: correct conditional repair, zero new closed primes. STRING-106 likewise gives zero new unconditional Sha closures. Future closure reports must distinguish nonzero arithmetic residues, verified theorem bridges and previously uncovered primes. Novelty unverified; no BSD proof. [Proof and handoff](theory-string-106-mirror-local-rigidity.md).
+
+
+---
+
+## BSD-STRING-107 — independent unconditional p=5 Minkowski certificate
+
+**Status:** exact degree-eight division field L=Q(i,t), t^4=−289(1+2i), explicit identification with E[2−i] and theta(sigma)=2. Integral lattice index argument proves |Disc(L)|≤2736816128000; exact Minkowski bound <10449. Complete projected prime generating set 317, explicit 316 independent principal relations over F5; dim theta class component≤1. Primary certificate replay PASS; independent determinant-norm, rational-polynomial Hensel and dense-rank verifier PASS (316 norms, 4420 valuations). Direct local Kummer/class-field argument gives dim Sel_5≤2, independent rational 2-descent gives rank≥2, hence rank=2 and Sha(E/Q)[5^∞]=0 without GRH, parity, BSD, or elliptic-unit normalization. One independent unconditional certificate for an already investigated prime, not newly covered prime coverage or a claim of novelty. No uniform bound, no full repo test suite. [Proof and handoff](theory-string-107-p5-minkowski-certificate.md).
