@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-36-FIXED-WIDTH-RELATIVE-SPECTRUM.md](QM-36-FIXED-WIDTH-RELATIVE-SPECTRUM.md) proves fixed-m Hilbert-Schmidt convergence of the exact coupled-strip quotient transfer to a Gaussian path-Laplacian operator, and the invariant scalar gap limit 1-exp[-2 arcosh(2-cos(pi/m))]. The ordered-limit dimensionless energy is ~2 pi/m, so no width-independent ordered-limit gap; no joint logarithmic-tuning limit or full physical gap. 3668 limiting algebra controls PASS; no continuum gate closure.
+
 [QM-35-TWO-STRIP-RELATIVE-SPECTRUM.md](QM-35-TWO-STRIP-RELATIVE-SPECTRUM.md) computes the exact untwisted two-strip invariant relative transfer M C^2 M, proves Hilbert-Schmidt convergence of the rescaled e^-beta kernel to the odd Mehler operator, and derives the relative gap limit 4 sqrt(3)-6. Fixed microscopic width and restricted row symmetry sector; not a full row or physical gap, not arbitrary bridge tilts or physical-width control. 12 finite-quadrature assertions PASS; no continuum gate closure.
 
 [QM-34-COUPLED-STRIP-COMMON-ROTATION.md](QM-34-COUPLED-STRIP-COMMON-ROTATION.md) realizes m adjacent winding strips with actual coupling spatial plaquettes, factors the common left rotation through nonstationary tilted-Haar convolution with fields <=m beta, and bounds the common seam kernel and integrated Hessian by a width-dependent exponentially decaying budget. Uniform for fixed relative left seam parameters, special frozen exterior; superpolynomial suppression for m=O(a^-alpha), alpha<1, not physical transverse width or the remaining relative sector. 7008 controls PASS; no continuum gate closure.
