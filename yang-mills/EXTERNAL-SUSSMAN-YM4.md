@@ -28,4 +28,4 @@ Date 2026-12-09. Source (read-only, not modified): https://github.com/ethanwsuss
 
 ## 4. Rebuild record
 
-(pending)
+2026-12-10, user's Mac: `lake build YangMills Formulation Challenge` EXIT=0 (21146 jobs), `lake build Reconstruction` EXIT=0 (21286 jobs), no `sorry` warnings. `#print axioms` for `wilson_subsequence`, `su2_fixed_observable_continuum_limit`, `su2_continuum_limit`, `fixed_observable_continuum_of_components`: `[propext, Classical.choice, Quot.sound]`. Comparator not rerun. Full audit and T2F consequences: SUSSMAN-LEAN-AUDIT.md.
