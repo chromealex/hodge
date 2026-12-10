@@ -1,0 +1,69 @@
+{
+  "status": "PASS_EXACT_NORMALIZED_HEIGHT_REGULATOR",
+  "rows": [
+    {
+      "p": 5,
+      "N": 8,
+      "diagonal": [
+        4,
+        2
+      ],
+      "cross": 4,
+      "det": 2
+    },
+    {
+      "p": 13,
+      "N": 20,
+      "diagonal": [
+        5,
+        3
+      ],
+      "cross": 6,
+      "det": 5
+    },
+    {
+      "p": 29,
+      "N": 40,
+      "diagonal": [
+        12,
+        5
+      ],
+      "cross": 15,
+      "det": 9
+    },
+    {
+      "p": 37,
+      "N": 40,
+      "diagonal": [
+        31,
+        5
+      ],
+      "cross": 5,
+      "det": 19
+    },
+    {
+      "p": 41,
+      "N": 52,
+      "diagonal": [
+        14,
+        33
+      ],
+      "cross": 17,
+      "det": 9
+    },
+    {
+      "p": 53,
+      "N": 68,
+      "diagonal": [
+        47,
+        7
+      ],
+      "cross": 35,
+      "det": 5
+    }
+  ],
+  "scalingChecks": [
+    5,
+    13
+  ]
+}

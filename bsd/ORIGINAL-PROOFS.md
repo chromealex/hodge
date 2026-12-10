@@ -6912,3 +6912,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-24 — strict finite Selmer sequence and transcendental direction
 
 **Status:** exact independence of P,Q by full 2-descent; at primes with primitive local image, strict finite Selmer has exact quotient Sha[p^n] by a cyclic Kummer kernel of order p^n, without assuming Sha finite (applies to 666 certified primes). At every good prime the strict Mordell-Weil line has transcendental slope by the p-adic analytic subgroup theorem and CM conjugation. Thus fixed algebraic-coordinate combinations of the two Kummer classes cannot yield a nonzero strict class. Classical inputs and known logarithmic wedge line; specialized deductions novelty unverified. No new Sha closure or Kato nonvanishing. [Proof and handoff](theory-string-24-strict-selmer.md).
+
+
+---
+
+## BSD-STRING-25 — CM height pencil and six exact unit regulators
+
+**Status:** CM/conjugation height symmetry yields symmetric cyclotomic block and alternating anti block, det(A+sB)=det(A)+s²d²; overlapping 2026 Wappler preprint identified, no priority claim. Exact first-digit normalized ordinary sigma-height replay gives unit regulators at p=5,13,29,37,41,53 (residues 2,5,9,19,9,5). By integrality and index-square scaling the two rational points form a Z_p-basis of the free Mordell-Weil completion at these primes. No analytic leading coefficient or Sha closure. Classical inputs; specialized residue/saturation certification novelty unverified. [Proof and handoff](theory-string-25-height-regulator.md).
