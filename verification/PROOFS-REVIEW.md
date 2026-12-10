@@ -10,9 +10,9 @@
 
 | Ветка | Файл | Проверенная версия |
 |---|---|---|
-| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
-| research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | 37beaea (BSD-STRING-23..42 triage, p=61 tower queued for Mac); earlier 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
-| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
+| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
+| research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | 92f4f85 (HEAT-051 checked, HEAT-052 Lemmas 2/3 checked); earlier 37beaea (BSD-STRING-23..42 triage, p=61 tower queued for Mac); earlier 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
+| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
 | main (Ходж) | — | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
 
 ---
@@ -2375,6 +2375,26 @@ Thm 7.2 + Prop. 7.9 + Thm 8.2 для M₂ mod p на 312 парах».
 
 **Условность** указана честно: §7 препринта 2612.00903v1 (без рецензии) и включение Фиттинга.
 
+## Плановый проход 2026-12-10 15:10 (Beal 5a781e9, BSD 92f4f85, YM 01e2ac7)
+
+- **BSD HEAT-052** (6f95926): обзор и четыре леммы, новых утверждений о Ш нет.
+  - **Lemma 2 верна.** E34 имеет CM, j = 1728, поэтому редукция всюду потенциально хорошая и
+    мультипликативных простых нет.
+  - **Lemma 3 верна и проверена своим кодом** (`proofs-review/bsd_heat052_lemma3_check.py`, PARI):
+    - доказательство: ℓ ≡ 3 (mod 4) ⇒ a_ℓ = 0; Frob² = −ℓ ≡ 1 (mod p) с различными собственными значениями
+      ±1, поэтому E(F_ℓ)[p^∞] циклична;
+    - перебор: ℓ < 2300, 2263 пары (ℓ, p) с p | ℓ+1; a_ℓ = 0 везде, нециклических 0;
+    - ранг отображения E(Q)/p → E(F_ℓ)/p всегда ≤ 1. Он равен 1 в 2202 случаях и **0 в 61 случае** (оба
+      генератора p-делимы локально). Фразу «observed = 1» стоит заменить на «≤ 1, обычно = 1».
+  - **Lemma 1 и Lemma 4 условны** на Castella 2204.09608 Thm B и на теорему структуры Колывагина для
+    CM-образа. Это сказано честно.
+  - Задача DH-1 — вычислительная, проверять пока нечего.
+- **Beal AR123–139** (триаж): цепочка условных сертификатов (S-классы, Kummer-фильтры, Chabauty в одном
+  диске, AR135: ≤ 7 точек на кривой следов при ранге ≤ 7 из AR99/100). Замыкания нет, и сами записи это
+  говорят. FK1/DP1 проверены ранее (2ad2a6c). В очередь: AR135/136, AR138 (ключевые оценки).
+- **YM QM-69…95, OT-1…4** (триаж, +2468 строк): только препятствия и решения «не принимать»; продвижения
+  по массовой щели нет. OT-2b помечен «нужна независимая проверка кода» — в очередь.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -2384,6 +2404,7 @@ Thm 7.2 + Prop. 7.9 + Thm 8.2 для M₂ mod p на 312 парах».
 
 ## Журнал
 
+- 2026-12-10 15:10 (плановый): BSD HEAT-052 Lemma 2,3 ВЕРНО (свой PARI: 2263 пары, ранг ≤1, =0 в 61 случае — уточнить «observed =1»), Lemma 1,4 условны честно; Beal AR123–139 триаж (условно, без замыкания); YM QM-69…95, OT-1…4 триаж (препятствия). Очередь: AR135/136/138, OT-2b.
 - 2026-12-10: BSD HEAT-051 (dc29ed5): метод резольвент ВЕРЕН (разделённость H и K(ζ_p), вычет −δ₁/p); (I) 312/312 проверяет цепочку 7.2+7.9+8.2 только в форме M₂ mod p — «end-to-end check of Thm 8.2» смягчить; «Ṽ∈F_p» для расщеплённых p = V_𝔭=V_𝔭̄; закон знака — наблюдение, для сертификата Ш[p]=0 не нужен; ранг-1 путь закрыт верно.
 - 2026-12-10: beilinson-5-3 BK-1…5 (dfafb36): честно условно, логика верна; опечатка 𝔭⁵³→𝔭³; добавить в допущения саму BK и точность (*); p=5: гауссова сумма χ₃₀ = тот же √(1−x), не считать дважды; кручение H⁰=0 для ВСЕХ p (свой НОД = 1, bk_torsion_gcd_check.py).
 - 2026-12-10: atypical-cycles AC-6 (503f589): отрицательный поиск, теорем нет; перечень 6-точечных однородных пространств полон (P¹×P² в §2); «нет класса» для новых w эвристично (доля корней ±p²); ограничить формулировку мономиальным анзацем.
