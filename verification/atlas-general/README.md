@@ -28,6 +28,19 @@ Check: (6, 6) gives exactly 123 components with the same |S|-distribution as atl
 
 Subgroups are handled through annihilators L^⊥ ⊂ (Z/d)^n (Euclid over Z, works for composite d).
 
+### 1b. Independent completeness check (2026-12-10, `completeness_topdown.py`, PROOFS.md AG-9)
+
+A second enumeration that shares no code or method with the BFS: for each persistent character a (mod S_n × units)
+it lists all monomial-generated subgroups inside the set A(a) = {g : a+g pure for all units} and tests each for
+closedness by brute force. `compare_topdown.py d` compares the lists up to S_n.
+
+| (d, n) | (3,6) | (4,6) | (5,6) | (6,6) | (7,6) | (8,6) | (9,6) | (10,6) | (11,6) | (12,6) | (7,8) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| components, both methods | 4 | 31 | 4 | 123 | 0 | 39 | 3 | 18 | 0 | 180 | 4 |
+| persistent classes | 58 | 2112 | 544 | 55428 | 0 | 27625 | 2020 | 38490 | 0 | 477469 | 25416 |
+
+Lists agree exactly (same S up to S_n, same |S| and |P|). Sixfolds d = 3..6 not re-enumerated this way. `components_d12_n6.pkl` copied from the Mac run.
+
 ## 2. Results
 
 | dim | d | components (up to S_n) | persistent classes (sum) | HC for every smooth member known? |

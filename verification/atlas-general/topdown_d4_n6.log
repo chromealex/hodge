@@ -1,0 +1,9 @@
+d=4 n=6: 183 characters, 90 monomials, 4 Galois-good orbit reps
+  resumed 0 reps from checkpoint, 4 to do
+  done 1/4 reps, subgroups 771, components 14, 1s
+  done 2/4 reps, subgroups 4510, components 29, 6s
+  done 3/4 reps, subgroups 11214, components 31, 12s
+  done 4/4 reps, subgroups 19856, components 31, 16s
+RESULT d=4 n=6: 31 closed components up to S_6 (subgroups examined 19856, 16s)
+by |S|: [(1, 1), (2, 3), (3, 4), (4, 5), (5, 3), (6, 4), (7, 2), (8, 2), (9, 1), (10, 1), (11, 1), (12, 1), (14, 1), (15, 1), (19, 1)]
+total persistent classes: 2112

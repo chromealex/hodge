@@ -1,0 +1,22 @@
+d=8 n=6: 14707 characters, 1251 monomials, 17 Galois-good orbit reps
+  resumed 0 reps from checkpoint, 17 to do
+  done 1/17 reps, subgroups 411, components 13, 3s
+  done 2/17 reps, subgroups 882, components 19, 3s
+  done 3/17 reps, subgroups 1377, components 19, 3s
+  done 4/17 reps, subgroups 1594, components 22, 4s
+  done 5/17 reps, subgroups 2218, components 27, 5s
+  done 6/17 reps, subgroups 2694, components 30, 5s
+  done 7/17 reps, subgroups 3733, components 30, 8s
+  done 8/17 reps, subgroups 5352, components 33, 8s
+  done 9/17 reps, subgroups 7086, components 35, 14s
+  done 10/17 reps, subgroups 8850, components 36, 15s
+  done 11/17 reps, subgroups 11642, components 37, 17s
+  done 12/17 reps, subgroups 15696, components 38, 32s
+  done 13/17 reps, subgroups 23426, components 39, 47s
+  done 14/17 reps, subgroups 29705, components 39, 52s
+  done 15/17 reps, subgroups 46993, components 39, 102s
+  done 16/17 reps, subgroups 77915, components 39, 191s
+  done 17/17 reps, subgroups 135817, components 39, 356s
+RESULT d=8 n=6: 39 closed components up to S_6 (subgroups examined 135817, 356s)
+by |S|: [(1, 4), (2, 6), (3, 11), (4, 5), (5, 3), (6, 4), (7, 2), (9, 1), (10, 1), (11, 1), (15, 1)]
+total persistent classes: 27625

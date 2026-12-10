@@ -1,0 +1,9 @@
+d=7 n=6: 6666 characters, 756 monomials, 4 Galois-good orbit reps
+  resumed 0 reps from checkpoint, 4 to do
+  done 1/4 reps, subgroups 25, components 0, 0s
+  done 2/4 reps, subgroups 54, components 0, 0s
+  done 3/4 reps, subgroups 83, components 0, 0s
+  done 4/4 reps, subgroups 116, components 0, 0s
+RESULT d=7 n=6: 0 closed components up to S_6 (subgroups examined 116, 0s)
+by |S|: []
+total persistent classes: 0
