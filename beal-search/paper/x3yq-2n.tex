@@ -31,6 +31,7 @@ For $\gcd(n,15)=1$ we combine a descent in the pure fields $\Q(\sqrt[3]{2})$ and
 This reduces the problem to $n\equiv 1\pmod{15}$ and to rational points on the genus four curve $C:x^3+y^5=2$ that lie in the $2$-adic residue disc of the point at infinity.
 We show that $J(C)(\Q)$ has rank exactly $2$, using a $(1-\zeta_3)$-descent and an explicit divisor of degree $3$.
 A uniform $2$-adic Chabauty--Coleman estimate then excludes that disc for all $n$ at once.
+Finally, for every prime $q\ge11$ we show by the modular method that a solution of $A^3+B^q=2^n$ with $|B|>1$ forces $n$ to be a quadratic residue modulo $q$; so for each $n$ that is not a square, the equation has no such solution for a set of exponents $q$ of density $1/2$.
 \end{abstract}
 
 \maketitle
@@ -56,6 +57,15 @@ A^3+B^q=2^n.
 \]
 \end{theorem}
 Sections~\ref{sec:known}--\ref{sec:chabauty} prove the case $q=5$; Section~\ref{sec:seven} proves $q=7$.
+
+For general $q$ we prove a uniform restriction (Section~\ref{sec:uniform}).
+
+\begin{theorem}\label{thm:intro-uniform}
+Let $q\ge 11$ be prime. If $A^3+B^q=2^n$ with $\gcd(A,B)=1$, $|B|>1$ and $n\ge1$, then $q\nmid n$ and $n$ is a quadratic residue modulo $q$.
+\end{theorem}
+
+The proof uses the Frey curve of Bennett, Vatsal and Yazdani for signature $(q,q,3)$, which here is congruent modulo $q$ to the curve of conductor $54$ attached to the trivial solution $1+1=2$, and the symplectic criteria of Kraus--Oesterl\'e at $2$ and of Freitas--Kraus at $3$.
+Bennett, Vatsal and Yazdani solve $x^n+p^\alpha y^n=z^3$ for large $n$ under the hypothesis $p\ne s^3\pm3^t$; the coefficient $2=1^3+3^0$ is exactly the excluded case, and Theorem~\ref{thm:intro-uniform} is what survives of their method there.
 
 Signs are arbitrary, so the theorem also covers $A^3-B^5=\pm 2^n$.
 In the language of \eqref{eq:gfe} it says that no primitive solution of signature $(3,5,r)$, for any $r\ge 2$, has $z$ equal to a power of $2$ (up to sign), apart from the trivial $1+1=2$.
@@ -291,6 +301,72 @@ So $\operatorname{rank}J(C_7)(\Q)=2$.
 For a rational point $Q$ with $k=v_2(T(Q))\ge1$, the determinant on rows $(1,4,5)$ has terms of valuations $k+2$, $4k-2$, $5k-2$; the minimum is unique for every $k\ge1$ (it is $2$ for $k=1$ and $k+2$ for $k\ge2$).
 This contradiction proves Theorem~\ref{thm:main} for $q=7$.
 
+\section{All exponents $q\ge 11$: the quadratic character of $n$}\label{sec:uniform}
+
+For larger $q$ the descent of Sections~\ref{sec:descent}--\ref{sec:chabauty} has to be redone for each $q$.
+The modular method, on the other hand, gives a statement that is uniform in $q$.
+It cannot exclude all $n$, because the trivial solution $1^3+1^q=2$ produces a Frey curve that is not a counterexample;
+but it excludes every $n$ that is a quadratic non-residue modulo $q$.
+
+\begin{theorem}\label{thm:uniform}
+Let $q\ge 11$ be prime, and let $A,B,n$ be integers with $\gcd(A,B)=1$, $|B|>1$, $n\ge 1$ and $A^3+B^q=2^n$. Then
+\begin{enumerate}
+\item $q\nmid n$ and $\bigl(\frac{n}{q}\bigr)=1$;
+\item $3\nmid B$, and every prime $\ell\mid B$ satisfies $q\mid (\ell+1)^2-a_\ell(E_0)^2$, where $E_0:Y^2+3XY+2Y=X^3$ is the elliptic curve of conductor $54$ attached to the trivial solution (minimal model $[1,-1,1,1,-1]$).
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}\label{cor:uniform}
+Let $n\ge1$ be an integer that is not a perfect square. Then $A^3+B^q=2^n$ has no solution in coprime integers with $|B|>1$ for every prime $q\ge 11$ with $\bigl(\frac{n}{q}\bigr)=-1$, a set of primes of Dirichlet density $1/2$.
+For example, $A^3+B^q=4$ has no such solution for all primes $q\equiv\pm3\pmod 8$, and $A^3+B^q=8$ none for all primes $q\equiv\pm5\pmod{12}$, $q\ge 11$.
+\end{corollary}
+
+\begin{proof}[Proof of Theorem~\ref{thm:uniform}]
+As before $A$ and $B$ are odd. If $q\mid n$, then $(2^{n/q})^q+(-B)^q=A^3$ with $|B|>1$, which is excluded by Darmon and Merel \cite{DM}. Assume $q\nmid n$.
+
+\emph{Frey curve.} Following Bennett, Vatsal and Yazdani \cite{BVY} (signature $(q,q,3)$) put
+\[
+E=E_{A,n}:\ Y^2+3A\,XY+2^n\,Y=X^3,\qquad
+c_4=9A(9A^3-8\cdot2^n),\quad \Delta=-27\cdot2^{3n}\,B^q .
+\]
+The point $(0,0)$ has order $3$. Since $A$ is odd, $c_4$ is odd and $E$ has split multiplicative reduction at $2$ with $v_2(\Delta)=3n$; at every prime $\ell\ge5$ dividing $B$ the reduction is multiplicative with $q\mid v_\ell(\Delta)$.
+The trivial solution $A=B=n=1$ gives $E_0=E_{1,1}$, of conductor $54$, $j=9261/8$, $v_2(\Delta_0)=3$.
+
+\emph{Irreducibility and level lowering.} If $\bar\rho_{E,q}$ were reducible, $E$ would have a rational $q$-isogeny and hence, with $(0,0)$, a rational cyclic $3q$-isogeny; this is impossible for $q\ge11$ by Mazur and Kenku \cite{Mazur,Kenku}. By modularity \cite{BCDT} and Ribet's level lowering \cite{Ribet}, $\bar\rho_{E,q}$ arises from a newform of level $2\cdot3^{f}$, where $f$ is the conductor exponent of $\bar\rho_{E,q}$ at $3$ (the primes $\ell\ge5$ dividing $B$ are removed because $q\mid v_\ell(\Delta)$, and $2$ stays because $q\nmid 3n$).
+If $3\mid B$, then $v_3(c_4)=2$ and $v_3(j)=3-q\,v_3(B)$, so $E$ has potentially multiplicative reduction at $3$ with $q\nmid v_3(j)$, and $f=2$.
+If $3\nmid B$, the conductor exponent at $3$ depends only on $(A\bmod 3,\,n\bmod 6)$, because $v_3(\Delta)=3$ and $\tilde\Delta=\Delta/27\equiv-(-1)^n(2^n-A^3)\pmod 9$; it equals $2$ when $\tilde\Delta\equiv2,4\pmod 9$ and $3$ otherwise (Table~\ref{tab:three}); here the reduction is potentially good with inertia acting through a group of order prime to $q$, so $E$ and $\bar\rho_{E,q}$ have the same conductor exponent at $3$.
+Since $S_2(\Gamma_0(18))=0$, we get $f=3$, so $3\nmid B$, and $\bar\rho_{E,q}$ comes from a newform of level $54$.
+There are two, with rational coefficients: the one attached to $E_0$, with $a_2=+1$, and its twist by the character of $\Q(\sqrt{-3})$, with $a_2=-1$.
+Since $E$ has split multiplicative reduction at $2$ and $q\nmid v_2(\Delta)$, $a_2\equiv+1\pmod q$, which rules out the second form. Hence
+\[
+\bar\rho_{E,q}\cong\bar\rho_{E_0,q}.
+\]
+Comparing traces of Frobenius at a prime $\ell\mid B$ (where $E$ is multiplicative and $E_0$ has good reduction) gives $a_\ell(E_0)\equiv\pm(\ell+1)\pmod q$, which is part~(2).
+
+\emph{Symplectic type.} Let $\phi:E[q]\to E_0[q]$ be a $G_\Q$-isomorphism. As $\bar\rho_{E_0,q}$ is absolutely irreducible, $\phi$ is unique up to a scalar, so whether $\phi$ is symplectic (respects the Weil pairings up to a square) is well defined, and the same holds for its restrictions to decomposition and inertia groups.
+At $2$ both curves have multiplicative reduction and $q\nmid v_2(\Delta)v_2(\Delta_0)$, so by the criterion of Kraus and Oesterl\'e \cite{KO} (see \cite[Theorem~14]{FK}) $\phi$ is symplectic if and only if $v_2(\Delta)/v_2(\Delta_0)=n$ is a square modulo $q$.
+At $3$ both curves have the same invariants $(v_3(c_4),v_3(c_6),v_3(\Delta))=(\ge2,3,3)$ with $\tilde\Delta\not\equiv2,4\pmod 9$; this is the case $e=12$ (inertia acting through $\mathrm{Dic}_{12}$) of Freitas and Kraus \cite[Table~5]{FK}, and both curves lie in the same case of their Table~4.
+By \cite[Theorems~10 and~11]{FK} (for $(\frac3q)=1$ and $(\frac3q)=-1$, respectively) the restriction of $\phi$ to the inertia group at $3$ is symplectic.
+Hence $\phi$ is symplectic, and $\bigl(\frac nq\bigr)=1$.
+\end{proof}
+
+\begin{table}[ht]
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{c|cccccccc|cccc}
+$(A,n)\bmod(3,6)$ & $(0,0)$&$(0,2)$&$(0,3)$&$(0,5)$&$(1,1)$&$(1,3)$&$(2,0)$&$(2,4)$ & $(0,1)$&$(0,4)$&$(1,5)$&$(2,2)$\\\hline
+$\tilde\Delta\bmod 9$ & 8&5&8&5&1&7&7&1 & 2&2&4&4\\
+$v_3(N_E)$ & 3&3&3&3&3&3&3&3 & 2&2&2&2
+\end{tabular}
+\caption{Conductor exponent at $3$ of the Frey curve when $3\nmid B$; the remaining six classes have $3\mid B$. The trivial solution is in class $(1,1)$.}\label{tab:three}
+\end{table}
+
+\begin{remark}
+Theorem~\ref{thm:uniform} says nothing about $n$ that are squares modulo $q$, in particular about $n\equiv1\pmod q$, the class of the trivial solution.
+For $q=5,7$ and $q=11,13$ the descent of Section~\ref{sec:descent} already leaves only $n\equiv1\pmod q$, so for these exponents the theorem adds nothing; its point is uniformity.
+The class $n\equiv 1$ is the real obstruction: if Mazur's question has a positive answer for $E_0$ (every $E/\Q$ with $\bar\rho_{E,q}\cong\bar\rho_{E_0,q}$ and $q$ large is isogenous to $E_0$), then the proof above shows that $B=\pm1$ for all large $q$.
+For $q=11$ part~(2) says that every prime divisor of $B$ is one of $19,79,97,101,107,127,\dots$; for $q=13$ they are at least $107$.
+\end{remark}
+
 \section{Computations}\label{sec:comp}
 All scripts are in the repository \url{https://github.com/chromealex/hodge}, branches \texttt{feature/beal-search} (directory \texttt{beal-search}) and \texttt{main} (directory \texttt{verification/proofs-review}).
 \begin{itemize}
@@ -298,12 +374,20 @@ All scripts are in the repository \url{https://github.com/chromealex/hodge}, bra
 \item Descent bound $\operatorname{rank}J(\Q)\le2$: \texttt{PROOF-AR40.md}, \texttt{PROOF-AR40-INDEPENDENT.md}; independent PARI checks \texttt{beal\_ar40\_descent\_check.py} and \texttt{dyadic37/desc37.py}.
 \item Logarithms and minors: \texttt{verifyAR43.mjs}; independent recomputation \texttt{beal\_ar43\_logs.py}.
 \item Case $q=7$: \texttt{verifyAR45.mjs} (class number, units, sieve) and \texttt{dyadic37/} (descent \texttt{desc37.py}, logarithms \texttt{logs37q.py}); independent re-implementations in \texttt{verification/proofs-review/}.
+\item Section~\ref{sec:uniform}: \texttt{darmon/dp1\_check.py} (newforms of level $18$ and $54$, conductor exponents at $3$, admissible primes), \texttt{darmon/fk\_check.py} (Freitas--Kraus invariants at $3$, Table~\ref{tab:three}), \texttt{darmon/fk\_cremona\_test.py} (the symplectic criterion tested on all $12$ congruences $E'[p]\cong E_0[p]$, $p=5,7$, in Cremona's tables); independent check \texttt{beal\_fk1\_check.py}.
 \end{itemize}
 
 \section{Outlook}
 The method applies to $A^3+B^q=2^n$ for other primes $q$: one needs the class group and units of $\Q(\sqrt[q]2)$, a sieve that isolates the twists, a $(1-\zeta_3)$-descent over $\Q(\zeta_3,\sqrt[q]2)$, and enough explicit divisors in the residue disc at infinity.
 
 \begin{thebibliography}{99}
+\bibitem{BVY} M.~A. Bennett, V.~Vatsal, S.~Yazdani, \emph{Ternary Diophantine equations of signature $(p,p,3)$}, Compositio Math. 140 (2004), 1399--1416.
+\bibitem{BCDT} C.~Breuil, B.~Conrad, F.~Diamond, R.~Taylor, \emph{On the modularity of elliptic curves over $\mathbf{Q}$: wild $3$-adic exercises}, J. Amer. Math. Soc. 14 (2001), 843--939.
+\bibitem{FK} N.~Freitas, A.~Kraus, \emph{On the symplectic type of isomorphisms of the $p$-torsion of elliptic curves}, Mem. Amer. Math. Soc. 277 (2022), no.~1361; theorem numbers refer to arXiv:1607.01218.
+\bibitem{Kenku} M.~A. Kenku, \emph{On the number of $\mathbf{Q}$-isomorphism classes of elliptic curves in each $\mathbf{Q}$-isogeny class}, J. Number Theory 15 (1982), 199--202.
+\bibitem{KO} A.~Kraus, J.~Oesterl\'e, \emph{Sur une question de B.~Mazur}, Math. Ann. 293 (1992), 259--275.
+\bibitem{Mazur} B.~Mazur, \emph{Rational isogenies of prime degree}, Invent. Math. 44 (1978), 129--162.
+\bibitem{Ribet} K.~A. Ribet, \emph{On modular representations of $\mathrm{Gal}(\overline{\mathbf{Q}}/\mathbf{Q})$ arising from modular forms}, Invent. Math. 100 (1990), 431--476.
 \bibitem{BBF} M.~A. Bennett, C.~Bruni, N.~Freitas, \emph{Sums of two cubes as twisted perfect powers, revisited}, Algebra Number Theory 12 (2018), 959--999.
 \bibitem{Bruin} N.~Bruin, \emph{On powers as sums of two cubes}, ANTS IV, LNCS 1838 (2000), 169--184.
 \bibitem{DG} H.~Darmon, A.~Granville, \emph{On the equations $z^m=F(x,y)$ and $Ax^p+By^q=Cz^r$}, Bull. London Math. Soc. 27 (1995), 513--543.
