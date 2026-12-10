@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "signedDiscriminant": "-606436875",
+  "HOrbit": [
+    1,
+    2,
+    4,
+    8,
+    5,
+    10,
+    9,
+    7,
+    3,
+    6
+  ],
+  "H0Orbits": [
+    [
+      1,
+      4,
+      5,
+      9,
+      3
+    ],
+    [
+      2,
+      8,
+      10,
+      7,
+      6
+    ]
+  ],
+  "finiteRingChecks": [
+    {
+      "n": 1,
+      "modulus": 2,
+      "fullRingSize": "1024",
+      "HFixedSize": "2",
+      "H0FixedSize": "4"
+    },
+    {
+      "n": 2,
+      "modulus": 4,
+      "fullRingSize": "1048576",
+      "HFixedSize": "4",
+      "H0FixedSize": "16"
+    },
+    {
+      "n": 3,
+      "modulus": 8,
+      "fullRingSize": "1073741824",
+      "HFixedSize": "8",
+      "H0FixedSize": "64"
+    },
+    {
+      "n": 4,
+      "modulus": 16,
+      "fullRingSize": "1099511627776",
+      "HFixedSize": "16",
+      "H0FixedSize": "256"
+    },
+    {
+      "n": 5,
+      "modulus": 32,
+      "fullRingSize": "1125899906842624",
+      "HFixedSize": "32",
+      "H0FixedSize": "1024"
+    },
+    {
+      "n": 6,
+      "modulus": 64,
+      "fullRingSize": "1152921504606846976",
+      "HFixedSize": "64",
+      "H0FixedSize": "4096"
+    },
+    {
+      "n": 7,
+      "modulus": 128,
+      "fullRingSize": "1180591620717411303424",
+      "HFixedSize": "128",
+      "H0FixedSize": "16384"
+    },
+    {
+      "n": 8,
+      "modulus": 256,
+      "fullRingSize": "1208925819614629174706176",
+      "HFixedSize": "256",
+      "H0FixedSize": "65536"
+    }
+  ],
+  "actualClassParityOfL": false
+}

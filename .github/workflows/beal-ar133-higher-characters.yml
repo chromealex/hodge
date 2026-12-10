@@ -1,0 +1,17 @@
+name: Beal AR133 higher S-class character reflection arithmetic
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar133-higher-characters.yml'
+      - 'beal-search/verifyAR133.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node beal-search/verifyAR133.mjs

@@ -1,0 +1,5 @@
+2026-12-10T13:56:05.8455830Z   ***   at top-level: ar132_run(0)
+2026-12-10T13:56:05.8457204Z   ***   in function ar132_run: ...");B=bnfinit(R);if(!mode,
+2026-12-10T13:56:05.8458724Z   ***   in function ar132_assert: if(!b,error(m))
+2026-12-10T13:56:05.8459907Z   ***   user error: degree-six discriminant and signature
+2026-12-10T13:56:05.8500291Z ##[error]Process completed with exit code 1.

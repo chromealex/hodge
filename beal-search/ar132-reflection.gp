@@ -6,7 +6,8 @@ ar132_run(mode=0)={
  R=polredbest(V[1]);
  ar132_assert(poldegree(R)==if(mode,66,6),"compositum degree");
  B=bnfinit(R);
- if(!mode,ar132_assert(B.disc==606436875&&B.sign==[0,3],"degree-six discriminant and signature"));
+ print("AR132_FIELD_DISC ",B.disc);print("AR132_FIELD_SIGNATURE ",B.sign);
+ if(!mode,ar132_assert(B.disc==-606436875&&B.sign==[0,3],"degree-six discriminant and signature"));
  c=sum(i=1,#B.cyc,B.cyc[i]%2==0);
  print("AR132_PROVISIONAL_ORDINARY_2_RANK ",c);
  ar132_assert(bnfcertify(B,1)==1,"class quotient not certified");
