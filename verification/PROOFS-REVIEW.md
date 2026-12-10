@@ -10,9 +10,9 @@
 
 | Ветка | Файл | Проверенная версия |
 |---|---|---|
-| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | 56953f3 (AR140/141 triage); earlier 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
+| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | 1bc50dc (AR-Q11S = STOLL-RIGOR checked; AR142–144 triage); earlier 56953f3 (AR140/141 triage); earlier 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
 | research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | e520e99 (HEAT-053 logic of Thm B checked; Lemma P/Thm A recompute queued); earlier d2c08e0 (HEAT-052 Lemmas 1–5 checked); earlier 92f4f85 (HEAT-051 checked, HEAT-052 Lemmas 2/3 checked); earlier 37beaea (BSD-STRING-23..42 triage, p=61 tower queued for Mac); earlier 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
-| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 658e722 (DP-1..4 checked, RDH open); earlier 3b38dbc (OT-A5/A7 checked, DP open); earlier 28becbe (OT-A1..A4 checked); earlier 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
+| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 284e886 (RDH-1/2/5 checked, RDH-6 open); earlier 658e722 (DP-1..4 checked, RDH open); earlier 3b38dbc (OT-A5/A7 checked, DP open); earlier 28becbe (OT-A1..A4 checked); earlier 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
 | main (Ходж) | — | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
 
 ---
@@ -3009,6 +3009,40 @@ Remark 7.1 (стр. 262):
 - Это может быть другой механизм или вырожденное тождество. Считать кандидатом.
 - Нужно: 90+ знаков (ветка дала 60), поиск по Guillera, Cohen–Guillera 2101.12592 и Sun 1102.5649 по «16k²−1» и «3072».
 
+## Плановый проход 2026-12-10 21:10 UTC: AB6-013/014 (основа paper8), Beal AR-Q11S/AR142–144, YM RDH-1..6
+
+**AB6-013 (формула дискриминанта) с исправлением d_F^m: КОРРЕКТНО.**
+- Шаг 2 (континуант): тождество D_k = (−1)^k(1 − d_0⋯d_k)/Π(1 − d_i) для трёхдиагональной G проверено символьно (sympy, k = 1..5; proofs-review/ab6_013_continuant_check.py).
+- Шаг 3: arg(1 − ζ^c) = π(c/n − 1/2), отсюда P^{(j)} вещественно. Знак согласован с сигнатурой. Критерий split ⇔ N_{F/Q}(P_a) ∈ NK*, так как дискриминант Вейля = (−1)^{g/2}det.
+- Исправление (дискриминант следовой формы):
+  - det_K Tr_{L/K}(h) = N_{L/K}(det_L h)·disc(Tr_{L/K})^m, и disc(L/K) ≡ d_F при L = K⊗F. Корректно.
+  - Наблюдение о зависимости от поляризации при нечётном m верно и важно: λ ∈ F⁺ умножает det на N(λ)^m.
+- Следствие (б), n = 6: пересчитаны P = 6, 24, 36, 96, 48 для пяти кортежей. P = 2^{c_3}·3^·, non-split ⇔ c_3 нечётно. Совпадает с моим прежним критерием «v₂ нечётно» на 36 семействах AB6-012.
+- Следствие (а) «Schoen-простые ⇒ split» верно в уточнённой форме.
+- Шаг 1 (KY-пейринг = топологическое пересечение) подтверждён вычислением на 19 семействах. Для статьи нужна ссылка: Kita–Yoshida / Deligne–Mostow §2.
+- «Non-split для всех поляризаций» в AB6-012 (F = Q) и (18;1,4,4,9) (m = 2) верно. При End = K Rosati-инварианты K — скаляры Q.
+
+**AB6-014 (n = 8, 12, пятиточечные).**
+- Логика пп. 1–4 корректна (Sym³ + жёсткость 5 гиперплоскостей в P³ — тот же приём, что Sym⁶ в AB6-012).
+- Числа (65/65, λ = 3 + √3, sl3 dim 8) я не пересчитывал.
+- paper8 (nonsplit-weil.tex): формулировки о поляризации и о Markman 2509.23403 («применим, если хотя бы одна совместимая поляризация split») корректны. Пространство ∧⁶_K H¹ от поляризации не зависит.
+
+**Beal.**
+- AR-Q11S — это STOLL-RIGOR, проверено ранее (7cd2624): условно на GRH и вычисления ветки.
+- AR142–144, триаж:
+  - AR141-аудиты прошли (B ⊂ 11J(E) теперь сертифицировано ветвью);
+  - точная локальная решётка, глубина делимости s = v₁₁(t+2) − 1;
+  - капы 7/6, ранг и закрытие не изменились; новизна не заявляется.
+
+**YM RDH.**
+- RDH-1 (действие — функция Ляпунова покоординатного максимизатора): верно, стандартно.
+- RDH-2: верно по модулю калибровочной оговорки OT-A4.
+- RDH-5 — важная отрицательная поправка ветки к самой себе, проверена по существу:
+  - A_θ — абелево состояние с постоянной кривизной, ε_pP_p = e^{iσ₃π/N²}. Отсюда S = M²N²(1 − cos(π/N²)); при M = 2, N = 3 S = 2.1711 совпадает.
+  - Порог устойчивости: 2π²/M² > 2π/N², то есть M < √π·N. Это согласуется с M_c ≈ √π N.
+  - Значит, RDH-3′ («нет метастабильных состояний») ЛОЖНО на коротких слэбах. Мой прежний вердикт по DP-4 («сведено к открытой RDH») уточняется: открыта только RDH-6 на Z²×T² или при M > M_c.
+  - Спектр Гессиана λ_LLL(N) не пересчитан.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -3018,6 +3052,7 @@ Remark 7.1 (стр. 262):
 
 ## Журнал
 
+- 2026-12-10 21:10 UTC (плановый): AB6-013 формула дискриминанта (с d_F^m) КОРРЕКТНА (континуант символьно, n=6 пересчитан), AB6-014 логика ок, paper8 формулировки ок. Beal AR142–144 триаж. YM RDH-5: RDH-3′ ложно при M<√πN (проверено), открыта RDH-6.
 - 2026-12-10 ~19:50 UTC: pi2-search: #1–#10 численно верны (свой пересчёт 75 знаков, суперсравнения), но ВСЕ 10 уже в Almkvist–Guillera arXiv:1201.5233 Table 2 (#189/#355/#356 = C(2n,n)⋆#28/#182/#205). Новым может быть только #11 (CYDB 7.18).
 - 2026-12-10 ~19:30 UTC: AB6-012 ремонт 760c31e подтверждён ТОЧНО (Gassner/Q(ζ6), ab6_012_lie_exact.py): Lie(Mon⁰) = sl6, dim 35 во всех 12 кортежах → Mon⁰ = SU(3,3); AB6-012 корректен.
 - 2026-12-10 ~19:15 UTC: AR141 (по запросу пользователя): ошибок нет; B⊂11J(E) условно на 2 незапущенных аудита и даже тогда не даёт B=0/новой границы; элементарные данные сертификатов пересчитаны (beal_ar141_check.py).
