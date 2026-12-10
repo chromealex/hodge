@@ -1,0 +1,17 @@
+name: Beal AR137 bounded secant-divisor certificate
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar137-secants.yml'
+      - 'beal-search/verifyAR137.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: node beal-search/verifyAR137.mjs
