@@ -2,7 +2,7 @@
 
 Nothing here is a proof of a series identity. These are the claims the reviewer should check independently.
 
-## PI2-1 (numerical). Eleven new 1/π² series
+## PI2-1 (numerical). Eleven 1/π² series — #1–#10 KNOWN (Almkvist–Guillera 1201.5233 Table 2), only #11 candidate-new
 See RESULTS.md §3.2 (formulas #1–#11). Claim: each identity holds to ≥ 60 digits (#1–#10 to 93 digits,
 `verify100.txt`). Reproduce with mpmath: a_n from the recurrence in RESULTS.md, b_n = C(2n,n)a_n.
 

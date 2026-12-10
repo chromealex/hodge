@@ -37,7 +37,11 @@ vector: score = log|v| / log(N^{1/3}) < 0.6. A random point gives a score of abo
 1.3 (−1/2¹², −1/2²⁰), 1.5, 1.6, 1.7, 1.8 (−1/2¹⁸, 1/10⁶, −1/(2¹⁸3⁶5³)), 1.11, 1.12; 2.52 = A*α at −1/2⁸ (Sun).
 Boundary artefacts (z0 = singular point, linear relation): the hat-operators 2.40, 2.41, 2.46, 2.47, 2.50, 2.51.
 
-### 3.2 1/π² — NEW (not found in the literature we checked)
+### 3.2 1/π² — found by the scan. **Correction (reviewer, main 5ae0cca): #1–#10 are KNOWN.**
+They are in Almkvist–Guillera, "Ramanujan–Sato-like series", arXiv:1201.5233 (Springer 2013), Table 2. Their 5th-order
+operators #189, #355 and #356 are exactly C(2n,n)⋆#28, C(2n,n)⋆#182 and C(2n,n)⋆#205.
+Only #11 (CYDB 7.18, √3) is not found there. The scan also missed some AG entries (#189 rows 4–5 and #355 at
+z0/z_c = −1/324), so the completeness claim of the method (PI2-5) needs qualifying.
 
 The sequences are defined by the CYDB operators θ⁴ − x·P1(θ) + x²·P2(θ), that is
 n⁴ a_n = P1(n−1) a_{n−1} − P2(n−2) a_{n−2}, with a_0 = 1:
