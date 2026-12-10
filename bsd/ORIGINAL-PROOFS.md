@@ -7059,3 +7059,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-45 — primitive Katz mu and auxiliary Frobenius selection
 
 **Status:** Hsieh/Finis mu formula applied to primitive self-dual auxiliary branch at Q(i): nonsplit place above 2 has local value -1 at rational -1, hence mu zero. Under inherited free-module and rational comparison hypotheses, primitive class factor f0 has (F_aux)=(f0²), even lambda and valuation at augmentation, d=2 mu(f) (unknown geometric content). Explicit Gaussian prime argument supplies residual p-distinguished auxiliary ring class characters at two of 29,37,73 for each good split p. 292 actual local arithmetic checks plus 108 synthetic square checks and 96 nonsquare rejections PASS. No auxiliary complex values or raw diagonal cycles computed, no new Sha closure or BSD proof. Specialized deduction priority unverified. [Proof and handoff](theory-string-45-primitive-katz.md).
+
+
+---
+
+## BSD-STRING-96 — Kummer detection versus elliptic-unit primitivity
+
+**Status:** independent source audit of De–Majumdar–Mondal Theorem 2.4 and Ohshita pp.19,22. Proved two-prime evaluation splitting with independently prescribable CM-character directions; invertible evaluation on the rank-two Mordell–Weil subspace leaves a kernel isomorphic to the residual Sha quotient. A naive equivariant determinant-to-reflected-class map is ruled out without compensating character factors. Standard ingredients, specialized synthesis novelty unverified; no actual derivative or class-group calculation, no new Sha closure, no BSD proof. STRING-46–95 chat notes have not been independently audited or imported. [Proof and handoff](theory-string-96-kummer-detection-barrier.md).
