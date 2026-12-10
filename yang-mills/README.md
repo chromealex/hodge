@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-43-COUPLED-BLOCK-PARENT-GAP.md](QM-43-COUPLED-BLOCK-PARENT-GAP.md) proves a uniform-in-block-count gap for a declared weakly coupled parent Hamiltonian built from QM-42 vacua via conditional variance and gradient comparison. Classical Dobrushin-type method; explicit factor exp(-Db)[1-D(exp(3b)-1)]. The parent is not the Wilson operator; actual vacuum tensorization and physical-time transfer comparison remain open. 22208 controls PASS; no continuum gate closure.
+
 [QM-42-NONLINEAR-ZERO-MODE-GAP.md](QM-42-NONLINEAR-ZERO-MODE-GAP.md) gives elementary transverse oscillator coercivity, two invariant Gaussian trial states and an explicit crude heat-kernel gap floor for the declared noncompact bosonic SU(2) zero-mode model. Exact dilation gives gap proportional to g^(2/3)/L; no volume-uniform physical mass or Wilson comparison. Discreteness and scaling classical, stronger explicit bounds also reported elsewhere. 5830 controls PASS; no continuum gate closure.
 
 [QM-41-GAUSSIAN-WILSON-HOLONOMY-POTENTIAL.md](QM-41-GAUSSIAN-WILSON-HOLONOMY-POTENTIAL.md) proves a positive winding expansion of the declared quadratic transverse Wilson frequency sum at finite cutoff, its exact center minima, and uniform cutoff convergence to the classical van Baal–Koller torus potential. The barrier is O(1/L), not a volume-uniform mass; singular zero modes and interacting transfer comparison remain open. 1853 controls PASS; no continuum gate closure.
