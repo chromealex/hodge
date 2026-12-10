@@ -6954,3 +6954,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-30 — mixed CM heights and exceptional strict direction
 
 **Status:** exact Gaussian division-polynomial height replay for all 146 good split primes through 2000; all normalized mixed determinants and alternating entries units, 584 scaling checks. Higher formal-log precision gives strict height valuation one at 997, zero elsewhere. Under Calonge Fabregat Theorems 4.2–4.3 and inherited arithmetic inputs, primitive Rubin classes at all 146 primes with logarithm valuation two at 997 and one elsewhere. Actual theorem text verified; no independent elliptic-unit calculation, no new Sha closure or uniform proof. Classical height formula, specialized residue table novelty unverified. [Proof and handoff](theory-string-30-mixed-regulator.md).
+
+
+---
+
+## BSD-STRING-31 — exact exceptional cyclotomic tower at 61
+
+**Status:** exact ordinary modular-symbol computation gives mu=0, lambda=4 (raw c4=46 mod 61); inherited v(c2)=1 makes remaining quadratic factor Eisenstein. Using published CM main conjecture and Greenberg exact control/no-finite-submodule results, deduced X=Lambda/(Tg) direct sum Lambda/(T) and Sha(E34/Q_n)[61^inf]=(Z/61^n)^2 at EVERY cyclotomic layer; unchanged Mordell-Weil group. No common complex/p-adic determinant comparison, no new base Sha closure. Exact replay and 96 synthetic norm checks PASS; specialized arithmetic deduction priority unverified. [Proof and handoff](theory-string-31-exceptional-tower.md).
