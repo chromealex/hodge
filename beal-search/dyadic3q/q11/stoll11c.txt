@@ -1,0 +1,83 @@
+Sel dim 4  rank of sigma (loc3 on Sel) 4
+ell 7 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 1
+   cumulative rank on Sel 1
+ell 13 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 1
+   cumulative rank on Sel 2
+ell 19 primes K 2 L 4 rank loc on Sel 0 rank on Gamma 0
+   cumulative rank on Sel 2
+ell 31 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 2
+   cumulative rank on Sel 3
+ell 37 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 43 primes K 2 L 12 rank loc on Sel 3 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 61 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 73 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 79 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 97 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 103 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 109 primes K 2 L 12 rank loc on Sel 4 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 127 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 139 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 151 primes K 2 L 4 rank loc on Sel 0 rank on Gamma 0
+   cumulative rank on Sel 4
+ell 157 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 163 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 181 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 193 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 211 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 223 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 229 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 241 primes K 2 L 12 rank loc on Sel 4 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 271 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 277 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 283 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 0
+   cumulative rank on Sel 4
+ell 307 primes K 2 L 12 rank loc on Sel 4 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 313 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 331 primes K 2 L 22 rank loc on Sel 4 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 337 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 349 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 367 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 373 primes K 2 L 12 rank loc on Sel 4 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 379 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 409 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 421 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 433 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 439 primes K 2 L 12 rank loc on Sel 3 rank on Gamma 2
+   cumulative rank on Sel 4
+ell 457 primes K 2 L 4 rank loc on Sel 1 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 487 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 1
+   cumulative rank on Sel 4
+ell 499 primes K 2 L 6 rank loc on Sel 2 rank on Gamma 2
+   cumulative rank on Sel 4

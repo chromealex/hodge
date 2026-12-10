@@ -121,7 +121,7 @@ print('rank pi(Gamma)', g('matrank(Gam)'), ' Gamma in ImS?', g('[matrank(ImS), m
 import collections
 stats=collections.Counter(); bad=[]
 seen=set()
-for k in [0,0,0,0,3,-3,6]:
+for k in []:
   for a in range(-3**6, 3**6+1):
     if a%3==0 and k!=0: continue
     yv='%d*3^(%d)'%(a,k)
@@ -137,3 +137,19 @@ for k in [0,0,0,0,3,-3,6]:
     stats[(inS,inG)]+=1
     if inS and not inG: bad.append(key)
   print('k',k,'stats (inSelImage,inGammaImage):',dict(stats), 'bad examples', bad[:5], flush=True)
+# ---- good-prime local images of Sel (Selmer sieve variant) ----
+g('SelB=vector(#cp[1,], j, my(e=lift(cp[,j])); e);')
+g('selel(j)= nffactorback(L, Sbasis, SelB[j]);')
+res=[]
+for ell in [7,13,19,31,37,43,61,67,73,79,97,103,109,127,139,151,157,163,181,193,199,211,223,229,241,271,277,283,307,313,331,337,349,367,373,379,397,409,421,433,439,457,463,487,499]:
+    try:
+        nL=int(g('#idealprimedec(L,%d)'%ell)); nK=int(g('#idealprimedec(K,%d)'%ell))
+        if nL==nK: continue
+        M=g('Wp=idealprimedec(L,%d); matconcat(vector(#SelB,j, concat([locN(selel(j),w) | w<-Wp])~))'%ell)
+        r=int(g('matrank(%s)'%M)); 
+        gm=g('matconcat([concat([locN(lift(1-th),w)|w<-Wp])~, concat([locN(lift(Mod(hD,Lpol)),w)|w<-Wp])~])')
+        res.append((ell,nK,nL,r)); print('ell',ell,'primes K',nK,'L',nL,'rank loc on Sel',r, 'rank on Gamma', g('matrank(%s)'%gm), flush=True)
+        g('ALLM=if(type(ALLM)=="t_POL", %s, matconcat([ALLM;%s]));'%(M,M))
+        print('   cumulative rank on Sel', g('matrank(ALLM)'), flush=True)
+    except cypari2.PariError as e:
+        print('ell',ell,'err',str(e)[:100])

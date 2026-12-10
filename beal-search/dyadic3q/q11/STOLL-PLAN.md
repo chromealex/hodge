@@ -16,3 +16,15 @@ Step 2 (open, main work): condition 2 for discs with class in pi(Gamma): need th
   Options: (a) 3-adic logs of P0, D (Coleman integration at bad reduction / after potentially good reduction), then work in the formal
   group where phi-division = division of logs by (1-zeta); (b) Jacobian arithmetic on the C_{3,11} curve (ideal arithmetic in Q[y,z]/(z^3-f))
   to move N*(class) into the formal group and use tiny integrals; (c) local second descent (phi^2-Kummer map) at v.
+
+## 2026-12-10 progress
+- Stoll's proof of Thm 2.1 is group-theoretic; any set of places can be used (sigma and q at those places).
+- Condition 1 at good primes: localisation of Sel (dim 4) is already injective at {7,13,31,37} (stoll11c.txt).
+- #J~(F_l) via Jacobi sums (sieve/jac.c + jorder2.py, validated: l=331 agrees with direct formula).
+- OBSTRUCTION for good places: for every good l checked (scan3.py, l<4000 with l^f<2e5, plus 7,31,37) the 3-primary part of J~(F_l)
+  equals J~[phi](F_l) (v3(#J) = #factors(x^11-2 mod l) - 1). Hence J~/phi = J~[phi] and phi-division classes are totally ambiguous:
+  q-sets at good places are everything once E is in phi J. Good places give no information beyond the first (Selmer-set) step.
+  => condition 2 must be checked at v | 3 (as in Stoll's setting), which needs 3-adic logs (formal group) of P0-inf and D-4inf.
+- Stable reduction at 3 (MCLF): genus-0 (inseparable) component over |y|>=1 and genus-10 Artin-Schreier component over v(y)>=3/22,
+  splitting field of degree 66. P0 and inf lie over the genus-0 part; the naive parameters T=y^7/z^2 and s=z/y^4 have radius 1 and
+  do not reach P0 (|T|=|s|=1), so a better disc coordinate (from the semistable model) is needed for the tiny integral inf->P0.
