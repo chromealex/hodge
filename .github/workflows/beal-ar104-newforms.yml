@@ -1,0 +1,29 @@
+name: Beal AR104 nonrational level 10800
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar104-newforms.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  nonrational:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Exact nonrational sieve
+        shell: bash
+        run: |
+          set -euo pipefail
+          node beal-search/verifyAR81.mjs > ar104-tables.json
+          python3 beal-search/ar101-input.py prepare ar104-tables.json 10800 | sed 's@ar101-newforms.gp@ar104-newforms.gp@' > ar104-input.gp
+          gp -f -q -s 512M -D parisizemax=4000000000 < ar104-input.gp 2>&1 | tee ar104-10800.log
+          python3 beal-search/ar101-input.py check ar104-10800.log 10800
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar104-10800
+          path: ar104-10800.log

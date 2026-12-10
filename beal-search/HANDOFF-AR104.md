@@ -1,0 +1,1 @@
+Base d9eb3cf1. AR104 splits GP unit export from independent Python exact certification, and retries nonrational level10800 only. Previous job cancelled after 14 rational orbits; no new result in setup. Collect actual logs and verify before claiming exclusions.

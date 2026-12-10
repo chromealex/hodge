@@ -1,0 +1,38 @@
+name: Beal AR104 independent unit certificate
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar104-units.yml'
+      - 'beal-search/ar104-export.gp'
+      - 'beal-search/verifyAR104.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  units:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp python3-sympy
+      - name: Export candidates
+        shell: bash
+        run: |
+          set -euo pipefail
+          gp -f -q -s 512M -D parisizemax=4000000000 < beal-search/ar104-export.gp 2>&1 | tee ar104-export.log
+          grep -Fx AR104_EXPORT_COMPLETE ar104-export.log
+      - name: Independently certify units and localization
+        shell: bash
+        run: |
+          set -euo pipefail
+          /usr/bin/python3 beal-search/verifyAR104.py ar104-export.log ar104-result.json | tee ar104-check.log
+          grep '^AR104_RESULT ' ar104-check.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar104-unit-certificate
+          path: |
+            ar104-export.log
+            ar104-check.log
+            ar104-result.json
