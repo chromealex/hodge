@@ -4,6 +4,7 @@ on:
     branches: [feature/beal-search]
     paths:
       - '.github/workflows/beal-ar103-unit.yml'
+      - 'beal-search/ar103-unit.gp'
   workflow_dispatch:
 permissions:
   contents: read
