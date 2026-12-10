@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-21-LOCAL-SCHUR-ELIMINATION.md](QM-21-LOCAL-SCHUR-ELIMINATION.md) proves a volume- and beta-uniform Schur reserve A/19 for independent-set elimination of the original Wilson single-link heat-bath form using the bounded plaquette interaction degree. Gauge-invariant restriction valid. The compression is not the marginal heat bath; the needed reverse comparison and physical transfer bridge remain open. Group-independent, 45 finite model checks PASS, no continuum gate closure.
+
 [QM-18-ADJOINT-HOLONOMY-COERCIVITY.md](QM-18-ADJOINT-HOLONOMY-COERCIVITY.md) proves a conditional Wilson SU(2) two-holonomy adjoint small-ball bound and a high-probability all-field finite-torus lower for the bare adjoint covariant Laplacian of order 1/(1+beta+sqrt(log volume)). At fixed finite beta its infinite-volume spectral bottom is nevertheless zero almost surely by rare nearly flat cubes. This auxiliary orbit-metric estimate does NOT control the physical singlet Hamiltonian or block angle. 818 actually executed deterministic/control checks PASS; no continuum gate closure.
 
 [QM-17-NORMALIZED-SEPARATOR-OVERLAP.md](QM-17-NORMALIZED-SEPARATOR-OVERLAP.md) gives the sharp arbitrary-product-tilt two-wing angle bound through the normalized half-cylinder Gram overlap, with exact finite-cutoff spectral-tail separation. A strictly positive reversible two-state control has stationary gap 1/2 yet fixed rare-endpoint bridge correlation tending to one. The actual periodic-transverse Wilson cylinder is not a cubical DLR good-fibre bound. 428 finite control checks PASS; no continuum gate closure.
