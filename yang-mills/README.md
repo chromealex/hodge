@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-33-WINDING-STRIP-INDUCED-HESSIAN.md](QM-33-WINDING-STRIP-INDUCED-HESSIAN.md) constructs an exact conditional Wilson winding strip by cancelling four spatial staples per strip link, integrates it into the all-character Polyakov kernel, and bounds its arbitrary-product-tilt marginal angle and positive induced holonomy Hessian by superpolynomially vanishing quantities at physical temporal length and logarithmic tuning. Special frozen exterior; not collective Wilson integration, transfer mass or a continuum gate closure. 3668 geometry/truncated-character controls PASS.
+
 [QM-32-FLAT-HESSIAN-COLLECTIVE-SPECTRUM.md](QM-32-FLAT-HESSIAN-COLLECTIVE-SPECTRUM.md) gives exact flat Hessians for the checkerboard marginal and reference, with explicit coupling coefficients and horizontal static temporal Fourier eigenvalues of normalized order N^-2. Constant noncommuting links yield a positive quartic commutator term, not a quadratic mass. QM-30 reference also has an artificial cancellation cusp unlike the exact marginal. Not a Gibbs/transfer gap or a no-gap theorem; 136400 controls PASS; no continuum gate closure.
 
 [QM-31-CONDITIONAL-REFERENCE-RESIDUAL.md](QM-31-CONDITIONAL-REFERENCE-RESIDUAL.md) bounds QM-30's residual uniformly in conditional mean O(beta^-1/2) whenever a participating retained staple link is refreshed, compares exact/reference conditional kernels and partition costs for fixed-size updates, and proves an arbitrary-state residual bound using injective temporal witnesses. Physical-size integrated cost still grows with star count; no collective reference gap or continuum gate closure. 3934 finite controls PASS.
