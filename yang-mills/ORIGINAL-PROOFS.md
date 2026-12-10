@@ -8849,3 +8849,48 @@ It is not the QM-8 bound for the full weighted physical-size block D_bad: the cu
 Projection anticommutator estimates, finite-size gap methods and bounded-degree locality are established. Related literature inspected in this turn: Lemm and Mozgunov, Spectral gaps of frustration-free spin systems with boundary, J. Math. Phys. 60 (2019), DOI 10.1063/1.5089773 (introduction excerpt); Anshu, Arad and Vidick, Simple proof of the detectability lemma and spectral gap amplification, Phys. Rev. B 93, 205142 (2016), DOI 10.1103/PhysRevB.93.205142 (publisher abstract). QM-7/8 already use projection anticommutator bookkeeping. The candidate technical increment is the alignment-propagation budget (1) for the precise six-corner witness graph and its application (2) to the QM-23 Wilson defect energy. No originality claim or independent proof verification; specialist prior-art audit remains open.
 
 Actually executed deterministic JS diagnostics (seed 20261210): 576 geometry checks for 36 retained offsets across four orientations and four lattice sizes; 240 root-ring vector path comparison checks for random and smooth vector fields; 200 finite two-dimensional projection family checks of (1) with at most one noncommuting adjacent pair and additional commuting identity/zero terms; one explicit constant check. 1017 total PASS. Worst observed vector-bound violation 0; evaluated coefficient 0.933296177637651. These are geometry and model controls, not Wilson Monte Carlo or independent proof certification. Full repository suite not run. Companion qm24-test.mjs reproduces the controls.
+
+
+---
+
+# LE-1/LE-2 — master loop equations vs the finite-cube criterion; rigorous Eguchi–Kawai reduction at strong coupling
+
+Baseline 36589a1, 2026-12-10. Route document: LOOP-EQUATIONS-ROUTE.md (RU). Normalization in this entry: SU(N), measure proportional to exp(N beta sum_p Re Tr Q_p) times Haar (as in Jafarov arXiv:1610.03821 and Shen–Zhu–Zhu arXiv:2204.12737). For SU(2) our branch's beta equals 4 times this beta. No continuum gate is affected.
+
+## LE-1 (negative, structural; not a no-go theorem for all methods)
+
+Every published uniqueness/decay result derived from master loop equations (Chatterjee 1502.07719, Jafarov 1610.03821, Basu–Ganguly 1608.04379, Shen–Zhu–Zhu 2204.12737, Cao–Nissim–Sheffield 2505.16585, Nissim 2510.22788, Lemoine 2606.28945) bounds the deformation (action-gradient) and splitting terms in absolute value by the diagonal Casimir term. This is a one-site comparison: for Shen–Zhu–Zhu it is literally Bakry–Emery Ric = N/2 versus |Hess S| <= 8 N beta (d-1), i.e. the case n=1 of (LBP_n) of QM-3, uniform in boundary conditions. The threshold beta < 1/(16(d-1)) is beta_ours < 1/12 for SU(2), d=4, against the scaling window beta_ours ~ 2.3. Loop equations are the identities mu(L F)=0 for the same reversible dynamics whose local cube gap is bounded by 8/n^2 on good boundaries in the iterated weak-coupling limit (QM-10); hence no argument that only uses loop equations as consequences of that dynamics can produce a larger local cube gap. The only non-Abelian terms (splittings) enter with both signs and are O(1/beta) at weak coupling. Status: analysis of proof mechanisms, not a theorem excluding every use of loop equations.
+
+## LE-2 Theorem (rigorous Eguchi–Kawai reduction at strong coupling)
+
+Let d >= 2, N >= 2 and let nu_N be the single-site Eguchi–Kawai law on SU(N)^d,
+    nu_N(dU) propto exp( N beta sum_{mu<nu} Re Tr(U_mu U_nu U_mu^* U_nu^*) ) prod_mu dU_mu.
+For a lattice loop sequence s=(l_1,...,l_k) in Z^d let w(l) be the word obtained by reading the oriented edges of l (U_mu for a step +e_mu, U_mu^* for -e_mu) and put
+    phi^EK_N(s) = E_{nu_N} prod_i ( Tr w(l_i) / N ).
+Let beta_1(d)>0 be the uniqueness radius of Jafarov's Lemma 9.2 for the large-N limiting SU(N) master loop equation, and suppose 0 <= beta < min( 1/(16(d-1)), beta_1(d) ) (assumption on Lemma 9.2 below). Then for every loop sequence s, phi^EK_N(s) -> f_0(s), the Jafarov/Shen–Zhu–Zhu large-N master field of SU(N) lattice Yang–Mills on Z^d. In particular single-site EK and the infinite lattice have the same planar Wilson loops in this regime.
+
+## Proof
+
+Step 1 (Poincare inequality). Use the bi-invariant metric |X|^2 = -Tr X^2 on su(N); Ric = (N/2)|X|^2 (this is Shen–Zhu–Zhu's constant (N+2)/2 - 1). Geodesics of the product metric through U are t -> (e^{t X_mu} U_mu)_mu. For one term g = Re Tr(U_mu U_nu U_mu^* U_nu^*) along such a curve, the second derivative is a sum over ordered pairs (i,j) of the four factors of traces Tr(A Y_i B Y_j C) with A,B,C unitary and Y in {±X_mu, ±X_nu}; |Tr(A Y B Z C)| <= |Y|_HS |Z|_HS. Hence |g''| <= (2|X_mu| + 2|X_nu|)^2 <= 8(|X_mu|^2+|X_nu|^2). Summing over mu<nu (each mu in d-1 pairs): |Hess S| <= 8 N beta (d-1) |X|^2. Bakry–Emery on the compact manifold SU(N)^d with potential -S gives the Poincare inequality with constant K = N(1/2 - 8 beta (d-1)) > 0.
+For F = Re or Im of Tr w / N with word length n and n_mu occurrences of letter mu, |dF(X)| <= (1/N) sum_occ |Tr(A X_mu B)| <= (1/sqrt N) sum_mu n_mu |X_mu|, so |grad F|^2 <= n^2/N and
+    Var_{nu_N}( Tr w / N ) <= 2 n^2 / ( N^2 (1/2 - 8 beta (d-1)) ).        (1)
+
+Step 2 (center symmetry). The map U_mu -> omega U_mu with omega = e^{2 pi i k/N} I preserves Haar measure and every plaquette term, independently for each mu. Hence E Tr w = 0 whenever the net exponent vector v(w) (number of U_mu minus number of U_mu^*) is not 0 mod N. For |w| < N this holds iff v(w) != 0, i.e. iff the lattice path read by w is not closed.
+
+Step 3 (Schwinger–Dyson identity). For each direction mu apply Haar integration by parts in U_mu to prod_i Tr w(l_i), with the orthonormal basis of su(N) and the identity sum_a (X^a)_{ij}(X^a)_{kl} = -(delta_il delta_jk - delta_ij delta_kl /N). Exactly as in Jafarov's derivation (Section 4 of 1610.03821), each occurrence of U_mu^{±1} gives: (a) the Casimir term; (b) for every other occurrence of U_mu^{±1} in the same word a splitting term (products of two traces) and in another word a merger term with coefficient 1/N^2; (c) for every nu != mu, the two staple insertions from the plaquette terms containing U_mu, with coefficient beta/2 and the signs of Jafarov's deformations/expansions; (d) the 1/N^2 trace-removal corrections. In Z^d the identity at a link e involves exactly the occurrences of e; the plaquettes containing e are exactly the 2(d-1) staples of (c), and the inserted staple word is the word of the deformed lattice loop. Summing the EK identity over mu therefore gives
+    (EK sum over mu) = (Jafarov's identity summed over all edges e and components, with E_{Z^d} replaced by E_{nu_N}) + R_N(s),
+where R_N(s) collects the splitting and merger terms between two occurrences of the same letter at DIFFERENT lattice edges. Splitting at different edges x != y produces a factor Tr a / N whose word a reads the lattice path from x to y, with v(a) = y - x != 0. Since E Tr a = 0 (Step 2, N > |s|) and every trace product is bounded by 1, each such term is bounded by sqrt(Var(Tr a / N)) = O(|s|/N) by (1). Merger terms carry 1/N^2. There are at most |s|^2 pairs, so |R_N(s)| <= C(beta,d) |s|^3 / N.
+
+Step 4 (limit). |phi^EK_N(s)| <= 1. By a diagonal argument over the countable set of loop sequences every subsequence has a further subsequence converging pointwise to some f with f(empty)=1, |f| <= 1. Passing to the limit in Step 3, f satisfies the large-N limiting master loop equation summed over all edges of all components (the 1/N^2 terms drop):
+    (sum_e m_e(s)) f(s) = sum_e [ splittings + (beta/2)(deformations + expansions) at e ],
+which is a convex combination, with weights m_e(s)/sum_e m_e(s), of the single-edge equations m_e f(s) = [ ... at e ].
+
+Step 5 (uniqueness). Assumption on Lemma 9.2: its contraction estimate bounds, for each fixed edge e and with a constant c < 1 independent of e, the right side of the single-edge equation divided by m_e, applied to the difference g of two candidate solutions, in the weighted norm used there. A convex combination of such maps has the same constant c, so the difference g of f and f_0 (f_0 also satisfies the summed equation) obeys ||g|| <= c ||g||, g = 0. Hence f = f_0 for every subsequential limit, which proves convergence of the whole sequence. QED, modulo the verification of the stated form of Lemma 9.2.
+
+## Limits
+
+Strong coupling only; no statement on the mass gap, the continuum, or fixed N. The twist is not needed in this regime; the same scheme should apply to TEK (twist phases enter as z^{projected area} and preserve every estimate since |z|=1), not written out. Breakdown of naive EK at weak coupling (Bhanot–Heller–Neuberger 1982) shows the regime restriction is essential for the untwisted model.
+
+## Prior art / review
+
+Eguchi–Kawai, PRL 48 (1982) 1063, give the heuristic loop-equation argument, valid under unbroken center symmetry and factorization; González-Arroyo–Okawa PRD 27 (1983) 2397 for TEK. Searches on 2026-12-10 (arXiv/web, abstracts) found no rigorous probabilistic statement; a 2026 Zenodo deposit by L. Eriksson on "all-coupling TEK ... Bakry–Emery large-N factorization" was seen only as a title listing and is unaudited, possibly overlapping. CANDIDATE / PRIOR ART OPEN; PROOF REVIEW OPEN (especially Step 3 bookkeeping and Step 5 form of Lemma 9.2). No numerical test was run.
