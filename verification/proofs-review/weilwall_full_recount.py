@@ -99,7 +99,7 @@ def no_triple(G, Y, W):
         sec = [q for q in sec if q != 0]
         if not sec: return False
         if any(not q.free_symbols for q in sec): continue        # nonzero constant: no triple point
-        dz, ds = sdim([tostr(F, ts + fv)] + [tostr(q, ts + fv) for q in sec], len(ts) + len(fv))
+        dz, ds = sdim([tostr(F, ts + fv)] + [tostr(q, ts + fv) for q in sec], len(ts) + len(fv), dim_only=True)
         if dz > len(ts): return False
     return True
 def hyp_qs(F, vars_):
@@ -216,6 +216,11 @@ if __name__ == '__main__':
     lines = [l for l in gzip.open(sys.argv[1], 'rt') if l.strip().partition(' : ')[2].strip()]
     lim = int(os.environ.get('LIMIT', 0)) or None
     lines = lines[part::npart][:lim]
+    skip = set()
+    for fn in os.environ.get('SKIPFILES', '').split(','):
+        if fn and os.path.exists(fn):
+            skip |= {l[5:].split(' | ')[0].strip() for l in open(fn) if l.startswith('COMP ')}
+    lines = [l for l in lines if l.strip().partition(' : ')[0].strip() not in skip]
     rng = random.Random(12345 + part)
     Ttot = Tacc = Cfull = 0; t0 = time.time()
     for line in lines:
