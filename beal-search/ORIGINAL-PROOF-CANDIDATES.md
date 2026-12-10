@@ -3231,3 +3231,8 @@ GitHub Actions run 48492059520, job 148965089865, completed SUCCESS. Actual GP o
 ## Candidate AR100 — Shared logarithm-space jet budget across split-prime disks
 
 **Status: PRIORITY UNRESOLVED; CERTIFIED FINITE PREFIX-JET TEST AND GLOBAL UPPER BOUND, NO CLASSIFICATION.** At 67 the 242 disks form 22 rows of 11 branches. For each of two normalized row templates all 43758 prefix-jet collections of length eight have rank eight over F67 (87516 total). If ell<=7 is the common simultaneous logarithm span dimension, the sum of initial derivative jets lying in its reduction is <=ell per row. Strassmann bounds each disk by one plus its initial jet length, giving #T(Q)<=242+22ell<=396 by AR99; at least 88 disks have bound one, identities not determined. No actual annihilator, exact rank or Beal family closure. Classical tools credited; novelty not established. See PROOF-AR100.md.
+
+
+## Candidate AR101 — Exact nonrational orbit exclusion at 1350 and simultaneous local descent
+
+**Status: PRIORITY UNRESOLVED; CONDITIONAL EVEN-B BRANCH EXCLUDED.** Actual PARI CI run 48493728086/job 148970716001 enumerates all 26 dimensions at level 1350 (22 rational and two quadratic orbits), with no survivor for j=4 or10. Conditional on previous descent/level lowering, the entire even-B branch is excluded. Level10800 was still running when recorded. At 98473 all three Jacobian reductions have cyclic phi-primary length three and first evaluation zero; twelve exact second invariants for four admissible t values give constant triples 10,4,8,7, compatible with the explicit abelian unit. No classification or additional family exclusion from this local test. Classical tools credited; novelty not established. See AR101-RUN-01.md.
