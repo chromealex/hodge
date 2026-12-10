@@ -1,0 +1,9 @@
+L=20 p=13 occurring=13 missing=0 |R_L|=13 occ subset R: True  TV=37.2%  min=0.16% max=17.66%
+L=20 p=31 occurring=19 missing=12 |R_L|=20 occ subset R: True  TV=55.3%  min=0.00% max=9.42%
+L=20 p=106 occurring=55 missing=51 |R_L|=57 occ subset R: True  TV=56.3%  min=0.00% max=3.41%
+L=22 p=13 occurring=13 missing=0 |R_L|=13 occ subset R: True  TV=35.3%  min=0.31% max=17.50%
+L=22 p=31 occurring=20 missing=11 |R_L|=20 occ subset R: True  TV=55.2%  min=0.00% max=9.45%
+L=22 p=106 occurring=55 missing=51 |R_L|=58 occ subset R: True  TV=56.2%  min=0.00% max=3.20%
+L=23 p=13 occurring=13 missing=0 |R_L|=13 occ subset R: True  TV=34.5%  min=0.38% max=17.29%
+L=23 p=31 occurring=20 missing=11 |R_L|=21 occ subset R: True  TV=55.3%  min=0.00% max=9.46%
+L=23 p=106 occurring=56 missing=50 |R_L|=58 occ subset R: True  TV=56.2%  min=0.00% max=3.20%
