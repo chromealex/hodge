@@ -1,0 +1,47 @@
+name: Beal AR121 global localization and virtual classes
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar121-localization.yml'
+      - 'beal-search/ar121-localization.gp'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  local-selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Independent idealstar localization selftest
+        run: |
+          set -euo pipefail
+          { cat beal-search/ar121-localization.gp; printf '\nar121_run(0);\nquit();\n'; } | gp -f -q -s 256M -D parisizemax=3000000000 2>&1 | tee ar121-selftest.log
+          grep -Fx AR121_SELFTEST_COMPLETE ar121-selftest.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar121-selftest
+          path: ar121-selftest.log
+  global:
+    needs: local-selftest
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Construct global virtual basis and localize
+        run: |
+          set -euo pipefail
+          { cat beal-search/ar121-localization.gp; printf '\nar121_run(1);\nquit();\n'; } | gp -f -q -s 256M -D parisizemax=6000000000 2>&1 | tee ar121-global.log
+          grep -Fx 'AR121_CLASS_CERTIFIED 1' ar121-global.log
+          grep -Fx AR121_COMPLETE ar121-global.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar121-global
+          path: |
+            ar121-global.log
+            ar121-provisional.gpbin
