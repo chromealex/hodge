@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-42-NONLINEAR-ZERO-MODE-GAP.md](QM-42-NONLINEAR-ZERO-MODE-GAP.md) gives elementary transverse oscillator coercivity, two invariant Gaussian trial states and an explicit crude heat-kernel gap floor for the declared noncompact bosonic SU(2) zero-mode model. Exact dilation gives gap proportional to g^(2/3)/L; no volume-uniform physical mass or Wilson comparison. Discreteness and scaling classical, stronger explicit bounds also reported elsewhere. 5830 controls PASS; no continuum gate closure.
+
 [QM-41-GAUSSIAN-WILSON-HOLONOMY-POTENTIAL.md](QM-41-GAUSSIAN-WILSON-HOLONOMY-POTENTIAL.md) proves a positive winding expansion of the declared quadratic transverse Wilson frequency sum at finite cutoff, its exact center minima, and uniform cutoff convergence to the classical van Baal–Koller torus potential. The barrier is O(1/L), not a volume-uniform mass; singular zero modes and interacting transfer comparison remain open. 1853 controls PASS; no continuum gate closure.
 
 [QM-40-GOOD-DOMAIN-SPECTRAL-COMPRESSION.md](QM-40-GOOD-DOMAIN-SPECTRAL-COMPRESSION.md) proves O(d) all-eigenvalue comparison and O(d/a) bounded-energy and physical-time good-domain comparison for the actual QM-39 physical Wilson transfer, with correct top normalization and center sectors. Classical flat winding holonomies remain in the good domain, so curvature-only deterministic coercivity cannot suffice. No good-domain gap or continuum gate closure. 28339 controls PASS.
