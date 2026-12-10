@@ -6947,3 +6947,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-29 — Rubin class and strict logarithmic direction
 
 **Status:** exact division-polynomial local logarithms at 146 good ordinary primes, 292 scaling checks; strict height residue nonzero at 145, exception 997. Sufficient criterion for Delta !=0 extends prior nonsquare-unit test to odd determinant valuation. Under Calonge Fabregat Theorems 4.2–4.3 and inherited CM arithmetic inputs, primitive Rubin class and exact log valuation one at 75 primes (74 nonsquare determinants plus odd valuation at 61), without computing alternating height. Actual HTML theorem inspected; specialized deductions novelty unverified. No new Sha closure, no independent elliptic-unit normalization or complex quotient comparison. [Proof and handoff](theory-string-29-rubin-log-direction.md).
+
+
+---
+
+## BSD-STRING-30 — mixed CM heights and exceptional strict direction
+
+**Status:** exact Gaussian division-polynomial height replay for all 146 good split primes through 2000; all normalized mixed determinants and alternating entries units, 584 scaling checks. Higher formal-log precision gives strict height valuation one at 997, zero elsewhere. Under Calonge Fabregat Theorems 4.2–4.3 and inherited arithmetic inputs, primitive Rubin classes at all 146 primes with logarithm valuation two at 997 and one elsewhere. Actual theorem text verified; no independent elliptic-unit calculation, no new Sha closure or uniform proof. Classical height formula, specialized residue table novelty unverified. [Proof and handoff](theory-string-30-mixed-regulator.md).
