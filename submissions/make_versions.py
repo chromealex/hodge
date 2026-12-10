@@ -44,7 +44,7 @@ def build(key, d):
         t = (R/d["src"]).read_text()
     for a,b in d.get("subs",[]):
         assert a in t, (key,a); t = t.replace(a,b)
-    t = t.replace(r"\address{Zillion Whales LLC}", r"\address{Zillion Whales LLC}"+"\n"+EMAIL, 1)
+    t = t.replace(r"\address{Zillion Whales LLC}", r"\address{Zillion Whales LLC, Paphos, Cyprus}"+"\n"+EMAIL, 1)
     t = re.sub(r"\\date\{[^}]*\}", r"\\date{}", t, count=1) if "DRAFT" in t or r"\today" in t else t
     meta = "\\subjclass[2020]{%s}\n\\keywords{%s}\n" % (d["msc"], d["kw"])
     t = t.replace(r"\begin{document}", meta + r"\begin{document}", 1)
