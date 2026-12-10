@@ -7031,3 +7031,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-41 — positive homogeneous height approximants
 
 **Status:** removed real density/subsequence condition using Z=a^4+(2A/3)a²d^4+A²d^8, positive and uniformly comparable with max(|a|,d²)^4. CM sigma/t=1+(5A/12)t^4 mod t^8 yields p-adic height error valuation >=6v_p(m)+8, simultaneous explicit m=12k! sequence. Proved arbitrary-order positive completion with error >=(4r-2)v_p(m)+4r-v_p(2r). Exact 36 point/depth comparisons at 5,13,61 PASS, 7/13/19/25 normalized digits and full prior-depth consistency. Classical height/sigma inputs; specialized deductions novelty unverified. No new Sha closure or quotient comparison. [Proof and handoff](theory-string-41-positive-height.md).
+
+
+---
+
+## BSD-STRING-42 — differential rigidity and finite algebraic height barrier
+
+**Status:** exact ODE and rational Taylor recurrence for homogeneous sigma correction; beta-moment representation and all-order Hankel positivity. Formal divisor/norm argument excludes exact algebraic correction on any finite cover; rational contact order bounded by 2(deg P+deg Q)+1. STRING-41 polynomial error has exact valuation 8v_p(t)-2v_p(m) at every good split ordinary prime. 102 contact, 10 Hankel and 146 unit checks PASS. Classical sigma theory; specialized deductions novelty unverified. No global reciprocity identity, new Sha closure or BSD proof. [Proof and handoff](theory-string-42-sigma-rigidity.md).

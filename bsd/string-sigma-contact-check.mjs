@@ -1,0 +1,17 @@
+function check(){
+const ck=(b,s)=>{if(!b)throw Error(s)},abs=x=>x<0n?-x:x,gcd=(a,b)=>{a=abs(a);b=abs(b);while(b)[a,b]=[b,a%b];return a};
+const F=(a,b=1n)=>{ck(b!==0n,"denominator");if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]},Z=F(0n),O=F(1n),add=(a,b)=>F(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),neg=a=>[-a[0],a[1]],sub=(a,b)=>add(a,neg(b)),mul=(a,b)=>F(a[0]*b[0],a[1]*b[1]),div=(a,b)=>F(a[0]*b[1],a[1]*b[0]),eq=(a,b)=>a[0]===b[0]&&a[1]===b[1],scale=(a,b)=>mul(a,F(BigInt(b))),str=a=>a[1]===1n?String(a[0]):`${a[0]}/${a[1]}`;
+const N=40,zero=()=>Array.from({length:N},()=>Z),pm=(a,b)=>{let c=zero();for(let i=0;i<N;i++)for(let j=0;j<N-i;j++)if(a[i][0]&&b[j][0])c[i+j]=add(c[i+j],mul(a[i],b[j]));return c},pa=(a,b)=>a.map((v,i)=>add(v,b[i])),ps=(a,b)=>a.map((v,i)=>sub(v,b[i])),sc=(a,n)=>a.map(x=>scale(x,n)),D=a=>a.map((_,i)=>i+1<N?scale(a[i+1],i+1):Z),poly=terms=>{let a=zero();for(let [i,v] of terms)a[i]=F(BigInt(v));return a},first=a=>a.findIndex(v=>v[0]!==0n);
+function series(r){let b=zero(),g=zero();b[0]=F(-BigInt(r),3n);g[0]=O;for(let n=1;n<N;n++)b[n]=mul(b[n-1],F(BigInt(4*n+1),BigInt(4*n+3)));for(let n=1;n<N;n++){let s=Z;for(let j=0;j<n;j++)s=add(s,mul(b[j],g[n-1-j]));g[n]=div(s,F(BigInt(n)))}
+let eq1=pa(pa(sc(pm(poly([[1,1],[2,-1]]),D(b)),16),pm(poly([[0,12],[1,-20]]),b)),poly([[0,4*r]]));ck(eq1.slice(0,N-1).every(x=>x[0]===0n),"linear ODE");let eq2=ps(D(g),pm(b,g));ck(eq2.slice(0,N-1).every(x=>x[0]===0n),"exponential equation");return {b,g}}
+let tests=0,rows=[];
+for(let r of [1,2,3,4,8,12]){let {b,g}=series(r);if(r===2)ck(eq(g[1],F(-2n,3n))&&eq(g[2],F(-1n,63n)),"r2 coefficients");
+for(let d=0;d<=8;d++){let P=g.map((v,i)=>i<=d?v:Z),Q=poly([[0,1]]),w=ps(pm(D(P),Q),pm(P,D(Q))),den=pm(P,Q),R=pa(pa(sc(pm(poly([[1,1],[2,-1]]),ps(pm(D(w),den),pm(w,D(den)))),16),pm(poly([[0,12],[1,-20]]),pm(w,den))),sc(pm(den,den),4*r));let k=first(ps(pm(Q,g),P));ck(k>0&&k<=2*d+1,"polynomial contact bound");ck(first(R)===k-1,"residual contact");tests++}
+for(let d=1;d<=8;d++){let Q=poly([[0,1],[1,1],[d, d===1?2:1]]),P=pm(Q,g).map((v,i)=>i<=d?v:Z),w=ps(pm(D(P),Q),pm(P,D(Q))),den=pm(P,Q),R=pa(pa(sc(pm(poly([[1,1],[2,-1]]),ps(pm(D(w),den),pm(w,D(den)))),16),pm(poly([[0,12],[1,-20]]),pm(w,den))),sc(pm(den,den),4*r));let k=first(ps(pm(Q,g),P));ck(k>0&&k<=4*d+1&&first(R)===k-1,"rational contact bound");tests++}
+rows.push({r,firstLogDerivative:b.slice(0,5).map(str),firstG:g.slice(0,5).map(str)})}
+function det(A){let n=A.length,v=O;A=A.map(r=>r.slice());for(let i=0;i<n;i++){let j=i;while(j<n&&!A[j][i][0])j++;if(j===n)return Z;if(j!==i){[A[j],A[i]]=[A[i],A[j]];v=neg(v)}let a=A[i][i];v=mul(v,a);for(let j=i+1;j<n;j++){let f=div(A[j][i],a);for(let k=i+1;k<n;k++)A[j][k]=sub(A[j][k],mul(f,A[i][k]));A[j][i]=Z}}return v}
+const b=series(1).b,mom=b.map(x=>scale(x,-3)),hankel=[];for(let n=1;n<=10;n++){let d=det(Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>mom[i+j])));ck(d[0]>0n,"positive Hankel");hankel.push({n,positive:true,numeratorDigits:String(d[0]).length,denominatorDigits:String(d[1]).length})}
+let primes=0;for(let p=5;p<=2000;p+=4){if(p===17)continue;let is=true;for(let d=2;d*d<=p;d++)if(p%d===0){is=false;break}if(is){ck(64n*1156n**2n%BigInt(p)!==0n&&63%p!==0,"exact-error unit");primes++}}
+return {status:"PASS_EXACT_SIGMA_CONTACT",seriesOrders:N,contactChecks:tests,hankelChecks:hankel.length,ordinaryUnitChecks:primes,rows,hankel}
+}
+console.log(JSON.stringify(check(),null,2));
