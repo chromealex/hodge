@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-54-TANGENTIAL-POSTERIOR-GAUGE-WARD.md](QM-54-TANGENTIAL-POSTERIOR-GAUGE-WARD.md) proves a fixed-link physical-low-band tangential posterior trace upper 9/beta+(exp(2a Lambda)-1)/2 using the exact score and weighted integration by parts. The full posterior covariance restricted to gauge-orbit tangents satisfies an exact nearest-neighbor vertex Ward identity; physical scores are horizontal. No physical transverse coercivity or continuum gate closure. 40616 controls PASS.
+
 [QM-53-WILSON-SPACETIME-POSTERIOR-COMPATIBILITY.md](QM-53-WILSON-SPACETIME-POSTERIOR-COMPATIBILITY.md) proves a physical low-band spacetime defect tail via a one-slice Rayleigh normalization bound and symmetric-event Dirichlet identity. The actual temporal posterior mean/covariance and neighboring plaquette differences are small in state-weighted spatial average uniformly in volume. No worst-fibre or collective coercivity; 16540 controls PASS; no continuum gate closure.
 
 [QM-52-WILSON-VACUUM-MODE-CONE.md](QM-52-WILSON-VACUUM-MODE-CONE.md) derives the exact one-link vacuum square-density identity, all-mode cone for aligned staples, reflection and hemisphere tails, and physical low-band exclusion of opposite-hemisphere configurations via QM-44. An abstract transverse bimodal mixture at maximal spatial field still has exponentially small marginal angular gap; full Wilson realization not shown. 53451 controls PASS; no collective coercivity or continuum gate closure.
