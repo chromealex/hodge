@@ -14,7 +14,7 @@ The sign law is split into three statements:
 |---|---|---|
 | **A** | c(Ṽ_q) = Ṽ_q, i.e. Ṽ_q ∈ F_p, for every p, q | **proved** (from Jaswal Lemmas 7.6, 7.7, Cor. 7.8) |
 | **B** | there is c_p ∈ F_p, independent of q, with Ṽ_q ≡ c_p·(q/17)·j_q for **every** admissible q | **proved**, conditional on Jaswal §§2–5 (Prop. 5.2) and Lemma T below (Thm 7.2 for conductor qℓ, same proof) |
-| **C** | c_p = 1 | exact census: p ≤ 97 (HEAT-051, 312 pairs) and 101 ≤ p ≤ 199 (this stage, one q per p). **Open for all p**: c_p = 1 ⇒ C_(34,p) = 1/2 ⇒ Sha(E34)[p] = 0 |
+| **C** | c_p = 1 | exact census: p ≤ 97 (HEAT-051, 312 pairs) and 8 primes in 101…163 (this stage, one q per p). **Open for all p**: c_p = 1 ⇒ C_(34,p) = 1/2 ⇒ Sha(E34)[p] = 0 |
 
 So the sign law is reduced to the value of one number per prime, and that number is exactly the
 Mazur–Tate/Tan constant with its sign: c_p² = 2·C_(34,p). By Theorem B, **one** admissible q with
@@ -142,10 +142,11 @@ If j_q = 0, take ℓ with j_ℓ ≠ 0: then Ṽ_q = ρ(ℓ/17)j_q = 0. Finally, 
 - c_p = ±1 ⇔ C_{34,p} = 1/2 (Jaswal Question 5.5, Tan conjecture). For all p this would give Sha(E34)[p] = 0 for all p ≥ 5, p ≠ 17,
   which is open. There is no global object here that reduces to c_p for every p. j_q exists only modulo p. This is the
   rank-2 barrier of HEAT-045/051.
-- Census of c_p (one q suffices by Theorem B): p ≤ 97 from HEAT-051 (all 312 rows c_p = +1); 101 ≤ p ≤ 199 here
-  (data `../heat-theta-derivative/pairsL.json, trowsL.json, jrowsL.json`, log batchL.log): see table in ORIGINAL-PROOFS HEAT-053.
+- Census of c_p (one q suffices by Theorem B): p ≤ 97 from HEAT-051 (all 312 rows c_p = +1); 8 more primes here (101, 103, 107, 127, 131, 137, 139, 163: c_p = +1 everywhere;
+  data `../heat-theta-derivative/pairsL.json, jrowsL.json`, log batchL.log, `python3 cpcheck.py ../heat-theta-derivative/batchL.log ../heat-theta-derivative/jrowsL.json`).
+  The remaining 13 primes ≤ 199 in pairsL.json were not finished (>30 min per row in the cloud).
 - Combined with HEAT-041 (C = 1/2 for p ≤ 5000 via Jaswal Thm 8.2): c_p = ±1 for p ≤ 5000. The sign + is checked
-  exactly only up to 199.
+  exactly for p ≤ 97 and the 8 primes above.
 
 ## Files
 
