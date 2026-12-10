@@ -6933,3 +6933,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-27 — fast exact regulator and uniform-gap barrier
 
 **Status:** exact ordinary CM leading-term gap equals finite primary Sha length on a saturated lattice; clarified index-square correction and circularity of a uniform bound without independent input. Specialized Harvey/CM sigma formula computes H mod p³ via division-free parity-normalized recurrences in Z/p⁴. Executed 146 good split primes through 2000, 438 scaling checks, exceptional 61 result independently replayed; compared to inherited HEAT analytic table, 0 discrepancies in zero pattern. No new primary closure or uniform estimate. Classical methods; specialization novelty unverified. [Proof and handoff](theory-string-27-fast-height-gap.md).
+
+
+---
+
+## BSD-STRING-28 — Fermat-quotient moment and exact relative residues
+
+**Status:** exact all-good-ordinary-prime stabilized moment reduction modulo p^n and first-digit quadratic Fermat-quotient sum. Independently replayed seven raw coefficients with exact symbols; combined both existing HEAT census tables and STRING-27 height residues: all 146 first nonzero digits satisfy the predicted scalar comparison including p=61, plus mod p² agreement at p=5,13. Scalar comparison is a p-adic BSD specialization, not proved uniformly by the main conjecture; no new Sha closure. Prior art audited at abstract/indexed-extract level, specialization priority unverified. [Proof and handoff](theory-string-28-relative-moment.md).
