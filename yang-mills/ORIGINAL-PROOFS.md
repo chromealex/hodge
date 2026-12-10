@@ -15111,9 +15111,9 @@ For a flow transport y' = b_s(y) (Lüscher trivializing flow, Kim–Milman, Polc
 B_s = Db_s(y_s). For any weighted Schur-type norm with logarithmic norm mu_r, N_r(J_inf(x)) <= exp(int mu_r(B_s(y_s(x))) ds)
 (Grönwall). mu_r is a sup over sites, so in infinite volume it sees the worst large field somewhere: useless.
 Dyson path expansion: with B = -K + R (K diagonal, local curvature; R off-diagonal, finite range),
-|J_{il}| <= sum_{paths i->l} int prod_steps |R| exp(-int K_{site(s)}(y_s) ds). Criterion AJ (annealed Jacobian, OPEN):
-E_nu[ sup over time-orderings along a path gamma of exp(-2 int K_{gamma(s)}(y_s) ds) ] <= C e^{-c|gamma|}... more precisely
-sum_{|gamma| = n} E[prod ...]^{1/2} <= C q^n with q < 1. With OT-5 (L^2 version) AJ implies exponential clustering.
+|J_{il}| <= sum_{paths i->l} int prod_steps |R| exp(-int K_{site(s)}(y_s) ds). Criterion AJ (annealed Jacobian, OPEN): there are C < inf, q < 1 with
+  sum_{paths gamma: i -> l, |gamma| = n} || int prod_steps |R| exp(-int K_{gamma(s)}(y_s) ds) ||_{L^2(nu)} <= C q^n,
+uniformly in volume. With OT-5 (L^2 version) AJ implies exponential clustering.
 AJ is a random-walk-in-random-environment statement; it is where "large fields are rare" can enter.
 
 ## OT-9 (obstructions to sup-type constructions)
