@@ -15130,3 +15130,76 @@ where it is Hypothesis SC.
 Verdict. OT-5/6/7 are proved and give a clean, prefactor-free, RG-composable formulation of the gap with
 averaged Jacobians; they do not lower the difficulty. Open and new: criterion AJ for the T2F top level
 (unique twist-eater vacuum, bad sites of probability e^{-c beta}); tasks OT-T1 (numerics) and OT-T2 (proof).
+
+# OT-A1…OT-A4 — Gibbs-sampler transport (GST), Gauss–Seidel contraction and "Dobrushin on average"
+
+Date: 2026-12-10. Route note (RU): `OT-LIPSCHITZ-TRANSPORT.md` §7. Code: `tools/ot/gibbs_transport_twist.py`.
+PROOF REVIEW OPEN. Correction to §6 option A: Knothe–Rosenblatt uses past-marginal conditionals, which are nonlocal
+(their influences already contain the clustering one wants); we use Gibbs-specification conditionals instead.
+
+## OT-A1 (GST and its Jacobian)
+
+Finite volume, sites k = 1..n in a fixed scan order, site spaces M_k, Gibbs specification mu(dx_k | x_{-k}).
+Choose measurable site maps Q_k(z; x_{-k}) with Q_k(.; x_{-k})_# N(0, I) = mu(. | x_{-k}), C^1 in (z, x_{-k}) a.e.
+A sweep with noise z_s = (z_{k,s})_k is Psi(x; z_s): update k = 1..n in order, x_k <- Q_k(z_{k,s}; current x_{-k}).
+If the backward iterations Psi(.; z_{-1}) ∘ ... ∘ Psi(.; z_{-m})(x0) converge a.s. to X(z), independent of x0
+(Diaconis–Freedman 1999 suffices: E log Lip < 0 in a complete metric, plus a log-moment), then X_# (product Gaussian
+on sites x sweeps) = mu, since mu is invariant under each site update and hence under Psi.
+Jacobian. Let A_{km}(x) = d_{x_m} Q_k (Gibbs influence, nonzero only for interacting k,m) and b_k = d_z Q_k. Within one
+sweep, D_x Psi = (I - A_lo)^{-1} A_up =: G (A_lo: m < k, evaluated at the partially updated state; A_up: m > k), and
+d Psi / d z_{i} = (I - A_lo)^{-1} e_i b_i. Hence, for noise z_{i,-s},
+   d X / d z_{i,-s} = G_1 G_2 ... G_{s-1} (I - A_lo^{(s)})^{-1} e_i b_i^{(s)},
+with G_t evaluated along the trajectory: a space-time Neumann series of local influences. []
+With OT-5 (Gaussian reference, C = I) only a_{(i,s),l} = || d X_l / d z_{i,s} ||_{L^2} enters.
+
+## OT-A2 (Gaussian case: stochastic Gauss–Seidel; contraction = mass, also for degenerate H)
+
+For mu = N(0, H^+) on range(H) (H >= 0 symmetric, possibly with a gauge kernel), with D = diag blocks of H (positive),
+M = D + Lo, the site maps are linear and GST is stochastic Gauss–Seidel: x <- M^{-1}(-Up x + D^{1/2} z), G = I - M^{-1}H.
+Identity: H - G^T H G = (I - G)^T D (I - G).
+Proof. G^T H G = H - H M^{-1} H - H M^{-T} H + H M^{-T} H M^{-1} H, and M + M^T - H = D, so
+H - G^T H G = H M^{-T}(M + M^T - H) M^{-1} H = H M^{-T} D M^{-1} H = (I-G)^T D (I-G). []
+Corollary. For all x, x^T G^T H G x <= (1 - lambda_min(D) lambda_+(H) / ||M||^2) x^T H x, lambda_+ = smallest nonzero
+eigenvalue: (I-G)x = M^{-1} H x, and ||H x||^2 >= lambda_+ x^T H x. So G contracts the H-seminorm, i.e. the
+gauge-invariant content, with margin proportional to the mass squared; G acts as the identity on ker H.
+(Checked numerically on a random rank-deficient H: identity to 2e-15.)
+Locality (Combes–Thomas). For a weight E = diag(e^{-phi/r}), phi 1-Lipschitz, G_r = E G E^{-1} is the Gauss–Seidel matrix of
+E H E^{-1}; ||M_r^{-1}|| <= (1/lambda_min(D)) / (1 - e^{1/r} max_k sum_{m<k}|H_km|/D_k) (Neumann series; for the
+nearest-neighbour covariant Laplacian the lower half-row sum is 1/2), so ||G_r - G||_2 = O(1/r). With
+||.||_H <= kappa(H|range)^{1/2} ||.||_2 one gets ||G_r||_H < 1 for r >= r_0 = C kappa^{1/2} / (1 - ||G||_H), uniformly in the
+volume; then sum_s ||G_r^s B_r|| < infinity and the weighted Schur norm of GST is finite. (r_0 is not optimal;
+numerics show the optimal rate.)
+Dobrushin blindness. For the covariant Laplacian in a twist-eater background, |H_km| = 1 for neighbours and D_k = 2d,
+so the entrywise Dobrushin row sum is exactly 1 although lambda_+ >= 2(1 - cos(pi/N)): the twist mass is a holonomy-phase
+effect, invisible to absolute values and visible to the operator-norm contraction above.
+Numerics (adjoint component with antiperiodic torus bc, Z_M^2 x T_N^2, M = 24): influence profile of the noise equals
+sqrt(8)|cov| and decays at the covariance rate: N=3 twisted 1.090 (tree mass 0.962); N=5 twisted 0.755 (0.609);
+untwisted eps=0: no decay; untwisted eps=0.05: 0.280 (0.223). Abelian filter: U(1) with flux leaves the photon neutral
+and massless, lambda_+ -> 0, no locality.
+
+## OT-A3 (criterion LD = "Dobrushin on average" => clustering)
+
+Criterion LD_r. On the quotient by gauge transformations (horizontal projections P_h), there are C, q < 1 with
+   sum_i e^{d(i,l)/r} || P_h-row_l of G_1...G_{s-1}(I - A_lo^{(s)})^{-1} e_i b_i^{(s)} ||_{L^2} <= C q^s
+and the same with rows and columns exchanged, uniformly in l, i, volume.
+Proposition. LD_r implies that the averaged weighted Schur norm of the GST into the quotient is <= C/(1-q), hence, by
+OT-5 (Gaussian reference with C = I) and OT-7, exponential clustering of gauge-invariant C^1 observables at rate 1/r and
+a transfer-matrix gap >= 1/r. Proof: sum the geometric series in s, then OT-5' with a_{(i,s),l}; gauge-invariant F
+annihilate vertical components, so only P_h-rows enter. [] (Convergence of the backward iteration on the quotient is
+assumed via Diaconis–Freedman; LD gives E log Lip < 0 in the weighted H-seminorm after finitely many sweeps.)
+
+## OT-A4 (programme for the T2F top level; conditional)
+
+Fixed N_c, twisted R^2 x T^2_{N_c} lattice, beta >= beta_0(N_c). LD follows from:
+ (i) Gaussian contraction with margin lambda_min(D) lambda_+ / ||M||^2 ~ (pi/N_c)^2/32 (OT-A2: proved);
+ (ii) small-field comparison: on {all staples within delta of the twist-eater values} the von Mises–Fisher site laws on S^3
+      have influences A = A_Gauss + O(beta^{-1/2}) and b = (beta|V|)^{-1/2}(b_Gauss + O(beta^{-1/2})) (routine, OPEN);
+ (iii) Peierls bound: P(large field at k prescribed space-time points) <= (C e^{-c beta})^k (standard type, cf. Misumi
+       Lemmas 1–2; OPEN in this form);
+ (iv) moments: |A| + |b| <= C/|V| (staple norm), and |V| has density ~ |V|^3 near 0 in R^4, so E|V|^{-p} < infinity for p < 4.
+Then a rare-bad-steps lemma for random products (contraction q_0 = 1 - margin + C beta^{-1/2} on good steps, moment-bounded
+growth on bad steps of probability e^{-c beta}) gives LD with q < 1. Remaining technicalities: configuration-dependent
+horizontal projection (needs FP gap; twist eaters give FP gap 0.76–2, OT-2b) and quotient convergence.
+Scope: on R^4 there is no tree-level mass and the margin in (i) vanishes, so OT-A4 is specific to T2F (and similar
+massive-at-tree-level settings); it would give a non-cluster-expansion proof of Misumi's Theorem 1 that composes with
+RG maps (OT-6).
