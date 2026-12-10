@@ -43,6 +43,39 @@ Options (to be decided after locating what the chessboard lines are used for):
 
 Option 1 is the default plan. Next step: read 97114–98382 and 125266–125276 to see which events are reflected.
 
+## Item 8, update after locating the chessboard uses (Mac read, 2026-12-10)
+
+The manuscript reflects in all 4 directions (site, link and diagonal planes). Uses:
+
+| Use | Lines | With reflections in x0, x1 only (twist in (2,3)) |
+|---|---|---|
+| U1. RP of every periodic infinite-volume state + 16 mirror families | 124445–125600 (thm 125126) | x0, x1 parts survive (PHYS-4); torus-direction and diagonal (O(4)) parts are lost, not needed for T2F (no O(4) on R^2 x T^2) |
+| U2. Finite-torus chessboard transfer to periodic states | 98245–98560 | survives with slabs l^2 x T^2, N = (ell/l)^2 cells; constants depend on the torus size |
+| U3. Large-field chessboard, lem:source-domains-4-15 | 96692, proof 97715–97787 | **breaks**: slab norm e^{B l^2 s_k^2} v^{1/4}, s_k = L/a_k -> infinity, so B V <= c_a r_k (97783) fails; only the single-tile bound (97775–97787) survives |
+| U4. Plateau law / ergodic decomposition | 125632, 2876–2907 | to be re-proved with 2 directions; ergodic decomposition is in (x0,x1)-translations only |
+| U5. Continuum RP / OS reconstruction | 115136–115533, 122734 | needs one time direction only: survives (time = x0) |
+
+**Torus-direction RP genuinely fails, it is not a gap in the text.** Take x2 as Hamiltonian time. The twisted partition
+function is `Tr(Omega e^{-H T_2})`, `Omega` the centre ('t Hooft) transformation with winding in x3, eigenvalues `(-1)^{e_3}`
+on electric-flux sectors. Then `E[Theta F . F] = sum_e (-1)^e Tr_e(F* e^{-Ht} F e^{-Ht})/Z`, which is negative whenever
+the odd-flux sector dominates the F-correlation. No twisted reflection fixes this (it would need a square root of
+`Omega` built from a reflection). So U3 must be replaced, not patched.
+
+**Proposed replacement for U3 (candidate, to check against 97715–97787).** Use the twist-moving freedom: the twisted
+measure depends only on the flux class, so for any box `B` of side `< L/2` the twist set can be chosen (by a centre change
+of variables) at distance `>= L/4` from `B`. Then the DLR specification inside `B` is the untwisted Wilson one. For tiles
+`t_1, ..., t_n` with disjoint neighbourhoods `B_i`,
+
+    P(A_{t_1} ∩ ... ∩ A_{t_n}) <= prod_i sup_{omega} P(A_{t_i} | F_{B_i^c})(omega)
+
+(iterated conditioning). The single-tile conditional bound with arbitrary boundary costs a boundary layer:
+`sup_omega P(pattern of density rho in t | omega) <= exp(-c beta eps^2 rho l^4 + C beta l^3)` (interior interpolation of the
+boundary costs O(beta) per boundary-adjacent plaquette). This beats the boundary term once `l >= C'/(eps^2 rho)`. Compared
+with U3, the volume term `B V` is replaced by a boundary term `B' l^3` per tile, with no `s_k` dependence, because no
+reflection in torus directions is used. What must be checked: that the density/size regime in lem:source-domains-4-15
+(how eps, rho, l_box, r_k scale with level k) satisfies `l >= C'/(eps^2 rho)`; and that "persistence" (the second
+output of U3) needs only events on disjoint tiles. Status: PROPOSAL, not proved.
+
 ## Consequence for the T2F architecture
 
 (I1) = Sussman flow on the twisted slab, items 1, 3 verbatim; 2, 4–7 local rewrites; 8 is the only point where a new
