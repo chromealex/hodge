@@ -1,0 +1,1 @@
+AR123 matrix complete, verified R=22. AR125 local P line proved; AR126 excludes second chart under prior hypotheses, first chart t=-2 mod484. Archived logs and matrix; exact JS PASS. New artifact replay workflow prepared. Class certificate pending; rank 1..7 unchanged. If c_S=0, AR122 closes retained Frey-filtered branch. No full Beal proof or novelty claim.

@@ -3373,3 +3373,6 @@ Classical principal ideal extension and class-field/Kummer theory: ordinary unra
 
 ## AR126 — Simultaneous Kummer parameter filter
 Conditional on AR125 local P line, every rational trace point has the P profile at 3 and both dyadic primes. Exact exhaustive mod4 tables show t=2 mod4, eliminating chart s=2 via v2(Z)=1 incompatible with Z=5^k c^r; chart s=1 forces v2(A)=1. No global local-line certificate, no unconditional exclusion, rank and caps unchanged. Classical local squareclass arithmetic (Bruin–Stoll); specialization priority unresolved. See PROOF-AR126.md.
+
+## AR127 — Actual local-line certificate and chart exclusion
+AR123 matrix job 149161840522 SUCCESS, verified virtual count 23 and rank lower 22, AR125 selftest SUCCESS. AR125 implies exact local Selmer P line without class certification. AR126 excludes chart s=2 in retained D5,j4 branch, subject to prior descent hypotheses. New 11-adic test removes t=91 mod121 via cyclotomic odd valuation; only t=-2 mod484 remains in chart 1. Logged matrix rank independently replayed. Global rank and caps unchanged; class certificate pending. Classical methods, no novelty claim. See PROOF-AR127.md.

@@ -1,0 +1,39 @@
+name: Beal AR127 replay verified global localization
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar127-replay.yml'
+      - 'beal-search/verifyAR127.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: node beal-search/verifyAR126.mjs && node beal-search/verifyAR127.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          name: ar123-matrix
+          run-id: 48549342177
+          github-token: ${{ github.token }}
+          path: /tmp/ar123
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Replay local image certificate
+        run: |
+          set -euo pipefail
+          f="$(find /tmp/ar123 -name ar123-matrix.gpbin -type f)"
+          test -f "$f"
+          { cat beal-search/ar121-localization.gp beal-search/ar123-quotient.gp beal-search/ar124-characters.gp beal-search/ar125-local-image.gp; printf '\nar125_replay("%s");\nquit();\n' "$f"; } | gp -f -q -s 256M -D parisizemax=3000000000 2>&1 | tee ar127-replay.log
+          grep -Fx AR125_FULL_LOCAL_IMAGE_CERTIFIED ar127-replay.log
+          grep -Fx AR125_KNOWN_POINT_LINE_CERTIFIED ar127-replay.log
+          grep -Fx AR125_LOCAL_IMAGE_COMPLETE ar127-replay.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar127-replay
+          path: ar127-replay.log

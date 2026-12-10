@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "loggedMatrixDimensions": [
+    32,
+    23
+  ],
+  "loggedMatrixRank": 22,
+  "verifiedRankLower": 22,
+  "regular11Rows": [
+    {
+      "t": 91,
+      "v": 3,
+      "u": 10,
+      "passes": false
+    },
+    {
+      "t": 119,
+      "v": 9,
+      "u": 1,
+      "passes": true
+    }
+  ],
+  "combinedModulus": 484,
+  "combinedResidue": 482,
+  "localLineCertified": true,
+  "rankBounds": [
+    1,
+    7
+  ]
+}
