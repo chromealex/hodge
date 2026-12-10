@@ -1,0 +1,36 @@
+3 (1, 1, 1, 1, 2, 2, 2, 2) det -34012224 {2: 6, 3: 12, -1: 1} sig (3, 3) SPLIT schoen-simple
+4 (1, 1, 1, 1, 3, 3, 3, 3) det -32768 {2: 15, -1: 1} sig (3, 3) SPLIT schoen-simple
+4 (1, 1, 1, 2, 2, 3, 3, 3) det -262144 {2: 18, -1: 1} sig (3, 3) SPLIT schoen-simple
+4 (1, 1, 2, 2, 2, 2, 3, 3) det -2097152 {2: 21, -1: 1} sig (3, 3) SPLIT schoen-simple
+4 (1, 2, 2, 2, 2, 2, 2, 3) det -8388608 {2: 23, -1: 1} sig (3, 3) SPLIT schoen-simple
+6 (1, 1, 1, 1, 5, 5, 5, 5) det -1728 {2: 6, 3: 3, -1: 1} sig (3, 3) SPLIT schoen-simple
+6 (1, 1, 1, 2, 4, 5, 5, 5) det -46656 {2: 6, 3: 6, -1: 1} sig (3, 3) SPLIT schoen-simple
+6 (1, 1, 1, 3, 3, 5, 5, 5) det -110592 {2: 12, 3: 3, -1: 1} sig (3, 3) SPLIT schoen-simple
+6 (1, 1, 1, 3, 4, 4, 5, 5) det -373248 {2: 9, 3: 6, -1: 1} sig (3, 3) NON-SPLIT not-simple
+6 (1, 1, 1, 4, 4, 4, 4, 5) det -419904 {2: 6, 3: 8, -1: 1} sig (3, 3) SPLIT not-simple
+6 (1, 1, 2, 2, 3, 5, 5, 5) det -373248 {2: 9, 3: 6, -1: 1} sig (3, 3) NON-SPLIT not-simple
+6 (1, 1, 2, 2, 4, 4, 5, 5) det -1259712 {2: 6, 3: 9, -1: 1} sig (3, 3) SPLIT schoen-simple
+6 (1, 1, 2, 3, 3, 4, 5, 5) det -2985984 {2: 12, 3: 6, -1: 1} sig (3, 3) SPLIT schoen-simple
+6 (1, 1, 2, 3, 4, 4, 4, 5) det -3359232 {2: 9, 3: 8, -1: 1} sig (3, 3) NON-SPLIT not-simple
+6 (1, 1, 2, 4, 4, 4, 4, 4) det -3779136 {2: 6, 3: 10, -1: 1} sig (3, 3) SPLIT not-simple
+6 (1, 1, 3, 3, 3, 3, 5, 5) det -7077888 {2: 18, 3: 3, -1: 1} sig (3, 3) SPLIT schoen-simple
+6 (1, 1, 3, 3, 3, 4, 4, 5) det -7962624 {2: 15, 3: 5, -1: 1} sig (3, 3) NON-SPLIT not-simple
+6 (1, 1, 3, 3, 4, 4, 4, 4) det -8957952 {2: 12, 3: 7, -1: 1} sig (3, 3) SPLIT not-simple
+6 (1, 2, 2, 2, 2, 5, 5, 5) det -1259712 {2: 6, 3: 9, -1: 1} sig (3, 3) SPLIT not-simple
+6 (1, 2, 2, 2, 3, 4, 5, 5) det -10077696 {2: 9, 3: 9, -1: 1} sig (3, 3) NON-SPLIT not-simple
+6 (1, 2, 2, 2, 4, 4, 4, 5) det -11337408 {2: 6, 3: 11, -1: 1} sig (3, 3) SPLIT schoen-simple
+6 (1, 2, 2, 3, 3, 3, 5, 5) det -23887872 {2: 15, 3: 6, -1: 1} sig (3, 3) NON-SPLIT not-simple
+6 (1, 2, 2, 3, 3, 4, 4, 5) det -26873856 {2: 12, 3: 8, -1: 1} sig (3, 3) SPLIT schoen-simple
+6 (1, 2, 2, 3, 4, 4, 4, 4) det -30233088 {2: 9, 3: 10, -1: 1} sig (3, 3) NON-SPLIT not-simple
+6 (1, 2, 3, 3, 3, 3, 4, 5) det -63700992 {2: 18, 3: 5, -1: 1} sig (3, 3) SPLIT schoen-simple
+6 (1, 2, 3, 3, 3, 4, 4, 4) det -71663616 {2: 15, 3: 7, -1: 1} sig (3, 3) NON-SPLIT not-simple
+6 (1, 3, 3, 3, 3, 3, 3, 5) det -113246208 {2: 22, 3: 3, -1: 1} sig (3, 3) SPLIT schoen-simple
+6 (1, 3, 3, 3, 3, 3, 4, 4) det -169869312 {2: 21, 3: 4, -1: 1} sig (3, 3) NON-SPLIT not-simple
+6 (2, 2, 2, 2, 2, 4, 5, 5) det -11337408 {2: 6, 3: 11, -1: 1} sig (3, 3) SPLIT not-simple
+6 (2, 2, 2, 2, 3, 3, 5, 5) det -26873856 {2: 12, 3: 8, -1: 1} sig (3, 3) SPLIT not-simple
+6 (2, 2, 2, 2, 3, 4, 4, 5) det -30233088 {2: 9, 3: 10, -1: 1} sig (3, 3) NON-SPLIT not-simple
+6 (2, 2, 2, 3, 3, 3, 4, 5) det -71663616 {2: 15, 3: 7, -1: 1} sig (3, 3) NON-SPLIT not-simple
+6 (2, 2, 2, 3, 3, 4, 4, 4) det -80621568 {2: 12, 3: 9, -1: 1} sig (3, 3) SPLIT schoen-simple
+6 (2, 2, 3, 3, 3, 3, 3, 5) det -127401984 {2: 19, 3: 5, -1: 1} sig (3, 3) NON-SPLIT not-simple
+6 (2, 2, 3, 3, 3, 3, 4, 4) det -191102976 {2: 18, 3: 6, -1: 1} sig (3, 3) SPLIT schoen-simple
+6 (2, 3, 3, 3, 3, 3, 3, 4) det -339738624 {2: 22, 3: 4, -1: 1} sig (3, 3) SPLIT schoen-simple
