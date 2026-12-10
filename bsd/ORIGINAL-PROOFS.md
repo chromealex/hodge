@@ -7087,3 +7087,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-98 — p-local defect and strict Selmer obstruction
 
 **Status:** audited Ohshita arXiv:1710.04568v1 printed pp.7,11,19,22. Derivatives have relaxed conditions at both p-places; the residual CM Kummer images are full/zero, leaving one possible exterior pairing scalar. Exact defect equation Bz=−lambda(a,b)^t. Proved derivative-order obstruction: under the stated local conditions, finite-singular comparison and distinct-character Chebotarev, a residual derivative indexed by fewer primes than dim strict Selmer vanishes, independently of lambda. Exact division-polynomial replay modulo p² PASS at all 146 good split p≤2000; first ten normalized log rows reproduce STRING-91, p=997 gives (873,158). No actual elliptic-unit derivative or scalar computed; no global Selmer rank bound, new Sha closure or BSD proof. Standard duality/Euler-system methods; novelty of specialized deduction unverified. [Proof and handoff](theory-string-98-local-tate-defect.md).
+
+
+---
+
+## BSD-STRING-99 — explicit residual elliptic-unit derivative at p=5
+
+**Status:** exact CM ray-orbit computation of order-one derivative with p=5, auxiliary ideal (1+10i), smoothing ideal (3+2i), conductor g=(4·17·(2+i)), evaluation field F_607087681. Full 204800-point orbit, weighted product 461993695, fifth-power residue 208427701=zeta^3 != 1. Independent BigInt direct residue-sum replay PASS, all points distinct. Audited Ohshita 2017 definitions/norm/descent and finite–singular comparison; gave explicit character, extra p-factor correction and strict Selmer duality proof leading to Sha(E/Q)[5^∞]=0, independently of prior Sha-free input. This is a proposed independently reproducible certificate for an already investigated prime, not newly closed prime coverage; mathematical synthesis still requires external audit. No all-prime nonvanishing, no full BSD or complex regulator comparison. Novelty unverified. [Proof and handoff](theory-string-99-elliptic-unit-residue.md).
