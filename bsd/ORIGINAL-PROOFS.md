@@ -6898,3 +6898,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-ARITH-25 — actual exact critical Hecke residues at p=271
 
 **Status:** exact polynomial evaluation of the actual Jaswal (6.4) R_j, with E_1^*(Q) via torsion addition slopes, and weighted S_j/(4f) up to a common fourth root of unity. Both local Python runs at 271^4 and 271^5 PASS, residues agree; v_271(V_1)=v_271(V_2)=v_271(V_3)=2. Central sum zero, all 8192 primitive points covered, raw first moment agrees with ARITH-24. Conditional on the source's Theorem 1.2 this is an independent exact critical-value certificate of 271-primary vanishing, within the already claimed finite range. No new prime beyond that range; no uniform arithmetic nonvanishing or BSD proof. Source PDF actually inspected; specialized evaluation method priority unverified, no deep-input referee review. [Proof and handoff](theory-arith-25-exact-critical-values.md).
+
+
+---
+
+## BSD-STRING-23 — rational localisation and exact two-point integral test
+
+**Status:** rational localisation nonzero at every good prime by the formal logarithm of a nontorsion rational point; Castella's conditional-on-hypotheses equivalence concerns finiteness, not triviality of primary Sha. Exact division-polynomial replay: two-point span surjects on the local completion at all 666 good primes 5–5000; individual failures at 13 and 109. Classical formal groups, division polynomials and published Kato-class theorem; specialised residue calculation novelty unverified. No new Sha closure. [Proof and handoff](theory-string-23-local-primitivity.md).

@@ -1,0 +1,22 @@
+{
+  "status": "PASS_LOCAL_PRIMITIVITY",
+  "tested": 666,
+  "ordinary": 328,
+  "inert": 338,
+  "five": 20,
+  "one": [
+    [
+      109,
+      104,
+      77
+    ]
+  ],
+  "two": [
+    [
+      13,
+      20,
+      7
+    ]
+  ],
+  "both": []
+}

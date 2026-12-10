@@ -1,0 +1,25 @@
+# BSD-STRING-23 — localisation and integral primitivity, not Kato nonvanishing
+
+Base 3c6e5498b897e12d2e5c5e00eba0cb889fa28599. STRING-21/22 were discussed in chat but not committed: the ordinary alternating tensor inclusion and contraction compose to 2 on T_p(E); for odd p this gives a split summand, not an independent Selmer bound. A wedge of two Kummer classes is not automatically an Euler system. We now separate a genuinely automatic rational localisation condition from a finite integral calculation.
+
+## Rational localisation (all good primes)
+
+E=E34: y^2=x^3-1156x. P2=(-2,48) is nontorsion by Nagell-Lutz, since 48^2 does not divide 4*1156^3. For any good prime p, a positive multiple of P2 belongs to an arbitrarily small open formal subgroup of E(Q_p) where the formal logarithm is injective. This multiple is not O, since the embedding E(Q)->E(Q_p) is injective. Consequently P2 has nonzero image in E(Q_p) tensor Q_p (here and below the local tensor means the p-adic completion tensored with Q_p). The rational localisation on Sel(Q,V_pE) is nonzero without any assumption on Sha.
+
+Castella, Generalised Kato classes on CM elliptic curves of rank 2, arXiv:2204.09608, https://arxiv.org/abs/2204.09608, Theorem B in the current author version (indexed excerpt https://web.math.ucsb.edu/~castella/Kato-Schoen.pdf#page=5): under the specified auxiliary-character and ordinary-prime hypotheses, nonvanishing of kappa_p implies Selmer dimension 2; the converse with nonzero localisation holds. Using the established algebraic rank 2, the usual Kummer exact sequence then gives equivalence to finiteness of Sha[p^infty], not its vanishing. Indeed its Tate module is zero exactly when this cofinitely generated p-primary group is finite. Good ordinary primes for this CM curve satisfy p=1 mod 4, p !=17. No claim for inert primes from that theorem. The hypotheses on auxiliary characters are retained; they are not checked individually here.
+
+## Integral local test
+
+For p>=5, p!=17, write N=#E(F_p). Rational full 2-torsion gives 4|N. Hasse gives N<3p for p>=5, so p cannot divide N (neither p nor 2p is divisible by 4). Multiplication by N identifies the p-completion of E(Q_p) with its formal subgroup, up to a unit. The formal logarithm identifies that subgroup with p Z_p and is congruent to its local parameter t=-x/y modulo p^2 for odd p. Thus the image of P is primitive in the local completion iff [N]P does not reduce to O modulo p^2.
+
+For an integral point P with 2y a unit and N prime to p, the standard division polynomial psi_N is a local equation, up to a unit, for the inverse image of O under [N] in an affine neighbourhood of the reduction of P: [N] is etale, and psi_N has simple zeros at the nonidentity N-torsion points there. Hence the local primitivity criterion is psi_N(P) !=0 mod p^2. The standard recurrences in Silverman, Arithmetic of Elliptic Curves, III.3, or https://eprint.iacr.org/2008/444.pdf#page=4 allow evaluation without huge rational coordinates. At p=5 the first point has nonunit 2y, so only P2 is used.
+
+For P1=(-16,120), P2=(-2,48) the exact check counts all points for each prime up to 5000 and evaluates the division-polynomial recurrences mod p^2. It asserts psi_N(P)=0 mod p in every evaluated case and checks the inert trace formula. At p=109 P1 fails but P2 succeeds (psi_N(P2)/p=77 mod p); at p=13 P2 fails but P1 succeeds (psi_N(P1)/p=7 mod p). At p=5 psi_8(P2)=20 mod 25. Thus the Z_p-span of these two points maps surjectively to the rank-one local completion at every good prime in the tested interval (666 primes, 328 split, 338 inert). No assumption that these points form a full global basis is needed for this implication.
+
+## Boundary of result
+
+The local target has rank one, not two. A surjective local map gives neither an upper bound on global Selmer dimension nor a proof that the finite p-primary Sha is zero. Rational localisation is automatic even without the finite scan; integral primitivity is not automatic and the scan does not give a uniform theorem. The two exceptional individual primes above illustrate why a single point cannot be used to claim uniform primitive localisation. Nor can an endomorphism or projector applied to a zero generalised Kato class produce a nonzero class. The next actual goal is an independent nonvanishing result for the Castella class (or the associated anticyclotomic leading term), with an integral strengthening needed to bound finite Sha.
+
+## Reproduction and prior-art audit
+
+Run node bsd/string-local-primitivity-check.mjs. Exact modular replay executed in the connector JavaScript runtime; independent Python/SymPy calculation also performed for the same range, using the inert trace shortcut. No repository-wide test. Formal group and division-polynomial theory are classical; the Castella implication is a published prior result, not a new proof here. The specialised two-point residue table is a computed result with novelty unverified. Indexed source excerpts were consulted, not full PDF documents. No new Sha closure, no proof of BSD.
