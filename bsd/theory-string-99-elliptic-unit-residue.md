@@ -47,3 +47,8 @@ Independent elementary rank lower bound: for the rational points P=(-2,48), Q=(-
 
 ## Handoff
 The previous stage's main request (construct an actual nonzero derivative) is met for p=5. The concrete computation and proof bridge are in this file. For p>5 the same strategy may be tried, but the orbit size and choice of evaluation prime grow and a uniform nonvanishing theorem is not supplied. Next: independently audit the character/norm/descent bridge, then generalize the exact residue algorithm to p=13 and p=61, preferably by aggregating theta norms without enumerating the full ray orbit. If the bridge is invalid, retain only the verified nonzero weighted theta residue and retract the Sha consequence. Originality of the specialized calculation/combination unverified; known ingredients are CM, Kato/Ohshita theta units, Rubin finite–singular relation, Chebotarev and local/global duality. No full repository test suite run.
+
+
+## STRING-100 audit addendum
+
+The exact p=5 finite-field residue and its norm/character projection are retained. The assertion in section 2 that the lift rho=chi_cyc psi^-1 satisfies (C3) needs qualification: the residual reflected character is unramified at one p-place, but the cyclotomic lift may be ramified there. If Ohshita's P_K in (C3) includes p-places, the theorem needs an additional compatible CM-character twist or a direct finite-singular comparison. Accordingly section 6 is a conditional Sha certificate pending that check, not an unconditional closure. See [STRING-100](theory-string-100-p13-paired-residue.md), section 4, for the precise caveat and proposed repair.
