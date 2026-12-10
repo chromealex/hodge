@@ -1,0 +1,12 @@
+PARI stack size set to 6000000000 bytes, maximum size set to 6000001024
+deg L 30
+bnfinit done 0.8515448570251465 Cl [3]
+primes over 11 (e,f) [[10, 1], [10, 2]]  over 2 [[3, 10]]  over 3 [[3, 5], [3, 5]]  S-Cl 1
+dim L(S,11)= 20  tu 22
+dims: loc11 34  loc23 6
+ranks: norm 9  loc23 5  loc11 19  time 1.479257583618164
+dim ker(norm, loc23) = 11
+kinds [155, 62, 0, 232]
+local points 300 tries 570
+local image rank at 11: 3  (expected 11)
+dim Sel^(1-zeta11) <= 1   (rank J(Q) <= dim - dim J[phi](Q(zeta11)))  time 52.39023423194885
