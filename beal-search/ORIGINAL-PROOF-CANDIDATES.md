@@ -3226,3 +3226,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ### AR99-RUN-01 — certified numerical consequence of AR98/95
 
 GitHub Actions run 48492059520, job 148965089865, completed SUCCESS. Actual GP output PROVISIONAL_CYC [] and CLASS_GROUP_QUOTIENT_CERTIFIED 1, expected discriminant verified. Hence Cl(F+)=0 unconditionally; by AR97/98 Cl(F0)[11]=0, 1<=rank J(E)<=7, and AR95 gives #T(Q)<=1936, subject to correctness of the preceding proofs. No exact rank or rational point classification, and prior conditional Beal reduction/nonrational forms remain open. See AR99-RUN-01.md and ar99-class15-certified.log.
+
+
+## Candidate AR100 — Shared logarithm-space jet budget across split-prime disks
+
+**Status: PRIORITY UNRESOLVED; CERTIFIED FINITE PREFIX-JET TEST AND GLOBAL UPPER BOUND, NO CLASSIFICATION.** At 67 the 242 disks form 22 rows of 11 branches. For each of two normalized row templates all 43758 prefix-jet collections of length eight have rank eight over F67 (87516 total). If ell<=7 is the common simultaneous logarithm span dimension, the sum of initial derivative jets lying in its reduction is <=ell per row. Strassmann bounds each disk by one plus its initial jet length, giving #T(Q)<=242+22ell<=396 by AR99; at least 88 disks have bound one, identities not determined. No actual annihilator, exact rank or Beal family closure. Classical tools credited; novelty not established. See PROOF-AR100.md.
