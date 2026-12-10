@@ -3341,3 +3341,7 @@ GitHub Actions run 48492059520, job 148965089865, completed SUCCESS. Actual GP o
 ## Candidate AR122 — Conditional complete point classification at rank one, rank-two cap two
 
 **Status: EXACT CONDITIONAL CERTIFICATE; RANK HYPOTHESIS NOT PROVED; PRIORITY UNRESOLVED.** AR88 first image dim1 implies dim M1/11J(E)=r-1. In 158268 Frey-filtered disks the full relative primary reduction vectors have unique zero (P), 13637 individual necessary-condition failures, and 144630 nonzero rows on 144589 projective lines: 41 doubles, all others singleton. The quotient by known log ell has rank2 tangent/offset planes in every non-P disk, rank1 at P; every tangent nonzero. Thus actual log-span dimension1 forces T_F(Q)={P}, excluding restricted D=5 family if rank1 under previous assumptions. For rank<=2 the 41 mod11 double-line pairs have stacked log-plane rank4, so at most one non-P disk occupied, and no such disk if P disk has two points; hence <=2 points and <=1 primitive reduced quadruple. Actual standalone Node replay PASS. Independent AR121 idealstar selftest CI SUCCESS; class/global CI still running at last observation. No exact rank or completed family exclusion; rank1..7 and previous caps98/97 unchanged. See PROOF-AR122.md.
+
+
+## AR123 — split Selmer certificate
+Standard class quotient and image rank bounds; no novelty claim. Provisional S 2-rank zero not certified. Prepared exact virtual membership verification and independent quotient certification; no rank improvement yet. See PROOF-AR123.md.
