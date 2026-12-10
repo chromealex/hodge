@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-67-REGULARIZED-POSTERIOR-COVARIANCE-LOCALITY.md](QM-67-REGULARIZED-POSTERIOR-COVARIANCE-LOCALITY.md) restores the actual Wilson future slab and derives an arbitrary-beta positive posterior covariance split with regularized part <=1/eta and set-to-set exponential locality exp[-d log(1+eta/(28 beta))]. The unknown positive remainder carries weighted conditional diffusion modes and enters the exact mixed Bochner budget. No weak-coupling compensation or continuum gate closure. 122024 auxiliary controls PASS.
+
 [QM-66-DIAGONAL-BOCHNER-ELIMINATION.md](QM-66-DIAGONAL-BOCHNER-ELIMINATION.md) exactly absorbs diagonal vacuum posterior covariance and diagonal plaquette Hessians into single-link conditional generator squares, proves arbitrary-beta fibre gap >=(2/pi^2) exp(-4 beta) with aligned-staple improvement, and a volume-uniform relative diagonal gradient covariance bound. Mixed collective budget and weak-coupling coercivity remain open. 8164 auxiliary controls PASS; no continuum gate closure.
 
 [QM-65-NONABELIAN-BOCHNER-AND-COVARIANT-CURL.md](QM-65-NONABELIAN-BOCHNER-AND-COVARIANT-CURL.md) proves a pointwise non-Abelian invariant-function Hessian floor 1/3 times the gradient energy, retains covariant curl in the actual vacuum Bochner decomposition and identifies the adverse covariance as conditional midpoint-generator fluctuation. Refines the known strong-coupling bound; weak-coupling derivative-weighted defect and covariance budgets remain open. 170014 geometry controls PASS; no continuum gate closure.
