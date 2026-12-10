@@ -6919,3 +6919,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-25 — CM height pencil and six exact unit regulators
 
 **Status:** CM/conjugation height symmetry yields symmetric cyclotomic block and alternating anti block, det(A+sB)=det(A)+s²d²; overlapping 2026 Wappler preprint identified, no priority claim. Exact first-digit normalized ordinary sigma-height replay gives unit regulators at p=5,13,29,37,41,53 (residues 2,5,9,19,9,5). By integrality and index-square scaling the two rational points form a Z_p-basis of the free Mordell-Weil completion at these primes. No analytic leading coefficient or Sha closure. Classical inputs; specialized residue/saturation certification novelty unverified. [Proof and handoff](theory-string-25-height-regulator.md).
+
+
+---
+
+## BSD-STRING-26 — exact CM sigma simplification and the exceptional prime 61
+
+**Status:** at every good split prime, extra automorphism and canonical ordinary splitting give E2=0 and sigma(t)=t+O(t^5), yielding exact normalized height residues mod p^3 without Frobenius computation. Independent Python Fraction replay at 61 gives determinant 35990 mod 61^3, valuation one, also proves 61-saturation. Separate C modular-symbol replay gives raw c2=1525 mod 61^2; exact twist period factor 16 using the known base L-ratio. Published ordinary CM main conjecture and Schneider/Perrin-Riou leading-term formula reproduce the already-known 61-primary vanishing, removing the previous PARI regulator dependence. No new prime beyond HEAT census; no all-prime estimate or complex BSD proof. Classical inputs; specialized replay priority unverified. [Proof and handoff](theory-string-26-exceptional-ordinary.md).
