@@ -1,0 +1,261 @@
+{
+  "status": "PASS",
+  "knownPointRawLogMod11": [
+    {
+      "X": [
+        3,
+        0
+      ],
+      "e": [
+        7,
+        0
+      ],
+      "alpha": [
+        10,
+        0
+      ],
+      "r": [
+        9,
+        0
+      ],
+      "Y": [
+        6,
+        0
+      ],
+      "log": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "X": [
+        0,
+        3
+      ],
+      "e": [
+        5,
+        3
+      ],
+      "alpha": [
+        6,
+        2
+      ],
+      "r": [
+        7,
+        7
+      ],
+      "Y": [
+        7,
+        7
+      ],
+      "log": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "X": [
+        8,
+        8
+      ],
+      "e": [
+        2,
+        8
+      ],
+      "alpha": [
+        4,
+        9
+      ],
+      "r": [
+        0,
+        4
+      ],
+      "Y": [
+        0,
+        4
+      ],
+      "log": [
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    }
+  ],
+  "knownSigmaStar": [
+    2,
+    1,
+    8,
+    6,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "linearLocalPoints": [
+    {
+      "Y": 1,
+      "U": 7,
+      "r": 3,
+      "log": [
+        7,
+        8,
+        8,
+        9,
+        2
+      ]
+    },
+    {
+      "Y": 2,
+      "U": 9,
+      "r": 1,
+      "log": [
+        10,
+        1,
+        6,
+        2,
+        10
+      ]
+    },
+    {
+      "Y": 3,
+      "U": 5,
+      "r": 5,
+      "log": [
+        9,
+        6,
+        9,
+        9,
+        3
+      ]
+    },
+    {
+      "Y": 4,
+      "U": 6,
+      "r": 4,
+      "log": [
+        7,
+        10,
+        7,
+        4,
+        6
+      ]
+    },
+    {
+      "Y": 5,
+      "U": 1,
+      "r": 9,
+      "log": [
+        9,
+        10,
+        3,
+        5,
+        4
+      ]
+    }
+  ],
+  "linearLocalRank": 5,
+  "linearLocalMinor": 9,
+  "augmentedFlagRanks": [
+    {
+      "k": 1,
+      "rank": 2,
+      "minorUnit": 8
+    },
+    {
+      "k": 2,
+      "rank": 3,
+      "minorUnit": 1
+    },
+    {
+      "k": 3,
+      "rank": 4,
+      "minorUnit": 10
+    },
+    {
+      "k": 4,
+      "rank": 5,
+      "minorUnit": 1
+    },
+    {
+      "k": 5,
+      "rank": 5,
+      "minorUnit": 1
+    }
+  ],
+  "tailFixtures": 999,
+  "correctionDenominators": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "linearLocalLogLattice": "Z_11^5",
+  "globalVLowerRank": 1,
+  "globalVUpperComputed": false,
+  "globalKernelComputed": false,
+  "traceDifferenceMod11ImageZero": true,
+  "tracePointUpper": 7,
+  "primitiveQuadrupleUpper": 6,
+  "classParityCertified": false
+}
