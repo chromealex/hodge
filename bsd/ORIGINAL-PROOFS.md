@@ -6961,3 +6961,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-31 — exact exceptional cyclotomic tower at 61
 
 **Status:** exact ordinary modular-symbol computation gives mu=0, lambda=4 (raw c4=46 mod 61); inherited v(c2)=1 makes remaining quadratic factor Eisenstein. Using published CM main conjecture and Greenberg exact control/no-finite-submodule results, deduced X=Lambda/(Tg) direct sum Lambda/(T) and Sha(E34/Q_n)[61^inf]=(Z/61^n)^2 at EVERY cyclotomic layer; unchanged Mordell-Weil group. No common complex/p-adic determinant comparison, no new base Sha closure. Exact replay and 96 synthetic norm checks PASS; specialized arithmetic deduction priority unverified. [Proof and handoff](theory-string-31-exceptional-tower.md).
+
+
+---
+
+## BSD-STRING-32 — self-dual exceptional tower and ambiguous Sha
+
+**Status:** from STRING-31 and perfect Galois-invariant Cassels–Tate pairings, proved exact b=c in Eisenstein factor g=T²+bT+c; c/61=39 mod 61, ramified quadratic field Q_61(sqrt(-39*61)). At every strict pair m<n, ambiguous primary Sha is Z/61^(m+1) direct sum Z/61^m, quotient by restriction cyclic order 61; corestriction surjective and both cyclic Tate cohomology groups order 61. Compatible perfect alternating form on the rank-two arithmetic Tate lattice. 84 synthetic norm/elementary-divisor checks PASS. Classical pairing inputs; specialized deductions novelty unverified. No new base Sha closure or real/p-adic comparison. [Proof and handoff](theory-string-32-self-dual-tower.md).

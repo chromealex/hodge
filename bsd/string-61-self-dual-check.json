@@ -1,0 +1,6 @@
+{
+  "status": "PASS_EXACT_SELF_DUAL_TOWER",
+  "constantOverPModP": 39,
+  "quadraticSquareclass": "-39*61",
+  "syntheticRelativeChecks": 84
+}
