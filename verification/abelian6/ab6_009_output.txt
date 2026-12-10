@@ -1,0 +1,38 @@
+=== m = 5: families with signature (2,0),(1,1): [(1, 1, 1, 2)]
+   Sym^2 identity ok for (1, 1, 1, 2)  const = -t**3*(t - 1)**3
+  fam (1, 1, 1, 2) partner ('L', 'L'): partner choices with Hodge lines 9, of them fully decomposable 9
+=== m = 8: families with signature (2,0),(1,1): [(1, 1, 1, 5), (1, 1, 2, 4), (1, 2, 2, 3)]
+   Sym^2 identity ok for (1, 1, 1, 5)  const = t**6*(t - 1)**6
+   Sym^2 identity ok for (1, 1, 2, 4)  const = -t**5*(t - 1)**5
+   Sym^2 identity ok for (1, 2, 2, 3)  const = -t**5*(t - 1)**4
+  fam (1, 1, 1, 5) partner ('Q(i)', 'Q(sqrt-2)'): partner choices with Hodge lines 72, of them fully decomposable 72
+  fam (1, 1, 2, 4) partner ('Q(i)', 'Q(sqrt-2)'): partner choices with Hodge lines 72, of them fully decomposable 72
+  fam (1, 2, 2, 3) partner ('Q(i)', 'Q(sqrt-2)'): partner choices with Hodge lines 72, of them fully decomposable 72
+=== m = 10: families with signature (2,0),(1,1): [(1, 1, 2, 6), (1, 1, 3, 5), (1, 2, 2, 5), (1, 2, 3, 4)]
+   Sym^2 identity ok for (1, 1, 2, 6)  const = -t**7*(t - 1)**7
+   Sym^2 identity ok for (1, 1, 3, 5)  const = t**6*(t - 1)**6
+   Sym^2 identity ok for (1, 2, 2, 5)  const = -t**7*(t - 1)**6
+   Sym^2 identity ok for (1, 2, 3, 4)  const = t**6*(t - 1)**5
+  fam (1, 1, 2, 6) partner ('L', 'L'): partner choices with Hodge lines 324, of them fully decomposable 324
+  fam (1, 1, 3, 5) partner ('L', 'L'): partner choices with Hodge lines 324, of them fully decomposable 324
+  fam (1, 2, 2, 5) partner ('L', 'L'): partner choices with Hodge lines 324, of them fully decomposable 324
+  fam (1, 2, 3, 4) partner ('L', 'L'): partner choices with Hodge lines 324, of them fully decomposable 324
+=== m = 12: families with signature (2,0),(1,1): [(1, 1, 1, 9), (1, 1, 2, 8), (1, 1, 3, 7), (1, 1, 4, 6), (1, 2, 3, 6), (1, 2, 4, 5), (1, 3, 4, 4), (1, 3, 10, 10), (2, 3, 3, 4)]
+   Sym^2 identity ok for (1, 1, 1, 9)  const = t**10*(t - 1)**10
+   Sym^2 identity ok for (1, 1, 2, 8)  const = -t**9*(t - 1)**9
+   Sym^2 identity ok for (1, 1, 3, 7)  const = t**8*(t - 1)**8
+   Sym^2 identity ok for (1, 1, 4, 6)  const = -t**7*(t - 1)**7
+   Sym^2 identity ok for (1, 2, 3, 6)  const = t**8*(t - 1)**7
+   Sym^2 identity ok for (1, 2, 4, 5)  const = -t**7*(t - 1)**6
+   Sym^2 identity ok for (1, 3, 4, 4)  const = -t**7*(t - 1)**5
+   Sym^2 identity ok for (1, 3, 10, 10)  const = -t**13*(t - 1)**11
+   Sym^2 identity ok for (2, 3, 3, 4)  const = -t**7*(t - 1)**6
+  fam (1, 1, 1, 9) partner ('Q(i)', 'Q(sqrt-3)'): partner choices with Hodge lines 570, of them fully decomposable 570
+  fam (1, 1, 2, 8) partner ('Q(i)', 'Q(sqrt-3)'): partner choices with Hodge lines 570, of them fully decomposable 570
+  fam (1, 1, 3, 7) partner ('Q(i)', 'Q(sqrt-3)'): partner choices with Hodge lines 570, of them fully decomposable 570
+  fam (1, 1, 4, 6) partner ('Q(i)', 'Q(sqrt-3)'): partner choices with Hodge lines 570, of them fully decomposable 570
+  fam (1, 2, 3, 6) partner ('Q(i)', 'Q(sqrt-3)'): partner choices with Hodge lines 570, of them fully decomposable 570
+  fam (1, 2, 4, 5) partner ('Q(i)', 'Q(sqrt-3)'): partner choices with Hodge lines 570, of them fully decomposable 570
+  fam (1, 3, 4, 4) partner ('Q(i)', 'Q(sqrt-3)'): partner choices with Hodge lines 570, of them fully decomposable 570
+  fam (1, 3, 10, 10) partner ('Q(i)', 'Q(sqrt-3)'): partner choices with Hodge lines 570, of them fully decomposable 570
+  fam (2, 3, 3, 4) partner ('Q(i)', 'Q(sqrt-3)'): partner choices with Hodge lines 570, of them fully decomposable 570
