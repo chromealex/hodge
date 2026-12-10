@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-69-BOUNDARY-INNOVATION-AND-LOCAL-FIELD-COST.md](QM-69-BOUNDARY-INNOVATION-AND-LOCAL-FIELD-COST.md) constructs an all-direction boundary conditional innovation divergence with collective low-frequency energy <=eta sum |b_l|^2 E min(pi^2/2,100/|h_l|^2), and passes its comparison with the residual local staple/second-slice mean covariance to actual physical gradients. No bound on the collective mean remainder or continuum gate closure. 26605 auxiliary controls PASS.
+
 [QM-68-TEMPORAL-WARD-LOW-FREQUENCY-BOUND.md](QM-68-TEMPORAL-WARD-LOW-FREQUENCY-BOUND.md) derives exact temporal-tail Ward current orthogonality and a ramp estimate on the low-frequency covariance remainder G_U^T B_eta G_U <=72 sqrt(eta)/beta^(3/2) I for eta<=beta, uniformly in volume. Vertical generator norm only; no physical horizontal remainder control or continuum gate closure. 33180 auxiliary controls PASS.
 
 [QM-67-REGULARIZED-POSTERIOR-COVARIANCE-LOCALITY.md](QM-67-REGULARIZED-POSTERIOR-COVARIANCE-LOCALITY.md) restores the actual Wilson future slab and derives an arbitrary-beta positive posterior covariance split with regularized part <=1/eta and set-to-set exponential locality exp[-d log(1+eta/(28 beta))]. The unknown positive remainder carries weighted conditional diffusion modes and enters the exact mixed Bochner budget. No weak-coupling compensation or continuum gate closure. 122024 auxiliary controls PASS.
