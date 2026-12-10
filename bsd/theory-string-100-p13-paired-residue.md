@@ -39,3 +39,8 @@ With P=(5+6i), i=50 mod61, theta(Pbar)=51, extra factor=56 mod61. Exact trial di
  
 ## Handoff and originality
 Actual arithmetic progress: p=13 nonzero exact residue with full independent nonzero-weight replay; p=5 arithmetic certificate retained, source hypothesis caveat identified. Standard elliptic addition, batch inversion, CM and Euler-system theory are known. Novelty of this specialized implementation and computation unverified. No new proven Sha closure; no claim of BSD. No full repository suite run. Next: resolve C3 by proving the residual twist compatibility with an applicable finite–singular theorem, then address p=61 scaling without claiming universal nonvanishing from finite examples.
+
+
+## STRING-101 follow-up
+
+[STRING-101](theory-string-101-residual-cm-twist.md) supplies a direct finite-level cohomological twist construction, verifies both Euler-system norm laws for the true CM Tate character, and proves that mod-p derivatives are unchanged. This resolves the specific C3 lift caveat in section 4 without assuming C3 for the original cyclotomic lift. The underlying normalized theta/CM identification remains an explicit retained input awaiting independent audit; no general or newly covered Sha closure is asserted.
