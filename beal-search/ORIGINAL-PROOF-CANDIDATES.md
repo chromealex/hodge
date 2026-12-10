@@ -3191,3 +3191,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR93 — Exact rational-image reconstruction and constrained Chabauty tangent
 
 **Status: PRIORITY UNRESOLVED; EXACT BIJECTION AND LOCAL CRITERION ONLY.** The rationality condition Y=(t-X)/(t+X), t rational, gives U^11=epsilon(t^3+5)/(t+X)^3 and the inverse projective point z=1/(X U^4(t+X)). Thus the trace-curve point problem is equivalent to a one-parameter restricted genus-five image. The explicit simultaneous Abel-Jacobi tangent gives a sufficient local isolation test against the logarithm span; AR92 rank bounds meet standard restriction-of-scalars dimension thresholds under stated class conditions. No computed logarithm span, transversality or global classification. Classical Chabauty credited; novelty not established. See PROOF-AR93.md.
+
+
+## Candidate AR94 — Full jet determinant and uniform conditional disk bound
+
+**Status: PRIORITY UNRESOLVED; EXACT JET CERTIFICATE AND CONDITIONAL DISK BOUND.** The 15 by 15 Taylor matrix for simultaneous differential pullbacks at t=-2,U=1 has nonzero determinants 46,112,1006,8117 modulo 67,199,1123,11551 respectively. If the logarithm span has dimension <=14, any normalized nonzero annihilator gives a nonzero analytic function, with at least one unit derivative coefficient among degrees 0..14. Strassmann then bounds the known residue branch by 15 rational points per prime; no specific annihilator or rank bound certified, other disks not covered. Classical techniques credited; novelty not established. See PROOF-AR94.md.
