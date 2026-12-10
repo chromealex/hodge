@@ -1,0 +1,168 @@
+{
+  "status": "PASS",
+  "p": 980893,
+  "inputSHA256": "05ba28c8ed8e307a6901962c074bc29548a8e04eb7fd5cba0251eb3cbf80b30a",
+  "parameterTriples": 1331,
+  "filteredRowTests": 1747361,
+  "commonPlaneMaps": 19487171,
+  "commonPlane": {
+    "cap": 67,
+    "byBeta": [
+      65,
+      65,
+      67,
+      65,
+      66,
+      65,
+      66,
+      66,
+      66,
+      64,
+      64
+    ],
+    "maximizer": [
+      2,
+      3,
+      9
+    ],
+    "sharedMapIndex": 11409,
+    "rows": 1371
+  },
+  "thresholds": [
+    {
+      "threshold": 55,
+      "heavy": 982469,
+      "pairs": 6035079,
+      "hits": 0
+    },
+    {
+      "threshold": 50,
+      "heavy": 10969730,
+      "pairs": 851154113,
+      "hits": 0
+    },
+    {
+      "threshold": 47,
+      "heavy": 17735328,
+      "pairs": 9814187538,
+      "hits": 0,
+      "byBeta": [
+        {
+          "beta": 0,
+          "heavy": 1663756,
+          "pairs": 1076638663,
+          "hits": 0,
+          "triples": 121
+        },
+        {
+          "beta": 1,
+          "heavy": 1673833,
+          "pairs": 1264243007,
+          "hits": 0,
+          "triples": 121
+        },
+        {
+          "beta": 2,
+          "heavy": 1659486,
+          "pairs": 1079035698,
+          "hits": 0,
+          "triples": 121
+        },
+        {
+          "beta": 3,
+          "heavy": 1556211,
+          "pairs": 600012056,
+          "hits": 0,
+          "triples": 121
+        },
+        {
+          "beta": 4,
+          "heavy": 1656870,
+          "pairs": 1135662735,
+          "hits": 0,
+          "triples": 121
+        },
+        {
+          "beta": 5,
+          "heavy": 1673143,
+          "pairs": 1172981310,
+          "hits": 0,
+          "triples": 121
+        },
+        {
+          "beta": 6,
+          "heavy": 1665879,
+          "pairs": 1131287110,
+          "hits": 0,
+          "triples": 121
+        },
+        {
+          "beta": 7,
+          "heavy": 1580586,
+          "pairs": 676230682,
+          "hits": 0,
+          "triples": 121
+        },
+        {
+          "beta": 8,
+          "heavy": 1511739,
+          "pairs": 494480439,
+          "hits": 0,
+          "triples": 121
+        },
+        {
+          "beta": 9,
+          "heavy": 1508985,
+          "pairs": 488575403,
+          "hits": 0,
+          "triples": 121
+        },
+        {
+          "beta": 10,
+          "heavy": 1584840,
+          "pairs": 695040435,
+          "hits": 0,
+          "triples": 121
+        }
+      ]
+    }
+  ],
+  "certifiedDiskCap": 46,
+  "exactMaximumAllTriples": null,
+  "directAudit": {
+    "parameters": [
+      2,
+      3,
+      9
+    ],
+    "maps": 214358881,
+    "exactMaximum": 37,
+    "sharedMapIndex": 7478,
+    "quotientMapIndex": 58,
+    "directMatchCount": 37
+  },
+  "exactBeta0": {
+    "triples": 121,
+    "maps": 25937424601,
+    "cap": 39,
+    "maximizer": [
+      0,
+      1,
+      3
+    ],
+    "sharedMapIndex": 523
+  },
+  "modular": {
+    "run": 48498842231,
+    "job": 148987801759,
+    "status": "success",
+    "level": 10800,
+    "dimension": 152,
+    "rationalOrbits": 100,
+    "nonrationalOrbits": 24,
+    "nonrationalDegreeSum": 52,
+    "normExclusions": 48,
+    "nonrationalSurvivors": 0
+  },
+  "unrestrictedPointBound": 396
+}
