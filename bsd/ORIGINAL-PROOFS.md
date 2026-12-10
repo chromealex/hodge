@@ -6982,3 +6982,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-34 — derived augmentation and integral Bockstein defect
 
 **Status:** explicit two-term free resolution of inherited exceptional Iwasawa module over each subgroup algebra. Augmentation Bockstein is inclusion of ker T, with free-part elementary divisors 1,61 and full cokernel Z/61^n plus Z/61^(n+1); extension by the order-61 defect nonsplit for n>=1. Leading determinant valuation 2n+1 equals finite Sha length 2n plus free Bockstein length 1. 28 synthetic matrix cases PASS. Classical Bockstein/height formalism; specialized deductions novelty unverified. No integral identification with global Selmer complex, no canonical scalar zeta element or new Sha closure. [Proof and handoff](theory-string-34-bockstein-descent.md).
+
+
+---
+
+## BSD-STRING-35 — integral ordinary Selmer-complex comparison
+
+**Status:** checked Symp/Ord/Tam/Irr/Zero for E34 at 61 and equality of strict Greenberg and classical local conditions. Published Pottharst Propositions 2.8–2.9 (Nekovar) identify the perfect ordinary Iwasawa complex with X^iota[-2], hence the STRING-34 free model after shift and involution, integrally as an ordinary derived object. Derived control transfers the Bockstein elementary divisors/cokernel to the actual complex at every layer. Explicit abstract skew-Hermitian diagonal model diag(s*h,s), s=T/(2+T), h=g/(1+T). Its duality is not identified with the canonical arithmetic pairing. 36 synthetic exact presentation checks PASS; source statements checked in indexed text, full PDF inaccessible. Specialized application novelty unverified; no zeta-element comparison or new Sha closure. [Proof and handoff](theory-string-35-selmer-comparison.md).
