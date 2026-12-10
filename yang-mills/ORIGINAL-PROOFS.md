@@ -8797,3 +8797,17 @@ The joint energy on the right is bounded by 6<f,H f> using ||h_e h_t f||<=||h_t 
 Central link sign changes and plaquette signs are established, e.g. Alexandru and Haymaker, Center vortices on SU(2) lattices, Phys. Lett. B 520 (2001) 410-420, arXiv:hep-lat/0108004, abstract and indexed excerpts consulted. The product projection decomposition and conditional probability comparison are elementary/inherited. Candidate technical increment is the combination of the exact six refreshable witnesses of the QM-22 exterior, the all-state estimate with explicit C_6, and the translated union estimate (A) surviving the specified logarithmic tuning. No priority claim or independent proof review.
 
 Actually executed deterministic JS diagnostics (seed 20261210): 500 finite independent Bernoulli product models with unequal coordinate probabilities <=p, each checked for the partial concentration estimate and the normalized fully localized bound (1000 checks); 48 incidence checks on N=5,...,12 for the six witness corners. All 1048 PASS. These are finite product and geometry diagnostics, not Wilson simulation, numerical certification or full repository suite. The companion qm23-test.mjs reproduces the controls.
+
+# SQ-1…SQ-5 — stochastic quantisation route: reduction to (BP)/SC, Bakry–Émery abelian filter and bare-scale window
+
+Date 2026-12-10. Full text: STOCHASTIC-QUANTIZATION-PROOFS.md (EN), route and numerics: STOCHASTIC-QUANTIZATION-ROUTE.md (RU), code tools/sq-beff/. PROOF REVIEW OPEN.
+
+- SQ-1: (BP) + inner conditional Poincaré (c_in) ⇒ link-Langevin Poincaré with constant M c_in C_BP.
+- SQ-2: Gaussian benchmark (Langevin gap = (ma)^2 exactly); finite-speed arguments from a Langevin gap give physical mass ~ a/xi^2 → 0; the gap must be read off physical-block dynamics (BP), not off a Langevin gap.
+- SQ-3a: on a compact flat manifold no e^{-V} satisfies Bakry–Émery with K>0 (Hess V ≤ 0 at a maximum) ⇒ BE methods are blind to compact U(1) at every coupling (built-in abelian filter).
+- SQ-3b: bare SU(2) Wilson measure can satisfy BE only if beta_W < 1/(d-1) (4D: 1/3); witness: one link −I, rest I. SZZ prove BE for beta_W < 1/12. SQ-3c: bare BE ⇒ xi_lat = O(1).
+- SQ-4: the route = hypothesis SC (BE for blocked holonomies at physical scale ell ≳ xi), quantitative target beta_eff < 1/3 (necessary, Wilson-like S_eff), < 1/12 (SZZ-sufficient).
+- SQ-5: two-scale assembly in heat-bath form: (H1) coarse marginal BP, (H2) conditional BP given block variables, (H3) regularity of V ↦ E[f|V] ⇒ BP with C = C2 + C1 C3 (expected conditional variance decreases under refinement).
+- Numerics (evidence): SD-projected Wilson coupling of APE+double-link blocked SU(2) links on 32^4, beta 2.2–2.5, b = 2,4,8: approximate collapse in ell·sqrt(sigma); beta_eff = 0.165 at ell·sqrt(sigma) ≈ 3.75; 1/3 crossed at ≈ 2.8, 1/12 extrapolated at ≈ 4.7.
+
+Prior art: SZZ (2204.12737, 2401.13299), Cao–Nissim–Sheffield (2509.04688), Nissim (2510.22788), Piazza–Shen (2610.35286), Bauerschmidt–Bodineau (1907.12308), Otto–Reznikoff, GOVW. SQ-3a is folklore-level; the explicit SU(2) bare window SQ-3b and the heat-bath form of SQ-5 were not found stated in this form (search 2026-12-10). No novelty claimed for SQ-1, SQ-2.
