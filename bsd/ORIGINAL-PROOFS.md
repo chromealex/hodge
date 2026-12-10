@@ -7080,3 +7080,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-97 — integral Tate pairing and two-prime obstruction
 
 **Status:** visually audited Ohshita pp.19–21 and Cornut §1.4.7 p.13. Corrected STRING-95 equation (3) to include the higher derivative ideal with index r+i. For compatible dual Selmer conditions the singular localization image is the orthogonal complement of the primal evaluation image by Poitou–Tate. Unit two-point detection determinant forces both dual singular evaluations to vanish. For nonorthogonal outside conditions the exact defect equation is Bz=−c. Three-prime reduction gives h(x)z3=0 with h annihilating the known rational directions. Synthetic replay PASS: 480 invertible F5 matrices, 12000 two-prime, 60000 three-prime, 1200 higher-modulus cases. Actual elliptic-unit derivative, outside-prime defect and p-adic local-condition/character-lift compatibility not computed. Classical duality and linear algebra, specialized novelty unverified. No new Sha closure or BSD proof. [Proof and handoff](theory-string-97-tate-pairing-obstruction.md).
+
+
+---
+
+## BSD-STRING-98 — p-local defect and strict Selmer obstruction
+
+**Status:** audited Ohshita arXiv:1710.04568v1 printed pp.7,11,19,22. Derivatives have relaxed conditions at both p-places; the residual CM Kummer images are full/zero, leaving one possible exterior pairing scalar. Exact defect equation Bz=−lambda(a,b)^t. Proved derivative-order obstruction: under the stated local conditions, finite-singular comparison and distinct-character Chebotarev, a residual derivative indexed by fewer primes than dim strict Selmer vanishes, independently of lambda. Exact division-polynomial replay modulo p² PASS at all 146 good split p≤2000; first ten normalized log rows reproduce STRING-91, p=997 gives (873,158). No actual elliptic-unit derivative or scalar computed; no global Selmer rank bound, new Sha closure or BSD proof. Standard duality/Euler-system methods; novelty of specialized deduction unverified. [Proof and handoff](theory-string-98-local-tate-defect.md).
