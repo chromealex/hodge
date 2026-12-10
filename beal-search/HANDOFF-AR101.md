@@ -1,0 +1,1 @@
+Base 29567af8. Higher descent remains unresolved; exact all-orbit modular sieve prepared and CI triggered by workflow file. Results must be collected separately. No proof of new exclusion in setup alone.
