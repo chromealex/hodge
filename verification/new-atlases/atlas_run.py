@@ -72,6 +72,20 @@ def register(st, comps, k, Smask, Pidx):
     return key
 
 Setting.canon = canon
+
+def T1(self, Pidx):
+    """same as components.Setting.T1 (m in T1 iff no a in P with a_i + m_i <= d-1 for all i), but the downset grid
+    lives on {1..d-1}^n (characters have no zero entry) instead of {0..d-1}^n: (d-1)^n cells, cumulative OR per axis."""
+    d, n = self.d, self.n
+    if len(Pidx) == 0:
+        return np.zeros(len(self.MON), bool)
+    grid = np.zeros((d - 1,) * n, bool)
+    grid[tuple((self.C[Pidx] - 1).T)] = True
+    for ax in range(n):
+        grid = np.logical_or.accumulate(grid, axis=ax)
+    c = d - 1 - self.MON                      # bound for a: a_i <= c_i, c_i in 1..d-1 since m_i <= d-2
+    return ~grid[tuple((c - 1).T)]
+Setting.T1 = T1
 Setting.__init__orig = Setting.__init__
 def init(self, d, n):
     # avoid materialising all n! permutations
