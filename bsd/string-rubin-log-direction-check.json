@@ -1,0 +1,1915 @@
+{
+  "status": "PASS_EXACT_RUBIN_LOG_DIRECTION",
+  "rows": [
+    {
+      "p": 5,
+      "L": [
+        2,
+        2
+      ],
+      "strict": 1,
+      "det": 3,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 13,
+      "L": [
+        10,
+        0
+      ],
+      "strict": 11,
+      "det": 7,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 29,
+      "L": [
+        25,
+        15
+      ],
+      "strict": 4,
+      "det": 7,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 37,
+      "L": [
+        31,
+        12
+      ],
+      "strict": 2,
+      "det": 2,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 41,
+      "L": [
+        19,
+        24
+      ],
+      "strict": 33,
+      "det": 36,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 53,
+      "L": [
+        23,
+        20
+      ],
+      "strict": 49,
+      "det": 20,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 61,
+      "L": [
+        1,
+        49
+      ],
+      "strict": 42,
+      "det": 0,
+      "nonsquare": false,
+      "odd": true,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 73,
+      "L": [
+        22,
+        19
+      ],
+      "strict": 12,
+      "det": 4,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 89,
+      "L": [
+        20,
+        63
+      ],
+      "strict": 84,
+      "det": 88,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 97,
+      "L": [
+        35,
+        84
+      ],
+      "strict": 63,
+      "det": 2,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 101,
+      "L": [
+        85,
+        46
+      ],
+      "strict": 91,
+      "det": 81,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 109,
+      "L": [
+        0,
+        77
+      ],
+      "strict": 65,
+      "det": 46,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 113,
+      "L": [
+        77,
+        37
+      ],
+      "strict": 40,
+      "det": 56,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 137,
+      "L": [
+        103,
+        89
+      ],
+      "strict": 8,
+      "det": 7,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 149,
+      "L": [
+        22,
+        70
+      ],
+      "strict": 123,
+      "det": 103,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 157,
+      "L": [
+        101,
+        16
+      ],
+      "strict": 138,
+      "det": 44,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 173,
+      "L": [
+        14,
+        3
+      ],
+      "strict": 159,
+      "det": 24,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 181,
+      "L": [
+        80,
+        144
+      ],
+      "strict": 146,
+      "det": 141,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 193,
+      "L": [
+        6,
+        67
+      ],
+      "strict": 115,
+      "det": 85,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 197,
+      "L": [
+        172,
+        130
+      ],
+      "strict": 29,
+      "det": 55,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 229,
+      "L": [
+        224,
+        133
+      ],
+      "strict": 203,
+      "det": 115,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 233,
+      "L": [
+        231,
+        137
+      ],
+      "strict": 34,
+      "det": 30,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 241,
+      "L": [
+        127,
+        195
+      ],
+      "strict": 81,
+      "det": 67,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 257,
+      "L": [
+        86,
+        168
+      ],
+      "strict": 251,
+      "det": 77,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 269,
+      "L": [
+        230,
+        118
+      ],
+      "strict": 7,
+      "det": 147,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 277,
+      "L": [
+        22,
+        126
+      ],
+      "strict": 129,
+      "det": 225,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 281,
+      "L": [
+        240,
+        176
+      ],
+      "strict": 231,
+      "det": 235,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 293,
+      "L": [
+        198,
+        146
+      ],
+      "strict": 59,
+      "det": 162,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 313,
+      "L": [
+        218,
+        97
+      ],
+      "strict": 109,
+      "det": 243,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 317,
+      "L": [
+        110,
+        282
+      ],
+      "strict": 97,
+      "det": 108,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 337,
+      "L": [
+        319,
+        305
+      ],
+      "strict": 66,
+      "det": 130,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 349,
+      "L": [
+        295,
+        313
+      ],
+      "strict": 21,
+      "det": 124,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 353,
+      "L": [
+        312,
+        151
+      ],
+      "strict": 290,
+      "det": 184,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 373,
+      "L": [
+        118,
+        57
+      ],
+      "strict": 290,
+      "det": 146,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 389,
+      "L": [
+        305,
+        237
+      ],
+      "strict": 316,
+      "det": 7,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 397,
+      "L": [
+        169,
+        87
+      ],
+      "strict": 384,
+      "det": 215,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 401,
+      "L": [
+        148,
+        338
+      ],
+      "strict": 354,
+      "det": 398,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 409,
+      "L": [
+        170,
+        222
+      ],
+      "strict": 244,
+      "det": 245,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 421,
+      "L": [
+        158,
+        418
+      ],
+      "strict": 247,
+      "det": 329,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 433,
+      "L": [
+        300,
+        191
+      ],
+      "strict": 61,
+      "det": 137,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 449,
+      "L": [
+        194,
+        105
+      ],
+      "strict": 217,
+      "det": 87,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 457,
+      "L": [
+        155,
+        104
+      ],
+      "strict": 86,
+      "det": 114,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 461,
+      "L": [
+        340,
+        33
+      ],
+      "strict": 18,
+      "det": 414,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 509,
+      "L": [
+        66,
+        388
+      ],
+      "strict": 8,
+      "det": 71,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 521,
+      "L": [
+        470,
+        432
+      ],
+      "strict": 394,
+      "det": 384,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 541,
+      "L": [
+        171,
+        212
+      ],
+      "strict": 513,
+      "det": 496,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 557,
+      "L": [
+        259,
+        94
+      ],
+      "strict": 264,
+      "det": 472,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 569,
+      "L": [
+        130,
+        212
+      ],
+      "strict": 51,
+      "det": 145,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 577,
+      "L": [
+        43,
+        46
+      ],
+      "strict": 125,
+      "det": 486,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 593,
+      "L": [
+        55,
+        195
+      ],
+      "strict": 434,
+      "det": 243,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 601,
+      "L": [
+        377,
+        272
+      ],
+      "strict": 184,
+      "det": 531,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 613,
+      "L": [
+        179,
+        49
+      ],
+      "strict": 522,
+      "det": 27,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 617,
+      "L": [
+        157,
+        168
+      ],
+      "strict": 404,
+      "det": 8,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 641,
+      "L": [
+        521,
+        212
+      ],
+      "strict": 509,
+      "det": 117,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 653,
+      "L": [
+        492,
+        313
+      ],
+      "strict": 186,
+      "det": 183,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 661,
+      "L": [
+        7,
+        372
+      ],
+      "strict": 605,
+      "det": 471,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 673,
+      "L": [
+        637,
+        554
+      ],
+      "strict": 643,
+      "det": 476,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 677,
+      "L": [
+        626,
+        504
+      ],
+      "strict": 523,
+      "det": 7,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 701,
+      "L": [
+        565,
+        692
+      ],
+      "strict": 198,
+      "det": 474,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 709,
+      "L": [
+        105,
+        176
+      ],
+      "strict": 217,
+      "det": 702,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 733,
+      "L": [
+        383,
+        689
+      ],
+      "strict": 690,
+      "det": 165,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 757,
+      "L": [
+        658,
+        407
+      ],
+      "strict": 53,
+      "det": 179,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 761,
+      "L": [
+        381,
+        140
+      ],
+      "strict": 94,
+      "det": 180,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 769,
+      "L": [
+        33,
+        303
+      ],
+      "strict": 154,
+      "det": 543,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 773,
+      "L": [
+        150,
+        284
+      ],
+      "strict": 614,
+      "det": 333,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 797,
+      "L": [
+        673,
+        140
+      ],
+      "strict": 25,
+      "det": 120,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 809,
+      "L": [
+        653,
+        597
+      ],
+      "strict": 589,
+      "det": 447,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 821,
+      "L": [
+        295,
+        196
+      ],
+      "strict": 434,
+      "det": 53,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 829,
+      "L": [
+        406,
+        68
+      ],
+      "strict": 380,
+      "det": 149,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 853,
+      "L": [
+        111,
+        160
+      ],
+      "strict": 611,
+      "det": 280,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 857,
+      "L": [
+        452,
+        114
+      ],
+      "strict": 48,
+      "det": 828,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 877,
+      "L": [
+        219,
+        445
+      ],
+      "strict": 269,
+      "det": 233,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 881,
+      "L": [
+        445,
+        754
+      ],
+      "strict": 804,
+      "det": 457,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 929,
+      "L": [
+        547,
+        676
+      ],
+      "strict": 134,
+      "det": 753,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 937,
+      "L": [
+        696,
+        423
+      ],
+      "strict": 217,
+      "det": 479,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 941,
+      "L": [
+        364,
+        923
+      ],
+      "strict": 144,
+      "det": 307,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 953,
+      "L": [
+        757,
+        835
+      ],
+      "strict": 829,
+      "det": 949,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 977,
+      "L": [
+        153,
+        149
+      ],
+      "strict": 151,
+      "det": 527,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 997,
+      "L": [
+        158,
+        873
+      ],
+      "strict": 0,
+      "det": 773,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1009,
+      "L": [
+        556,
+        754
+      ],
+      "strict": 142,
+      "det": 111,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1013,
+      "L": [
+        694,
+        176
+      ],
+      "strict": 785,
+      "det": 472,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1021,
+      "L": [
+        966,
+        672
+      ],
+      "strict": 89,
+      "det": 1000,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1033,
+      "L": [
+        888,
+        928
+      ],
+      "strict": 492,
+      "det": 856,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1049,
+      "L": [
+        491,
+        367
+      ],
+      "strict": 282,
+      "det": 524,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1061,
+      "L": [
+        241,
+        596
+      ],
+      "strict": 965,
+      "det": 872,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1069,
+      "L": [
+        672,
+        611
+      ],
+      "strict": 116,
+      "det": 557,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1093,
+      "L": [
+        347,
+        595
+      ],
+      "strict": 842,
+      "det": 837,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1097,
+      "L": [
+        573,
+        644
+      ],
+      "strict": 890,
+      "det": 450,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1109,
+      "L": [
+        254,
+        572
+      ],
+      "strict": 379,
+      "det": 57,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1117,
+      "L": [
+        264,
+        307
+      ],
+      "strict": 207,
+      "det": 687,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1129,
+      "L": [
+        325,
+        834
+      ],
+      "strict": 220,
+      "det": 656,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1153,
+      "L": [
+        861,
+        699
+      ],
+      "strict": 329,
+      "det": 387,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1181,
+      "L": [
+        546,
+        733
+      ],
+      "strict": 69,
+      "det": 822,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1193,
+      "L": [
+        26,
+        758
+      ],
+      "strict": 889,
+      "det": 117,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1201,
+      "L": [
+        865,
+        132
+      ],
+      "strict": 92,
+      "det": 616,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1213,
+      "L": [
+        781,
+        659
+      ],
+      "strict": 1189,
+      "det": 101,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1217,
+      "L": [
+        403,
+        510
+      ],
+      "strict": 164,
+      "det": 180,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1229,
+      "L": [
+        31,
+        945
+      ],
+      "strict": 901,
+      "det": 107,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1237,
+      "L": [
+        179,
+        778
+      ],
+      "strict": 11,
+      "det": 335,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1249,
+      "L": [
+        978,
+        949
+      ],
+      "strict": 773,
+      "det": 807,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1277,
+      "L": [
+        780,
+        555
+      ],
+      "strict": 547,
+      "det": 216,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1289,
+      "L": [
+        712,
+        221
+      ],
+      "strict": 1161,
+      "det": 310,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1297,
+      "L": [
+        662,
+        834
+      ],
+      "strict": 390,
+      "det": 737,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1301,
+      "L": [
+        905,
+        1247
+      ],
+      "strict": 1187,
+      "det": 960,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1321,
+      "L": [
+        934,
+        260
+      ],
+      "strict": 374,
+      "det": 386,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1361,
+      "L": [
+        1255,
+        513
+      ],
+      "strict": 561,
+      "det": 316,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1373,
+      "L": [
+        1054,
+        458
+      ],
+      "strict": 1106,
+      "det": 1192,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1381,
+      "L": [
+        602,
+        1073
+      ],
+      "strict": 724,
+      "det": 191,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1409,
+      "L": [
+        652,
+        802
+      ],
+      "strict": 440,
+      "det": 162,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1429,
+      "L": [
+        316,
+        882
+      ],
+      "strict": 849,
+      "det": 511,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1433,
+      "L": [
+        1342,
+        1320
+      ],
+      "strict": 981,
+      "det": 201,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1453,
+      "L": [
+        1271,
+        597
+      ],
+      "strict": 91,
+      "det": 409,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1481,
+      "L": [
+        1362,
+        339
+      ],
+      "strict": 1112,
+      "det": 550,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1489,
+      "L": [
+        97,
+        890
+      ],
+      "strict": 970,
+      "det": 1343,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1493,
+      "L": [
+        954,
+        67
+      ],
+      "strict": 412,
+      "det": 531,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1549,
+      "L": [
+        834,
+        478
+      ],
+      "strict": 499,
+      "det": 1276,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1553,
+      "L": [
+        623,
+        1084
+      ],
+      "strict": 30,
+      "det": 1388,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1597,
+      "L": [
+        33,
+        1016
+      ],
+      "strict": 1468,
+      "det": 1391,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1601,
+      "L": [
+        1380,
+        537
+      ],
+      "strict": 1334,
+      "det": 1027,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1609,
+      "L": [
+        915,
+        1188
+      ],
+      "strict": 1226,
+      "det": 1257,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1613,
+      "L": [
+        906,
+        155
+      ],
+      "strict": 1067,
+      "det": 1059,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1621,
+      "L": [
+        1040,
+        40
+      ],
+      "strict": 472,
+      "det": 219,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1637,
+      "L": [
+        395,
+        756
+      ],
+      "strict": 1394,
+      "det": 11,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1657,
+      "L": [
+        1205,
+        1144
+      ],
+      "strict": 1585,
+      "det": 1241,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1669,
+      "L": [
+        1622,
+        958
+      ],
+      "strict": 1368,
+      "det": 900,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1693,
+      "L": [
+        50,
+        1672
+      ],
+      "strict": 1230,
+      "det": 712,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1697,
+      "L": [
+        1667,
+        350
+      ],
+      "strict": 573,
+      "det": 595,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1709,
+      "L": [
+        1013,
+        551
+      ],
+      "strict": 1437,
+      "det": 1367,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1721,
+      "L": [
+        1601,
+        403
+      ],
+      "strict": 290,
+      "det": 1045,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1733,
+      "L": [
+        97,
+        1622
+      ],
+      "strict": 1150,
+      "det": 1353,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1741,
+      "L": [
+        399,
+        1083
+      ],
+      "strict": 1305,
+      "det": 242,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1753,
+      "L": [
+        1276,
+        822
+      ],
+      "strict": 786,
+      "det": 20,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1777,
+      "L": [
+        24,
+        733
+      ],
+      "strict": 1654,
+      "det": 85,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1789,
+      "L": [
+        1332,
+        1322
+      ],
+      "strict": 954,
+      "det": 476,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1801,
+      "L": [
+        707,
+        1412
+      ],
+      "strict": 995,
+      "det": 744,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1861,
+      "L": [
+        240,
+        969
+      ],
+      "strict": 898,
+      "det": 1835,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1873,
+      "L": [
+        305,
+        1163
+      ],
+      "strict": 439,
+      "det": 927,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1877,
+      "L": [
+        798,
+        386
+      ],
+      "strict": 815,
+      "det": 1331,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1889,
+      "L": [
+        499,
+        115
+      ],
+      "strict": 538,
+      "det": 979,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1901,
+      "L": [
+        1453,
+        97
+      ],
+      "strict": 1007,
+      "det": 1591,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1913,
+      "L": [
+        1049,
+        1749
+      ],
+      "strict": 1177,
+      "det": 802,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1933,
+      "L": [
+        481,
+        203
+      ],
+      "strict": 1799,
+      "det": 1779,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1949,
+      "L": [
+        1344,
+        443
+      ],
+      "strict": 901,
+      "det": 1863,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1973,
+      "L": [
+        965,
+        1662
+      ],
+      "strict": 1556,
+      "det": 1677,
+      "nonsquare": true,
+      "odd": false,
+      "delta": true,
+      "primitiveRubin": true
+    },
+    {
+      "p": 1993,
+      "L": [
+        566,
+        1026
+      ],
+      "strict": 336,
+      "det": 324,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    },
+    {
+      "p": 1997,
+      "L": [
+        841,
+        1764
+      ],
+      "strict": 886,
+      "det": 356,
+      "nonsquare": false,
+      "odd": false,
+      "delta": false,
+      "primitiveRubin": false
+    }
+  ],
+  "counts": {
+    "total": 146,
+    "nonsquare": 74,
+    "odd": 1,
+    "strictUnit": 145,
+    "deltaCertified": 75,
+    "primitiveRubin": 75
+  },
+  "exceptions": [
+    997
+  ],
+  "scalingChecks": 292
+}

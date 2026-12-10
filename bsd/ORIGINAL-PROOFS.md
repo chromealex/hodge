@@ -6940,3 +6940,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-28 — Fermat-quotient moment and exact relative residues
 
 **Status:** exact all-good-ordinary-prime stabilized moment reduction modulo p^n and first-digit quadratic Fermat-quotient sum. Independently replayed seven raw coefficients with exact symbols; combined both existing HEAT census tables and STRING-27 height residues: all 146 first nonzero digits satisfy the predicted scalar comparison including p=61, plus mod p² agreement at p=5,13. Scalar comparison is a p-adic BSD specialization, not proved uniformly by the main conjecture; no new Sha closure. Prior art audited at abstract/indexed-extract level, specialization priority unverified. [Proof and handoff](theory-string-28-relative-moment.md).
+
+
+---
+
+## BSD-STRING-29 — Rubin class and strict logarithmic direction
+
+**Status:** exact division-polynomial local logarithms at 146 good ordinary primes, 292 scaling checks; strict height residue nonzero at 145, exception 997. Sufficient criterion for Delta !=0 extends prior nonsquare-unit test to odd determinant valuation. Under Calonge Fabregat Theorems 4.2–4.3 and inherited CM arithmetic inputs, primitive Rubin class and exact log valuation one at 75 primes (74 nonsquare determinants plus odd valuation at 61), without computing alternating height. Actual HTML theorem inspected; specialized deductions novelty unverified. No new Sha closure, no independent elliptic-unit normalization or complex quotient comparison. [Proof and handoff](theory-string-29-rubin-log-direction.md).
