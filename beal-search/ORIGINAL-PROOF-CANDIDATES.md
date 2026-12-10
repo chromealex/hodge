@@ -3241,3 +3241,8 @@ GitHub Actions run 48492059520, job 148965089865, completed SUCCESS. Actual GP o
 ## Candidate AR102 — Explicit third-layer line and incompatibility of equal second classes
 
 **Status: PRIORITY UNRESOLVED; EXACT AMBIENT THIRD-LAYER BASIS AND PAIRWISE NECESSARY CONDITION.** The AR98 unit projected to weight eight and transformed by the ratio of cubic conjugates has logs (4,4,3) at 98473; it spans the one-dimensional minus weight-eight virtual-unit space by AR99. Absolute second invariants at five t residues are 9,8,2,6,5 in all three embeddings. Exact 165 Cantor shifts PASS. Each of the five regular 121-branch fibers partitions into eleven cosets; distinct cosets cannot contain rational points of equal global second descent class. At t=-2 mod p, 110 branches require a nonzero global second class in the localization kernel, not yet proved impossible. No unconditional individual disk exclusion or family closure. See PROOF-AR102.md.
+
+
+## Candidate AR103 — Sufficient odd-weight witness criterion, search inconclusive
+
+**Status: NO NEW UNCONDITIONAL EXCLUSION.** A nonzero sum-zero weight-nine local vector is necessarily independent of the abelian vector (7,7,7); an exact global witness would make localization injective and exclude 110 branches over -2 mod 98473. The 30 split roots of the product primitive-element polynomial and all 120 nonzero sum-zero triples were verified exactly. Two GP runs failed, with inconsistent denominator diagnostics in the second, and incomplete local LLL/HNF searches gave no witness. The sufficient criterion is not a unit-existence proof. No novelty assertion. See AR103-RUN-01.md.
