@@ -1,0 +1,1 @@
+Use of AI tools. The computations, literature searches, parts of the text and independent re-checks of the proofs in this work were carried out with the assistance of an AI system (Claude, Anthropic). The scripts that reproduce all computations are publicly available in the repository cited in the paper. The author takes full responsibility for the content of the manuscript.

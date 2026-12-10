@@ -1,0 +1,6 @@
+G13 distinct z: [('64', 2), ('729/15625', 2)]  TARGET HITS: [Fraction(729, 15625)]
+G12 distinct z: []  TARGET HITS: []
+G1 distinct z: []  TARGET HITS: []
+G10 distinct z: []  TARGET HITS: []
+G9 distinct z: []  TARGET HITS: []
+G3 distinct z: []  TARGET HITS: []

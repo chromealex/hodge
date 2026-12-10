@@ -1,0 +1,6 @@
+DONE types=1284 scanned=1284
+block 0: 48 configs
+block 1: 48 configs
+block 2: 48 configs
+block 3: 690 configs
+types=1284 scanned=1284

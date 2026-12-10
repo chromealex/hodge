@@ -1,0 +1,5 @@
+T k=4 |q=0011 b=0002,0020,0200 |q=0111 b=0003,0030,0102,0120 f=1 tot=209 mean=1.0 sd=14.4 max=132:209:14.5 targ=-1/48:0:-0.1 -27/16:0:-0.1 16/27:0:-0.1 
+DONE types=629 scanned=629
+block 0: 690 configs
+block 1: 46504 configs
+types=629 scanned=629

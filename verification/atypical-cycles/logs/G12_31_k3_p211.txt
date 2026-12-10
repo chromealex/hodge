@@ -1,0 +1,4 @@
+DONE types=5 scanned=5
+block 0: 220 configs
+block 1: 30 configs
+types=5 scanned=5

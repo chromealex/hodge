@@ -1,0 +1,13 @@
+record n=2 S=1 K=0 delta=0.000000
+record n=3 S=7 K=2 delta=0.245112
+record n=7 S=16 K=5 delta=0.267833
+record n=9 S=19 K=6 delta=0.320300
+record n=505 S=61 K=20 delta=0.320610
+record n=559 S=87 K=30 delta=0.324421
+record n=745 S=90 K=31 delta=0.325066
+record n=993 S=93 K=32 delta=0.325550
+S(27)=111 K(27)=41; max delta below 2^30: 0.325550 at n=993
+
+real	0m44.572s
+user	0m40.842s
+sys	0m3.310s

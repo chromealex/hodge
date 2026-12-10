@@ -1,0 +1,18 @@
+To the Editors of the Journal of Number Theory
+
+Dear Editors,
+
+I submit the manuscript "Complex multiplication at regular fixed points of self-dual Calabi-Yau operators, and the Hodge conjecture for a geometric model of AESZ 258" for consideration in the Journal of Number Theory.
+
+The paper proves that if a fourth-order Calabi-Yau operator with irreducible rational monodromy is invariant under an involution z -> c/z (up to a gauge factor), then at every regular fixed point the weight-three Hodge structure has complex multiplication by an imaginary quadratic field. Among the 118 fourth-order AESZ operators examined, exactly one, AESZ 258, is self-dual in this sense. We prove that its fixed point z = 1/512 is regular, compute the CM field exactly as Q(sqrt -2) from the rational monodromy, and confirm it by Euler factors. Finally, using the realisation of AESZ 258 as a Schoen-type fibre product of rational elliptic surfaces, we show that the involution lifts to an algebraic correspondence, so that the CM Hodge class at z = 1/512 is algebraic and the CM field is obtained without numerical input.
+
+The results concern complex multiplication, Euler factors and arithmetic of Calabi-Yau motives, and I believe they suit the journal. All computations can be reproduced with the scripts in the public repository https://github.com/chromealex/hodge.
+
+An AI system (Claude, Anthropic) was used to assist with computations, literature searches, drafting and re-checking; this is declared in the manuscript, and I take full responsibility for its content.
+
+The manuscript has not been published and is not under consideration for publication elsewhere.
+
+Sincerely,
+Aleksandr Silaev
+Zillion Whales LLC, Paphos, Cyprus
+chrome.alex@gmail.com

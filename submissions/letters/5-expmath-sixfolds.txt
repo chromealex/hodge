@@ -1,0 +1,18 @@
+To the Editors of Experimental Mathematics
+
+Dear Editors,
+
+I submit the manuscript "Complete intersections, Fano quotients and the Hodge conjecture for monomial deformations of Fermat sixfolds" for consideration in Experimental Mathematics.
+
+The Hodge conjecture for smooth quartic sixfolds is open. The paper considers the 183 components of the Hodge locus of quartic sixfolds through the Fermat point that are smooth there with monomial tangent space, and proves that on every smooth member of each component all persistent Hodge classes (52419 in total) are algebraic, using explicit complete-intersection threefolds whose supports are computed with Villaflor Loyola's formula and deformed by Kloosterman's theorem. Three independent geometric mechanisms give a second proof for 178 of the 183 components. For the 771 monomial components of sextic sixfolds (2793771 classes) and the 9 components of quintic sixfolds the same statement is proved by combining these mechanisms with Fano quotients of Shioda-Katsura pieces.
+
+The methods are known; the contribution is a complete, computer-assisted classification and bookkeeping, which I believe matches the profile of Experimental Mathematics. All enumerations and checks can be reproduced with the scripts in the public repository https://github.com/chromealex/hodge.
+
+An AI system (Claude, Anthropic) was used to assist with computations, literature searches, drafting and re-checking; this is declared in the manuscript, and I take full responsibility for its content.
+
+The manuscript has not been published and is not under consideration for publication elsewhere. A related manuscript on monomial deformations of Fermat fourfolds, which proves different results, has been submitted to another journal.
+
+Sincerely,
+Aleksandr Silaev
+Zillion Whales LLC, Paphos, Cyprus
+chrome.alex@gmail.com
