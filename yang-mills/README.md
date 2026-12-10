@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-51-WEIGHTED-ANGULAR-MIXTURE-OBSTRUCTION.md](QM-51-WEIGHTED-ANGULAR-MIXTURE-OBSTRUCTION.md) constructs an abstract positive smooth bimodal endpoint reference family satisfying the QM-50 known fibre restrictions, with gap upper C beta^(9/2) exp[-(12-2 sqrt(26)) beta] for the marginal angular update and even full midpoint refresh. Polynomial reference-axis dispersion is insufficient; actual Wilson realization not shown, order-a lower not ruled out. 123574 controls PASS; no continuum gate closure.
+
 [QM-50-WILSON-RANDOM-AXIS-COERCIVITY.md](QM-50-WILSON-RANDOM-AXIS-COERCIVITY.md) proves all-degree Haar random-axis coercivity through zonal Gram kernels, polynomial reference-axis dispersion for the Wilson deleted-target-coupling fibre, and an explicit positive finite-volume marginal angular gap via weighted comparison. The exp(-12 beta) and volume density-comparison losses make the bound physically degenerate; no continuum gate closure. 164577 controls PASS.
 
 [QM-49-WILSON-ANGULAR-COMMUTATOR-UPDATE.md](QM-49-WILSON-ANGULAR-COMMUTATOR-UPDATE.md) constructs gauge-covariant conditional angular updates (Haar commutator or squared centralized QM-48 witness law), proves their exact vacuum marginal physical-form comparison and bounded acceleration to fixed physical time with uniform coefficient 1/2. Haar angular fibre gap 8/9; marginal kernel consists of constants at fixed cutoff, but no quantitative physical-scale marginal coercivity or continuum gate closure. 37822 controls PASS.
