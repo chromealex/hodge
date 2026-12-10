@@ -3382,3 +3382,15 @@ Restriction to M=L(zeta11) is injective for real-split unramified classes, since
 
 ## AR129 — Verified odd saturation of units
 Actual logged AR123 matrix first 17 unit columns have rank17, full rank22. PARI guarantees genuine finite-index units without GRH, hence index I odd. This does not certify class group. Prepared exact S-parity replay: rank6 would give c_S=c_ord. Alternative rigorous analytic criterion H/R0=h/I, R>1/5, I<=floor(5 R0_upper); strict interval around odd integer k within 1/B certifies h=kI odd. Exact synthetic interval checks PASS, no rigorous H or R0 enclosure for L. Classical unit group and class-number formula; no novelty claim or unconditional class improvement. See PROOF-AR129.md.
+
+## Candidate FK1 (R1 of DP1) — Freitas–Kraus symplectic criterion at 3: every solution of x^3+y^q=2^n has (n/q)=1
+
+**Status: DERIVED; PRIORITY UNRESOLVED; no independent review.** Full text: beal-search/darmon/FK-SYMPLECTIC.md; replay: beal-search/darmon/fk_check.py, fk_cremona_test.py (cypari2 + Cremona allcurves files).
+
+Statement. Let q>=11 prime, x,y coprime, |y|>1, n>=1, x^3+y^q=2^n. Then q does not divide n and n is a quadratic residue mod q. Corollary FK2: if n is not a perfect square, no solutions for all primes q>=11 with (n/q)=-1 (density 1/2), e.g. n=2: q=±3 mod 8; n=3: q=±5 mod 12.
+
+Proof. q|n: Darmon–Merel. Otherwise DP1 gives 3∤y, the 8 admissible (x mod 3, n mod 6) classes and a G_Q-isomorphism phi: E_{x,n}[q] -> E0[q], unique up to scalar, with Weil-pairing multiplier r. At 2 both curves are multiplicative, v2(Delta)=3n and 3, q∤3n, so by Kraus–Oesterlé r is a square iff (n/q)=1. At 3: Delta=-27*2^{3n}y^q, v3(c6)=3 (c6=-27(27x^6-36x^3 2^n+8*4^n)), v3(c4)>=2, so triple (>=2,3,3), and Dt=Delta/27 = -(-1)^n(2^n-x^3) mod 9 depends only on the class: the 8 DP1 classes give Dt in {1,5,7,8} (case Ga of Freitas–Kraus Table 5: e=12, Dic12, N=27), the 4 level-18 classes give Dt in {2,4} (e=4). E0 has (2,3,3), Dt=1, case Ga. Same inertial field (from phi). Freitas–Kraus arXiv 1607.01218 Thm 10 ((3/q)=1) and Thm 11 ((3/q)=-1, both curves in case (a) of Table 4): phi|I_3 is symplectic, so r is a square. Hence (n/q)=1.
+
+Checks. fk_check.py: triple, Dt formula, case and conductor exponent verified on all (x,n), |x|<=301, n<40, 3∤y. fk_cremona_test.py: 12 genuine congruences E'[p]~E0[p] (p=5,7) in Cremona's tables (N<200000, 2||N, 27||N): global type from the prime 2 equals the FK prediction at 3 in all cases, including 4 anti-symplectic case-(b) curves (702j1, 1350o1, 12258d1, 168102o1).
+
+Scope. Does not touch n ≡ square mod q (contains the trivial solution n=1); for q=11,13 descent already leaves only n≡1, so no new single-q case. Value: first unconditional uniform-in-q statement for the family. Literature screened 2026-12-10 (Freitas–Kraus applications; arXiv 1606.04374; Freitas CMH 2016 x^3+y^3=z^p; BVY 2004): no application to (q,q,3) with coefficient 2 found.
