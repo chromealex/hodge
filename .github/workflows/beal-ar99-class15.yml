@@ -1,0 +1,36 @@
+name: Beal AR99 degree-15 class certificate
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar99-class15.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PARI/GP
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Compute and certify upper bound
+        shell: bash
+        run: |
+          set -euo pipefail
+          gp --version
+          {
+            printf 'ar96_target=15;\n'
+            cat beal-search/ar96-class-bound.gp
+            printf 'quit();\n'
+          } | gp -f -q -s 256M -D parisizemax=3000000000 2>&1 | tee ar99-class15.log
+          grep -Fx 'CLASS_GROUP_QUOTIENT_CERTIFIED 1' ar99-class15.log
+          grep -Fx 'AR96_COMPLETE' ar99-class15.log
+          python3 beal-search/verifyAR99.py ar99-class15.log
+      - name: Save certificate log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ar99-class15-log
+          path: ar99-class15.log

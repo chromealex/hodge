@@ -3216,3 +3216,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR98 — Explicit mixed unit removes reflection defects
 
 **Status: PRIORITY UNRESOLVED; PROVED RANK INEQUALITY, NO CLASS CERTIFICATE.** Two integral elements of norm -89 vanish at the same prime (89,X-21,t-55), so their ratio is a global unit. Its projected local logarithm directions together with AR97 cyclotomic units have determinants 8,4,7,2 in weights 2,4,6,8. Reflection now gives c(1-j)<=c(j), H<=e, n<=2e and rank J(E)<=7+2e. Degree-15 certified e<=3 suffices for AR95; e=0 also forces trivial 11-class group in degree 30. Exact Python verifier run PASS. No class number, actual rank or family closure. Classical reflection credited; novelty not established. See PROOF-AR98.md.
+
+
+## Candidate AR99 — Degree-one generator reduction for the 11-class quotient
+
+**Status: PRIORITY UNRESOLVED; EXACT GENERATOR REDUCTION, NO CLASS CERTIFICATE YET.** In F+=E Q(zeta11+zeta11^-1), norm transfer to the class-number-one subfields removes primes not split in the quintic field, cubic-inert primes, and replaces degree-two primes by degree-one primes. Minkowski bounds the remaining rational primes by 209554437. This does not certify e<=3. Added a bounded CI certificate path and strict log parser; no class rank asserted from setup alone. Classical tools credited. See PROOF-AR99.md.

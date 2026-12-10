@@ -1,0 +1,1 @@
+Base c7835fb1. Added degree-one generator reduction, exact Minkowski verifier, CI workflow for AR96 degree-15 certificate. Local GP unavailable; CI outcome must be checked, no class certificate assumed. Reproduce python3 beal-search/verifyAR99.py; parse complete GP log with optional argument. No family closure.
