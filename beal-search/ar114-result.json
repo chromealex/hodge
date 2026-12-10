@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "prime": 980893,
+  "fibers": 1308,
+  "branches": 158268,
+  "sevenContains": 0,
+  "augmentedDistinct": 158268,
+  "augCollisions": 0,
+  "augMax": 1,
+  "known": {
+    "baseU": [
+      1,
+      1,
+      1
+    ],
+    "log": [
+      623692,
+      198890,
+      613083,
+      902871,
+      518971,
+      352631,
+      112941,
+      210279,
+      773703,
+      850259,
+      483007,
+      419072,
+      778849,
+      98976,
+      142549
+    ],
+    "sevenContains": false
+  },
+  "rationalPointCap": 277,
+  "primitiveCoefficientCap": 276
+}

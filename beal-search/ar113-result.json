@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "prime": 980893,
+  "fibers": 1308,
+  "branches": 158268,
+  "finite": 1308,
+  "infinity": 0,
+  "first8Rank": 8,
+  "full15RankHistogram": {
+    "15": 1308
+  },
+  "independentRecurrenceColumns": 19620,
+  "occupiedDiskCap": 46,
+  "rankCap": 7,
+  "distinctSevenJetSpaces": 158268,
+  "collisionCount": 0,
+  "maxMultiplicity": 1,
+  "pivotHist": {
+    "0,1,2,3,4,5,6": 1308
+  },
+  "directRrefChecks": 2616,
+  "uniformPointCap": 368,
+  "rationalPointCap": 323,
+  "primitiveCoefficientCap": 322
+}

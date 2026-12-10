@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "p": 980893,
+  "filteredFibers": 1308,
+  "allDisks": 158268,
+  "nonPDisks": 158267,
+  "quotientDimension": 14,
+  "spaceDimension": 4,
+  "pivotHistogram": {
+    "0,1,2,3": 158246,
+    "0,1,2,4": 21
+  },
+  "pairs": 12524142511,
+  "fastZeroMinor": 12665,
+  "fallback": 3336041,
+  "compatible": [],
+  "compatibleCount": 0,
+  "independentAudit": {
+    "pairs": 6554,
+    "rankHistogram": {
+      "8": 6554
+    },
+    "exceptionalPivots": 21,
+    "syntheticRanks": [
+      4,
+      7,
+      6
+    ]
+  },
+  "knownDiskCaseCaps": [
+    139,
+    139,
+    139,
+    139,
+    95,
+    51,
+    7
+  ],
+  "rationalPointCap": 139,
+  "primitiveCoefficientCap": 138,
+  "unrestrictedPointBound": 396,
+  "occupiedDiskCap": 46,
+  "rankCap": 7,
+  "spacesSHA256": "e42bd711fe1c7654a41ec443b60fcaaf43a4d708c4ef7746337f564f606a2ef5",
+  "offsetsSHA256": "2a4775ad342da9f4bb2c8193abbbefcf4cbf6f71e55d215c565af38779fbc9ca",
+  "filteredBaseSHA256": "b1e0a4beabfb67b1845b63b609626471394980811eeb3beeca971285aec660c6"
+}
