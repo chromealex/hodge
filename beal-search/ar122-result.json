@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "p": 980893,
+  "filteredFibers": 1308,
+  "disks": 158268,
+  "pointP": {
+    "t": 980891,
+    "ex": [
+      0,
+      0,
+      0
+    ]
+  },
+  "mod11": {
+    "zeroDisks": 1,
+    "individuallyRejected": 13637,
+    "nonzeroRows": 144630,
+    "distinctProjectiveLines": 144589,
+    "lineHistogram": {
+      "1": 144548,
+      "2": 41
+    },
+    "maxLineMultiplicity": 2
+  },
+  "logQuotient": {
+    "dimension": 14,
+    "tangentNonzero": 158268,
+    "rankHistogram": {
+      "1": 1,
+      "2": 158267
+    },
+    "rank1Disks": [
+      {
+        "t": 980891,
+        "ex": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "otherDisksCompatibleWithPTangent": 0,
+    "mod11DoubleLinePairRankHistogram": {
+      "4": 41
+    }
+  },
+  "conditionalPointCaps": {
+    "rank1": 1,
+    "rank2": 2
+  },
+  "conditionalPrimitiveQuadrupleCaps": {
+    "rank1": 0,
+    "rank2": 1
+  },
+  "currentRankBounds": [
+    1,
+    7
+  ],
+  "unconditionalInRankFilteredPointCap": 98,
+  "primitiveQuadrupleCap": 97,
+  "ci": {
+    "localSelftest": {
+      "run": 48531657417,
+      "job": 149100343319,
+      "status": "success"
+    },
+    "class": {
+      "run": 48525794422,
+      "job": 149080197976,
+      "status": "in_progress"
+    },
+    "global": {
+      "run": 48531657417,
+      "job": 149100704531,
+      "status": "in_progress"
+    }
+  },
+  "inputSHA256": {
+    "filtered": "b1e0a4beabfb67b1845b63b609626471394980811eeb3beeca971285aec660c6",
+    "logP": "144c7c14a18f04fbd09a1c22671da4a76e954486cd105c7aa2d9dfe41a509e1d",
+    "offsets": "2a4775ad342da9f4bb2c8193abbbefcf4cbf6f71e55d215c565af38779fbc9ca",
+    "lines": "e8811c693b868535ff97567538f883e482c0bbe10168a06656578a54a309de5b",
+    "logResult": "7ab779019991cad5b6414a7f2beef7a7324696595c4b2b47130c63f163563221"
+  }
+}
