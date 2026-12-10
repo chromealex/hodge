@@ -1,0 +1,38 @@
+# QM-29 — checkerboard temporal elimination: retention with induced stiffness
+
+Baseline cbf504d310845f6e3412b4af3fa517e437a70d18, 2026-12-10; mathematical predecessor QM-28. This is an exact partial elimination preserving the original unscaled Euclidean Gibbs low-energy band, not physical-time smoothing or a physical transfer gap.
+
+## 1. Retention and effective action
+
+Use periodic 4D SU(2) Wilson law with even spatial side lengths >=6 and temporal side >=4. Select S of positive temporal links at every time whose spatial base has odd sum of coordinates. Every temporal plaquette has exactly one selected edge, and every spatial plaquette has none. Conditional on R=S^c the selected variables are independent with tilted Haar fields beta A_e where A_e is the sum of six unit staples. The exact retained marginal relative to product Haar is proportional to
+    exp(beta F_spatial) product_(e in S) Z(beta |A_e|),
+    Z(t)=int exp(t q0) dHaar(q)=2 I_1(t)/t, Z(0)=1.
+Staples transform like the removed link, so their norms are gauge invariant. There are no untouched temporal plaquette factors. The retained graph still has all spatial links.
+
+Let P=E[.|R], H=sum_e (I-E_e) in the original Gibbs space. Conditional product variance gives ||(I-P)f||^2<=<f,Hf>. Hence ||Pf||^2>=(1-L)||f||^2 on the spectral band [0,L]. The same conclusion holds for any original block family covering S: assign each selected link to one block and use conditional product tensorization followed by monotonicity of conditional variance. P preserves gauge invariance, so for invariant f the retained function is measurable on the retained gauge orbit quotient. This is not a reduction to a fixed physical number of coarse variables. For the microscopic H, QM-21 also gives a Schur reserve A/19 with A=PHP. Neither assertion supplies a gap for A.
+
+## 2. A raw conditional oscillation surviving complete temporal-plaquette elimination
+
+Fix all retained spatial links to identity. For a fixed time, temporal variables become a nearest-neighbor quaternion ferromagnetic interaction on a spatial checkerboard: the trace of each temporal plaquette is the dot product of its two parallel temporal links. Choose an even central spatial base 0 with retained temporal variable q. Only the six integrated odd neighbors contribute q-dependent factors; their other five even neighbors are fixed. If all other even temporal links at this time equal +1, the unnormalized q density is Z(beta |q+5|)^6. Its log oscillation is exactly 6 log[Z(6 beta)/Z(4 beta)], since Z is increasing on positive arguments and |q+5| ranges from 4 to 6. The elementary compact Laplace limit beta^-1 log Z(beta s)->s (upper by max, lower on any fixed positive Haar cap around the maximum) gives oscillation/beta ->12. No direct temporal plaquette was retained, so this is induced, not the untouched-star obstruction of Stage219. The effective action is not weak in the raw product-Haar local supremum norm. Conditional laws are continuous strictly positive, making the result valid also in an essential-supremum sense.
+
+## 3. Actual induced Dobrushin row tends to at least six
+
+At the same centre use spatial directions E_i, i=1,2,3. Write a=+/-E_i for its six odd neighbors. Their four shared even corner neighbors are sigma E_i+tau E_j, i<j, with parallel link values sigma*tau in the center of SU(2). The four such values sum to zero at each odd neighbor. Their remaining axial even neighbors 2a are six distinct links, all different from the corners and centre, for even side >=6. Fix spatial links to identity throughout and other retained links arbitrarily. Fix one axial index a_* as the changed coordinate j. Give the other five axial links the five unit imaginary quaternions on a regular pentagon in a two-dimensional imaginary plane, denoted v_1,...,v_5; sum v_i=0. Set the changed link to s=+1 or -1. The two retained exteriors differ in exactly one coordinate.
+
+After integrating all S except the six relevant odd neighbors (all other factors are independent of q), the local joint weight for q and these six hidden links r_a is exp(beta F_s), with
+    F_s(q,r)=r_* dot(q+s)+sum_(i=1)^5 r_i dot(q+v_i).
+All other terms cancel in the conditional density. Maximizing over the hidden links gives Phi_s(q)=|q+s|+sum_i |q+v_i|. Jensen for sqrt and sum v_i=0 give sum_i |q+v_i|<=5 sqrt(2). Hence max Phi_s=M=2+5 sqrt(2), attained at q=s (and only there, since |q+s|=2 requires q=s). When s q0<=0 the first norm is <=sqrt(2); thus F_s<=M-g with g=2-sqrt(2)>0 on this wrong-hemisphere event.
+
+For a uniform explicit partition lower use product Haar caps of chord radius eta=g/36 about q=s and r_a=(s+A_a)/|s+A_a|, where A_*=s and the other A_a=v_i. Each of six terms changes by at most 3 eta (triangle inequality, |s+A_a|<=2 and unit r); thus F_s>=M-g/2 on these caps. Let p0>0 be their product Haar measure, equal for all choices of a_*,s and independent of beta and volume. The normalized marginal conditional q law satisfies
+    Pr_s(s q0<=0)<=p0^-1 exp(-beta g/2).
+Testing the real-positive hemisphere in the two laws yields the actual raw influence
+    C_(q,j)>=max(0,1-2 p0^-1 exp(-beta g/2)).
+Every one of six axial links can serve as j, with separate exteriors as allowed by the coefficient definition. The Dobrushin row sum is therefore >=6 max(0,1-2 p0^-1 exp(-beta g/2)), tending to six from below as a lower bound, uniformly in volume. This rules out direct raw single-coordinate Dobrushin contraction after this decimation for sufficiently large beta; it does not upper-bound the actual Gibbs gap. The real trace q0 on this fixed exterior can be tested by the loop formed from q, spatial identity paths and a fixed +1 retained return temporal edge outside the star, but the one-coordinate influence itself is a raw-coordinate coefficient, not a quotient coefficient. Continuity transfers the supremum witness to positive-measure neighborhoods.
+
+## 4. Decision
+
+Retention is proved for this exact elimination, but weak raw interactions are disproved. This complements QM-28 (weak induced interactions with loss of observable slow modes) and Stage219 (untouched microscopic stars): here ALL original temporal plaquettes are integrated, yet strong effective interactions are regenerated by the exact Bessel factors. The same kind of obstruction can occur for compact Abelian spins, so this is not a non-Abelian gap mechanism. It does not rule out more extensive coarse graining, collective block influence, or fluctuation-adapted reference measures. Next target: a collective comparison of retained gauge-invariant degrees of freedom against a reference absorbing the induced staple interactions, with independently proved infrared coercivity. No BP, IR, SSC or historical continuum gate closure.
+
+Prior art actually inspected: Vairinhos and de Forcrand, exact link integration, arXiv:1409.8442 (indexed excerpt, SU(2) Bessel integral); Dobrushin conditional influence criterion, indexed excerpt of The Eigenfunctions of the Transfer Operator for the Dyson Model in a Field, DOI 10.1007/s10955-025-03476-z. Checkerboard elimination, conditional tensorization, Laplace cap estimates and Jensen are standard. Candidate technical negative increment: induced axial influence construction after every temporal plaquette has been integrated, combined with retained-band observability. No exhaustive novelty audit or independent review.
+
+Executed deterministic JS controls: 144 local geometry/staple cancellation checks, 2400 exact dot-product action checks and 20000 variational barrier checks on random unit quaternions (seed 20261210). All 22544 PASS. These are geometry and finite algebraic diagnostics, not Wilson simulations or independent proof verification. Full repo suite not run.
