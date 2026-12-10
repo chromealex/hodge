@@ -1,0 +1,28 @@
+name: Beal AR103 odd unit witness
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar103-unit.yml'
+      - 'beal-search/ar103-unit.gp'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Find exact witness
+        shell: bash
+        run: |
+          set -euo pipefail
+          gp -f -q -s 512M -D parisizemax=4000000000 beal-search/ar103-unit.gp < /dev/null 2>&1 | tee ar103-unit.log
+          grep -Fx AR103_COMPLETE ar103-unit.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar103-unit
+          path: ar103-unit.log

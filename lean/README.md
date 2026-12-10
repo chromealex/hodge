@@ -104,8 +104,32 @@ For each of the 771 components of `verification/diagonal/data/components_d6_n8.p
 * `sextic_count` — the number of persistent characters equals the recorded one on every
   component, `2793771` in total.
 
-The cover of these classes (QB, QS, J3, JF, PFT, CI, LV/KN/CU/DC/FC, FH, FP, JW, CR) is not
-formalised; it mixes ten geometric criteria.
+## Sextic sixfolds: complete-intersection cover (`Atlas/SexticCI.lean`)
+
+Blocks on disjoint sets of variables: pairs `∏_{z∈T}(x_i − z x_j)` (5 patterns of local support
+`{(b, 6−b) : b ∈ T'}`), quadruples AS1/AS2/H (local supports of 4/8/6 characters) and the
+six-variable Hesse block HH (36 characters).  A design is a partition of the 8 variables into
+blocks (4 pairs; quadruple + 2 pairs; 2 quadruples; HH + pair); its support is the product of the
+local supports (`boxCodes`, via `List.sections`).
+
+* `sextic_ci_cover` — on each of the 771 components there is a duplicate-free list of
+  `ciCount[c]` character codes, each in the support of a valid design whose *whole* support is
+  persistent (`CICovered`); in total **2135365** classes, all persistent classes on **34**
+  components.
+* Certificates (`Atlas/SexticCIData.lean`, ~100k designs) come from the untrusted generator
+  `tools/gen_sextic_ci.py`; Lean decodes them, rebuilds a witness table, and checks every
+  design's validity and full support plus, for each covered class, the witness tuple.
+
+Not formalised (external inputs): that the support of the CI threefold of a design is this
+product (Villaflor Loyola's formula, checked with Singular in `ci6_supports.py`), and that a CI
+with persistent support deforms over the component (Kloosterman, Thm 4.14), i.e. that covered
+classes are algebraic on every smooth member.
+
+Note: `ci6_cover_10009.txt` and paper4 give 2134645; that file predates the HH block.  The
+current `ci6_cover.py` gives the same per-component counts as Lean (the 720 extra classes sit
+on 5 components, 144 each, all from HH + pair designs); the 34 full components are unchanged.
+
+The remaining criteria (QB, QS, J3, JF, PFT, LV/KN/CU/DC/FC, FH, FP, JW, CR) are not formalised.
 
 ## Build
 

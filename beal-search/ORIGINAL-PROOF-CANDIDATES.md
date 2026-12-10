@@ -3226,3 +3226,63 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ### AR99-RUN-01 — certified numerical consequence of AR98/95
 
 GitHub Actions run 48492059520, job 148965089865, completed SUCCESS. Actual GP output PROVISIONAL_CYC [] and CLASS_GROUP_QUOTIENT_CERTIFIED 1, expected discriminant verified. Hence Cl(F+)=0 unconditionally; by AR97/98 Cl(F0)[11]=0, 1<=rank J(E)<=7, and AR95 gives #T(Q)<=1936, subject to correctness of the preceding proofs. No exact rank or rational point classification, and prior conditional Beal reduction/nonrational forms remain open. See AR99-RUN-01.md and ar99-class15-certified.log.
+
+
+## Candidate AR100 — Shared logarithm-space jet budget across split-prime disks
+
+**Status: PRIORITY UNRESOLVED; CERTIFIED FINITE PREFIX-JET TEST AND GLOBAL UPPER BOUND, NO CLASSIFICATION.** At 67 the 242 disks form 22 rows of 11 branches. For each of two normalized row templates all 43758 prefix-jet collections of length eight have rank eight over F67 (87516 total). If ell<=7 is the common simultaneous logarithm span dimension, the sum of initial derivative jets lying in its reduction is <=ell per row. Strassmann bounds each disk by one plus its initial jet length, giving #T(Q)<=242+22ell<=396 by AR99; at least 88 disks have bound one, identities not determined. No actual annihilator, exact rank or Beal family closure. Classical tools credited; novelty not established. See PROOF-AR100.md.
+
+
+## Candidate AR101 — Exact nonrational orbit exclusion at 1350 and simultaneous local descent
+
+**Status: PRIORITY UNRESOLVED; CONDITIONAL EVEN-B BRANCH EXCLUDED.** Actual PARI CI run 48493728086/job 148970716001 enumerates all 26 dimensions at level 1350 (22 rational and two quadratic orbits), with no survivor for j=4 or10. Conditional on previous descent/level lowering, the entire even-B branch is excluded. Level10800 was still running when recorded. At 98473 all three Jacobian reductions have cyclic phi-primary length three and first evaluation zero; twelve exact second invariants for four admissible t values give constant triples 10,4,8,7, compatible with the explicit abelian unit. No classification or additional family exclusion from this local test. Classical tools credited; novelty not established. See AR101-RUN-01.md.
+
+
+## Candidate AR102 — Explicit third-layer line and incompatibility of equal second classes
+
+**Status: PRIORITY UNRESOLVED; EXACT AMBIENT THIRD-LAYER BASIS AND PAIRWISE NECESSARY CONDITION.** The AR98 unit projected to weight eight and transformed by the ratio of cubic conjugates has logs (4,4,3) at 98473; it spans the one-dimensional minus weight-eight virtual-unit space by AR99. Absolute second invariants at five t residues are 9,8,2,6,5 in all three embeddings. Exact 165 Cantor shifts PASS. Each of the five regular 121-branch fibers partitions into eleven cosets; distinct cosets cannot contain rational points of equal global second descent class. At t=-2 mod p, 110 branches require a nonzero global second class in the localization kernel, not yet proved impossible. No unconditional individual disk exclusion or family closure. See PROOF-AR102.md.
+
+
+## Candidate AR103 — Sufficient odd-weight witness criterion, search inconclusive
+
+**Status: NO NEW UNCONDITIONAL EXCLUSION.** A nonzero sum-zero weight-nine local vector is necessarily independent of the abelian vector (7,7,7); an exact global witness would make localization injective and exclude 110 branches over -2 mod 98473. The 30 split roots of the product primitive-element polynomial and all 120 nonzero sum-zero triples were verified exactly. Two GP runs failed, with inconsistent denominator diagnostics in the second, and incomplete local LLL/HNF searches gave no witness. The sufficient criterion is not a unit-existence proof. No novelty assertion. See AR103-RUN-01.md.
+
+
+## Candidate AR104 — Injective second-layer localization and explicit residue exclusions
+
+**Status: PRIORITY UNRESOLVED; EXACT UNIT CERTIFICATE AND 110 SPECIFIC DISKS EXCLUDED UNDER THE PRECEDING PROOFS.** Completed CI run 48498842222/job 148987802431: 14 integral units independently certified, five nonzero standard weight-nine witnesses. Witness 10 has exact monic integral characteristic polynomial of degree30 and constant term1, projected logs (2,6,3), conjugate ratio logs (3,1,7), independent of (7,7,7) by determinant8 mod11. Ambient weight-nine dimension2 by AR99 implies injective localization. AR102 then excludes 110 of 121 regular branches over t=-2 mod98473; remaining U triples are (z^a,z^a,z^-2a). For each of four other sample fibers at most eleven branches can contain rational points (unknown labels). Local Python independently rechecked witness, third line, three orders, P second invariant and 33 shifts. No global point count improvement or Beal family closure; scientific novelty not established. See AR104-RUN-01.md and ar104-witness.json.
+
+
+## Candidate AR105 — Complete regular-fiber census and shared third-invariant labels
+
+**Status: PRIORITY UNRESOLVED; EXACT FINITE SIEVE UNDER PRECEDING DESCENT PROOFS.** At p=98473, 806 regular fibers (including infinity), 3 singular, 97559 projective disks. 806 exact Cantor projections give constant second triples in every regular fiber. Injectivity from AR104 and the third line from AR102 imply one shared quotient label per second class across all t. Exact aggregation of 97526 regular branches gives at most 9592 occupied regular disks, plus all 33 singular, i.e. at most 9625 occupied disks. Known label (2,9) fixes 78 fibers and excludes 8580 individually specified disks (8470 new). Independent common-scalar census and exact Jacobi-sum order checks PASS. Not a rational point count; AR100 bound 396 unchanged. Fourth layer not accessible at this length-three prime; no family closure. See PROOF-AR105.md.
+
+
+## Candidate AR106 — Length-five prime and fourth-layer quadratic obstruction
+
+**Status: PRIORITY UNRESOLVED; EXACT FINITE SIEVE UNDER PRECEDING PROOFS.** At p=980893 all three local orders equal 11^5*5651176414485110745729439. Explicit certified units give injective localization of weights 9,8,7,6. At t=-2, 33 exact Cantor shifts yield third vector -2(a1,a2,a3), forcing (k,-k,0). Fourth-coordinate pairing modulo its ambient plane gives F(k)=6k²+8k. On M2 this pairing factors linearly through the global third class, so F(k)=d*k for one common unknown slope d, proving at most two occupied branches among 121 (110 individually identified exclusions). Coupling to the old prime forces k=4b and at most two occupied pairs over t=-2 at both primes. No fifth-layer exclusion or full point classification; global 396 bound unchanged. Equivalent exact JS computations executed, standalone combined verifier not run. See PROOF-AR106.md.
+
+
+## Candidate AR107 — Joint fifth-layer map constraint on the full zero-second locus
+
+**Status: PRIORITY UNRESOLVED; EXACT FINITE SIEVE UNDER PRECEDING PROOFS.** At p=980893 the 8180 regular fibers have constant second vectors, with 696 in the known P class S=2. Of 84216 disks there, 7656 satisfy the third line. The common fourth relation is n=d*k. The fifth quotient y vanishes on M4; the kernel of (k,u1,u2) on M2 lies in M4 by injectivity of third and fourth localizations. Thus y is one common linear map F11^3->F11^2 on this locus. Exact maximization over all 19487171 choices of d and maps yields at most 25 occupied disks. Third line identifies 76560 impossible disks, fourth k=0,n!=0 another 627. Other exclusions collective; no actual maps or point classification. Equivalent exact JS computations and audit executed PASS; standalone Node not run. Global point bound 396 unchanged. Classical tools credited; novelty not established. See PROOF-AR107.md.
+
+
+## Candidate AR108 — Shared descent maps and a full-census spread bound
+
+**Status: PRIORITY UNRESOLVED; EXACT FINITE UPPER BOUND UNDER PRECEDING PROOFS.** At p=980893 all regular branch differences have second vector (s,s,s) and third sum 2s; the global filtration and injective localizations force common maps v3=beta*s, n=d*k+e*s, y=L(s,k,u1,u2). Exact Node.js census and third/fourth counts give regular caps 90882 and 8454. Partition nonzero-second inputs via lambda=(u1+i*u2)/(s+i*k) in F121, and sum exact per-subspace linear-map maxima as a relaxation. All 1331 triples and 1205305684 counter updates evaluated in C++, adding independently replayed AR107 per-d caps. Regular cap 655, plus all 33 exceptional disks: at most 688 occupied out of 989813. Not an actual list or global point count; 396 point bound unchanged. Standalone arithmetic PASS; no full family closure or scientific priority certification. See PROOF-AR108.md.
+
+
+## Candidate AR109 — Signed Frey trace filter coupled to higher descent
+
+**Status: PRIORITY UNRESOLVED; CONDITIONAL RATIONAL RESIDUAL BRANCH ONLY.** At 98473 exact signed Frobenius trace tests retain 162/806 regular parameters, with all regular absolute second class 0 excluded. Common third-label fit gives 1782 regular occupied disks plus 33 singular. At 980893, known second class retains 123/696 fibers and 1353 third-compatible rows; exact joint fifth fit gives cap12 (per-slope caps 12,10,10,9,10,10,9,10,10,10,11). Replacing AR108's additive cap uniformly improves its branch-specific bound by at least 11 to 677, without claiming an exact full spread maximum. Cross-prime absolute second classes satisfy S0=9+8(S-2) including singular reductions, so S=5 forces 98473|B. No new unconditional exclusion, no full point classification; unrestricted trace-curve bounds unchanged. Exact equivalent JS checks executed, standalone Node not run. See PROOF-AR109.md.
+
+
+## Candidate AR110 — Full Frey filtering of the fifth-layer spread certificate
+
+**Status: PRIORITY UNRESOLVED; CONDITIONAL RATIONAL RESIDUAL BRANCH ONLY.** All 8180 regular traces at 980893 computed directly and matched the 1364 orbit-representative replay. Correct signed residues {5,6} exclude all 33 singular disks (signed multiplicative residues {2,9}); AR109 text corrected. 1308 regular fibers pass, giving 158268 disks, then third cap 14707 and fourth cap 1407. Exact known-class replay of 19487171 map pairs agrees with AR109 cap vector. Recomputed all 1331 spread relaxation parameters and 190845435 counter updates give regular/all cap 338. No actual global maps, full classification, completed family exclusion, or unconditional point count improvement. Node and C++ runs actually completed. See PROOF-AR110.md and ar110-result.json.
+
+
+## Candidate AR111 — Global scalar consistency on the complete spread
+
+**Status: PRIORITY UNRESOLVED; CONDITIONAL RATIONAL RESIDUAL BRANCH ONLY.** Extend the AR110 partition to all 122 planes including the vertical plane and all s=0 rows. For each output direction rho, maximize the sum of local two-output fit tables conditioned on restrictions of one common global scalar form g=rho L. The explicit four-coefficient restriction formula couples all pieces; min over output directions remains a valid bound for every common L. Exact computation over 1331 parameter triples gives two-direction cap152 and 12-direction cap146 (previous338). The two maximizing cases and previous two-direction maximizer independently replayed by direct local tables in Node. C++ and Node actually executed PASS. This is a collective occupied-disk upper bound only, not the exact common-map maximum or point count; no family closure. See PROOF-AR111.md and ar111-result.json.

@@ -1,0 +1,4 @@
+\\ p-th power Hilbert symbol at primes over p via product formula; requires zeta_p in L. Pw = vector of primes over p; ZL = zeta_p in L.
+tamesym(a,b,P)= my(al=nfeltval(L,a,P), be=nfeltval(L,b,P), c, mp, q, h, z, zz1); if(al==0&&be==0, return(0)); c=nfeltdiv(L, nfeltmul(L, (-1)^(al*be), nfeltpow(L,a,be)), nfeltpow(L,b,al)); mp=nfmodprinit(L,P); q=P.p^P.f; h=nfmodpr(L,c,mp)^((q-1)/pp); z=nfmodpr(L,ZL,mp); for(j=0,pp-1, if(z^j==h, return(j))); error("tame");
+locrep(a,i,Nw)= my(k=nfeltval(L,a,Pw[i]), M=matrix(#Pw,2), Y=vector(#Pw)); for(j=1,#Pw, M[j,1]=Pw[j]; M[j,2]=if(j==i,Nw+k,Nw); Y[j]=if(j==i,a,1)); nfbasistoalg(L,idealchinese(L,M,Y));
+hilb(a,b,i,Nw)= my(A=locrep(a,i,Nw), B=locrep(b,i,Nw), FA=idealfactor(L,A), FB=idealfactor(L,B), S=0, Ps=List()); for(j=1,#FA[,1], listput(Ps,FA[j,1])); for(j=1,#FB[,1], listput(Ps,FB[j,1])); Ps=Set(Vec(Ps)); for(j=1,#Ps, if(Ps[j].p!=pp, S+=tamesym(A,B,Ps[j]))); Mod(-S,pp);

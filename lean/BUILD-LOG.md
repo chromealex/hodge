@@ -64,3 +64,20 @@ info: Atlas/Sextic.lean:448:0: 'Sextic.sextic_count' depends on axioms: [propext
  Sextic.sizes._native.native_decide.ax_1_1]
 info: Atlas/Sextic.lean:449:0: 'Sextic.persistent_iff' depends on axioms: [propext,
 ```
+
+## Sextic CI cover (2026-12-10)
+
+`lake build Atlas.SexticCI`: success in 12 min 46 s (cloud, one core; `Atlas.Sextic` replayed), no `sorry`.
+Certificates: `tools/gen_sextic_ci.py /path/to/main-checkout` (~10 min, 4 processes), 100525 designs.
+```
+info: Atlas/SexticCI.lean:181:0: 'Sextic.sextic_ci_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sextic.all_ci._native.native_decide.ax_1_1,
+ Sextic.all_valid._native.native_decide.ax_1_1,
+ Sextic.ci_sizes._native.native_decide.ax_1_1,
+ Sextic.decA_encV_all._native.native_decide.ax_1_1,
+ Sextic.encV_lt_all._native.native_decide.ax_1_1,
+ Sextic.midChars_ok._native.native_decide.ax_1_1,
+ Sextic.sizes._native.native_decide.ax_1_1]
+```
