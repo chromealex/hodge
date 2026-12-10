@@ -1,0 +1,164 @@
+{
+  "status": "PASS",
+  "p": 980893,
+  "targetTrace": -1150,
+  "targetResidues": [
+    5,
+    6
+  ],
+  "multiplicativeResidues": [
+    2,
+    9
+  ],
+  "regular": 8180,
+  "regularPassing": 1308,
+  "passingByS": [
+    114,
+    117,
+    123,
+    135,
+    102,
+    120,
+    120,
+    102,
+    135,
+    123,
+    117
+  ],
+  "orbitRepresentatives": 1364,
+  "directTraceChecks": 8180,
+  "directMatches": true,
+  "singularExcluded": 33,
+  "afterTrace": 158268,
+  "thirdCap": 14707,
+  "fourthCap": 1407,
+  "knownRows": 1353,
+  "knownChecks": 19487171,
+  "knownCaps": [
+    12,
+    10,
+    10,
+    9,
+    10,
+    10,
+    9,
+    10,
+    10,
+    10,
+    11
+  ],
+  "spreadByBeta": [
+    {
+      "beta": 0,
+      "rows": 13233,
+      "cap": 338,
+      "d": 6,
+      "e": 9,
+      "nonzeroSecondCap": 329,
+      "tested": 145563
+    },
+    {
+      "beta": 1,
+      "rows": 13354,
+      "cap": 329,
+      "d": 1,
+      "e": 7,
+      "nonzeroSecondCap": 319,
+      "tested": 146894
+    },
+    {
+      "beta": 2,
+      "rows": 13233,
+      "cap": 336,
+      "d": 4,
+      "e": 8,
+      "nonzeroSecondCap": 326,
+      "tested": 145563
+    },
+    {
+      "beta": 3,
+      "rows": 12749,
+      "cap": 329,
+      "d": 1,
+      "e": 6,
+      "nonzeroSecondCap": 319,
+      "tested": 140239
+    },
+    {
+      "beta": 4,
+      "rows": 13233,
+      "cap": 330,
+      "d": 7,
+      "e": 2,
+      "nonzeroSecondCap": 320,
+      "tested": 145563
+    },
+    {
+      "beta": 5,
+      "rows": 13354,
+      "cap": 334,
+      "d": 0,
+      "e": 8,
+      "nonzeroSecondCap": 322,
+      "tested": 146894
+    },
+    {
+      "beta": 6,
+      "rows": 13233,
+      "cap": 334,
+      "d": 0,
+      "e": 1,
+      "nonzeroSecondCap": 322,
+      "tested": 145563
+    },
+    {
+      "beta": 7,
+      "rows": 12870,
+      "cap": 334,
+      "d": 5,
+      "e": 4,
+      "nonzeroSecondCap": 324,
+      "tested": 141570
+    },
+    {
+      "beta": 8,
+      "rows": 12628,
+      "cap": 326,
+      "d": 0,
+      "e": 9,
+      "nonzeroSecondCap": 314,
+      "tested": 138908
+    },
+    {
+      "beta": 9,
+      "rows": 12628,
+      "cap": 324,
+      "d": 5,
+      "e": 10,
+      "nonzeroSecondCap": 314,
+      "tested": 138908
+    },
+    {
+      "beta": 10,
+      "rows": 12870,
+      "cap": 331,
+      "d": 5,
+      "e": 5,
+      "nonzeroSecondCap": 321,
+      "tested": 141570
+    }
+  ],
+  "spread": {
+    "regularCap": 338,
+    "allDiskCap": 338,
+    "maximizer": [
+      0,
+      6,
+      9
+    ],
+    "combinations": 1331,
+    "rowTests": 1577235,
+    "updates": 190845435
+  },
+  "unrestrictedPointBound": 396
+}
