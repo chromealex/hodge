@@ -3370,3 +3370,6 @@ Classical class field theory and linear algebra; no novelty claim. If verified u
 
 ## AR125 — Class-independent local image completeness
 Classical principal ideal extension and class-field/Kummer theory: ordinary unramified characters split at 2, and their S Frobenius vectors satisfy a0+a1+a2=b0=b2=0 (each expression zero). The full bad-place localization kernel is dual to Cl(O_L[S^-1])/2, so its rank is 23 regardless of c_S; local Selmer quotient dimension 23-R_true. Profile rank 23 certifies completeness without class certification; T rank 22 implies the known P local line. This does not certify global rank one; no numerical improvement or full family closure. Exact JS checks pass; GP driver prepared. Related arXiv:2308.08663, abstract-level audit only; priority unresolved, no novelty claim. See PROOF-AR125.md.
+
+## AR126 — Simultaneous Kummer parameter filter
+Conditional on AR125 local P line, every rational trace point has the P profile at 3 and both dyadic primes. Exact exhaustive mod4 tables show t=2 mod4, eliminating chart s=2 via v2(Z)=1 incompatible with Z=5^k c^r; chart s=1 forces v2(A)=1. No global local-line certificate, no unconditional exclusion, rank and caps unchanged. Classical local squareclass arithmetic (Bruin–Stoll); specialization priority unresolved. See PROOF-AR126.md.
