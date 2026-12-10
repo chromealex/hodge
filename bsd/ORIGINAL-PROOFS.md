@@ -7024,3 +7024,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-40 — common rational height sequence
 
 **Status:** exact real and ordinary p-adic height approximations from u_m=-a_m/b_m for weighted coordinates of multiples; via Kronecker density constructed a single sequence of rational triples with simultaneous real convergence O(m^-2) and all-good-ordinary-p error valuation >=2v_p(m)+4 for unnormalized height. Polarization yields corresponding regulator limits, not equality of L-function quotients. Exact p=5 replay at six depths, 18 height and six direct coordinate checks PASS. Classical inputs; specialized simultaneous deduction priority unverified. No new Sha closure or BSD proof. [Proof and handoff](theory-string-40-common-height-sequence.md).
+
+
+---
+
+## BSD-STRING-41 — positive homogeneous height approximants
+
+**Status:** removed real density/subsequence condition using Z=a^4+(2A/3)a²d^4+A²d^8, positive and uniformly comparable with max(|a|,d²)^4. CM sigma/t=1+(5A/12)t^4 mod t^8 yields p-adic height error valuation >=6v_p(m)+8, simultaneous explicit m=12k! sequence. Proved arbitrary-order positive completion with error >=(4r-2)v_p(m)+4r-v_p(2r). Exact 36 point/depth comparisons at 5,13,61 PASS, 7/13/19/25 normalized digits and full prior-depth consistency. Classical height/sigma inputs; specialized deductions novelty unverified. No new Sha closure or quotient comparison. [Proof and handoff](theory-string-41-positive-height.md).
