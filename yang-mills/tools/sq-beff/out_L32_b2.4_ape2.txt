@@ -1,0 +1,4 @@
+L=32 beta=2.400 level=0 b=1 plaq=0.62998 beta_eff=2.4000 (+-0.0002)
+L=32 beta=2.400 level=1 b=2 plaq=0.63013 beta_eff=2.9413 (+-0.0011)
+L=32 beta=2.400 level=2 b=4 plaq=0.43990 beta_eff=2.0231 (+-0.0038)
+L=32 beta=2.400 level=3 b=8 plaq=0.14289 beta_eff=0.6052 (+-0.0091)
