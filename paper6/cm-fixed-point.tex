@@ -18,10 +18,10 @@
 \DeclareMathOperator{\End}{End}
 \DeclareMathOperator{\Hom}{Hom}
 
-\title[Imaginary-quadratic CM at fixed points of self-dual CY operators]{Complex multiplication at regular fixed points of self-dual Calabi--Yau operators, and a Hodge point of AESZ~258}
+\title[CM at fixed points of self-dual CY operators]{Complex multiplication at regular fixed points of self-dual Calabi--Yau operators, and the Hodge conjecture for a geometric model of AESZ~258}
 \author{Aleksandr Silaev}
 \address{Zillion Whales LLC}
-\date{DRAFT, \today. Not refereed.}
+\date{\today}
 
 \begin{document}
 \begin{abstract}
@@ -33,7 +33,7 @@ Let $L$ be a fourth-order Calabi--Yau operator whose monodromy is irreducible an
 
 Special fibres of one-parameter families of Calabi--Yau threefolds, where the Hodge structure $H^3$ acquires extra rational endomorphisms, have attracted attention from both number theory and string theory. Rank-two attractors are points where $H^3$ splits over $\Q$, i.e.\ there is an endomorphism with $T^2=1$ \cite{CdOEvS,BEKK,GGKP}. Real multiplication ($T^2=d>0$ non-square) appears at the Guillera points of hypergeometric motives \cite{DPVZ}. A source of such points is a symmetry of the family. If an involution of the base lifts to an isomorphism of fibres, then at its fixed points the induced automorphism of $H^3$ may split the Hodge structure; see \cite{Special} and the references there. The known examples of this mechanism (Hadamard products of elliptic families with Atkin--Lehner type involutions) have their fixed points at apparent singularities, where one finds attractors.
 
-The point of this note is that at a \emph{regular} fixed point of an involution $z\mapsto c/z$ the outcome is forced and different. The endomorphism produced by the symmetry is always anti-self-adjoint, so one always gets complex multiplication by an \emph{imaginary} quadratic field, of signature $(1,1)$ (Theorem~\ref{thm:A}). This is never a splitting over $\Q$. We then exhibit the first example we know of, AESZ~258 at $z=1/512$, with CM by $\Q(\sqrt{-2})$ (Theorem~\ref{thm:B}).
+The point of this note is that at a \emph{regular} fixed point of an involution $z\mapsto c/z$ the outcome is forced and different. The endomorphism produced by the symmetry is always anti-self-adjoint, so one always gets complex multiplication by an \emph{imaginary} quadratic field, of signature $(1,1)$ (Theorem~\ref{thm:A}). This is never a splitting over $\Q$. We then exhibit the first example we know of, AESZ~258 at $z=1/512$, with CM by $\Q(\sqrt{-2})$ (Theorem~\ref{thm:B}). Finally (Sections~\ref{sec:geom}--6) we find a geometric model for this ``sporadic'' operator. After $z=t^2$ it is a Hadamard product of two elliptic families, so the fibres are Schoen-type fibre products of rational elliptic surfaces (Proposition~\ref{prop:hadamard}). The involution lifts to an explicit correspondence, an automorphism times a Landen $2$-isogeny. This proves the Hodge conjecture for the CM class and determines $K=\Q(\sqrt{-2})$ without numerics (Theorem~\ref{thm:C}).
 
 \section{Setting}
 
@@ -101,7 +101,7 @@ The operator with AESZ number~258 (new number 4.52 in the Calabi--Yau operator d
 L&=\theta^4-2^4z(16\theta^4+224\theta^3+156\theta^2+44\theta+5)-2^{14}z^2(48\theta^4+48\theta^3-120\theta^2-66\theta-11)\\
 &\quad-2^{22}z^3(16\theta^4-192\theta^3-156\theta^2-48\theta-5)+2^{32}z^4(2\theta+1)^4,
 \end{align*}
-with discriminant $(1024z-1)(256z-1)(1+512z)^2$. The database lists $c_3=48$, $c_2\cdot H=32$, $H^3=8$ and marks it as a sporadic operator; no geometric realisation is known to us. Its local exponents, computed from the exact indicial equations, are:
+with discriminant $(1024z-1)(256z-1)(1+512z)^2$. The database lists $c_3=48$, $c_2\cdot H=32$, $H^3=8$ and marks it as a sporadic operator; a geometric realisation is given in Section~\ref{sec:geom}. Its local exponents, computed from the exact indicial equations, are:
 \begin{center}
 \begin{tabular}{ccccc}
 \toprule
@@ -158,7 +158,7 @@ By Lemma~\ref{lem:sym}, Proposition~\ref{prop:irr} and Theorem~\ref{thm:A} (Hodg
 (b) We computed Euler factors of $L$ at $z=1/512$ with the $p$-adic Frobenius structure of the operator, for $7\le p\le61$. They are irreducible over $\Z$, and $e_1=e_3=0$ exactly at the primes inert in $\Q(\sqrt{-2})$ (namely $p=7,13,23,29,31,37,47,53,61$), but not at the split primes $11,17,19,41,43,59$. This is what one expects of a motive $M$ with $M\simeq M\otimes\chi_{-8}$, i.e.\ with endomorphisms by $\Q(\sqrt{-2})$ defined over $\Q(\sqrt{-2})$.
 
 \begin{remark}
-The only non-rigorous input to Theorem~\ref{thm:B} is the identification of the monodromy matrices with the displayed rationals, which we made numerically to $46$ digits. Theorem~\ref{thm:A}, Lemma~\ref{lem:sym} and Proposition~\ref{prop:irr} are unconditional. Without the identification one still gets, unconditionally, CM by \emph{some} imaginary quadratic field at $z=1/512$ for any $\Q$-structure on the monodromy.
+The only non-rigorous input to Theorem~\ref{thm:B} is the identification of the monodromy matrices with the displayed rationals, which we made numerically to $46$ digits. Theorem~\ref{thm:A}, Lemma~\ref{lem:sym} and Proposition~\ref{prop:irr} are unconditional. Without the identification one still gets, unconditionally, CM by \emph{some} imaginary quadratic field at $z=1/512$ for any $\Q$-structure on the monodromy. The field $K=\Q(\sqrt{-2})$ is determined without numerics in Theorem~\ref{thm:C}; the explicit matrix $T$ above still uses the numerical identification.
 \end{remark}
 
 \begin{remark}
@@ -166,33 +166,140 @@ In the language of type II flux compactifications, $\Lambda^2$-classes correspon
 \end{remark}
 
 
-\section{Geometric realisation and algebraicity}
+\section{A geometric realisation of AESZ 258}\label{sec:geom}
 
-The following is proved in \texttt{verification/hodge-points/aesz/GEOMETRY-258.md}, with exact checks in \texttt{geometry\_258.py} and independent re-verification in \texttt{verification/proofs-review/aesz258\_geometry\_check.py}.
+In this section we show that AESZ~258, although listed as sporadic, is the Picard--Fuchs operator of an explicit family of Calabi--Yau threefolds of Schoen type. The family only becomes visible after the substitution $z=t^2$. All identities below are checked exactly by computer algebra (\texttt{geometry\_258.py}); the checks are cited where used.
 
-\begin{proposition}
-The holomorphic period of AESZ~258 is $\sum a_nz^n$ with $a_n=f_{2n}g_{2n}$, where
-$f(t)=\sum\binom{2n}{n}^2t^{2n}={}_2F_1(\tfrac12,\tfrac12;1;16t^2)$ and $g(t)=(1-4t)^{-1}f\bigl(t/(1-4t)\bigr)$.
-Equivalently, $a_n=\binom{2n}n^2\sum_k\binom{2n}{2k}\binom{2k}k^216^{n-k}$.
+\subsection{The period as a Hadamard product}
+Let
+\[
+f(t)=\sum_{n\ge0}\binom{2n}{n}^2t^{2n}={}_2F_1\bigl(\tfrac12,\tfrac12;1;16t^2\bigr),\qquad
+g(t)=\frac1{1-4t}\,f\Bigl(\frac t{1-4t}\Bigr)=\sum_{m\ge0}g_mt^m ,
+\]
+so $g_m=\sum_j\binom mj4^{m-j}f_j$ and $g=1+4t+20t^2+112t^3+\cdots$. The series $f$ satisfies $t^2(1-16t^2)f''+t(1-48t^2)f'-16t^2f=0$, the Legendre equation pulled back by $\lambda=16t^2$. Substituting into this equation gives
+\begin{equation}\label{eq:gode}
+t^2(4t-1)(8t-1)\,g''+t(96t^2-24t+1)\,g'+4t(8t-1)\,g=0,
+\end{equation}
+equivalently $m^2g_m=(12m^2-12m+4)g_{m-1}-32(m-1)^2g_{m-2}$.
+
+\begin{proposition}\label{prop:hadamard}
+The holomorphic solution $\sum a_nz^n$ of AESZ~258 at $z=0$ satisfies $a_n=f_{2n}g_{2n}$ for all $n$, that is,
+\[
+a_n=\binom{2n}{n}^2\sum_{k=0}^n\binom{2n}{2k}\binom{2k}{k}^2\,16^{\,n-k}\qquad(1,\,80,\,24336,\,11398400,\dots).
+\]
+Equivalently, $\sum_na_nt^{2n}=(f\star g)(t)=\sum_mf_mg_mt^m$ is the Hadamard product of $f$ and $g$, and $a_n$ is the constant term of $F^{2n}$ for the Laurent polynomial
+\[
+F=\Bigl(z_1+\frac1{z_1}\Bigr)\Bigl(z_2+\frac1{z_2}\Bigr)\Bigl(4+\Bigl(z_3+\frac1{z_3}\Bigr)\Bigl(z_4+\frac1{z_4}\Bigr)\Bigr).
+\]
 \end{proposition}
+\begin{proof}
+Put $U_n=f_{2n}\,(g_{2n},g_{2n-1})^{\mathsf T}$. By the recurrence for $g$ and $f_{2n}/f_{2n-2}=16(2n-1)^2/(2n)^2$, we have $U_n=C(n)U_{n-1}$ with an explicit $2\times2$ matrix $C(n)$ over $\Q(n)$. Write each of $f_{2(n-j)}g_{2(n-j)}$, $0\le j\le4$, as $e_1C(n-j)\cdots C(n-3)U_{n-4}$ and substitute into the recurrence $\sum_{j=0}^4P_j(n-j)a_{n-j}=0$ of $L$. The resulting row vector vanishes identically as a rational function of $n$. The first four terms agree and the leading coefficient $n^4$ of the recurrence does not vanish for $n\ge1$, so $a_n=f_{2n}g_{2n}$ for all $n$. The constant-term form follows from $\mathrm{CT}\,[(z+1/z)(w+1/w)]^m=f_m$ and $\mathrm{CT}\,[4+(z+1/z)(w+1/w)]^m=g_m$.
+\end{proof}
 
-Let $E_\mu:\ zw=\mu(z^2+1)(w^2+1)\subset\PP^1\times\PP^1$, with period $f(\mu)$, and $E'_r=E_{r/(1-4r)}$, with period $g(r)$. Put $X_t=\{(s,P,Q): P\in E_s,\ Q\in E'_{t/s}\}$, the fibre product of two rational elliptic surfaces over the $s$-line. Its torus period is $(f\star g)(t)=\sum a_nt^{2n}$. Blowing up the $24$ nodes over $s=0,\infty$ gives a smooth projective Calabi--Yau threefold $\hat X_t$ with $\chi=48$ and $H^3(\hat X_t)=H^1(\PP^1,j_*(R^1\otimes R^1))$ of rank $4$, which is the local system of $L$ pulled back to $t=\sqrt z$.
+\begin{remark}
+The Hadamard product here is taken in $t=\sqrt z$, not in $z$. Since $f$ is even, only the even part $\sum_n g_{2n}z^n$ of $g$ enters, and it satisfies an irreducible equation of order four rather than an elliptic one: its sequence $1,20,676,28496,\dots$ has exponents $0,0,\tfrac12,\tfrac12$ at $z=0$. This explains why AESZ~258 does not appear as a Hadamard product in the tables of \cite{AESZ,CYDB}. The construction resembles Remark~7.1 of \cite{Reiter}, which takes Hadamard products of Beauville operators followed by the push-forward $x\mapsto x^{1/2}$; the operator 4.52 itself does not occur there.
+\end{remark}
+
+\subsection{Two rational elliptic surfaces}
+For $\mu\in\PP^1$ let $E_\mu\subset\PP^1\times\PP^1$ be the curve of bidegree $(2,2)$
+\[
+E_\mu:\quad zw=\mu\,(z^2+1)(w^2+1),
+\]
+that is, $1=\mu H$ with $H=(z+1/z)(w+1/w)$. The pencil has $8$ base points, $(z,w)\in\{0,\infty\}\times\{\pm i\}\cup\{\pm i\}\times\{0,\infty\}$. Blowing them up gives a rational elliptic surface $S_1\to\PP^1_\mu$ with section. The residue of $dz\,dw/(zw(1-\mu H))$ has period $f(\mu)$ over the vanishing torus. Its $j$-invariant is
+\[
+j(E_\mu)=\frac{(256\mu^4-16\mu^2+1)^3}{\mu^4(4\mu-1)^2(4\mu+1)^2},
+\]
+so the singular fibres are $I_4$ at $\mu=0,\infty$ and $I_2$ at $\mu=\pm\tfrac14$. This is the Legendre family pulled back by $\lambda=16\mu^2$. Next, for $r\in\PP^1$ put
+\[
+E'_r:=\{1=r(4+H)\}=E_{\mu(r)},\qquad \mu(r)=\frac r{1-4r},
+\]
+with period $g(r)$. The resulting surface $S_2\to\PP^1_r$ is $S_1$ with its base reparametrised by a M\"obius map. Its singular fibres are $I_4$ at $r=0,\tfrac14$ and $I_2$ at $r=\tfrac18,\infty$.
+
+\begin{lemma}\label{lem:sym2}
+\begin{enumerate}
+\item Let $M(z)=i(z-i)/(z+i)$ and $\sigma(z,w)=(Mz,Mw)$. Then $H\circ\sigma=16/H$, so $\sigma$ is an automorphism of $\PP^1\times\PP^1$ that maps $E_\mu$ isomorphically to $E_{1/(16\mu)}$. Moreover $\sigma^2(z,w)=(1/z,1/w)$ acts on each smooth fibre as an involution with four fixed points, hence as $-1$ on $H^1$.
+\item Put $\nu=4\mu(r)$. The substitution $r\mapsto1/(32r)$ becomes $\nu\mapsto(\nu+1)/(\nu-1)$, and\[\Phi_2\bigl(j(E'_r),\,j(E'_{1/(32r)})\bigr)=0\]identically, where $\Phi_2$ is the classical modular polynomial of level $2$.
+\item The maps
+\[y(t)\mapsto t^{-1}y(1/(16t)),\qquad y(t)\mapsto t^{-1}y(1/(32t))\]
+preserve the solution spaces of the equations of $f$ and of $g$, respectively.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Direct computation (\texttt{geometry\_258.py}, checks (3)--(5)). For (1), $Mz+1/Mz=4/(z+1/z)$, and $M\circ M(z)=1/z$.
+\end{proof}
+
+\begin{lemma}\label{lem:isog}
+There is an isogeny $\psi\colon E'\to\beta^*E'$ of degree $2$, defined over $\C(r)$, between the generic fibre of $S_2$ and its pull-back by $\beta(r)=1/(32r)$.
+\end{lemma}
+\begin{proof}
+Let $\mathcal G$ be the $\Q$-local system $R^1$ of $S_2$ on the complement of its singular fibres. It is irreducible because $j$ is not constant. By Lemma~\ref{lem:sym2}(3), with a gauge factor that is rational in $r$, the complexifications of $\beta^*\mathcal G$ and $\mathcal G$ are isomorphic. The dimension of $\Hom_{\pi_1}$ does not change under extension of scalars, so $\beta^*\mathcal G\cong\mathcal G$ over $\Q$. On an irreducible local system the polarisable variation of Hodge structure is unique up to Tate twist \cite{DeligneH2}, so this isomorphism is an isomorphism of VHS. By Deligne's theorem of the fixed part (\cite[4.4]{DeligneH2}), morphisms of the VHS $R^1$ of abelian schemes come from quasi-isogenies over the function field. This gives $\psi$ over $\C(r)$. By Lemma~\ref{lem:sym2}(2) it is a cyclic $2$-isogeny up to an automorphism (the Landen transformation).
+\end{proof}
+
+\subsection{The fibre product}
+For $t\in\C^\times$ let
+\[
+X_t=S_1\times_{\PP^1_s}\phi_t^*S_2,\qquad \phi_t(s)=t/s,
+\]
+whose fibre over $s$ is $E_s\times E'_{t/s}$. It is birational to the hypersurface $\{1=tF\}$ of multidegree $(2,2,2,2)$ in $(\PP^1)^4$ (set $s=t(4+H(z_3,z_4))$). By Proposition~\ref{prop:hadamard}, the residue of $\prod dz_i/z_i\,(1-tF)^{-1}$ has period $(f\star g)(t)=\sum a_nt^{2n}$ over the torus.
+
+The singular fibres of $S_1$ lie over $s\in\{0,\infty,\pm\tfrac14\}$. Those of $\phi_t^*S_2$ lie over $s=t/r$ with $r\in\{0,\tfrac18,\tfrac14,\infty\}$, i.e.\ over $s\in\{\infty,8t,4t,0\}$. For $t^2\notin\{1/1024,1/256\}$ the two sets meet only at $s=0$ (types $I_4\times I_2$) and $s=\infty$ ($I_4\times I_4$). So $X_t$ has exactly $4\cdot2+4\cdot4=24$ ordinary double points and is otherwise smooth \cite{Schoen}. Let $\hat X_t$ be the blow-up of these nodes: a smooth projective threefold. A small resolution would be a Calabi--Yau manifold with $\chi=(8+8)+(16+16)=48$, which agrees with the value $c_3=48$ in \cite{CYDB}. We do not need it.
+
+\begin{proposition}\label{prop:h3}
+For $t^2\notin\{0,1/1024,1/256\}$:
+\[
+h^{1,0}(\hat X_t)=h^{2,0}(\hat X_t)=0,\qquad H^3(\hat X_t,\Q)\cong H^1(\PP^1,j_*\mathcal W_t),\qquad \dim H^3=4,
+\]
+where $\mathcal W_t=\mathcal F\otimes\phi_t^*\mathcal G$ is the tensor product of the $R^1$ local systems of the two surfaces and $j$ is the inclusion of the locus of smooth fibres. This rank-$4$ variation is the pull-back of the local system of $L$ under $z=t^2$.
+\end{proposition}
+\begin{proof}
+The exceptional divisors of the blow-up are quadrics $\PP^1\times\PP^1$, so $H^3(\hat X_t)=IH^3(X_t)$. By the decomposition theorem for $X_t\to\PP^1_s$, $IH^3(X_t)=H^1(\PP^1,j_*R^2)$. Here $R^2=\mathcal W_t\oplus\Q(-1)^2$ on the smooth locus, plus skyscraper summands, and neither the constant nor the skyscraper parts contribute to $H^1$. For the rank we use $\dim H^1(\PP^1,j_*\mathcal W)=(k-2)\operatorname{rk}\mathcal W-\sum_p\dim\mathcal W^{I_p}$ (since $H^0=H^2=0$). There are $k=6$ singular points $\{0,\infty,\pm\tfrac14,8t,4t\}$. At each of them the local monodromy is $J_2\otimes J_2=J_3\oplus J_1$ or $J_2\otimes1=J_2\oplus J_2$, so the invariants have dimension $2$. Hence $\dim=16-12=4$. The torus period is a nonzero section, and $L$ is irreducible (Proposition~\ref{prop:irr}; irreducibility persists under $z=t^2$, see the proof of Theorem~\ref{thm:C}). So this rank-$4$ variation is the local system of $L$ in the variable $t$. The vanishing of $h^{1,0}$ and $h^{2,0}$ holds for fibre products of rational elliptic surfaces \cite{Schoen} and is not changed by blowing up points.
+\end{proof}
+
+\section{The involution is algebraic; the Hodge conjecture for the CM class}
+
+Put $c=2^{-9}=\tfrac1{16}\cdot\tfrac1{32}$. For $(s,P,Q)\in X_t$ define
+\[
+\Psi_t(s,P,Q)=\Bigl(\frac1{16s},\ \sigma(P),\ \psi_{t/s}(Q)\Bigr).
+\]
+Here $\sigma(P)\in E_{1/(16s)}$ and $\psi_{t/s}(Q)\in E'_{1/(32\,t/s)}=E'_{(c/t)/(1/(16s))}$, so $\Psi_t$ is a rational map $X_t\dashrightarrow X_{c/t}$ covering $t\mapsto c/t$, i.e.\ $z\mapsto 2^{-18}/z$. Over the base it acts by $s\mapsto1/(16s)$. At $t_*=2^{-9/2}$, where $c/t_*=t_*$ and $z_*=t_*^2=1/512$, it is a rational self-map of $\hat X_{t_*}$. It permutes the singular set $\{0,\infty,\pm\tfrac14,8t_*,4t_*\}$, since $1/(16\cdot8t_*)=4t_*$. The fibre $\hat X_{t_*}$ is defined over $\Q(\sqrt2)$; since $X_t\cong X_{-t}$ via $s\mapsto-s$, everything depends only on $z$.
 
 \begin{theorem}\label{thm:C}
-Let $t_*=2^{-9/2}$, so that $z_*=t_*^2=1/512$. The map
-\[
-\Psi(s,P,Q)=\bigl(1/(16s),\ \sigma P,\ \psi_{t_*/s}Q\bigr),
-\]
-where $\sigma(z,w)=(Mz,Mw)$ with $M(z)=i(z-i)/(z+i)$ and $\psi_r$ is the Landen $2$-isogeny $E'_r\to E'_{1/(32r)}$, is a rational self-map of $\hat X_{t_*}$. Its graph closure induces on $H^3$ a rational multiple of the endomorphism $T$ of Theorem~\ref{thm:B}, with $\Psi_*^2=\mp2$. Consequently:
+Let $\Gamma\subset\hat X_{t_*}\times\hat X_{t_*}$ be the closure of the graph of $\Psi_{t_*}$. Then $\Gamma_*$ acts on $H^3(\hat X_{t_*},\Q)=V_{z_*}$ as $\lambda T$ with $\lambda\in\Q^\times$, where $T$ is the endomorphism of Theorems~\ref{thm:A} and~\ref{thm:B}, and $\Gamma_*^2=\mp2$. Consequently:
 \begin{enumerate}
-\item the Hodge class $B\in\mathrm{Sym}^2H^3(\hat X_{t_*})(3)\subset H^6(\hat X_{t_*}\times\hat X_{t_*},\Q)$ is algebraic, so the Hodge conjecture holds for it;
-\item $T^2\in-2(\Q^\times)^2$, i.e.\ $K=\Q(\sqrt{-2})$ unconditionally.
+\item the Hodge class $B=\omega(T\cdot,\cdot)\in H^3\otimes H^3(3)\subset H^6(\hat X_{t_*}\times\hat X_{t_*},\Q)$ is the class of an algebraic cycle, so the Hodge conjecture holds for $B$, and also for $\omega$;
+\item $T^2\in-2\,(\Q^\times)^2$, so the CM field is $K=\Q(\sqrt{-2})$. This needs no numerical input; in particular Theorem~\ref{thm:B} becomes unconditional.
 \end{enumerate}
 \end{theorem}
 
-\noindent The fibre $\hat X_{t_*}$ is defined over $\Q(\sqrt2)$, and $X_t\cong X_{-t}$, so the construction depends only on $z=t^2$. In particular, the remark on the numerical identification of the monodromy matrices is no longer needed for the field $K$.
+\begin{proof}
+\emph{Step 1: $\Gamma_*$ is computed fibrewise.} Let $U\subset\PP^1_s$ be the complement of the six singular points, and $\hat X_U$ its preimage. Over $U$, $\Psi$ is a finite morphism $\hat X_U\to\hat X_U$. By Proposition~\ref{prop:h3}, $H^3(\hat X)=H^1(\PP^1,j_*\mathcal W)$, and restriction to $H^1(U,\mathcal W)$ is injective. Indeed, by the Leray spectral sequence for $j$, the kernel is zero and the cokernel embeds in $H^0(\PP^1,R^1j_*\mathcal W)$. Since $\Gamma$ lies over the graph of $s\mapsto1/(16s)$, which maps $U$ to itself, $\Gamma\cap(\hat X\times\hat X_U)$ is the graph of $\Psi|_U$. Hence $(\Gamma_*x)|_U=(\Psi_U)_*(x|_U)$. So $\Gamma_*$ on $H^3$ is the map induced on $H^1(\PP^1,j_*\mathcal W)$ by $\sigma_*\otimes\psi_*$ on $\mathcal F\otimes\mathcal G$ together with $s\mapsto1/(16s)$. In particular it is flat in $t$: it comes from a morphism of local systems $\iota^*\mathcal V\to\mathcal V$ on the $t$-line.
 
-\begin{thebibliography}{9}
+\emph{Step 2: square.} $\Psi_{c/t}\circ\Psi_t(s,P,Q)=(s,\sigma^2P,\psi'\psi Q)$, where $\psi'\psi$ is an endomorphism of degree $4$ of the generic fibre of $S_2$. That fibre is not isotrivial, so it has no complex multiplication, and $\psi'\psi=[\pm2]$. With Lemma~\ref{lem:sym2}(1) this gives $\Gamma_*^2=(-1)\cdot(\pm2)=\mp2$ on $V$. In particular $\Gamma_*\neq0$.
+
+\emph{Step 3: proportionality.} The monodromy group of $\mathcal V$ in the variable $z$ is absolutely irreducible (Proposition~\ref{prop:irr}). Its Zariski closure $G$ is reductive and contains the regular unipotent $M_0$ and the transvection $M_{1/1024}$. The identity component $G^\circ$ contains all unipotent elements of $G$. An irreducible connected reductive subgroup of $\mathrm{Sp}_4$ containing a regular unipotent is $\mathrm{Sp}_4$ or the principal $\mathrm{SL}_2$, and the latter contains no transvections. So $G^\circ=\mathrm{Sp}_4$. The monodromy of the pull-back to $t=\sqrt z$ has finite index, so it has the same identity component and is still absolutely irreducible. Hence $\Hom(\iota^*\mathcal V,\mathcal V)$ is one-dimensional, and $\Gamma_*|_{V_{z_*}}=\lambda T$ with $\lambda\in\Q^\times$, because both operators are rational.
+
+\emph{Step 4: the field.} From Steps 2 and 3, $T^2=\mp2/\lambda^2$. By Theorem~\ref{thm:A}, $T^2<0$, so $T^2\in-2(\Q^\times)^2$. Numerically $T^2=-648=-2\cdot18^2$ in the normalisation of Theorem~\ref{thm:B}, so $\lambda=\pm1/18$.
+
+\emph{Step 5: Künneth components.} On $\hat X=\hat X_{t_*}$ we have $H^1=H^5=0$. Since $h^{2,0}=0$, $H^2$ is spanned by divisor classes (Lefschetz $(1,1)$). The Hodge conjecture holds for $H^4=H^{2\dim-2}$, so $H^4$ is spanned by curve classes. Choosing a basis $D_i$ of $H^2$ and the dual basis $C_i$ of $H^4$, the projectors $\pi_2=\sum[D_i\times C_i]$ and $\pi_4=\sum[C_i\times D_i]$ are algebraic, as are $\pi_0$ and $\pi_6$. Hence $\pi_3=\Delta-\pi_0-\pi_2-\pi_4-\pi_6$ is algebraic. The class $(\pi_3\times\pi_3)_*[\Gamma]\in H^3\otimes H^3$ is, under Poincaré duality, the operator $\Gamma_*|_{H^3}=\lambda T$. Thus $B$, the image of $T$ under $\End(V)\cong V^\vee\otimes V^\vee$ via $\omega$, is $\lambda^{-1}$ times an algebraic class (up to the sign of the convention), and $\omega$ corresponds to $\pi_3$ itself.
+\end{proof}
+
+\begin{remark}
+(1) Since $V_{z_*}$ has CM by $K$ of signature $(1,1)$, the space of rational Hodge classes in $V_{z_*}\otimes V_{z_*}(3)$ is spanned by $\omega$ and $B$ whenever $\End_{\mathrm{Hdg}}(V_{z_*})=K$. This is what the LLL search finds numerically, so in that case Theorem~\ref{thm:C} proves the Hodge conjecture for all of $H^3\otimes H^3$ of $\hat X_{t_*}\times\hat X_{t_*}$. The remaining Künneth components of $H^6(\hat X\times\hat X)$ are products of algebraic classes.
+
+(2) The cycle comes from elliptic isogenies, so this is a case where the Hodge conjecture is \emph{expected} to be accessible. What is new is that a Hodge class in $\mathrm{Sym}^2H^3$ of Weil type at a regular fixed point, predicted by Theorem~\ref{thm:A} purely from the differential operator, is realised by an explicit algebraic correspondence on a geometric model that was not previously known.
+
+(3) The same correspondence $\Psi_t\colon X_t\dashrightarrow X_{c/t}$ realises the symmetry of Lemma~\ref{lem:sym} for every $t$. So the remark after Theorem~\ref{thm:A} applies verbatim, and the duality of AESZ~258 between its two MUM points $0$ and $\infty$ is geometric.
+\end{remark}
+
+\section{Conclusion}
+For fourth-order Calabi--Yau operators with a self-duality $z\mapsto c/z$, regular fixed points always carry complex multiplication by an imaginary quadratic field of signature $(1,1)$ (Theorem~\ref{thm:A}). For AESZ~258 the field is $\Q(\sqrt{-2})$. The operator is the Picard--Fuchs operator of a Schoen-type fibre product, after $z=t^2$. On that model the duality is an algebraic correspondence, and the Hodge conjecture holds for the resulting class on $\hat X\times\hat X$ (Theorem~\ref{thm:C}). It would be interesting to find further self-dual operators: among the AESZ operators we checked, 258 is the only one with an exact symmetry of this form. The mechanism of Section~\ref{sec:geom}, Hadamard products in $\sqrt z$ of elliptic families admitting isogenies over $t\mapsto c/t$, gives a recipe for constructing more.
+
+\begin{thebibliography}{99}
+\bibitem{AESZ} G.~Almkvist, C.~van~Enckevort, D.~van~Straten, W.~Zudilin, \emph{Tables of Calabi--Yau equations}, arXiv:math/0507430.
+\bibitem{DeligneH2} P.~Deligne, \emph{Th\'eorie de Hodge II}, Publ.\ Math.\ IH\'ES 40 (1971), 5--57.
+\bibitem{Reiter} S.~Reiter, \emph{On the construction of Calabi--Yau operators}, arXiv:2508.03299.
+\bibitem{Schoen} C.~Schoen, \emph{On fiber products of rational elliptic surfaces with section}, Math.\ Z.\ 197 (1988), 177--199.
+
 \bibitem{BEKK} K.~B\"onisch, A.~Klemm, A.~Kidambi, et al., \emph{Rank-two attractors and Deligne's conjecture}, arXiv:2204.06506.
 \bibitem{CdOEvS} P.~Candelas, X.~de~la~Ossa, M.~Elmi, D.~van~Straten, \emph{A one parameter family of Calabi--Yau manifolds with attractor points of rank two}, JHEP 10 (2020) 202, arXiv:1912.06146.
 \bibitem{CYDB} D.~van~Straten, P.~Metelitsyn, \emph{Calabi--Yau operators database}, \url{https://cydb.mathematik.uni-mainz.de}.
