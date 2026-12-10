@@ -34,6 +34,19 @@ def arrangement(name):
                 for i in range(3): M[i][p[i]]=pow(W,s[i],P)
                 G.append(M)
         return L,G
+    if name in ('Ceva4','Ceva5','Ceva6'):
+        n=int(name[-1]); g0=next(g for g in range(2,10**4) if all(pow(g,(P-1)//q,P)!=1 for q in [2,3,5]))
+        zeta=pow(g0,(P-1)//n,P)
+        L=[(1,0,0),(0,1,0),(0,0,1)]
+        for k in range(n):
+            w=pow(zeta,k,P); L+= [(1,(-w)%P,0),(0,1,(-w)%P),((-w)%P,0,1)]
+        G=[]
+        for p_ in itertools.permutations(range(3)):
+            for s_ in itertools.product(range(n),repeat=3):
+                M=[[0]*3 for _ in range(3)]
+                for i in range(3): M[i][p_[i]]=pow(zeta,s_[i],P)
+                G.append(M)
+        return L,G
     if name=='Ceva3only':
         L,G=arrangement('Ceva3'); return L[3:],G
     if name=='H3':  # 15 mirror planes of the icosahedral group
