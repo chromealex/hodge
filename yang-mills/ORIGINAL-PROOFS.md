@@ -9058,3 +9058,148 @@ Executed deterministic JS controls with seed 20261210: 180 finite Ising ladder p
 - PHYS-9: averaging a Kotecky–Preiss-small polymer gas (activities |w(X)| <= e^{-tau|X|}) over an independent sign product measure nu_q keeps a KP-small gas (tau -> tau - O(1)), with explicit constants. Standard technique. PROOF REVIEW OPEN.
 - Proposition R-I2(a): Misumi's Theorem 1 (2612.00849; uniform decay of local gauge-invariant observables at rate mu*, any prefactor) persists for e^{-beta S_W^tw} prod_X (1+rho_X), rho bounded, gauge-invariant, centre-symmetric, |rho_X| <= e^{-kappa'|X|}, kappa' > 9 N*^2 (h + log c2 + 8) + 1 + log(animal const). Key point: his Eq. (81) puts all derivatives on the Gaussian density, so non-Gaussian factors need only sup bounds; RG polymers enter as one more label type with no exclusion. Signs via PHYS-7 + PHYS-9. Proved MODULO Misumi's lemmas used as stated. Caveats (A) signed factors, (B) RP of endpoint not needed for PHYS-5, (C) infinite-volume consistency. CANDIDATE / PROOF REVIEW OPEN.
 - R-I2(b) (Sussman RG endpoint in this form, large-field activities) still open.
+
+
+---
+
+# QM-28 — quadratic coarse influence and information-loss budget
+
+Baseline bfb9d7e3db592ef29825e95a5f955e449a51540b, 2026-12-10; mathematical predecessor QM-27 at a0e5668c. Use the actual straight-path decimation of QM-11. Prove a quadratic (rather than linear) bound on the conditional influence of its coarse coordinates, and a square-root-size information-loss estimate for its observable algebra. A positive induced coarse gap is NOT the original Wilson block gap or the physical mass gap.
+
+## 1. Exact marginal mixture and quadratic influence
+
+Retain the geometry and private separated link sets R of QM-11. For any chosen collection of m coarse straight paths with b>=4 fine links per path, their holonomies G_i, conditional on the complement Z of the selected private links, are independent with Haar densities p_i(z,g). We inherit the explicit bound
+    1-eps <= p_i(z,g) <= 1+eps,
+    eps=(D0-1) r^(b-4), D0=32(1+6 beta)^(3/2), r=4 beta/(4 beta+1).
+Only the regime 0<=eps<1 is considered. At beta=0 the private links are exactly Haar. This estimate holds in the actual finite Wilson conditional law with any additional fixed exterior avoiding the chosen private links. It is an inherited analytic estimate, not rerun here.
+
+The coarse marginal is a mixture of product measures over Z. Conditioning on any other coarse coordinates just replaces the latent prior by its Bayes posterior; the unobserved coordinates remain independent given Z. This is valid for almost all coarse exterior data and has a positive continuous version for the finite Wilson geometry.
+
+For any distinct coarse indices i,j, freeze all other coarse coordinates (and, if desired, an arbitrary coarse exterior). Denote the resulting latent prior by lambda. Replacing the observed value of G_j from u to v changes the posterior law of Z by a likelihood ratio proportional to p_j(z,u)/p_j(z,v). Its max/min ratio is at most ((1+eps)/(1-eps))^2. The elementary likelihood-ratio TV bound of QM-26 gives posterior total variation at most eps. Also the channel z -> G_i has TV diameter at most eps: integrate the absolute density difference, bounded by 2 eps relative to normalized Haar, and divide by two. TV contracts under a Markov channel with its TV diameter as coefficient. For completeness, a zero-mass signed measure is the difference of two probability measures times its TV norm, and their output difference is an average of differences of two channel outputs. Thus
+    C_ij^coarse <= eps^2.                                   (1)
+This is uniform in the latent prior, in the chosen coarse exterior, and in the total volume. A two-coordinate binary model with latent S=+/-1 equally likely and p_i(s,x)=1+eps*s*x relative to uniform binary measure saturates (1). The actual Wilson holonomy channels need not attain this bound.
+
+For the conditional marginal heat-bath generator of any patch of m coarse coordinates, in the unscaled sum-of-single-coordinate-projections convention, the Dobrushin interdependence matrix has row and column sums <=(m-1)eps^2. By the classical Dobrushin spectral-gap theorem (Wu 2006, Theorem 2.1, with discrete metric, so Wasserstein distance equals TV),
+    gap(H_coarse_patch) >= 1-(m-1)eps^2                     (2)
+whenever the right hand side is positive. In particular any patch with m eps^2 ->0 has a lower tending to one uniformly in its exterior, independently of total ambient volume. On the inherited logarithmic tuning, b proportional to 1/a makes eps smaller than any power of a, so this applies to any polynomially growing m. The gain over the global density comparison of QM-11 is that the relevant size budget here is m eps^2, not m eps. It is not a Wilsonian RG for the retained complementary fine fields.
+
+## 2. Quantitative information loss at the same size scale
+
+Let nu be the product Haar measure on the chosen m coarse coordinates, P_z their conditional product density relative to nu and mu_G their marginal. For any z,z', define A(z,z')=int sqrt(P_z P_z') dnu, the Hellinger affinity. The pointwise inequality
+    sqrt(p_i(z,g) p_i(z',g)) >= sqrt(1-eps^2) (p_i(z,g)+p_i(z',g))/2
+follows by minimizing 2 sqrt(t)/(1+t) over the possible ratios t in [(1-eps)/(1+eps),(1+eps)/(1-eps)]. Integrate each factor and multiply to obtain
+    A(z,z') >= A0=(1-eps^2)^(m/2).
+For any real or complex centered F(G) in L2(mu_G), put M_z=E[F|Z=z] and V=||F||_2^2. The elementary pairwise variance identity and weighted Cauchy-Schwarz give
+    ||E[F|Z]||^2 = (1/2) E_(z,z') |M_z-M_z'|^2,
+    |M_z-M_z'|^2 <= int |F|^2(P_z+P_z') dnu
+                        * int (P_z-P_z')^2/(P_z+P_z') dnu.
+The second factor is <= 2 int (sqrt(P_z)-sqrt(P_z'))^2 dnu = 4(1-A(z,z')). Averaging the first factor gives 2V. Therefore
+    ||E[F|Z]||^2 <= Theta V,
+    Theta=min(1,4[1-(1-eps^2)^(m/2)]).                    (3)
+This is a prior-independent squared maximal-correlation upper for this observation channel. It is not sharp in constants, but has the same m eps^2 scale as (2). All integrals are legitimate: the finite product densities are bounded above and below by positive constants, so the L2 spaces agree as sets. Arbitrary coarse conditioning can be handled by changing the latent prior. No regularity of F is needed.
+
+Now return to the original fine Wilson heat-bath generator H=sum_B (I-E_B), where the fine blocks cover the selected private links R and all conditional updates are in the free domain. By QM-11's exact conditional tensorization, assigning each private link to a covering block,
+    ||f-E[f|Z]||^2 <= <f,Hf>                               (4)
+for every f, independent of how many other coarse coordinates exist. For centered F(G) apply (3)-(4):
+    <F,HF> >= (1-Theta)||F||^2.                            (5)
+For a unit vector f in the spectral band [0,L] of H, split the inner product using the orthogonal conditional expectation onto Z:
+    |<f,F>| <= sqrt(L)||F|| + ||E[F|Z]||
+             <= (sqrt(L)+sqrt(Theta))||F||.
+Taking the supremum over f gives
+    ||Pi_[0,L](H) F|| <= min(1,sqrt(L)+sqrt(Theta))||F||.    (6)
+The corresponding adjoint estimate bounds the norm of the orthogonal projection of any unit low-band state onto the centered coarse observable algebra. The constant component is not excluded. These estimates also hold for gauge-invariant coarse loop functions, by restriction. The H in (4)-(6) is the original unscaled Euclidean Gibbs block operator, not the physical transfer Hamiltonian.
+
+Thus a near-product induced law and a nearly unit artificial gap can occur precisely while the centered coarse algebra becomes orthogonal to putative slow states. The bounds apply to a patch conditioned on a fixed fine exterior avoiding R; (5)-(6) do not identify conditioning on arbitrary coarse exteriors with the original fine dynamics. This sharpens the size dependence of the QM-11 information-loss warning without assuming that slow states exist. It supplies no coarse-to-fine observability lower. A uniform positive coarse projection lower for all original slow physical states would need separate proof, and cannot be inferred from (1)-(2).
+
+## 3. Large-volume accumulation control model
+
+There is a second limitation: the pairwise estimate (1) alone does not ensure a gap uniform in m at fixed eps. Take an equiprobable latent sign S and, given S, independent binary variables X_i with Pr(X_i=x|S)=(1+eps*S*x)/2, 0<eps<1. The hypotheses above hold exactly, with Haar replaced by uniform binary measure. The marginal is strictly positive and invariant under global sign reversal. For odd m=2k+1 the test f=sign(sum_i X_i) has mean zero and variance one. A single-coordinate heat bath changes f only when the other 2k spins tie. At a tie the latent posterior is balanced, so the remaining spin is uniform and the conditional variance equals one. The tie probability is binom(2k,k)((1-eps^2)/4)^k. Hence its Rayleigh quotient is exactly
+    <f,H_m f>=m binom(2k,k) ((1-eps^2)/4)^k
+              <= m (1-eps^2)^k.                           (7)
+For fixed eps this tends to zero as m grows, and even for eps=m^(-1/4) it tends to zero. This finite mixture is NOT the Wilson ensemble. It refutes a dimension-free global gap deduction based solely on the private-channel density estimate or uniformly small pairwise influences. It does not refute (2) in its stated range, nor exclude genuinely spatially decaying influence for the actual Wilson latent field.
+
+## 4. Decision and novelty audit
+
+The specific raw straight-holonomy transform enters an artificial finite-patch Dobrushin regime at the physical cutoff trajectory. It does not accomplish the required RG entrance for the full physically observable theory. The main cost remains preservation and control of the residual low-energy degrees of freedom. Further optimization of eps alone will make (6) even stronger and cannot supply missing observability. The productive next target is a genuinely gauge-invariant coarse observable system with a quantitatively proved low-energy retention property (for example spatially smoothed or collective patch observables), plus a conditional mixing estimate for that SAME observable system or a joint residual/coarse comparison. No such estimate has been proved. Raw retained skeleton obstruction Stage219 and QM-11 remain in force. No BP, IR, SSC or historical continuum gate closure.
+
+Prior art actually consulted: Liming Wu, Poincare and transportation inequalities for Gibbs measures under the Dobrushin uniqueness condition, Ann. Probab. 34 (2006), arXiv:math/0611635, theorem 2.1; Eckstein, Hilbert's projective metric for functions of bounded growth and exponential convergence of Sinkhorn's algorithm, DOI 10.1007/s00440-025-01366-9, theorem 2.1; Polyanskiy and Wu, Information Theory notes, chapter 33 Strong data processing inequality (intro, Hellinger diameter); Schlichting, Poincare and Log-Sobolev Inequalities for Mixtures, Entropy 21 (2019), 89, DOI 10.3390/e21010089 (abstract). Dobrushin/TV contraction, Hellinger product estimates and variance decomposition of mixtures are classical. Candidate technical application: the quadratic conditional influence and matched information-loss size budget in the actual QM-11 straight Wilson coarse map; the binary mixture control is elementary and no novelty is asserted for it. No exhaustive novelty audit or independent review.
+
+## 5. Diagnostics
+
+Actually executed deterministic JS finite binary-mixture controls (seed 20261210): 81,840 conditional pair influence checks, 1,680 product Hellinger affinity checks, 1,920 variance projection checks on centered random tests, 100 sharp two-coordinate examples, and 700 tie-bottleneck arithmetic controls. All 86,240 PASS; maximum recorded positive variance-bound violation zero. These are finite-channel model diagnostics, not SU(2) Wilson simulations, a computation of a physical mass or independent proof verification. No full repository suite run. qm28-test.mjs reproduces these controls.
+
+
+# ENT-1 … ENT-4 (entanglement route, closed) — entanglement / quantum-information route: Gaussian transfer no-go for all local-gap finite-size criteria
+
+Baseline b4f4ebb (research/yang-mills), 2026-12-10. Follows QM-1, QM-2, QM-3, QM-7, QM-10. Russian survey and verdicts: ENTANGLEMENT-ROUTE.md. Numerics: tools/entanglement/maxwell_local_gap.py. Status of every item: **PROOF REVIEW OPEN**. Nothing here proves (BP), (IR) or a gap; ENT-3 is a negative (no-go) statement about a proof strategy, not about Yang–Mills.
+
+Question answered. Can quantum-information tools (area laws, entanglement, PEPS boundary locality, quasi-adiabatic stability, improved finite-size criteria) give the local block gap (LBP_n) of QM-3/QM-7 in a way that bypasses the QM-10 obstruction? ENT-3 says: not if they are criteria whose input is the local gap of a window (any threshold, any weighting), because the QM-10 iterated-limit local gap of SU(2) is bounded by the local gap of an explicit gapless Gaussian model that every such criterion must accept as input. ENT-4 says the entanglement of the ground state of the stochastic Hamiltonian H_mu is classical (Shannon entropy of a boundary marginal) and obeys an area law in every phase, so it carries no gap information.
+
+---
+
+## ENT-1 Lemma (Gaussian block heat baths: the gap sits in the first chaos)
+
+**Setting.** `H_1` a finite-dimensional real Hilbert space, `gamma` the standard Gaussian measure on it (`Y ~ N(0, I)`), `V_B ⊂ H_1` subspaces (`B` in a finite index set), `F_B = σ(<r, Y> : r ⊥ V_B)`, `E_B = E_gamma[· | F_B]`, `H = sum_B (I - E_B)` on `L^2(gamma)`, and `h = sum_B Pi_{V_B}` on `H_1`. Put `W = sum_B V_B`.
+
+**Lemma.** (a) `E_B = Γ(I - Pi_{V_B})` (second quantisation); in particular each `I - E_B` is an orthogonal projection, and `E_B E_{B'} = E_{B'} E_B` whenever `V_B ⊥ V_{B'}`. (b) If `W = H_1`, then `min spec(H) \ {0} = lambda_min(h)`. (c) In general `min spec(H) \ {0} = lambda_min(h|_W)`.
+
+*Proof.* (a) Conditional expectation onto the σ-algebra generated by a subspace `K` of the Gaussian space is `Γ(Pi_K)` (Janson, *Gaussian Hilbert Spaces*, Thm 4.9); here `K = V_B^⊥`. `Γ` is multiplicative, and `Pi_{V_B^⊥}`, `Pi_{V_{B'}^⊥}` commute when `V_B ⊥ V_{B'}`.
+(b) `L^2(gamma) = ⊕_k C_k`, with the `k`-th chaos `C_k ≅ Sym^k H_1` and `Γ(P)|_{C_k} = P^{⊗k}|_{Sym}`. Fix `k >= 1` and `B`; `A_j := (I - Pi_{V_B})` acting on the `j`-th factor are commuting projections, and for commuting projections `I - A_1 ⋯ A_k >= (1/k) sum_j (I - A_j)`: in a joint eigenbasis with eigenvalues `ε ∈ {0,1}^k` the left side is `1 - prod ε_j`, the right side `#{j : ε_j = 0}/k`; both vanish if `ε = (1,…,1)`, otherwise left `= 1 >=` right. Summing over `B`, `H|_{C_k} >= (1/k) dΓ(h)|_{C_k} >= (1/k) · k lambda_min(h) = lambda_min(h)`. On `C_0` (constants) `H = 0`, on `C_1 ≅ H_1`, `H = h`. Hence equality.
+(c) `gamma = gamma_{W^⊥} ⊗ gamma_W`; every `V_B ⊂ W`, so `Γ(I - Pi_{V_B}) = I ⊗ Γ_W(I_W - Pi_{V_B})` and `H = I ⊗ H_W`. Apply (b) to `H_W`. QED.
+
+Status: STANDARD / RELATED (spectra of Gaussian Gibbs samplers: Amit 1991, 1996; Goodman–Sokal 1989; the random-scan block form is the same bookkeeping).
+
+---
+
+## ENT-2 Definition and Proposition (the curvature Gaussian model CGM(b) is a gapless member of the QM-2/QM-7 class)
+
+**Definition.** Fix `b >= 2`, `N >= 3`, the periodic lattice `Λ = (Z/NbZ)^4`, real 1-cochains `R^{links}`, plaquette space `R^{plaq}`, coboundary `d`. Blocks: closed cubes `B_k`, `k ∈ T = (Z/N)^4`, consisting of the links with both endpoints in `prod_i [k_i b, (k_i+1) b]` (stride `b`, the QM-7 geometry). `S = ran d`, `S_B = ran d_B` (`d_B` = columns of the links of `B`). CGM(b,N) is ENT-1 with `H_1 = S`, `V_B = S_B`. (Three colours = three independent copies; by ENT-1(c) applied to `S^{⊕3}` all spectral statements below are unchanged.)
+
+This is exactly the limiting object of QM-10 §2: the curvature `Y = dX` of the weak-coupling Gaussian, with covariance `Pi_S`, and the exterior-measurable linear observables of a block `B` are `<r, Y>` with `r ⊥ S_B` (QM-10 §3).
+
+**Proposition.** (i) `P_k := I - E_{B_k}` are orthogonal projections, `P_k P_l = P_l P_k` if `||k - l||_∞ >= 2` (mod `N`), translation covariant. (ii) `H = sum_k P_k` is frustration-free with kernel the constants. (iii) `min spec(H) \ {0} <= C / N^2` with `C` independent of `b` and `N` (`N >= N_0`); in particular CGM(b) is gapless as `N → ∞`. (iv) For a window `R_w` of `n^4` blocks (`n + 2 <= N`) with union of links `E_Q`, the window generator `H_w = sum_{k ∈ R_w} P_k` has smallest nonzero spectral value
+    `gamma_n^CGM(b) := lambda_min( sum_{B ∈ R_w} Pi_{S_B} restricted to S_Q )`,   `S_Q = ran d_Q = sum_{B ∈ R_w} S_B`,
+independent of `w`, of `N`, and of any boundary condition (fibres of `F_{Q^c}` are translates of one Gaussian).
+
+*Proof.* (i) ENT-1(a); blocks at sup-distance `>= 2` are `>= b >= 2` lattice units apart in some coordinate, so no plaquette (diameter 1) meets both, so `S_B ⊥ S_{B'}` (disjoint supports). Translations permute blocks and preserve `d`. (ii) The blocks cover all links, so `sum_B S_B = ran d = S`; ENT-1(b) shows `ker H = C_0`. (iii) By ENT-1(b) it suffices to exhibit `v ∈ S` with `sum_B ||Pi_{S_B} v||^2 <= (C/N^2) ||v||^2`. Take `A` supported on direction-1 links, `A_1(x) = prod_{i=1}^4 phi(x_i/(Nb))`, `phi(t) = sin^2(pi t)` (periodic, smooth), `v = dA`. As in QM-10 §4 eq. (2): for each block the vectors that are constant on each orientation class of the plaquette set `R_B` (plaquettes containing a link of `B`) are orthogonal to `S_B` (each column of `d_B` has entries summing to zero orientation-wise — telescoping), so `||Pi_{S_B} v||^2 <= sum_{p ∈ R_B} |v_p - vbar_{B,o(p)}|^2`. Here `v_p` for orientation `(1,j)` is a forward difference of `A_1` in direction `j`, so `|v_p - v_q| <= 4 (b+2) M_2/(Nb)^2` for `p, q` of one orientation in `R_B`, with `M_2 = max|∂^2 prod phi| <= 4 pi^2`. With `|R_B| <= 6 (b+2)^4` and `N^4` blocks, `sum_B ||Pi_{S_B} v||^2 <= N^4 · 6 (b+2)^4 · 16 (b+2)^2 M_2^2/(Nb)^4 <= c_1 b^2` (using `b >= 2`, `(b+2)/b <= 2`). And `||v||^2 = sum_{x, j>1} |D_j A_1(x)|^2 = (Nb)^4 (Nb)^{-2} (3 · (pi^2/2)(3/8)^3 + o(1))` by Riemann sums (`∫ (phi')^2 = pi^2/2`, `∫ phi^2 = 3/8`), so `||v||^2 >= c_2 N^2 b^2` for `N b` large. Ratio `<= (c_1/c_2)/N^2`. (iv) Window version of ENT-1(c) with `V_B = S_B`, `W = S_Q`; translation invariance gives independence of `w`; `S_Q` and the `S_B ⊂ S_Q` are supported in plaquettes touching `E_Q`, which do not wrap when `N >= n+2`. Conditioning on `F_{Q^c}` = σ(<r,Y> : r ⊥ S_Q) splits `gamma = gamma_{S_Q^⊥} ⊗ gamma_{S_Q}` and each fibre is a translate. QED.
+
+Status: STANDARD ingredients; the packaging (CGM as the exact QM-10 limit object inside the QM-2/QM-7 class) is ours. PROOF REVIEW OPEN.
+
+---
+
+## ENT-3 Theorem (Gaussian transfer no-go: QM-10 is threshold-independent)
+
+**Definition.** A *local-gap finite-size criterion* (for `D = 4`, offset set `𝒩_1`) is a function `f : {n >= n_0} → [0, ∞)` with the property: for every family in the class 𝒫 of QM-7 (orthogonal projections `P_x`, `x ∈ (Z/N)^4`, on any Hilbert space, commuting for offsets outside `𝒩_1`, frustration-free, translation covariant) and every `n`, if the unweighted local gap satisfies `gamma_n > f(n)`, then `min spec(H) \ {0} >= g_n(gamma_n) > 0` for all `N >= N_0(n)`, with `g_n` independent of `N`.
+Examples: QM-2 (`f = theta_n`), QM-7 (`f = tau_n`), Knabe, Gosset–Mozgunov (1512.00088), Lemm–Mozgunov (1801.08915), Lemm (1902.07141), Lemm–Xiang (2112.07756), Anshu's detectability-lemma thresholds (1909.01516), at the level of the local gap: their proofs are operator inequalities among projections and do not use finite local dimension (to be re-checked item by item for each published statement; QM-2/QM-7 are checked).
+
+**Theorem.** (a) Every local-gap finite-size criterion satisfies `f(n) >= sup_{b >= 2} gamma_n^CGM(b)` for all `n`.
+(b) Consequently, for the actual SU(2) Wilson block dynamics with the QM-9 good boundaries of QM-10 §1,
+    `limsup_{b→∞} limsup_{β→∞} inf_{good η} gamma(β, b, n, η) <= limsup_{b→∞} gamma_n^CGM(b) <= f(n)`
+for every such criterion `f` and every `n`. Hence no local-gap finite-size criterion, with any threshold and any window weighting that keeps the unweighted local gap as input, can certify (LBP_n) uniformly in the QM-10 iterated weak-coupling regime.
+
+*Proof.* (a) CGM(b) ∈ 𝒫 by ENT-2(i),(ii) (translation covariance on `(Z/N)^4` for every `N`), and its local gap in the QM-2 sense (`inf_w` of the smallest nonzero eigenvalue of the window generator) is `gamma_n^CGM(b)` by ENT-2(iv). If `gamma_n^CGM(b) > f(n)`, the criterion gives `min spec(H_N) \ {0} >= g_n > 0` for all large `N`, contradicting ENT-2(iii). (b) QM-10 eq. (1) holds for every nonzero `v ∈ S = ran d_Q` and the same unweighted window generator; minimising the right-hand side of (1) over `v` gives exactly `gamma_n^CGM(b)` (ENT-2(iv) with QM-10's `S` = our `S_Q`, QM-10's `Pi_{S_B}` = ours). Take `limsup_b` and use (a). QED.
+
+**Remarks.**
+1. *What is new relative to QM-10.* QM-10 compared an explicit upper bound `8/n^2` with the QM-7 constant (`~1100/n^2`), which left the impression that a better threshold might rescue the route. ENT-3 removes the constant: the iterated-limit SU(2) local gap is dominated by the local gap of a model that is gapless, so it never exceeds any valid threshold. Quantum-information improvements of finite-size criteria (sharper constants, SDP hierarchies, detectability lemma) cannot bypass QM-10.
+2. *Relation to Lemm–Lucia (2409.09685).* They prove that for gapless finite-range FF systems finite-size gaps close no slower than `~ l^{-2}` (`z >= 2`), so any valid threshold is `>= c/n^2`. ENT-3 is the specific, model-matched version: the obstruction is the Gaussian Maxwell local gap, not a generic `1/n^2`.
+3. *Criteria with richer input.* For criteria whose input is more than `gamma_n` (Kastoryano–Lucia overlap `||G_A G_B - G_{A∪B}||`, 1709.07691 / J. Stat. Mech. 2018; the SDP hierarchy of Rai–Kull–Emonts–Tura–Schuch–Baccari 2411.03680, which contains Knabe, Gosset–Mozgunov and martingale bounds), the same conclusion follows as soon as every input quantity is a sup/inf of quotients that the CGM attains on linear test functions and that QM-10 §3 transfers to SU(2) by the observables `f_β`, `g_{B,β}`. This semicontinuity is not proved here (subtask ENT-T2).
+4. *Where an argument must live.* Any proof of (LBP_n) via a finite-size criterion must use the physical trajectory `β = β(b) = O(log b)`, on which QM-10 §2 (constants depending on the whole fine box) gives no Gaussian limit, i.e. it must quantify non-Gaussian collective effects at the block scale. This is the same non-perturbative core as before; no entanglement-based shortcut.
+5. *Numbers* (exact linear algebra, `tools/entanglement/maxwell_local_gap.py`; one colour, frozen exterior): see the table in ENTANGLEMENT-ROUTE.md §3. Consistency check of QM-7: the valid threshold `tau_n` must exceed `gamma_n^CGM`; it does by a factor of several hundred.
+
+Status: CANDIDATE / PRIOR ART OPEN (the no-go packaging; ingredients standard). PROOF REVIEW OPEN.
+
+---
+
+## ENT-4 Proposition (entanglement of the stochastic ground state is classical and always area-law)
+
+**Setting.** Finite gauge group `G` (e.g. `Z_N`, or the binary icosahedral subgroup of SU(2) as a discretisation), positive Wilson weights on a finite periodic lattice, `mu` the Gibbs measure on `G^{links}`, `psi = sqrt(mu) ∈ ⊗_e C^{|G|}` — the ground state of the QM-1 Hamiltonian `H_mu` in the Haar picture. For a set of links `A` let `∂A` be the links of `A` lying in some plaquette that also contains a link of `A^c`.
+
+**Proposition.** The nonzero eigenvalues of `rho_A = tr_{A^c} |psi><psi|` are exactly the numbers `mu(U_{∂A} = σ)`, `σ ∈ G^{∂A}` (those that are positive). Hence `S_α(rho_A) = H_α(mu_{∂A})` (Rényi entropies of the boundary marginal) and `S(rho_A) <= |∂A| log |G|` for every coupling, every `G` and every phase.
+
+*Proof.* Write `U = (a°, σ, c)` with `a°` the links of `A \ ∂A`, `σ` those of `∂A`, `c` those of `A^c`. Every plaquette either lies in `A` (its weight depends on `(a°, σ)`) or meets `A^c` (then its `A`-links are in `∂A` by definition, so its weight depends on `(σ, c)`). Hence `mu(a°, σ, c) = mu(σ) p(a°|σ) q(c|σ)` and
+    `psi = sum_σ sqrt(mu(σ)) |σ> ⊗ |φ_σ>_{A°} ⊗ |χ_σ>_{A^c}`, `φ_σ = sum_{a°} sqrt(p(a°|σ)) |a°>`, `χ_σ = sum_c sqrt(q(c|σ)) |c>`,
+with unit vectors `φ_σ, χ_σ`. Tracing out `A^c` (the vectors `|χ_σ>` have unit norm, cross terms vanish because `σ` is part of `A`): `rho_A = sum_σ mu(σ) |σ, φ_σ><σ, φ_σ|`, an orthogonal decomposition. QED.
+
+**Consequences.** (1) The area law holds identically in confining and deconfined/Coulomb phases: e.g. 4D `Z_N` gauge theory for large `N` has a massless Coulomb phase (Fröhlich–Spencer, CMP 83 (1982) 411; Elitzur–Pearson–Shigemitsu 1979), where `H_mu` is gapless by QM-4, and still `S(rho_A) <= |∂A| log N`. So "area law ⇒ gap" is false inside exactly our class; the converse "gap ⇒ area law" (Hastings; Anshu–Arad–Gosset for 2D FF) is useless here because the bound is automatic. (2) For SU(2) itself the entropies are infinite (continuous group); only differences/mutual informations are meaningful, and those are classical mutual informations of `mu`-marginals, which are bounded below by squared correlations (Pinsker / Wolf–Verstraete–Hastings–Cirac 0704.3906). Proving their decay is at least as hard as proving clustering (IR) directly. (3) The physical vacuum `Psi_0` of the transfer matrix is positive (Perron–Frobenius), and the time-zero marginal of `mu` is `|Psi_0|^2`; its genuine quantum entanglement enters theorems only as a consequence of a gap.
+
+Status: STANDARD / RELATED (Rokhsar–Kivelson states: Castelnovo–Chamon 2007; Stéphan–Furukawa–Misguich–Pasquier, PRB 80 (2009) 184421). Recorded to close the "area law" route. PROOF REVIEW OPEN.
