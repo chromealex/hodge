@@ -1,0 +1,476 @@
+{
+  "status": "PASS",
+  "p": 241,
+  "scalar": 242,
+  "logRows": [
+    40,
+    133,
+    199,
+    33,
+    143,
+    30,
+    67,
+    106,
+    108,
+    146,
+    188,
+    78,
+    118,
+    51,
+    171
+  ],
+  "jetMinorCertificates": [
+    {
+      "m": 0,
+      "minorColumns": [
+        0
+      ],
+      "minorUnit": 40,
+      "fixtures": [
+        {
+          "kind": 0,
+          "expectedValuation": 1,
+          "observedValuation": 1,
+          "leadingUnit": 40
+        },
+        {
+          "kind": 1,
+          "expectedValuation": 1,
+          "observedValuation": 1,
+          "leadingUnit": 40
+        },
+        {
+          "kind": 2,
+          "expectedValuation": 1,
+          "observedValuation": 1,
+          "leadingUnit": 40
+        }
+      ]
+    },
+    {
+      "m": 1,
+      "minorColumns": [
+        0,
+        1
+      ],
+      "minorUnit": 59,
+      "fixtures": [
+        {
+          "kind": 0,
+          "expectedValuation": 2,
+          "observedValuation": 2,
+          "leadingUnit": 59
+        },
+        {
+          "kind": 1,
+          "expectedValuation": 2,
+          "observedValuation": 2,
+          "leadingUnit": 59
+        },
+        {
+          "kind": 2,
+          "expectedValuation": 3,
+          "observedValuation": 3,
+          "leadingUnit": 59
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "minorColumns": [
+        0,
+        1,
+        2
+      ],
+      "minorUnit": 181,
+      "fixtures": [
+        {
+          "kind": 0,
+          "expectedValuation": 4,
+          "observedValuation": 4,
+          "leadingUnit": 121
+        },
+        {
+          "kind": 1,
+          "expectedValuation": 8,
+          "observedValuation": 8,
+          "leadingUnit": 181
+        },
+        {
+          "kind": 2,
+          "expectedValuation": 7,
+          "observedValuation": 7,
+          "leadingUnit": 121
+        }
+      ]
+    },
+    {
+      "m": 3,
+      "minorColumns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "minorUnit": 156,
+      "fixtures": [
+        {
+          "kind": 0,
+          "expectedValuation": 7,
+          "observedValuation": 7,
+          "leadingUnit": 185
+        },
+        {
+          "kind": 1,
+          "expectedValuation": 19,
+          "observedValuation": 19,
+          "leadingUnit": 71
+        },
+        {
+          "kind": 2,
+          "expectedValuation": 13,
+          "observedValuation": 13,
+          "leadingUnit": 185
+        }
+      ]
+    },
+    {
+      "m": 4,
+      "minorColumns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "minorUnit": 240,
+      "fixtures": [
+        {
+          "kind": 0,
+          "expectedValuation": 11,
+          "observedValuation": 11,
+          "leadingUnit": 194
+        },
+        {
+          "kind": 1,
+          "expectedValuation": 35,
+          "observedValuation": 35,
+          "leadingUnit": 229
+        },
+        {
+          "kind": 2,
+          "expectedValuation": 21,
+          "observedValuation": 21,
+          "leadingUnit": 194
+        }
+      ]
+    },
+    {
+      "m": 5,
+      "minorColumns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minorUnit": 196,
+      "fixtures": [
+        {
+          "kind": 0,
+          "expectedValuation": 16,
+          "observedValuation": 16,
+          "leadingUnit": 214
+        },
+        {
+          "kind": 1,
+          "expectedValuation": 56,
+          "observedValuation": 56,
+          "leadingUnit": 54
+        },
+        {
+          "kind": 2,
+          "expectedValuation": 31,
+          "observedValuation": 31,
+          "leadingUnit": 214
+        }
+      ]
+    },
+    {
+      "m": 6,
+      "minorColumns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "minorUnit": 220,
+      "fixtures": [
+        {
+          "kind": 0,
+          "expectedValuation": 22,
+          "observedValuation": 22,
+          "leadingUnit": 86
+        },
+        {
+          "kind": 1,
+          "expectedValuation": 82,
+          "observedValuation": 82,
+          "leadingUnit": 132
+        },
+        {
+          "kind": 2,
+          "expectedValuation": 43,
+          "observedValuation": 43,
+          "leadingUnit": 86
+        }
+      ]
+    },
+    {
+      "m": 7,
+      "minorColumns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "minorUnit": 75,
+      "fixtures": [
+        {
+          "kind": 0,
+          "expectedValuation": 29,
+          "observedValuation": 29,
+          "leadingUnit": 184
+        },
+        {
+          "kind": 1,
+          "expectedValuation": 113,
+          "observedValuation": 113,
+          "leadingUnit": 106
+        },
+        {
+          "kind": 2,
+          "expectedValuation": 57,
+          "observedValuation": 57,
+          "leadingUnit": 184
+        }
+      ]
+    }
+  ],
+  "sevenPointAnnihilator": {
+    "m": 6,
+    "basisPivots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "dimension": 8,
+    "rows": [
+      [
+        20,
+        45,
+        184,
+        20,
+        59,
+        236,
+        66,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        48,
+        33,
+        135,
+        142,
+        111,
+        90,
+        5,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        88,
+        78,
+        156,
+        218,
+        196,
+        171,
+        214,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        11,
+        21,
+        141,
+        177,
+        46,
+        112,
+        68,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        167,
+        219,
+        24,
+        136,
+        215,
+        1,
+        79,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        147,
+        224,
+        19,
+        240,
+        123,
+        198,
+        145,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        73,
+        154,
+        234,
+        154,
+        225,
+        148,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        101,
+        189,
+        217,
+        133,
+        215,
+        232,
+        192,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "allAnnihilatorDimensions": [
+    14,
+    13,
+    12,
+    11,
+    10,
+    9,
+    8,
+    7
+  ],
+  "hiddenClassLowerBounds": [
+    {
+      "distinctPrimitiveQuadruples": 0,
+      "rankLower": 1,
+      "cSLower": 0,
+      "degree66SClass2PartDivisibleBy": "1"
+    },
+    {
+      "distinctPrimitiveQuadruples": 1,
+      "rankLower": 2,
+      "cSLower": 1,
+      "degree66SClass2PartDivisibleBy": "4"
+    },
+    {
+      "distinctPrimitiveQuadruples": 2,
+      "rankLower": 3,
+      "cSLower": 2,
+      "degree66SClass2PartDivisibleBy": "16"
+    },
+    {
+      "distinctPrimitiveQuadruples": 3,
+      "rankLower": 4,
+      "cSLower": 3,
+      "degree66SClass2PartDivisibleBy": "64"
+    },
+    {
+      "distinctPrimitiveQuadruples": 4,
+      "rankLower": 5,
+      "cSLower": 4,
+      "degree66SClass2PartDivisibleBy": "256"
+    },
+    {
+      "distinctPrimitiveQuadruples": 5,
+      "rankLower": 6,
+      "cSLower": 5,
+      "degree66SClass2PartDivisibleBy": "1024"
+    },
+    {
+      "distinctPrimitiveQuadruples": 6,
+      "rankLower": 7,
+      "cSLower": 6,
+      "degree66SClass2PartDivisibleBy": "4096"
+    }
+  ],
+  "tracePointUpper": 7,
+  "primitiveQuadrupleUpper": 6,
+  "classParityCertified": false
+}
