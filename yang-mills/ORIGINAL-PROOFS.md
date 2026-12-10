@@ -15244,8 +15244,8 @@ Chromatic scan: each colour class has no two links in a common plaquette, so eac
 G_t = D_x Psi_t has finite range R_c. Write G_t = G^G + Delta_t, Delta_t = sum_x Delta_{t,x} with Delta_{t,x} supported in the
 R_c-neighbourhood of x and determined by the site data at x.
 Lemma. Assume (H1) entrywise |((G^G)^n)_{ly}| <= C_0 q_0^n e^{-d(l,y)/r} for all n (from OT-A2 + Combes–Thomas), and (H2)
-E prod_{j=1}^k |Delta_{t_j, x_j}|^2 <= eps^k for all distinct space-time points (t_j, x_j) (t_1 < ... < t_k allowed equal? no:
-one insertion per chosen time after regrouping by times; points at equal time are absorbed into Delta_t's local pieces).
+E prod_{j=1}^k |Delta_{t_j, x_j}|^2 <= eps^k for all t_1 < ... < t_k and all positions x_j (the expansion of
+prod_t (G^G + Delta_t) picks at most one local piece Delta_{t,x} per time).
 Then for r' > r, || (G_s ... G_1)_{li} ||_{L^2} <= C_0 (q_0 + C_0 K_{r,r'} R_c^D sqrt(eps))^s e^{-d(i,l)/r'}, with
 K_{r,r'} = sup_y sum_x e^{-(d(y,x))(1/r - 1/r')} finite.
 Proof. Expand prod_t (G^G + Delta_t) as a sum over k, times t_1 < ... < t_k and positions x_1..x_k of
