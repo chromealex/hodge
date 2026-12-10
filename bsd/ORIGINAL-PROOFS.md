@@ -7136,3 +7136,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-105 — affine field-count equivalence and exact discriminants
 
 **Status:** actual page images audited for De–Majumdar–Mondal Theorem 2.4 and Cohen–Rubinstein-Salcedo–Thorne (2.4)–(2.5). For fixed CM division field L and specified scalar conjugation character theta, class-field theory gives N_theta=(p^r−1)/(p−1) degree-p affine fields with relative discriminant equal to d(L/K). Derived explicit ideal d(L/K)=lambda^(5(p−1)/2)*(4+i)^((p−1)/2)*(4−i)^((p−1)/2)*P^(p−2), using retained CM twist character; conductor powers at lambda are 4,2,0 by residue mod4. Proved local splitting in unramified theta extensions at places with nontrivial decomposition image; abstract scalar semidirect groups require r+1 generators but only one normal generator and have trivial maximal p-quotient, ruling out naive ramification-count arguments. Exact replay PASS: 146 primes, 135604 character powers, 996848 affine permutation-character checks. No actual affine fields counted, no class-group rank bound, no new unconditional Sha closure, no BSD proof. Classical affine/Brauer and class-field identities; novelty of specialization unverified. [Proof and handoff](theory-string-105-affine-field-discriminants.md).
+
+
+---
+
+## BSD-STRING-106 — mirror radicands and finite-precision local rigidity
+
+**Status:** established the completion decomposition of the affine degree-p fields, the mirror Kummer correspondence with the conjugate CM character, and the explicit pth-power test modulo (zeta_p−1)^(p+1) with trace condition. Exact local replay PASS: 409 binomial, 4756 trace and 27 affine-orbit checks. No global radicands or class groups computed, no uniform bound. User audit of STRING-101 accepted: correct conditional repair, zero new closed primes. STRING-106 likewise gives zero new unconditional Sha closures. Future closure reports must distinguish nonzero arithmetic residues, verified theorem bridges and previously uncovered primes. Novelty unverified; no BSD proof. [Proof and handoff](theory-string-106-mirror-local-rigidity.md).
