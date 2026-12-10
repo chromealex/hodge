@@ -10,9 +10,9 @@
 
 | Ветка | Файл | Проверенная версия |
 |---|---|---|
-| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
-| research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | d2c08e0 (HEAT-052 Lemmas 1–5 checked); earlier 92f4f85 (HEAT-051 checked, HEAT-052 Lemmas 2/3 checked); earlier 37beaea (BSD-STRING-23..42 triage, p=61 tower queued for Mac); earlier 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
-| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 28becbe (OT-A1..A4 checked); earlier 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
+| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | 56953f3 (AR140/141 triage); earlier 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
+| research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | e520e99 (HEAT-053 logic of Thm B checked; Lemma P/Thm A recompute queued); earlier d2c08e0 (HEAT-052 Lemmas 1–5 checked); earlier 92f4f85 (HEAT-051 checked, HEAT-052 Lemmas 2/3 checked); earlier 37beaea (BSD-STRING-23..42 triage, p=61 tower queued for Mac); earlier 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
+| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 3b38dbc (OT-A5/A7 checked, DP open); earlier 28becbe (OT-A1..A4 checked); earlier 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
 | main (Ходж) | — | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
 
 ---
@@ -2784,6 +2784,35 @@ Remark 7.1 (стр. 262):
 
 Введение: заявление о новизне («We are not aware…») осторожное, допустимо. Перепроверка чисел §8 своим кодом не делалась (Делинь — ранее beilinson-5-3, BK-1..5).
 
+## Плановый проход 2026-12-10 18:10 UTC (Beal 56953f3, BSD e520e99, YM 3b38dbc)
+
+**BSD HEAT-053 (sign law Ṽ_q ≡ c_p (q/17) j_q).**
+- Логика Теоремы B проверена и **корректна при входах Lemma P, Lemma T, Jaswal Prop. 5.2**.
+  - Для G=(Z/p)² и p≥3 в F_p[G] выполнено I/I² ≅ F_p t_q ⊕ F_p t_ℓ и I²/I³ ≅ Sym².
+  - Из L² = C·M² в F_p[t_q,t_ℓ] (UFD) следует L = λM, λ² = C. Отсюда Ṽ_q = λ(ℓ/17) j_q и Ṽ_ℓ = λ(q/17) j_ℓ.
+  - Значит, Ṽ_q/((q/17) j_q) = λ(q/17)(ℓ/17) = Ṽ_ℓ/((ℓ/17) j_ℓ). Величина симметрична по паре и транзитивна по допустимым парам, так что c_p не зависит от q.
+  - Случай C=0 (Ш[p]≠0) даёт L=0, то есть c_p=0. c_p² = 2C — вопрос нормировки, согласуется с HEAT-041.
+- **Пробел (признан веткой):** Lemma T (Thm 7.2(ii)/Lemma 7.5 Jaswal для кондуктора qℓ) построчно не написана. Теорема B условна и на ней.
+- Theorem A (f_17 = −1, f_q = −1) и Lemma P своим кодом не пересчитаны: нужна своя реализация тэта-рядов Θ_{qℓ}. В очередь.
+- Перепись c_p=+1 (p ≤ 97 и 8 простых в 101–163) согласуется с ранее проверенной HEAT-051 (312/312).
+- Вывод: новое по сравнению с HEAT-051 — сведение к одной константе c_p на простое. Закон для всех p ⇔ Ш[p]=0 для всех p, что открыто (ветка пишет это честно).
+
+**Beal AR140/AR141 (триаж).**
+- AR141: оба 33-идеальных аудита PASS, поэтому B⊂M4 и единственный диск P при 980893 сертифицированы (по счёту ветки, не пересчитано).
+- Следующий шаг B⊂M5 ждёт новых аудитов. Новой границы на точки или ранг нет.
+- Без утверждений о закрытии; вместе с AR135/136/138 в очереди.
+
+**YM OT-A5..A7, Lemma DP.**
+- OT-A5: корректно; стандартное сравнение vMF с гауссовым законом при κ→∞.
+  - Оговорка: моменты вне Σ_δ (E|V|^{-p}<∞ при p<4) зависят от β через гиббсовский вес. Для DP нужна равномерность по β.
+- OT-A6: численные данные, не пересчитаны.
+- OT-A7: **корректно.**
+  - Это абстрактная лемма о возмущении: в каждый момент выбирается один член Δ_{t,x}.
+  - Экспоненциальные веса со сдвигом r→r′ дают K R_c^D на одну вставку; биномиальная сумма и Минковский завершают оценку.
+- Lemma DP открыта: совместная редкость плохих точек в разные моменты времени, то есть динамический Пайерлс.
+  - Порог C√ε < 0.04 даёт β ≳ 10³C⁴.
+  - Прогресса по щели нет: условие перенесено в DP.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -2793,6 +2822,7 @@ Remark 7.1 (стр. 262):
 
 ## Журнал
 
+- 2026-12-10 18:10 UTC (плановый): HEAT-053 Теорема B логически корректна при Lemma P/T + Prop 5.2 (Lemma T не написана — пробел признан); Theorem A/Lemma P не пересчитаны (в очередь). Beal AR140/141 триаж (условно). YM OT-A5/A7 корректны, щель сведена к открытой Lemma DP.
 - 2026-12-10 ~17:55 UTC: paper5 (14571e3) перед подачей в RNT: Теорема 1.3/§7/§8 без ошибок; 5 текстовых правок (Ходж–Риман для (b), смягчить «not explained by Shimura», локальные факторы/кондуктор явно численные, RM no-go только для послойных типов). Можно подавать после правок.
 - 2026-12-10: paper7 ks-order3 (969bcbb) ВЕРНО: абзац с камерами Вейля (W(R) просто транзитивна у x, (wρ̃)³∈W(R) ⇒ 1, инв. решётка ⊇ N(3,1) ⇒ кривая в неподвижном множестве) — Кимура и KS для ВСЕХ S∈M₃,₀.
 - 2026-12-10: AB6-010 доработка (ef91ec4): Кита–Ёсида и Δ-комплекс дают один класс по всем 13 семействам (разница — нормы), non-split (18;1,4,4,9) ПОДТВЕРЖДЁН; правило «чётность v₂» верно только для d=2^a3^b (иначе инертные p≡2 mod 3).
