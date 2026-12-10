@@ -12,7 +12,7 @@
 |---|---|---|
 | feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | 56953f3 (AR140/141 triage); earlier 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
 | research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | e520e99 (HEAT-053 logic of Thm B checked; Lemma P/Thm A recompute queued); earlier d2c08e0 (HEAT-052 Lemmas 1–5 checked); earlier 92f4f85 (HEAT-051 checked, HEAT-052 Lemmas 2/3 checked); earlier 37beaea (BSD-STRING-23..42 triage, p=61 tower queued for Mac); earlier 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
-| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 3b38dbc (OT-A5/A7 checked, DP open); earlier 28becbe (OT-A1..A4 checked); earlier 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
+| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 658e722 (DP-1..4 checked, RDH open); earlier 3b38dbc (OT-A5/A7 checked, DP open); earlier 28becbe (OT-A1..A4 checked); earlier 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
 | main (Ходж) | — | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
 
 ---
@@ -2913,6 +2913,33 @@ Remark 7.1 (стр. 262):
 - Наблюдение «simple по Schoen ⇒ split» правдоподобно, но не проверено.
 - Оценка ветки «возможно ново» разумна.
 
+## AG-9 (main 3af1c19): независимая проверка полноты атласа, d = 7..12
+
+**Вердикт: редукция корректна.**
+- Если L замкнута и a ∈ P(L), то весь класс a + L состоит из «ходжевых при всех единицах» или нехарактеров. Значит, L ⊆ A(a).
+- Каждый мономиальный генератор m ∈ L удовлетворяет ⟨m⟩ ⊆ L ⊆ A(a), то есть m ∈ M(a).
+- Любая цепочка «добавить один моном» к L проходит через подгруппы L, поэтому отсечение по A(a) безопасно.
+- Представителей по S6 × (Z/d)^* достаточно: u·a + L = u(a + L), то есть P(L) стабильно под единицами, и сравнение идёт с точностью до S6.
+- Соглашение «элементы с нулевой координатой не характеры» совпадает с components.py / PERSISTENCE.md.
+- Списки совпали с BFS components.py для всех d. Прогоны (d=12: 36 мин) я не повторял: сам скрипт уже является независимой реализацией.
+- Оговорка прежняя: полнота доказана внутри мономиального S = T1-каркаса. «d=7: 0 компонент» означает 0 в этом каркасе (см. мой вердикт по atlas-general: семейство pair-join с T1 > S существует).
+
+## YM DP-1..DP-4 (research/yang-mills 658e722, OT-LIPSCHITZ-TRANSPORT.md §9)
+
+- **DP-1, DP-2 (численно):** не пересчитаны.
+  - DP-1: факторизация совместных частот плохих точек, константа ≤ 1.5. Это согласуется с формой (H2).
+  - DP-2: залечивание при T = 0 с твистом 100%, без твиста бывают застревания.
+- **DP-3: корректно**, нужны две технические оговорки.
+  - Φ построено из |z|, а не из z. |z| — независимые χ₃, субгауссовы, но с ненулевым средним, поэтому Хансона–Райта нужно применять к центрированным |z| − E|z|.
+  - Среднее даёт вклад порядка S_K/√κ ~ β^{−1/2} ≪ δ = β^{−1/4}, так что вывод сохраняется.
+  - HW даёт exp(−c·k·min(u⁴/‖M‖², u²/‖M‖)), то есть произведение по k точкам при u² ≫ ‖M‖. Экспонента δ²κ ~ √β верна.
+  - κ = β|V| случайно, но в линейном режиме |V| ≈ 6: это нужно сказать явно.
+- **DP-4: логически корректная редукция DP ⇐ DP-3 + RDH.**
+  - Комбинаторика покрытий экскурсиями (K_h точек на экскурсию) поглощается константой C только при конечном K_h. Именно его и даёт RDH.
+  - RDH открыта: это детерминированное, но нетривиальное утверждение (линейное время залечивания T ≤ C|R| при растущем M — гипотеза).
+  - Предложенный путь (действие — функция Ляпунова для U ← V̄/|V|, Лоясевич у вакуума, классификация плоских твистованных связностей: централизатор пары поедателей твиста = центр) разумен.
+- Прогресса по щели нет: условие перенесено в RDH.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -2922,6 +2949,7 @@ Remark 7.1 (стр. 262):
 
 ## Журнал
 
+- 2026-12-10 ~19:00 UTC: AG-9 полнота атласа d=7..12 — редукция корректна (внутри S=T1-каркаса). YM DP-3 корректно (центрировать |z| в Хансоне–Райте), DP-4 редукция к открытой RDH.
 - 2026-12-10 ~18:50 UTC: AB6-012 (99693ec): дискриминант и алгебраичность W_b при всех b корректны (C_b⁶/G ≅ X/H как нормализации Y); ПРОБЕЛ в 3(в): приводимые Hg^der (U(2,2)×U(1,1), dim 5) и Sp6 не исключены — нужна неприводимость Mon⁰ (трансвекции a_i+a_j≡0) и V_1≇V_{−1}.
 - 2026-12-10 ~18:35 UTC: Beal q=11 STOLL-RIGOR (d5a4b79): логика R1–R3 и исправление решётки корректны; условно на вычисления ветки (не воспроизведены, в очередь) и GRH (bnfcertify deg 22). §7 статьи (FK1/DP1) корректен, Remark пересчитан.
 - 2026-12-10 18:10 UTC (плановый): HEAT-053 Теорема B логически корректна при Lemma P/T + Prop 5.2 (Lemma T не написана — пробел признан); Theorem A/Lemma P не пересчитаны (в очередь). Beal AR140/141 триаж (условно). YM OT-A5/A7 корректны, щель сведена к открытой Lemma DP.
