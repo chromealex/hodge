@@ -2017,6 +2017,30 @@ DC 30/30, FC 15/15).
 - **BSD-ARITH-21..25** and **YM QM-13..16:** reductions, criteria and negative results by their own labels; queued.
 - **main:** hodge-points/aesz (new CM point of AESZ 258 at z = 1/512, T² = −2) is numerical, in RESULTS.md, with no proofs file. To be reviewed when PROOFS appears.
 
+## hodge-points THEOREM-258 (AESZ 258, CM point z = 1/512; main 8f806c0), review 2026-12-10
+
+**Verdict: Theorem A is CORRECT** under its hypotheses: absolute irreducibility of the monodromy, and a regular fixed point. The application to AESZ 258 is **correct conditionally**: irreducibility rests on a numerically identified conifold matrix, and K = Q(√−2) is numerical, as the authors state.
+
+- **Own exact checks** (`proofs-review/aesz258_check.py`, sympy):
+  - Self-duality: L(z^{−1/2}u(c/z)) = 2⁻³⁶·z^{−1/2}·(Lu)(c/z) with c = 2⁻¹⁸ (own substitution θ_z = −θ_w − ½).
+  - The leading coefficient is (256z−1)(1024z−1)(512z+1)², equal to −2 ≠ 0 at 1/512, so the point is regular.
+  - For the matrices of §3: B = Bᵀ; T = ω⁻¹B; T² = −648·1; Tᵀω + ωT = 0; charpoly (λ²+648)². ✓
+- **Step (d), the sign κ = −r: correct.**
+  - T₀Π = τΠ exactly, and T₀θ³Π = −τθ³Π + (span of Π, θΠ, θ²Π).
+  - ω(Π, Π) = ω(Π, θΠ) = ω(Π, θ²Π) = 0, since Π ∈ F³, θΠ, θ²Π ∈ F¹ and ω(F³, F¹) = 0.
+  - Hence ω(T₀Π, T₀θ³Π) = −τ²·ω(Π, θ³Π), and κ = −r. Then T₀* = κT₀⁻¹ = −r·T₀/r = −T₀.
+  - Two facts should be stated explicitly in the text. First, F^{3−k} = ⟨Π, …, θ^kΠ⟩ is valid exactly at points that are not singular for the operator. Second, the Yukawa coupling ω(Π, θ³Π) = C·exp(−½∫a₃) has no zeros outside the singular points, including apparent ones.
+- **Step (e):** correct. τω(Ω,Ω̄) = −τ̄ω(Ω,Ω̄) and ω(Ω,Ω̄) ≠ 0 give τ ∈ iR. r ≠ 0, since Φ² = g·g∘ι is a nonzero constant.
+- **Does the numerical conifold matrix matter?**
+  - Only for the *hypothesis* of absolute irreducibility, and for the explicit λ and T, i.e. for identifying K.
+  - The conclusion "CM by an imaginary quadratic field" needs only irreducibility. Irreducibility can be proved exactly without the 48-digit identification, in either of two ways:
+    1. M₀ is maximally unipotent, so its invariant subspaces are only the chain ker N₀^k. A rank-one conifold N = v⊗φ preserves W iff v ∈ W or φ|_W = 0. So it suffices to certify, with rigorous error bounds, that the corresponding coordinates of v and φ are nonzero (inequalities, not equalities).
+    2. Alternatively, prove that L is irreducible in C(z)[θ] (factorisation of the Fuchsian operator).
+  - **Recommendation:** do one of these. Then Theorem A for AESZ 258 at 1/512 becomes unconditional, and only K = Q(√−2) remains numerical. K is also supported by the arithmetic: e₁ = e₃ = 0 exactly at the primes inert in Q(√−2).
+- **Agreement with 2512.20444:** no contradiction. At an apparent singularity with exponents 0, 1, 3, 4, the vectors θ^kΠ do not span the flag (θ²Π degenerates). So steps (b) and (d) do not apply, and T² = +1 (attractor) is possible there. This is exactly the dichotomy "apparent point ⇒ split, regular point ⇒ CM".
+- **Corollary B** is conditional on the (unknown) geometric realisation. The authors honestly state this.
+- **Novelty:** I did not check beyond the authors' list. The statement "regular fixed point of a self-dual involution ⇒ imaginary-quadratic CM, class in Sym²" looks new as a formulation. The mechanism (Mohamed–Elmi; 2512.20444) is known.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -2026,6 +2050,7 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-10: THEOREM-258 (AESZ 258, z=1/512): Theorem A CORRECT (sign kappa=-r checked); self-duality and the T matrices checked exactly (aesz258_check.py); irreducibility can be made exact without the numerical conifold matrix; K=Q(sqrt-2) numerical.
 - 2026-12-10 03:10 and 06:10 (scheduled): no new commits in the tracked files since 00:10 (Beal c94d3c4, BSD 3c6e549, YM 39c86e8); queue unchanged.
 - 2026-12-10 00:10 (scheduled): Beal c94d3c4 — h(Q(zeta33))=1, eps/4 is an 11-th power at the degree-1 prime (AR90/91) confirmed; BSD 3c6e549, YM 39c86e8 triage.
 - 2026-12-10: new-atlases NA-2 CORRECT, quartic eightfolds 895513/895513, 697/697 reproduced by own code (quartic8_ci_recount.py, Singular supports + own P + own designs); NA-1 atlas not re-enumerated.
