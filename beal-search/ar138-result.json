@@ -1,0 +1,170 @@
+{
+  "status": "PASS",
+  "p": 241,
+  "q": 58081,
+  "d": 7,
+  "z": [
+    89,
+    55
+  ],
+  "z3": 15,
+  "xs": [
+    108,
+    174,
+    200
+  ],
+  "cycle": [
+    1,
+    2,
+    0
+  ],
+  "directions": [
+    {
+      "k": 9,
+      "L": [
+        5,
+        0,
+        6
+      ],
+      "H": [
+        5,
+        1,
+        5
+      ],
+      "abelian": 3,
+      "minor01": 1
+    },
+    {
+      "k": 8,
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "H": [
+        0,
+        0,
+        0
+      ],
+      "abelian": 0,
+      "minor01": 0
+    },
+    {
+      "k": 7,
+      "L": [
+        9,
+        7,
+        6
+      ],
+      "H": [
+        1,
+        8,
+        2
+      ],
+      "abelian": 5,
+      "minor01": 9
+    },
+    {
+      "k": 6,
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "H": [
+        0,
+        0,
+        0
+      ],
+      "abelian": 0,
+      "minor01": 0
+    }
+  ],
+  "fields": [
+    {
+      "X": 108,
+      "e": 2,
+      "a": 6,
+      "c0": 238,
+      "pointsOverFp2": 60492,
+      "expectedMaximal": 60492
+    },
+    {
+      "X": 174,
+      "e": 89,
+      "a": 57,
+      "c0": 90,
+      "pointsOverFp2": 60492,
+      "expectedMaximal": 60492
+    },
+    {
+      "X": 200,
+      "e": 153,
+      "a": 208,
+      "c0": 151,
+      "pointsOverFp2": 60492,
+      "expectedMaximal": 60492
+    }
+  ],
+  "localJacobianOrder": "688895994810941449421824",
+  "phiTorsionLength": 20,
+  "layerUpper": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "traceDiffLayerUpper": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "traceDifferencesMod11Upper": 2,
+  "pointClassesMod11Upper": 3,
+  "primitiveQuadrupleUpper": 6,
+  "globalRankUpper": 7,
+  "classParityCertified": false,
+  "saturationIndexDivisor": [
+    {
+      "distinctAdditionalPoints": 0,
+      "minimum11PowerDivisor": "1"
+    },
+    {
+      "distinctAdditionalPoints": 1,
+      "minimum11PowerDivisor": "1"
+    },
+    {
+      "distinctAdditionalPoints": 2,
+      "minimum11PowerDivisor": "1"
+    },
+    {
+      "distinctAdditionalPoints": 3,
+      "minimum11PowerDivisor": "11"
+    },
+    {
+      "distinctAdditionalPoints": 4,
+      "minimum11PowerDivisor": "121"
+    },
+    {
+      "distinctAdditionalPoints": 5,
+      "minimum11PowerDivisor": "1331"
+    },
+    {
+      "distinctAdditionalPoints": 6,
+      "minimum11PowerDivisor": "14641"
+    }
+  ]
+}
