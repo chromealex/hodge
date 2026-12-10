@@ -1,0 +1,185 @@
+{
+  "status": "PASS_EXACT_FAST_THETA_NORMS",
+  "cases": [
+    {
+      "p": 5,
+      "q": 607087681,
+      "ell": [
+        1,
+        10
+      ],
+      "a": [
+        3,
+        2
+      ],
+      "pi": [
+        -21759,
+        -11560
+      ],
+      "orbit": 204800,
+      "prefix": 2048,
+      "nonzeroAuxiliaryPairs": 40,
+      "unitRoot": 3,
+      "product": 466674708,
+      "zeta": 599997434,
+      "residue": 208427701,
+      "log": 3,
+      "previousResidueMatch": true,
+      "pointwiseChecks": 128,
+      "bitRatios": [
+        483468585,
+        467068289,
+        339857705
+      ]
+    },
+    {
+      "p": 13,
+      "q": 13007107049,
+      "ell": [
+        25,
+        52
+      ],
+      "a": [
+        2,
+        1
+      ],
+      "pi": [
+        -114035,
+        -1768
+      ],
+      "orbit": 20447232,
+      "prefix": 6144,
+      "nonzeroAuxiliaryPairs": 1536,
+      "unitRoot": 7,
+      "product": 9535081512,
+      "zeta": 1103197028,
+      "residue": 5247783254,
+      "log": 9,
+      "previousResidueMatch": true,
+      "pointwiseChecks": 128,
+      "bitRatios": [
+        11925121748,
+        12461160956,
+        11901905074,
+        11087208776
+      ]
+    },
+    {
+      "p": 61,
+      "q": 51051283568977,
+      "ell": [
+        121,
+        244
+      ],
+      "a": [
+        2,
+        1
+      ],
+      "P": [
+        5,
+        6
+      ],
+      "M": [
+        -58412,
+        132328
+      ],
+      "pi": [
+        -5035671,
+        -5068856
+      ],
+      "i": 5347423886565,
+      "gaussianCofactor": [
+        -2,
+        2
+      ],
+      "orbit": 2278686720,
+      "prefix": 30720,
+      "nonzeroAuxiliaryPairs": 36480,
+      "unitRoot": 51,
+      "extraEuler": 56,
+      "ellPrimitive": 3,
+      "generators": [
+        [
+          50459522466516,
+          50459522466517
+        ],
+        [
+          1232141930059,
+          46167636362006
+        ],
+        [
+          19975374366215,
+          33911383560187
+        ],
+        [
+          12950365146497,
+          46764537316114
+        ],
+        [
+          47987771791714,
+          3546171295230
+        ],
+        [
+          20307939437325,
+          19269827289153
+        ]
+      ],
+      "product": 47719499192069,
+      "zeta": 32094813054044,
+      "residue": 39097444815941,
+      "log": 53,
+      "pointwiseChecks": 128,
+      "bitRatios": [
+        16426128667824,
+        28431672482960,
+        26801370554975,
+        33432975687305,
+        1591355718497,
+        37631834943587
+      ],
+      "numeratorDegrees": [
+        72960,
+        72960,
+        70528,
+        70528,
+        70528,
+        70528
+      ],
+      "denominatorDegrees": [
+        18240,
+        18240,
+        17632,
+        17632,
+        17632,
+        17632
+      ],
+      "transpose": {
+        "evaluationsPerPolynomial": 182400,
+        "polynomialDegrees": [
+          15360,
+          15360,
+          14848,
+          14848,
+          14848,
+          14848
+        ],
+        "bitRatios": [
+          4334916129944,
+          26095248039421,
+          41343809409574,
+          25204857609668,
+          49234256536828,
+          17381693470855
+        ],
+        "product": 47719499192069,
+        "residue": 39097444815941,
+        "log": 53,
+        "pointwiseChecks": 128,
+        "exactProductMatch": true,
+        "wallSeconds": 7.3
+      },
+      "wallSeconds": 3.55
+    }
+  ],
+  "scope": "Exact finite-field weighted theta products. The p=5,13 products use unreduced integer weights and so need only match their earlier p-th-power residue classes. p=61 two evaluation directions match the product exactly; shared polynomial arithmetic and elliptic group-law engine. No new unconditional Sha assertion."
+}
