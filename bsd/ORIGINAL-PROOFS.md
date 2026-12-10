@@ -5621,7 +5621,8 @@ Files: bsd/heat-bad17-analytic-product.py, bsd/heat-bad17-unit-places-check.mjs,
 - Lemma 3: ℓ≡3 mod 4, p odd, p | ℓ+1: a_ℓ=0, E(F_{ℓ²})=E[ℓ+1]; Frob_ℓ has eigenvalues ±1 on E[p] (conjugate to complex conjugation if the image contains the split Cartan); E(F_ℓ)[p^∞] cyclic, so the tame map E(Q)/p→E(F_ℓ)/p has rank ≤1 (observed =1 at 16 tested (ℓ,p)); kernel = "tame fine line" t(Q)P−t(P)Q. One ℓ≡−1 mod M serves all p | M. Census: (a) for all ℓ<20000, 0 failures.
 - Lemma 4 (conditional on Kolyvagin's structure theorem for the CM image over F≠Q(i)): F with 2,17 split and rank E34^F=1; one nonzero ν=1 derived Heegner class mod p ⇒ Sha(E34)[p^∞] finite.
 - Verdict: Castella's κ_p is closest in form but tautological; derived Heegner classes are closest to a global object (algebraic, Darmon 1992 refined conjecture gives a uniform leading-term formula = Heegner analogue of (T_q)).
-- Task DH-1: compute κ_ℓ for (p,F,ℓ) = (5, Q(√−111), 19) and (13, Q(√−55), 103); test whether κ_ℓ lies on the tame fine line (predicted 2P−Q mod 5, 4P−Q mod 13).
+- Lemma 5 (DH-1 outcome): if κ_1=0 (y_F torsion), then loc_λ κ_ℓ = 0 at λ=ℓO_F: red P_ℓ = (ℓ(ℓ+1)/2)X ∈ pE[ℓ+1] since 2p | ℓ+1; transverse ∩ unramified = 0. Hence κ_ℓ ∈ F_p·(t(Q)P−t(P)Q) (tame analogue of Castella Thm B). DH-1 direction test answered by proof; nonvanishing not computed (Heegner points of level 18496 lie at Im τ down to ~1e-6, degree 160).
+- Task DH-1 (original): compute κ_ℓ for (p,F,ℓ) = (5, Q(√−111), 19) and (13, Q(√−55), 103); test whether κ_ℓ lies on the tame fine line (predicted 2P−Q mod 5, 4P−Q mod 13).
 
 ---
 

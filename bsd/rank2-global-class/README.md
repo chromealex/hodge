@@ -61,6 +61,23 @@ Outcomes:
 
 Cost: Im τ ≈ √(D)·ℓ/(2A) with A ≥ 18496 gives |q| ≲ 0.16, so a few hundred coefficients per point at moderate precision. The hard part is recognising the algebraic point, or reducing mod p via degree-1 primes, in a degree-160 (respectively 416) extension. By the project rule (more than 10 minutes), this runs on the Mac.
 
+## 5. DH-1 outcome (2026-12-10): the direction test is a theorem; the nonvanishing test is not worth running
+
+**Lemma 5 (tame Castella: κ_ℓ lies on the tame fine line).** Setting of Lemma 4, with ℓ ≡ 3 mod 4 inert in F, p odd, p | ℓ+1, ℓ ≠ 17. Let λ = ℓO_F. Then loc_λ(κ_ℓ) = 0. Hence, if κ_ℓ ≠ 0, it lies in the E(Q)-part and κ_ℓ ∈ F_p·(t_ℓ(Q)P − t_ℓ(P)Q). Examples: 2P−Q mod 5 at ℓ = 19; Q at ℓ = 59; P at ℓ = 79; 4P−Q mod 13 at ℓ = 103.
+
+*Proof.* (i) λ is principal, so it splits completely in F[1]. Every prime λ' of F[ℓ] above λ is totally ramified over F[1], with inertia group G_ℓ = ⟨σ⟩ of order ℓ+1, and residue field F_{ℓ²}. All σ^i τ y_ℓ therefore have the same reduction mod λ' for a fixed τ. So red_{λ'} P_ℓ = (Σ_{i=1}^{ℓ} i) · Σ_τ red(τ y_ℓ) = (ℓ(ℓ+1)/2) · X, with X ∈ E(F_{ℓ²}) = E[ℓ+1] (Lemma 3a).
+(ii) An element Y of E[ℓ+1] ≅ (Z/(ℓ+1))² lies in pE[ℓ+1] iff ((ℓ+1)/p)·Y = 0. For Y = (ℓ(ℓ+1)/2)X this holds, because 2p | ℓ+1. The formal group at λ' is pro-ℓ, hence p-divisible, so P_ℓ ∈ pE(L) with L = F[ℓ]_{λ'}. Thus res_L(loc_λ κ_ℓ) = Kummer(P_ℓ) = 0.
+(iii) ker(H¹(F_λ,E[p]) → H¹(L,E[p])) = Hom(Gal(L/F_λ),E[p]) is the transverse subspace. κ_ℓ is unramified at λ because ∂_λκ_ℓ is the image of loc_λκ_1 and κ_1 = 0 (y_F is torsion, of 2-power order). An unramified class restricts injectively to L: L/F_λ is totally ramified, so G_L surjects onto Gal(F_λ^ur/F_λ), and Frob_{ℓ²} acts trivially on E[p]. So loc_λκ_ℓ = 0.
+(iv) loc_λ on the E(Q)-part factors through E(Q)/p → E(F_ℓ)/p, which has rank 1 (Lemma 3c). Its kernel is the tame fine line. ∎
+
+This is the transverse-condition formalism of Kolyvagin systems (Mazur–Rubin), applied when κ_1 = 0. Its output for E34 is the same statement that Castella's Thm B gives at p: the rank-2 class sits on the line cut out by its own prime. So H0 of DH-1 holds **by proof**, and no computation is needed for it.
+
+**What remains is only the scalar s_ℓ (is κ_ℓ ≠ 0?). This is not worth computing now:**
+- Its answer only re-verifies Sha[5^∞] = 0 and Sha[13^∞] = 0, which are already known (STRING-107; Calonge Fabregat route).
+- Cost, measured with `heegner_forms_explore.gp` (Heegner forms for Δ = −111·19², β = 3189). For 2 of the 160 classes, the search k ≤ 2000 finds no form [18496k, B, C] with B ≡ β mod 2N. Others need k up to 1670. So the points sit at Im τ ≈ 3·10⁻⁶ … 5·10⁻³ (near non-Atkin–Lehner cusps of X_0(2⁶·17²)), and even 30 digits need more than 10⁶ q-expansion terms. Deciding κ_ℓ mod p then needs the algebraic point of degree 160 over F. Its height grows like Σi² ≈ 2·10⁴ times ĥ(y_ℓ), so this needs thousands of digits. The alternative, the Bertolini–Darmon level-raising computation on the definite quaternion algebra of discriminant ℓ' (another Kolyvagin prime) with Eichler level 18496, has about 10⁵ ideal classes.
+
+Verdict: DH-1 is closed by Lemma 5. The open content is the same as everywhere else: a uniform formula for the scalar s_ℓ (Darmon 1992, the leading term in rank 2). No Mac run was made.
+
 ## Sources
 - F. Castella, Generalised Kato classes on CM elliptic curves of rank 2, arXiv:2204.09608 (Thms A–C, Remark 1.3.1).
 - M. Calonge Fabregat, Elliptic units, derived Heegner classes and the p-adic BSD quotient of CM elliptic curves of rank two, arXiv:2611.09192 (Conj. 3.8, Thms A–D, Hyp. 5.1).
