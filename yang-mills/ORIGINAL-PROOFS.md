@@ -9245,3 +9245,10 @@ Retention is proved for this exact elimination, but weak raw interactions are di
 Prior art actually inspected: Vairinhos and de Forcrand, exact link integration, arXiv:1409.8442 (indexed excerpt, SU(2) Bessel integral); Dobrushin conditional influence criterion, indexed excerpt of The Eigenfunctions of the Transfer Operator for the Dyson Model in a Field, DOI 10.1007/s10955-025-03476-z. Checkerboard elimination, conditional tensorization, Laplace cap estimates and Jensen are standard. Candidate technical negative increment: induced axial influence construction after every temporal plaquette has been integrated, combined with retained-band observability. No exhaustive novelty audit or independent review.
 
 Executed deterministic JS controls: 144 local geometry/staple cancellation checks, 2400 exact dot-product action checks and 20000 variational barrier checks on random unit quaternions (seed 20261210). All 22544 PASS. These are geometry and finite algebraic diagnostics, not Wilson simulations or independent proof verification. Full repo suite not run.
+
+---
+
+# PHYS-10 — T2F (I1): sector-Hölder chessboard for the 't Hooft-twisted Wilson measure (candidate)
+
+2026-12-10. Canonical text: T2F-I1-AUDIT.md "Item 8, second update".
+- Torus-direction RP fails for odd 't Hooft flux (sector signs (-1)^e). Replacement: with x2 as transfer time of the untwisted theory, Z_tw(F) = Tr(Omega K_F); for Omega-commuting insertions, sector-wise trace Hölder gives P_tw(∩A_t) <= (Z_u/Z_tw) prod_t P_u(A_t spread)^{1/N}. Cost exp(ΔF/N) per tile; crude ΔF <= 4 beta A_01 suffices at fine levels; all levels need Lemma TF: log(Z_u/Z_tw) <= C A_01/L_lat^2 (OPEN). Positivity checks pending. PROOF REVIEW OPEN.
