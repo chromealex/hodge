@@ -12,7 +12,7 @@
 |---|---|---|
 | feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
 | research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | d2c08e0 (HEAT-052 Lemmas 1–5 checked); earlier 92f4f85 (HEAT-051 checked, HEAT-052 Lemmas 2/3 checked); earlier 37beaea (BSD-STRING-23..42 triage, p=61 tower queued for Mac); earlier 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
-| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
+| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 28becbe (OT-A1..A4 checked); earlier 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
 | main (Ходж) | — | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
 
 ---
@@ -2640,6 +2640,33 @@ Moonen–Zarhin, логика верна).**
   классов на B4×E_K×E_K′ в Schoen, Moonen–Zarhin и Moonen 2010 не встречается. Оценка ветки «возможно
   ново как результат, приём стандартный» разумна. Полного поиска я не делал.
 
+## YM OT-A1…A4 (research/yang-mills 28becbe), проверка 2026-12-10
+
+**Итог: OT-A1, OT-A2, OT-A3 ВЕРНЫ. Тождество OT-A2 классическое. OT-A4 — условная программа: шаги (ii)
+и (iii) открыты, и это сказано честно.**
+
+- **OT-A1.**
+  - Обратная итерация Диакониса–Фридмана даёт X_# (произведение гауссовых мер) = μ, так как μ инвариантна
+    относительно каждого обновления узла.
+  - Якобиан одного прохода: dx′ = A_lo dx′ + A_up dx, отсюда G = (I − A_lo)^{−1}A_up. Производная по шуму
+    и цепочка по проходам верны.
+- **OT-A2.** Пересчитал руками.
+  - Из M + Mᵀ − H = D следует H − GᵀHG = HM^{−T}DM^{−1}H = (I−G)ᵀD(I−G).
+  - Следствие: xᵀ(H − GᵀHG)x ≥ λ_min(D)·‖Hx‖²/‖M‖², и ‖Hx‖² ≥ λ₊·xᵀHx. Верно.
+  - Это классическое энергетическое тождество Гаусса–Зейделя (сходимость метода для SPD; стохастическая
+    версия — Goodman–Sokal 1989). Нового здесь нет.
+  - Оценка Комбса–Томаса дана с неоптимальными константами, по существу верна.
+  - Наблюдение «Добрушин слеп к твисту» (сумма модулей по строке = 1 при λ₊ > 0) верно и полезно.
+- **OT-A3.** Если выполнен LD, геометрический ряд по s вместе с OT-5′ (гауссова опора, C = I) и OT-7 даёт
+  кластеризацию и щель ≥ 1/r. Верно. Сходимость на факторе по калибровке принята как допущение, это
+  сказано.
+- **OT-A4.**
+  - (i) доказано (OT-A2);
+  - (iv) верно: плотность |V|³ в R⁴ даёт E|V|^{−p} < ∞ при p < 4;
+  - (ii) и (iii) открыты; лемма о редких плохих шагах не записана.
+  Получается программа нового (не кластерного) доказательства теоремы Мисуми для T2F. Для R⁴ она не
+  работает: запаса нет (сказано в тексте).
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -2649,6 +2676,7 @@ Moonen–Zarhin, логика верна).**
 
 ## Журнал
 
+- 2026-12-10: YM OT-A1…A4 (28becbe): A1–A3 ВЕРНЫ (A2 = классическое энергетическое тождество Гаусса–Зейделя, перепроверено руками), A4 — условная программа, (ii)(iii) открыты.
 - 2026-12-10: AB6-009 (ec867ff) ВЕРНО: Sym²-тождество, ∧²-инварианты; свой ab6_009_check.py — все линии Ходжа разложимы во всех 17 семействах (72/864/2592/6048), партнёры — все куски Ферма; шаг 4 по mixed_products.py + Moonen–Zarhin.
 - 2026-12-10: Kuga–Satake KS-3 (d14f407) ВЕРНО: B–L Cor 6.1 покрывает M₃,₁ (замыкание M₀,₁), Huybrechts Thm 0.2 — рациональной Ходжевой изометрии достаточно, σ′ по Торелли; дыра: σ*_S≅блочный ρ не показано — закрывается тем, что σ* тривиально на A_T, и T(3,0)=U⊕U(3)⊕A₂⁵⊂U⊕U⊕A₂⁵. Кимура для ВСЕХ S∈M₃,₀ (B–L Cor 2.16), новое относительно B–L Rem 6.7.
 - 2026-12-10: BSD BAD17-IR/STRING-125 (75c73eb): Ш(E34)[17^∞]=0 без GRH — логика ВЕРНА (Фридман R(L)>27.7 ⇒ I<1.1e18 ⇒ A/R_u=1/160000 точно; det mod 289 v17=1 на двух простых). Сам не пересчитывал; = Jaswal Lemma 8.6.
