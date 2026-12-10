@@ -7052,3 +7052,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-44 — reversed integral control and vertical exponent
 
 **Status:** audited Castella author revision dated 2026-12-08, Prop. 6.2.1 and (6.7). Under prior Sha-free/nonanomalous/primitive inputs and source auxiliary hypotheses, base reversed groups are exactly rank-one compact/divisible discrete lattices; exact control and Nakayama give X free, complementary cone duality gives compact specialization isomorphism and M free. The normalized integral diagonal class index a is reduced to 2a=v_pi(F_aux(0))+d, with missing exponent d at the vertical height-one prime erased by inverting p. No actual index computed. 146 independently recomputed point counts, 438 local splits, 100 formal ambiguity cases PASS. Specialized application novelty unverified; no new Sha closure or BSD proof. [Proof and handoff](theory-string-44-reversed-integral-control.md).
+
+
+---
+
+## BSD-STRING-45 — primitive Katz mu and auxiliary Frobenius selection
+
+**Status:** Hsieh/Finis mu formula applied to primitive self-dual auxiliary branch at Q(i): nonsplit place above 2 has local value -1 at rational -1, hence mu zero. Under inherited free-module and rational comparison hypotheses, primitive class factor f0 has (F_aux)=(f0²), even lambda and valuation at augmentation, d=2 mu(f) (unknown geometric content). Explicit Gaussian prime argument supplies residual p-distinguished auxiliary ring class characters at two of 29,37,73 for each good split p. 292 actual local arithmetic checks plus 108 synthetic square checks and 96 nonsquare rejections PASS. No auxiliary complex values or raw diagonal cycles computed, no new Sha closure or BSD proof. Specialized deduction priority unverified. [Proof and handoff](theory-string-45-primitive-katz.md).

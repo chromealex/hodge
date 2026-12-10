@@ -1,0 +1,3517 @@
+{
+  "status": "PASS_EXACT_AUXILIARY_FROBENIUS",
+  "primeCount": 146,
+  "auxiliaryChecks": 292,
+  "depthDistribution": {
+    "1": 284,
+    "2": 8
+  },
+  "squareChecks": 108,
+  "nonsquareChecks": 96,
+  "rows": [
+    {
+      "p": 5,
+      "ell": 29,
+      "gaussian": [
+        1,
+        2
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "705",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 5,
+      "ell": 37,
+      "gaussian": [
+        1,
+        2
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "93",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 13,
+      "ell": 29,
+      "gaussian": [
+        2,
+        3
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "555",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 13,
+      "ell": 37,
+      "gaussian": [
+        2,
+        3
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1266",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 29,
+      "ell": 37,
+      "gaussian": [
+        2,
+        5
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "316",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 29,
+      "ell": 73,
+      "gaussian": [
+        2,
+        5
+      ],
+      "v": 1,
+      "conductor": "5329",
+      "ratio": "2588",
+      "proEllFrobeniusOrder": 73
+    },
+    {
+      "p": 37,
+      "ell": 29,
+      "gaussian": [
+        1,
+        6
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "126",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 37,
+      "ell": 73,
+      "gaussian": [
+        1,
+        6
+      ],
+      "v": 1,
+      "conductor": "5329",
+      "ratio": "3060",
+      "proEllFrobeniusOrder": 73
+    },
+    {
+      "p": 41,
+      "ell": 29,
+      "gaussian": [
+        4,
+        5
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "409",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 41,
+      "ell": 37,
+      "gaussian": [
+        4,
+        5
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "548",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 53,
+      "ell": 29,
+      "gaussian": [
+        2,
+        7
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "719",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 53,
+      "ell": 37,
+      "gaussian": [
+        2,
+        7
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1120",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 61,
+      "ell": 29,
+      "gaussian": [
+        5,
+        6
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "826",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 61,
+      "ell": 37,
+      "gaussian": [
+        5,
+        6
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "272",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 73,
+      "ell": 29,
+      "gaussian": [
+        3,
+        8
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "752",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 73,
+      "ell": 37,
+      "gaussian": [
+        3,
+        8
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "470",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 89,
+      "ell": 29,
+      "gaussian": [
+        5,
+        8
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "301",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 89,
+      "ell": 37,
+      "gaussian": [
+        5,
+        8
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1243",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 97,
+      "ell": 29,
+      "gaussian": [
+        4,
+        9
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "628",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 97,
+      "ell": 37,
+      "gaussian": [
+        4,
+        9
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1060",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 101,
+      "ell": 29,
+      "gaussian": [
+        1,
+        10
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "182",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 101,
+      "ell": 37,
+      "gaussian": [
+        1,
+        10
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "971",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 109,
+      "ell": 29,
+      "gaussian": [
+        3,
+        10
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "747",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 109,
+      "ell": 37,
+      "gaussian": [
+        3,
+        10
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "365",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 113,
+      "ell": 29,
+      "gaussian": [
+        7,
+        8
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "688",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 113,
+      "ell": 37,
+      "gaussian": [
+        7,
+        8
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "976",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 137,
+      "ell": 29,
+      "gaussian": [
+        4,
+        11
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "443",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 137,
+      "ell": 37,
+      "gaussian": [
+        4,
+        11
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "604",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 149,
+      "ell": 29,
+      "gaussian": [
+        7,
+        10
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "168",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 149,
+      "ell": 37,
+      "gaussian": [
+        7,
+        10
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "863",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 157,
+      "ell": 29,
+      "gaussian": [
+        6,
+        11
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "50",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 157,
+      "ell": 37,
+      "gaussian": [
+        6,
+        11
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1057",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 173,
+      "ell": 29,
+      "gaussian": [
+        2,
+        13
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "585",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 173,
+      "ell": 37,
+      "gaussian": [
+        2,
+        13
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "145",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 181,
+      "ell": 29,
+      "gaussian": [
+        9,
+        10
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "194",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 181,
+      "ell": 37,
+      "gaussian": [
+        9,
+        10
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1039",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 193,
+      "ell": 29,
+      "gaussian": [
+        7,
+        12
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "240",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 193,
+      "ell": 37,
+      "gaussian": [
+        7,
+        12
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "683",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 197,
+      "ell": 29,
+      "gaussian": [
+        1,
+        14
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "658",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 197,
+      "ell": 37,
+      "gaussian": [
+        1,
+        14
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "377",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 229,
+      "ell": 29,
+      "gaussian": [
+        2,
+        15
+      ],
+      "v": 2,
+      "conductor": "24389",
+      "ratio": "4145",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 229,
+      "ell": 37,
+      "gaussian": [
+        2,
+        15
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1040",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 233,
+      "ell": 29,
+      "gaussian": [
+        8,
+        13
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "361",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 233,
+      "ell": 37,
+      "gaussian": [
+        8,
+        13
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "151",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 241,
+      "ell": 29,
+      "gaussian": [
+        4,
+        15
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "372",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 241,
+      "ell": 37,
+      "gaussian": [
+        4,
+        15
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "171",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 257,
+      "ell": 29,
+      "gaussian": [
+        1,
+        16
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "207",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 257,
+      "ell": 37,
+      "gaussian": [
+        1,
+        16
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1308",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 269,
+      "ell": 29,
+      "gaussian": [
+        10,
+        13
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "327",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 269,
+      "ell": 37,
+      "gaussian": [
+        10,
+        13
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "693",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 277,
+      "ell": 29,
+      "gaussian": [
+        9,
+        14
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "383",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 277,
+      "ell": 37,
+      "gaussian": [
+        9,
+        14
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "536",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 281,
+      "ell": 29,
+      "gaussian": [
+        5,
+        16
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "663",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 281,
+      "ell": 37,
+      "gaussian": [
+        5,
+        16
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1313",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 293,
+      "ell": 29,
+      "gaussian": [
+        2,
+        17
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "264",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 293,
+      "ell": 37,
+      "gaussian": [
+        2,
+        17
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "699",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 313,
+      "ell": 29,
+      "gaussian": [
+        12,
+        13
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "777",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 313,
+      "ell": 37,
+      "gaussian": [
+        12,
+        13
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "742",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 317,
+      "ell": 29,
+      "gaussian": [
+        11,
+        14
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "350",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 317,
+      "ell": 37,
+      "gaussian": [
+        11,
+        14
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "243",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 337,
+      "ell": 29,
+      "gaussian": [
+        9,
+        16
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "606",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 337,
+      "ell": 37,
+      "gaussian": [
+        9,
+        16
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "786",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 349,
+      "ell": 29,
+      "gaussian": [
+        5,
+        18
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "295",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 349,
+      "ell": 37,
+      "gaussian": [
+        5,
+        18
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "287",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 353,
+      "ell": 29,
+      "gaussian": [
+        8,
+        17
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "486",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 353,
+      "ell": 37,
+      "gaussian": [
+        8,
+        17
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "679",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 373,
+      "ell": 29,
+      "gaussian": [
+        7,
+        18
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "45",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 373,
+      "ell": 37,
+      "gaussian": [
+        7,
+        18
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "104",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 389,
+      "ell": 29,
+      "gaussian": [
+        10,
+        17
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "578",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 389,
+      "ell": 37,
+      "gaussian": [
+        10,
+        17
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "964",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 397,
+      "ell": 29,
+      "gaussian": [
+        6,
+        19
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "296",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 397,
+      "ell": 37,
+      "gaussian": [
+        6,
+        19
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "225",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 401,
+      "ell": 29,
+      "gaussian": [
+        1,
+        20
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "152",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 401,
+      "ell": 37,
+      "gaussian": [
+        1,
+        20
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "970",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 409,
+      "ell": 29,
+      "gaussian": [
+        3,
+        20
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "630",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 409,
+      "ell": 37,
+      "gaussian": [
+        3,
+        20
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1071",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 421,
+      "ell": 29,
+      "gaussian": [
+        14,
+        15
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "742",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 421,
+      "ell": 37,
+      "gaussian": [
+        14,
+        15
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1206",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 433,
+      "ell": 29,
+      "gaussian": [
+        12,
+        17
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "452",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 433,
+      "ell": 37,
+      "gaussian": [
+        12,
+        17
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "53",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 449,
+      "ell": 29,
+      "gaussian": [
+        7,
+        20
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "420",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 449,
+      "ell": 37,
+      "gaussian": [
+        7,
+        20
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "621",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 457,
+      "ell": 29,
+      "gaussian": [
+        4,
+        21
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "419",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 457,
+      "ell": 37,
+      "gaussian": [
+        4,
+        21
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "782",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 461,
+      "ell": 29,
+      "gaussian": [
+        10,
+        19
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "46",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 461,
+      "ell": 37,
+      "gaussian": [
+        10,
+        19
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1355",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 509,
+      "ell": 29,
+      "gaussian": [
+        5,
+        22
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "149",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 509,
+      "ell": 37,
+      "gaussian": [
+        5,
+        22
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "558",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 521,
+      "ell": 29,
+      "gaussian": [
+        11,
+        20
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "683",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 521,
+      "ell": 37,
+      "gaussian": [
+        11,
+        20
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1194",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 541,
+      "ell": 29,
+      "gaussian": [
+        10,
+        21
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "838",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 541,
+      "ell": 37,
+      "gaussian": [
+        10,
+        21
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "32",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 557,
+      "ell": 29,
+      "gaussian": [
+        14,
+        19
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "442",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 557,
+      "ell": 37,
+      "gaussian": [
+        14,
+        19
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "866",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 569,
+      "ell": 29,
+      "gaussian": [
+        13,
+        20
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "445",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 569,
+      "ell": 37,
+      "gaussian": [
+        13,
+        20
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "542",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 577,
+      "ell": 29,
+      "gaussian": [
+        1,
+        24
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "686",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 577,
+      "ell": 37,
+      "gaussian": [
+        1,
+        24
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "991",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 593,
+      "ell": 29,
+      "gaussian": [
+        8,
+        23
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "643",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 593,
+      "ell": 37,
+      "gaussian": [
+        8,
+        23
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "522",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 601,
+      "ell": 29,
+      "gaussian": [
+        5,
+        24
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "133",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 601,
+      "ell": 37,
+      "gaussian": [
+        5,
+        24
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "736",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 613,
+      "ell": 29,
+      "gaussian": [
+        17,
+        18
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "602",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 613,
+      "ell": 37,
+      "gaussian": [
+        17,
+        18
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "885",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 617,
+      "ell": 29,
+      "gaussian": [
+        16,
+        19
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "366",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 617,
+      "ell": 37,
+      "gaussian": [
+        16,
+        19
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "195",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 641,
+      "ell": 29,
+      "gaussian": [
+        4,
+        25
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "597",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 641,
+      "ell": 37,
+      "gaussian": [
+        4,
+        25
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "373",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 653,
+      "ell": 29,
+      "gaussian": [
+        13,
+        22
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "454",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 653,
+      "ell": 37,
+      "gaussian": [
+        13,
+        22
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "819",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 661,
+      "ell": 29,
+      "gaussian": [
+        6,
+        25
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "547",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 661,
+      "ell": 37,
+      "gaussian": [
+        6,
+        25
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "483",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 673,
+      "ell": 29,
+      "gaussian": [
+        12,
+        23
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "223",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 673,
+      "ell": 37,
+      "gaussian": [
+        12,
+        23
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1322",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 677,
+      "ell": 29,
+      "gaussian": [
+        1,
+        26
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "427",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 677,
+      "ell": 37,
+      "gaussian": [
+        1,
+        26
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "374",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 701,
+      "ell": 29,
+      "gaussian": [
+        5,
+        26
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "343",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 701,
+      "ell": 37,
+      "gaussian": [
+        5,
+        26
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "933",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 709,
+      "ell": 29,
+      "gaussian": [
+        15,
+        22
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "364",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 709,
+      "ell": 37,
+      "gaussian": [
+        15,
+        22
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "68",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 733,
+      "ell": 29,
+      "gaussian": [
+        2,
+        27
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "394",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 733,
+      "ell": 37,
+      "gaussian": [
+        2,
+        27
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "48",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 757,
+      "ell": 29,
+      "gaussian": [
+        9,
+        26
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "69",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 757,
+      "ell": 37,
+      "gaussian": [
+        9,
+        26
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1238",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 761,
+      "ell": 29,
+      "gaussian": [
+        19,
+        20
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "42",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 761,
+      "ell": 37,
+      "gaussian": [
+        19,
+        20
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1135",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 769,
+      "ell": 29,
+      "gaussian": [
+        12,
+        25
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "214",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 769,
+      "ell": 37,
+      "gaussian": [
+        12,
+        25
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1141",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 773,
+      "ell": 29,
+      "gaussian": [
+        17,
+        22
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "801",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 773,
+      "ell": 37,
+      "gaussian": [
+        17,
+        22
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "453",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 797,
+      "ell": 29,
+      "gaussian": [
+        11,
+        26
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "722",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 797,
+      "ell": 37,
+      "gaussian": [
+        11,
+        26
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "882",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 809,
+      "ell": 29,
+      "gaussian": [
+        5,
+        28
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "322",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 809,
+      "ell": 37,
+      "gaussian": [
+        5,
+        28
+      ],
+      "v": 2,
+      "conductor": "50653",
+      "ratio": "20891",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 821,
+      "ell": 29,
+      "gaussian": [
+        14,
+        25
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "731",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 821,
+      "ell": 37,
+      "gaussian": [
+        14,
+        25
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "988",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 829,
+      "ell": 29,
+      "gaussian": [
+        10,
+        27
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "380",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 829,
+      "ell": 37,
+      "gaussian": [
+        10,
+        27
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "845",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 853,
+      "ell": 29,
+      "gaussian": [
+        18,
+        23
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "359",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 853,
+      "ell": 37,
+      "gaussian": [
+        18,
+        23
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1179",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 857,
+      "ell": 29,
+      "gaussian": [
+        4,
+        29
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "175",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 857,
+      "ell": 37,
+      "gaussian": [
+        4,
+        29
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "224",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 877,
+      "ell": 29,
+      "gaussian": [
+        6,
+        29
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "117",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 877,
+      "ell": 37,
+      "gaussian": [
+        6,
+        29
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "250",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 881,
+      "ell": 29,
+      "gaussian": [
+        16,
+        25
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "159",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 881,
+      "ell": 37,
+      "gaussian": [
+        16,
+        25
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "255",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 929,
+      "ell": 29,
+      "gaussian": [
+        20,
+        23
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "819",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 929,
+      "ell": 37,
+      "gaussian": [
+        20,
+        23
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1246",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 937,
+      "ell": 29,
+      "gaussian": [
+        19,
+        24
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "799",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 937,
+      "ell": 37,
+      "gaussian": [
+        19,
+        24
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "213",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 941,
+      "ell": 29,
+      "gaussian": [
+        10,
+        29
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "407",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 941,
+      "ell": 37,
+      "gaussian": [
+        10,
+        29
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "710",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 953,
+      "ell": 29,
+      "gaussian": [
+        13,
+        28
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "674",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 953,
+      "ell": 37,
+      "gaussian": [
+        13,
+        28
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1248",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 977,
+      "ell": 29,
+      "gaussian": [
+        4,
+        31
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "74",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 977,
+      "ell": 37,
+      "gaussian": [
+        4,
+        31
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "791",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 997,
+      "ell": 29,
+      "gaussian": [
+        6,
+        31
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "356",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 997,
+      "ell": 37,
+      "gaussian": [
+        6,
+        31
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1030",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1009,
+      "ell": 29,
+      "gaussian": [
+        15,
+        28
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "477",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1009,
+      "ell": 37,
+      "gaussian": [
+        15,
+        28
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "67",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1013,
+      "ell": 29,
+      "gaussian": [
+        22,
+        23
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "461",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1013,
+      "ell": 37,
+      "gaussian": [
+        22,
+        23
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "79",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1021,
+      "ell": 29,
+      "gaussian": [
+        11,
+        30
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "702",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1021,
+      "ell": 37,
+      "gaussian": [
+        11,
+        30
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "634",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1033,
+      "ell": 29,
+      "gaussian": [
+        3,
+        32
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "592",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1033,
+      "ell": 37,
+      "gaussian": [
+        3,
+        32
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "201",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1049,
+      "ell": 29,
+      "gaussian": [
+        5,
+        32
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "313",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1049,
+      "ell": 37,
+      "gaussian": [
+        5,
+        32
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "438",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1061,
+      "ell": 29,
+      "gaussian": [
+        10,
+        31
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "39",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1061,
+      "ell": 37,
+      "gaussian": [
+        10,
+        31
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "474",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1069,
+      "ell": 29,
+      "gaussian": [
+        13,
+        30
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "576",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1069,
+      "ell": 37,
+      "gaussian": [
+        13,
+        30
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "798",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1093,
+      "ell": 29,
+      "gaussian": [
+        2,
+        33
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "154",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1093,
+      "ell": 37,
+      "gaussian": [
+        2,
+        33
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "816",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1097,
+      "ell": 29,
+      "gaussian": [
+        16,
+        29
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "465",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1097,
+      "ell": 37,
+      "gaussian": [
+        16,
+        29
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1128",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1109,
+      "ell": 29,
+      "gaussian": [
+        22,
+        25
+      ],
+      "v": 2,
+      "conductor": "24389",
+      "ratio": "14493",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1109,
+      "ell": 37,
+      "gaussian": [
+        22,
+        25
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "90",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1117,
+      "ell": 29,
+      "gaussian": [
+        21,
+        26
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "73",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1117,
+      "ell": 37,
+      "gaussian": [
+        21,
+        26
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "173",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1129,
+      "ell": 29,
+      "gaussian": [
+        20,
+        27
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "833",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1129,
+      "ell": 37,
+      "gaussian": [
+        20,
+        27
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "610",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1153,
+      "ell": 29,
+      "gaussian": [
+        8,
+        33
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "306",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1153,
+      "ell": 37,
+      "gaussian": [
+        8,
+        33
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "980",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1181,
+      "ell": 29,
+      "gaussian": [
+        5,
+        34
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "708",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1181,
+      "ell": 37,
+      "gaussian": [
+        5,
+        34
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "326",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1193,
+      "ell": 29,
+      "gaussian": [
+        13,
+        32
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "245",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1193,
+      "ell": 37,
+      "gaussian": [
+        13,
+        32
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "953",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1201,
+      "ell": 29,
+      "gaussian": [
+        24,
+        25
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "251",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1201,
+      "ell": 37,
+      "gaussian": [
+        24,
+        25
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "721",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1213,
+      "ell": 29,
+      "gaussian": [
+        22,
+        27
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "440",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1213,
+      "ell": 37,
+      "gaussian": [
+        22,
+        27
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "541",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1217,
+      "ell": 29,
+      "gaussian": [
+        16,
+        31
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "198",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1217,
+      "ell": 37,
+      "gaussian": [
+        16,
+        31
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "529",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1229,
+      "ell": 29,
+      "gaussian": [
+        2,
+        35
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "482",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1229,
+      "ell": 37,
+      "gaussian": [
+        2,
+        35
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "586",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1237,
+      "ell": 29,
+      "gaussian": [
+        9,
+        34
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "101",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1237,
+      "ell": 37,
+      "gaussian": [
+        9,
+        34
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1011",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1249,
+      "ell": 29,
+      "gaussian": [
+        15,
+        32
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "10",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1249,
+      "ell": 37,
+      "gaussian": [
+        15,
+        32
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "86",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1277,
+      "ell": 29,
+      "gaussian": [
+        11,
+        34
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "691",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1277,
+      "ell": 37,
+      "gaussian": [
+        11,
+        34
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "801",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1289,
+      "ell": 29,
+      "gaussian": [
+        8,
+        35
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "441",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1289,
+      "ell": 37,
+      "gaussian": [
+        8,
+        35
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1095",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1297,
+      "ell": 29,
+      "gaussian": [
+        1,
+        36
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "710",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1297,
+      "ell": 37,
+      "gaussian": [
+        1,
+        36
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1289",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1301,
+      "ell": 29,
+      "gaussian": [
+        25,
+        26
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "209",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1301,
+      "ell": 37,
+      "gaussian": [
+        25,
+        26
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "200",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1321,
+      "ell": 29,
+      "gaussian": [
+        5,
+        36
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "573",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1321,
+      "ell": 37,
+      "gaussian": [
+        5,
+        36
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1231",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1361,
+      "ell": 29,
+      "gaussian": [
+        20,
+        31
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "163",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1361,
+      "ell": 37,
+      "gaussian": [
+        20,
+        31
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "930",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1373,
+      "ell": 29,
+      "gaussian": [
+        2,
+        37
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "276",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1373,
+      "ell": 37,
+      "gaussian": [
+        2,
+        37
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "223",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1381,
+      "ell": 29,
+      "gaussian": [
+        15,
+        34
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "124",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1381,
+      "ell": 37,
+      "gaussian": [
+        15,
+        34
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1083",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1409,
+      "ell": 29,
+      "gaussian": [
+        25,
+        28
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "810",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1409,
+      "ell": 37,
+      "gaussian": [
+        25,
+        28
+      ],
+      "v": 2,
+      "conductor": "50653",
+      "ratio": "22949",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1429,
+      "ell": 29,
+      "gaussian": [
+        23,
+        30
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "77",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1429,
+      "ell": 37,
+      "gaussian": [
+        23,
+        30
+      ],
+      "v": 2,
+      "conductor": "50653",
+      "ratio": "2662",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1433,
+      "ell": 29,
+      "gaussian": [
+        8,
+        37
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "563",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1433,
+      "ell": 37,
+      "gaussian": [
+        8,
+        37
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "741",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1453,
+      "ell": 29,
+      "gaussian": [
+        3,
+        38
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "105",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1453,
+      "ell": 37,
+      "gaussian": [
+        3,
+        38
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "219",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1481,
+      "ell": 29,
+      "gaussian": [
+        16,
+        35
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "450",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1481,
+      "ell": 37,
+      "gaussian": [
+        16,
+        35
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "978",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1489,
+      "ell": 29,
+      "gaussian": [
+        20,
+        33
+      ],
+      "v": 2,
+      "conductor": "24389",
+      "ratio": "416",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1489,
+      "ell": 37,
+      "gaussian": [
+        20,
+        33
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "380",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1493,
+      "ell": 29,
+      "gaussian": [
+        7,
+        38
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "288",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1493,
+      "ell": 37,
+      "gaussian": [
+        7,
+        38
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "568",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1549,
+      "ell": 29,
+      "gaussian": [
+        18,
+        35
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "472",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1549,
+      "ell": 37,
+      "gaussian": [
+        18,
+        35
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "274",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1553,
+      "ell": 29,
+      "gaussian": [
+        23,
+        32
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "716",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1553,
+      "ell": 37,
+      "gaussian": [
+        23,
+        32
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1283",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1597,
+      "ell": 29,
+      "gaussian": [
+        21,
+        34
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "685",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1597,
+      "ell": 37,
+      "gaussian": [
+        21,
+        34
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1204",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1601,
+      "ell": 29,
+      "gaussian": [
+        1,
+        40
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "488",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1601,
+      "ell": 37,
+      "gaussian": [
+        1,
+        40
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "358",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1609,
+      "ell": 29,
+      "gaussian": [
+        3,
+        40
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "728",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1609,
+      "ell": 37,
+      "gaussian": [
+        3,
+        40
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "561",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1613,
+      "ell": 29,
+      "gaussian": [
+        13,
+        38
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "699",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1613,
+      "ell": 37,
+      "gaussian": [
+        13,
+        38
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "822",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1621,
+      "ell": 29,
+      "gaussian": [
+        10,
+        39
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "795",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1621,
+      "ell": 37,
+      "gaussian": [
+        10,
+        39
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "840",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1637,
+      "ell": 29,
+      "gaussian": [
+        26,
+        31
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "257",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1637,
+      "ell": 37,
+      "gaussian": [
+        26,
+        31
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "340",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1657,
+      "ell": 29,
+      "gaussian": [
+        19,
+        36
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "586",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1657,
+      "ell": 37,
+      "gaussian": [
+        19,
+        36
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "890",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1669,
+      "ell": 29,
+      "gaussian": [
+        15,
+        38
+      ],
+      "v": 2,
+      "conductor": "24389",
+      "ratio": "5620",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1669,
+      "ell": 37,
+      "gaussian": [
+        15,
+        38
+      ],
+      "v": 2,
+      "conductor": "50653",
+      "ratio": "10165",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1693,
+      "ell": 29,
+      "gaussian": [
+        18,
+        37
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "206",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1693,
+      "ell": 37,
+      "gaussian": [
+        18,
+        37
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "482",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1697,
+      "ell": 29,
+      "gaussian": [
+        4,
+        41
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "337",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1697,
+      "ell": 37,
+      "gaussian": [
+        4,
+        41
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "450",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1709,
+      "ell": 29,
+      "gaussian": [
+        22,
+        35
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "193",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1709,
+      "ell": 37,
+      "gaussian": [
+        22,
+        35
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "564",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1721,
+      "ell": 29,
+      "gaussian": [
+        11,
+        40
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "650",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1721,
+      "ell": 37,
+      "gaussian": [
+        11,
+        40
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "720",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1733,
+      "ell": 29,
+      "gaussian": [
+        17,
+        38
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "208",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1733,
+      "ell": 37,
+      "gaussian": [
+        17,
+        38
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "288",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1741,
+      "ell": 29,
+      "gaussian": [
+        29,
+        30
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "695",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1741,
+      "ell": 37,
+      "gaussian": [
+        29,
+        30
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1250",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1753,
+      "ell": 29,
+      "gaussian": [
+        27,
+        32
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "283",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1753,
+      "ell": 37,
+      "gaussian": [
+        27,
+        32
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "294",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1777,
+      "ell": 29,
+      "gaussian": [
+        16,
+        39
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "543",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1777,
+      "ell": 37,
+      "gaussian": [
+        16,
+        39
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "895",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1789,
+      "ell": 29,
+      "gaussian": [
+        5,
+        42
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "239",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1789,
+      "ell": 37,
+      "gaussian": [
+        5,
+        42
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "931",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1801,
+      "ell": 29,
+      "gaussian": [
+        24,
+        35
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "114",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1801,
+      "ell": 37,
+      "gaussian": [
+        24,
+        35
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "913",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1861,
+      "ell": 29,
+      "gaussian": [
+        30,
+        31
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "125",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1861,
+      "ell": 37,
+      "gaussian": [
+        30,
+        31
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1046",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1873,
+      "ell": 29,
+      "gaussian": [
+        28,
+        33
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "263",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1873,
+      "ell": 37,
+      "gaussian": [
+        28,
+        33
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "279",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1877,
+      "ell": 29,
+      "gaussian": [
+        14,
+        41
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "113",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1877,
+      "ell": 37,
+      "gaussian": [
+        14,
+        41
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "566",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1889,
+      "ell": 29,
+      "gaussian": [
+        17,
+        40
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "584",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1889,
+      "ell": 37,
+      "gaussian": [
+        17,
+        40
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1038",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1901,
+      "ell": 29,
+      "gaussian": [
+        26,
+        35
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "680",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1901,
+      "ell": 37,
+      "gaussian": [
+        26,
+        35
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "865",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1913,
+      "ell": 29,
+      "gaussian": [
+        8,
+        43
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "402",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1913,
+      "ell": 37,
+      "gaussian": [
+        8,
+        43
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "268",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1933,
+      "ell": 29,
+      "gaussian": [
+        13,
+        42
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "621",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1933,
+      "ell": 37,
+      "gaussian": [
+        13,
+        42
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1299",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1949,
+      "ell": 29,
+      "gaussian": [
+        10,
+        43
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "283",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1949,
+      "ell": 37,
+      "gaussian": [
+        10,
+        43
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "1353",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1973,
+      "ell": 29,
+      "gaussian": [
+        23,
+        38
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "457",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1973,
+      "ell": 37,
+      "gaussian": [
+        23,
+        38
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "770",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1993,
+      "ell": 29,
+      "gaussian": [
+        12,
+        43
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "474",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1993,
+      "ell": 37,
+      "gaussian": [
+        12,
+        43
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "35",
+      "proEllFrobeniusOrder": 37
+    },
+    {
+      "p": 1997,
+      "ell": 29,
+      "gaussian": [
+        29,
+        34
+      ],
+      "v": 1,
+      "conductor": "841",
+      "ratio": "811",
+      "proEllFrobeniusOrder": 29
+    },
+    {
+      "p": 1997,
+      "ell": 37,
+      "gaussian": [
+        29,
+        34
+      ],
+      "v": 1,
+      "conductor": "1369",
+      "ratio": "138",
+      "proEllFrobeniusOrder": 37
+    }
+  ]
+}
