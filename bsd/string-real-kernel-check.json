@@ -1,0 +1,55 @@
+{
+  "status": "PASS_EXACT_CYCLOTOMIC_SUPPORT",
+  "support": [
+    {
+      "p": 5,
+      "D": 2,
+      "checks": 200,
+      "thresholdChecks": 170
+    },
+    {
+      "p": 13,
+      "D": 4,
+      "checks": 1000,
+      "thresholdChecks": 750
+    },
+    {
+      "p": 61,
+      "D": 16,
+      "checks": 5800,
+      "thresholdChecks": 2030
+    }
+  ],
+  "floatingDiagnosticsOnly": [
+    {
+      "k": 2,
+      "m": 25,
+      "H": 1,
+      "approx": 5.336552210088247
+    },
+    {
+      "k": 3,
+      "m": 125,
+      "H": 2,
+      "approx": 0.11763600709294382
+    },
+    {
+      "k": 4,
+      "m": 625,
+      "H": 5,
+      "approx": 6.513230069982293
+    },
+    {
+      "k": 5,
+      "m": 3125,
+      "H": 12,
+      "approx": 8.484435133798018
+    },
+    {
+      "k": 6,
+      "m": 15625,
+      "H": 27,
+      "approx": 6.795440599670218
+    }
+  ]
+}

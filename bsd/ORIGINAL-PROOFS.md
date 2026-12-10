@@ -7010,3 +7010,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-38 — leading scalar by cyclotomic traces
 
 **Status:** exact Lagrange trace reconstruction of c2 modulo p^n from nontrivial finite characters, optimal local trace-precision bound for independent errors via different, and second-digit identity using low-level moments plus c_(p+1) mod p. Executed independent C replay at 5,13,61 (PASS; raw c2 residues 8,21,1525). No new digits or Sha closure, no common zeta element or complex comparison. Classical interpolation and trace duality; specialization novelty unverified. [Proof and handoff](theory-string-38-trace-leading.md).
+
+
+---
+
+## BSD-STRING-39 — direct real derivative kernel and improved frequency separation
+
+**Status:** exact homogeneous cyclotomic separation replaces p-1 by phi(p-1); uniform Fourier estimate with delta=min(1/4,1/(2 phi(p-1))), direct weighted single-limit formula for L''/(2 Omega) from trivial Teichmueller symbol sums. 7000 exact support checks PASS (2950 cutoff checks); five floating diagnostics fluctuate and are not certificates. Classical determination, Weil and Mellin inputs; specialized estimate novelty unverified. No regulator comparison, no new Sha closure, no BSD proof. [Proof and handoff](theory-string-39-real-kernel.md).
