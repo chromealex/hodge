@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "prime": 980893,
+  "centerProjections": 3924,
+  "independentTranslationChecks": 66,
+  "noninitialTranslationPaths": 7,
+  "sigmaChecks": 12,
+  "parameterShiftChecks": 12,
+  "fibers": 1308,
+  "branches": 158268,
+  "rankHist5": {
+    "6": 1,
+    "7": 158267
+  },
+  "rankHist6": {
+    "7": 1,
+    "8": 158267
+  },
+  "distinctSevenSpaces": 158267,
+  "maxMultiplicity": 1,
+  "exceptional5": [
+    {
+      "t": 980891,
+      "ex": [
+        0,
+        0,
+        0
+      ],
+      "us": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "possible7": [
+    {
+      "t": 980891,
+      "ex": [
+        0,
+        0,
+        0
+      ],
+      "us": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "k6": 2,
+  "k7": 1,
+  "intermediatePointCap": 233,
+  "pairHist": {
+    "2": {
+      "8": 158267
+    },
+    "3": {
+      "8": 158267
+    },
+    "4": {
+      "8": 158267
+    },
+    "5": {
+      "8": 158267
+    },
+    "6": {
+      "8": 158267
+    }
+  },
+  "pairExceptions": {},
+  "pairRankChecks": 791335,
+  "p7OtherOccupancy": 0,
+  "caseCaps": [
+    227,
+    227,
+    183,
+    139,
+    95,
+    51,
+    7
+  ],
+  "rationalPointCap": 227,
+  "primitiveCoefficientCap": 226,
+  "offsetsSHA256": "2a4775ad342da9f4bb2c8193abbbefcf4cbf6f71e55d215c565af38779fbc9ca",
+  "filteredBaseSHA256": "b1e0a4beabfb67b1845b63b609626471394980811eeb3beeca971285aec660c6",
+  "logPSHA256": "144c7c14a18f04fbd09a1c22671da4a76e954486cd105c7aa2d9dfe41a509e1d"
+}
