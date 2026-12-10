@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-38-SHEET-CANCELLATION-TAIL.md](QM-38-SHEET-CANCELLATION-TAIL.md) proves a finite-volume Wilson sheet large-deviation estimate via site-reflection positivity and an exact anisotropic chessboard tiling. The gauge-invariant near-cancellation exterior at fixed positive density is exponentially suppressed at sheet-area times beta; the mean amplitude deficit is O(log(beta)/beta) with exponentially small exceptional probability. No energy-relative or physical transfer gap. 72598 controls PASS; no continuum gate closure.
+
 [QM-37-O4-INVARIANT-MASS-SCALE.md](QM-37-O4-INVARIANT-MASS-SCALE.md) realizes the exact periodic 2D O(4) spin model in a special Wilson conditional strip geometry, and conditionally on the explicitly attributed September 2026 O(4) preprint inputs derives invariant-sector order bounds through separated pairs of vector block tests. The external mass scale divided by a vanishes on the inherited 4D logarithmic tuning (exponent 11/(3 pi)-1>0); not a joint finite-strip or 4D gap result. External spectral theorems not independently verified or covered by the cited Lean scope. 8553 controls PASS; no continuum gate closure.
 
 [QM-36-FIXED-WIDTH-RELATIVE-SPECTRUM.md](QM-36-FIXED-WIDTH-RELATIVE-SPECTRUM.md) proves fixed-m Hilbert-Schmidt convergence of the exact coupled-strip quotient transfer to a Gaussian path-Laplacian operator, and the invariant scalar gap limit 1-exp[-2 arcosh(2-cos(pi/m))]. The ordered-limit dimensionless energy is ~2 pi/m, so no width-independent ordered-limit gap; no joint logarithmic-tuning limit or full physical gap. 3668 limiting algebra controls PASS; no continuum gate closure.
