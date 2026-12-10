@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-68-TEMPORAL-WARD-LOW-FREQUENCY-BOUND.md](QM-68-TEMPORAL-WARD-LOW-FREQUENCY-BOUND.md) derives exact temporal-tail Ward current orthogonality and a ramp estimate on the low-frequency covariance remainder G_U^T B_eta G_U <=72 sqrt(eta)/beta^(3/2) I for eta<=beta, uniformly in volume. Vertical generator norm only; no physical horizontal remainder control or continuum gate closure. 33180 auxiliary controls PASS.
+
 [QM-67-REGULARIZED-POSTERIOR-COVARIANCE-LOCALITY.md](QM-67-REGULARIZED-POSTERIOR-COVARIANCE-LOCALITY.md) restores the actual Wilson future slab and derives an arbitrary-beta positive posterior covariance split with regularized part <=1/eta and set-to-set exponential locality exp[-d log(1+eta/(28 beta))]. The unknown positive remainder carries weighted conditional diffusion modes and enters the exact mixed Bochner budget. No weak-coupling compensation or continuum gate closure. 122024 auxiliary controls PASS.
 
 [QM-66-DIAGONAL-BOCHNER-ELIMINATION.md](QM-66-DIAGONAL-BOCHNER-ELIMINATION.md) exactly absorbs diagonal vacuum posterior covariance and diagonal plaquette Hessians into single-link conditional generator squares, proves arbitrary-beta fibre gap >=(2/pi^2) exp(-4 beta) with aligned-staple improvement, and a volume-uniform relative diagonal gradient covariance bound. Mixed collective budget and weak-coupling coercivity remain open. 8164 auxiliary controls PASS; no continuum gate closure.
