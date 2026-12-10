@@ -15051,3 +15051,82 @@ Tests: qm95-test.mjs, 7410470 deterministic auxiliary checks PASS in isolated JS
 
 Changed files: this proof/handoff, qm95-test.mjs, README.md roadmap, ORIGINAL-PROOFS.md append.
 
+
+# OT-5…OT-9 — Local Lipschitz transport, clustering and the mass gap
+
+Date: 2026-12-10. Route note (RU): `OT-LIPSCHITZ-TRANSPORT.md` (continues OT-1…OT-4). PROOF REVIEW OPEN.
+
+Setting. Reference space X = prod_{i in I} M_i with nu = tensor nu_i, each (M_i, g_i, nu_i = e^{-v_i}vol) a smooth
+compact Riemannian manifold (or R^k) with Ric + Hess v_i >= rho > 0 (e.g. Haar on SU(2) = unit S^3: rho = 2).
+Target Y = prod_{l in E} SU(2), T: X -> Y smooth, mu = T_# nu. d is a metric on I ∪ E (lattice distance).
+For F in C^1(Y), X_F = set of links F depends on, ||nabla_l F||_inf = sup |nabla_l F|.
+
+## OT-5 (local transport => exponential clustering)
+
+Lemma OT-5. With a_{il} := || |d_i T_l| ||_{L^2(nu)} (operator norm of the partial differential),
+  |Cov_mu(F,G)| <= rho^{-1} sum_i ( sum_{l in X_F} ||nabla_l F||_inf a_{il} ) ( sum_{l' in X_G} ||nabla_{l'} G||_inf a_{il'} ).
+Proof. Put f = F∘T, g = G∘T, so Cov_mu(F,G) = Cov_nu(f,g). Let P_t be the product (reversible) semigroup of nu,
+Gamma(f,h) = sum_i <nabla_i f, nabla_i h>. Since d/dt E[f P_t g] = -E[Gamma(f, P_t g)] and P_t g -> E g in L^2
+(gap >= rho), Cov_nu(f,g) = int_0^inf E[Gamma(f, P_t g)] dt. nabla_i commutes with the factors j != i, and the
+Bakry–Émery gradient bound on M_i gives |nabla_i P_t g| <= e^{-rho t} P_t |nabla_i g| pointwise. Hence
+|Cov| <= sum_i int e^{-rho t} E[|nabla_i f| P_t|nabla_i g|] dt <= rho^{-1} sum_i ||nabla_i f||_2 ||nabla_i g||_2
+(Cauchy–Schwarz, P_t contraction on L^2). Chain rule |nabla_i f(x)| <= sum_l |nabla_l F(Tx)| |d_i T_l(x)| and
+Minkowski give ||nabla_i f||_2 <= sum_{l in X_F} ||nabla_l F||_inf a_{il}. []
+Gaussian reference. For nu = N(0,C) on R^N, the interpolation identity Cov(f,g) = int_0^1 E<nabla f(X), C nabla g(Y_s)> ds
+(Y_s = sX + sqrt(1-s^2)X', both marginals nu) gives |Cov| <= sum_{i,j} |C_ij| ||d_i f||_2 ||d_j g||_2, so the same
+statement holds with rho^{-1} delta_ij replaced by |C_ij| (exponentially decaying for a massive reference).
+Corollary OT-5'. Let b_{il} = sup|d_i T_l| (or a_{il}) and N_r(T) = max(sup_l sum_i b_il e^{d(i,l)/r}, sup_i sum_l b_il e^{d(i,l)/r}).
+Then |Cov_mu(F,G)| <= rho^{-1} min(|X_F|,|X_G|) N_r(T)^2 ||nabla F||_inf ||nabla G||_inf e^{-dist(X_F,X_G)/r}.
+Proof. e^{-dist/r} <= e^{-(d(i,l)+d(i,l'))/r} for l in X_F, l' in X_G; bound sum_{l in X_F} sum_i b_il e^{d/r} (sum_{l'} b_il' e^{d/r})
+by |X_F| (row sum)(column sum). []
+Remark. Only the L^2(nu)-averaged Jacobian enters: rare configurations with a large Jacobian are harmless if
+P x Jacobian^2 is small. All known Lipschitz-transport theorems (Caffarelli, Kim–Milman, Mikulincer–Shenfeld,
+Shenfeld 2205.01642, Fathi–Mikulincer–Shenfeld 2305.03786) are sup-bounds.
+
+## OT-6 (composition)
+
+Lemma OT-6. For the sup-version, N_r(T_2∘T_1) <= N_r(T_2) N_r(T_1) (intermediate index set with metric d).
+Proof. b^{(21)}_{il} <= sum_j b^{(2)}_{jl} b^{(1)}_{ij}, and e^{d(i,l)/r} <= e^{d(i,j)/r} e^{d(j,l)/r}: weighted Schur norms are
+submultiplicative. []
+For the L^2-version, composition costs Hölder exponents (||XY||_2 <= ||X||_4 ||Y||_4, using that (d T_2)(T_1 x) under nu
+has the law of d T_2 under T_1#nu); iterating over n RG steps needs L^{2^n}: not usable as is.
+Heuristic count. RG step k (range 2^k a, defect eps_k ~ g_k^2): N_r(T) <~ prod_k (1 + c g_k^2) exp(c sum_k 2^k/r_lat);
+with r_lat ~ xi/a and asymptotic freedom, prod (1 + c g_k^2) grows only like a power of log(xi/a).
+
+## OT-7 (reduction of the lattice gap to transport)
+
+Proposition OT-7. Let mu_{Lambda} be SU(2) Wilson measures at fixed beta on tori Lambda (or the infinite-volume RP Gibbs
+state). If there are transports T_Lambda from Haar (rho = 2) or from a Gaussian with exponentially decaying covariance
+with sup_Lambda N_r(T_Lambda) < infinity, then the transfer-matrix gap is >= 1/r (lattice units).
+Proof. For time-slice-local smooth gauge-invariant F, RP gives <Omega_F, e^{-tH} Omega_F> - |<F>|^2 = Cov(F, theta_t F)
+<= C_F e^{-t/r} by OT-5' (C_F finite, uniform in Lambda). Such F are dense in the gauge-invariant slice L^2
+(Stone–Weierstrass), so the spectral measure of H on the vacuum complement has no mass in (0, 1/r). []
+The constant may depend on a arbitrarily: r = r_phys/a for all a gives physical gap >= 1/r_phys (cf. PHYS-5, IR
+Theorem A). Abelian filter: false for 4D U(1) in the Coulomb phase for every r, as required. Strength: equivalent to
+the correctly scaled lattice gap; it is a reformulation, not a weakening.
+
+## OT-8 (Jacobian bounds along flow transports; annealed criterion)
+
+For a flow transport y' = b_s(y) (Lüscher trivializing flow, Kim–Milman, Polchinski), J_s = dy_s/dx solves J' = B_s J,
+B_s = Db_s(y_s). For any weighted Schur-type norm with logarithmic norm mu_r, N_r(J_inf(x)) <= exp(int mu_r(B_s(y_s(x))) ds)
+(Grönwall). mu_r is a sup over sites, so in infinite volume it sees the worst large field somewhere: useless.
+Dyson path expansion: with B = -K + R (K diagonal, local curvature; R off-diagonal, finite range),
+|J_{il}| <= sum_{paths i->l} int prod_steps |R| exp(-int K_{site(s)}(y_s) ds). Criterion AJ (annealed Jacobian, OPEN):
+E_nu[ sup over time-orderings along a path gamma of exp(-2 int K_{gamma(s)}(y_s) ds) ] <= C e^{-c|gamma|}... more precisely
+sum_{|gamma| = n} E[prod ...]^{1/2} <= C q^n with q < 1. With OT-5 (L^2 version) AJ implies exponential clustering.
+AJ is a random-walk-in-random-environment statement; it is where "large fields are rare" can enter.
+
+## OT-9 (obstructions to sup-type constructions)
+
+(a) Caffarelli: relative to a massive Gaussian the log-density has Hess W(0) = -beta m^2 < 0 (OT-3b).
+(b) Fathi–Mikulincer–Shenfeld: the hypothesis |nabla W| <= L is in the Euclidean norm of R^N; for any local W with
+nonzero gradient per site, |nabla W|_{l^2} ~ sqrt(volume): no volume-uniform bound.
+(c) Shenfeld/BBD multiscale BE: lambda_dot_0 <= Hess(beta S) min <= -11.6 beta (twist-eater witness OT-1c); any bound
+of the form exp(1/2 int lambda_dot^-) is at least exp(c beta t_0), t_0 the smoothing time of an O(1) nonconvex region;
+and it controls only the global Lipschitz constant (Poincaré), not N_r. On R^4 the mass must come from scales >= xi,
+where it is Hypothesis SC.
+(d) Gauge symmetry is not an obstruction: Lüscher's map is gauge covariant and Haar is a product reference.
+
+Verdict. OT-5/6/7 are proved and give a clean, prefactor-free, RG-composable formulation of the gap with
+averaged Jacobians; they do not lower the difficulty. Open and new: criterion AJ for the T2F top level
+(unique twist-eater vacuum, bad sites of probability e^{-c beta}); tasks OT-T1 (numerics) and OT-T2 (proof).
