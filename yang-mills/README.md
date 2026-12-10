@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-31-CONDITIONAL-REFERENCE-RESIDUAL.md](QM-31-CONDITIONAL-REFERENCE-RESIDUAL.md) bounds QM-30's residual uniformly in conditional mean O(beta^-1/2) whenever a participating retained staple link is refreshed, compares exact/reference conditional kernels and partition costs for fixed-size updates, and proves an arbitrary-state residual bound using injective temporal witnesses. Physical-size integrated cost still grows with star count; no collective reference gap or continuum gate closure. 3934 finite controls PASS.
+
 [QM-30-CORRELATED-REFERENCE-SIX-LINK.md](QM-30-CORRELATED-REFERENCE-SIX-LINK.md) computes an isolated exact six-coordinate mixed log-density difference with D6/beta->24 after QM-29, excluding all reference log potentials missing at least one chosen temporal variable per term from uniformly small residual. A gauge-invariant six-staple Laplace reference has bounded local log residual <=2 and <=3/(2 beta|A|) on regular staples, with actual periodic equilibrium mean O(1/beta) using inherited energy bound. No reference gap or low-energy/global residual comparison. 6217 controls PASS; no continuum gate closure.
 
 [QM-29-CHECKERBOARD-INDUCED-STIFFNESS.md](QM-29-CHECKERBOARD-INDUCED-STIFFNESS.md) integrates every temporal plaquette by independent checkerboard temporal-link elimination, retains >=1-L squared norm on the original Gibbs low band, but proves the induced raw conditional oscillation grows as 12 beta and six axial worst-case influences each tend to one. No untouched temporal plaquettes; induced interactions obstruct raw Dobrushin entrance. 22544 controls PASS; no continuum gate closure.
