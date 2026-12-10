@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-64-VACUUM-POINCARE-AND-HORIZONTAL-CURVATURE-OBSTRUCTION.md](QM-64-VACUUM-POINCARE-AND-HORIZONTAL-CURVATURE-OBSTRUCTION.md) derives actual vacuum and fixed-posterior Poincare constants 1/(2-20 beta) for beta<1/10 via free-slab limits and an explicit physical transfer gap in that known strong-coupling regime. For beta>1/5 an even-torus frustrated center configuration has negative vacuum Bakry-Emery curvature in a nonzero invariant-gradient direction. No weak-coupling or continuum gate closure. 31135 geometry controls PASS.
+
 [QM-63-RESPONSE-COMPLETENESS-CENTER-AND-DIVERGENCE.md](QM-63-RESPONSE-COMPLETENESS-CENTER-AND-DIVERGENCE.md) proves center-charge blindness of contractible holonomy responses (including all their time translates), an additional direct-span obstruction for all Haar-divergence-free fields even in the neutral sector, and exact weighted divergence cost for complete half-density response extensions. No uniform inverse or gap; 65765 auxiliary controls PASS; no continuum gate closure.
 
 [QM-62-WILSON-DEFORMATION-SUM-RULE.md](QM-62-WILSON-DEFORMATION-SUM-RULE.md) derives an exact double-commutator and stationary correlation sum rule for a collective adaptive gauge-invariant Wilson two-slice deformation response, sum over all integer lags <=68 beta ||c||^2, plus O(beta/n^2) correlation and low-band effective-force estimates. The response is a coboundary; no general physical clustering, exterior remainder bound or continuum gate closure. 28864 auxiliary controls PASS.
