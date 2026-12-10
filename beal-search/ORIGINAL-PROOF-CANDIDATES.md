@@ -3206,3 +3206,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR96 — Mixed-character rank bound and smaller even-class certificate
 
 **Status: PRIORITY UNRESOLVED; PROVED CONDITIONAL RANK INEQUALITY, NO CLASS CERTIFICATE.** The degree-15 fixed field F+ supplies e=c(2)+c(4)+c(6)+c(8) by norm transfer. Combining AR89 unit bounds for d2,d4 with AR92 reflection for d3,d5 gives r<=9+H+e, hence r<=min(7+2n,11+n,9+n+e). Certified n<=5,e=0 or n<=4,e<=1 suffices for AR95. A new GP driver uses quotient-only bnfcertify(B,1), sufficient for 11-rank upper bounds; NOT RUN. No class numbers or rank certified, no family closure. Classical tools credited; novelty not established. See PROOF-AR96.md.
+
+
+## Candidate AR97 — Reflection within F0 eliminates the degree-30 certification requirement conditionally
+
+**Status: PRIORITY UNRESOLVED; PROVED CLASS/RANK INEQUALITY, NO CLASS CERTIFICATE.** The archimedean unit multiplicities of F0 and Kummer reflection, together with explicit cyclotomic units in even weights 2,4,6,8 having nonzero degree-one local images, give c(1-j)<=1+c(j). The trivial-weight epsilon local test gives c(1)=0. Hence H<=2+e, n<=4+2e, and rank J(E)<=11+2e. Certified e<=1 in the degree-15 field alone suffices for AR95; e=0 gives <=2904 points and e<=1 gives <=3388. No e computed, no classification or family closure. Classical reflection credited; novelty not established. See PROOF-AR97.md.
