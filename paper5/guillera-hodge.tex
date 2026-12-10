@@ -20,9 +20,10 @@
 \title[An atypical algebraic class on the Dwork sextic]{An algebraic cycle for an atypical Hodge class on the Dwork sextic fourfold, and Hodge classes of real-multiplication type at the Guillera points}
 \author{Aleksandr Silaev}
 \address{Zillion Whales LLC}
-\date{DRAFT, \today. Not refereed. Theorem~\ref{thm:cycle} is proved; the other Hodge classes are numerical.}
+\date{December 2026}
 
 \begin{document}
+\sloppy
 \begin{abstract}
 Let $X_\psi\subset\mathbb{P}^5$ be the Dwork pencil $\sum x_i^6=6\psi\prod x_i$, and let $V\subset H^4(X_\psi,\Q)$ be the rank-five block invariant under the Dwork group, with Hodge numbers $(1,1,1,1,1)$. For a very general fibre $V$ contains no Hodge class. We give numerical evidence, to 35--60 digits, that $V$ contains a rational Hodge class at the three parameters $w=\psi^{-6}\in\{(3/5)^6,\,-(3/4)^6,\,-1/80^3\}$ where Guillera-type Ramanujan series for $1/\pi^2$ exist, and none at nearby control points. At the rational fibre $\sum x_i^6=10\prod x_i$ ($\psi=5/3$) we write the class explicitly, $v=\gamma_1-15\gamma_2+6\gamma_3+\gamma_4$ with $v^2=114=6\cdot 19$, in a rational basis of vanishing-type cycles. We reduce its existence to two explicit identities between $\pi$ and the Taylor coefficients of a $\Gamma$-normalised hypergeometric series, of which the Almkvist--Guillera series is one component. Through the spin isomorphism $V\otimes\varepsilon\cong\Lambda^2_0U$ with the Almkvist--van Straten--Zudilin Calabi--Yau operator, the class corresponds to an integral endomorphism $\varphi$ of the weight-three Hodge structure with $\varphi^2=19$, i.e.\ to \emph{real multiplication} by $\Z[\sqrt{19}]$, not to a rational splitting. This distinguishes these points from the split ``Hodge points'' recently certified by Gaiur--Golyshev--Kerr--Pichon-Pharabod. The Euler factors agree with the Asai structure conjectured by Demb\'el\'e--Panchishkin--Voight--Zudilin. Finally, we construct an explicit rational surface $S_1$ on $\sum x_i^6=10\prod x_i$ modulo the Dwork group: the image of $\mathcal{M}_{0,5}$ under a monomial map in the units $t,t-1,t-\tau,\tau,\tau-1$ with coefficients $\pm1/10$. Its class has a nonzero component in $V$. Since $h^{2,2}(V)=1$, this proves that $V$ contains a nonzero rational Hodge class on this fibre and that every such class is algebraic. In other words, the Hodge conjecture holds for this atypical class. For the other two Guillera points no cycle is known.
 \end{abstract}
@@ -77,8 +78,8 @@ satisfies $\sum u_i=1$ and $\prod u_i=10^{-6}$ identically, so its image closure
 \subsection*{Relation to the literature; what is new}
 \begin{itemize}
 \item \emph{Arithmetic.} Demb\'el\'e, Panchishkin, Voight and Zudilin \cite{DPVZ} list these three points (Table~2.10, rows 11--13; fields and levels in Table~5.2) among the specialisations of hypergeometric motives whose $L$-function they conjecture to be $L(\chi,s-2)$ times the Asai $L$-function of a Hilbert modular form of weight $(2,4)$. For $w=(3/5)^6$ the field is $\Q(\sqrt{19})$ (discriminant $76$, level $(8)$), for $w=-(3/4)^6$ it is $\Q(\sqrt{193})$, level $(1)$; for $w=-1/80^3$ they give the candidate field $\Q(\sqrt{129})$ with unknown level. Our Euler factors (\S\ref{sec:arith}) agree with this. The Asai structure is therefore \emph{not} new. The extra Tate class it predicts is the $\ell$-adic shadow of the Hodge class found here.
-\item \emph{Mechanism.} Gaiur, Golyshev, Kerr and Pichon-Pharabod \cite{GGKP} prove that a number of fourth-order Calabi--Yau operators have fibres where the variation \emph{splits} rationally. They point out that such a splitting produces an extra Hodge class in the five-dimensional $\Lambda^2_0$, and they relate this to Ramanujan-type formulas for $1/\pi^2$. Our points fit this philosophy, but they are of a different type. The weight-three structure $U$ with $\Lambda^2_0U\cong V\otimes\varepsilon$ does not split over $\Q$; instead it has real multiplication by $\Z[\sqrt{19}]$ (Proposition~\ref{prop:rm}). The methods of \cite{GGKP} produce endomorphisms $T$ with $T^2=1$ and do not apply directly (\S\ref{sec:rm}).
-\item \emph{New here (to our knowledge).} Numerically identified rational Hodge classes in $V$ for the sextic family at all three Guillera points; the explicit integral RM matrix; a two-identity criterion (Proposition~\ref{prop:two}); and, above all, the explicit surface $S_1$ of Theorem~\ref{thm:cycle}. We found no earlier cycle of this kind in the literature.
+\item \emph{Mechanism.} Gaiur, Golyshev, Kerr and Pichon-Pharabod \cite{GGKP} prove that a number of fourth-order Calabi--Yau operators have fibres where the variation \emph{splits} rationally. Such a splitting produces an extra Hodge class in the five-dimensional $\Lambda^2_0$, i.e.\ a Hodge point of the kind studied here; the link between such points and Ramanujan-type series for $1/\pi^2$ goes back to Almkvist and Guillera \cite{AG}. Our points are of a different type. The weight-three structure $U$ with $\Lambda^2_0U\cong V\otimes\varepsilon$ does not split over $\Q$; instead it has real multiplication by $\Z[\sqrt{19}]$ (Proposition~\ref{prop:rm}). The methods of \cite{GGKP} produce endomorphisms $T$ with $T^2=1$ and do not apply directly (\S\ref{sec:rm}).
+\item \emph{New here (to our knowledge).} Numerically identified rational Hodge classes in $V$ for the sextic family at all three Guillera points, and in the analogous rank-five blocks of six other hypergeometric families at seven further DPVZ points (\S\ref{sec:other}); the explicit integral RM matrix; a two-identity criterion (Proposition~\ref{prop:two}); and, above all, the explicit surface $S_1$ of Theorem~\ref{thm:cycle}. We found no earlier cycle of this kind in the literature.
 \end{itemize}
 Theorem~\ref{thm:cycle} is proved. Everything else (the classes at $w=-(3/4)^6$ and $-1/80^3$, the identification of the algebraic class with $v$, the RM structure) is numerical, at 35--65 digits.
 
@@ -144,7 +145,7 @@ $-1/80^3$ & --- & $(3689:300:24)$ & $\Q(\sqrt{129})$? \cite{DPVZ}\\
 $-(3/4)^6\cdot1.01$, $-(2/3)^6$, $-80^{-3}\cdot1.01$ & & irrational (no class) & \\
 \bottomrule
 \end{tabular}
-\caption{The kernel of Proposition~\ref{prop:two}, computed at 60 digits; rationality checked by PSLQ with coefficient bound $10^8$.}
+\caption{The kernel of Proposition~\ref{prop:two}, computed at 60 digits; rationality checked by PSLQ with coefficient bound $10^8$.}\label{tab:sextic}
 \end{table}
 
 \noindent\emph{The fibre $\psi=5/3$.} Two independent integration schemes agree: series plus RK4 continuation, and mpmath \texttt{odefun} at 40 digits along a different path. Their common Hodge line in $V_\R$ is spanned by $v=(0,1,-15,6,1)$ in the basis $\gamma_0,\dots,\gamma_4$. The residual is $10^{-35}$ against periods of size $\sim10^2$.
@@ -204,6 +205,32 @@ $S_1+S_2$ is a limit of surfaces in a family defined for all $\psi$, so its $V$-
 Why the class in $V$ spans everything: $V$ has Hodge numbers $(1,1,1,1,1)$, so $\dim_\C V_\C\cap H^{2,2}=1$ and the rational Hodge classes in $V$ form a $\Q$-space of dimension at most one. The algebraic class $\alpha w\neq0$ therefore spans it. This needs no numerics. Only the statement that it is proportional to the explicit $v$ of Observation~\ref{obs:v} uses the period computation. The class is defined over $\Q$, which matches the trivial character in \S\ref{sec:arith}. The numerical coincidence $10=6\psi=\binom52$ suggests that $S_1$ comes from a binomial identity on $\mathcal{M}_{0,5}$; we have not found the analogous surfaces at $w=-(3/4)^6$ and $-1/80^3$ (scans of $5$-point supports in degree $5$ and of $\le4$-point supports in degree $6$ are empty).
 \end{remark}
 
+\section{Other hypergeometric families}\label{sec:other}
+The same test applies to every five-dimensional hypergeometric motive of weight $4$ with $\alpha=\{\tfrac12\}\cup S$, $\beta=0$, where $S$ runs over the $14$ Galois-stable $4$-element multisets of the Calabi--Yau list (Hodge numbers $(1,1,1,1,1)$; the sextic block $V$ is $S=\{\tfrac13,\tfrac23,\tfrac16,\tfrac56\}$). We scanned rational parameters $z$ (normalised as in \cite{DPVZ}) by the Euler-factor signature of \S\ref{sec:arith} (at least three roots $\pm p^2$ at a positive proportion of primes $p\le113$, confirmed for $127\le p\le250$), over $|a|,b\le1500$, powers $\pm(a/b)^k$ and $\pm\{2,3,5,7\}$-units of height $\le10^{10}$, $5.7$ million values per family in all, and then computed the kernel of Proposition~\ref{prop:two} (with the corresponding $\Gamma$-normalised series) at $70$ digits.
+
+\begin{observation}\label{obs:ten}
+All $15$ rows of \cite[Table~5.2]{DPVZ} are recovered blindly, and the quadratic field read off from the primes with extra roots agrees with theirs. At every such point with $|z|<1$ the even kernel is rational, i.e.\ the block contains a rational Hodge class (residual $\le10^{-68}$; control points give no class):
+\begin{center}
+\begin{tabular}{llll}
+\toprule
+$S$ & $z$ & field & kernel $(\ell_0:\ell_2:\ell_4)$\\
+\midrule
+$(\tfrac12)^4$ & $-1/4$ & $\Q(\sqrt5)$ & $(69:52:24)$\\
+$(\tfrac12)^4$ & $-1/2^{10}$ & $\Q(\sqrt{41})$ & $(429:100:24)$\\
+$\tfrac18,\tfrac38,\tfrac58,\tfrac78$ & $1/7^4$ & $\Q(\sqrt{42})$ & $(240:35:3)$\\
+$(\tfrac12)^2,\tfrac13,\tfrac23$ & $27/64$ & $\Q(\sqrt{37})$ & $(8:7:3)$\\
+$(\tfrac12)^2,\tfrac14,\tfrac34$ & $1/16$ & $\Q(\sqrt{15})$ & $(24:11:3)$\\
+$\tfrac13,\tfrac23,\tfrac14,\tfrac34$ & $-1/48$ & $\Q(\sqrt3)$ & $(329:108:24)$\\
+$\tfrac14,\tfrac34,\tfrac16,\tfrac56$ & $-1/2^{10}$ & (DPVZ: $d_F=492$) & $(1425:220:24)$\\
+$\tfrac13,\tfrac23,\tfrac16,\tfrac56$ & $(3/5)^6,\ -(3/4)^6,\ -1/80^3$ & see Table~\ref{tab:sextic} & \\
+\bottomrule
+\end{tabular}
+\end{center}
+So $10$ points in all carry numerically identified rational Hodge classes. Besides the DPVZ points the scan finds only two further points, $z=16/27$ for $S=\{\tfrac13,\tfrac23,\tfrac14,\tfrac34\}$ and $z=4/729$ for the sextic block. There the Euler factor splits as $1+2+2$ at all tested primes, with a common factor given by a weight-$3$ CM form for $\Q(\sqrt{-3})$, but the even kernel is irrational (it satisfies exactly one rational relation), so there is no rational Hodge class in the block. Within the stated search box there are no other points of this kind in the $14$ families.
+\end{observation}
+
+These results are numerical and have not been checked independently; the scripts are in \texttt{verification/hodge-points}.
+
 \section{Earlier attempts}\label{sec:cycles}
 By the Hodge conjecture there should be an algebraic $2$-cycle on $X$, with rational coefficients, whose class is $v$. Since $v$ is $G$-invariant, the cycle can be sought on $X/G$. Before finding $S_1$ we tried the following constructions, none of which produces the class:
 \begin{enumerate}
@@ -218,7 +245,7 @@ By the Hodge conjecture there should be an algebraic $2$-cycle on $X$, with rati
 \begin{enumerate}
 \item\label{prob:identities} Prove the two identities of Proposition~\ref{prop:two} analytically. At $w=(3/5)^6$ the existence of a rational solution now follows from Theorem~\ref{thm:cycle} and Proposition~\ref{prop:two}, but a direct proof would explain the $1/\pi^2$ series. A natural route is an analogue of \cite[Prop.~2.3]{GGKP} at the level of $V$, where the splitting $\Q v\oplus v^\perp$ \emph{is} rational: a two-parameter extension of the sextic with two Hodge divisors through the point.
 \item\label{prob:cycle} Find cycles at the other two Guillera points $w=-(3/4)^6$ and $w=-1/80^3$, and explain $S_1$ conceptually: how does a rational surface defined over $\Q$ produce real multiplication by $\Q(\sqrt{19})$ on $U$?
-\item Confirm the real multiplication field at $w=-1/80^3$ (DPVZ suggest $\Q(\sqrt{129})$), and check whether every Guillera point of every $\Lambda^2$-type hypergeometric family is of split or RM type.
+\item Confirm the real multiplication field at $w=-1/80^3$ (DPVZ suggest $\Q(\sqrt{129})$), and determine the type (split or RM) of the Hodge points of Observation~\ref{obs:ten}; find cycles there.
 \end{enumerate}
 
 \subsection*{Reproducibility}
