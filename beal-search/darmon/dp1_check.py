@@ -1,4 +1,4 @@
-"""Reproduce the computations behind DARMON-PROGRAM.md / AR123 (needs: pip install cypari2).
+"""Reproduce the computations behind DARMON-PROGRAM.md / DP1 (needs: pip install cypari2).
 Frey curve (signature (q,q,3), Bennett-Vatsal-Yazdani eq.(2)) for x^3 + y^q = 2^n:
     E_{x,n}:  Y^2 + 3x XY + 2^n Y = X^3,   Delta = -27 * 2^(3n) * y^q,  (0,0) of order 3.
 """

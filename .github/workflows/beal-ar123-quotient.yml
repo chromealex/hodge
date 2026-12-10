@@ -1,0 +1,47 @@
+name: Beal AR123 quotient class certificate and verified localization
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar123-quotient.yml'
+      - 'beal-search/ar123-quotient.gp'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quotient:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Certify ordinary class group quotient
+        run: |
+          set -euo pipefail
+          { cat beal-search/ar121-localization.gp beal-search/ar123-quotient.gp; printf '\nar123_run(0);\nquit();\n'; } | gp -f -q -s 256M -D parisizemax=6000000000 2>&1 | tee ar123-quotient.log
+          grep -Fx AR123_QUOTIENT_COMPLETE ar123-quotient.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar123-quotient
+          path: |
+            ar123-quotient.log
+            ar123-class-provisional.gpbin
+  matrix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Verify virtual membership and localization
+        run: |
+          set -euo pipefail
+          { cat beal-search/ar121-localization.gp beal-search/ar123-quotient.gp; printf '\nar123_run(1);\nquit();\n'; } | gp -f -q -s 256M -D parisizemax=6000000000 2>&1 | tee ar123-matrix.log
+          grep -Fx AR123_MATRIX_COMPLETE ar123-matrix.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar123-matrix
+          path: |
+            ar123-matrix.log
+            ar123-matrix.gpbin
