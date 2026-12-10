@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-23-WILSON-STAR-ENERGY-EXCLUSION.md](QM-23-WILSON-STAR-ENERGY-EXCLUSION.md) gives six conditionally independent refreshable corner witnesses for QM-22, a uniform exp(-2 beta) conditional defect bound per witness and an all-state localization inequality. The union of these specific defects over the entire fixed-physical-volume torus has vanishing weight on any unit sequence of vanishing unscaled single-link heat-bath energy under inherited logarithmic tuning. Does not bound the relative bad-energy fraction strictly below one or the physical gap. 1048 controls PASS; no continuum gate closure.
+
 [QM-22-WILSON-STAR-MARGINAL-OBSTRUCTION.md](QM-22-WILSON-STAR-MARGINAL-OBSTRUCTION.md) constructs an exact seven-link conditional Wilson SU(2) star with an independent hidden six-link set and two-well marginal. The uniform microscopic local comparison coefficient lies between exp(-12 beta) and C exp(-beta/32), even for gauge-invariant local tests. Rules out polynomial worst-fibre reverse comparison, not the global compressed gap or block refresh. 20,404 finite controls PASS; no continuum gate closure.
 
 [QM-21-LOCAL-SCHUR-ELIMINATION.md](QM-21-LOCAL-SCHUR-ELIMINATION.md) proves a volume- and beta-uniform Schur reserve A/19 for independent-set elimination of the original Wilson single-link heat-bath form using the bounded plaquette interaction degree. Gauge-invariant restriction valid. The compression is not the marginal heat bath; the needed reverse comparison and physical transfer bridge remain open. Group-independent, 45 finite model checks PASS, no continuum gate closure.
