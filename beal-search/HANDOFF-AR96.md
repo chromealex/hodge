@@ -1,0 +1,1 @@
+Base: 302767fb. Added PROOF-AR96.md, ar96-class-bound.gp, verifyAR96.mjs and updated originality registry. Mixed-character bound; run GP for targets 15,30 with quotient certificate. Neither GP run executed here. Equivalent JS character enumeration executed; standalone Node not run. No rank certified. Next collect AR96_COMPLETE with certified upper bounds and use AR95 if R<=14.
