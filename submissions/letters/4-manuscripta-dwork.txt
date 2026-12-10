@@ -1,0 +1,16 @@
+To the Editors of manuscripta mathematica
+
+Dear Editors,
+
+I submit the manuscript "Hodge classes on monomial deformations of Fermat fourfolds: the Dwork pencil and beyond" for consideration in manuscripta mathematica.
+
+For the sextic Dwork pencil, a two-parameter sextic family and two weighted Dwork pencils (degrees 9 and 15), the paper determines the primitive rational Hodge classes of a very general member (dimensions 1170, 672, 72 and 144), identifies them with explicit sets of Fermat characters, and proves the Hodge conjecture for these members. For the degree 6 and 9 families algebraicity also follows from a classical argument with Fano quotients, which we record. The main contribution is constructive: explicit flat families of complete intersection surfaces whose classes span these spaces, with cycle classes computed by Villaflor Loyola's formula. For the degree-15 pencil, where the quotients are not Fano, these surfaces give the only proof we know.
+
+All counts and cycle-class computations can be reproduced with the scripts in the public repository https://github.com/chromealex/hodge.
+
+The manuscript has not been published and is not under consideration for publication elsewhere. A related manuscript on monomial deformations of Fermat sixfolds, which uses some of the same tools but proves different results, has been submitted to another journal.
+
+Sincerely,
+Aleksandr Silaev
+Zillion Whales LLC
+chrome.alex@gmail.com

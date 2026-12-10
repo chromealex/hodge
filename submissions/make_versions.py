@@ -1,0 +1,75 @@
+"""Build journal-submission copies of the papers (metadata, statements, journal formatting)."""
+import re, sys, pathlib, subprocess
+R = pathlib.Path(__file__).resolve().parent.parent
+EMAIL = r"\email{chrome.alex@gmail.com}"
+STAT_SPRINGER = r"""
+\section*{Statements and Declarations}
+\noindent\textbf{Competing interests.} The author has no competing interests to declare that are relevant to the content of this article.\\
+\textbf{Funding.} No external funding was received for this work.\\
+\textbf{Data and code availability.} All scripts used for the computations are publicly available in the repository \url{https://github.com/chromealex/hodge}.
+"""
+STAT_PLAIN = r"""
+\section*{Declarations}
+\noindent The author has no competing interests to declare. No external funding was received for this work.
+All scripts used for the computations are publicly available in the repository \url{https://github.com/chromealex/hodge}.
+"""
+P = {
+ "manuscripta-dwork": dict(src="paper/dwork-hodge.tex", out="dwork-hodge-manuscripta",
+   msc="14C30, 14C25, 14J70, 14D07",
+   kw="Hodge conjecture, Fermat hypersurfaces, Dwork pencil, complete intersection cycles, Hodge loci", stat=STAT_SPRINGER),
+ "expmath-sixfolds": dict(src="paper4/sixfolds.tex", out="sixfolds-expmath",
+   msc="14C30, 14C25, 14J70, 14J45",
+   kw="Hodge conjecture, Fermat sixfolds, Hodge loci, complete intersection cycles, Fano quotients", stat=STAT_PLAIN),
+ "ramanujan-guillera": dict(src="paper5/guillera-hodge.tex", out="guillera-hodge-ramanujan",
+   msc="14C30, 14C25, 14J32, 33C20, 11Y60",
+   kw="Hodge conjecture, Dwork pencil, atypical Hodge classes, Ramanujan-type series for $1/\\pi^2$, real multiplication, Calabi--Yau operators", stat=STAT_SPRINGER,
+   subs=[(" The Euler factors agree with the Asai structure conjectured by Demb\\'el\\'e--Panchishkin--Voight--Zudilin.", "")]),
+ "jnt-cm": dict(src="paper6/cm-fixed-point.tex", out="cm-fixed-point-jnt",
+   msc="14J32, 11G15, 14D07, 32G20",
+   kw="Calabi--Yau operators, complex multiplication, AESZ 258, Hodge conjecture, Schoen threefolds", stat=STAT_PLAIN),
+ "acta-beal": dict(src="BEAL", out="x3yq-2n-acta",
+   msc="11D41, 11G30, 14G05",
+   kw="generalized Fermat equation, Chabauty--Coleman method, descent, superelliptic curves", stat=STAT_PLAIN, acta=True),
+}
+def build(key, d):
+    if d["src"] == "BEAL":
+        t = subprocess.run(["git","-C",str(R),"show","origin/feature/beal-search:beal-search/paper/x3yq-2n.tex"],capture_output=True,text=True,check=True).stdout
+    else:
+        t = (R/d["src"]).read_text()
+    for a,b in d.get("subs",[]):
+        assert a in t, (key,a); t = t.replace(a,b)
+    t = t.replace(r"\address{Zillion Whales LLC}", r"\address{Zillion Whales LLC}"+"\n"+EMAIL, 1)
+    t = re.sub(r"\\date\{[^}]*\}", r"\\date{}", t, count=1) if "DRAFT" in t or r"\today" in t else t
+    meta = "\\subjclass[2020]{%s}\n\\keywords{%s}\n" % (d["msc"], d["kw"])
+    t = t.replace(r"\begin{document}", meta + r"\begin{document}", 1)
+    t = t.replace(r"\begin{thebibliography}", d["stat"] + "\n" + r"\begin{thebibliography}", 1)
+    if r"\usepackage{hyperref}" not in t and "hyperref" not in t:
+        t = t.replace(r"\begin{document}", "\\usepackage[hidelinks]{hyperref}\n\\begin{document}",1)
+    if d.get("acta"):
+        t = t.replace(r"\documentclass[11pt]{amsart}", r"\documentclass[12pt]{amsart}", 1)
+        t = t.replace(r"\usepackage[margin=1in]{geometry}", r"\usepackage[textwidth=13.5cm,textheight=21cm]{geometry}", 1)
+        t = t.replace(r"For signature $(3,5,r)$ the case $r=7$ has partial results by Dahmen and Siksek \cite{DS}, and",
+                      r"For signature $(3,5,7)$ a computer-assisted proof that there are no primitive solutions has recently been announced by Chocian \cite{Ch}, and")
+        t = t.replace("\\[\nT^3-2\\equiv(T+3)(T^2-3T+9),\\qquad T^5-2\\equiv(T+8)(T^2+10T+6)(T^2+11T+6)\\pmod{29}.\n\\]",
+                      "\\begin{gather*}\nT^3-2\\equiv(T+3)(T^2-3T+9)\\pmod{29},\\\\\nT^5-2\\equiv(T+8)(T^2+10T+6)(T^2+11T+6)\\pmod{29}.\n\\end{gather*}")
+        t = t.replace("\\begin{document}", "\\usepackage{xurl}\n\\begin{document}\n\\sloppy", 1)
+        # alphabetical bibliography, DOIs where known
+        bib = re.search(r"\\begin\{thebibliography\}\{99\}\n(.*?)\\end\{thebibliography\}", t, re.S)
+        items = re.findall(r"(\\bibitem\{[^}]*\}.*?)(?=\\bibitem|\Z)", bib.group(1), re.S)
+        items = [i.strip() for i in items if not i.startswith(r"\bibitem{DS}")]
+        items.append(r"\bibitem{Ch} P.~Chocian, \emph{The primitive generalized Fermat equation $x^3+y^5=z^7$: a computer-assisted proof}, preprint, arXiv:2609.26996 (2026).")
+        def key_(i):
+            m = re.match(r"\\bibitem\{[^}]*\}\s*(.*)", i, re.S).group(1)
+            m = re.sub(r"\\emph.*","",m); m = m.replace("The PARI~Group","PARI")
+            m = re.sub(r"[A-Z]\.(~|\s)?","",m); m = re.sub(r"[^A-Za-z ,]","",m)
+            return m.strip().lower()
+        items.sort(key=key_)
+        t = t[:bib.start(1)] + "\n".join(items) + "\n" + t[bib.end(1):]
+    assert "check exact" not in t, key
+    return t
+if __name__ == "__main__":
+    out = R/"submissions"
+    for k,d in P.items():
+        (out/k).mkdir(exist_ok=True)
+        (out/k/(d["out"]+".tex")).write_text(build(k,d))
+        print("wrote", k)

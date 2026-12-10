@@ -1,0 +1,16 @@
+To the Editors of The Ramanujan Journal
+
+Dear Editors,
+
+I submit the manuscript "An algebraic cycle for an atypical Hodge class on the Dwork sextic fourfold, and Hodge classes of real-multiplication type at the Guillera points" for consideration in The Ramanujan Journal.
+
+The Almkvist-Guillera series for 1/pi^2 at z = 10^-6 corresponds to the rational fibre sum x_i^6 = 10 prod x_i of the Dwork pencil of sextic fourfolds. The manuscript shows that at this fibre the rank-five block V of the middle cohomology, which carries no Hodge class for a very general fibre, contains a rational Hodge class, and that this class is algebraic: we construct an explicit rational surface (the image of M_{0,5} under a monomial map with coefficients +-1/10) whose class has a nonzero component in V. Thus the Hodge conjecture holds for this atypical class. We also write the class explicitly in a rational basis, show that it corresponds to real multiplication by Z[sqrt 19] on the weight-three Hodge structure of the Almkvist-van Straten-Zudilin Calabi-Yau operator, and give numerical evidence (35-60 digits) for analogous classes at the other two Guillera parameters.
+
+I believe the paper fits the scope of the journal because it links Ramanujan-type series for 1/pi^2 to Hodge theory and algebraic cycles. All computations can be reproduced with the scripts in the public repository https://github.com/chromealex/hodge.
+
+The manuscript has not been published and is not under consideration for publication elsewhere. Two related manuscripts on Hodge classes of monomial deformations of Fermat hypersurfaces (with different results) have been submitted to other journals.
+
+Sincerely,
+Aleksandr Silaev
+Zillion Whales LLC
+chrome.alex@gmail.com
