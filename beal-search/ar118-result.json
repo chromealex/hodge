@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "field": "Q(X), X^3=5",
+  "intersection": {
+    "B": 2,
+    "linear": 7812,
+    "throughP": 15625,
+    "localSurvivors": 0
+  },
+  "quadratic": {
+    "B": 4,
+    "tested": 531441,
+    "localSurvivors": 21,
+    "normSquareSurvivors": 21,
+    "allRepeated": true,
+    "validSupports": [
+      [
+        "(U-1)^2"
+      ]
+    ],
+    "classes": [
+      "2[P-infinity]",
+      "-2[P-infinity]"
+    ]
+  },
+  "cubic": {
+    "B": 2,
+    "tested": 1953125,
+    "localSurvivors": 175,
+    "normSquareSurvivors": 6,
+    "allRepeated": true,
+    "validSupports": [],
+    "factorPatterns": [
+      "(U-1)*(U-X)^2",
+      "(U-1)*U^2",
+      "(U-1)*(U+X)^2",
+      "(U-1)*(U+1-X)^2",
+      "(U-1)*(U+1)^2",
+      "(U-1)*(U+1+X)^2"
+    ]
+  },
+  "total": 2508003,
+  "newIndependentClasses": 0,
+  "rankBounds": [
+    1,
+    7
+  ],
+  "rationalPointCap": 98,
+  "primitiveCoefficientCap": 97
+}
