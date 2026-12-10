@@ -88,10 +88,11 @@ def analyse(mons, b, seed):
     out = singular(code)
     return out, W, M, N
 import sympy as sp
-def sdim(polys, nvars, minors2=False):
-    """dimension of the affine cone singular-locus ideal over F_PR (Singular)."""
+def sdim(polys, nvars, minors2=False, dim_only=False):
+    """dimension of the affine cone singular-locus ideal over F_PR (Singular).  dim_only: only dim V(Z) (second entry -1)."""
     code = 'ring S=%d,(v(1..%d)),dp; ideal Z=%s;\n' % (PR, nvars, ','.join(polys))
-    if minors2: code += 'ideal J=Z+minor(jacob(Z),2); print("D "+string(dim(std(Z)))+" "+string(dim(std(J))));\n'
+    if dim_only: code += 'print("D "+string(dim(std(Z)))+" -1");\n'
+    elif minors2: code += 'ideal J=Z+minor(jacob(Z),2); print("D "+string(dim(std(Z)))+" "+string(dim(std(J))));\n'
     else: code += 'ideal J=Z+jacob(Z); print("D "+string(dim(std(Z)))+" "+string(dim(std(J))));\n'
     o = singular(code)
     for l in o.splitlines():

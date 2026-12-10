@@ -10,9 +10,9 @@
 
 | Ветка | Файл | Проверенная версия |
 |---|---|---|
-| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
-| research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
-| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
+| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
+| research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
+| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
 | main (Ходж) | — | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
 
 ---
@@ -2008,6 +2008,15 @@ DC 30/30, FC 15/15).
   - Completeness of `block_options` is not needed for correctness, since coverage reaches 100%.
 - **NA-1 (completeness of the atlas, 697):** not re-enumerated independently. The canonisation (refinement invariant + explicit isomorphism test) is correct as a scheme: it neither glues nor duplicates. The control n = 8 → 183 matches. The search is the same as ATL (reviewed earlier).
 
+## Scheduled pass 00:10 (2026-12-10): Beal c94d3c4, BSD 3c6e549, YM 39c86e8 — triage
+
+- **Beal AR89–AR92:** local descent images, rank bound rank J(E) ≤ 12 + dim Cl(F₀)[11] and its refinements. No family closure. Quick own checks (`proofs-review/beal_ar90_91_check.py`):
+  - **AR90:** h(Q(ζ₃₃)) = 1 (PARI, GRH; agrees with the Masley–Montgomery list). ✓
+  - **AR91:** at the degree-one prime above 11 we have 5^{1/3} ≡ 3 + 4·11 + …, and b = ε/4 is a unit with b¹⁰ ≡ 1 mod 11², so it is an 11-th power in Z₁₁^×. ✓
+  - The local images (dim 5, 11 classes) and the Cantor arithmetic of AR89/92 were not recomputed; queued.
+- **BSD-ARITH-21..25** and **YM QM-13..16:** reductions, criteria and negative results by their own labels; queued.
+- **main:** hodge-points/aesz (new CM point of AESZ 258 at z = 1/512, T² = −2) is numerical, in RESULTS.md, with no proofs file. To be reviewed when PROOFS appears.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -2017,6 +2026,8 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-10 03:10 and 06:10 (scheduled): no new commits in the tracked files since 00:10 (Beal c94d3c4, BSD 3c6e549, YM 39c86e8); queue unchanged.
+- 2026-12-10 00:10 (scheduled): Beal c94d3c4 — h(Q(zeta33))=1, eps/4 is an 11-th power at the degree-1 prime (AR90/91) confirmed; BSD 3c6e549, YM 39c86e8 triage.
 - 2026-12-10: new-atlases NA-2 CORRECT, quartic eightfolds 895513/895513, 697/697 reproduced by own code (quartic8_ci_recount.py, Singular supports + own P + own designs); NA-1 atlas not re-enumerated.
 - 2026-12-09 21:10 (scheduled): Beal c925ea0 — AR88 h=1 certified, AR83 GL2(F11) image confirmed; BSD 19a5a4f and YM dec0462 triage, queue extended.
 - 2026-12-10: Beal AR81 §2-3 CORRECT (identities, nonprimitive solution, 4 twists of E* conductor 5400; beal_ar81_check.py); sieve counts not recomputed.

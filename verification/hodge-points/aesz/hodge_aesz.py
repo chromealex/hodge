@@ -133,3 +133,7 @@ if num == 258:
         # w1 = mu1*v1 + c*v0
         A2 = mp.matrix([[v1[0], v0[0]], [v1[1], v0[1]]]); sol = mp.lu_solve(A2, mp.matrix([w1[0], w1[1]]))
         print('   mu on thPi mod Pi', mp.nstr(sol[0]/18, 15), 'err', mp.nstr(mp.norm(w1-sol[0]*v1-sol[1]*v0), 3))
+Jm2 = mp.matrix([[0,0,0,-1],[0,0,1,0],[0,-1,0,0],[1,0,0,0]])
+v0 = mp.matrix(Pi); vb = mp.matrix([mp.conj(x) for x in Pi])
+print('i*omega(Pi,conj Pi) =', mp.nstr(1j*(v0.T*Jm2*vb)[0], 15))
+th3 = None
