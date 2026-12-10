@@ -8690,3 +8690,13 @@ Schur complements, commuting projection resolutions, and degree-based locality a
 ## Diagnostics
 
 The companion qm21-test.py checks exact finite-state conditional projection matrices in the orthonormal weighted-coordinate representation of random positive Ising factor-graph laws. The deterministic seed 20261210 run in a Python/NumPy environment passed all 45 nontrivial models out of 48 attempted (3 empty-R cases skipped). Minimum eigenvalue of Schur minus A/(1+d) over the run was -2.221343687813378e-16, consistent with numerical roundoff. Checks include D>=I, the Schur comparison, and the full form lower. This is a finite-dimensional algebraic control, not a simulation of Wilson SU(2) or independent proof verification. Full repository suite not run.
+
+
+---
+
+# PHYS-7/8 — T2F (I2): exact centre-sign summation with gauge-invariant insertions; Mayer form
+
+2026-12-10. Canonical text: T2F-I2-POLYMER-ROBUSTNESS.md.
+- PHYS-7: on an open rectangle, for any bounded F invariant under base centre gauge transformations, sum_eta prod_e (1/2) e^{beta sum_p eta_p h_p} F = prod_p cosh(beta h_p) E_{nu_q}[F~(eta_P)], nu_q the product measure with means tanh(beta h_p); every SU(2)-gauge-invariant function (polymers, observables) is such an F and depends only on eta_p inside its support. Extends Misumi (2612.00849) Eq. (36); removes the need for the exact Wilson form in his centre-sign step. Proof uses his surjectivity/equal-fibre fact. CANDIDATE (small extension) / PRIOR ART OPEN. PROOF REVIEW OPEN.
+- PHYS-8: |e^{-K}-1| <= 2|K| for |K| <= 1; Mayer form of polymer-corrected actions. Trivial.
+- R-I2(a) is a proof plan only (re-check points A, B, C in Misumi App. B–D); R-I2(b) open.
