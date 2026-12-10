@@ -1,0 +1,25 @@
+PARI stack size set to 4000000000 bytes, maximum size set to 4000002048
+5/3 point x->x AMAX 60 hits [] 4s
+5/3 point x->1/x AMAX 60 hits [] 4s
+5/3 point x->-x AMAX 60 hits [] 4s
+5/3 point x->-1/x AMAX 60 hits [] 4s
+5/3 control x->x AMAX 60 hits [] 4s
+5/3 control x->1/x AMAX 60 hits [] 4s
+5/3 control x->-x AMAX 60 hits [] 4s
+5/3 control x->-1/x AMAX 60 hits [] 4s
+-(3/4)^6 point x->x AMAX 60 hits [] 4s
+-(3/4)^6 point x->1/x AMAX 60 hits [] 4s
+-(3/4)^6 point x->-x AMAX 60 hits [] 4s
+-(3/4)^6 point x->-1/x AMAX 60 hits [] 4s
+-(3/4)^6 control x->x AMAX 60 hits [] 4s
+-(3/4)^6 control x->1/x AMAX 60 hits [] 4s
+-(3/4)^6 control x->-x AMAX 60 hits [] 4s
+-(3/4)^6 control x->-1/x AMAX 60 hits [] 4s
+-1/80^3 point x->x AMAX 60 hits [] 3s
+-1/80^3 point x->1/x AMAX 60 hits [] 3s
+-1/80^3 point x->-x AMAX 60 hits [] 3s
+-1/80^3 point x->-1/x AMAX 60 hits [] 3s
+-1/80^3 control x->x AMAX 60 hits [] 3s
+-1/80^3 control x->1/x AMAX 60 hits [] 3s
+-1/80^3 control x->-x AMAX 60 hits [] 3s
+-1/80^3 control x->-1/x AMAX 60 hits [] 3s
