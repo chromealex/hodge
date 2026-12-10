@@ -1,0 +1,13 @@
+{
+  "status": "PASS_EXACT_HERMITIAN_CLASSIFICATION",
+  "syntheticCases": 48,
+  "classes": 4,
+  "conditionalHeightComparison": {
+    "unit": 8,
+    "detOverP": 46,
+    "otherRelative": 24,
+    "unitSquare": false,
+    "otherSquare": false,
+    "detRatio": 9
+  }
+}

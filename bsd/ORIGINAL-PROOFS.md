@@ -6989,3 +6989,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-35 — integral ordinary Selmer-complex comparison
 
 **Status:** checked Symp/Ord/Tam/Irr/Zero for E34 at 61 and equality of strict Greenberg and classical local conditions. Published Pottharst Propositions 2.8–2.9 (Nekovar) identify the perfect ordinary Iwasawa complex with X^iota[-2], hence the STRING-34 free model after shift and involution, integrally as an ordinary derived object. Derived control transfers the Bockstein elementary divisors/cokernel to the actual complex at every layer. Explicit abstract skew-Hermitian diagonal model diag(s*h,s), s=T/(2+T), h=g/(1+T). Its duality is not identified with the canonical arithmetic pairing. 36 synthetic exact presentation checks PASS; source statements checked in indexed text, full PDF inaccessible. Specialized application novelty unverified; no zeta-element comparison or new Sha closure. [Proof and handoff](theory-string-35-selmer-comparison.md).
+
+
+---
+
+## BSD-STRING-36 — integral skew-Hermitian classification
+
+**Status:** exactly four minimal skew-Hermitian congruence classes for the inherited exceptional module, represented by diag(e1*s*h,e2*s), e1,e2 in {1,2}; proved augmentation paired Bockstein squareclasses determine full unmarked congruence. Exact height residues conditionally select (2,2) under specified Schneider normalization; actual normalization comparison not independently completed. 48 synthetic exact Gram-Schmidt checks PASS. Classical local Hermitian theory; specialization priority unverified. No canonical zeta element, complex/p-adic comparison or new Sha closure. [Proof and handoff](theory-string-36-hermitian-classification.md).
