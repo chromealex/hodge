@@ -7038,3 +7038,10 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BSD-STRING-42 — differential rigidity and finite algebraic height barrier
 
 **Status:** exact ODE and rational Taylor recurrence for homogeneous sigma correction; beta-moment representation and all-order Hankel positivity. Formal divisor/norm argument excludes exact algebraic correction on any finite cover; rational contact order bounded by 2(deg P+deg Q)+1. STRING-41 polynomial error has exact valuation 8v_p(t)-2v_p(m) at every good split ordinary prime. 102 contact, 10 Hankel and 146 unit checks PASS. Classical sigma theory; specialized deductions novelty unverified. No global reciprocity identity, new Sha closure or BSD proof. [Proof and handoff](theory-string-42-sigma-rigidity.md).
+
+
+---
+
+## BSD-STRING-43 — global class comparison and integral strict difference
+
+**Status:** combined the BKS cyclotomic derivative and Calonge Fabregat Rubin-class formulas under their stated hypotheses and compatible scalar conventions. For rescaled directions v=adj(A)L, u=adj(A+i^-1 B)L proved v-u=i^-1(j/p)w and det(v,u)=i^-1(j/p)z. Under the inherited unit q_p, difference generates the primitive strict line and index equals the local logarithm defect. Exact replay at 146 primes: 145 index one, p=997 index 997, all differences primitive. No computation of raw Euler-system classes or their integral normalization, no independent complex comparison or new Sha closure. Prior class formulas; specialized lattice deduction novelty unverified. [Proof and handoff](theory-string-43-global-class-lattice.md).

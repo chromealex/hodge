@@ -1,0 +1,2783 @@
+{
+  "status": "PASS_EXACT_GLOBAL_CLASS_LATTICE",
+  "primes": 146,
+  "unitIndex": 145,
+  "indexP": 1,
+  "primitiveDifferences": 146,
+  "rows": [
+    {
+      "p": 5,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "113",
+        "50"
+      ],
+      "rubinVector": [
+        "77",
+        "91"
+      ],
+      "strictVector": [
+        "117",
+        "23"
+      ],
+      "determinant": "58",
+      "strictHeight": "1",
+      "mixedFactor": "58"
+    },
+    {
+      "p": 13,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "980",
+        "2057"
+      ],
+      "rubinVector": [
+        "1877",
+        "168"
+      ],
+      "strictVector": [
+        "1144",
+        "1277"
+      ],
+      "determinant": "1202",
+      "strictHeight": "1051",
+      "mixedFactor": "946"
+    },
+    {
+      "p": 29,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "8842",
+        "19878"
+      ],
+      "rubinVector": [
+        "5803",
+        "7775"
+      ],
+      "strictVector": [
+        "22867",
+        "13721"
+      ],
+      "determinant": "1895",
+      "strictHeight": "2237",
+      "mixedFactor": "655"
+    },
+    {
+      "p": 37,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "14277",
+        "30794"
+      ],
+      "rubinVector": [
+        "32021",
+        "6070"
+      ],
+      "strictVector": [
+        "38344",
+        "1930"
+      ],
+      "determinant": "1384",
+      "strictHeight": "44328",
+      "mixedFactor": "33659"
+    },
+    {
+      "p": 41,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "27032",
+        "54955"
+      ],
+      "rubinVector": [
+        "22991",
+        "21823"
+      ],
+      "strictVector": [
+        "18556",
+        "25401"
+      ],
+      "determinant": "13864",
+      "strictHeight": "9955",
+      "mixedFactor": "11674"
+    },
+    {
+      "p": 53,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "98969",
+        "4977"
+      ],
+      "rubinVector": [
+        "140654",
+        "64457"
+      ],
+      "strictVector": [
+        "113122",
+        "30929"
+      ],
+      "determinant": "147833",
+      "strictHeight": "3176",
+      "mixedFactor": "61688"
+    },
+    {
+      "p": 61,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "17238",
+        "125263"
+      ],
+      "rubinVector": [
+        "154405",
+        "56504"
+      ],
+      "strictVector": [
+        "33477",
+        "122182"
+      ],
+      "determinant": "84957",
+      "strictHeight": "165840",
+      "mixedFactor": "72517"
+    },
+    {
+      "p": 73,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "179075",
+        "381265"
+      ],
+      "rubinVector": [
+        "151749",
+        "26897"
+      ],
+      "strictVector": [
+        "107621",
+        "113055"
+      ],
+      "determinant": "131638",
+      "strictHeight": "62062",
+      "mixedFactor": "31130"
+    },
+    {
+      "p": 89,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "278532",
+        "22286"
+      ],
+      "rubinVector": [
+        "81262",
+        "666638"
+      ],
+      "strictVector": [
+        "400207",
+        "316019"
+      ],
+      "determinant": "405842",
+      "strictHeight": "65677",
+      "mixedFactor": "38412"
+    },
+    {
+      "p": 97,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "841722",
+        "861565"
+      ],
+      "rubinVector": [
+        "348168",
+        "899354"
+      ],
+      "strictVector": [
+        "809258",
+        "504171"
+      ],
+      "determinant": "164477",
+      "strictHeight": "175536",
+      "mixedFactor": "846637"
+    },
+    {
+      "p": 101,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "878644",
+        "430798"
+      ],
+      "rubinVector": [
+        "675249",
+        "384955"
+      ],
+      "strictVector": [
+        "743911",
+        "875383"
+      ],
+      "determinant": "151368",
+      "strictHeight": "829806",
+      "mixedFactor": "444494"
+    },
+    {
+      "p": 109,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "870036",
+        "1041728"
+      ],
+      "rubinVector": [
+        "409707",
+        "1079551"
+      ],
+      "strictVector": [
+        "539300",
+        "1239875"
+      ],
+      "determinant": "709811",
+      "strictHeight": "865743",
+      "mixedFactor": "66755"
+    },
+    {
+      "p": 113,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1421107",
+        "1338755"
+      ],
+      "rubinVector": [
+        "876439",
+        "1304835"
+      ],
+      "strictVector": [
+        "1042914",
+        "396101"
+      ],
+      "determinant": "705544",
+      "strictHeight": "1109926",
+      "mixedFactor": "304636"
+    },
+    {
+      "p": 137,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "18928",
+        "71601"
+      ],
+      "rubinVector": [
+        "963016",
+        "667519"
+      ],
+      "strictVector": [
+        "2553495",
+        "696405"
+      ],
+      "determinant": "2235775",
+      "strictHeight": "1084774",
+      "mixedFactor": "295518"
+    },
+    {
+      "p": 149,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "2381112",
+        "2390101"
+      ],
+      "rubinVector": [
+        "1482129",
+        "1849554"
+      ],
+      "strictVector": [
+        "1669019",
+        "1115690"
+      ],
+      "determinant": "1901969",
+      "strictHeight": "37969",
+      "mixedFactor": "114616"
+    },
+    {
+      "p": 157,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "2512216",
+        "922492"
+      ],
+      "rubinVector": [
+        "2736981",
+        "3467648"
+      ],
+      "strictVector": [
+        "2637302",
+        "3447462"
+      ],
+      "determinant": "2307722",
+      "strictHeight": "1523980",
+      "mixedFactor": "3451580"
+    },
+    {
+      "p": 173,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "3909003",
+        "2573399"
+      ],
+      "rubinVector": [
+        "5098042",
+        "1874663"
+      ],
+      "strictVector": [
+        "3404816",
+        "4904017"
+      ],
+      "determinant": "2148995",
+      "strictHeight": "1664592",
+      "mixedFactor": "4776815"
+    },
+    {
+      "p": 181,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "5643485",
+        "4352508"
+      ],
+      "rubinVector": [
+        "2397092",
+        "5494203"
+      ],
+      "strictVector": [
+        "3060854",
+        "221102"
+      ],
+      "determinant": "1954744",
+      "strictHeight": "4557364",
+      "mixedFactor": "3788585"
+    },
+    {
+      "p": 193,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "5648940",
+        "76733"
+      ],
+      "rubinVector": [
+        "6752301",
+        "1248288"
+      ],
+      "strictVector": [
+        "4180833",
+        "2818373"
+      ],
+      "determinant": "645772",
+      "strictHeight": "4335088",
+      "mixedFactor": "1598144"
+    },
+    {
+      "p": 197,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "5292389",
+        "1039404"
+      ],
+      "rubinVector": [
+        "6488602",
+        "1694033"
+      ],
+      "strictVector": [
+        "5177093",
+        "344578"
+      ],
+      "determinant": "169312",
+      "strictHeight": "4781219",
+      "mixedFactor": "2391848"
+    },
+    {
+      "p": 229,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "8879761",
+        "1285620"
+      ],
+      "rubinVector": [
+        "6590956",
+        "1914189"
+      ],
+      "strictVector": [
+        "149212",
+        "8938104"
+      ],
+      "determinant": "11520986",
+      "strictHeight": "7949251",
+      "mixedFactor": "6509378"
+    },
+    {
+      "p": 233,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "5068014",
+        "9838657"
+      ],
+      "rubinVector": [
+        "8516427",
+        "4731321"
+      ],
+      "strictVector": [
+        "11189962",
+        "539630"
+      ],
+      "determinant": "5082953",
+      "strictHeight": "7828601",
+      "mixedFactor": "2588385"
+    },
+    {
+      "p": 241,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "34345",
+        "12667696"
+      ],
+      "rubinVector": [
+        "5717756",
+        "5747127"
+      ],
+      "strictVector": [
+        "4103702",
+        "10265750"
+      ],
+      "determinant": "13525963",
+      "strictHeight": "375318",
+      "mixedFactor": "5355500"
+    },
+    {
+      "p": 257,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "9709082",
+        "1874779"
+      ],
+      "rubinVector": [
+        "6824159",
+        "13973918"
+      ],
+      "strictVector": [
+        "5375837",
+        "1100645"
+      ],
+      "determinant": "11560242",
+      "strictHeight": "12084905",
+      "mixedFactor": "11121440"
+    },
+    {
+      "p": 269,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "10954613",
+        "13549460"
+      ],
+      "rubinVector": [
+        "9063998",
+        "14170875"
+      ],
+      "strictVector": [
+        "16633195",
+        "1290432"
+      ],
+      "determinant": "12117673",
+      "strictHeight": "3968026",
+      "mixedFactor": "10588536"
+    },
+    {
+      "p": 277,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "20619942",
+        "13095994"
+      ],
+      "rubinVector": [
+        "17312912",
+        "8141357"
+      ],
+      "strictVector": [
+        "12056274",
+        "2560843"
+      ],
+      "determinant": "16065180",
+      "strictHeight": "18408995",
+      "mixedFactor": "6497340"
+    },
+    {
+      "p": 281,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "15233615",
+        "9144374"
+      ],
+      "rubinVector": [
+        "10235934",
+        "11615670"
+      ],
+      "strictVector": [
+        "928600",
+        "18678954"
+      ],
+      "determinant": "12542842",
+      "strictHeight": "22182652",
+      "mixedFactor": "20987584"
+    },
+    {
+      "p": 293,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "6243478",
+        "12780325"
+      ],
+      "rubinVector": [
+        "15718822",
+        "4677696"
+      ],
+      "strictVector": [
+        "15066792",
+        "6798867"
+      ],
+      "determinant": "4232926",
+      "strictHeight": "22355373",
+      "mixedFactor": "10986655"
+    },
+    {
+      "p": 313,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "16126248",
+        "23943840"
+      ],
+      "rubinVector": [
+        "28706775",
+        "5157531"
+      ],
+      "strictVector": [
+        "2476866",
+        "7341510"
+      ],
+      "determinant": "24234470",
+      "strictHeight": "19603925",
+      "mixedFactor": "815125"
+    },
+    {
+      "p": 317,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "14716203",
+        "22591318"
+      ],
+      "rubinVector": [
+        "18912199",
+        "24445033"
+      ],
+      "strictVector": [
+        "31744979",
+        "21526409"
+      ],
+      "determinant": "17123591",
+      "strictHeight": "6890092",
+      "mixedFactor": "10468414"
+    },
+    {
+      "p": 337,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "603179",
+        "16992704"
+      ],
+      "rubinVector": [
+        "22731728",
+        "7961501"
+      ],
+      "strictVector": [
+        "12175441",
+        "34790550"
+      ],
+      "determinant": "26600201",
+      "strictHeight": "24581857",
+      "mixedFactor": "27960999"
+    },
+    {
+      "p": 349,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "33595762",
+        "8064409"
+      ],
+      "rubinVector": [
+        "16710073",
+        "41923026"
+      ],
+      "strictVector": [
+        "37662648",
+        "38306992"
+      ],
+      "determinant": "35451698",
+      "strictHeight": "40278460",
+      "mixedFactor": "8113532"
+    },
+    {
+      "p": 353,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "6720132",
+        "14119916"
+      ],
+      "rubinVector": [
+        "14940107",
+        "37814543"
+      ],
+      "strictVector": [
+        "265960",
+        "8664073"
+      ],
+      "determinant": "12443208",
+      "strictHeight": "32456169",
+      "mixedFactor": "38300030"
+    },
+    {
+      "p": 373,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "17428531",
+        "23833046"
+      ],
+      "rubinVector": [
+        "20960409",
+        "48663981"
+      ],
+      "strictVector": [
+        "51291287",
+        "15049686"
+      ],
+      "determinant": "28485538",
+      "strictHeight": "16542094",
+      "mixedFactor": "15665399"
+    },
+    {
+      "p": 389,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "40888246",
+        "38821690"
+      ],
+      "rubinVector": [
+        "43190927",
+        "15935548"
+      ],
+      "strictVector": [
+        "18111299",
+        "1790651"
+      ],
+      "determinant": "25901182",
+      "strictHeight": "46821134",
+      "mixedFactor": "9139070"
+    },
+    {
+      "p": 397,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "57696204",
+        "5703322"
+      ],
+      "rubinVector": [
+        "26731621",
+        "59120497"
+      ],
+      "strictVector": [
+        "58498434",
+        "57396503"
+      ],
+      "determinant": "50000071",
+      "strictHeight": "39930247",
+      "mixedFactor": "45356677"
+    },
+    {
+      "p": 401,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "30686404",
+        "4565738"
+      ],
+      "rubinVector": [
+        "48868622",
+        "26221947"
+      ],
+      "strictVector": [
+        "59552848",
+        "35902585"
+      ],
+      "determinant": "36670063",
+      "strictHeight": "43422639",
+      "mixedFactor": "13927024"
+    },
+    {
+      "p": 409,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "41306941",
+        "48997976"
+      ],
+      "rubinVector": [
+        "16155485",
+        "9090395"
+      ],
+      "strictVector": [
+        "16875153",
+        "50948142"
+      ],
+      "determinant": "68042516",
+      "strictHeight": "14100519",
+      "mixedFactor": "32071291"
+    },
+    {
+      "p": 421,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "62870706",
+        "31777394"
+      ],
+      "rubinVector": [
+        "42470404",
+        "38274077"
+      ],
+      "strictVector": [
+        "48445730",
+        "553036"
+      ],
+      "determinant": "72297451",
+      "strictHeight": "38076329",
+      "mixedFactor": "53827969"
+    },
+    {
+      "p": 433,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "27524593",
+        "45546339"
+      ],
+      "rubinVector": [
+        "23887230",
+        "35166150"
+      ],
+      "strictVector": [
+        "6086006",
+        "11562532"
+      ],
+      "determinant": "216611",
+      "strictHeight": "42599467",
+      "mixedFactor": "23970534"
+    },
+    {
+      "p": 449,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "43750719",
+        "88476702"
+      ],
+      "rubinVector": [
+        "82209823",
+        "35220449"
+      ],
+      "strictVector": [
+        "85026786",
+        "17554808"
+      ],
+      "determinant": "88908447",
+      "strictHeight": "77864899",
+      "mixedFactor": "6860489"
+    },
+    {
+      "p": 457,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "18067906",
+        "26390132"
+      ],
+      "rubinVector": [
+        "29233339",
+        "70828636"
+      ],
+      "strictVector": [
+        "7700554",
+        "50569637"
+      ],
+      "determinant": "73909504",
+      "strictHeight": "47176196",
+      "mixedFactor": "88698607"
+    },
+    {
+      "p": 461,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "26558843",
+        "77959517"
+      ],
+      "rubinVector": [
+        "47664691",
+        "12517533"
+      ],
+      "strictVector": [
+        "9472661",
+        "42328680"
+      ],
+      "determinant": "61383470",
+      "strictHeight": "80261040",
+      "mixedFactor": "87814273"
+    },
+    {
+      "p": 509,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "4179049",
+        "8112108"
+      ],
+      "rubinVector": [
+        "5393516",
+        "120258177"
+      ],
+      "strictVector": [
+        "1340076",
+        "44801096"
+      ],
+      "determinant": "60949481",
+      "strictHeight": "103216555",
+      "mixedFactor": "103551124"
+    },
+    {
+      "p": 521,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "68502028",
+        "61876111"
+      ],
+      "rubinVector": [
+        "126222562",
+        "87918866"
+      ],
+      "strictVector": [
+        "58199779",
+        "81057231"
+      ],
+      "determinant": "104888741",
+      "strictHeight": "73591123",
+      "mixedFactor": "22803362"
+    },
+    {
+      "p": 541,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "32187650",
+        "91174349"
+      ],
+      "rubinVector": [
+        "85088919",
+        "22962771"
+      ],
+      "strictVector": [
+        "49608830",
+        "78826775"
+      ],
+      "determinant": "41428296",
+      "strictHeight": "71600781",
+      "mixedFactor": "45148667"
+    },
+    {
+      "p": 557,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "53467212",
+        "142749719"
+      ],
+      "rubinVector": [
+        "141349388",
+        "111039016"
+      ],
+      "strictVector": [
+        "116706076",
+        "50262864"
+      ],
+      "determinant": "69816007",
+      "strictHeight": "125226118",
+      "mixedFactor": "135745263"
+    },
+    {
+      "p": 569,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "181203821",
+        "183064232"
+      ],
+      "rubinVector": [
+        "151405295",
+        "144248982"
+      ],
+      "strictVector": [
+        "48836913",
+        "79428287"
+      ],
+      "determinant": "97265267",
+      "strictHeight": "138947006",
+      "mixedFactor": "73545322"
+    },
+    {
+      "p": 577,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "64224280",
+        "153896182"
+      ],
+      "rubinVector": [
+        "154698486",
+        "49424422"
+      ],
+      "strictVector": [
+        "51143595",
+        "135517639"
+      ],
+      "determinant": "174080332",
+      "strictHeight": "85128397",
+      "mixedFactor": "88945741"
+    },
+    {
+      "p": 593,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "130624469",
+        "77128373"
+      ],
+      "rubinVector": [
+        "126616583",
+        "87947875"
+      ],
+      "strictVector": [
+        "136605454",
+        "124551886"
+      ],
+      "determinant": "22689612",
+      "strictHeight": "142839309",
+      "mixedFactor": "121761729"
+    },
+    {
+      "p": 601,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "101669747",
+        "204752087"
+      ],
+      "rubinVector": [
+        "149484159",
+        "104628289"
+      ],
+      "strictVector": [
+        "136623799",
+        "174546250"
+      ],
+      "determinant": "187721465",
+      "strictHeight": "157341984",
+      "mixedFactor": "165756308"
+    },
+    {
+      "p": 613,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "131833160",
+        "13439373"
+      ],
+      "rubinVector": [
+        "45789252",
+        "196119548"
+      ],
+      "strictVector": [
+        "23051914",
+        "172329446"
+      ],
+      "determinant": "112795638",
+      "strictHeight": "118883290",
+      "mixedFactor": "90455109"
+    },
+    {
+      "p": 617,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "50086759",
+        "142133408"
+      ],
+      "rubinVector": [
+        "29391983",
+        "68317128"
+      ],
+      "strictVector": [
+        "64741361",
+        "122579850"
+      ],
+      "determinant": "37544708",
+      "strictHeight": "155920006",
+      "mixedFactor": "186910355"
+    },
+    {
+      "p": 641,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "201955442",
+        "160942470"
+      ],
+      "rubinVector": [
+        "233906094",
+        "124673545"
+      ],
+      "strictVector": [
+        "208177141",
+        "66361568"
+      ],
+      "determinant": "171093499",
+      "strictHeight": "204910902",
+      "mixedFactor": "24784782"
+    },
+    {
+      "p": 653,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "240574217",
+        "92659178"
+      ],
+      "rubinVector": [
+        "241632051",
+        "47519025"
+      ],
+      "strictVector": [
+        "9001918",
+        "173014470"
+      ],
+      "determinant": "56654865",
+      "strictHeight": "80947372",
+      "mixedFactor": "272639373"
+    },
+    {
+      "p": 661,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "247637767",
+        "50048598"
+      ],
+      "rubinVector": [
+        "198136472",
+        "215570579"
+      ],
+      "strictVector": [
+        "70283180",
+        "214690149"
+      ],
+      "determinant": "41554590",
+      "strictHeight": "274250827",
+      "mixedFactor": "282828441"
+    },
+    {
+      "p": 673,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "190660180",
+        "96949267"
+      ],
+      "rubinVector": [
+        "211365205",
+        "294814685"
+      ],
+      "strictVector": [
+        "39608623",
+        "184511062"
+      ],
+      "determinant": "179524028",
+      "strictHeight": "111831034",
+      "mixedFactor": "235961295"
+    },
+    {
+      "p": 677,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "306488791",
+        "91593051"
+      ],
+      "rubinVector": [
+        "252945935",
+        "124415788"
+      ],
+      "strictVector": [
+        "136661078",
+        "133662192"
+      ],
+      "determinant": "181083724",
+      "strictHeight": "24105108",
+      "mixedFactor": "272457447"
+    },
+    {
+      "p": 701,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "290878070",
+        "124122133"
+      ],
+      "rubinVector": [
+        "15280485",
+        "156638048"
+      ],
+      "strictVector": [
+        "169529831",
+        "106115413"
+      ],
+      "determinant": "47160288",
+      "strictHeight": "56934717",
+      "mixedFactor": "300891539"
+    },
+    {
+      "p": 709,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "148170572",
+        "4772761"
+      ],
+      "rubinVector": [
+        "13581860",
+        "58331901"
+      ],
+      "strictVector": [
+        "182625814",
+        "284420208"
+      ],
+      "determinant": "259216354",
+      "strictHeight": "31206852",
+      "mixedFactor": "189795936"
+    },
+    {
+      "p": 733,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "176475502",
+        "357502334"
+      ],
+      "rubinVector": [
+        "246634211",
+        "138841509"
+      ],
+      "strictVector": [
+        "89201658",
+        "362343507"
+      ],
+      "determinant": "192562176",
+      "strictHeight": "392036944",
+      "mixedFactor": "49873811"
+    },
+    {
+      "p": 757,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "373731184",
+        "22684002"
+      ],
+      "rubinVector": [
+        "88668403",
+        "124630858"
+      ],
+      "strictVector": [
+        "44226618",
+        "41716855"
+      ],
+      "determinant": "11410669",
+      "strictHeight": "33543480",
+      "mixedFactor": "136954848"
+    },
+    {
+      "p": 761,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "333755532",
+        "285225978"
+      ],
+      "rubinVector": [
+        "223411781",
+        "352286840"
+      ],
+      "strictVector": [
+        "133573143",
+        "173001554"
+      ],
+      "determinant": "281170430",
+      "strictHeight": "288436597",
+      "mixedFactor": "412969627"
+    },
+    {
+      "p": 769,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "89014770",
+        "428580584"
+      ],
+      "rubinVector": [
+        "174531441",
+        "358832738"
+      ],
+      "strictVector": [
+        "291247518",
+        "129107377"
+      ],
+      "determinant": "98764276",
+      "strictHeight": "315360902",
+      "mixedFactor": "353825699"
+    },
+    {
+      "p": 773,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "304512866",
+        "331295849"
+      ],
+      "rubinVector": [
+        "303194174",
+        "198680979"
+      ],
+      "strictVector": [
+        "399840718",
+        "32765774"
+      ],
+      "determinant": "144885566",
+      "strictHeight": "382830410",
+      "mixedFactor": "2271493"
+    },
+    {
+      "p": 797,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "113115812",
+        "459402174"
+      ],
+      "rubinVector": [
+        "480314858",
+        "188755650"
+      ],
+      "strictVector": [
+        "387067972",
+        "257204776"
+      ],
+      "determinant": "346201809",
+      "strictHeight": "151049856",
+      "mixedFactor": "252354403"
+    },
+    {
+      "p": 809,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "450364659",
+        "516426646"
+      ],
+      "rubinVector": [
+        "411723292",
+        "95705189"
+      ],
+      "strictVector": [
+        "376199350",
+        "157956597"
+      ],
+      "determinant": "46001141",
+      "strictHeight": "229235593",
+      "mixedFactor": "142458087"
+    },
+    {
+      "p": 821,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "108083901",
+        "523095210"
+      ],
+      "rubinVector": [
+        "540713538",
+        "3414308"
+      ],
+      "strictVector": [
+        "21468525",
+        "134981957"
+      ],
+      "determinant": "333907138",
+      "strictHeight": "534403291",
+      "mixedFactor": "490030247"
+    },
+    {
+      "p": 829,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "150082841",
+        "148953171"
+      ],
+      "rubinVector": [
+        "56703222",
+        "372148750"
+      ],
+      "strictVector": [
+        "519438204",
+        "531922470"
+      ],
+      "determinant": "255654791",
+      "strictHeight": "210812593",
+      "mixedFactor": "27543504"
+    },
+    {
+      "p": 853,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "168368341",
+        "554327830"
+      ],
+      "rubinVector": [
+        "169057444",
+        "28367117"
+      ],
+      "strictVector": [
+        "603837154",
+        "158500084"
+      ],
+      "determinant": "112368887",
+      "strictHeight": "343664075",
+      "mixedFactor": "178222638"
+    },
+    {
+      "p": 857,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "431701624",
+        "85911360"
+      ],
+      "rubinVector": [
+        "171684097",
+        "448737418"
+      ],
+      "strictVector": [
+        "611997526",
+        "291602368"
+      ],
+      "determinant": "234193418",
+      "strictHeight": "115430235",
+      "mixedFactor": "307506976"
+    },
+    {
+      "p": 877,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "610003397",
+        "569399034"
+      ],
+      "rubinVector": [
+        "554119143",
+        "22090856"
+      ],
+      "strictVector": [
+        "352677225",
+        "435544291"
+      ],
+      "determinant": "74980856",
+      "strictHeight": "611071067",
+      "mixedFactor": "502674889"
+    },
+    {
+      "p": 881,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "280924070",
+        "310376224"
+      ],
+      "rubinVector": [
+        "22173936",
+        "262820668"
+      ],
+      "strictVector": [
+        "437611955",
+        "578941657"
+      ],
+      "determinant": "387257153",
+      "strictHeight": "429814274",
+      "mixedFactor": "115782182"
+    },
+    {
+      "p": 929,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "618630224",
+        "202052099"
+      ],
+      "rubinVector": [
+        "626470659",
+        "626722148"
+      ],
+      "strictVector": [
+        "514695475",
+        "583660425"
+      ],
+      "determinant": "656565562",
+      "strictHeight": "529612815",
+      "mixedFactor": "58461238"
+    },
+    {
+      "p": 937,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "439812635",
+        "80874195"
+      ],
+      "rubinVector": [
+        "228918505",
+        "16323431"
+      ],
+      "strictVector": [
+        "134904998",
+        "82264156"
+      ],
+      "determinant": "59556712",
+      "strictHeight": "303316487",
+      "mixedFactor": "534874809"
+    },
+    {
+      "p": 941,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "332481942",
+        "423093966"
+      ],
+      "rubinVector": [
+        "287889215",
+        "368772679"
+      ],
+      "strictVector": [
+        "617024033",
+        "455348595"
+      ],
+      "determinant": "152069117",
+      "strictHeight": "299027360",
+      "mixedFactor": "264099405"
+    },
+    {
+      "p": 953,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "678180305",
+        "740473494"
+      ],
+      "rubinVector": [
+        "622401104",
+        "591690220"
+      ],
+      "strictVector": [
+        "572926328",
+        "614064793"
+      ],
+      "determinant": "284631076",
+      "strictHeight": "230970862",
+      "mixedFactor": "79026353"
+    },
+    {
+      "p": 977,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "756053894",
+        "793928392"
+      ],
+      "rubinVector": [
+        "523860552",
+        "834288499"
+      ],
+      "strictVector": [
+        "640405086",
+        "708364904"
+      ],
+      "determinant": "752684099",
+      "strictHeight": "41329205",
+      "mixedFactor": "45846148"
+    },
+    {
+      "p": 997,
+      "indexExponent": 1,
+      "cyclotomicVector": [
+        "229042145",
+        "34321223"
+      ],
+      "rubinVector": [
+        "138576489",
+        "791932587"
+      ],
+      "strictVector": [
+        "513471825",
+        "449079549"
+      ],
+      "determinant": "169432174",
+      "strictHeight": "550697935",
+      "mixedFactor": "641705881"
+    },
+    {
+      "p": 1009,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "927232860",
+        "644591365"
+      ],
+      "rubinVector": [
+        "635892595",
+        "562193519"
+      ],
+      "strictVector": [
+        "92348470",
+        "1017071444"
+      ],
+      "determinant": "93751647",
+      "strictHeight": "588637625",
+      "mixedFactor": "738029898"
+    },
+    {
+      "p": 1013,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "526788685",
+        "992839584"
+      ],
+      "rubinVector": [
+        "835300733",
+        "999362352"
+      ],
+      "strictVector": [
+        "821465175",
+        "272228874"
+      ],
+      "determinant": "846173567",
+      "strictHeight": "687140971",
+      "mixedFactor": "619810077"
+    },
+    {
+      "p": 1021,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "340013238",
+        "759432215"
+      ],
+      "rubinVector": [
+        "510646505",
+        "674202491"
+      ],
+      "strictVector": [
+        "875290699",
+        "503101889"
+      ],
+      "determinant": "519453733",
+      "strictHeight": "134401466",
+      "mixedFactor": "627619146"
+    },
+    {
+      "p": 1033,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "867988055",
+        "180070565"
+      ],
+      "rubinVector": [
+        "981684848",
+        "167821196"
+      ],
+      "strictVector": [
+        "700233407",
+        "356601042"
+      ],
+      "determinant": "370759346",
+      "strictHeight": "477817741",
+      "mixedFactor": "1097578031"
+    },
+    {
+      "p": 1049,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "793450971",
+        "1108986649"
+      ],
+      "rubinVector": [
+        "996795790",
+        "83869887"
+      ],
+      "strictVector": [
+        "26990088",
+        "66479884"
+      ],
+      "determinant": "587755903",
+      "strictHeight": "152667546",
+      "mixedFactor": "217004168"
+    },
+    {
+      "p": 1061,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "974769194",
+        "776958988"
+      ],
+      "rubinVector": [
+        "481929087",
+        "499302506"
+      ],
+      "strictVector": [
+        "931595731",
+        "1028948010"
+      ],
+      "determinant": "880613367",
+      "strictHeight": "1126561216",
+      "mixedFactor": "724317232"
+    },
+    {
+      "p": 1069,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "531371615",
+        "803378454"
+      ],
+      "rubinVector": [
+        "212902841",
+        "1109811277"
+      ],
+      "strictVector": [
+        "347968663",
+        "30511795"
+      ],
+      "determinant": "408413173",
+      "strictHeight": "723140132",
+      "mixedFactor": "679453770"
+    },
+    {
+      "p": 1093,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "971939568",
+        "755110871"
+      ],
+      "rubinVector": [
+        "586042653",
+        "515081148"
+      ],
+      "strictVector": [
+        "1219449765",
+        "1073430581"
+      ],
+      "determinant": "267909214",
+      "strictHeight": "528178883",
+      "mixedFactor": "408358967"
+    },
+    {
+      "p": 1097,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "488998602",
+        "39612790"
+      ],
+      "rubinVector": [
+        "1135406530",
+        "335178917"
+      ],
+      "strictVector": [
+        "852349898",
+        "51042837"
+      ],
+      "determinant": "1127783370",
+      "strictHeight": "134241877",
+      "mixedFactor": "983480371"
+    },
+    {
+      "p": 1109,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "186118349",
+        "541273035"
+      ],
+      "rubinVector": [
+        "260171039",
+        "432152650"
+      ],
+      "strictVector": [
+        "22850408",
+        "1188460705"
+      ],
+      "determinant": "518366611",
+      "strictHeight": "147459673",
+      "mixedFactor": "700144698"
+    },
+    {
+      "p": 1117,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "659197836",
+        "1213781412"
+      ],
+      "rubinVector": [
+        "254358216",
+        "1272416224"
+      ],
+      "strictVector": [
+        "517812465",
+        "884797776"
+      ],
+      "determinant": "178466201",
+      "strictHeight": "256594096",
+      "mixedFactor": "342569993"
+    },
+    {
+      "p": 1129,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1075574429",
+        "775541705"
+      ],
+      "rubinVector": [
+        "1137290272",
+        "470869263"
+      ],
+      "strictVector": [
+        "1274202653",
+        "114752364"
+      ],
+      "determinant": "458351636",
+      "strictHeight": "859749526",
+      "mixedFactor": "1352039986"
+    },
+    {
+      "p": 1153,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "864661791",
+        "942593281"
+      ],
+      "rubinVector": [
+        "927183107",
+        "1213767030"
+      ],
+      "strictVector": [
+        "186512285",
+        "181937927"
+      ],
+      "determinant": "1157085800",
+      "strictHeight": "585738165",
+      "mixedFactor": "93031966"
+    },
+    {
+      "p": 1181,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "571327339",
+        "939301583"
+      ],
+      "rubinVector": [
+        "673834820",
+        "808867492"
+      ],
+      "strictVector": [
+        "714366375",
+        "614637913"
+      ],
+      "determinant": "894911642",
+      "strictHeight": "107076615",
+      "mixedFactor": "962288839"
+    },
+    {
+      "p": 1193,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "27631275",
+        "1129765056"
+      ],
+      "rubinVector": [
+        "463805047",
+        "606522671"
+      ],
+      "strictVector": [
+        "1606048376",
+        "1640932105"
+      ],
+      "determinant": "949689050",
+      "strictHeight": "34912841",
+      "mixedFactor": "1208186854"
+    },
+    {
+      "p": 1201,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "927361761",
+        "865929015"
+      ],
+      "rubinVector": [
+        "780647968",
+        "447143542"
+      ],
+      "strictVector": [
+        "750844915",
+        "141936918"
+      ],
+      "determinant": "429763255",
+      "strictHeight": "1551832609",
+      "mixedFactor": "554160131"
+    },
+    {
+      "p": 1213,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "426527433",
+        "572772420"
+      ],
+      "rubinVector": [
+        "542488350",
+        "1459721691"
+      ],
+      "strictVector": [
+        "1058847767",
+        "279491401"
+      ],
+      "determinant": "1190425937",
+      "strictHeight": "1196044662",
+      "mixedFactor": "335618860"
+    },
+    {
+      "p": 1217,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1678107447",
+        "1648531731"
+      ],
+      "rubinVector": [
+        "1069461595",
+        "1595703741"
+      ],
+      "strictVector": [
+        "729273156",
+        "611134402"
+      ],
+      "determinant": "1610778535",
+      "strictHeight": "1172414152",
+      "mixedFactor": "1691453401"
+    },
+    {
+      "p": 1229,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "313151883",
+        "757943042"
+      ],
+      "rubinVector": [
+        "640048256",
+        "415883817"
+      ],
+      "strictVector": [
+        "1486456781",
+        "766893511"
+      ],
+      "determinant": "616987411",
+      "strictHeight": "228878800",
+      "mixedFactor": "66040941"
+    },
+    {
+      "p": 1237,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1814098732",
+        "1283384620"
+      ],
+      "rubinVector": [
+        "1572174149",
+        "597840656"
+      ],
+      "strictVector": [
+        "1012962760",
+        "94136758"
+      ],
+      "determinant": "995361744",
+      "strictHeight": "1127060399",
+      "mixedFactor": "36450998"
+    },
+    {
+      "p": 1249,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1250042879",
+        "358570165"
+      ],
+      "rubinVector": [
+        "606177367",
+        "1477240997"
+      ],
+      "strictVector": [
+        "255289055",
+        "683830269"
+      ],
+      "determinant": "1815391121",
+      "strictHeight": "1801953057",
+      "mixedFactor": "1379009589"
+    },
+    {
+      "p": 1277,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1279919175",
+        "1734303371"
+      ],
+      "rubinVector": [
+        "1347032389",
+        "1701559624"
+      ],
+      "strictVector": [
+        "1873754148",
+        "1839161437"
+      ],
+      "determinant": "645121783",
+      "strictHeight": "21526936",
+      "mixedFactor": "874038213"
+    },
+    {
+      "p": 1289,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "679422358",
+        "616049522"
+      ],
+      "rubinVector": [
+        "120518564",
+        "135289151"
+      ],
+      "strictVector": [
+        "1725618035",
+        "931364949"
+      ],
+      "determinant": "1298388516",
+      "strictHeight": "1005580997",
+      "mixedFactor": "515363634"
+    },
+    {
+      "p": 1297,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1655598003",
+        "1447476856"
+      ],
+      "rubinVector": [
+        "1620392298",
+        "42418520"
+      ],
+      "strictVector": [
+        "1012982477",
+        "756267068"
+      ],
+      "determinant": "455370988",
+      "strictHeight": "408045669",
+      "mixedFactor": "2148779813"
+    },
+    {
+      "p": 1301,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1066730925",
+        "871068332"
+      ],
+      "rubinVector": [
+        "801838623",
+        "1922422977"
+      ],
+      "strictVector": [
+        "1683470528",
+        "961444600"
+      ],
+      "determinant": "1566552760",
+      "strictHeight": "610667169",
+      "mixedFactor": "1415517280"
+    },
+    {
+      "p": 1321,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1389194299",
+        "1991395341"
+      ],
+      "rubinVector": [
+        "1277517509",
+        "1716623841"
+      ],
+      "strictVector": [
+        "737839526",
+        "1629790742"
+      ],
+      "determinant": "835465354",
+      "strictHeight": "154202025",
+      "mixedFactor": "816748640"
+    },
+    {
+      "p": 1361,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "2162968196",
+        "1483455883"
+      ],
+      "rubinVector": [
+        "670400523",
+        "1574919992"
+      ],
+      "strictVector": [
+        "1431556114",
+        "1469475889"
+      ],
+      "determinant": "507286397",
+      "strictHeight": "1934304118",
+      "mixedFactor": "1887426883"
+    },
+    {
+      "p": 1373,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "2044089858",
+        "392700232"
+      ],
+      "rubinVector": [
+        "2099779009",
+        "2396592209"
+      ],
+      "strictVector": [
+        "791403150",
+        "82286955"
+      ],
+      "determinant": "1016633868",
+      "strictHeight": "2382904391",
+      "mixedFactor": "1499072166"
+    },
+    {
+      "p": 1381,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "440482164",
+        "2550072815"
+      ],
+      "rubinVector": [
+        "1180930439",
+        "1541496960"
+      ],
+      "strictVector": [
+        "792039098",
+        "747904806"
+      ],
+      "determinant": "1763167968",
+      "strictHeight": "1292591866",
+      "mixedFactor": "427473185"
+    },
+    {
+      "p": 1409,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "2395825884",
+        "2679676230"
+      ],
+      "rubinVector": [
+        "328269454",
+        "865724918"
+      ],
+      "strictVector": [
+        "2680366864",
+        "1599670864"
+      ],
+      "determinant": "33668765",
+      "strictHeight": "697563933",
+      "mixedFactor": "2172002226"
+    },
+    {
+      "p": 1429,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "2885784411",
+        "2044876990"
+      ],
+      "rubinVector": [
+        "1797360680",
+        "1768699165"
+      ],
+      "strictVector": [
+        "2373412692",
+        "510528511"
+      ],
+      "determinant": "907707821",
+      "strictHeight": "926590171",
+      "mixedFactor": "1940908167"
+    },
+    {
+      "p": 1433,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "245615046",
+        "856217292"
+      ],
+      "rubinVector": [
+        "2130192840",
+        "2191108304"
+      ],
+      "strictVector": [
+        "2668995346",
+        "2680147156"
+      ],
+      "determinant": "1452802281",
+      "strictHeight": "2241237342",
+      "mixedFactor": "846602559"
+    },
+    {
+      "p": 1453,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "698125678",
+        "2182428970"
+      ],
+      "rubinVector": [
+        "1246822377",
+        "2210481646"
+      ],
+      "strictVector": [
+        "2063564274",
+        "976695158"
+      ],
+      "determinant": "1181849329",
+      "strictHeight": "293936179",
+      "mixedFactor": "428551295"
+    },
+    {
+      "p": 1481,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1169934646",
+        "2241962527"
+      ],
+      "rubinVector": [
+        "1409476955",
+        "1075893011"
+      ],
+      "strictVector": [
+        "1254087443",
+        "724105449"
+      ],
+      "determinant": "2239922433",
+      "strictHeight": "2110679363",
+      "mixedFactor": "427024058"
+    },
+    {
+      "p": 1489,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1668064522",
+        "1103536877"
+      ],
+      "rubinVector": [
+        "2549561624",
+        "235720763"
+      ],
+      "strictVector": [
+        "195790989",
+        "596106163"
+      ],
+      "determinant": "784686990",
+      "strictHeight": "1923620713",
+      "mixedFactor": "2591862234"
+    },
+    {
+      "p": 1493,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1803155214",
+        "2686892146"
+      ],
+      "rubinVector": [
+        "1231788741",
+        "522902391"
+      ],
+      "strictVector": [
+        "1893937752",
+        "2064722494"
+      ],
+      "determinant": "729067379",
+      "strictHeight": "2305431292",
+      "mixedFactor": "395271057"
+    },
+    {
+      "p": 1549,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1586234613",
+        "2945057422"
+      ],
+      "rubinVector": [
+        "1454900524",
+        "36407064"
+      ],
+      "strictVector": [
+        "2967709441",
+        "3035306489"
+      ],
+      "determinant": "3469529459",
+      "strictHeight": "270130609",
+      "mixedFactor": "10418559"
+    },
+    {
+      "p": 1553,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "2596261789",
+        "2053185197"
+      ],
+      "rubinVector": [
+        "992004488",
+        "2864243394"
+      ],
+      "strictVector": [
+        "1767532504",
+        "2178125361"
+      ],
+      "determinant": "3216795201",
+      "strictHeight": "3532357544",
+      "mixedFactor": "1762598869"
+    },
+    {
+      "p": 1597,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "412362880",
+        "3924355538"
+      ],
+      "rubinVector": [
+        "3972535474",
+        "58453062"
+      ],
+      "strictVector": [
+        "112991960",
+        "1421114372"
+      ],
+      "determinant": "2513496411",
+      "strictHeight": "248608055",
+      "mixedFactor": "816236625"
+    },
+    {
+      "p": 1601,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1443395539",
+        "3311237282"
+      ],
+      "rubinVector": [
+        "321594873",
+        "1399088440"
+      ],
+      "strictVector": [
+        "2060972640",
+        "3994828229"
+      ],
+      "determinant": "3571147254",
+      "strictHeight": "2082241121",
+      "mixedFactor": "1592790786"
+    },
+    {
+      "p": 1609,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "425022917",
+        "2228656712"
+      ],
+      "rubinVector": [
+        "1492176087",
+        "368067524"
+      ],
+      "strictVector": [
+        "3210400272",
+        "211912430"
+      ],
+      "determinant": "3790195701",
+      "strictHeight": "2489494296",
+      "mixedFactor": "1669438653"
+    },
+    {
+      "p": 1613,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "49272643",
+        "2041884620"
+      ],
+      "rubinVector": [
+        "694391343",
+        "3821107497"
+      ],
+      "strictVector": [
+        "463716686",
+        "1358893526"
+      ],
+      "determinant": "3682587487",
+      "strictHeight": "3580241675",
+      "mixedFactor": "1142181122"
+    },
+    {
+      "p": 1621,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "2775887425",
+        "2004443289"
+      ],
+      "rubinVector": [
+        "1732637105",
+        "2813665166"
+      ],
+      "strictVector": [
+        "4021109375",
+        "3607006014"
+      ],
+      "determinant": "4066257387",
+      "strictHeight": "4071279757",
+      "mixedFactor": "375353265"
+    },
+    {
+      "p": 1637,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "4367333906",
+        "799497711"
+      ],
+      "rubinVector": [
+        "4055604498",
+        "2983405760"
+      ],
+      "strictVector": [
+        "3388215883",
+        "1901645210"
+      ],
+      "determinant": "70772348",
+      "strictHeight": "426891706",
+      "mixedFactor": "3560060361"
+    },
+    {
+      "p": 1657,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "2495043914",
+        "1412303952"
+      ],
+      "rubinVector": [
+        "1035271956",
+        "4260267590"
+      ],
+      "strictVector": [
+        "1875370546",
+        "3095554828"
+      ],
+      "determinant": "422608912",
+      "strictHeight": "3759071785",
+      "mixedFactor": "470243238"
+    },
+    {
+      "p": 1669,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "4349423924",
+        "388025476"
+      ],
+      "rubinVector": [
+        "4503331127",
+        "1932869375"
+      ],
+      "strictVector": [
+        "641868316",
+        "3735500770"
+      ],
+      "determinant": "3024651958",
+      "strictHeight": "897637969",
+      "mixedFactor": "1777106830"
+    },
+    {
+      "p": 1693,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1997784997",
+        "3823851092"
+      ],
+      "rubinVector": [
+        "2574612392",
+        "987287190"
+      ],
+      "strictVector": [
+        "602034165",
+        "3486565843"
+      ],
+      "determinant": "1536951658",
+      "strictHeight": "1415689523",
+      "mixedFactor": "2747422342"
+    },
+    {
+      "p": 1697,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1257182794",
+        "4721489791"
+      ],
+      "rubinVector": [
+        "3675668919",
+        "4658652384"
+      ],
+      "strictVector": [
+        "1198599935",
+        "374612780"
+      ],
+      "determinant": "1844007255",
+      "strictHeight": "515337048",
+      "mixedFactor": "3259979285"
+    },
+    {
+      "p": 1709,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "478422322",
+        "4824518116"
+      ],
+      "rubinVector": [
+        "4378053878",
+        "3679603205"
+      ],
+      "strictVector": [
+        "2126126435",
+        "4632222979"
+      ],
+      "determinant": "2814490530",
+      "strictHeight": "739085831",
+      "mixedFactor": "1915662597"
+    },
+    {
+      "p": 1721,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "316572144",
+        "1241395283"
+      ],
+      "rubinVector": [
+        "4515505852",
+        "1793879437"
+      ],
+      "strictVector": [
+        "1996117742",
+        "2523350972"
+      ],
+      "determinant": "3506087577",
+      "strictHeight": "3961871365",
+      "mixedFactor": "940222011"
+    },
+    {
+      "p": 1733,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "2424104576",
+        "2484999404"
+      ],
+      "rubinVector": [
+        "4659054639",
+        "4126642946"
+      ],
+      "strictVector": [
+        "4455187624",
+        "4244272873"
+      ],
+      "determinant": "2456233757",
+      "strictHeight": "3665646216",
+      "mixedFactor": "4330729253"
+    },
+    {
+      "p": 1741,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "3289540072",
+        "821970194"
+      ],
+      "rubinVector": [
+        "665420667",
+        "3045757609"
+      ],
+      "strictVector": [
+        "1418849925",
+        "3770986450"
+      ],
+      "determinant": "2072189037",
+      "strictHeight": "3904178136",
+      "mixedFactor": "5143876309"
+    },
+    {
+      "p": 1753,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "3483516167",
+        "4980985091"
+      ],
+      "rubinVector": [
+        "967512163",
+        "196958116"
+      ],
+      "strictVector": [
+        "1568615023",
+        "691520411"
+      ],
+      "determinant": "1973856793",
+      "strictHeight": "3620550571",
+      "mixedFactor": "1948384181"
+    },
+    {
+      "p": 1777,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "5546603950",
+        "2075854070"
+      ],
+      "rubinVector": [
+        "5223714084",
+        "1347242278"
+      ],
+      "strictVector": [
+        "492201301",
+        "5073368739"
+      ],
+      "determinant": "3028915214",
+      "strictHeight": "1563376045",
+      "mixedFactor": "2084910303"
+    },
+    {
+      "p": 1789,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1475423126",
+        "2060534118"
+      ],
+      "rubinVector": [
+        "4716023123",
+        "1425519812"
+      ],
+      "strictVector": [
+        "3271974982",
+        "2328918868"
+      ],
+      "determinant": "5307569918",
+      "strictHeight": "897907210",
+      "mixedFactor": "2225639284"
+    },
+    {
+      "p": 1801,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "2154479648",
+        "3844576237"
+      ],
+      "rubinVector": [
+        "24192089",
+        "145893706"
+      ],
+      "strictVector": [
+        "1991804755",
+        "2466330116"
+      ],
+      "determinant": "2175920895",
+      "strictHeight": "1528779845",
+      "mixedFactor": "1578315045"
+    },
+    {
+      "p": 1861,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "4886769773",
+        "4412549971"
+      ],
+      "rubinVector": [
+        "4233125072",
+        "4557998038"
+      ],
+      "strictVector": [
+        "2622518447",
+        "3372784971"
+      ],
+      "determinant": "166082478",
+      "strictHeight": "4495482745",
+      "mixedFactor": "3444006215"
+    },
+    {
+      "p": 1873,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "3321011665",
+        "6540460240"
+      ],
+      "rubinVector": [
+        "6060026985",
+        "5754208921"
+      ],
+      "strictVector": [
+        "2136846927",
+        "3402834254"
+      ],
+      "determinant": "2937457649",
+      "strictHeight": "3532761262",
+      "mixedFactor": "2609585076"
+    },
+    {
+      "p": 1877,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1715779131",
+        "4402616632"
+      ],
+      "rubinVector": [
+        "5467128076",
+        "4414792657"
+      ],
+      "strictVector": [
+        "1886954117",
+        "5611221253"
+      ],
+      "determinant": "6077314725",
+      "strictHeight": "3952568645",
+      "mixedFactor": "507707072"
+    },
+    {
+      "p": 1889,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1930295042",
+        "5095534275"
+      ],
+      "rubinVector": [
+        "2453933046",
+        "2947929452"
+      ],
+      "strictVector": [
+        "3873679854",
+        "6329545472"
+      ],
+      "determinant": "2363391161",
+      "strictHeight": "176036448",
+      "mixedFactor": "4272711560"
+    },
+    {
+      "p": 1901,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "2351605386",
+        "2116461530"
+      ],
+      "rubinVector": [
+        "2065218022",
+        "3557592150"
+      ],
+      "strictVector": [
+        "4701281454",
+        "6044507494"
+      ],
+      "determinant": "2303556386",
+      "strictHeight": "1392964460",
+      "mixedFactor": "1222100356"
+    },
+    {
+      "p": 1913,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "3024237753",
+        "3526379874"
+      ],
+      "rubinVector": [
+        "6124383933",
+        "214721074"
+      ],
+      "strictVector": [
+        "57617483",
+        "62791263"
+      ],
+      "determinant": "124178889",
+      "strictHeight": "6602862239",
+      "mixedFactor": "3381209534"
+    },
+    {
+      "p": 1933,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "5700357407",
+        "787603324"
+      ],
+      "rubinVector": [
+        "3333179943",
+        "3964038560"
+      ],
+      "strictVector": [
+        "825377672",
+        "6317627285"
+      ],
+      "determinant": "4370480281",
+      "strictHeight": "6370549306",
+      "mixedFactor": "6988931978"
+    },
+    {
+      "p": 1949,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "1521281626",
+        "6947462109"
+      ],
+      "rubinVector": [
+        "5647200282",
+        "5854066201"
+      ],
+      "strictVector": [
+        "1468472544",
+        "4689902693"
+      ],
+      "determinant": "6164715821",
+      "strictHeight": "5559244694",
+      "mixedFactor": "2945947991"
+    },
+    {
+      "p": 1973,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "6749672451",
+        "2779995596"
+      ],
+      "rubinVector": [
+        "3757537641",
+        "1747616876"
+      ],
+      "strictVector": [
+        "2395730723",
+        "5871368842"
+      ],
+      "determinant": "5620962203",
+      "strictHeight": "3272087892",
+      "mixedFactor": "2101204235"
+    },
+    {
+      "p": 1993,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "2010710507",
+        "7377281525"
+      ],
+      "rubinVector": [
+        "2776570772",
+        "4365563530"
+      ],
+      "strictVector": [
+        "2586293210",
+        "6369938342"
+      ],
+      "determinant": "432432220",
+      "strictHeight": "4285677781",
+      "mixedFactor": "275795252"
+    },
+    {
+      "p": 1997,
+      "indexExponent": 0,
+      "cyclotomicVector": [
+        "6677991075",
+        "3471361566"
+      ],
+      "rubinVector": [
+        "1418506838",
+        "4315024660"
+      ],
+      "strictVector": [
+        "7095398680",
+        "2504329021"
+      ],
+      "determinant": "6565361228",
+      "strictHeight": "849884146",
+      "mixedFactor": "1789876254"
+    }
+  ]
+}
