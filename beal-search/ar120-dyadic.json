@@ -355,7 +355,9 @@
         ],
         "bits": 1728
       }
-    ]
+    ],
+    "knownPointBits": 1792,
+    "terminalBits": 2048
   },
   {
     "d": 2,
@@ -1483,6 +1485,8 @@
         ],
         "bits": 2928640
       }
-    ]
+    ],
+    "knownPointBits": 4169728,
+    "terminalBits": 4194304
   }
 ]

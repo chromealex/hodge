@@ -48,7 +48,9 @@ const basis=[],piv=Array(11*d+1).fill(0),rows=[];
 for(let m of [1,3,5,7,9]){for(let u of (d===1?[[1,0]]:[[1,0],[0,1],[1,1]]))for(let h of (d===1?[[1,0]]:[[1,0],[0,1],[1,1]])){let n=candidate(m,u,h),b=bits(n),v=b;rows.push({m,u,h,bits:b});for(let j=piv.length-1;j>=0;j--)if(v>>j&1){if(piv[j])v^=piv[j];else{piv[j]=v;basis.push({m,u,h,bits:b,norm:n});break}}}if(basis.length===5*d)break;}
 for(const r of basis){const n=candidate(r.m,r.u,r.h,1);as(JSON.stringify(n)===JSON.stringify(r.norm),"precision stability");}
 for(const a of basis)for(const b of basis){setup(8);as(bits(times(a.norm,b.norm))===(a.bits^b.bits),"linear");}
-return {d,rank:basis.length,basis,rows};
+setup(8);const normP=plus(constant(K(-3)),term(sc(ei,3),2));const bitP=bits(normP);let test=bitP;for(let j=piv.length-1;j>=0;j--)if(test>>j&1)test^=piv[j];as(test===0,"P in local image");
+const terminal=plus(constant(K(1)),term(d===1?K(1):K(0,1),22));as(bits(terminal)===(1<<(11*d)),"terminal class");
+return {d,rank:basis.length,basis,rows,knownPointBits:bitP,terminalBits:bits(terminal)};
 }
 return [local(1),local(2)];
 }
