@@ -15275,7 +15275,7 @@ DP-1 (numerics, chromatic Kennedy–Pendleton heat bath, M=6, N=3, 1500 sweeps, 
 P(bad at t+tau | bad at t) equals p within statistics for tau = 1, 2, 5 (k=3: p ~ 0.029, conditional ~ 0.029; k=4: p ~ 0.007,
 conditional ~ 0.0076); same-time neighbour pair ratios P(both)/p^2 in [1.2, 2.3]. No persistence; joint frequencies factorise.
 
-DP-2 (numerics, zero-temperature chromatic dynamics U <- conj(V)/|V|): with twist, 66/66 perturbations heal to the twisted vacuum
+DP-2 (numerics, zero-temperature chromatic dynamics U <- conj(V)/|V|): with twist, 86/86 perturbations heal to the twisted vacuum
 (single random vertex: max E_p < 0.01 after 2 sweeps; fully random lattices M = 4, 6, 8: median 11 / 68 / 75 sweeps, max 368).
 Without twist: one of 8 random starts stuck at S = 4.9, and 2^4 blobs relax only algebraically (massless modes).
 
@@ -15289,7 +15289,7 @@ iteration from the vacuum), then |x(t,x)| <= 2 C_0 Phi(t,x) there. Proof: Duhame
 the quadratic remainder is absorbed for eta_0 small (bootstrap). []
 (b) Product bound. For any k space-time points and u^2 >= C S_K^2,
 P(Phi(t_j,x_j) > u for all j) <= exp(-c k u^2 / S_K^2).
-Proof. sum_j Phi_j^2 = w^T Q w with w = (|z|)/sqrt(kappa_0)·sqrt(kappa_0) the vector of noise norms and Q = W^T W, W the k x (space-time) weight matrix;
+Proof. sum_j Phi_j^2 = w^T Q w with w = (|z_{s,y}|/sqrt(kappa_0))_{(s,y)} the vector of scaled noise norms and Q = W^T W, W the k x (space-time) weight matrix;
 ||Q|| <= S_K^2 (Schur), tr Q <= k S_K^2, ||Q||_F^2 <= ||Q|| tr Q. Centre |z| (sub-Gaussian), bound the mean part deterministically,
 and apply Hanson–Wright to the centred part with t = k u^2/2. []
 With bad := deviation > delta and u = delta sqrt(kappa_0)/(2C_0), delta = beta^{-1/4}: in the linear regime P(k bad points) <= (e^{-c sqrt(beta)})^k,
