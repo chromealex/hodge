@@ -3211,3 +3211,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR97 — Reflection within F0 eliminates the degree-30 certification requirement conditionally
 
 **Status: PRIORITY UNRESOLVED; PROVED CLASS/RANK INEQUALITY, NO CLASS CERTIFICATE.** The archimedean unit multiplicities of F0 and Kummer reflection, together with explicit cyclotomic units in even weights 2,4,6,8 having nonzero degree-one local images, give c(1-j)<=1+c(j). The trivial-weight epsilon local test gives c(1)=0. Hence H<=2+e, n<=4+2e, and rank J(E)<=11+2e. Certified e<=1 in the degree-15 field alone suffices for AR95; e=0 gives <=2904 points and e<=1 gives <=3388. No e computed, no classification or family closure. Classical reflection credited; novelty not established. See PROOF-AR97.md.
+
+
+## Candidate AR98 — Explicit mixed unit removes reflection defects
+
+**Status: PRIORITY UNRESOLVED; PROVED RANK INEQUALITY, NO CLASS CERTIFICATE.** Two integral elements of norm -89 vanish at the same prime (89,X-21,t-55), so their ratio is a global unit. Its projected local logarithm directions together with AR97 cyclotomic units have determinants 8,4,7,2 in weights 2,4,6,8. Reflection now gives c(1-j)<=c(j), H<=e, n<=2e and rank J(E)<=7+2e. Degree-15 certified e<=3 suffices for AR95; e=0 also forces trivial 11-class group in degree 30. Exact Python verifier run PASS. No class number, actual rank or family closure. Classical reflection credited; novelty not established. See PROOF-AR98.md.
