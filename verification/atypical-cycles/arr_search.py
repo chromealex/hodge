@@ -132,8 +132,16 @@ def ratrec(a):
     if s1==0: return None
     f=Fraction(r1,s1); return f if (f.numerator*pow(f.denominator,-1,P)-a)%P==0 else None
 cache=set(); found={}
-for e in itertools.product(range(-R,R+1),repeat=N):
-    if sum(e)!=0 or not any(e): continue
+MAXS=int(sys.argv[4]) if len(sys.argv)>4 else N
+def seeds():
+    for supp in range(2,MAXS+1):
+        for pos in itertools.combinations(range(N),supp):
+            for vals in itertools.product([v for v in range(-R,R+1) if v],repeat=supp):
+                if sum(vals): continue
+                e=[0]*N
+                for p_,v in zip(pos,vals): e[p_]=v
+                yield tuple(e)
+for e in seeds():
     for S in reps:
         if len(S)%6: continue
         O=frozenset(tuple(e[g.index(j)] if False else e[inv(g)[j]] for j in range(N)) for g in S)
