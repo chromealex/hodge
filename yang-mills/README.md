@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-71-RELATIVE-CENTER-TWIST-COMPATIBILITY.md](QM-71-RELATIVE-CENTER-TWIST-COMPATIBILITY.md) gives an exact original-Wilson positive activation representation with preserved sign subsets, relative mod-two homology twist compatibility and augmented source-overlap TV = max(P_0(bad),P_t(bad)). A frustrated finite algebra control has equal partition functions but vanishing shared augmented mass; scalar twist equality alone cannot supply this overlap certificate. Neutral noncentral holonomy mixing and physical-scale probability estimates remain open. 163496 auxiliary checks PASS; no continuum gate closure.
+
 [QM-70-COLLECTIVE-MEAN-SOFT-MODE-FILTER.md](QM-70-COLLECTIVE-MEAN-SOFT-MODE-FILTER.md) derives an exact projected compact Wilson force relation and flat normalized conditional-mean Jacobian, then computes the QM-67/69 regularized boundary covariance and residual mean in the transverse Gaussian comparison. Uniform boundary remainder <=sqrt(eta)/beta^(3/2) coexists with exact leading Bochner cancellation and a gapless global-color singlet. Nonlinear infrared margin remains open. 39250 auxiliary controls PASS; no continuum gate closure.
 
 [QM-69-BOUNDARY-INNOVATION-AND-LOCAL-FIELD-COST.md](QM-69-BOUNDARY-INNOVATION-AND-LOCAL-FIELD-COST.md) constructs an all-direction boundary conditional innovation divergence with collective low-frequency energy <=eta sum |b_l|^2 E min(pi^2/2,100/|h_l|^2), and passes its comparison with the residual local staple/second-slice mean covariance to actual physical gradients. No bound on the collective mean remainder or continuum gate closure. 26605 auxiliary controls PASS.
