@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "SCharacterPatterns": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ]
+  ],
+  "characterDimensionCap": 3,
+  "baseProfileRank": 6,
+  "baseConstraintRank": 5,
+  "localImageDimension": 23,
+  "constraintRankCap": 22,
+  "rankBounds": [
+    1,
+    7
+  ]
+}
