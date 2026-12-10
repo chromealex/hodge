@@ -102,3 +102,14 @@ Cooper (level-n sequences), Almkvist's "CY, Ramanujan, Guillera" survey papers, 
 ## 6. Files
 `sclat.c`/`sclatg.c` (scanner), `drive.py`/`mkinputs*.py` (inputs), `runall*.sh`, `verify2.py` (PSLQ, mpmath),
 `supercong.py`, `symtest.py`, `guessop.py`, `unitroot.py`, `verify100.txt` (93-digit check), `hits_deg2_mac.txt`.
+
+## 7. Candidate #11 (CYDB 7.18) — follow-up (19:40 UTC)
+* Coordinate-invariant check (`yukinv.py`): Y(q) = θ_t²(y2/y0) = 1 + c1 q + …, with invariants (c2/c1², c3/c1³).
+  For C(2n,n)⋆7.18: c1 = 32, invariants (−82201/32, −38781797/64). This matches none of the other 614
+  C(2n,n)⋆CYDB operators, including all 14 hypergeometric Guillera families. So the formula is not a
+  translation, by a change of the base coordinate, of any series in this set. It is not of Sym⁴ type (c1 ≠ 0).
+* Hint at structure: Sun 1102.5649 (2.22), conjectural: Σ (14k+3) C(2k,k) S_k^{(2)}(64)/(−3072)^k = 6/π, at the same z0 = −1/3072.
+  Our b_n is not the Cauchy square of u_k = C(2k,k)S_k^{(2)}(64). The link is unexplained.
+* AG 1201.5233 entries missed by the scan: the lattice test at #355, z0 = −1/(108·324), gives no relation
+  (score 0.998). Either that table row was garbled in our reading of the source, or the series there has another
+  form. Unresolved.

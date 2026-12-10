@@ -35,8 +35,9 @@ def frob(opstr,N):
     c=[D2(1)]
     for n in range(1,N): c.append(c[-1]*((e+(n-1)+F(1,2))*4)/(e+n))
     return [x*y for x,y in zip(a,c)]
-opid=sys.argv[1]; N=12
-b=frob(O[opid]['operator'],N)
-B0=[x.v[0] for x in b]; B1=[x.v[1] for x in b]; B2=[x.v[2] for x in b]
-phi=[sum(2*B0[i]*B2[n-i]-B1[i]*B1[n-i] for i in range(n+1)) for n in range(N)]
-print(opid, 'b:', [int(x) for x in B0[:6]], '2B0B2-B1^2:', [str(x) for x in phi[:6]])
+if __name__=='__main__':
+    opid=sys.argv[1]; N=12
+    b=frob(O[opid]['operator'],N)
+    B0=[x.v[0] for x in b]; B1=[x.v[1] for x in b]; B2=[x.v[2] for x in b]
+    phi=[sum(2*B0[i]*B2[n-i]-B1[i]*B1[n-i] for i in range(n+1)) for n in range(N)]
+    print(opid, 'b:', [int(x) for x in B0[:6]], '2B0B2-B1^2:', [str(x) for x in phi[:6]])
