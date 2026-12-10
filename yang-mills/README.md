@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-24-WILSON-STAR-RELATIVE-ENERGY.md](QM-24-WILSON-STAR-RELATIVE-ENERGY.md) proves the strict QM-23 joint-energy margin J<=5.5<H> on the unscaled single-link spectral band [0,1] via triangular witness-graph alignment propagation and bounded noncommutation degree. The specified actual Wilson star defect form obeys D_star<=0.94 H on this band for beta>=3, N>=7, with asymptotic upper coefficient 11/12. Not all bad fibres, not QM-8 physical-size block D_bad or physical transfer. Group-independent; 1017 controls PASS; no continuum gate closure.
+
 [QM-23-WILSON-STAR-ENERGY-EXCLUSION.md](QM-23-WILSON-STAR-ENERGY-EXCLUSION.md) gives six conditionally independent refreshable corner witnesses for QM-22, a uniform exp(-2 beta) conditional defect bound per witness and an all-state localization inequality. The union of these specific defects over the entire fixed-physical-volume torus has vanishing weight on any unit sequence of vanishing unscaled single-link heat-bath energy under inherited logarithmic tuning. Does not bound the relative bad-energy fraction strictly below one or the physical gap. 1048 controls PASS; no continuum gate closure.
 
 [QM-22-WILSON-STAR-MARGINAL-OBSTRUCTION.md](QM-22-WILSON-STAR-MARGINAL-OBSTRUCTION.md) constructs an exact seven-link conditional Wilson SU(2) star with an independent hidden six-link set and two-well marginal. The uniform microscopic local comparison coefficient lies between exp(-12 beta) and C exp(-beta/32), even for gauge-invariant local tests. Rules out polynomial worst-fibre reverse comparison, not the global compressed gap or block refresh. 20,404 finite controls PASS; no continuum gate closure.
