@@ -2041,6 +2041,20 @@ DC 30/30, FC 15/15).
 - **Corollary B** is conditional on the (unknown) geometric realisation. The authors honestly state this.
 - **Novelty:** I did not check beyond the authors' list. The statement "regular fixed point of a self-dual involution ⇒ imaginary-quadratic CM, class in Sym²" looks new as a formulation. The mechanism (Mohamed–Elmi; 2512.20444) is known.
 
+## paper6 cm-fixed-point (AESZ 258, CM at regular fixed point; main a15e76c), review 2026-12-10
+
+Проверено: Prop. (неприводимость через соотношение Фукса), Theorem A (шаги flag/similitude/Square), Theorem B (сплетающий оператор T, K = Q(√−2)).
+
+- **Prop. irr — ВЕРНО.** Свои показатели (verification/proofs-review/aesz258_fuchs_check.py): 0:{0,0,0,0}; 1/1024, 1/256:{0,1,1,2}; −1/512:{0,1,3,4}; ∞:{½,½,½,½}; сумма Фукса −12 сходится. Перебор подмультимножеств: правых множителей порядка 1, 2, 3 нет; рассуждение статьи (k нечётно невозможно из-за ∞, k=2 даёт ≥ −1 > −2) верно.
+- **Theorem A, шаг Square — ВЕРНО.** Φ² коммутирует с монодромией ⇒ скаляр (по (i)) ⇒ g·(g∘ι) константа; антисамосопряжённость T ⇒ мнимое квадратичное поле, сигнатура (1,1).
+- **Theorem B — ВЕРНО при сделанной статьёй оговорке** (матрицы монодромии отождествлены численно, 46 знаков; это и есть гипотеза (ii) для спорадического оператора — в тексте это честно сказано). Свой точный расчёт (aesz258_monodromy_check.py, sympy над Q):
+  - M0, M_{1/1024}, M_{1/256} сохраняют J; rank(M−1) = 3, 1, 1; T² = −648; Tᵀ J + J T = 0.
+  - T M_a = M_b T и T M_b = M_a T точно.
+  - Только конифолдные соотношения дают пространство решений размерности **5**, а не 1. Одномерность получается лишь с петлёй вокруг 0: при M∞ = (M_a M0 M_b)⁻¹ выполнено T M0 = −M∞ T, и полная система имеет размерность **1** (решение — T). Проверка согласованности: M∞ + 1 нильпотентна индекса 4 (MUM с показателем ½, как и должно быть).
+  - Из 12 порядков произведения подходит только циклический класс (M_a M0 M_b); остальные несовместны с T.
+- **Правки в текст (не ошибки):** (1) явно написать порядок петель, т.е. M∞ = (M_a M0 M_b)⁻¹ в выбранной базе, и что χ = −1 именно на γ0 ↦ γ∞ — без этого «одномерно» не воспроизводится (из одних конифолдных петель dim = 5); (2) «четыре образующих» — четвёртая (апарентная) тривиальна, можно сказать «три»; (3) ω⁻¹B из THEOREM-258 равно −Tᵀ текущего T — разница конвенций (строки/столбцы), стоит упомянуть в одной сноске.
+- Не проверял: Euler-факторы (b) при 7 ≤ p ≤ 61 и численное значение i ω(Π, Π̄) ≈ 1.2814 (не пересчитывал); поиск по 118 операторам AESZ («единственный») не повторял.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -2050,6 +2064,7 @@ DC 30/30, FC 15/15).
 
 ## Журнал
 
+- 2026-12-10: paper6 cm-fixed-point (main a15e76c): Фукс — ВЕРНО; Theorem B ВЕРНО при численном отождествлении монодромии; одномерность только с петлёй вокруг 0 (конифолдные дают dim 5), M∞=(M_a M0 M_b)⁻¹ — вписать в текст.
 - 2026-12-10: THEOREM-258 (AESZ 258, z=1/512): Theorem A CORRECT (sign kappa=-r checked); self-duality and the T matrices checked exactly (aesz258_check.py); irreducibility can be made exact without the numerical conifold matrix; K=Q(sqrt-2) numerical.
 - 2026-12-10 03:10 and 06:10 (scheduled): no new commits in the tracked files since 00:10 (Beal c94d3c4, BSD 3c6e549, YM 39c86e8); queue unchanged.
 - 2026-12-10 00:10 (scheduled): Beal c94d3c4 — h(Q(zeta33))=1, eps/4 is an 11-th power at the degree-1 prime (AR90/91) confirmed; BSD 3c6e549, YM 39c86e8 triage.

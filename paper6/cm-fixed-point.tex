@@ -1,0 +1,177 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\usepackage[margin=1in]{geometry}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{hypothesis}[theorem]{Hypothesis}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\PP}{\mathbb{P}}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Hom}{Hom}
+
+\title[Imaginary-quadratic CM at fixed points of self-dual CY operators]{Complex multiplication at regular fixed points of self-dual Calabi--Yau operators, and a Hodge point of AESZ~258}
+\author{Aleksandr Silaev}
+\address{Zillion Whales LLC}
+\date{DRAFT, \today. Not refereed.}
+
+\begin{document}
+\begin{abstract}
+Let $L$ be a fourth-order Calabi--Yau operator whose monodromy is irreducible and defined over $\Q$, and suppose that $L$ is invariant under an involution $z\mapsto c/z$ of the base combined with a gauge factor $g(z)$ with $g^2\in\Q(z)$. We prove that at every \emph{regular} fixed point $z_*$ (neither singular nor an apparent singularity) the weight-three Hodge structure $V_{z_*}$ carries a rational endomorphism $T$ with $T^2=r<0$ that is anti-self-adjoint for the polarisation. Hence $V_{z_*}$ has complex multiplication by an imaginary quadratic field of signature $(1,1)$, and $V_{z_*}^{\otimes 2}$ contains a rational Hodge class in $\mathrm{Sym}^2$ that is not a multiple of the polarisation. At apparent fixed points the argument breaks down, consistent with the rank-two attractors found there in the literature. Among the 118 fourth-order AESZ operators we examined, exactly one is self-dual in this sense: AESZ~258 (4.52), with $c=2^{-18}$ and $g=z^{-1/2}$. We prove that it is irreducible and that its fixed point $z_*=1/512$ is regular. Using the rational monodromy matrices based at $z_*$, we compute the intertwiner exactly and obtain $T^2=-648$, so the CM field is $\Q(\sqrt{-2})$. Periods to $60$ digits and Euler factors (trace zero exactly at primes inert in $\Q(\sqrt{-2})$) confirm this.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+Special fibres of one-parameter families of Calabi--Yau threefolds, where the Hodge structure $H^3$ acquires extra rational endomorphisms, have attracted attention from both number theory and string theory. Rank-two attractors are points where $H^3$ splits over $\Q$, i.e.\ there is an endomorphism with $T^2=1$ \cite{CdOEvS,BEKK,GGKP}. Real multiplication ($T^2=d>0$ non-square) appears at the Guillera points of hypergeometric motives \cite{DPVZ}. A source of such points is a symmetry of the family. If an involution of the base lifts to an isomorphism of fibres, then at its fixed points the induced automorphism of $H^3$ may split the Hodge structure; see \cite{Special} and the references there. The known examples of this mechanism (Hadamard products of elliptic families with Atkin--Lehner type involutions) have their fixed points at apparent singularities, where one finds attractors.
+
+The point of this note is that at a \emph{regular} fixed point of an involution $z\mapsto c/z$ the outcome is forced and different. The endomorphism produced by the symmetry is always anti-self-adjoint, so one always gets complex multiplication by an \emph{imaginary} quadratic field, of signature $(1,1)$ (Theorem~\ref{thm:A}). This is never a splitting over $\Q$. We then exhibit the first example we know of, AESZ~258 at $z=1/512$, with CM by $\Q(\sqrt{-2})$ (Theorem~\ref{thm:B}).
+
+\section{Setting}
+
+Let $L=\sum_{j=0}^{d}z^jP_j(\theta)$, $\theta=z\,d/dz$, be a Fuchsian operator of order four with a point of maximal unipotent monodromy at $z=0$. Let $S\subset\PP^1$ be its set of singular points and $\mathcal V$ the local system of its solutions on $\PP^1\setminus S$. We assume:
+
+\begin{hypothesis}\label{hyp}
+(i) The monodromy representation of $\mathcal V$ is absolutely irreducible. (ii) There is a $\Q$-local system $\mathcal V_\Q$ with $\mathcal V_\Q\otimes\C=\mathcal V$.
+\end{hypothesis}
+
+By (i) $\mathcal V_\Q$ is unique up to a scalar in $\C^\times$, and there is a unique (up to scalar) monodromy-invariant bilinear form $\omega$, which is symplectic. If $L$ is the Picard--Fuchs operator of a family of Calabi--Yau threefolds with $h^{2,1}=1$, (ii) holds with $\mathcal V_\Q=R^3\pi_*\Q$ (dually), and $\omega$ is the cup product. In general we work with the \emph{period vector} $\Pi(z)\in\C^4$, the coordinates of a solution basis that is rational for $\mathcal V_\Q$. At a point $z\notin S$ that is not an apparent singularity, the vectors $\Pi,\theta\Pi,\theta^2\Pi,\theta^3\Pi$ are linearly independent. We define
+\[
+F^{3-k}_z=\langle \Pi,\theta\Pi,\dots,\theta^k\Pi\rangle\subset V_z:=\mathcal V^\vee_{\Q,z}\otimes\C .
+\]
+The CY condition (Griffiths transversality) is $\omega(F^p,F^{4-p})=0$, and the Yukawa coupling $Y(z)=\omega(\Pi,\theta^3\Pi)$ is a nonzero algebraic function with zeros and poles only in $S$ and at apparent singularities. We say that $z$ is a \emph{Hodge-regular} point if, in addition, $\omega(\Pi,\overline\Pi)\neq0$. Then $V_z=\bigoplus H^{p,q}$ with $H^{p,q}=F^p\cap\overline{F^q}$ is a rational Hodge structure of weight three with Hodge numbers $(1,1,1,1)$.
+
+\section{The fixed-point theorem}
+
+Let $\iota(z)=c/z$ with $c\in\Q^\times$ and let $g$ be an algebraic function with $g^2\in\Q(z)$. Suppose that
+\begin{equation}\label{eq:sym}
+y\ \text{solves}\ L\quad\Longrightarrow\quad \Phi y:=g(z)\,y(c/z)\ \text{solves}\ L .
+\end{equation}
+In particular $\iota(S)=S$ and $\iota$ exchanges $0$ and $\infty$.
+
+\begin{theorem}\label{thm:A}
+Assume Hypothesis~\ref{hyp} and \eqref{eq:sym}. Let $z_*$ with $z_*^2=c$ be a fixed point of $\iota$ that is neither singular nor an apparent singularity, and that is Hodge-regular. Then there is $T\in\End_\Q(V_{z_*})$, not a scalar, such that
+\begin{enumerate}
+\item $T$ preserves the Hodge decomposition of $V_{z_*}$;
+\item $T^2=r\cdot 1$ with $r\in\Q$, $r<0$;
+\item $\omega(Tx,y)=-\omega(x,Ty)$ for all $x,y$;
+\item $T$ acts on $H^{3,0}$ and $H^{1,2}$ by $\tau=\sqrt r$ and on $H^{2,1}$ and $H^{0,3}$ by $-\tau$.
+\end{enumerate}
+Consequently $V_{z_*}$ has complex multiplication by $K=\Q(\sqrt r)$ of signature $(1,1)$, and the symmetric form $B(x,y)=\omega(Tx,y)$ is a rational Hodge class in $\mathrm{Sym}^2V_{z_*}^\vee$ that is not proportional to $\omega$.
+\end{theorem}
+
+\begin{proof}
+\emph{Rationality.} Let $\mathcal K_\Q$ be the rank-one $\Q$-local system spanned by $g$; its monodromy is $\pm1$ because $g^2$ is rational. By \eqref{eq:sym}, $\Phi$ is an isomorphism of local systems $\iota^*\mathcal V\otimes\mathcal K\to\mathcal V$. The image of the $\Q$-structure $\iota^*\mathcal V_\Q\otimes\mathcal K_\Q$ is a monodromy-stable $\Q$-form of $\mathcal V$. Two $\Q$-forms of an absolutely irreducible representation differ by a scalar, since $\Hom_G$ between them is a $\Q$-form of $\End_G(\mathcal V)=\C$. So $\lambda^{-1}\Phi$ maps $\mathcal V_\Q$ to itself for some $\lambda\in\C^\times$. Since $\iota(z_*)=z_*$, the fibre map at $z_*$ is a rational endomorphism $T$ of the space of solution germs at $z_*$, $f\mapsto\lambda^{-1}g(z)f(\iota z)$, and dually of $V_{z_*}$.
+
+\emph{Flag.} Applying $T$ to the period vector and evaluating at $z_*$ gives $T\Pi(z_*)=\tau\Pi(z_*)$ with $\tau=\lambda^{-1}g(z_*)$. Since $\theta(f\circ\iota)=-(\theta f)\circ\iota$, induction gives
+\[
+T\,\theta^k\Pi\equiv(-1)^k\tau\,\theta^k\Pi\pmod{\langle\Pi,\dots,\theta^{k-1}\Pi\rangle}.
+\]
+Hence $T$ preserves $F^\bullet_{z_*}$ and acts on $\mathrm{Gr}_F^{3},\mathrm{Gr}_F^{2},\mathrm{Gr}_F^{1},\mathrm{Gr}_F^{0}$ by $\tau,-\tau,\tau,-\tau$.
+
+\emph{Square.} $\Phi^2y=g(z)g(\iota z)\,y$. The map $\Phi^2$ commutes with monodromy, so by irreducibility it is a scalar $\mu$; hence the function $g\cdot(g\circ\iota)$ multiplies every solution by $\mu$, i.e.\ it is the constant $\mu$. Thus $T^2=r\cdot1$, and $r\in\Q$ because $T$ is rational. Moreover $r=\tau^2$ by the flag computation, and $T$ is not a scalar because $\tau\neq-\tau$.
+
+\emph{Similitude.} The form $\omega(T\cdot,T\cdot)$ is monodromy-invariant up to the twist by $\mathcal K\otimes\mathcal K$, which is trivial. So $\omega(Tx,Ty)=\kappa\,\omega(x,y)$ for a constant $\kappa$. Take $x=\Pi$ and $y=\theta^3\Pi$ at $z_*$. Using $\omega(F^3,F^1)=0$ and the flag computation, $\kappa\,Y(z_*)=\omega(\tau\Pi,-\tau\theta^3\Pi)=-r\,Y(z_*)$. Since $Y(z_*)\neq0$ we get $\kappa=-r$. Hence the $\omega$-adjoint of $T$ is $\kappa T^{-1}=-rT/r=-T$, which proves (3).
+
+\emph{Sign.} $T$ is real, so $T\overline\Pi=\bar\tau\,\overline\Pi$. From (3), $\tau\,\omega(\Pi,\overline\Pi)=\omega(T\Pi,\overline\Pi)=-\omega(\Pi,T\overline\Pi)=-\bar\tau\,\omega(\Pi,\overline\Pi)$. As $\omega(\Pi,\overline\Pi)\neq0$, $\tau\in i\R$ and $r=\tau^2<0$.
+
+\emph{Hodge.} $T$ is real and preserves $F^\bullet$, so it preserves $\overline{F^\bullet}$ and hence every $H^{p,q}$. On $H^{3,0}=F^3$ it acts by $\tau$, on $H^{0,3}$ by $\bar\tau=-\tau$. On $H^{2,1}\cong\mathrm{Gr}^2_F$ it acts by $-\tau$, and on $H^{1,2}$ by $\overline{-\tau}=\tau$. This is (4). Finally $B$ is symmetric by (3) and is of type $(3,3)$ by (1),; it is not proportional to $\omega$ because $\omega$ is antisymmetric.
+\end{proof}
+
+\begin{remark}
+The hypotheses ``not an apparent singularity'' and ``$Y(z_*)\ne0$'' are essential. At an apparent singular fixed point the vectors $\theta^k\Pi$ no longer span the Hodge flag, and the flag and similitude steps fail. Indeed, in the example $\mathcal L_{a*a}$ of \cite[\S4]{Special} (a self-Hadamard product with $z\mapsto 1/(64z)$) the fixed point $1/8$ is an apparent singularity and is a rank-two attractor, i.e.\ $T^2=+1$. The other fixed point $-1/8$ is a conifold.
+\end{remark}
+
+\begin{remark}
+If $L$ is the Picard--Fuchs operator of a family $X_z$ and the symmetry \eqref{eq:sym} is induced by an algebraic correspondence $\Gamma\subset X_z\times X_{c/z}$ (as for Hadamard products of elliptic families with involutions), then $T$ is a rational multiple of $\Gamma_*$ at $z_*$. In that case the Hodge class $B$ is algebraic, so the Hodge conjecture holds for it.
+\end{remark}
+
+\section{The operator AESZ 258}
+
+The operator with AESZ number~258 (new number 4.52 in the Calabi--Yau operator database \cite{CYDB}) is
+\begin{align*}
+L&=\theta^4-2^4z(16\theta^4+224\theta^3+156\theta^2+44\theta+5)-2^{14}z^2(48\theta^4+48\theta^3-120\theta^2-66\theta-11)\\
+&\quad-2^{22}z^3(16\theta^4-192\theta^3-156\theta^2-48\theta-5)+2^{32}z^4(2\theta+1)^4,
+\end{align*}
+with discriminant $(1024z-1)(256z-1)(1+512z)^2$. The database lists $c_3=48$, $c_2\cdot H=32$, $H^3=8$ and marks it as a sporadic operator; no geometric realisation is known to us. Its local exponents, computed from the exact indicial equations, are:
+\begin{center}
+\begin{tabular}{ccccc}
+\toprule
+$0$ & $1/1024$ & $1/256$ & $-1/512$ & $\infty$\\
+\midrule
+$0,0,0,0$ & $0,1,1,2$ & $0,1,1,2$ & $0,1,3,4$ & $\tfrac12,\tfrac12,\tfrac12,\tfrac12$\\
+\bottomrule
+\end{tabular}
+\end{center}
+So $0$ and $\infty$ are MUM points, $1/1024$ and $1/256$ are conifolds, and $-1/512$ is an apparent singularity.
+
+\begin{lemma}\label{lem:sym}
+$L$ satisfies \eqref{eq:sym} with $c=2^{-18}$ and $g(z)=z^{-1/2}$. Its fixed points are $\pm1/512$. The point $1/512$ is regular and not apparent; $-1/512$ is apparent.
+\end{lemma}
+\begin{proof}
+Put $w=c/z$ and $y=z^{-1/2}u$. Then $\theta_z y=z^{-1/2}(\theta_z-\tfrac12)u$ and $\theta_z=-\theta_w$, so $z^{1/2}w^4L$ becomes $\sum_j c^jw^{4-j}P_j(-\theta_w-\tfrac12)$. A direct expansion shows that this equals $2^{-36}\cdot L$ in the variable $w$; this is checked exactly in \texttt{opsym.py}. The leading coefficient of $L$ in $d/dz$-form is a constant times $z^4(1024z-1)(256z-1)(512z+1)^2$, which is nonzero at $z=1/512$.
+\end{proof}
+
+We searched the 118 fourth-order operators of our AESZ list for symmetries $z\mapsto c/z$ with power gauge $g=z^{-e}$, where $e$ is the common exponent at $\infty$; AESZ~258 is the only one.
+
+\begin{proposition}\label{prop:irr}
+$L$ is irreducible in $\C(z)[\partial]$, so its monodromy is absolutely irreducible.
+\end{proposition}
+\begin{proof}
+A right factor of order $k\in\{1,2,3\}$ is Fuchsian. Its local exponents at each point form a sub-multiset of those of $L$, and at every other point its exponents sum to at least $k(k-1)/2$. Fuchs' relation for the factor reads $\sum_{p\in\PP^1}\bigl(\sum e(p)-\binom k2\bigr)=-k(k-1)$. At $\infty$ the contribution is $k/2-\binom k2$, which is not an integer for odd $k$, while all other contributions are integers. So $k$ is even. For $k=2$ the contributions are $-1$ at $0$, $0$ at $\infty$, and $\ge0$ at the conifolds, at the apparent point and at any further point. The total is $\ge-1>-2$, a contradiction. An irreducible Fuchsian operator has irreducible monodromy over $\C$.
+\end{proof}
+
+\subsection*{Rational structure}
+Let $y_k$ be the coefficient of $\varepsilon^k$ in $\sum_nc_n(\varepsilon)z^{n+\varepsilon}$, the Frobenius basis at $0$. In the $\Gamma$-class basis
+\[
+\Pi=\Bigl(y_0,\ \frac{y_1}{2\pi i},\ \frac{y_2}{(2\pi i)^2},\ \frac{y_3}{(2\pi i)^3}+\frac{c_3}{H^3}\frac{\zeta(3)}{(2\pi i)^3}y_0\Bigr),\qquad \frac{c_3}{H^3}=6,
+\]
+we computed the monodromy matrices by Taylor continuation at $50$ digits, based at $z_*=1/512$. They are rational to within $10^{-46}$:
+\[
+M_0=\bigl(\tfrac{1}{(k-i)!}\bigr)_{i\le k},\qquad
+M_{1/1024}=\begin{pmatrix}1&0&0&0\\-\frac43&1&-\frac29&0\\0&0&1&0\\-8&0&-\frac43&1\end{pmatrix},\qquad
+M_{1/256}=\begin{pmatrix}\frac{11}3&\frac43&\frac49&\frac49\\-\frac83&-\frac13&-\frac49&-\frac49\\8&4&\frac73&\frac43\\-16&-8&-\frac83&-\frac53\end{pmatrix},
+\]
+and $M_{-1/512}=1$, as it must be for an apparent singularity. The loop around $1/1024$ is carried by $\iota$ to the loop around $1/256$, and vice versa. We take these matrices as Hypothesis~\ref{hyp}(ii). They preserve exactly the symplectic form $\omega$ with Gram matrix $J=\left(\begin{smallmatrix}0&0&0&-1\\0&0&1&0\\0&-1&0&0\\1&0&0&0\end{smallmatrix}\right)$ exactly.
+
+\begin{theorem}\label{thm:B}
+Assume the monodromy of AESZ~258 is given by the rational matrices above. Then the Hodge structure at $z_*=1/512$ has complex multiplication by $\Q(\sqrt{-2})$ of signature $(1,1)$. More precisely, the intertwiner of Theorem~\ref{thm:A} is, up to $\Q^\times$,
+\[
+T=\begin{pmatrix}-24&-6&-4&-5\\12&12&14&4\\-72&-72&-12&-6\\288&72&12&24\end{pmatrix},\qquad T^2=-648=-2\cdot18^2 .
+\]
+\end{theorem}
+\begin{proof}
+By Lemma~\ref{lem:sym}, Proposition~\ref{prop:irr} and Theorem~\ref{thm:A} (Hodge-regularity: $i\,\omega(\Pi,\overline\Pi)\approx1.2814>0$ at $z_*$), a rational $T$ exists. It is characterised up to scalar by $T\rho(\gamma)=\chi(\gamma)\rho(\iota\gamma)T$ for loops $\gamma$ based at $z_*$, where $\chi(\gamma)=(-1)^{\mathrm{wind}_0(\gamma)}$ is the monodromy of $g=z^{-1/2}$. The loop around the apparent point $-1/512$ has trivial monodromy and gives no condition. The two conifold loops are exchanged by $\iota$ ($\chi=1$); these conditions alone leave a $5$-dimensional solution space. The loop $\gamma_0$ around $0$ has $\chi(\gamma_0)=-1$, and $\iota\gamma_0$ is a loop around $\infty$; with our base point and loops its monodromy is $M_\infty=(M_{1/1024}M_0M_{1/256})^{-1}$ (computed both by continuation along $\iota\gamma_0$ and from this product; $M_\infty+1$ is nilpotent of index $4$, as it must be at a MUM point with exponents $\tfrac12$). Adding the condition $TM_0=-M_\infty T$ gives a linear system over $\Q$ whose solution space is one-dimensional and spanned by the displayed $T$ (computed exactly in \texttt{intertwine\_258.py}). Then $T^2=-648$, so $K=\Q(\sqrt{-648})=\Q(\sqrt{-2})$. (Here $T$ acts on coordinates of solutions; the matrix $\omega^{-1}B$ of the numerical Hodge-class search below equals $-T^{\mathsf T}$, a difference of convention.)
+\end{proof}
+
+\subsection*{Numerical and arithmetic confirmation}
+(a) Independently of the monodromy computation, an LLL search at $60$ digits finds, in $V_{z_*}\otimes V_{z_*}$, exactly two rational Hodge classes: $\omega$ and the symmetric form $B=\omega\circ T$. The matrix $T/18$ acts on $\Pi(z_*)$ by $i\sqrt2$ and on $\theta\Pi$ modulo $\Pi$ by $-i\sqrt2$, to $10^{-57}$, as predicted by Theorem~\ref{thm:A}(4). At the control point $z=3/1024$ only $\omega$ is found. The same code finds the known attractors of AESZ~34 at $z=-1/7$ and AESZ~36 at $z=-1/64$.
+
+(b) We computed Euler factors of $L$ at $z=1/512$ with the $p$-adic Frobenius structure of the operator, for $7\le p\le61$. They are irreducible over $\Z$, and $e_1=e_3=0$ exactly at the primes inert in $\Q(\sqrt{-2})$ (namely $p=7,13,23,29,31,37,47,53,61$), but not at the split primes $11,17,19,41,43,59$. This is what one expects of a motive $M$ with $M\simeq M\otimes\chi_{-8}$, i.e.\ with endomorphisms by $\Q(\sqrt{-2})$ defined over $\Q(\sqrt{-2})$.
+
+\begin{remark}
+The only non-rigorous input to Theorem~\ref{thm:B} is the identification of the monodromy matrices with the displayed rationals, which we made numerically to $46$ digits. Theorem~\ref{thm:A}, Lemma~\ref{lem:sym} and Proposition~\ref{prop:irr} are unconditional. Without the identification one still gets, unconditionally, CM by \emph{some} imaginary quadratic field at $z=1/512$ for any $\Q$-structure on the monodromy.
+\end{remark}
+
+\begin{remark}
+In the language of type II flux compactifications, $\Lambda^2$-classes correspond to supersymmetric flux vacua \cite{DKP}. The class here lives in $\mathrm{Sym}^2$ and has no such interpretation. It is of ``Weil type'': the $K$-eigenspaces are $H^{3,0}\oplus H^{1,2}$ and $H^{2,1}\oplus H^{0,3}$.
+\end{remark}
+
+\begin{thebibliography}{9}
+\bibitem{BEKK} K.~B\"onisch, A.~Klemm, A.~Kidambi, et al., \emph{Rank-two attractors and Deligne's conjecture}, arXiv:2204.06506.
+\bibitem{CdOEvS} P.~Candelas, X.~de~la~Ossa, M.~Elmi, D.~van~Straten, \emph{A one parameter family of Calabi--Yau manifolds with attractor points of rank two}, JHEP 10 (2020) 202, arXiv:1912.06146.
+\bibitem{CYDB} D.~van~Straten, P.~Metelitsyn, \emph{Calabi--Yau operators database}, \url{https://cydb.mathematik.uni-mainz.de}.
+\bibitem{DKP} arXiv:2503.00272.
+\bibitem{DPVZ} L.~Demb\'el\'e, A.~Panchishkin, J.~Voight, W.~Zudilin, \emph{Special hypergeometric motives and their L-functions: Asai recognition}, arXiv:1906.07384.
+\bibitem{GGKP} V.~Gaiur, V.~Golyshev, M.~Kerr, E.~Pichon-Pharabod, \emph{Hodge points from two-parameter Calabi--Yau motives}, arXiv:2612.08930.
+\bibitem{Special} \emph{Geometry and arithmetic of special loci in the moduli spaces of type II string theory}, arXiv:2512.20444.
+\end{thebibliography}
+\end{document}
