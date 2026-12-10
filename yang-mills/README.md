@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-41-GAUSSIAN-WILSON-HOLONOMY-POTENTIAL.md](QM-41-GAUSSIAN-WILSON-HOLONOMY-POTENTIAL.md) proves a positive winding expansion of the declared quadratic transverse Wilson frequency sum at finite cutoff, its exact center minima, and uniform cutoff convergence to the classical van Baal–Koller torus potential. The barrier is O(1/L), not a volume-uniform mass; singular zero modes and interacting transfer comparison remain open. 1853 controls PASS; no continuum gate closure.
+
 [QM-40-GOOD-DOMAIN-SPECTRAL-COMPRESSION.md](QM-40-GOOD-DOMAIN-SPECTRAL-COMPRESSION.md) proves O(d) all-eigenvalue comparison and O(d/a) bounded-energy and physical-time good-domain comparison for the actual QM-39 physical Wilson transfer, with correct top normalization and center sectors. Classical flat winding holonomies remain in the good domain, so curvature-only deterministic coercivity cannot suffice. No good-domain gap or continuum gate closure. 28339 controls PASS.
 
 [QM-39-PERSISTENT-LINE-PHYSICAL-LOW-BAND.md](QM-39-PERSISTENT-LINE-PHYSICAL-LOW-BAND.md) converts the QM-38 rectangular persistent-event chessboard estimate to a bound on the compression of the actual normalized physical Wilson transfer. It proves energy-relative and exponentially strong fixed-physical-energy-band exclusion of instantaneous cancellation-line events, simultaneously over all spatial lines with no line-count multiplier on the energy coefficient. No coercivity on the good complement or continuum gate closure. 159574 controls PASS.
