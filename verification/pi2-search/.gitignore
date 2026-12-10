@@ -1,0 +1,11 @@
+inputs/
+inputs3/
+inputs3m*/
+inputs_l2/
+out/
+out3*/
+sclat
+sclat2
+sclat3
+cydb_ops.json.bak
+__pycache__/
