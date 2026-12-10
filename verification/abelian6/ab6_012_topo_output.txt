@@ -1,0 +1,7 @@
+# python3 ab6_012_topo_check.py  (independent Delta-complex model, bipyramid base; columns: genus, dim new part, det_K H, class)
+3 (1, 1, 1, 1, 2, 2, 2, 2) (6, 12, -64, 'SPLIT')
+6 (1, 1, 1, 3, 4, 4, 5, 5) (13, 12, -18432, 'NON-SPLIT')
+6 (1, 1, 1, 1, 5, 5, 5, 5) (15, 12, -110592, 'SPLIT')
+6 (2, 2, 3, 3, 3, 3, 3, 5) (9, 12, -1152, 'NON-SPLIT')
+4 (1, 1, 1, 2, 2, 3, 3, 3) (8, 12, -4, 'SPLIT')
+6 (1, 1, 2, 2, 4, 4, 5, 5) (13, 12, -12288, 'SPLIT')
