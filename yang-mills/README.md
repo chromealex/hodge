@@ -35,6 +35,8 @@ The strong-coupling estimates are not novelty claims. Test suites check arithmet
 
 ## Continuum-first roadmap
 
+[QM-52-WILSON-VACUUM-MODE-CONE.md](QM-52-WILSON-VACUUM-MODE-CONE.md) derives the exact one-link vacuum square-density identity, all-mode cone for aligned staples, reflection and hemisphere tails, and physical low-band exclusion of opposite-hemisphere configurations via QM-44. An abstract transverse bimodal mixture at maximal spatial field still has exponentially small marginal angular gap; full Wilson realization not shown. 53451 controls PASS; no collective coercivity or continuum gate closure.
+
 [QM-51-WEIGHTED-ANGULAR-MIXTURE-OBSTRUCTION.md](QM-51-WEIGHTED-ANGULAR-MIXTURE-OBSTRUCTION.md) constructs an abstract positive smooth bimodal endpoint reference family satisfying the QM-50 known fibre restrictions, with gap upper C beta^(9/2) exp[-(12-2 sqrt(26)) beta] for the marginal angular update and even full midpoint refresh. Polynomial reference-axis dispersion is insufficient; actual Wilson realization not shown, order-a lower not ruled out. 123574 controls PASS; no continuum gate closure.
 
 [QM-50-WILSON-RANDOM-AXIS-COERCIVITY.md](QM-50-WILSON-RANDOM-AXIS-COERCIVITY.md) proves all-degree Haar random-axis coercivity through zonal Gram kernels, polynomial reference-axis dispersion for the Wilson deleted-target-coupling fibre, and an explicit positive finite-volume marginal angular gap via weighted comparison. The exp(-12 beta) and volume density-comparison losses make the bound physically degenerate; no continuum gate closure. 164577 controls PASS.
