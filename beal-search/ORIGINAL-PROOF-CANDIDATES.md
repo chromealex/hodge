@@ -3201,3 +3201,8 @@ Classical background: Schaefer's explicit cyclic-cover descent (Math. Ann. 310 (
 ## Candidate AR95 — Complete split-prime coverage and conditional global bound
 
 **Status: PRIORITY UNRESOLVED; GLOBAL CONDITIONAL QUANTITATIVE BOUND ONLY.** At 67 every one of 242 projective reduction points lies in one of 121 regular branches over each t=38,65; no exceptional poles or zero coordinates. Two normalized jet determinants 36,46 certify every branch. Saturation of the annihilator lattice modulo 67 and its full dimension imply a Strassmann bound ell+1 per branch when logarithm span dimension ell<=14. Consequently #T(Q)<=242(r+1) for rank r<=14, including <=1936 if AR92 R_high=0. Rank/class conditions not certified, no point classification or Beal exclusion. Classical tools credited; novelty not established. See PROOF-AR95.md.
+
+
+## Candidate AR96 — Mixed-character rank bound and smaller even-class certificate
+
+**Status: PRIORITY UNRESOLVED; PROVED CONDITIONAL RANK INEQUALITY, NO CLASS CERTIFICATE.** The degree-15 fixed field F+ supplies e=c(2)+c(4)+c(6)+c(8) by norm transfer. Combining AR89 unit bounds for d2,d4 with AR92 reflection for d3,d5 gives r<=9+H+e, hence r<=min(7+2n,11+n,9+n+e). Certified n<=5,e=0 or n<=4,e<=1 suffices for AR95. A new GP driver uses quotient-only bnfcertify(B,1), sufficient for 11-rank upper bounds; NOT RUN. No class numbers or rank certified, no family closure. Classical tools credited; novelty not established. See PROOF-AR96.md.
