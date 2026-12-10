@@ -12991,3 +12991,320 @@ weak-interaction regime. Same target as SC; fails for U(1) (Coulomb correlations
 
 Verdict: OT does not bypass BP/QM-10. Route closed unless T2F-I2 is reformulated as a Lipschitz bound of
 the RG map.
+---
+
+# QM-72 — Exact collective relative-frame orbit and flat-seam locking
+
+Baseline fa5cf996abb1eab2e6f49d8ec14661b914b298bc (QM-71).
+Continuation of the nonperturbative physical-block investigation. This is a finite-volume conditional result and two obstructions to a pure relative-conjugation route, not a proof of the neutral mass gap.
+
+## 1. Gauge-covariant relative-frame orbit in the original measure
+
+Use a finite connected periodic SU(2) lattice, normalized Haar reference, Wilson weight exp(beta sum_p Re U_p), Re = half trace. Choose a deterministic rooted spanning tree T. If H_v is the tree transport from the root to vertex v, put W_e=H_s U_e H_t^{-1} for an edge from s to t. Tree W_e=1; with tree links fixed, non-tree W_e are independent Haar under the reference. Under original gauge transformations all W_e conjugate by the root gauge transformation. Plaquette traces agree with the corresponding W words. This is ordinary maximal-tree gauge in an unfixed coordinate description.
+
+Select a deterministic subset F of non-tree edges, with all other W fixed in the following group action. Define C_g by W_e -> g W_e g^{-1} for e in F, and leave all other W and the tree links unchanged. This induces a change of only F original links. In U(1) it is the identity. In SU(2) the action factors through SO(3), and its family of orbits and the Wilson-weighted orbit conditional law are equivariant under root conjugation. The reference product Haar conditional on tree data is invariant under C_g. Its conditional law on an orbit is the pushforward of Haar on SO(3), also when the stabilizer is nontrivial. One justification is to average each bounded test over the compact group: the average is orbit-invariant and has the defining conditional-expectation identity against every orbit-invariant test. Tilting by the Wilson density gives the corresponding weighted orbit expectation.
+
+Assume that in each mixed plaquette cyclic word, after deleting tree identities, the selected factors occupy one contiguous cyclic run (the remaining factors occupy the complementary run). For example it suffices to have at most one run before deleting identities. The word can then be cyclically written g A_p g^{-1} B_p, with A_p the original selected product and B_p the remaining product, including inverses with their original ordering. Unmixed plaquette traces do not change. Write A_p=(a0_p,a_p), B_p=(b0_p,b_p) in quaternion coordinates. The mixed trace is
+
+    Re(g A_p g^{-1} B_p)=a0_p b0_p-b_p dot R_g a_p.
+
+Hence with R=R_g the exact conditional law on the rotation parameter, pushed onto the orbit, is matrix Fisher:
+
+    nu(dR)=Z_M^{-1} exp(tr(M^T R)) dR,   M=-beta sum_p b_p a_p^T.       (1)
+
+Here dR is Haar probability. The choice of orbit representative changes the parameter coordinates and M consistently, not the conditional law on actual configurations. No independent angular approximation or replacement of the actual vacuum measure is made; the argument is for the finite Euclidean Wilson law.
+
+Let P_F^orb denote the resulting conditional expectation on the invariant sigma-field (including frozen tree links and all exterior links). It is an orthogonal projection in L2(mu). For any original resampling block B containing F,
+
+    E_mu Var(f | orbit invariants) <= E_mu Var(f | outside B).         (2)
+
+Indeed the orbit invariant sigma-field contains outside-B data, including any needed tree data outside B, and this is just nested conditional variance. Thus the collective angular refresh is an admissible lower piece of the original block Dirichlet form, without an exponential density-comparison loss. This does not give a reverse comparison. The conditional kernel is gauge covariant; (2) applies in particular to gauge-invariant functions.
+
+## 2. Uniform exponential slack for all collective Fisher fibres
+
+Let H(R)=tr(M^T R), H*=max H, D=H*-H. Via the unit-quaternion covering, H is a homogeneous real quadratic form q^T K q on S^3, since each entry of R(q) is quadratic there. K can be chosen symmetric. Diagonalize by an orthogonal transformation of R^4 and choose a unit top eigenvector e0. Writing q=cos(theta)e0+sin(theta)u, u in S^2 orthogonal to e0, we may restrict to the hemisphere theta in [0,pi/2] because all densities in question are even. Normalized uniform measure there is proportional to sin^2(theta) dtheta du. Then
+
+    D(theta,u)=sin^2(theta) sum_{j=1}^3 (lambda0-lambdaj) u_j^2 >=0.
+
+This also holds for repeated top eigenvalues. Define Z(s)=integral_Haar exp(-s D) for s>=0. Map theta to theta/2 on the hemisphere. For 0<=theta<=pi/2,
+
+    D(theta/2,u)<=D(theta,u)/2,
+    (1/2)sin^2(theta/2)>=sin^2(theta)/8.
+
+The first follows from sin(theta)=2 sin(theta/2) cos(theta/2) and cos^2(theta/2)>=1/2; the second from sin(theta)<=2 sin(theta/2). The map has image the cap theta<=pi/4. Restricting the Z(1) integral to that image and changing variables therefore gives
+
+    Z(1)>= Z(1/2)/8.
+
+Consequently, for the actual conditional law (1),
+
+    E_nu exp(D/2)<=8,
+    P_nu(D>=s)<=8 exp(-s/2), E_nu D<=2 log 8.                       (3)
+
+The last bound uses Jensen. All constants are independent of M, beta, volume and the number of mixed plaquettes. Since the assertion holds on every orbit, integrating conditional laws gives the same exponential moment for the observable action slack relative to the optimal rotation of the current configuration along that orbit. This is a genuine normalized original-law estimate, not just an unnormalized free-energy bound.
+
+If lambda0-lambda1=Delta>0 is the gap to the second largest eigenvalue, theta is the projective angular distance to the unique maximizing quaternion line. Therefore
+
+    P_nu(theta>=epsilon)<=min(1,8 exp(-Delta sin^2(epsilon)/2))       (4)
+
+for 0<=epsilon<=pi/2. The corresponding SO(3) relative rotation angle is 2 theta. A large Fisher spectral splitting causes concentration rather than uniform finite-angle mixing. When Delta=0 no such single-axis concentration conclusion follows.
+
+## 3. Exact flat Wilson seam exhibits collective locking
+
+For a four-dimensional periodic n^4 lattice, n>=3, choose a spanning tree avoiding all wraparound direction-0 links (the graph after their removal is connected). Let all links be identity except those from x0=n-1 to x0=0, which equal h=cos(phi)+u sin(phi) for a fixed unit imaginary quaternion u and 0<phi<pi. All plaquettes are identity: the connection is flat, with nontrivial direction-0 torus holonomy. It is already in the chosen tree gauge.
+
+Select F as the wraparound direction-0 links with 0<=x1<m, 1<=m<n, all x2,x3. Each direction-(0,1) plaquette that crosses one of the two x1 boundaries of F has precisely one selected seam factor and one unselected seam factor with opposite orientation. There are exactly L=2 n^2 such plaquettes. All other plaquettes stay identity under C_g. With X=u dot R_g u, each mixed plaquette trace equals cos^2(phi)+sin^2(phi) X. Thus the entire action cost relative to the flat configuration equals
+
+    kappa(1-X), kappa=beta L sin^2(phi).
+
+The orbit is a sphere of axes, and under Haar rotation X is uniform on [-1,1]. Its exact Wilson-weighted density for kappa>0 is kappa exp(kappa X)/(2 sinh kappa). For 0<=delta<=2,
+
+    P(1-X>=delta)
+      = exp(-kappa delta)(1-exp(-kappa(2-delta)))/(1-exp(-2 kappa))
+      <= exp(-kappa delta).                                      (5)
+
+Also E X=coth(kappa)-1/kappa and Var(X)=1/kappa^2-csch^2(kappa), from differentiating the finite normalizer. Both follow by elementary integration. For phi=pi/2 the squared mixed plaquette trace is X^2, which is invariant under every link center sign and under the physical gauge group. In particular P(X^2<=1-delta)<=exp(-kappa(1-sqrt(1-delta))) for 0<=delta<=1, since that event implies X<=sqrt(1-delta). This gives an explicit neutral probe affected by the orbit but whose finite-angle motion is exponentially unlikely in the locked fibre.
+
+Along n a fixed and beta bounded below (in particular logarithmic tuning), kappa grows at least as n^2 for fixed phi. Hence no uniform positive Haar minorization of these conditional rotation laws can hold even on arbitrarily small microscopic-plaquette-defect configurations. For each fixed finite n,beta and each threshold away from endpoints, the angular event probability is continuous in the representative data: the matrix Fisher density is continuous on the compact rotation group and the normalization positive. For example keep u replaced by the normalized imaginary axis of one selected noncentral chord at the representative, which is continuous in a neighborhood. Thus the obstruction to a fixed universal lower bound is not removed by discarding only the exact flat configuration; neighborhoods have positive Wilson probability at finite beta. This is a worst-fibre argument, not a lower bound on their probability along the scaling sequence. The example uses a wrapping seam in a periodic volume of fixed physical size, not a contractible fixed block in an arbitrarily large volume. It refutes universal arbitrary-fibre/geometry statements only, not a typical localized-block claim.
+
+## 4. Exact radial invariant obstruction and decision
+
+For a fixed spanning tree, any selection F, even overlapping families of F and arbitrary products of their relative-conjugation updates, leaves every individual chord conjugacy class invariant. In particular, if e is a non-tree edge, f_e=(Re W_e)^2 is a bounded physical gauge-invariant function, also invariant under all link center signs (including tree signs). Its variance under the finite Wilson law is strictly positive, because the law has strictly positive density relative to product Haar in the tree coordinates and the function is nonconstant. But every orbital conditional variance in this family is exactly zero on f_e. Hence no sum or averaging of these pure relative-conjugation forms with one fixed tree can have an all-function Poincare gap even at a fixed cutoff. This is not a statement about updates that change tree coordinates or conjugacy classes, or about the full original block form.
+
+The positive conclusion is (3), a dimension-fixed uniform action-slack bound for genuine collective angular Wilson orbits; it measures the cost of the relative orientation, not a positive collective infrared margin. Equations (5) and the radial invariant obstruct unconditional Haar-like rotation and pure angular completeness. They do not show the actual Wilson theory is gapless.
+
+Next acceptance target: include conjugacy-class-changing relative moves and/or independently chosen trees in contractible physical blocks, with an actual original-law quantitative comparison for neutral probes, not simply a formal orbit generation argument. A meaningful criterion must control the conditional fibre residual for all physical low-band states, including class observables, and exclude worst-fibre locking using state-weighted (rather than arbitrary-exterior) estimates at fixed physical scales. Do not count center twist insensitivity or action slack as a substitute for mixing. No BP, IR, SSC or continuum gate closed.
+
+## 5. Prior art, tests and handoff
+
+The maximal-tree gauge and ordinary Haar disintegration are standard. Matrix Fisher and quaternion Bingham equivalence is classical: Bingham, Chang and Richards, J. Multivariate Analysis 41 (1992), 314–337, https://doi.org/10.1016/0047-259X(92)90072-N (indexed abstract); the indexed derivation in the continuous interdomain orientation article https://users.cs.duke.edu/~brd/papers/cdio/jmb18-MS-and-SI.pdf also records the signed-singular-value/quaternion parameterization. Grabenstein and Pinn, Phys. Rev. D 50 (1994), 6998, https://doi.org/10.1103/PhysRevD.50.6998, explicitly address kinematical problems in four-dimensional nonlocal SU(2) multigrid updates (indexed abstract); this is closely related prior art, not a claim that the general locking phenomenon is new. The candidate incremental derivation is the explicit Wilson orbit reduction (1), uniform normalized slack (3) by projective cap contraction, exact flat-seam neutral concentration (5), and fixed-tree radial obstruction in this precise family. No exhaustive novelty audit or independent correctness review.
+
+qm72-test.mjs: 470412 deterministic auxiliary checks PASS in isolated JS runtime, including quaternion mixed traces, cap contraction, 18 bounded-parameter Bingham quadratures, every plaquette of periodic n=3,4,5,8 seam controls with several widths and rotations, and stable rank-one tails. Maximum scaled numerical residual 3.52e-13 (rounded upward). These do not simulate the true interacting Wilson vacuum, estimate typical locking probabilities, or independently certify the proofs. Full repository suite not run.
+
+Changed files: this proof/handoff, qm72-test.mjs, README.md roadmap, ORIGINAL-PROOFS.md append. Reproduce: node yang-mills/qm72-test.mjs.
+
+
+---
+
+# QM-73 — Two-tree radial recovery and Wilson tilted neutral locking
+
+Baseline b2787a20c85bdf5788432c113d1d9d62de7bd5a1 (QM-72).
+Goal: test whether changing the parallel-transport tree removes the exact chord conjugacy-class invariants of pure relative rotations. This stage gives an all-degree conditional recovery on the Haar reference, a finite-coupling actual Wilson comparison, and a quantitative obstruction to a coupling-independent two-tree fibre gap. No claim of continuum mass gap.
+
+## 1. Two actual trees and their orbit projections
+
+Freeze all links other than a target edge e:s->t in a connected graph. Assume there are two simple paths from s to t avoiding e, and extend each path to a spanning tree excluding e. Let P,Q in SU(2) be their oriented transports. Let B=U_e. In the corresponding maximal tree coordinates, conjugating the single chord e preserves exactly the conjugacy class of the based loop; with the other links fixed its invariant coordinate is respectively
+
+    x=Re(P^{-1}B)=p dot b, y=Re(Q^{-1}B)=q dot b,
+
+where lowercase denotes unit quaternions in R^4 and Re is half trace. Indeed tree transports to s,t are fixed, and the conjugation action on the chord is transitive on each SU(2) conjugacy class, including the singleton central classes. The conditional angular heat-bath projections are E[f|x] and E[f|y] under the conditional law of B. The constructions are gauge-covariant since under endpoint gauge changes the quaternions P,Q,B undergo the same left and right multiplications. An update of the single chord changes only the original target edge. This is a conditional statement with the entire exterior frozen, not a resampling of the exterior or an independent random tree law.
+
+## 2. All-degree Haar two-tree recovery
+
+Let sigma be normalized Haar on S^3. Set p dot q=cos(theta), 0<theta<pi. Both height variables have semicircle density 2 sqrt(1-x^2)/pi on [-1,1]. Its orthonormal polynomials are U_j(x)=sin((j+1) arccos(x))/sin(arccos(x)), j>=0. Completeness follows from polynomial density on the compact interval. The zonal addition theorem on S^3 (or the SU(2) character orthogonality identity) gives
+
+    E_sigma[U_j(x) U_k(y)] = 1_{j=k} U_j(cos(theta))/(j+1).
+
+For example regard the heights as real parts of group products, U_j as the dimension-(j+1) irreducible character, and integrate the two characters using matrix coefficient orthogonality. Consequently the maximal correlation between the centered height subspaces is exactly
+
+    r(theta)=sup_{j>=1} |sin((j+1)theta)/((j+1)sin(theta))|.
+
+For N=j+1 the expression in modulus is the average of N unit phases e^{i(N-1-2l)theta}, l=0,...,N-1. Group consecutive phases in pairs. Each pair sum has modulus 2|cos(theta)|; at most one phase remains. Since the fraction paired is >=2/3 for N>=2,
+
+    r(theta)<=1-(2/3)(1-|cos(theta)|).                     (1)
+
+For orthogonal p,q, r=1/3 (even j>=2 give modulus 1/(j+1), odd j give zero).
+
+Let P_x,P_y be the conditional orthogonal projections on L2_0(sigma). If h,k belong to their ranges, |<h,k>|<=r||h||||k||. The operator (h,k)->h+k from the direct sum therefore has squared norm <=1+r. Its adjoint is f->(P_x f,P_y f). Thus
+
+    E_sigma Var(f|x)+E_sigma Var(f|y)
+        >=(1-r(theta)) Var_sigma(f).                    (2)
+
+The constant is optimal (the spectral singular pairs approach r, with a sign flip when needed). In particular the common fixed space consists only of constants when p and q are not collinear. This resolves the single-target radial obstruction on a conditional Haar fibre and is not an all-block mixing theorem. For Abelian U(1) the conjugation action is trivial and this recovery mechanism does not exist.
+
+## 3. Exact conditional Wilson comparison
+
+For the ordinary four-dimensional Wilson action at beta>=0 the target conditional law is dnu(B)=exp(beta h dot b) d sigma/Z, where h is the sum of the six oriented staple quaternions, chosen so the plaquette traces containing e are staple dot b. Set kappa=beta |h|<=6 beta. The ratio of the maximum to minimum density is exp(2 kappa). Conditional variance energy E Var(f|x) equals inf_g E|f-g(x)|^2 over square-integrable height functions; total variance similarly uses constant approximants. If m,M denote lower/upper density bounds, each energy is >=m times the Haar energy, and total variance <=M times the Haar variance. Applying (2) gives the rigorous actual fibre bound
+
+    E_nu Var(f|x)+E_nu Var(f|y)
+       >= exp(-2 kappa)(1-r(theta)) Var_nu(f).           (3)
+
+This confirms finite-cutoff completeness of the two-tree moves on noncollinear single-target fibres. By the tower property integrating the fibre estimates yields a weighted lower comparison to the actual single-link heat-bath form with the random exterior-dependent coefficient in (3). Neither this exponentially small lower bound nor finite-cutoff completeness implies an adequate physical-scale block inequality.
+
+## 4. Original Wilson neutral mode with O(1/kappa) two-tree gap
+
+Realize p,q as orthogonal staple transports in a periodic four-dimensional lattice n>=3. The six three-link paths around e are pairwise edge-disjoint (the two in each transverse direction and all different transverse directions use distinct links). Assign their products to be p for three paths and q for the other three by setting one link per path appropriately and the remaining path links to identity. Fix other exterior links arbitrarily. Two of these paths, one of each kind, serve as the spanning-tree paths above. The exact conditional staple vector is h=3p+3q. Thus kappa=3 sqrt(2) beta and the density is exp(kappa u), where
+
+    u=(x+y)/sqrt(2), v=(x-y)/sqrt(2).
+
+Complete (u,v) to orthonormal coordinates (u,v,w,z) in R^4. The law of (v,w,z) conditional on u is uniform on the sphere of radius sqrt(1-u^2). The neutral gauge-invariant probe
+
+    f=x^2-y^2=2uv
+
+has mean zero in this fibre. Globally, f is a difference of squared half-traces of the two actual loop words; it is invariant under every independent original link center flip, not merely a global center symmetry. The predictors 2x^2-1 and 1-2y^2 are measurable in their respective height variables and differ from f by +/- (w^2+z^2). Therefore
+
+    D_x(f)+D_y(f)<=2 E[(w^2+z^2)^2]<=8 E[(1-u)^2].       (4)
+
+For kappa>=1, the marginal of t=1-u is proportional to sqrt(t(2-t)) exp(-kappa t), 0<=t<=2. The normalizer is >=exp(-1)*(2/3) kappa^(-3/2), by integrating [0,1/kappa]. The unnormalized second moment is <=sqrt(2) Gamma(7/2) kappa^(-7/2) by extending the upper integral to infinity. Hence
+
+    E t^2 <= C/kappa^2 <20/kappa^2,
+    C=3 e sqrt(2) Gamma(7/2)/2.
+
+Cauchy-Schwarz gives E u>=1-sqrt(20)/kappa. Haar integration by parts for the tangent rotation field taking u to v and v to -u, applied to v exp(kappa u), gives E v^2=E u/kappa. For kappa>=320, E u>=1/2 and
+
+    E u^2 v^2
+       >= E v^2 - E[(1-u^2)^2]
+       >= 1/(2 kappa)-80/kappa^2 >=1/(4 kappa).
+
+Thus Var_nu(f)=4 E u^2 v^2>=1/kappa. Combining with (4),
+
+    (D_x(f)+D_y(f))/Var_nu(f) <=160/kappa, kappa>=320.   (5)
+
+The two-tree conditional Poincare gap therefore tends to zero at weak coupling even with orthogonal tree axes (Haar gap 2/3). The angular projections become nearly redundant on the dominant tangent fluctuation: both height measurements predict the same neutral mode with quadratic rather than linear error. The same upper bound holds if each update instead preserves only the squared height, since the predictors in (4) are already square-height measurable.
+
+This is an actual finite-volume conditional Wilson exterior, not an auxiliary non-Wilson potential. For fixed finite beta, positivity and continuity extend an arbitrarily slightly relaxed Rayleigh upper bound to a neighborhood of the prescribed exterior with positive Wilson probability. For instance the residual energies can be upper bounded by the same polynomial predictors continuously in the exterior; the variance is strictly positive and continuous. No lower bound on that neighborhood probability along a continuum sequence is asserted. The example does NOT establish that the global Wilson transfer gap vanishes, and does not refute an order-a lower bound or a physical-block estimate. In particular 1/beta can greatly exceed a on logarithmic tuning.
+
+## 5. Decision and next acceptance test
+
+Tree variation genuinely removes exact radial invariants but orthogonality of trees in Haar coordinates is not enough for uniform conditional mixing at weak coupling. The correct object is the angle in the actual tilted conditional probability, and concentration can collapse this angle. One must include moves changing conjugacy classes directly and/or choose multiple transport trees that remain transverse on the weighted tangent fluctuations, with a quantitative probability/energy estimate for actual low-band states. A one-link heat-bath trivially controls the full single-link conditional variance; the open step is physical-block collective coercivity, not generation of one-link updates. Do not iterate increasingly elaborate local frame statements without proving a physical-scale comparison. No BP, IR, SSC or continuum gate closed.
+
+Prior art: maximal-tree gauge in Burbano and Bauer, JHEP 12 (2025) 060, https://doi.org/10.1007/jhep12(2025)060; classical zonal harmonic conditioning and maximal-correlation calculation, including orthogonal height variables, in the indexed Proposition 5.5 of https://sites.math.rutgers.edu/~narayanan/pdf/geometric_graphs.pdf. Character orthogonality, projection-angle and bounded-density arguments are standard. Candidate technical combination: actual two-tree Wilson fibre comparison with the explicit all-angle bound, and the orthogonal-staple realization of a neutral two-tree Rayleigh obstruction. The latter is not asserted absent from prior literature. No exhaustive novelty audit or independent review.
+
+Tests: 80116 deterministic checks PASS in isolated JS runtime: 39800 character-ratio inequalities, quaternion identities for 10000 samples, tilted S^3 radial quadrature (11 tilts), and actual staple edge disjointness for n=3,4,5,8. Maximum scaled numerical residual 5.28e-8 (rounded upward; radial quadrature uses a separate 2e-6 tolerance). These tests do not establish the analytic claims independently, evaluate typical exteriors, or simulate the interacting vacuum. Full suite not run.
+
+Changed files: this proof/handoff, qm73-test.mjs, README.md roadmap, ORIGINAL-PROOFS.md append. Reproduce: node yang-mills/qm73-test.mjs.
+
+
+---
+
+# QM-74 — Distributed magnetic reconstruction and raw-field entropy obstruction
+
+Baseline e5a21a6c7e7b7f69675c4319aaa4b59f7a11218c (QM-73).
+Purpose: test whether the large collective angular barrier of QM-72 is forced by geometry, and whether a smooth classical reconstruction supplies a corresponding original-measure update. The classical barrier can be reduced from area order to O(beta), including a contractible-block example. An exact gauge-averaged relative entropy identity exposes a separate raw-field obstruction. No collective Poincare or continuum mass-gap claim.
+
+## 1. Sharp scale of a distributed wrapping holonomy reconstruction
+
+Use a periodic four-dimensional n^4 lattice, n>=3, Wilson defect S0(U)=sum_p(1-Re U_p), Wilson measure proportional to exp(-beta S0) relative to product Haar. Re is the quaternion real part, and |.| the Euclidean quaternion norm. For unit quaternions 1-Re U=|U-1|^2/2.
+
+Recall the QM-72 flat direction-0 wrapping holonomy h=cos(phi)+u sin(phi), 0<phi<pi. Conjugating the thin wrap seam on a slab 0<=x1<m, 1<=m<n, to an axis at angle alpha to u creates defect 2 n^2 sin^2(phi)(1-cos(alpha)). Its action cost is beta times this expression.
+
+We now distribute the same two endpoint winding holonomies over the entire direction-0 extent. Choose perpendicular unit imaginary quaternions u,v. For 0<=j<=n set
+
+    theta_j = alpha j/m                    if j<=m,
+              alpha (n-j)/(n-m)            if j>=m,
+    u_j=cos(theta_j)u+sin(theta_j)v,
+
+where 0<=alpha<=pi. Put
+
+    U_0(x)=cos(phi/n)+u_(x1) sin(phi/n),
+    U_1(x)=U_2(x)=U_3(x)=1.
+
+All direction-0 winding holonomies at x1=j are exactly exp(phi u_j), with the transverse parallel transports identity. The alpha=0 configuration is flat and gauge equivalent to the original thin flat seam: the periodic site gauge g_x=exp(x0 phi u/n) changes all nonwrapping direction-0 links to identity and the wrapping links to h. Varying alpha continuously from 0 to its specified value is a continuous reconstruction path after this initial gauge choice.
+
+Only direction-(0,1) plaquettes are nonidentity, with exact trace
+    Re U_(01)(x) = cos^2(phi/n)+sin^2(phi/n) cos(theta_(j+1)-theta_j).
+
+Each x1 layer contains n^3 such plaquettes, so
+
+    S0_smooth=n^3 sin^2(phi/n) [
+             m(1-cos(alpha/m))+(n-m)(1-cos(alpha/(n-m)))].         (1)
+
+Using 1-cos t<=t^2/2 and sin(phi/n)<=phi/n gives
+
+    S0_smooth <= (phi^2 alpha^2/2) n(1/m+1/(n-m)).
+               = phi^2 alpha^2/[2 lambda(1-lambda)], lambda=m/n. (2)
+
+The same upper holds throughout the continuous path. Thus for lambda bounded away from 0 and 1, the actual Wilson action beta S0 is O(beta), not O(beta n^2).
+
+There is also a deterministic lower bound from non-Abelian lattice Stokes. In each (0,1) plane with fixed x2,x3, let H0,Hm be direction-0 windings based at x0=0, x1=0,m. Let T be the direction-1 transport from the first base to the second along the strip of width m, and T' the analogous transport along the complementary strip (reverse direction). The ordered boundary holonomy of the lifted n by m rectangle is, up to orientation/conjugation, H0 T Hm^{-1} T^{-1}. This identity follows by cancelling internal links, with the plaquettes transported to the base along an ordered shelling of the rectangle. Periodic identifications are imposed after the ordinary rectangle identity in the cover. For any product of unit quaternions, the norm of its difference from identity is at most the sum of the factor differences (telescoping and unit norm); conjugations and inverses preserve this norm. Cauchy-Schwarz therefore gives
+
+    sum_(faces of strip) (1-Re U_p)
+       >= |H0 - T Hm T^{-1}|^2/(2 n m).
+
+Apply the analogous estimate to the complementary strip, replacing T,m by T',n-m. The strips partition the plane, and the planes for different x2,x3 have disjoint faces. Hence on ANY configuration for which the two endpoint winding pairs have the specified relative distance sqrt(2 sin^2(phi)(1-cos(alpha))) along BOTH strip transports on each plane,
+
+    S0 >= n sin^2(phi)(1-cos(alpha))(1/m+1/(n-m)).             (3)
+
+In the constructed smooth family T=T'=1, so (2) and (3) sandwich the classical minimum scale of the constrained coherent reconstruction by constants independent of n at fixed lambda and fixed nonzero alpha and sin(phi). The lower bound is not asserted on arbitrary individual winding observables without the simultaneous plane and transport constraints. The geometry is periodic, not a local thermodynamic-limit statement.
+
+## 2. A genuinely noncommuting compactly supported contractible-block reconstruction
+
+The preceding wrapping construction only changes the relative orientation of one family of windings. Here is a compactly supported classical deformation with two contractible loop holonomies that genuinely do not commute.
+
+Take the integer cube [0,n]^4, n divisible by 4, embedded in a larger lattice without wraparound in this cube. Set the profile
+
+    psi(x)=max(0,min(1, min_i 4 min(x_i,n-x_i)/n)).
+
+It vanishes on and outside the boundary, equals 1 on [n/4,3n/4]^4, and is 4/n-Lipschitz per lattice coordinate. For nonnegative fixed phi,chi<=pi, put A_0=2 phi u, A_1=2 chi v (u,v orthogonal imaginary units), A_2=A_3=0. Define
+
+    U_mu(x)=exp(psi(x) A_mu/n),
+
+and leave all other links identity. The changed links start strictly inside the cube, and all their incident plaquettes are inside the closed cube. The construction thus also defines a flat-interior deformation conditional on fixed identity boundary links, with any exterior beyond the boundary left unchanged; no typical-boundary claim.
+
+For any face based at x with directions mu,nu, insert and subtract the face with both neighboring factors evaluated at x. Using the triangle inequality and the isometry of quaternion multiplication gives
+
+    |U_p-1| <= |U_nu(x+mu)-U_nu(x)|
+              +|U_mu(x+nu)-U_mu(x)|
+              +|[U_mu(x),U_nu(x)]-1|.
+
+Each first difference is <=4|A_direction|/n^2 because each exponential travels on a single great circle. For unit quaternions a,b the identity |[a,b]-1|=|ab-ba|=2|Im a cross Im b| implies the last term is <=2|A_mu||A_nu|/n^2. Consequently, writing a_mu=|A_mu|,
+
+    S0 <= (1+1/n)^4 / 2 * sum_(mu<nu)
+                      [4(a_mu+a_nu)+2 a_mu a_nu]^2.          (4)
+
+There are at most (n+1)^4 faces of each orientation inside the cube. Multiplying all A by t in [0,1] gives a continuous path with the same uniform upper bound.
+
+Choose the common base x*=(n/4,n/4,n/4,n/4). Loop H follows +0 for n/2 links inside the plateau, -2 for n/4 links, -0 for n/2 links on the x2=0 boundary, then +2 back. Loop K uses +1,-3,-1,+3 of the same lengths. Directions 2 and 3 have identity links everywhere, and return segments are on the boundary where psi=0. Thus
+
+    H=exp(phi u), K=exp(chi v),
+    |[H,K]-1|^2=4 sin^2(phi) sin^2(chi).                    (5)
+
+Both loop traces and their commutator trace are gauge invariant (based at the same vertex); the commutator is invariant under every independent link center sign. For phi=chi=pi/2 it is exactly -1, with nonzero commutator defect 2. This changes a genuine non-Abelian observable, identically trivial for Abelian holonomies, in a contractible block at classical action cost bounded by C beta independent of n. The constant in (4) is intentionally nonoptimal. This is a geometric existence statement, not an original-measure lower bound on transition probability. In particular beta grows along the tuning trajectory.
+
+## 3. Exact original-measure entropy of deterministic raw link shifts
+
+One might try to apply the preceding deterministic smooth shifts to an arbitrary field drawn from the actual Wilson measure. The raw color-fixed proposal is NOT gauge covariant. There is an exact obstacle, independent of any perturbation expansion.
+
+On an isotropic periodic N^4 lattice, N>=3, let H_e be any deterministic unit quaternions on positively oriented links. Let T_H(U)_e=H_e U_e; inverse-oriented links are the inverses of these. This is a product Haar-preserving bijection, not a symmetry of the Wilson density in general. Let mu be the original Wilson probability at beta>=0. Define e_beta=E_mu Re U_p, independent of face by the periodic lattice symmetries.
+
+Label the four positive links of one oriented face a:x->y, b:y->z, c:w->z, d:x->w, so U_p=U_a U_b U_c^{-1} U_d^{-1}. Cyclically permuting the trace, the shifted plaquette contains deterministic insertions H_d^{-1} H_a at x, H_b at y, H_c^{-1} at w. Independently average the local gauge transformations at x,y,w. Gauge invariance of mu and the Haar conjugation identity integral dg g^{-1} A g=Re(A) I give exactly
+
+    E_mu Re (T_H U)_p = c_p e_beta,
+    c_p=Re(H_d^{-1} H_a) Re H_b Re H_c.                   (6)
+
+Indeed at each vertex the gauge change conjugates that vertex's insertion while all intervening gauge factors cancel. The same averaging can be done over the four quaternion units 1,i,j,k; conjugation by them cancels the three imaginary components. Distinct vertices are guaranteed by N>=3. This is an exact conditional-free identity in the unfixed original measure, not an assumption of independent physical links.
+
+By the Haar-preserving change of variables, relative entropy is
+
+    D_KL((T_H)_*mu || mu)
+       = beta E_mu[S0(T_H U)-S0(U)]
+       = beta e_beta sum_p(1-c_p).                        (7)
+
+Every summand 1-c_p is nonnegative. For beta>=0, e_beta>=0: the convex log partition of exp(beta sum Re U_p) has derivative zero at beta=0 by Haar integration of each plaquette, and derivative nondecreasing. To obtain a volume-uniform positive bound at sufficiently large beta, let p0>0 be Haar probability of the quaternion chord ball |U-1|<=1/4. Restrict every link to this ball; telescoping gives |U_p-1|<=1 and hence Re U_p>=1/2. With E=4N^4 links and P=6N^4 faces, convexity and log Z(0)=0 give
+
+    e_beta >= (log Z(beta))/(beta P)
+            >= 1/2 + (2 log p0)/(3 beta).
+
+In particular e_beta>=1/4 for beta>=-(8/3) log p0, independently of N.
+
+Apply (7) to the deterministic raw shifts H_mu(x)=exp(psi(x) A_mu/n) from section 2, embedded in N>=n+2, and H=1 elsewhere. For each direction-(0,2) face wholly in the plateau, c_p=cos^2(a_0/n), since the two shifts along direction 0 are equal and all direction-2 shifts are identity. There are (n/2)^2(n/2+1)^2>=n^4/16 such faces. For fixed a_0>0 and n large enough that a_0/n<=pi/2, sin(a_0/n)>=2 a_0/(pi n). Thus
+
+    D_KL((T_H)_*mu || mu)
+       >= beta e_beta a_0^2 n^2/(4 pi^2)
+       >= beta a_0^2 n^2/(16 pi^2)                         (8)
+
+for the beta range above. Conversely 1-c_p is bounded by the sum of 1 minus each scalar factor in (6), by telescoping the product and using absolute factors <=1. Each such deficit is O(1/n^2) for the specified profile, because Re exp(t u)=cos t and the chord distance of H_d^{-1}H_a from identity is <=(a_mu+a_nu)/n. Only O(n^4) faces are affected. Therefore the entropy is Theta(beta n^2) for fixed nonzero a_0 and bounded a_1. Constants are independent of exterior volume. In particular along a fixed-physical-size block n=ell/a the entropy of this particular deterministic proposal is extensive in n^2 even though its action on the flat classical representative is O(beta).
+
+Relative entropy alone does not bound Metropolis acceptance from above or give a TV lower bound of order one; it also can decrease after projecting onto physical gauge-invariant observations. The raw shift is deliberately not gauge covariant. Equations (6)-(8) do NOT rule out tree-transported, covariantly smoothed, or state-dependent proposals; they show why the classical cost cannot simply be reused as a typical Wilson-law cost. The gauge-averaged kinematical cost is not a physical mass term or evidence of confinement. For Abelian U(1) the conjugation average in (6) does not erase the phases and the exact plaquette shift involves the lattice curl of the inserted phases instead.
+
+## 4. Decision, prior art, handoff
+
+The thin-seam area barrier is avoidable at the level of deterministic configurations. The compactly supported example is a non-Abelian flux change, but its action bound is not a probability estimate. The exact raw-shift entropy obstruction is the main original-measure result of this stage. It distinguishes a gauge-fixed classical representative from the unfixed Wilson law. It does not provide a physical block variance contraction, and no BP, IR, SSC or continuum gate is closed.
+
+Next acceptance target: build a genuinely gauge-covariant relative flux change with its exact Haar Jacobian and Wilson energy budget, or abandon deterministic shift proposals in favor of a conditional block coupling. A tree-based transport could align the shifts, but then the field-dependence, changes to the chosen transport, and accumulated noncentral holonomies must be accounted for. The missing estimate concerns the actual renormalized block probability/physical neutral source channel, not the existence of a smooth classical deformation. Do not equate classical action scaling, mean entropy cost or improved algorithmic acceptance with a quantum mass gap.
+
+Prior art: the lattice non-Abelian Stokes identity is standard (Gubarev, Phys. Rev. D 69, 114502, 2004, https://doi.org/10.1103/PhysRevD.69.114502, abstract inspected). The classical four-dimensional scale invariance and commutator curvature are standard. Crucially, Grabenstein and Pinn already identified disorder-induced kinematical obstacles in four-dimensional SU(2) nonlocal multigrid updates (Phys. Rev. D 50, 6998, 1994, https://doi.org/10.1103/PhysRevD.50.6998; abstract inspected; related explicit algorithmic mass discussion in https://arxiv.org/abs/hep-lat/9207003). Therefore no general novelty claim for this obstruction. Candidate incremental material: the specific exact strip interpolation and matching constrained lower, compact-support two-loop construction and the exact gauge-twirled raw-shift relative entropy identity with an explicit volume-uniform lower. The prior-art check is preliminary; no independent correctness or priority certification.
+
+Tests: qm74-test.mjs, 2163640 deterministic quaternion/geometry checks PASS, maximum scaled residual 4.54e-12 (rounded upward); exact strip action/lower/upper over various n,m,angles, compact cube face bounds and two-loop commutator identities. qm74-entropy-test.mjs, 2012 deterministic checks PASS, maximum scaled residual 1.39e-16 (rounded upward); 2000 finite quaternion gauge twirls and plateau scaling checks. Combined 2165652 checks. Both run in an isolated JS runtime. They do not sample the actual interacting Gibbs measure, evaluate its entropy numerically, or independently establish the analytic claims. Full repository suite not run.
+
+Changed files: this proof/handoff, qm74-test.mjs, qm74-entropy-test.mjs, README.md roadmap, ORIGINAL-PROOFS.md append. Reproduce: node yang-mills/qm74-test.mjs; node yang-mills/qm74-entropy-test.mjs.
+
