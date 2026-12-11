@@ -1,0 +1,53 @@
+n=40 H=(1, 9, 11, 19) L ⊃ ['Q(sqrt-2)', 'Q(sqrt-10)', 'Q(sqrt5)']: 96 families (before Galois reduction)
+   FAM n=40 a=(1, 19, 11, 9) ks=(9, 11, 19) cocycle(s1,s2,c)=(0, 36, 4) commutator exps [20]; Sym2 ok; Hodge lines 6912, decomposable 6912 []
+n=40 H=(1, 9, 21, 29) L ⊃ ['Q(sqrt-5)', 'Q(sqrt5)', 'Q(i)']: 0 families (before Galois reduction)
+n=40 H=(1, 11, 21, 31) L ⊃ ['Q(sqrt5)']: 0 families (before Galois reduction)
+n=40 H=(1, 19, 29, 31) L ⊃ ['Q(sqrt5)']: 96 families (before Galois reduction)
+   FAM n=40 a=(1, 31, 29, 19) ks=(19, 29, 31) cocycle(s1,s2,c)=(0, 20, 36) commutator exps [0, 8, 16, 24, 32]; Sym2 ok; Hodge lines 6912, decomposable 6912 []
+n=48 H=(1, 7, 17, 23) L ⊃ ['Q(sqrt2)']: 96 families (before Galois reduction)
+   FAM n=48 a=(1, 23, 17, 7) ks=(7, 17, 23) cocycle(s1,s2,c)=(16, 18, 46) commutator exps [24]; Sym2 ok; Hodge lines 39168, decomposable 16128 [((1, 23, 17, 7), (4, 45, 47), (22, 33, 41)), ((1, 23, 17, 7), (4, 45, 47), (22, 41, 33)), ((1, 23, 17, 7), (4, 45, 47), (31, 32, 33))]
+n=48 H=(1, 7, 25, 31) L ⊃ ['Q(sqrt-6)', 'Q(sqrt-3)', 'Q(sqrt2)']: 0 families (before Galois reduction)
+n=48 H=(1, 17, 25, 41) L ⊃ ['Q(i)', 'Q(sqrt2)', 'Q(sqrt-2)']: 0 families (before Galois reduction)
+n=48 H=(1, 23, 31, 41) L ⊃ ['Q(sqrt2)']: 96 families (before Galois reduction)
+   FAM n=48 a=(1, 41, 31, 23) ks=(23, 31, 41) cocycle(s1,s2,c)=(0, 32, 40) commutator exps [0, 6, 12, 18, 24, 30, 36, 42]; Sym2 ok; Hodge lines 6912, decomposable 6912 []
+n=60 H=(1, 11, 19, 29) L ⊃ ['Q(sqrt5)']: 0 families (before Galois reduction)
+n=60 H=(1, 11, 31, 41) L ⊃ ['Q(sqrt5)']: 0 families (before Galois reduction)
+n=60 H=(1, 19, 31, 49) L ⊃ ['Q(sqrt-3)', 'Q(sqrt5)', 'Q(sqrt-15)']: 0 families (before Galois reduction)
+n=60 H=(1, 29, 41, 49) L ⊃ ['Q(sqrt-5)', 'Q(sqrt5)', 'Q(i)']: 0 families (before Galois reduction)
+
+=== partners
+n=40 H=(1, 9, 11, 19) fam (1, 19, 11, 9): Hodge lines [total, decomposable] by partner type:
+     ('other', 'other') [6912, 6912]
+n=40 H=(1, 19, 29, 31) fam (1, 31, 29, 19): Hodge lines [total, decomposable] by partner type:
+     ('other', 'other') [6912, 6912]
+n=48 H=(1, 7, 17, 23) fam (1, 23, 17, 7): Hodge lines [total, decomposable] by partner type:
+     ('L', 'L') [4608, 0]
+     ('other', 'other') [34560, 16128]
+n=48 H=(1, 23, 31, 41) fam (1, 41, 31, 23): Hodge lines [total, decomposable] by partner type:
+     ('other', 'other') [6912, 6912]
+
+=== Brauer (gp ab6_016_brauer.gp)
+n=40 k1=9 k2=11 L: y^4 + 6*y^2 + 4  local symbols at primes over n: [1, 1]  global: 1
+n=48 k1=7 k2=17 L: y^4 + 4*y^2 + 2  local symbols at primes over n: [1, 1]  global: 1
+n=40 k1=19 k2=29 L: y^4 + 10*y^2 + 20  local symbols at primes over n: [1, 1]  global: 1
+n=48 k1=23 k2=31 L: y^4 + 12*y^2 + 18  local symbols at primes over n: [1, 1]  global: 1
+
+=== partner search (ab6_016_partner_search.py)
+40 (1, 9, 11, 19) N= 40 None
+40 (1, 9, 11, 19) N= 80 None
+40 (1, 9, 11, 19) N= 120 None
+40 (1, 9, 11, 19) N= 160 None
+40 (1, 9, 11, 19) N= 200 None
+40 (1, 9, 11, 19) N= 240 None
+40 (1, 19, 29, 31) N= 40 None
+40 (1, 19, 29, 31) N= 80 None
+40 (1, 19, 29, 31) N= 120 None
+40 (1, 19, 29, 31) N= 160 None
+40 (1, 19, 29, 31) N= 200 None
+40 (1, 19, 29, 31) N= 240 None
+48 (1, 23, 31, 41) N= 48 None
+48 (1, 23, 31, 41) N= 96 None
+48 (1, 23, 31, 41) N= 144 None
+48 (1, 23, 31, 41) N= 192 None
+48 (1, 23, 31, 41) N= 240 None
+48 (1, 7, 17, 23) N= 48 (3, 3, 42)
