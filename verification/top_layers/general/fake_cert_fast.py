@@ -79,13 +79,20 @@ for t in range(npairs + 1):
         else: val = cc * ((X[a] * Z[bb] + X[bb] * Z[a]) % p) % p
         W[t, :, col] = np.bincount(bs, weights=val.astype(np.float64), minlength=nb).astype(np.int64) % p
 def mulmod(A, Bm):
+    # exact: entries < p < 2^15.3, chunks of 8000 terms stay below 2^53 in float64 (BLAS)
     out = np.zeros((A.shape[0], Bm.shape[1]), dtype=np.int64)
-    for s in range(0, A.shape[1], 2000):
-        out = (out + A[:, s:s + 2000] @ Bm[s:s + 2000]) % p
+    for s in range(0, A.shape[1], 8000):
+        prod = A[:, s:s + 8000].astype(np.float64) @ Bm[s:s + 8000].astype(np.float64)
+        out = (out + np.fmod(prod, p).astype(np.int64)) % p
     return out
 def proj(Wt):
     return (Wt[others] - mulmod(C[others], mulmod(Rinv, Wt[Rr]))) % p
-G = [proj(W[t]) for t in range(npairs + 1)]     # G[t][condition, pair]
+GC = f'/tmp/fake_G_{n}_{d}_{e}_p{p}_s{os.environ.get("SEED","0")}_{int(ctrl)}.npz'
+if os.path.exists(GC):
+    G = list(np.load(GC)['G'])
+else:
+    G = [proj(W[t]) for t in range(npairs + 1)]     # G[t][condition, pair]
+    np.savez(GC, G=np.array(G))
 D = (G[0] - sum(G[1:])) % p
 assert not D.any(), 'plane obstructed on E?'
 print('plane unobstructed on E: ok', file=sys.stderr)
@@ -96,6 +103,11 @@ for ch in range(npairs):
     free = pars[ch:]
     blocks = [G[ch + 1]] + [G[ch + 2 + k] for k in range(len(free))]
     big = np.concatenate(blocks, axis=1)
+    if big.shape[0] > 3 * big.shape[1]:   # only for large cases
+        # replace the rows by random F_p-combinations (each is a valid equation, so emptiness of the smaller system
+        # implies emptiness of the full one); (number of columns + 20) combinations keep the full span w.h.p.
+        Rnd = np.random.default_rng(12345).integers(0, p, size=(big.shape[1] + 20, big.shape[0]), dtype=np.int64)
+        big = mulmod(Rnd, big)
     R, _ = rref(big)
     polys = []
     for row in R:
@@ -113,3 +125,30 @@ for ch in range(npairs):
                 'if (typeof(S)=="list") { ideal J = S[1]; } else { ideal J = S; }\n'
                 'ideal H = eliminate(J, product(my));\nprint(H);\nquit;\n')
 print('written', file=sys.stderr)
+# one fake factor (delta = e_0): affine Krull dimension 0 <=> E meets C_2 only in 0
+R1, _ = rref(G[1] if G[1].shape[0] <= 3 * npr else mulmod(np.random.default_rng(7).integers(0, p, size=(npr + 20, G[1].shape[0]), dtype=np.int64), G[1]))
+polys = []
+for row in R1:
+    polys.append(''.join(f'+{int(row[col])}*' + mono(col, '') for col in np.nonzero(row)[0]).lstrip('+'))
+with open(f'/tmp/certp_{n}_{d}_{e}_one.sing', 'w') as f:
+    f.write(f'ring R={p},(y(1..{e})),dp;\nideal I=\n' + ',\n'.join(polys) + ';\nideal G=std(I);\nprint(dim(G));\nquit;\n')
+print('one-factor file written', file=sys.stderr)
+# fixed delta (env DELTA="d0,d1,...", integers): affine Krull dimension of E cap C_2(delta)
+if os.environ.get('DELTA'):
+    dl = [int(x) % p for x in os.environ['DELTA'].split(',')]; assert len(dl) == npairs
+    Gd = sum(dl[j] * G[j + 1] for j in range(npairs)) % p
+    if Gd.shape[0] > 3 * npr:
+        Gd = mulmod(np.random.default_rng(8).integers(0, p, size=(npr + 20, Gd.shape[0]), dtype=np.int64), Gd)
+    Rd, _ = rref(Gd)
+    polys = [''.join(f'+{int(row[col])}*' + mono(col, '') for col in np.nonzero(row)[0]).lstrip('+') for row in Rd]
+    with open(f'/tmp/certp_{n}_{d}_{e}_delta.sing', 'w') as f:
+        f.write(f'ring R={p},(y(1..{e})),dp;\nideal I=\n' + ',\n'.join(polys) + ';\nideal G=std(I);\nprint(dim(G));\nquit;\n')
+# per-factor files (for the independence argument): E cap Z(q_j) for every j, and the rank test on E
+if os.environ.get('PERFACTOR'):
+    for j in range(npairs):
+        Gj = G[j + 1] if G[j + 1].shape[0] <= 3 * npr else mulmod(np.random.default_rng(100 + j).integers(0, p, size=(npr + 20, G[j + 1].shape[0]), dtype=np.int64), G[j + 1])
+        Rj, _ = rref(Gj)
+        polys = [''.join(f'+{int(row[col])}*' + mono(col, '') for col in np.nonzero(row)[0]).lstrip('+') for row in Rj]
+        with open(f'/tmp/certp_{n}_{d}_{e}_f{j}.sing', 'w') as f:
+            f.write(f'ring R={p},(y(1..{e})),dp;\nideal I=\n' + ',\n'.join(polys) + ';\nideal G=std(I);\nprint(dim(G));\nquit;\n')
+        print('factor', j, 'rank on E', len(Rj), file=sys.stderr)

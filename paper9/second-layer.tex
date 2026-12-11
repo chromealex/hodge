@@ -44,8 +44,10 @@ tangent-space method cannot bound their Hodge loci. We compute the second-order 
 fake linear cycles at once: after a rescaling the linear part does not depend on the cycle, and modulo its image the quadratic
 part is $\sum_j(c_j^d+1)\,q_j$ for fixed quadratic systems $q_j$. An elimination certificate over the projective space of
 the parameters $(c_j^d+1)$ then shows that the Hodge locus of every fake linear cycle has codimension at least $c_2(n,d)$.
-As a consequence, for quartic fourfolds, sextic fourfolds and quartic sixfolds the second layer of the Hodge locus at the
-Fermat point is exactly $c_2(n,d)=8$, $32$ and $26$ respectively, attained by hypersurfaces containing a quadric.
+As a consequence, for quartic fourfolds, sixfolds and eightfolds and for sextic fourfolds the second layer of the Hodge locus
+at the Fermat point is exactly $c_2(n,d)=8$, $26$, $61$ and $32$ respectively, attained by hypersurfaces containing a quadric.
+We also show that the obstructions $q_j$ attached to different coordinate pairs are independent, which for quartic fourfolds
+determines the second-order cone of every fake linear cycle: its codimension is $6+4k$, $k$ the number of fake factors.
 \end{abstract}
 \maketitle
 
@@ -83,7 +85,7 @@ degrees $d=4,6$ (for $d=3$ the number $c_2$ is not larger than $\ell$).
 Our main result bounds the Hodge loci of all fake linear cycles in the first cases.
 
 \begin{maintheorem}\label{thmB}
-Let $(n,d)\in\{(4,4),(4,6),(6,4)\}$ and let $\lambda$ be a Hodge class of $X_0$ which is a fake linear cycle, i.e.\ (up to
+Let $(n,d)\in\{(4,4),(6,4),(8,4),(4,6)\}$ and let $\lambda$ be a Hodge class of $X_0$ which is a fake linear cycle, i.e.\ (up to
 permutation of coordinates and the diagonal torus) its Carlson--Griffiths polynomial is
 \begin{equation}\label{eq:fake}
 P_\lambda=c_\lambda\prod_{j=0}^{n/2}\frac{x_{2j}^{d-1}-(c_jx_{2j+1})^{d-1}}{x_{2j}-c_jx_{2j+1}}
@@ -92,14 +94,15 @@ P_\lambda=c_\lambda\prod_{j=0}^{n/2}\frac{x_{2j}^{d-1}-(c_jx_{2j+1})^{d-1}}{x_{2
 with $c_\lambda,c_j\in\C^\times$ and $(c_0^d+1,\dots,c_{n/2}^d+1)\ne0$. Then every component of $(V_\lambda,F_0)$ has
 codimension at least $\ell(n,d)+e(n,d)$, where
 \[
-\begin{array}{c|ccc}
-(n,d)&(4,4)&(4,6)&(6,4)\\\hline
-\ell(n,d)&6&19&19\\
-\ell(n,d)+e(n,d)&8&32&27\\
-c_2(n,d)&8&32&26
+\begin{array}{c|cccc}
+(n,d)&(4,4)&(6,4)&(8,4)&(4,6)\\\hline
+\ell(n,d)&6&19&45&19\\
+\ell(n,d)+e(n,d)&8&27&61&32\\
+c_2(n,d)&8&26&61&32
 \end{array}
 \]
-For $(n,d)=(4,6)$ and exactly one $c_j^6\ne-1$ the bound improves to $37$.
+With exactly one fake factor the bound improves to $10$, $33$ and $37$ for $(4,4)$, $(6,4)$, $(4,6)$. For quartic fourfolds the
+second-order cone has codimension exactly $6+4k$, $k$ the number of fake factors (Corollary~\ref{cor:44}).
 \end{maintheorem}
 
 By \cite[Lemma~4.1]{DFV}, stated for $d\ge2+6/n$, every Hodge class with $r(\lambda)=\ell(n,d)$ has the form
@@ -107,19 +110,20 @@ By \cite[Lemma~4.1]{DFV}, stated for $d\ge2+6/n$, every Hodge class with $r(\lam
 \cite[Thm.~1.3 (8)]{Vil} this gives:
 
 \begin{maintheorem}\label{thmA}
-Let $(n,d)\in\{(4,4),(4,6),(6,4)\}$, i.e.\ quartic fourfolds, sextic fourfolds or quartic sixfolds, and let $\Sigma$ be a
+Let $(n,d)\in\{(4,4),(6,4),(8,4),(4,6)\}$, i.e.\ quartic fourfolds, sixfolds and eightfolds, or sextic fourfolds, and let $\Sigma$ be a
 component of the Hodge locus through the Fermat point, $\Sigma\subset(V_\lambda,F_0)$ with $\lambda_{\rm prim}\ne0$. Then
 either $\lambda_{\rm prim}$ is a rational multiple of the primitive class of a linear subspace $P\subset X_0$ and $\Sigma$ is
 the locus of hypersurfaces containing a deformation of $P$, of codimension $\ell(n,d)$, or
 \[
-\codim\Sigma\ \ge\ c_2(n,d)\in\{8,32,26\}.
+\codim\Sigma\ \ge\ c_2(n,d)\in\{8,26,61,32\}.
 \]
 The bound is attained by the locus of hypersurfaces containing a complete intersection of type $(1,\dots,1,2)$, which is a
 component of the Hodge locus through $X_0$ of codimension exactly $c_2(n,d)$.
 \end{maintheorem}
 
 In particular there is no component of codimension $7$ through the Fermat quartic fourfold, none of codimension
-$20,\dots,31$ through the Fermat sextic fourfold, and none of codimension $20,\dots,25$ through the Fermat quartic sixfold.
+$20,\dots,25$ through the Fermat quartic sixfold, none of codimension $46,\dots,60$ through the Fermat quartic eightfold, and
+none of codimension $20,\dots,31$ through the Fermat sextic fourfold.
 
 The proof of Theorem~\ref{thmB} rests on a structural observation (Proposition~\ref{prop:delta}). After rescaling the
 deformation parameters, the linear part $L$ of the period map of a class \eqref{eq:fake} does not depend on the $c_j$, and
@@ -131,17 +135,19 @@ once. For $(n,d)=(4,4)$ the elimination even runs over $\Q$.
 
 \begin{remark}
 The method is uniform in $(n,d)$; what limits it is the size of the elimination, since the slice dimension needed is
-$c_2(n,d)-\ell(n,d)$, which grows quickly (it is $43$ for sextic sixfolds). The case $(n,d)=(8,4)$ is discussed in
-Remark~\ref{rem:84}. For $d\gg n$, components of small codimension were described by Otwinowska \cite{Ot}.
+$c_2(n,d)-\ell(n,d)$, which grows quickly ($30$ for quartic tenfolds, $43$ for sextic sixfolds); see Remark~\ref{rem:84}. For $d\gg n$, components of small codimension were described by Otwinowska \cite{Ot}.
 \end{remark}
 
 \subsection*{Computations}
-All computations are exact. Scripts are in the public repository \url{https://github.com/chromealex/hodge}, directory
-\texttt{verification/top\_layers}:\\ \texttt{gap\_d6\_proof.py} (independent check of the tangent gap for $(4,6)$),
-\texttt{general/fake\_system.py} (the period system, exact over $\Q$), \texttt{general/fake\_cert\_p.py} and
-\texttt{general/fake\_cert.py} (certificates, \textsc{Singular}~4), \texttt{general/quadric\_locus.py} and
+All computations are exact (over $\Q$ or over $\F_p$ followed by a lifting argument). Scripts are in the public repository
+\url{https://github.com/chromealex/hodge}, directory \texttt{verification/top\_layers}: \texttt{gap\_d6\_proof.py} and
+\texttt{general/gap\_general.py} (the tangent gap, Proposition~\ref{prop:gap}), \texttt{general/fake\_system.py} (the period
+system, exact over $\Q$), \texttt{general/fake\_fast.py} (the same system built directly from the admissible exponents, over $\Q$
+or modulo $p$; cross-checked against \texttt{fake\_system.py} for $(4,4)$, $(6,4)$, $(4,6)$), \texttt{general/fake\_cert\_p.py},
+\texttt{general/fake\_cert.py} and \texttt{general/fake\_cert\_fast.py} (certificates, \textsc{Singular}~4),
+\texttt{general/indep\_exact\_44.py} (Proposition~\ref{prop:indep}), \texttt{general/quadric\_locus.py} and
 \texttt{certify\_components.py} (\S\ref{sec:list}). The certificate for $(4,6)$ was also reproduced with an independently
-written program.
+written program. The largest case, $(8,4)$, takes a few minutes on a laptop.
 
 \section{Set-up}\label{sec:setup}
 
@@ -165,7 +171,7 @@ Let $d\ge\max\{4,2+6/n\}$ and let $\lambda$ be a Hodge class of $X_0$ with $r(\l
 $r(\lambda)\ge c_2(n,d)$.
 \end{proposition}
 
-For $(n,d)\in\{(4,4),(4,6),(6,4)\}$ the statement holds for every non-zero $P\in R_\sigma$, by an elementary argument which we
+For $(n,d)\in\{(4,4),(6,4),(8,4),(4,6)\}$ the statement holds for every non-zero $P\in R_\sigma$, by an elementary argument which we
 include as an independent check. Let $h(k)=\dim R_kP$. The pairing $R_kP\times R_{\sigma-k}P\to R_{\rm top}$, $(aP,bP)\mapsto$ the top coefficient of $abP$, is perfect, so
 $h(k)=h(\sigma-k)$. The standard monomials $B$ of $\Ann(P)$ for a monomial order form an order ideal with $|B_k|=h(k)$; since
 $h(\sigma)=1$, $B_\sigma=\{x^\alpha\}$ and $r\ge|S_d(\alpha)|$, the number of monomials of degree $d$ (with exponents
@@ -173,14 +179,14 @@ $\le d-2$) dividing $x^\alpha$. If $\alpha$ is not of the form $(d-2)\sum_{i\in 
 $|S_d(\alpha)|\ge c_2$. Otherwise $|S_d(\alpha)|=\ell$, and if $r>\ell$ some standard monomial of degree $d$ involves a variable
 outside $I$, so $h(1)\ge n/2+2$, hence $h(\sigma-1)\ge n/2+2$, and a second standard monomial $x^{\alpha'}$ of degree
 $\sigma-1$ not dividing $x^\alpha$ exists; enumeration gives $|S_d(\alpha)\cup S_d(\alpha')|\ge c_2$. For $(4,6)$ the first
-case has $1731$ exponents (minimum $32$, attained by $(4,4,3,1,0,0)$) and the second $1683$ (minimum $32$). For $(4,4)$ and $(6,4)$ the
-minima in both cases are $8,8$ and $26,26$.
+case has $1731$ exponents (minimum $32$, attained by $(4,4,3,1,0,0)$) and the second $1683$ (minimum $32$). For $(4,4)$, $(6,4)$ and $(8,4)$ the
+minima in both cases are $8,8$, $26,26$ and $61,61$ (\texttt{gap\_general.py}).
 
 \section{Fake linear cycles}\label{sec:fake}
 
 \subsection{Coordinates and period equations}
 Let $M$ be the set of monomials of degree $d$ with all exponents $\le d-2$; they span a complement of $J^{F_0}_d$ in $S_d$
-($|M|=90,426,266$ for $(n,d)=(4,4),(4,6),(6,4)$). Since $V_\lambda$ is invariant under $\mathrm{GL}_{N+1}$ near the identity and
+($|M|=90,266,615,426$ for $(n,d)=(4,4),(6,4),(8,4),(4,6)$). Since $V_\lambda$ is invariant under $\mathrm{GL}_{N+1}$ near the identity and
 $\mathrm{GL}_{N+1}\times\C^M\to S_d$ is a submersion at $(1,0)$, codimensions may be computed in the slice
 $F_t=F_0-\sum_{m\in M}t_mx^m$. Let $\mathcal B$ be the set of pairs $(k,\beta)$, $1\le k\le n/2$, $x^\beta$ a monomial of degree
 $dk-n-2$ with exponents $\le d-2$; the residues of $x^\beta\Omega/F_t^k$ span $F^{n/2+1}H^n(X_{F_t})$. Hence near $t=0$
@@ -246,7 +252,7 @@ with $\gamma_j=c_j^d$, times a rational number
 independent of $c$. So after rescaling, $L$ and $Q$ have entries in $\Q[\gamma_0,\dots,\gamma_{n/2}]$.
 
 \begin{proposition}\label{prop:delta}
-For $(n,d)\in\{(4,4),(4,6),(6,4)\}$, after the rescaling:
+For every even $n$ and every $d$, after the rescaling:
 \begin{enumerate}
 \item $L$ has rational entries independent of $\gamma$, and $\operatorname{rank}L=\ell(n,d)$;
 \item $Q=Q_0+\sum_j\gamma_jQ_{j+1}$ with rational $Q_i$ independent of $\gamma$;
@@ -260,16 +266,55 @@ $[\delta]\in\PP^{n/2}$.
 \end{proposition}
 
 \begin{proof}
-(1), (2): exact computation over $\Q$ (\texttt{fake\_system.py}); only the exponents $0$ and $e_j$ of $\gamma$ occur. (3): at
+(1), (2). Let $g=\beta+m$ (for $L$) or $g=\beta+m+m'$ (for $Q$), of pole order $K=k+1$ resp.\ $K=k+2$, and let $a,u$ be as
+in Lemma~\ref{lem:fermat}. A non-zero entry needs $e=(d-1)-a$ to be an exponent of $P_\lambda$, i.e.\
+$a_{2j}+a_{2j+1}=d$ for all $j$, so $\sum_ia_i=(n/2+1)d$ and $|u|=K-(n/2+1)$. For $L$ we have $K\le n/2+1$, hence $u=0$ and
+the $\gamma$-exponent $u_{2j+1}$ vanishes; for $Q$, $K\le n/2+2$, hence $|u|\le1$ and the exponent is $0$ or $e_j$. The rational
+factors are those of Lemma~\ref{lem:fermat}. Since $L$ does not depend on $\gamma$, its rank equals its rank at
+$\gamma=(-1,\dots,-1)$, where $\lambda$ is the class of a linear subspace and $V_\lambda$ is smooth of codimension
+$\ell(n,d)$ with tangent space $\ker L$. These statements were also checked by exact computation (\texttt{fake\_system.py},
+\texttt{fake\_fast.py}). (3): at
 $\gamma=(-1,\dots,-1)$ the class is a linear cycle, $V_\lambda$ is smooth at $F_0$ with tangent space $\ker L$, so by
 Lemma~\ref{lem:cone} applied to arcs through every tangent vector $\pi(Q_0-\sum_jQ_{j+1})$ vanishes on $\ker L$ (this is also
 checked by the scripts). Subtracting gives (3).
 \end{proof}
 
+The permutations of the coordinate pairs and the swaps $x_{2j}\leftrightarrow x_{2j+1}$ act on everything, so the $q_j$
+are conjugate to each other. In all computed cases they are moreover \emph{independent}:
+
+\begin{proposition}\label{prop:indep}
+Let $I_j=q_j(\Sym^2\ker L)\subset\operatorname{coker}L$. For $(n,d)=(4,4)$ one has $\dim I_j=4$ and
+$I_0+I_1+I_2$ is a direct sum (over $\Q$). For $(n,d)=(6,4)$ the same holds modulo $32003$ with $\dim I_j=26$.
+Consequently, for $(4,4)$,
+\[
+C_2(\lambda)=\bigcap_{j:\ c_j^d\ne-1}\{v\in\ker L:\ q_j(v)=0\}
+\]
+depends only on the set of fake factors of $\lambda$ and is cut out by $4k$ linearly independent quadrics, $k$ the number of
+indices with $c_j^d\ne-1$.
+\end{proposition}
+
+\begin{proof}
+Exact ranks over $\Q$ of the matrices of $q_j$ and of $(q_0,q_1,q_2)$ on $\Sym^2\ker L$ are $4,4,4$ and $12$
+(\texttt{indep\_exact\_44.py}); for $(6,4)$ the ranks modulo $32003$ are $26$ and $104$ (\texttt{fake\_cert\_fast.py} with
+$E=\ker L$). If $\sum_j\delta_jq_j(v)=0$ then each $\delta_jq_j(v)=0$ by independence.
+\end{proof}
+
+\begin{corollary}\label{cor:44}
+For a fake linear cycle $\lambda$ on the Fermat quartic fourfold with $k\in\{1,2,3\}$ fake factors,
+$\codim C_2(\lambda)=\ell(4,4)+4k=6+4k$; in particular every component of $(V_\lambda,F_0)$ has codimension at least
+$10,14,18$ for $k=1,2,3$.
+\end{corollary}
+
+\begin{proof}
+$C_2$ is cut out in $\ker L$ by $4k$ quadrics, so each of its components has codimension at most $4k$ (Krull); slices
+$E\subset\ker L$ of dimension $4k$ with $E\cap C_2=\{0\}$ exist (computed for the supports $\{0\}$, $\{0,1\}$, $\{0,1,2\}$,
+which suffices by Proposition~\ref{prop:indep} and the symmetry), so the codimension is at least $4k$.
+\end{proof}
+
 \subsection{The certificate}
 
 \begin{theorem}\label{thm:cert}
-For $(n,d,e)=(4,4,2),(4,6,13),(6,4,8)$ there is an explicit $e$-dimensional subspace $E\subset\ker L$, spanned by integer
+For $(n,d,e)=(4,4,2),(6,4,8),(8,4,16),(4,6,13)$ there is an explicit $e$-dimensional subspace $E\subset\ker L$, spanned by integer
 vectors, with $E\cap C_2(\delta)=\{0\}$ for every $\delta\in\PP^{n/2}(\C)$. For $(n,d)=(4,6)$ and $\delta=(1,0,0)$ there is
 such a subspace with $e=18$.
 \end{theorem}
@@ -281,23 +326,39 @@ condition $\sum_j\delta_jYQ_{j+1}(y)=0$ is a system of bihomogeneous forms of bi
 rational coefficients, defining $\mathcal Z\subset\PP^{n/2}\times\PP(E)$. In each standard affine chart
 $\delta=(0,\dots,0,1,s_{k+1},\dots,s_{n/2})$ we saturate with respect to $(y)$ and eliminate $y$ (\textsc{Singular},
 \texttt{elim.lib}); in all charts the result is the unit ideal, so $\mathcal Z=\emptyset$. For $(4,4)$ this is done over $\Q$.
-For $(4,6)$ and $(6,4)$ it is done over $\F_{32003}$; the ranks of $L$, of the kernel bases and of $E$ are unchanged modulo
+For the other cases it is done over $\F_{32003}$; the ranks of $L$, of the kernel bases and of $E$ are unchanged modulo
 $32003$, so the reduction of $\mathcal Z$ is the fibre over $32003$ of the closure of $\mathcal Z$ in
 $\PP^{n/2}\times\PP(E)$ over $\Z_{(32003)}$, and a $\overline\Q$-point of $\mathcal Z$ would reduce to a point of
 $\mathcal Z_{\overline\F_{32003}}=\emptyset$ by properness. As a control, replacing one vector of $E$ by a direction tangent to
 the join family $\sum_jf_j(x_{2j},x_{2j+1})$, along which every class \eqref{eq:fake} remains Hodge, the same pipeline returns
 the zero ideal. For $\delta=(1,0,0)$ the ideal on an $18$-dimensional slice has Krull dimension $0$.
+For $(8,4)$ the period system has $615$ parameters and $2905$ equations; we build $L$, $Q$ directly modulo $p$ from the
+admissible exponents (\texttt{fake\_fast.py}), and instead of the left kernel of $L$ use the projection
+$w\mapsto w-C\,C_R^{-1}w_R$ onto a complement of $\operatorname{im}L$ (\texttt{fake\_cert\_fast.py}); since
+$\operatorname{rank}L=\ell$ over $\Q$ (Proposition~\ref{prop:delta}(1)) and modulo $p$, the kernels modulo $p$ are reductions
+of saturated integral kernels, and the lifting argument applies. All five charts give the unit ideal (a few seconds each).
 \end{proof}
 
 \subsection{Proof of Theorem~\ref{thmB}}
 Let $\Sigma$ be a component of $(V_\lambda,F_0)$ in the slice $\C^M$. By Lemmas~\ref{lem:cone}, \ref{lem:slice} and
 Theorem~\ref{thm:cert}, $\dim\Sigma\le\dim C_2(\lambda)\le\dim\ker L-e$, so $\codim\Sigma\ge\operatorname{rank}L+e=\ell(n,d)+e$.
-For $(4,6)$ with one fake factor, after permuting the coordinate pairs $\delta=(1,0,0)$ and $\codim\Sigma\ge19+18=37$. \qed
+With exactly one fake factor, after permuting the coordinate pairs, $\delta=(1,0,0,\dots)$ and $C_2(\lambda)=\{v\in\ker L:q_0(v)=0\}$.
+A slice $E$ of dimension $4$, $14$, $18$ with $E\cap\{q_0=0\}=\{0\}$ exists for $(4,4)$, $(6,4)$, $(4,6)$ (Corollary~\ref{cor:44},
+resp.\ Krull dimension $0$ of the ideal of $q_0|_E$ modulo $32003$, lifted as in Theorem~\ref{thm:cert}), so
+$\codim\Sigma\ge6+4=10$, $19+14=33$, $19+18=37$. The statement for $(4,4)$ with $k$ fake factors is Corollary~\ref{cor:44}. \qed
+
+\begin{remark}[independence on the slice]\label{rem:indep}
+In all certificates the restrictions $q_j|_E$ have independent images (the chart-$0$ system has rank $\sum_j\operatorname{rank}q_j|_E$,
+e.g.\ $5\cdot96$ for $(8,4)$). Then $E\cap C_2(\delta)\subset E\cap\{q_j=0\}$ for every $j$ with $\delta_j\ne0$, so it suffices to show
+$E\cap\{q_j=0\}=\{0\}$ for each $j$ separately, a computation without parameters. For $(8,4)$ this gives the same conclusion as the
+charts.
+\end{remark}
 
 \begin{remark}\label{rem:84}
 For particular fake classes on the sextic fourfold with three fake factors a slice of dimension $20$ is still transversal
-(codimension $\ge39$). We have not determined the exact reduced codimension of any fake Hodge locus. For quartic eightfolds
-$(n,d)=(8,4)$ one has $\ell=45$, $c_2=61$, so a $16$-dimensional slice over $\PP^4$ would be needed; the period system has $615$ deformation parameters and we have not run this case.
+(codimension $\ge39$). Apart from Corollary~\ref{cor:44} we have not determined the exact codimension of the second-order cone,
+and for no fake class the reduced codimension of its Hodge locus. For quartic tenfolds $(10,4)$ one has $\ell=90$, $c_2=120$,
+$1221$ parameters and $29536$ equations; see \S\ref{sec:open9}.
 \end{remark}
 
 \section{Proof of Theorem~\ref{thmA}}\label{sec:proofA}
@@ -314,7 +375,7 @@ with $\eta^d=\eta'^d=-1$, $\eta\ne\eta'$, a degenerate quadric (two linear space
 $F_0=\sum A_iB_i$ with $A$ the equations of $Z_0$. The locus $N$ of $F=\sum A_i'B_i'$ (hypersurfaces containing a complete
 intersection of type $(1,\dots,1,2)$) is irreducible, contains $F_0$, and lies in $V_{\lambda}$ for $\lambda=[Z_0]$, whose primitive
 part is not a multiple of a linear class. The image $V=(A,B)_d+J^{F_0}_d$ of the differential of $(A',B')\mapsto\sum A_i'B_i'$
-at $(A,B)$ has codimension $8$, $32$, $26$ in $S_d$ (computed modulo $10009$, \texttt{quadric\_locus.py}; the rank can only
+at $(A,B)$ has codimension $8$, $26$, $61$, $32$ in $S_d$ (computed modulo $10009$, resp.\ $32009$ for $(8,4)$, \texttt{quadric\_locus.py}; the rank can only
 drop modulo $p$), so $\codim N\le c_2(n,d)$. The component of $V_\lambda$ containing $N$ has codimension $\ge c_2$ by the first
 part, hence equals $N$ near $F_0$ and has codimension exactly $c_2(n,d)$. \qed
 
@@ -360,6 +421,24 @@ For complete intersections smoothness is a case of Kloosterman's results \cite{K
 \cite{Kl-lin,Kl-cod1}. By Otwinowska--Saito \cite[Thm.~0.4, Cor.~0.5]{OS} the very general member of each locus in the table
 satisfies the Hodge conjecture. A census of all classes $[P_1]+s[P_2]$, $s\in\{1,-1,2\}$, over the $3240$ planes of $X_0$ gives
 $r\in\{32,33,38\}$ only.
+
+\section{Open problems}\label{sec:open9}
+
+\begin{enumerate}
+\item \emph{Quartic tenfolds.} For $(n,d)=(10,4)$ one has $\ell=90$, $e=30$, $c_2=120$, a slice in $1221$ parameters and
+$29536$ equations. $\operatorname{rank}L=90$ modulo $32003$, and on a random integral slice $E$ of dimension $30$ the six systems
+$q_j|_E$ again have independent images ($1602=6\cdot267$). By Remark~\ref{rem:indep} the second layer $c_2(10,4)=120$ would follow
+from the six parameter-free tests $E\cap\{q_j=0\}=\{0\}$; these Gr\"obner computations in $30$ variables were not completed within
+our computing budget.
+\item \emph{Sextic sixfolds.} For $(6,6)$, $e=c_2-\ell=43$ and the systems are much larger; we expect the same structure.
+\item \emph{Exact cones.} Is $\{q_j=0\}\subset\ker L$ always a complete intersection of codimension $\operatorname{rank}q_j$, as for
+$(4,4)$? This would give $\codim C_2(\lambda)=\ell+k\cdot\operatorname{rank}q_0$ in general ($6+4k$, and $19+26k$ for $(6,4)$ if the
+quadrics are independent on $\ker L$).
+\item \emph{Reduced Hodge loci.} The second-order cone only bounds $V_\lambda$ from above. The join family
+$\sum_jf_j(x_{2j},x_{2j+1})$ lies in every $V_\lambda$ for $\lambda$ as in \eqref{eq:fake}; its codimension in $S_d$ is much larger than $c_2$, so it gives no
+useful upper bound, and we do not know the codimension of the reduced Hodge locus of a single fake linear cycle.
+\item \emph{Cubics.} For $d=3$ fake linear cycles exist as well, but $c_2\le\ell$ and the second layer must be defined differently.
+\end{enumerate}
 
 \section*{Acknowledgements and use of AI tools}
 The computations, the literature search and a first draft of the arguments were produced with the AI assistant Claude
