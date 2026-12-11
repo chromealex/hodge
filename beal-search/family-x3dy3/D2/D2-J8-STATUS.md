@@ -40,3 +40,20 @@ L degree 33, Cl(L)=1 (GRH), Cl_S(L)=1. 2-adic local image sampled: 14 of 15 (rat
 sampled space is isotropic for the Hilbert pairing; S-perp gives a safe superset. 2 <= dim Sel^(2)(J/E) <= 3.
 So rank J(E) is probably 2 (parity) and the second generator is unknown (no small points on C(E), none on T with
 height <= 60 besides (2,1,2)).
+
+## UPDATE (later, 12-11): j=8 CLOSED (conditional on GRH for L and Cl(F0)[11] certificate)
+1. 11|B forces j=0 for D=2 (AR66 §2 argument: L_quad(eps) = (3,10), omega-coordinate 10 != 0), so for j=8 the
+   Frey curve is good at 11 and the l=11 trace argument applies.
+2. 2-adic profiles (descent2/runD2exh.py, log run-D2-j8exh.log): Sel^(2)(J/E) is contained in the 3-dim kernel
+   computed with the safe 2-adic superset S-perp (Hilbert pairing; sampled 14-dim image is isotropic) and the real
+   sign condition. Its 8 elements have 8 distinct 2-adic profiles. Exhaustive check: every t with v2(t)=0
+   (t mod 2^11, stable under t -> t+3*2^11) and every t=u/2^k, k=1..16 (u odd mod 2^9, stable) has a 2-adic profile
+   outside these 8 => NO rational point of T_(2,8) has v2(t) <= 0. (k >= 2 is uniform: v_pi(w/kappa - 1) >= 1+3k >= 7,
+   while the x-theta class is constant for relative perturbations of v_pi >= 6, since v_P(x)=66 > v_P(theta)=60.)
+   Sampling: the only Sel element whose 2- and 3-profiles are realised by rational t is P's class (v2(t) >= 1).
+3. Charts: B is odd for D=2 (coprimality), hence A odd. Chart s=1 has t=-A/Z, v2(t)<=0 => EMPTY.
+   Chart s=2 has t=-2Z/A: disc t≡63 mod 121 killed by a_11 (j=8 survivors at N=432 have a_11=±4, allowed {2,9});
+   disc t≡119: only P (11-adic functional). P has Z=A=±1, B^11=3: not a solution.
+=> A^3+B^11=2^s Z^3 has no primitive nonzero solution with unit class j=8.
+Conditional on: GRH for the degree-33 field L (class group, S-units; or a D3-2 runQ-type argument),
+Cl(F0)[11]=0 (GRH, cert running), Frey levels (sampled Tate), retained AR lemmas. Not reviewed.
