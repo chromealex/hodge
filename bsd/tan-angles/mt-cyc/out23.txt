@@ -1,0 +1,19 @@
+47 #E=48 h=[2, 9, 7] det=10 M2=3 ratio M2/(#E*det)=22
+139 #E=140 h=[0, 6, 3] det=14 M2=18 ratio M2/(#E*det)=22
+277 #E=296 h=[22, 4, 21] det=5 M2=15 ratio M2/(#E*det)=22
+461 #E=500 h=[21, 14, 14] det=22 M2=17 ratio M2/(#E*det)=22
+599 #E=600 h=[5, 16, 18] det=12 M2=22 ratio M2/(#E*det)=22
+691 #E=692 h=[12, 4, 11] det=6 M2=11 ratio M2/(#E*det)=22
+829 #E=884 h=[4, 16, 8] det=20 M2=7 ratio M2/(#E*det)=22
+967 #E=968 h=[2, 17, 7] det=15 M2=16 ratio M2/(#E*det)=22
+1013 #E=968 h=[11, 8, 7] det=1 M2=21 ratio M2/(#E*det)=22
+1151 #E=1152 h=[1, 19, 16] det=14 M2=18 ratio M2/(#E*det)=22
+1289 #E=1220 h=[21, 14, 2] det=18 M2=5 ratio M2/(#E*det)=22
+1381 #E=1412 h=[15, 17, 18] det=19 M2=13 ratio M2/(#E*det)=22
+1427 #E=1428 h=[14, 19, 13] det=20 M2=6 ratio M2/(#E*det)=22
+1657 #E=1696 h=[18, 14, 19] det=11 M2=20 ratio M2/(#E*det)=22
+1933 #E=1960 h=[3, 13, 21] det=16 M2=12 ratio M2/(#E*det)=22
+1979 #E=1980 h=[7, 5, 7] det=0 M2=0
+2347 #E=2348 h=[0, 3, 8] det=21 M2=4 ratio M2/(#E*det)=22
+2393 #E=2320 h=[2, 0, 13] det=17 M2=5 ratio M2/(#E*det)=22
+2531 #E=2532 h=[4, 7, 16] det=18 M2=10 ratio M2/(#E*det)=22

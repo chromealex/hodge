@@ -1,0 +1,39 @@
+23 #E=24 h=[7, 8, 9] det=1 M2=9 ratio M2/(#E*det)=10
+67 #E=68 h=[4, 8, 8] det=2 M2=7 ratio M2/(#E*det)=10
+89 #E=80 h=[2, 6, 9] det=3 M2=2 ratio M2/(#E*det)=10
+199 #E=200 h=[4, 5, 7] det=10 M2=2 ratio M2/(#E*det)=10
+331 #E=332 h=[2, 5, 6] det=6 M2=10 ratio M2/(#E*det)=10
+353 #E=320 h=[2, 6, 4] det=10 M2=1 ratio M2/(#E*det)=10
+397 #E=360 h=[5, 5, 0] det=0 M2=0
+419 #E=420 h=[8, 9, 7] det=1 M2=9 ratio M2/(#E*det)=10
+463 #E=464 h=[10, 0, 6] det=6 M2=10 ratio M2/(#E*det)=10
+617 #E=580 h=[9, 6, 7] det=9 M2=5 ratio M2/(#E*det)=10
+661 #E=612 h=[10, 8, 0] det=7 M2=6 ratio M2/(#E*det)=10
+683 #E=684 h=[4, 6, 3] det=3 M2=5 ratio M2/(#E*det)=10
+727 #E=728 h=[1, 1, 0] det=0 M2=0
+859 #E=860 h=[4, 2, 9] det=1 M2=9 ratio M2/(#E*det)=10
+881 #E=932 h=[0, 10, 9] det=10 M2=8 ratio M2/(#E*det)=10
+947 #E=948 h=[8, 4, 5] det=2 M2=7 ratio M2/(#E*det)=10
+991 #E=992 h=[0, 3, 8] det=8 M2=6 ratio M2/(#E*det)=10
+1123 #E=1124 h=[9, 3, 3] det=5 M2=1 ratio M2/(#E*det)=10
+1277 #E=1300 h=[5, 5, 6] det=7 M2=8 ratio M2/(#E*det)=10
+1321 #E=1332 h=[2, 8, 4] det=6 M2=5 ratio M2/(#E*det)=10
+1409 #E=1360 h=[10, 2, 0] det=2 M2=8 ratio M2/(#E*det)=10
+1453 #E=1460 h=[2, 0, 5] det=2 M2=6 ratio M2/(#E*det)=10
+1607 #E=1608 h=[4, 8, 9] det=9 M2=4 ratio M2/(#E*det)=10
+1783 #E=1784 h=[5, 10, 7] det=4 M2=3 ratio M2/(#E*det)=10
+1871 #E=1872 h=[7, 7, 4] det=8 M2=6 ratio M2/(#E*det)=10
+2003 #E=2004 h=[8, 2, 7] det=0 M2=0
+2069 #E=2120 h=[7, 0, 9] det=7 M2=10 ratio M2/(#E*det)=10
+2113 #E=2180 h=[4, 10, 4] det=5 M2=1 ratio M2/(#E*det)=10
+2179 #E=2180 h=[5, 10, 5] det=1 M2=9 ratio M2/(#E*det)=10
+2267 #E=2268 h=[4, 9, 6] det=7 M2=8 ratio M2/(#E*det)=10
+2311 #E=2312 h=[6, 10, 8] det=0 M2=0
+2399 #E=2400 h=[5, 5, 0] det=0 M2=0
+2531 #E=2532 h=[1, 9, 2] det=5 M2=1 ratio M2/(#E*det)=10
+2663 #E=2664 h=[0, 10, 7] det=2 M2=7 ratio M2/(#E*det)=10
+2707 #E=2708 h=[7, 8, 1] det=6 M2=10 ratio M2/(#E*det)=10
+2729 #E=2720 h=[6, 2, 4] det=10 M2=3 ratio M2/(#E*det)=10
+2861 #E=2824 h=[9, 10, 8] det=8 M2=2 ratio M2/(#E*det)=10
+2927 #E=2928 h=[2, 10, 5] det=9 M2=4 ratio M2/(#E*det)=10
+2971 #E=2972 h=[7, 4, 2] det=9 M2=4 ratio M2/(#E*det)=10

@@ -1,0 +1,93 @@
+11 reduces to O, skip
+31 reduces to O, skip
+41 #E=52 h=[2, 3, 2] det=0 M2=0
+61 #E=72 h=[4, 3, 3] det=2 M2=1 ratio M2/(#E*det)=4
+71 #E=72 h=[0, 4, 3] det=4 M2=2 ratio M2/(#E*det)=4
+131 #E=132 h=[1, 3, 2] det=3 M2=4 ratio M2/(#E*det)=4
+151 #E=152 h=[3, 3, 2] det=0 M2=0
+191 #E=192 h=[3, 1, 3] det=1 M2=3 ratio M2/(#E*det)=4
+211 #E=212 h=[3, 4, 4] det=4 M2=2 ratio M2/(#E*det)=4
+241 #E=212 h=[1, 2, 0] det=4 M2=2 ratio M2/(#E*det)=4
+251 #E=252 h=[2, 1, 2] det=2 M2=1 ratio M2/(#E*det)=4
+271 #E=272 h=[1, 4, 0] det=1 M2=3 ratio M2/(#E*det)=4
+281 #E=272 h=[4, 0, 0] det=4 M2=2 ratio M2/(#E*det)=4
+311 #E=312 h=[1, 0, 0] det=4 M2=2 ratio M2/(#E*det)=4
+331 #E=332 h=[4, 1, 1] det=0 M2=0
+401 #E=404 h=[1, 3, 3] det=1 M2=1 ratio M2/(#E*det)=4
+421 #E=452 h=[0, 2, 0] det=1 M2=3 ratio M2/(#E*det)=4
+431 #E=432 h=[4, 0, 2] det=1 M2=3 ratio M2/(#E*det)=4
+491 #E=492 h=[3, 2, 3] det=0 M2=0
+541 #E=584 h=[2, 1, 0] det=4 M2=4 ratio M2/(#E*det)=4
+571 #E=572 h=[0, 3, 0] det=1 M2=3 ratio M2/(#E*det)=4
+601 #E=612 h=[3, 4, 3] det=2 M2=1 ratio M2/(#E*det)=4
+631 #E=632 h=[3, 3, 0] det=0 M2=0
+641 #E=692 h=[1, 2, 3] det=3 M2=4 ratio M2/(#E*det)=4
+661 #E=612 h=[4, 3, 1] det=2 M2=1 ratio M2/(#E*det)=4
+691 #E=692 h=[3, 1, 4] det=2 M2=1 ratio M2/(#E*det)=4
+701 #E=692 h=[3, 4, 0] det=4 M2=2 ratio M2/(#E*det)=4
+751 #E=752 h=[2, 2, 1] det=2 M2=1 ratio M2/(#E*det)=4
+811 #E=812 h=[4, 2, 2] det=1 M2=3 ratio M2/(#E*det)=4
+821 #E=872 h=[0, 3, 2] det=4 M2=2 ratio M2/(#E*det)=4
+881 #E=932 h=[4, 2, 0] det=1 M2=3 ratio M2/(#E*det)=4
+911 #E=912 h=[0, 1, 0] det=4 M2=2 ratio M2/(#E*det)=4
+971 #E=972 h=[4, 1, 1] det=0 M2=0
+991 #E=992 h=[4, 2, 2] det=1 M2=3 ratio M2/(#E*det)=4
+1021 #E=1044 h=[3, 1, 4] det=2 M2=2 ratio M2/(#E*det)=4
+1031 #E=1032 h=[1, 4, 3] det=2 M2=1 ratio M2/(#E*det)=4
+1051 #E=1052 h=[2, 0, 2] det=0 M2=0
+1091 #E=1092 h=[2, 3, 2] det=0 M2=0
+1151 #E=1152 h=[2, 0, 2] det=0 M2=0
+1171 #E=1172 h=[3, 1, 4] det=2 M2=1 ratio M2/(#E*det)=4
+1181 #E=1172 h=[4, 1, 3] det=2 M2=1 ratio M2/(#E*det)=4
+1201 #E=1252 h=[4, 2, 4] det=3 M2=4 ratio M2/(#E*det)=4
+1231 #E=1232 h=[3, 0, 1] det=1 M2=3 ratio M2/(#E*det)=4
+1291 #E=1292 h=[1, 1, 2] det=4 M2=2 ratio M2/(#E*det)=4
+1301 #E=1252 h=[3, 2, 2] det=0 M2=0
+1321 #E=1332 h=[1, 3, 2] det=3 M2=4 ratio M2/(#E*det)=4
+1361 #E=1424 h=[1, 2, 2] det=2 M2=2 ratio M2/(#E*det)=4
+1381 #E=1412 h=[4, 4, 3] det=4 M2=2 ratio M2/(#E*det)=4
+1451 #E=1452 h=[3, 1, 0] det=1 M2=3 ratio M2/(#E*det)=4
+1471 #E=1472 h=[0, 4, 4] det=0 M2=0
+1481 #E=1552 h=[0, 4, 2] det=1 M2=3 ratio M2/(#E*det)=4
+1511 #E=1512 h=[0, 2, 2] det=0 M2=0
+1531 #E=1532 h=[3, 4, 3] det=2 M2=1 ratio M2/(#E*det)=4
+1571 #E=1572 h=[2, 2, 0] det=0 M2=0
+1601 #E=1604 h=[3, 0, 1] det=1 M2=1 ratio M2/(#E*det)=4
+1621 #E=1544 h=[0, 1, 3] det=1 M2=1 ratio M2/(#E*det)=4
+1721 #E=1744 h=[1, 2, 3] det=3 M2=3 ratio M2/(#E*det)=4
+1801 #E=1872 h=[3, 1, 1] det=3 M2=4 ratio M2/(#E*det)=4
+1811 #E=1812 h=[3, 0, 2] det=4 M2=2 ratio M2/(#E*det)=4
+1831 #E=1832 h=[4, 0, 2] det=1 M2=3 ratio M2/(#E*det)=4
+1861 #E=1924 h=[0, 3, 1] det=1 M2=1 ratio M2/(#E*det)=4
+1871 #E=1872 h=[3, 4, 2] det=3 M2=4 ratio M2/(#E*det)=4
+1901 #E=1832 h=[2, 4, 1] det=2 M2=1 ratio M2/(#E*det)=4
+1931 #E=1932 h=[1, 4, 3] det=2 M2=1 ratio M2/(#E*det)=4
+1951 #E=1952 h=[1, 0, 1] det=0 M2=0
+2011 #E=2012 h=[2, 1, 4] det=2 M2=1 ratio M2/(#E*det)=4
+2081 #E=2164 h=[3, 3, 1] det=1 M2=1 ratio M2/(#E*det)=4
+2111 #E=2112 h=[3, 1, 3] det=1 M2=3 ratio M2/(#E*det)=4
+2131 #E=2132 h=[2, 4, 1] det=2 M2=1 ratio M2/(#E*det)=4
+2141 #E=2132 h=[4, 0, 2] det=1 M2=3 ratio M2/(#E*det)=4
+2161 #E=2192 h=[0, 3, 3] det=0 M2=0
+2221 #E=2312 h=[1, 0, 0] det=4 M2=2 ratio M2/(#E*det)=4
+2251 #E=2252 h=[3, 2, 4] det=3 M2=4 ratio M2/(#E*det)=4
+2281 #E=2372 h=[0, 4, 0] det=4 M2=2 ratio M2/(#E*det)=4
+2311 #E=2312 h=[0, 3, 4] det=4 M2=2 ratio M2/(#E*det)=4
+2341 #E=2312 h=[2, 1, 0] det=4 M2=2 ratio M2/(#E*det)=4
+2351 #E=2352 h=[1, 3, 3] det=1 M2=3 ratio M2/(#E*det)=4
+2371 #E=2372 h=[0, 4, 4] det=0 M2=0
+2381 #E=2452 h=[0, 1, 3] det=1 M2=3 ratio M2/(#E*det)=4
+2411 #E=2412 h=[4, 4, 4] det=3 M2=4 ratio M2/(#E*det)=4
+2521 #E=2452 h=[1, 3, 3] det=1 M2=3 ratio M2/(#E*det)=4
+2531 #E=2532 h=[1, 1, 2] det=4 M2=2 ratio M2/(#E*det)=4
+2551 #E=2552 h=[4, 1, 4] det=0 M2=0
+2591 #E=2592 h=[4, 2, 3] det=3 M2=4 ratio M2/(#E*det)=4
+2671 #E=2672 h=[1, 0, 1] det=0 M2=0
+2711 #E=2712 h=[0, 4, 4] det=0 M2=0
+2731 #E=2732 h=[0, 0, 2] det=1 M2=3 ratio M2/(#E*det)=4
+2741 #E=2692 h=[4, 3, 2] det=3 M2=4 ratio M2/(#E*det)=4
+2791 #E=2792 h=[4, 1, 1] det=0 M2=0
+2801 #E=2704 h=[3, 0, 2] det=4 M2=4 ratio M2/(#E*det)=4
+2851 #E=2852 h=[2, 1, 2] det=2 M2=1 ratio M2/(#E*det)=4
+2861 #E=2824 h=[3, 2, 4] det=3 M2=3 ratio M2/(#E*det)=4
+2971 #E=2972 h=[2, 0, 3] det=4 M2=2 ratio M2/(#E*det)=4
