@@ -23,3 +23,18 @@
 3. Evaluate that integral by unfolding into L(f,2)·L(f^σ,2) (product, because the integrand is a product of two weight-3/2-ish pieces
    that are theta-lifts over the inner-twist field), and match the constants with Matuzas' exact modular identities.
 Risk: step 2 may need a non-congruence or a two-variable parametrisation. Fallback: prove only the weaker D_odd = LTY (44) via a determinant argument.
+
+## Progress 2026-12-11 evening
+- F2(x) = ∫K0² cos(xt)dt = π K(k)/√(x²+4), k = x/√(x²+4) (checked numerically).
+- F3(x) = ∫K0³ cos(xt)dt satisfies EXACTLY (residual 1e-57 at x=1,3):
+  (x²+1)(x²+9)F''' + 6x(x²+5)F'' + (7x²+12)F' + xF = 0.
+  This is the symmetric square (sympy check) of L2: y'' + 2x(x²+5)/((x²+1)(x²+9)) y' + (x²+2)/(4(x²+1)(x²+9)) y = 0.
+  With u = 1/x² and Y = u^{1/4}Z: MUM at u=0 (x=∞), singular u = −1, −1/9. So t = −u is a Γ0(6)/sunrise-type Hauptmodul
+  (singularities t = 0, 1/9, 1, ∞), but the Z-operator differs from Zagier's #C by an algebraic twist. The fit with Zagier's a_n failed.
+- Obstruction for the K0²·K0³ split: F2 lives on the level-4 cover k² = 1/(1+4u), ramified at t = 1/4, which is not a cusp of Γ0(6).
+  So the Parseval integral lives on a non-modular fibre product. The K0·K0⁴ split: no low-degree ODE for the cosine transform of K0⁴ was found (the first fit was spurious, residual ≠ 0).
+- Literature (subagent): no even-moment (dt) Bessel ↔ L-value identity is proved anywhere; the odd level-15 case works only because f_{3,15} is CM
+  (Chowla–Selberg at the disc −15 point). Our f is NOT CM, so Zhou's route does not transfer. GitHub issue trureturing #21195 (target LTY (44)) has no proof.
+- New idea: the product L(f,2)L(f^σ,2) together with the inner twist f^σ = f⊗χ_{−3} points to an Asai / Hilbert-modular (Q(√5)) or Bianchi (Q(√−3))
+  origin of the period. Next: identify a Hilbert modular form F over Q(√5) (or Q(√−3)) with Asai/base-change relation to f, and look for a
+  Hilbert-modular parametrisation of the 5-Bessel twisted family.
