@@ -1,0 +1,10 @@
+read("setup.gp");
+pl=place(2,[1,-2,1],1); X=pl[1]; b=pl[2];
+bl=lift(b); bmod=Mod(Mod(truncate(polcoef(bl,0,w))+truncate(polcoef(bl,1,w))*w,11),w^2+w+1);
+U0=teichK(lift(lift(bmod^11)),2);
+print(U0); print(Y02=(U0^11/b-1)/3);
+H1=Mod(1,Phi); u=H1*Y02/lam^10; print(polcoef(lift(u),0,y));
+sq=sqrtH(u,H1*Mod(3+2*w+O(11^NP),Kpol)); Y0=lam^5*sq;
+UQ=H1*U0; Px=(UQ-x)^11-b; xm=Mod(x,Px);
+ix=1/xm; print("ix coef0: ",polcoef(lift(polcoef(lift(polcoef(lift(ix),0,x)),0,y)),0,w));
+t=lam*(UQ-xm)*ix; tp=Mod(1,Px); for(n=1,40, tp*=t; if(n%10==0, print(n," ",polcoef(lift(polcoef(lift(polcoef(lift(tp),3,x)),0,y)),0,w))));

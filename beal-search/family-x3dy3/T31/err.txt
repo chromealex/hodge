@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/user/hodge/beal-search/family-x3dy3/T31/verifyT.py", line 69, in <module>
+    Dq=sc(Lres,-pow(3,-1,p));assert pw(Dq,60)==(10,0),"leading square not a nonsquare"
+                                    ^^^^^^^^^^^^^^^^^
+AssertionError: leading square not a nonsquare

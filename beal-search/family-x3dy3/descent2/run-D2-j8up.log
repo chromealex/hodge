@@ -1,0 +1,59 @@
+PARI stack size set to 6000000000 bytes, maximum size set to 6000001024
+deg L 33  sign [1, 16]  Cl(L) GRH []
+check theta^11-3a^10 = 0: 1
+E primes over 2: [[3, 1]]  over 3: [[3, 1]]  over 11: [[1, 1], [1, 2]]
+E-place p=2 f=1 : L-primes [[33, 1]] local sq dims [35]
+E-place p=3 f=1 : L-primes [[3, 1], [3, 5], [3, 5]] local sq dims [2, 2, 2]
+E-place p=11 f=1 : L-primes [[11, 1]] local sq dims [2]
+E-place p=11 f=2 : L-primes [[11, 2]] local sq dims [2]
+  place p=2 f=1: rational points used 345  image rank 9  expected 15
+  place p=2 f=1: + quadratic divisors used 1775  image rank 14  expected 15
+  !!! local image incomplete at place 1
+  place p=3 f=1: rational points used 331  image rank 1  expected 2
+  3-adic normalized radicand residue c = Mod(1, 3)
+  factors mod 3: [Mod(1, 3)*x + Mod(2, 3), Mod(1, 3)*x^5 + Mod(2, 3)*x^3 + Mod(1, 3)*x^2 + Mod(2, 3)*x + Mod(2, 3), Mod(1, 3)*x^5 + Mod(1, 3)*x^4 + Mod(2, 3)*x^3 + Mod(1, 3)*x^2 + Mod(2, 3)]~
+  factor -> L-prime: [1, 2, 3]  (degrees [1, 5, 5]~; L-prime f [1, 5, 5])
+  2-torsion D_1 image [0, 1, 1, 0, 1, 1]
+  2-torsion D_2 image [1, 1, 0, 1, 1, 0]
+  2-torsion D_3 image [1, 0, 1, 1, 0, 1]
+  near3: v_pi f(theta0 approx) = 123
+  place p=3: + near-root points used 128  image rank 1  expected 2
+  place p=11 f=1: rational points used 10  image rank 0  expected 0
+  place p=11 f=2: rational points used 10  image rank 0  expected 0
+#S_L = 6  #generators = 23 (expected 1+16+6 = 23)
+constraint matrix size [35, 23]  rank 21
+kernel dimension (Sel^(2) upper bound if Cl_S(L)[2]=0) = 2
+P: N(x-theta) square in E? 1
+  P local vector at p=2 f=1: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1]  in local image: 1
+  P local vector at p=3 f=1: [0, 1, 1, 0, 1, 1]  in local image: 1
+  P local vector at p=11 f=1: [0, 0]  in local image: 1
+  P local vector at p=11 f=2: [0, 0]  in local image: 1
+  kernel elt local at p=2 f=1: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 1, 1]
+  kernel elt local at p=3 f=1: [1, 0, 1, 1, 0, 1]
+  kernel elt local at p=11 f=1: [0, 0]
+  kernel elt local at p=11 f=2: [0, 0]
+bad-place profile of Sel generator equals P's: [0, 0, 1, 1]
+basis coords rank 35 of 35
+Hilbert matrix rank 35
+S dim 14  S isotropic: 1
+S-perp dim 21
+none: constraint rank 8 kernel dim 15
+  elt 1 2-adic [0, 0, 1, 1, 0, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0] in S: 0 isotropic w/ S: 0
+  elt 2 2-adic [0, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 1, 0, 1, 1, 0, 0, 1, 1, 0, 1, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0] in S: 0 isotropic w/ S: 0
+  elt 3 2-adic [0, 0, 0, 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, 1, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0] in S: 0 isotropic w/ S: 0
+  elt 4 2-adic [0, 1, 1, 0, 0, 0, 1, 0, 1, 1, 1, 0, 1, 1, 0, 1, 0, 1, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 1, 1, 0, 1, 1] in S: 0 isotropic w/ S: 0
+  elt 5 2-adic [0, 1, 0, 1, 0, 1, 0, 0, 1, 1, 1, 0, 1, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 0, 1, 0, 0, 1, 0, 0, 1, 1, 1, 1, 0] in S: 0 isotropic w/ S: 0
+  elt 6 2-adic [0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0] in S: 0 isotropic w/ S: 0
+  elt 7 2-adic [0, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 1, 0, 1, 1, 1, 0, 1, 0, 1, 0, 1, 1, 0, 0, 1, 0, 0, 1, 0] in S: 0 isotropic w/ S: 0
+  elt 8 2-adic [0, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1, 0] in S: 0 isotropic w/ S: 0
+  elt 9 2-adic [0, 1, 0, 1, 1, 0, 0, 0, 0, 1, 1, 1, 0, 1, 0, 1, 0, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 1, 0, 0, 1, 1, 1, 0] in S: 0 isotropic w/ S: 0
+  elt 10 2-adic [0, 1, 1, 0, 1, 1, 1, 1, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 1, 0, 1, 1, 1, 0, 0, 1] in S: 0 isotropic w/ S: 0
+  elt 11 2-adic [0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0] in S: 0 isotropic w/ S: 0
+  elt 12 2-adic [0, 1, 0, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 0] in S: 0 isotropic w/ S: 0
+  elt 13 2-adic [0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 1] in S: 0 isotropic w/ S: 0
+  elt 14 2-adic [0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1] in S: 0 isotropic w/ S: 0
+  elt 15 2-adic [0, 0, 1, 0, 0, 1, 0, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 1] in S: 0 isotropic w/ S: 0
+perp: constraint rank 20 kernel dim 3
+  elt 1 2-adic [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 1, 0, 0, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 0, 1] in S: 0 isotropic w/ S: 1
+  elt 2 2-adic [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 1, 1] in S: 1 isotropic w/ S: 1
+  elt 3 2-adic [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 1, 0, 1, 1, 1, 0, 1, 0, 0, 0, 1, 1, 1] in S: 0 isotropic w/ S: 1

@@ -2,14 +2,15 @@
 """D-general port of AR144 sec.2-3, AR145 sec.3-5 and AR146 sec.4 for the genus-5 curve
    C_D: U^11 = (kappa/4)(1+3Y^2),  kappa in O_E^*, E=Q(X), X^3=D,
 with known point P: U=1, Y=(t0-X)/(t0+X)  (trace parameter t0), tangent c_X = 3 kappa X/(t0+X)^2.
-Usage: verifyT.py D units.json   (D=5: kappa=1-4X+2X^2, t0=-2 [control]; D=3: kappa=1-18X+12X^2, t0=-3/2)
+Usage: verifyT.py D units.json [k0,k1,k2 t0]   (D=5: kappa=1-4X+2X^2, t0=-2 [control]; D=3: kappa=1-18X+12X^2, t0=-3/2)
 Arithmetic only; the proof retains the structural lemmas listed in T31-LOCAL11.md."""
 import sys,json
 from fractions import Fraction
 from math import comb
 p=11
 DD=int(sys.argv[1])
-CFG={5:dict(kap=(1,-4,2),t0=Fraction(-2)),3:dict(kap=(1,-18,12),t0=Fraction(-3,2))}[DD]
+CFG={5:dict(kap=(1,-4,2),t0=Fraction(-2)),3:dict(kap=(1,-18,12),t0=Fraction(-3,2))}.get(DD)
+if len(sys.argv)>3: CFG=dict(kap=tuple(int(c) for c in sys.argv[3].split(',')),t0=Fraction(sys.argv[4]))
 kap=CFG['kap'];t0=CFG['t0']
 Z=(0,0);O=(1,0);om=(0,1);om2=(10,10)
 def mulq(a,b,q=p):return ((a[0]*b[0]-a[1]*b[1])%q,(a[0]*b[1]+a[1]*b[0]-a[1]*b[1])%q)

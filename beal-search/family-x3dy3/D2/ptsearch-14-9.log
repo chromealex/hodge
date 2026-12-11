@@ -1,0 +1,2 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+List([[Mod(1, y^3 - 2), Mod(4*y^2 + 16/3*y + 19/3, y^3 - 2)]])

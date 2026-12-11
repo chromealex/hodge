@@ -1,0 +1,12 @@
+read("setup.gp");
+pr(q)={if(type(q)=="t_PADIC",return(padicprec(q,11))); if(type(q)=="t_INT"||type(q)=="t_FRAC",return(oo)); my(m=oo); if(type(q)=="t_POLMOD", return(min(pr(lift(q)),oo))); for(i=0,poldegree(q),m=min(m,pr(polcoef(q,i)))); m};
+pl=place(2,[1,-2,1],1); X=pl[1]; b=pl[2]; print("b ",pr(b));
+bl=lift(b); bmod=Mod(Mod(truncate(polcoef(bl,0,w))+truncate(polcoef(bl,1,w))*w,11),w^2+w+1);
+U0=teichK(lift(lift(bmod^11)),2); print("U0 ",pr(U0));
+Y02=(U0^11/b-1)/3; print("Y02 ",pr(Y02));
+H1=Mod(1,Phi); u=H1*Y02/lam^10; print("u ",pr(u));
+sq=sqrtH(u,H1*Mod(3+2*w+O(11^NP),Kpol)); print("sq ",pr(sq)); Y0=lam^5*sq;
+UQ=H1*U0; Px=(UQ-x)^11-b; xm=Mod(x,Px); print("Px ",pr(Px));
+ix=1/xm; print("ix ",pr(ix)); t=lam*(UQ-xm)*ix; print("t ",pr(t));
+tp=t; for(n=2,50,tp*=t); print("t^50 ",pr(tp));
+print("e_800 ",pr(eH[801]), "  cJ ",pr(cJ[3][700]));
