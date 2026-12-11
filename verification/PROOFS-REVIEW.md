@@ -10,9 +10,9 @@
 
 | Ветка | Файл | Проверенная версия |
 |---|---|---|
-| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md; n2mod3/N2MOD3.md 3bf9d59 (N23 checked) | 1bc50dc (AR-Q11S = STOLL-RIGOR checked; AR142–144 triage); earlier 56953f3 (AR140/141 triage); earlier 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
-| research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | e520e99 (HEAT-053 logic of Thm B checked; Lemma P/Thm A recompute queued); earlier d2c08e0 (HEAT-052 Lemmas 1–5 checked); earlier 92f4f85 (HEAT-051 checked, HEAT-052 Lemmas 2/3 checked); earlier 37beaea (BSD-STRING-23..42 triage, p=61 tower queued for Mac); earlier 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
-| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | af3edf6 (RDH-6a checked, 6c open); earlier 284e886 (RDH-1/2/5 checked, RDH-6 open); earlier 658e722 (DP-1..4 checked, RDH open); earlier 3b38dbc (OT-A5/A7 checked, DP open); earlier 28becbe (OT-A1..A4 checked); earlier 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
+| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md; n2mod3/N2MOD3.md 3bf9d59 (N23 checked) | 3d6266e (N13 checked; AR145 triage, queued); earlier 1bc50dc (AR-Q11S = STOLL-RIGOR checked; AR142–144 triage); earlier 56953f3 (AR140/141 triage); earlier 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
+| research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | 81bd6bc (HEAT-054 checked); earlier e520e99 (HEAT-053 logic of Thm B checked; Lemma P/Thm A recompute queued); earlier d2c08e0 (HEAT-052 Lemmas 1–5 checked); earlier 92f4f85 (HEAT-051 checked, HEAT-052 Lemmas 2/3 checked); earlier 37beaea (BSD-STRING-23..42 triage, p=61 tower queued for Mac); earlier 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
+| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 0b9e593 (PHYS-11..14, O-N checked); earlier af3edf6 (RDH-6a checked, 6c open); earlier 284e886 (RDH-1/2/5 checked, RDH-6 open); earlier 658e722 (DP-1..4 checked, RDH open); earlier 3b38dbc (OT-A5/A7 checked, DP open); earlier 28becbe (OT-A1..A4 checked); earlier 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
 | main (Ходж) | verification/bloch-kato-5-3/PROOFS.md fa43c4d (BK-6..12 checked) | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
 
 ---
@@ -3556,6 +3556,19 @@ Remark 7.1 (стр. 262):
 - Хвост: |a_n| ≤ d₄(n)n^{3/2} ≤ 8n³ (d₄ ≤ d³, d ≤ 2√n), монотонность √x eˣK₂, ∫_M^∞ = 2c^{−5.5}Γ(5.5,X), Γ(s,X) ≤ 2X^{s−1}e^{−X} при X ≥ 2(s−1). Всё верно.
 - Условия остаются условиями: FE (модульность ρ + Link) и локальные множители в 2, 3, 5, 7, 19 и знак в инертных p. Строгого вывода последних нет. Числа следов в данных — вход, их генерация здесь не пересчитана.
 
+## Плановый проход 2026-12-11 09:10 UTC: Beal 3d6266e, BSD 81bd6bc, YM 0b9e593
+
+- **Beal:** новые записи N23 и N13 проверены ранее (ac782b9, bb2963e). **AR145** (кандидат T(Q)={P}, PROOF-AR145.md, AR145-REVIEW-CHECKLIST.md) — только триаж.
+  - Цепочка опирается на AR85–AR144: глобальную φ-фильтрацию, 2-прямую в плохом месте, локальные логарифмы и новое аналитическое ядро §2–5.
+  - Автор сам пишет «candidate closure pending review» и «AR145 CI pending».
+  - Поставлено в очередь как большая отдельная задача (по пунктам чеклиста 1–6). Без проверки ядра §2–5 и §7 не принимать.
+- **BSD:** HEAT-054 проверен (14ee4a4).
+- **YM:** PHYS-11..14 проверены ранее. **O-N** (отрицательный результат, препятствие масштабов) — цитаты сверены с первоисточниками.
+  - (1) Sussman YM4_1400.tex, RF34 (стр. ~84170): ℓL^{K'−i} ≥ 2L^{11}MŘ_i, а ~62001: Ř_k ≥ (log min x_i)^r, r ≥ 2. Подтверждено. Сторона тора на верхнем уровне ≥ 2L^{11}M·R(g^{−2}+B♯) → ∞.
+  - (2) Misumi 2612.00849: Lemma 2, λ₀ = c*N^{−4}, подтверждено. В §C прямо сказано: «No estimate uniform as N → ∞ is claimed», а константы зависят от N. Подтверждено.
+  - Количественная оценка log β₀(N) ≥ cN² — эвристика: в статье её нет, у ветки она помечена как «suggest».
+  - **Вердикт:** препятствие O-N корректно как отрицательный результат. Склейка (I1)+(I2) требует верхнеуровневой теоремы, равномерной по N ≤ C(log β)², и в источниках её нет.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -3565,6 +3578,7 @@ Remark 7.1 (стр. 262):
 
 ## Журнал
 
+- 2026-12-11 09:10 (плановый): YM O-N цитаты Sussman/Misumi подтверждены; Beal AR145 — триаж, в очередь (большая цепочка AR85–144).
 - 2026-12-11: LK-8 — PARI lfun своим построением a_n даёт L(U,2)=1.208999805072677271 (FE −88 бит); опечатка 4K₂→2K₂ в тексте. Правки LK 4264e3d приняты.
 - 2026-12-11: Beal BAKER3Q (5afe66b) — Матвеев, кит (8,17e9/1,788e9), сито 1–2 воспроизведены своим кодом; итог условен на константах Лорана (вырожденная ветвь). LK правки 4264e3d приняты.
 - 2026-12-11: Link ψ=5/3 LK-1..7 (773188a) — сертификат Ext∘R ≡ 0 mod Pull воспроизведён своим Ext/Pull; логика верна; вход E: общий знак ε поправки не зафиксирован.
