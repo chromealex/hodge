@@ -23,16 +23,11 @@
 \begin{document}
 
 \begin{abstract}
-We prove that the equations $A^3+B^5=2^n$ and $A^3+B^7=2^n$ have no solutions in coprime integers $A,B$ with $|A|,|B|>1$ and $n\ge 2$.
-Equivalently, the generalized Fermat equations of signatures $(3,5,n)$ and $(3,7,n)$ have no primitive solution whose third term is a power of two.
-We describe the proof for $(3,5)$; the case $(3,7)$ is parallel and is treated in Section~\ref{sec:seven}.
-The cases $3\mid n$ and $5\mid n$ follow from known results on signatures $(3,3,5)$ and $(5,5,3)$.
-For $\gcd(n,15)=1$ we combine a descent in the pure fields $\Q(\sqrt[3]{2})$ and $\Q(\sqrt[5]{2})$ with a sieve modulo $9$, $25$ and $29$.
-This reduces the problem to $n\equiv 1\pmod{15}$ and to rational points on the genus four curve $C:x^3+y^5=2$ that lie in the $2$-adic residue disc of the point at infinity.
-We show that $J(C)(\Q)$ has rank exactly $2$, using a $(1-\zeta_3)$-descent and an explicit divisor of degree $3$.
-A uniform $2$-adic Chabauty--Coleman estimate then excludes that disc for all $n$ at once.
-For $q=11$ the same holds under GRH, by Stoll's method of Chabauty without the Mordell--Weil group at the prime $3$.
-Finally, for every prime $q\ge11$ we show by the modular method that a solution of $A^3+B^q=2^n$ with $|B|>1$ forces $n$ to be a quadratic residue modulo $q$; so for each $n$ that is not a square, the equation has no such solution for a set of exponents $q$ of density $1/2$.
+We prove that for every prime $q\ge5$ and every $n\ge2$ the equation $A^3+B^q=2^n$ has no solutions in coprime integers $A,B$ with $|A|,|B|>1$.
+Equivalently, for every $q\ge5$ and $r\ge 2$, no primitive solution of the generalized Fermat equation of signature $(3,q,r)$ has third term a power of two.
+For $q\ge 11$ the proof is uniform and uses two Frey curves attached to the same solution: the curve of Bennett, Vatsal and Yazdani for signature $(q,q,3)$, which is always congruent to the curve of conductor $54$ of the trivial solution $1+1=2$, and Kraus's curve for signature $(3,3,q)$, which depends on $n\bmod 3$ and on $v_2$ of a cube.
+Each curve alone has obstructions (the trivial solution, pseudo-solutions such as $4-1^3=3$, and a curve with complex multiplication at level $1728$, which for $q\equiv2\pmod 3$ would lead to a non-split Cartan problem); a joint sieve with both curves removes all of them.
+For $q=5$ and $q=7$ the modular method does not suffice, and we use a descent in pure fields, a $(1-\zeta_3)$-descent showing that the Jacobian of $x^3+y^q=2$ has rank $2$, and a $2$-adic Chabauty--Coleman argument in the residue disc at infinity.
 \end{abstract}
 
 \maketitle
@@ -49,36 +44,28 @@ Among signatures with three pairwise distinct exponents $\ge 3$, very few are co
 For signature $(3,5,r)$ the case $r=7$ has partial results by Dahmen and Siksek \cite{DS}, and the case $(5,p,3)$ has been studied by Pacetti and Villagra Torcomian \cite{PVT}.
 Their unconditional nonexistence results do not apply when the term raised to the varying exponent is even and divisible by neither $3$ nor $5$, which is exactly the situation below.
 
-In this note we fix the third term to be a power of $2$ and let the exponent vary.
+In this paper we fix the third term to be a power of $2$ and let both remaining exponents vary.
 
 \begin{theorem}\label{thm:main}
-Let $q\in\{5,7\}$. There are no integers $A,B,n$ with $\gcd(A,B)=1$, $|A|>1$, $|B|>1$, $n\ge 2$ and
+Let $q\ge5$ be prime. There are no integers $A,B,n$ with $\gcd(A,B)=1$, $|A|>1$, $|B|>1$, $n\ge 2$ and
 \[
 A^3+B^q=2^n.
 \]
 \end{theorem}
-Sections~\ref{sec:known}--\ref{sec:chabauty} prove the case $q=5$; Section~\ref{sec:seven} proves $q=7$.
+Sections~\ref{sec:known}--\ref{sec:chabauty} prove the case $q=5$, Section~\ref{sec:seven} the case $q=7$, and Section~\ref{sec:mod3} all $q\ge11$ at once.
 
-For $q=11$ we prove the same statement assuming that a certain class group of degree $22$ is trivial (true under GRH; Theorem~\ref{thm:eleven}, Section~\ref{sec:eleven}), using Stoll's method of Chabauty without the Mordell--Weil group in place of a rank computation.
+For $q\ge11$ the proof splits according to $n\bmod 3$. Writing $n=3j+r$, a solution is also a solution of $2^r(2^j)^3-A^3=B^q$, of signature $(3,3,q)$, and Kraus's Frey curve for that signature \cite{Kraus} sees $r$ and $j$. For $3\mid n$ the result follows from Kraus and Chen--Siksek \cite{Kraus,CS}. For $n\equiv2\pmod3$, $n\ge5$, the newforms of levels $108$ and $432$ are eliminated directly.
+In the other cases ($n=2$, $n=3$, and $n\equiv1\pmod 3$) single-curve arguments get stuck: on pseudo-solutions ($4-1^3=3$, $8-(-1)^3=3^2$) and, for $n\equiv1\pmod3$, on a curve with complex multiplication by an order in $\Q(\sqrt{-3})$; for $q\equiv1\pmod3$ that obstruction can be removed by the theorems on split Cartan modular curves \cite{BPR,BDMTV}, but for $q\equiv2\pmod 3$ it is a non-split Cartan problem.
+We avoid all of this by using simultaneously the Frey curve of Bennett, Vatsal and Yazdani \cite{BVY} for signature $(q,q,3)$, which for every solution is congruent to the curve $E_0$ of conductor $54$ attached to $1+1=2$ (Section~\ref{sec:uniform}): the obstructions of the two curves are different points, and a joint sieve leaves only the primes $2$ and $3$.
 
-For general $q$ we prove a uniform restriction (Section~\ref{sec:uniform}).
-
-\begin{theorem}\label{thm:intro-uniform}
-Let $q\ge 11$ be prime. If $A^3+B^q=2^n$ with $\gcd(A,B)=1$, $|B|>1$ and $n\ge1$, then $q\nmid n$ and $n$ is a quadratic residue modulo $q$.
-\end{theorem}
-
-The proof uses the Frey curve of Bennett, Vatsal and Yazdani for signature $(q,q,3)$, which here is congruent modulo $q$ to the curve of conductor $54$ attached to the trivial solution $1+1=2$, and the symplectic criteria of Kraus--Oesterl\'e at $2$ and of Freitas--Kraus at $3$.
-Bennett, Vatsal and Yazdani solve $x^n+p^\alpha y^n=z^3$ for large $n$ under the hypothesis $p\ne s^3\pm3^t$; the coefficient $2=1^3+3^0$ is exactly the excluded case, and Theorem~\ref{thm:intro-uniform} is what survives of their method there.
-
-Signs are arbitrary, so the theorem also covers $A^3-B^5=\pm 2^n$.
-In the language of \eqref{eq:gfe} it says that no primitive solution of signature $(3,5,r)$, for any $r\ge 2$, has $z$ equal to a power of $2$ (up to sign), apart from the trivial $1+1=2$.
+Signs are arbitrary, so the theorem also covers $A^3-B^q=\pm 2^n$.
+In the language of \eqref{eq:gfe} it says that for $q\ge5$ no primitive solution of signature $(3,q,r)$, for any $r\ge 2$, has $z$ equal to a power of $2$ (up to sign).
 
 \begin{remark}
-For $n=1$ the equation $A^3+B^5=2$ asks for the integral points of the curve $C$ below other than $(1,1)$.
-Our argument treats only the residue disc at infinity, so we do not settle $n=1$; it is not a Beal-type case.
+For $n=1$ the equation $A^3+B^q=2$ asks for the integral points of the curve $x^3+y^q=2$ other than $(1,1)$. This is not a Beal-type case, and we do not settle it: both Frey curves are then congruent to the curves of the trivial solution. For $q=5,7$ our argument treats only the residue disc at infinity.
 \end{remark}
 
-\subsection*{Strategy}
+\subsection*{Strategy for $q=5$}
 Section~\ref{sec:known} disposes of $3\mid n$ and $5\mid n$ using theorems of Bruin and of Poonen.
 For $\gcd(n,15)=1$, factoring $2^n-A^3$ in $\Q(\sqrt[3]2)$ and $2^n-B^5$ in $\Q(\sqrt[5]2)$ (Section~\ref{sec:descent}) gives power relations with a finite set of unit labels.
 A joint sieve modulo $9,25,29$ leaves only $n\equiv1\pmod{15}$ and one label.
@@ -304,73 +291,10 @@ So $\operatorname{rank}J(C_7)(\Q)=2$.
 For a rational point $Q$ with $k=v_2(T(Q))\ge1$, the determinant on rows $(1,4,5)$ has terms of valuations $k+2$, $4k-2$, $5k-2$; the minimum is unique for every $k\ge1$ (it is $2$ for $k=1$ and $k+2$ for $k\ge2$).
 This contradiction proves Theorem~\ref{thm:main} for $q=7$.
 
-\section{The case $q=11$}\label{sec:eleven}
+\section{The Frey curve of signature $(q,q,3)$}\label{sec:uniform}
 
-For $q=11$ the descent and the sieve go through as before, but the rank bound does not close: the $(1-\zeta_3)$-Selmer group has dimension $4$, while only two independent classes are known.
-We replace the rank computation by Stoll's method of ``Chabauty without the Mordell--Weil group'' \cite{StollCw}, applied with the endomorphism $\phi=1-\zeta_3$ at the prime above $3$.
-
-\begin{theorem}\label{thm:eleven}
-Assume that the class group of $L=\Q(\zeta_3,\sqrt[11]{2})$ is trivial and that \textup{PARI/GP}'s $S$-unit group of $L$ for $S=\{2,3,11\}$ is correct (both hold under GRH; an unconditional certification is in progress, see Remark~\ref{rem:cert}).
-Then there are no integers $A,B,n$ with $\gcd(A,B)=1$, $|A|,|B|>1$ and $A^3+B^{11}=2^n$.
-\end{theorem}
-
-\subsection*{Reduction}
-If $3\mid n$ we get $x^3+y^3=z^{11}$, excluded by \cite[Theorem~1.1]{BBF}; if $11\mid n$ we get $x^{11}+y^{11}=z^3$, excluded by \cite{DM}.
-Let $F_{11}=\Q(\sqrt[11]2)$: $h(F_{11})=1$ (certified with \texttt{bnfcertify}) and the unit rank is $5$, which gives $11\cdot3^5=2673$ labels for $n=33k+s$.
-The sieve modulo $9$ leaves only $s=1$. Hence $(x,y)=(A/2^{11k},B/2^{3k})$ is a rational point of
-\[
-C_{11}:\ x^3+y^{11}=2
-\]
-(genus $10$) in the $2$-adic residue disc of $\infty$, with $k\ge 1$. We write $z=-x$, so $C_{11}:z^3=y^{11}-2$, and put $P_0=(y,z)=(1,-1)$.
-
-\subsection*{Known classes and the $2$-adic disc}
-Besides $P_0-\infty$, the identity
-$(y^3+y^2-y+2)^3+y^{11}-2=(y^4-y^3+3y^2-2y+1)\,g_7(y)$ with $g_7$ of degree $7$ gives a rational divisor $D-4\infty$ supported on the points $(y,\,-(y^3+y^2-y+2))$ with $y$ a root of the quartic.
-In the disc at infinity we use the $2$-adic parameter $T=y^7/x^2$: then $y=T^{-3}h^2$ and $x=-T^{-11}h^7$ with $h\in\Z[[2T^{33}]]$, and a basis of the holomorphic differentials becomes $T^{d-1}c_d(2T^{33})\,dT$ with $d\in\{1,2,4,5,7,8,10,13,16,19\}$ and $c_d(0)=\pm11$.
-Suppose that the $\Q$-span of $P_0-\infty$ and $D-4\infty$ in $J(\Q)\otimes\Q$ contains the class of every rational point. Then for each of $106$ triples of rows $(d_1,d_2,d_3)$ the $3\times3$ determinant formed by the logarithms of $P_0-\infty$, $D-4\infty$ and the integral from $\infty$ to a rational point $Q$ with $v_2(T(Q))=k$ is a power series in $T(Q)$ with a unique term of minimal valuation for every $k\ge1$ so it cannot vanish. Thus the disc contains no rational point other than $\infty$.
-It remains to prove the hypothesis, i.e.\ that $i(C_{11}(\Q))$ lies in the $\Q$-span of $P_0-\infty$ and $D-4\infty$.
-
-\subsection*{Descent over $K=\Q(\zeta_3)$}
-Let $\phi=1-\zeta_3$, acting on $J=J(C_{11})$ through $z\mapsto\zeta_3z$, and $\theta=\sqrt[11]2\in L$. The Kummer map $J(K)/\phi J(K)\to L^\times/L^{\times3}$ is induced by $y-\theta$.
-With $\operatorname{Cl}(L)=1$, $\dim L(S,3)=16$ for $S=\{2,3,11\}$. Let $v$ be the prime of $K$ above $3$ and $K_v=\Q_3(\zeta_3)$.
-Then $\dim J(K_v)/\phi J(K_v)=\dim J(K_v)[\phi]+10=12$, since $x^{11}-2$ has three irreducible factors over $\Q_3$ (of degrees $1,5,5$).
-The local image at $v$ is all of this $12$-dimensional space, the conditions at $2$ and $11$ cut $L(S,3)$ down further, and the resulting $\phi$-Selmer group $\mathrm{Sel}^\phi(J/K)$ has dimension $4$.
-Its localisation $\sigma:\mathrm{Sel}^\phi(J/K)\to J(K_v)/\phi J(K_v)$ is injective.
-Let $\Gamma\subset J(K)$ be the $\Z[\zeta_3]$-module generated by $P_0-\infty$ and $D-4\infty$. Its image $\pi_v(\Gamma)$ in $J(K_v)/\phi J(K_v)$ has dimension $2$, so $\Gamma$ is $\phi$-saturated in $J(K)$.
-
-\subsection*{Stoll's criterion}
-For $P\in J(K_v)$ let $q(P)\subset J(K_v)/\phi J(K_v)$ be the set of classes of all $Q\in J(K_v)$ with $\phi^mQ=P$ for some $m\ge0$.
-By \cite[Theorem~2.1 and Remark~2.2]{StollCw}, if
-\begin{equation}\label{eq:stoll}
-q\bigl(i(x)+\Gamma\bigr)\cap\operatorname{im}\sigma\subseteq\pi_v(\Gamma)\qquad\text{for all }x\in C_{11}(\Q_3),
-\end{equation}
-then $i(C_{11}(\Q))$ lies in the saturation of $\Gamma$; intersecting with the fixed space of complex conjugation, it lies in the $\Q$-span of $P_0-\infty$ and $D-4\infty$, which is the hypothesis above.
-We check \eqref{eq:stoll} through the logarithm $\log:J(K_v)\to K_v^{10}$, whose kernel is the torsion and whose image $\Lambda$ is a free $\OO_v$-module of rank $10$.
-
-\emph{Torsion.} $J(K_v)[\phi]$ is spanned by $W_1-\infty$, $W_1=(\theta_1,0)$ with $\theta_1\in\Q_3$, and by the two orbit sums $\sum_{W\in O}W-5\infty$ over the quintic factors. Their Kummer classes (the component at the factor $g$ of the orbit is $((x^{11}-2)/g)(\theta)^{-1}$, elsewhere $g(\theta)$) span a $2$-dimensional space. Hence $J(K_v)[3^\infty]=J(K_v)[\phi]$, and the kernel of the induced map $\rho:J(K_v)/\phi J(K_v)\to\Lambda/\phi\Lambda$ is exactly the image $\pi_v(J(K_v)_{\rm tors})$; it meets $\operatorname{im}\sigma$ trivially.
-
-\emph{The lattice $\Lambda$.} We compute logarithms of $83$ explicit elements of $J(K_v)$: differences of $K_v$-points, traces of points over quadratic and cubic extensions, all in the residue disc of $\infty$ where $T'=(z-a)/y^4$, $a=-\sqrt[3]2$, is a parameter, and one trace of a point $(s,a(1-s^{11}/2)^{1/3})$ over $K_v(\sqrt[3]2)$ with $v_3(s)=1/6$, whose logarithm is a tiny integral around $(0,a)$ because $\operatorname{div}(y)$ is supported on $\infty$ and the three points with $y=0$.
-On the disc at infinity, $w=1/y$ satisfies $w=T'^3+3aT'^2w^4+3a^2T'w^8$; rescaling $T'$ by an element of valuation $-1/22$ shows that the expansions of $y^i\,dy/z^j=\tfrac3{11}y^{i-10}z^{2-j}\,dz$ have coefficients $c_n$ with $v_3(c_n)\ge1+(n+3i-29)/22$, which bounds the truncation error.
-The Kummer classes of the $83$ elements span all of $J(K_v)/\phi J(K_v)$; since the kernel of $J(K_v)\to\Lambda/\phi\Lambda$ is generated by torsion and $\phi J(K_v)$, Nakayama's lemma shows that the $\OO_v$-span of the $83$ logarithms is $\Lambda$. In particular $\Lambda\supseteq 9\,\OO_v^{10}$ in the coordinates given by the differentials, $\rho$ has rank $10$, and its kernel is the torsion image, as it must be.
-
-\emph{Checking \eqref{eq:stoll}.} $C_{11}(\Q_3)$ is the union of $\{\infty\}$ and three regions: $z\in3\Z_3$; $z\in-1+3\Z_3$ (the residue disc of $P_0$); and $v_3(y)<0$ (the disc of $\infty$), parametrised by $r=z^{-1/11}\in3\Z_3\setminus\{0\}$. ($z\equiv1\pmod3$ would force $v_3(y)>0$ and $-2$ to be a cube in $\Z_3$.)
-\begin{itemize}
-\item For $z\in3\Z_3$ the Kummer class of $x$ equals that of $W_1-\infty$, because $y-\theta_1=\frac{\theta_1}{22}z^3(1+O(3^3))$ and $1+O(3^3)$ is a cube in $K_v$; this class is not in $\operatorname{im}\sigma$, so $q(i(x)+\Gamma)\cap\operatorname{im}\sigma=\emptyset$.
-\item For $z=-1+t$ with $v_3(t)=k\ge1$: $\log(i(x)-i(P_0))=\sum_{m\ge1}\beta_mt^m$ with $\beta_1=\frac3{11}\bigl((-1)^j\bigr)_{(i,j)}$ and $v_3(\beta_m)\ge1-v_3(m)$, because $y=(1+3t-3t^2+t^3)^{1/11}$ has a binomial expansion with $3$-adically integral coefficients. As $\Lambda\supseteq9\OO_v^{10}$, the terms with $m\ge2$ lie in $3^k\Lambda=\phi^{2k}\Lambda$. One checks that $\phi\beta_1\in\Lambda$, $\beta_1\notin\Lambda$, and that the class of $\phi\beta_1$ in $\Lambda/\phi\Lambda$ is not in $\rho(\operatorname{im}\sigma)$. Since $t/\phi^{2k-1}$ is a unit times $\phi$, every element of $q(i(x)+\Gamma)$ either lies in $\pi_v(\Gamma)+\ker\rho$ (levels $<2k-1$) or has $\rho$-image outside $\rho(\operatorname{im}\sigma)$ (level $2k-1$), and no division goes deeper. Hence \eqref{eq:stoll} holds.
-\item Near $\infty$, $\log i(x)=-3\sum_{n\ge0}\binom{(i-10)/11}{n}2^n\frac{r^{33n+e+1}}{33n+e+1}$ with $e=11j-3i-4\ge0$; the only linear term is $-3r$, in the coordinate of $y^6dy/z^2$, and the same argument applies with $\beta=-3e_{(6,2)}$.
-\end{itemize}
-This proves \eqref{eq:stoll}, hence Theorem~\ref{thm:eleven}.
-
-\begin{remark}\label{rem:cert}
-GRH enters only through $\operatorname{Cl}(L)$ and the units of $L$, a field of degree $22$ and discriminant $-2^{20}3^{11}11^{22}$, which is needed for the Selmer group. For $q=5,7$ the corresponding fields (degrees $10$ and $14$) were certified.
-\end{remark}
-
-\section{All exponents $q\ge 11$: the quadratic character of $n$}\label{sec:uniform}
-
-For larger $q$ the descent of Sections~\ref{sec:descent}--\ref{sec:chabauty} has to be redone for each $q$.
-The modular method, on the other hand, gives a statement that is uniform in $q$.
-It cannot exclude all $n$, because the trivial solution $1^3+1^q=2$ produces a Frey curve that is not a counterexample;
-but it excludes every $n$ that is a quadratic non-residue modulo $q$.
+For larger $q$ the descent of Sections~\ref{sec:descent}--\ref{sec:chabauty} would have to be redone for each $q$; instead we use the modular method.
+The Frey curve of this section cannot exclude all $n$ on its own, because the trivial solution $1^3+1^q=2$ produces a congruent curve; it excludes every $n$ that is a quadratic non-residue modulo $q$, and it is one of the two curves used in Section~\ref{sec:mod3}.
 
 \begin{theorem}\label{thm:uniform}
 Let $q\ge 11$ be prime, and let $A,B,n$ be integers with $\gcd(A,B)=1$, $|B|>1$, $n\ge 1$ and $A^3+B^q=2^n$. Then
@@ -380,10 +304,7 @@ Let $q\ge 11$ be prime, and let $A,B,n$ be integers with $\gcd(A,B)=1$, $|B|>1$,
 \end{enumerate}
 \end{theorem}
 
-\begin{corollary}\label{cor:uniform}
-Let $n\ge1$ be an integer that is not a perfect square. Then $A^3+B^q=2^n$ has no solution in coprime integers with $|B|>1$ for every prime $q\ge 11$ with $\bigl(\frac{n}{q}\bigr)=-1$, a set of primes of Dirichlet density $1/2$.
-For example, $A^3+B^q=4$ has no such solution for all primes $q\equiv\pm3\pmod 8$, and $A^3+B^q=8$ none for all primes $q\equiv\pm5\pmod{12}$, $q\ge 11$.
-\end{corollary}
+
 
 \begin{proof}[Proof of Theorem~\ref{thm:uniform}]
 As before $A$ and $B$ are odd. If $q\mid n$, then $(2^{n/q})^q+(-B)^q=A^3$ with $|B|>1$, which is excluded by Darmon and Merel \cite{DM}. Assume $q\nmid n$.
@@ -425,60 +346,61 @@ $v_3(N_E)$ & 3&3&3&3&3&3&3&3 & 2&2&2&2
 \end{table}
 
 \begin{remark}
-Theorem~\ref{thm:uniform} says nothing about $n$ that are squares modulo $q$, in particular about $n\equiv1\pmod q$, the class of the trivial solution.
-For $q=5,7$ and $q=11,13$ the descent of Section~\ref{sec:descent} already leaves only $n\equiv1\pmod q$, so for these exponents the theorem adds nothing; its point is uniformity.
-The class $n\equiv 1$ is the real obstruction: if Mazur's question has a positive answer for $E_0$ (every $E/\Q$ with $\bar\rho_{E,q}\cong\bar\rho_{E_0,q}$ and $q$ large is isogenous to $E_0$), then the proof above shows that $B=\pm1$ for all large $q$.
-For $q=11$ part~(2) says that every prime divisor of $B$ is one of $19,79,97,101,107,127,\dots$; for $q=13$ they are at least $107$.
+On its own, Theorem~\ref{thm:uniform} says nothing about $n\equiv1\pmod q$, the class of the trivial solution: closing that class with this curve alone would need a positive answer to Mazur's question for $E_0$. Section~\ref{sec:mod3} avoids this by pairing $E$ with a second Frey curve.
 \end{remark}
 
 
-\section{All exponents: the residue of $n$ modulo $3$}\label{sec:mod3}
+\section{All exponents $q\ge11$: two Frey curves}\label{sec:mod3}
 
-Write $n=3j+r$ with $r\in\{0,1,2\}$ and $w=2^j$. Then $2^n-A^3=Cw^3-A^3$ with $C=2^r$, and a solution of $A^3+B^q=2^n$ is a primitive solution of $Cw^3+(-A)^3=B^q$, of signature $(3,3,q)$.
-For such equations Kraus \cite{Kraus} attached the Frey curve
+In this section we prove Theorem~\ref{thm:main} for $q\ge 11$.
+Write $n=3j+r$ with $r\in\{0,1,2\}$ and $w=2^j$. Then $2^n-A^3=Cw^3-A^3$ with $C=2^r$, so a solution is also a primitive solution of $Cw^3+(-A)^3=B^q$, of signature $(3,3,q)$.
+Following Kraus \cite{Kraus} we attach to it the second Frey curve
 \[
-F:\ Y^2=X^3+3C\,uv\,X+C(Cv^3-u^3),\qquad \Delta_F=-432\,C^2\,(u^3+Cv^3)^2 ,
+F=F_{A,j}:\ Y^2=X^3-3C\,Aw\,X+C(Cw^3+A^3),\qquad \Delta_F=-432\,C^2\,B^{2q}=-2^{4+2r}3^3B^{2q},
 \]
-here with $u=-A$, $v=w$, so that $\Delta_F=-2^{4+2r}3^3B^{2q}$. In contrast with Section~\ref{sec:uniform}, the trivial solution $1+1=2$ lives only at $j=0$, and for $j\ge1$ the curve $F$ is $2$-adically far from it.
+(the general form is $Y^2=X^3+3C uvX+C(Cv^3-u^3)$ for $u^3+Cv^3$, here $u=-A$, $v=w$).
+The curve $E=E_{A,n}$ of Section~\ref{sec:uniform} always reduces to level $54$ and cannot see the trivial solution go away;
+the curve $F$ sees $j$, and its own obstructions (pseudo-solutions and a CM curve) are different points.
+Requiring both congruences at once removes all of them.
 
 \begin{theorem}\label{thm:mod3}
-Let $q\ge 11$ be prime and let $A,B,n$ be integers with $\gcd(A,B)=1$, $|A|>1$, $|B|>1$ and $A^3+B^q=2^n$.
-\begin{enumerate}
-\item If $3\mid n$, then $n=3$ and $q>10^9$.
-\item $n\not\equiv 2\pmod 3$ unless $n=2$; and if $n=2$ then $A\equiv1\pmod 4$ and $q\equiv\pm1\pmod 8$.
-\item If $n\equiv1\pmod3$ and $n\ge4$, then $A\equiv1\pmod4$, $q\equiv2\pmod3$ and $q\nmid B$.
-\end{enumerate}
+Let $q\ge 11$ be prime and $A,B,n$ integers with $\gcd(A,B)=1$, $|B|>1$, $n\ge2$. Then $A^3+B^q\ne 2^n$.
 \end{theorem}
 
-\begin{corollary}\label{cor:mod3}
-For every prime $q\ge 13$ with $q\equiv1\pmod 3$, a solution as in Theorem~\ref{thm:mod3} has $n=1$, or $n=2$ and $q\equiv1,7\pmod{24}$, or $n=3$ and $q>10^9$. For $q=13$: every solution has $n=1$, i.e.\ is an integral point of $x^3+y^{13}=2$.
-\end{corollary}
-
-\begin{proof}[Proof of Theorem~\ref{thm:mod3}]
-(1) $(2^{n/3})^3+(-A)^3=B^q$. For $3\le q\le10^9$ this has no primitive solution with $|B|>1$ by Chen and Siksek \cite{CS}; for $q\ge17$ Kraus \cite{Kraus} (see \cite[Proposition~2.1]{CS}) shows that $v_2(2^{n/3})=1$.
-
-In (2) and (3) the following hold. $A$ and $B$ are odd. $3\nmid B$: indeed $2^n\equiv 4\cdot8^j$ or $2\cdot 8^j\pmod 9$ lies in $\{\pm2,\pm4\}$, which contains no cube modulo $9$, so $v_3(2^n-A^3)\le1<q$.
-At primes $\ell\ge5$ dividing $B$ the model is minimal with multiplicative reduction ($c_4=-48\cdot3C\,uv$ is prime to $\ell$) and $q\mid v_\ell(\Delta_F)$.
-By Tate's algorithm (a finite computation, since $v_2(\Delta_F)$ and $v_3(\Delta_F)$ are bounded and the reduction type depends only on $(A,w)$ modulo $2^{11}$ and $3^6$) the conductor exponents are $v_3(N_F)=3$ always, and
-$v_2(N_F)=2$ or $4$ for $r=2$, $j\ge1$ and $A\equiv1$ or $3\pmod4$; $v_2(N_F)=3$ or $4$ for $r=2$, $j=0$; $v_2(N_F)=6$ for $r=1$.
-\emph{Irreducibility.} $F$ has potentially good reduction at $3$; inertia at $3$ acts through a finite group of order dividing $24$, prime to $q$, so $\bar\rho_{F,q}|_{I_3}$ is semisimple and has conductor exponent $3$. If $\bar\rho_{F,q}$ were reducible, its semisimplification $\chi_1\oplus\chi_2$ would satisfy $\chi_1\chi_2|_{I_3}=1$, so its conductor exponent at $3$ would be the even number $2c(\chi_1)$. Hence $\bar\rho_{F,q}$ is irreducible for every $q\ge5$, and by level lowering it arises from a newform $f$ of level $2^{v_2(N_F)}\cdot27$.
-\emph{Elimination.} For a newform $f$ and a prime $\ell\ge5$ put $B_\ell(f)=\ell\cdot\mathrm{Norm}\prod_{A,w}(a_\ell(F_{A,w})-a_\ell(f))$, the product over $A\bmod\ell$ and $w\in\langle2\rangle\subset\F_\ell^*$, with the factor $(\ell+1)^2-a_\ell(f)^2$ when $\ell\mid 2^n-A^3$; then $q\mid B_\ell(f)$.
-For $r=2$, $j\ge1$ (levels $108$, $432$) and for $r=2$, $j=0$, $A\equiv3\pmod4$ (level $432$), $\gcd_{\ell\le200}B_\ell(f)$ has no prime factor $\ge11$ for all newforms. For $r=2$, $j=0$, $A\equiv1\pmod4$ (level $216$) the only survivor is the curve $F_{1,1}:Y^2=X^3-12X+20$ of the pseudo-solution $4-1^3=3$, and Corollary~\ref{cor:uniform} gives $q\equiv\pm1\pmod8$. This proves (2); $|A|=1$ is excluded by Mih\u{a}ilescu \cite{Mih}.
-For $r=1$ (level $1728$, $30$ newforms) $22$ forms are eliminated by $\ell\le200$; the remaining $8$ have rational coefficients and potentially good reduction at $2$.
-For these we compare the vector $\bigl(v_2(N(E\otimes\chi_d))\bigr)_{d\in\{-1,\pm2,\pm3,\pm6\}}$, an invariant of $\bar\rho|_{I_2}$ for $q\ge5$. For $j\ge1$ the Frey curve has $(6,0,4,6,6,4,0)$ if $A\equiv1\pmod 4$ and $(6,4,0,6,6,0,4)$ if $A\equiv3\pmod4$ (exhaustively for $A\bmod 2^{14}$). The second vector belongs to no surviving form, the first only to the CM curve $E_{\rm CM}:Y^2=X^3-1080X-13662$ ($j=-12288000$, CM by the order of discriminant $-27$).
-So $A\equiv1\pmod4$ and $\bar\rho_{F,q}\cong\bar\rho_{E_{\rm CM},q}$. If $q\equiv1\pmod3$, the image lies in the normalizer of a split Cartan subgroup and $F$ defines a rational point of $X_s^+(q)$; $F$ has multiplicative reduction at the primes $\ell\ge5$ dividing $B$, so it is neither CM nor a cusp, contradicting Bilu--Parent--Rebolledo \cite{BPR} for $q\ne13$ and Balakrishnan--Dogra--M\"uller--Tuitman--Vonk \cite{BDMTV} for $q=13$.
-If $q\equiv2\pmod 3$ and $q\mid B$, the image of inertia at $q$ contains an element with eigenvalues $\{a,1\}$, $a\in\F_q^*\setminus\{\pm1\}$, which does not lie in the normalizer of a non-split Cartan subgroup. This proves (3).
-\end{proof}
-
-\begin{proposition}\label{prop:kraus}
-The cases left open in Theorem~\ref{thm:mod3}(2),(3) do not occur for $q<Q_0$: there are no solutions with $n\equiv1\pmod 3$, $n\ge4$, for primes $11\le q\le Q_1$, and none with $n=2$ for $11\le q\le Q_2$.
-\end{proposition}
-
 \begin{proof}
-Kraus's method \cite{Kraus}. Let $\ell=2kq+1$ be prime. Then $B^q\bmod\ell\in\mu_{2k}\cup\{0\}$.
-For $n=3j+1$ write $t=A/w$; then $a_\ell(F_{A,w})=\bigl(\tfrac{w}{\ell}\bigr)a_\ell(F_{t,1})$ and $B^q=w^3(2-t^3)$, so for $2-t^3\ne0$ the condition $B^q\in\mu_{2k}$ fixes $j\bmod q$ (when $2$ is not a $q$-th power modulo $\ell$), and $\bar\rho_{F,q}\cong\bar\rho_{E_{\rm CM},q}$ requires $\pm a_\ell(F_{t,1})\equiv a_\ell(E_{\rm CM})\pmod q$. This gives a set of admissible $(j\bmod q,\,j\bmod2)$ for each $\ell$; for every $q$ in the range the intersection over a few $\ell$ is empty. For $n=2$ ($w=1$) a single $\ell$ for which no $A\bmod\ell$ satisfies $4-A^3\in\mu_{2k}\cup\{0\}$ and $a_\ell(F_{A,1})\equiv a_\ell(F_{1,1})$ suffices.
+$A,B$ are odd. If $q\mid n$ we conclude by Darmon--Merel as in Section~\ref{sec:uniform}; assume $q\nmid n$. If $|A|=1$, then $2^n\mp1=B^q$, impossible by Mih\u{a}ilescu \cite{Mih}; assume $|A|>1$.
+
+\emph{Step 0: $3\mid n$, $n\ge6$.} Then $(2^{n/3})^3+(-A)^3=B^q$ with $v_2(2^{n/3})\ge2$, excluded by Chen--Siksek \cite{CS} for $q\le10^9$ and by Kraus \cite[see][Proposition~2.1]{CS} for $q\ge17$, who shows $v_2=1$ for any solution.
+
+From now on $n\in\{2,3\}$ or $n\not\equiv0\pmod3$.
+
+\emph{Step 1: the curve $E$.} By the proof of Theorem~\ref{thm:uniform}, $\bar\rho_{E,q}$ arises from one of the two newforms of level $54$ (we do not need to know which).
+For $n=3$ and $3\mid B$ the same argument gives level $18$ (potentially multiplicative reduction at $3$, conductor exponent $2$ preserved by level lowering), and $S_2(\Gamma_0(18))=0$; so $3\nmid B$ in all remaining cases (for $n\ne3$ because $2^n\bmod 9\in\{\pm2,\pm4\}$ is not a cube).
+
+\emph{Step 2: the curve $F$.} At primes $\ell\ge5$ dividing $B$ the model is minimal with multiplicative reduction and $q\mid v_\ell(\Delta_F)$.
+Tate's algorithm (a finite computation: $v_2(\Delta_F)$, $v_3(\Delta_F)$ are bounded, so the reduction type depends only on $(A,w)$ modulo $2^{11}$ and $3^6$) gives $v_3(N_F)=3$ for $r=1,2$, $v_3(N_F)=2$ for $n=3$, and
+\[
+v_2(N_F)=\begin{cases}2,\ 4 & r=2,\ j\ge1,\ A\equiv1,3\pmod 4,\\ 3,\ 4& n=2,\ A\equiv1,3\pmod4,\\ 6& r=1,\\ 3,\ 4 & n=3,\ A\equiv 1,3 \pmod 4.\end{cases}
+\]
+\emph{Irreducibility.} For $r=1,2$ the reduction at $3$ is potentially good with inertia acting through a group of order dividing $24$, so $\bar\rho_{F,q}|_{I_3}$ is semisimple of conductor exponent $3$; a reducible $\bar\rho_{F,q}$ would have semisimplification $\chi_1\oplus\chi_2$ with $\chi_1\chi_2$ unramified at $3$, hence even conductor exponent $2c(\chi_1)$. For $n=3$, $F$ has a rational $3$-isogeny and the argument of Section~\ref{sec:uniform} (Mazur--Kenku) applies.
+By level lowering, $\bar\rho_{F,q}$ arises from a newform $f$ of level $N_f=2^{v_2(N_F)}3^{v_3(N_F)}$: $108$ or $432$ ($r=2$, $j\ge1$), $216$ or $432$ ($n=2$), $1728$ ($r=1$), $72$ or $144$ ($n=3$).
+
+\emph{Step 3: $n\equiv2\pmod 3$, $n\ge5$.} For $\ell\ge5$ put $B_\ell(f)=\ell\cdot\mathrm{Norm}\prod_{a,b}(a_\ell(F_{a,b})-a_\ell(f))$, the product over $a\bmod\ell$ and $b\in\langle2\rangle\subset\F_\ell^*$ (the possible values of $A$ and $w$), with the factor replaced by $(\ell+1)^2-a_\ell(f)^2$ when $\ell\mid 4b^3-a^3$. Then $q\mid B_\ell(f)$. For each of the $9$ newforms of levels $108$ and $432$, $\gcd_{\ell\le200}B_\ell(f)$ has no prime factor $\ge11$.
+
+\emph{Step 4: the remaining cases, jointly.} For $n=2$, $n=3$ and $n\equiv1\pmod 3$ (with $n\ge4$) there are forms $f$ that survive Step~3: the curves of the pseudo-solutions $4-1^3=3$ (conductor $216$) and $8-(-1)^3=3^2$ (conductor $72$), and, at level $1728$, a curve with complex multiplication ($Y^2=X^3-1080X-13662$, $j=-12288000$).
+We use both curves at once: for a pair $(f,g)$ of newforms ($f$ for $F$, $g$ of level $54$ for $E$) put
+\[
+B_\ell(f,g)=\ell\cdot\prod_{a,b}\gcd\bigl(\mathrm{Norm}(a_\ell(F_{a,b})-a_\ell(f)),\ a_\ell(E_{a,b})-a_\ell(g)\bigr),
+\]
+with $a_\ell(\cdot)$ replaced by $(\ell+1)^2-a_\ell(\cdot)^2$ in both entries when $\ell$ divides $2^n-a^3$ (here $E_{a,b}:Y^2+3aXY+Cb^3Y=X^3$).
+The solution gives $q\mid B_\ell(f,g)$ for every $\ell\ge5$. For all pairs $(f,g)$ with $f$ of the levels in Step~2, $\gcd_{\ell\le150}B_\ell(f,g)$ is divisible only by $2$ and $3$, with one exception: $n=3$ and the curve $E_{-1}$ of conductor $72$ attached to $x=-1$ (whose second Frey curve is $E_0$ itself, as $(-1)^3+3^2=8$ is a solution with $q=2$). This pair is separated at $3$: $v_3(j(E_{-1}))=-1$, so $E_{-1}$ has potentially multiplicative reduction at $3$ and $\bar\rho_{E_{-1},q}(I_3)$ contains an element of order $q$, whereas for $3\nmid B$ one has $v_3(j(F))\ge3$, potentially good reduction and $|\bar\rho_{F,q}(I_3)|\mid 24$.
 \end{proof}
 
+\begin{remark}
+For $q\equiv1\pmod3$ the CM obstruction at level $1728$ can also be removed without the second curve: the image of $\bar\rho_{F,q}$ lies in the normalizer of a split Cartan subgroup, and Bilu--Parent--Rebolledo \cite{BPR} ($q\ne13$) and Balakrishnan--Dogra--M\"uller--Tuitman--Vonk \cite{BDMTV} ($q=13$) apply.
+For $q\equiv2\pmod 3$ the Cartan subgroup is non-split and no such theorem is available; the second Frey curve is what makes the argument uniform.
+Likewise, Kraus's method (choosing $\ell=2kq+1$) eliminates each of the obstructions for every fixed $q$ that we tried ($11\le q\le 10^4$), but only the joint sieve is uniform in $q$.
+\end{remark}
 \section{Computations}\label{sec:comp}
 All scripts are in the repository \url{https://github.com/chromealex/hodge}, branches \texttt{feature/beal-search} (directory \texttt{beal-search}) and \texttt{main} (directory \texttt{verification/proofs-review}).
 \begin{itemize}
@@ -486,7 +408,7 @@ All scripts are in the repository \url{https://github.com/chromealex/hodge}, bra
 \item Descent bound $\operatorname{rank}J(\Q)\le2$: \texttt{PROOF-AR40.md}, \texttt{PROOF-AR40-INDEPENDENT.md}; independent PARI checks \texttt{beal\_ar40\_descent\_check.py} and \texttt{dyadic37/desc37.py}.
 \item Logarithms and minors: \texttt{verifyAR43.mjs}; independent recomputation \texttt{beal\_ar43\_logs.py}.
 \item Case $q=7$: \texttt{verifyAR45.mjs} (class number, units, sieve) and \texttt{dyadic37/} (descent \texttt{desc37.py}, logarithms \texttt{logs37q.py}); independent re-implementations in \texttt{verification/proofs-review/}.
-\item Section~\ref{sec:eleven}: \texttt{dyadic3q/sieve3q.py}, \texttt{sieve3q2.py} (sieve), \texttt{desc37.py} (descent), \texttt{q11/chab11.py} ($2$-adic Chabauty), \texttt{q11/stoll11.py} (Selmer group, $\sigma$), \texttt{q11/stoll2/} (logarithms, the lattice $\Lambda$, the three regions: \texttt{lat3.py}, \texttt{r2check.py}, \texttt{rigor/}); details in \texttt{q11/stoll2/STOLL-RIGOR.md}.
+\item Section~\ref{sec:mod3}: \texttt{n2mod3/} (levels \texttt{local.py}, sieve \texttt{sieve.py}), \texttt{n1mod3/} (levels \texttt{local1.py}, sieve \texttt{sieve1.py}, curves of conductor $1728$ \texttt{curves1728.py}, $2$-adic signatures \texttt{sig1b.py}), \texttt{n2multifrey/} (joint sieves \texttt{joint\_all.py}, \texttt{joint\_n1.py}, \texttt{joint\_n3.py}; the case $n=3$ at $3$: \texttt{n3sig.py}, \texttt{n3\_3divy.py}), \texttt{kraus/} (Kraus's method for fixed $q$).
 \item Section~\ref{sec:uniform}: \texttt{darmon/dp1\_check.py} (newforms of level $18$ and $54$, conductor exponents at $3$, admissible primes), \texttt{darmon/fk\_check.py} (Freitas--Kraus invariants at $3$, Table~\ref{tab:three}), \texttt{darmon/fk\_cremona\_test.py} (the symplectic criterion tested on all $12$ congruences $E'[p]\cong E_0[p]$, $p=5,7$, in Cremona's tables); independent check \texttt{beal\_fk1\_check.py}.
 \end{itemize}
 
