@@ -112,3 +112,43 @@ for k in range(h+1):  # chart delta=(0..0,1,s_{k+1},..)
         f.write('ideal J=sat(I,ideal(%s))[1];\n' % ','.join(ys))
         f.write('ideal G=eliminate(J,%s);\nprint("RESULT"); print(G);\nquit;\n' % '*'.join(ys))
     print('wrote', fn, len(polys))
+
+# ---- added 2026-12-11 for paper9 full version (8e11560) ----
+def rank_mod(A):
+    A = A.copy() % p; r = 0; rows, cols = A.shape
+    for c in range(cols):
+        pr = next((i for i in range(r, rows) if A[i, c]), None)
+        if pr is None: continue
+        A[[r, pr]] = A[[pr, r]]; A[r] = A[r]*pow(int(A[r, c]), -1, p) % p
+        for i in np.nonzero(A[:, c])[0]:
+            if i != r: A[i] = (A[i]-A[i, c]*A[r]) % p
+        r += 1
+        if r == rows: break
+    return r
+if os.environ.get('INDEP'):
+    # images of q_j on Sym^2 ker L: matrix coker x pairs
+    Kb = K; dk = Kb.shape[1]
+    pairs = [(a, b) for a in range(dk) for b in range(a, dk)]
+    mats = []
+    for comp in range(1, h+2):
+        Mx = np.zeros((Pi.shape[0], len(pairs)), dtype=np.int64)
+        for bi in range(len(B)):
+            for (i, j), c in Q[comp][bi].items():
+                cc = modp(c)
+                # contribution of t_i t_j (i<=j) to the quadratic form evaluated on kernel coords: K[i,a]K[j,b]
+                ki, kj = Kb[i], Kb[j]
+                outer = (np.outer(ki, kj) + np.outer(kj, ki)) % p if i != j else (np.outer(ki, kj) * 2) % p
+                vec = np.array([outer[a, b] if a != b else outer[a, a] // 1 for a, b in pairs], dtype=np.int64)
+                vec = np.array([(outer[a, b] + outer[b, a]) % p if a != b else outer[a, a] for a, b in pairs], dtype=np.int64) * cc % p
+                Mx = (Mx + np.outer(Pi[:, bi], vec)) % p
+        mats.append(Mx)
+    rks = [rank_mod(Mx) for Mx in mats]
+    print('INDEP: rank q_j on Sym^2 ker L:', rks, ' rank of stacked (q_0..q_h):', rank_mod(np.vstack(mats)), ' sum:', sum(rks))
+if os.environ.get('ONE'):
+    polys = [polystr(PQ[1][row]) for row in range(PQ[1].shape[0])]
+    polys = [x for x in polys if x != '0']
+    fn = '/tmp/p9g_one_%d_%d_e%d.sing' % (n, d, e)
+    with open(fn, 'w') as f:
+        f.write('ring R=%d,(%s),dp;\noption(redSB);\n' % (p, ','.join(ys)))
+        f.write('ideal I=\n'+',\n'.join(polys)+';\nideal G=std(I);\nprint("DIM"); print(dim(G));\nquit;\n')
+    print('wrote', fn, len(polys))
