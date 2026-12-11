@@ -24,7 +24,7 @@ Monic model y^2 = x^11 - 3a^10, x=aU, a=12/kappa. L = E[x]/(x^11-3a^10), degree 
    Hence t ≡ 86 (mod 121) is impossible. For t ≡ 59 the only compatible class is P's, which forces v2(t) = -1.
    Conclusion: every rational point of T_(3,1) has t ≡ t0 (mod 121), t ∈ Z_11, and the same bad-place Kummer profile as P.
 
-Gaps for the reviewer: the 2-adic odd-t family was checked for k=1,2,3 and u mod 32 only (needs the AR126 §3 style
+Gaps for the reviewer (CLOSED in D3-3-LOCAL11.md §4): the 2-adic odd-t family was checked for k=1,2,3 and u mod 32 only (needs the AR126 §3 style
 argument for all k); 11-profile of class 86 by 200 random representatives (needs the AR127 §3 valuation argument:
 U ≡ alpha0 mod 11 in the cyclotomic factor).
 Next: AR142–146 analogue (local logarithms at 11, weight 6–9 units, functional f) to prove t = t0.

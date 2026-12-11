@@ -3476,3 +3476,8 @@ Classical quotient E0 of Frey curve by (0,0) has model discriminant -256ab c^4; 
 
 ## D3-1 — Family A^3+B^11=D^s Z^3: reduction of the core D=3 to one trace curve T_(3,1)
 Candidate (2026-12-11, family thread). Frey levels 486/3888 (2-adic as AR67; 3-adic exponent 5 by exhaustive classes mod 3^5), joint trace+cubic-unit-character sieve over all newform orbits (primes <=2500): B even impossible; B odd leaves j in {0,1}; j=0 by AR64. Hence every primitive nonzero solution gives a point of T_(3,1): Tr(eps z^11)=0, eps=X^2-2, X^3=3, which carries the point z=X from 2^3+1^11=9. Same scheme on D=5 reproduces AR66/AR81 (j=4); D=2 leaves j=1,7,8,10 (all with points). Not reviewed. See family-x3dy3/D3-REDUCTION.md, RESULTS.md, PORT-PLAN-T31.md.
+
+## D3-3 — T_(3,1)(Q)={P}; A^3+B^11=3^s Z^3 has only ±(2,1,1) (s=2)
+Files: family-x3dy3/D3-3-LOCAL11.md, family-x3dy3/T31/verifyT.py (D-general port of AR144–146; D=5 control reproduces
+f=(6,0,7,8,5,5,3,4,6,10,10,9,7,0,0), f(c)=3). D=3: f(c)=5 != 0. Also closes the two gaps of D3-2 (§4).
+Status: candidate, NOT reviewed; retains AR64 and the D-independent lemmas listed in §5. PRIORITY UNRESOLVED.

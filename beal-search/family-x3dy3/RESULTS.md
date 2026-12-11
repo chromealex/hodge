@@ -38,3 +38,8 @@ nonzero solutions of A^3+B^11=3Z^3 / =9Z^3 are ±(2,1,1) for 9 (none for 3).
 This is the exact analogue of (D=5, j=4, P) and the next curve to port AR86–146 to.
 
 D=2 needs four curves (j=1,7,8,10) plus the CM forms at j=0,10 — second priority.
+
+## D=3 closed (candidate, 2026-12-11): D3-1 + D3-2 + D3-3
+T_(3,1)(Q)={P} via the AR146 functional (f(c)=5); A^3+B^11=3Z^3 has no primitive nonzero solutions,
+A^3+B^11=9Z^3 only ±(2,1,1). Retains AR64 and the D-independent structural lemmas (D3-3 §5). Not reviewed.
+T31/verifyT.py is D-general (D=5 control reproduces AR144–146 exactly) — ready for the D=2 curves.
