@@ -1,5 +1,11 @@
 # BAKER3Q: an explicit exponent bound for x^3 + y^q = 2
 
+> **Update (Section 11, real two-log form):** the bound is now **q < 41338** (with the sieve,
+> |y| > 10^5) and **q < 159486** unconditionally, certified in ball arithmetic by
+> `baker3q_real.py`. Sections 1–10 (three-log kit, Q0 = 1.79·10^9) remain valid and serve as the
+> a-priori bound; Section 11 also gives a kit-independent route (Matveev + Laurent only):
+> q < 41545 / 160284.
+
 ## Theorem
 
 Let q be a prime with **q > Q0 = 1.79·10^9**. Then the equation x^3 + y^q = 2 has no
@@ -369,6 +375,10 @@ Without the sieve, Q0 = 8.41·10^9.
 
 ## 10. Files
 
+* `baker3q_real.py`, `baker3q_real.out`: Section 11, the real two-log form (python-flint,
+  optional cypari2 for the Part 0 sanity checks). Run with
+  `python3 baker3q_real.py > baker3q_real.out`; takes about 5 s.
+
 * `baker3q.py`: PARI field data; Sections 2–6 constants; Matveev; kit search with literal
   checks; Laurent; Gouillon with literal checks; iteration. Run with
   `python3 baker3q.py` (t0 = log 5) or `python3 baker3q.py --t0 11.512925464970229`.
@@ -379,6 +389,158 @@ Without the sieve, Q0 = 8.41·10^9.
 * `baker3q_interval.py`, `baker3q_interval.out`: rigorous re-verification (python-flint ≥ 0.6,
   `pip install python-flint`). It reads the parameter choices from the two `.out` files. Run
   with `python3 baker3q_interval.py > baker3q_interval.out`; takes about 10 s.
+
+## 11. Real two-log form (`baker3q_real.py`, `baker3q_real.out`)
+
+**Result.** Every solution of x^3 + y^q = 2 with |y| > 1, q prime, q ≥ 1000 has
+
+* **q < 41338** if |y| > 10^5 (by the §7 sieve this holds whenever q > 31);
+* **q < 159486** unconditionally (|y| ≥ 5 only).
+
+So **Q0' = 41338**, replacing Q0 = 1.79·10^9. Lower bound used: Laurent 2008 **Theorem 2**
+(Corollary 2 alone gives 1.65·10^5 resp. 3.34·10^5). All numbers are certified in ball arithmetic.
+
+### 11.1 The form
+
+Notation of §§1–2: z = -y, x^3 - 2 = z^q, gcd(z, 6) = 1, |z| ≥ 5, t = log|z|,
+x - θ = ε^k α^q, |k| ≤ (q-1)/2 (Lemma 2).
+
+* N(ε) = 1 (minimal polynomial X^3 - 3X^2 - 3X - 1) and N(x - θ) = x^3 - 2 = z^q, so
+  N(α)^q = z^q and, q being odd, **N(α) = z**.
+* Put **β := α^3 / z**. In the real embedding, z = N(α) = α·|σα|^2, so β = α^2/|σα|^2 > 0.
+  Hence no sign choice is needed: β > 0 automatically.
+* x^3 - 2 = (x - θ)(x^2 + xθ + θ^2), and the cube of x - θ = ε^k α^q gives
+  (x - θ)^3/(x^3 - 2) = ε^{3k} β^q. All three numbers are positive reals, so
+
+  **Λ_R := log((x-θ)^3/(x^3-2)) = 3k·log ε + q·log β** (real logarithms, no 2πi ambiguity,
+  no root of unity).
+
+**Smallness.** (x-θ)^3/(x^3-2) = (x-θ)^2/(x^2+xθ+θ^2) = 1 - w with w = 3xθ/(x^2+xθ+θ^2).
+* |w| ≤ 3θ|x|/(x^2 - θ|x|) = 3θ/(|x| - θ), and |log(1-w)| ≤ |w|/(1-|w|), so
+  |Λ_R| ≤ 3θ/(|x| - 4θ).
+* |x|^3 = |z^q + 2| ≥ |z|^q - 2. With q ≥ 1000 this gives
+  **log|Λ_R| ≤ c_up^R - q t/3, c_up^R = log(3θ) + δ = 1.3296613…, δ < 10^-200.**
+* Λ_R ≠ 0: equality (x-θ)^2 = x^2+xθ+θ^2 forces x = 0, and x = 0 is not a solution.
+
+So |Λ_R| ≈ 3θ/|x| ≈ 3θ|z|^{-q/3}: the same decay as the complex form, with one log fewer.
+
+### 11.2 Heights (exact)
+
+**h(ε) = (1/3) log ε = 0.449126.** ε > 1 is a unit, and its complex conjugates have modulus ε^{-1/2}.
+
+**h(β) = (2/3) t + |log β|/3** (exact, for gcd(z, 6) = 1). Proof:
+* O_K = Z[θ], since disc(X^3-2) = -108 = d_K. Hence O_K/(x - θ) ≅ Z/(x^3 - 2) is cyclic.
+* So for each prime l | z (l ≥ 5, unramified), the l-part of (x - θ) is 𝔩^{q e}, with 𝔩 a single
+  prime of degree 1 and e = v_l(z). (Two different primes above l would make the quotient
+  non-cyclic.)
+* Hence (α) = ∏ 𝔩^e. With (l) = 𝔩·𝔩*, N𝔩* = l^2, we get (β) = (α)^3/(z) = ∏ 𝔩^{2e} 𝔩*^{-e}.
+  The finite places contribute (1/3)Σ e·log N𝔩* = **(2/3) log|z|**.
+* Archimedean places: β_real = b := α^2/|σα|^2, and |β_σ| = |σα|^3/|z| = |σα|/|α| = b^{-1/2}. So
+  the contribution is (1/3)[log⁺ b + 2 log⁺ b^{-1/2}] = **(1/3)|log b|**.
+
+PARI cross-check (`baker3q_real.py`, Part 0): the formula holds to 10^-14 for 938 test numbers
+α = (x0 - θ)ε^s with gcd(x0^3 - 2, 6) = 1, computed from minimal polynomials. When 3 | x0^3 - 2,
+the formula is off by exactly (2/3)log 3, as expected, because 3 ramifies.
+
+**Correction to the original sketch: |β_σ| ≈ 1 is false in general.** The k-dependence enters
+through log β:
+* q·log β = Λ_R - 3k·log ε, so |log β| ≤ (3|k| log ε + |Λ_R|)/q ≤ (3/2) log ε.
+* Hence **h(β) ≤ (2/3)t + (1/2) log ε = (2/3)t + 0.6737**.
+* At t0 = log 10^5 this is a 9% increase of log A_β. In Theorem 2, the corresponding term in a_β is
+  (3/2)(ρ+1) log ε ≈ 24.9 next to 4t0 = 46.
+* The range |k| ≤ (q-1)/2 is optimal: α → αε^s changes k by multiples of q.
+
+### 11.3 Independence, signs, D
+
+* **Independence.** If ε^a β^b = 1, take the valuation at 𝔩 for a prime l | z (exists because
+  |z| > 1): 2e·b = 0, so b = 0, and then a = 0.
+* **k ≠ 0, signs.** q·log β = Λ_R - 3k·log ε with |3k log ε| ≥ 4.04 > |Λ_R|, so
+  sign(log β) = -sign(k). Write Λ_R = b2 log α2 - b1 log α1 with α1, α2 > 1 real and b1, b2
+  positive integers:
+  * for k < 0: (α1, b1, α2, b2) = (ε, 3|k|, β, q);
+  * for k > 0: (α1, b1, α2, b2) = (1/β, q, ε, 3k).
+
+  Both logs are real and positive, which is the hypothesis of Corollary 2 and the setting
+  |α_i| ≥ 1 of Theorem 2. Also h(1/β) = h(β).
+* **D.** Q(α1, α2) = K, because ε has degree 3, and R(α1, α2) = R. So **D = 3**.
+* In both orientations, b1/a2 + b2/a1 = q/a_ε + 3|k|/a_β, and
+  b' = q/(3 log A_ε) + 3|k|/(3 log A_β) ≤ q(1/log ε + 3/(4t)).
+
+### 11.4 Case k = 0 (Liouville)
+
+Here Λ_R = q log β, and β ≠ 1 because (x-θ)^3 ∉ Q.
+* If |β - 1| ≥ 1/2, then |Λ_R| ≥ q log(3/2) > e^{c_up^R}, which is impossible.
+* Otherwise |log β| ≥ (2/3)|β - 1|. The product formula in K gives
+  log|β - 1| ≥ -3h(β - 1) ≥ -3(h(β) + log 2), with h(β) ≤ (2/3)t + (log 2)/3.
+* Together: q ≤ 6 + 3(c_up^R + 4 log 2 + log 3/2)/t0, that is **q < 14.4 (t0 = log 5) and
+  q < 7.2 (t0 = log 10^5)**. This contradicts q ≥ 1000.
+
+### 11.5 Case k ≠ 0: Laurent 2008
+
+Source: the publisher's PDF of Acta Arith. 133 (2008), pp. 325–331. **Theorem 2 and Corollary 2
+were re-read from a 200-dpi rendering of p. 327** (the text extraction loses the square roots).
+
+**Corollary 2** (α_i, log α_i real and positive):
+* Statement: log|Λ| ≥ -C2 D^4 (max{log b' + 0.38, m/D, 1})^2 log A1 log A2, with C2(m) =
+  25.2, 23.4, 22.1, 21.1, 20.3, 19.7, 19.2, 18.8, 18.4, 18.1, 17.9 for m = 10, …, 30.
+* Our choices: log A_ε = (1/3) log ε and log A_β = (2/3)t + (1/2) log ε.
+* Best choice is m = 30. Final values: q < 1.651·10^5 (t0 = log 10^5) and q < 3.339·10^5
+  (t0 = log 5). This matches the rough estimate of about 3·10^5.
+
+**Theorem 2** (ρ > 1, 1/3 ≤ μ ≤ 1, σ = (1+2μ-μ^2)/2, λ = σ log ρ, H = h/λ + 1/σ,
+ω = 2(1+√(1+1/(4H^2))), θ_L = √(1+1/(4H^2)) + 1/(2H)):
+* Hypothesis (4): for α > 1 real, ρ|log α| - log α + 6h(α) = (ρ-1) log α + 6h(α). So we take
+  * a_ε = (ρ+1) log ε;
+  * a_β(t) = 4t + (3/2)(ρ+1) log ε.
+
+  The point is that 2D·h(β) = 4t, while ρ|log β| is only O(ρ): the real form does not pay ρ times
+  the height of β. This is why Theorem 2 beats Corollary 2 by a factor of 4 here.
+* Hypothesis (3): h is chosen ≥ 3(log(q_up(1/a_ε + 3/(2a_β(t0)))) + log λ + 1.75) + 0.06, ≥ λ,
+  ≥ (3/2) log 2. This is valid for all t ≥ t0, because the left side of (3) decreases in t.
+* Hypothesis (5): a_ε·a_β(t0) ≥ λ^2 is checked.
+* Conclusion: log|Λ| ≥ -C G^2 a1 a2 - √(ωθ_L) G - log(C' G^2 a1 a2), with G = h + λ/σ.
+  * C(t) decreases in a2 = a_β(t), so C ≤ C0 := C(t0) and C' ≤ C0'.
+  * Combined with §11.1, this gives
+
+    q ≤ 3C0 G^2 a_ε (4 + c_β/t) + 3(c_up^R + √(ωθ_L) G + log(C0' G^2 a_ε (4t + c_β)))/t.
+* **For all t ≥ t0**:
+  * the first term decreases in t;
+  * log(X(4t+c))/t decreases once log(X(4t0+c)) ≥ 1, which is checked.
+
+  So the value at t0 (a rational t0' ≤ t0) bounds every t ≥ t0. No sampling is involved.
+* Parameters searched: ρ ∈ {4, 4.5, …, 30}, μ ∈ {0.34, …, 1}, then a local refinement.
+* Iteration of q_up through log b': 1.788175·10^9 (the certified kit bound, §9) →
+  1.50·10^5 → 50878 → 42810 → 41584 → 41380 → 41345 → 41339 → 41338 (fixed point).
+  Every step uses the certified bound of the previous step.
+
+**Final data:**
+
+| t0 | ρ | μ | a_ε | a_β(t) | h | C0 | C0' | Q0' |
+|---|---|---|---|---|---|---|---|---|
+| log 10^5 | 11.3 | 0.572 | 16.5727 | 4t + 24.8591 | 32.0460 | 0.113545 | 0.264005 | **41338** |
+| log 5 | 7.15 | 0.568 | 10.9811 | 4t + 16.4717 | 37.4216 | 0.218975 | 0.502106 | **159486** |
+
+An independent mpmath re-implementation of the Theorem 2 formula reproduces 41337.33 at
+t = log 10^5. It also decreases monotonically for t = 12, 15, 30, 100 (40664, 37468, 30985, 26255).
+
+### 11.6 Kit-independent route
+
+Sections 5–6 (the Mignotte–Voutier kit and Gouillon) are only needed to start the iteration.
+`chain()` replaces them by Matveev alone:
+* For q in [lo, hi], use q ≤ hi, so q < F(hi). If F(hi) ≤ lo, the whole interval is excluded.
+* 11 intervals cover [41545, 1.94·10^15] (t0 = log 10^5) and [160284, 2.94·10^15] (t0 = log 5).
+* Combined with the certified Matveev bound (§4/§9): **q < 41545** (with sieve) and **q < 160284**
+  (unconditional), using only Matveev + Laurent + Liouville + the sieve.
+
+### 11.7 What this does not change / caveats
+
+* The bound needs q ≥ 1000. This is only used for δ < 10^-200 and for the k = 0 case; smaller q
+  are below Q0' anyway.
+* As before, nothing is said for q < Q0'. The sieve bound |y| > 10^5 still needs q > 31.
+* A larger sieve helps only slowly: |y| > 10^6, 10^7, 10^8 would give 37977, 35528, 33656
+  (printed in `baker3q_real.out` as hypothetical runs).
+* The Laurent constants and formulas are the only external input. The 1.75 in (3) could be
+  lowered for large h (Laurent's Remark), which is not used here.
 
 ## References used
 

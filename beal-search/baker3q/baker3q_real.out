@@ -1,0 +1,105 @@
+
+==============================================================================
+0. Sanity checks with PARI (identities F1, F2, F3; not needed for the proof)
+==============================================================================
+N(eps) = 1   minpoly(eps) = x^3 - 3*x^2 - 3*x - 1   disc(Z[theta]) = nfdisc(y^3-2) = -108 = poldisc = -108
+F2 (h(beta) = 2/3 log|N| + |log beta|/3, beta real > 0) checked on 938 pairs (x0, s), max deviation 3.6e-15
+
+==============================================================================
+1. Constants (256-bit balls)
+==============================================================================
+theta = [1.2599210498948731648 +/- 3.28e-20],  eps = [3.8473221018630726395 +/- 1.90e-20],  log eps = [1.3473773483293841009 +/- 1.82e-20]
+h(eps) = (1/3) log eps = [0.44912578277646136697 +/- 2.73e-21]
+c_up^R = log(3 theta) + delta <= 1.329661348854758   (delta < 1e-200, using q >= 1000)
+
+==============================================================================
+t0 = log 5  (t0' = 1.609437912434 <= log 5),  start: certified q < 8.406337e+09 (BAKER3Q Sec. 9)
+==============================================================================
+k = 0 (Liouville): q <= 14.4024  (contradiction with q >= 1000)
+iter 1: a-priori q <= 8.406337e+09:  Cor. 2 (m=30) q < 1.163011e+06;  Thm 2 (rho=7.2, mu=0.592) q < 5.166744e+05  ==> q < 5.166750e+05
+iter 2: a-priori q <= 5.166750e+05:  Cor. 2 (m=30) q < 3.993380e+05;  Thm 2 (rho=7.2, mu=0.572) q < 1.883763e+05  ==> q < 1.883770e+05
+iter 3: a-priori q <= 1.883770e+05:  Cor. 2 (m=30) q < 3.427804e+05;  Thm 2 (rho=7.15, mu=0.568) q < 1.634335e+05  ==> q < 1.634340e+05
+iter 4: a-priori q <= 1.634340e+05:  Cor. 2 (m=30) q < 3.351651e+05;  Thm 2 (rho=7.15, mu=0.568) q < 1.600622e+05  ==> q < 1.600630e+05
+iter 5: a-priori q <= 1.600630e+05:  Cor. 2 (m=30) q < 3.340549e+05;  Thm 2 (rho=7.15, mu=0.568) q < 1.595705e+05  ==> q < 1.595710e+05
+iter 6: a-priori q <= 1.595710e+05:  Cor. 2 (m=30) q < 3.338911e+05;  Thm 2 (rho=7.15, mu=0.568) q < 1.594979e+05  ==> q < 1.594980e+05
+iter 7: a-priori q <= 1.594980e+05:  Cor. 2 (m=30) q < 3.338667e+05;  Thm 2 (rho=7.15, mu=0.568) q < 1.594871e+05  ==> q < 1.594880e+05
+iter 8: a-priori q <= 1.594880e+05:  Cor. 2 (m=30) q < 3.338634e+05;  Thm 2 (rho=7.15, mu=0.568) q < 1.594856e+05  ==> q < 1.594860e+05
+iter 9: a-priori q <= 1.594860e+05:  Cor. 2 (m=30) q < 3.338627e+05;  Thm 2 (rho=7.15, mu=0.568) q < 1.594853e+05  ==> q < 1.594860e+05
+final Thm 2 data at qup = 159486: rho = 7.15, mu = 0.568, sigma = [0.90668800 +/- 3e-13], lambda = [1.7835572 +/- 3.16e-8], a_e = 10.981125, a_b(t) = 4t + 16.471688, h = 37.421643, C0 = [0.21897504 +/- 1.12e-9], C0' = [0.50210579 +/- 3.96e-9]
+RESULT t0 = log 5: every solution with |y| >= e^t0 and q >= 1000 has q < 159486
+
+==============================================================================
+t0 = log 10^5  (t0' = 11.512925464970 <= log 10^5),  start: certified q < 1.788175e+09 (BAKER3Q Sec. 9)
+==============================================================================
+k = 0 (Liouville): q <= 7.1746  (contradiction with q >= 1000)
+iter 1: a-priori q <= 1.788175e+09:  Cor. 2 (m=30) q < 6.530652e+05;  Thm 2 (rho=11.25, mu=0.598) q < 1.498819e+05  ==> q < 1.498820e+05
+iter 2: a-priori q <= 1.498820e+05:  Cor. 2 (m=30) q < 2.068552e+05;  Thm 2 (rho=11.3, mu=0.578) q < 5.087781e+04  ==> q < 5.087800e+04
+iter 3: a-priori q <= 5.087800e+04:  Cor. 2 (m=30) q < 1.715182e+05;  Thm 2 (rho=11.3, mu=0.572) q < 4.280916e+04  ==> q < 4.281000e+04
+iter 4: a-priori q <= 4.281000e+04:  Cor. 2 (m=30) q < 1.661776e+05;  Thm 2 (rho=11.3, mu=0.572) q < 4.158355e+04  ==> q < 4.158400e+04
+iter 5: a-priori q <= 4.158400e+04:  Cor. 2 (m=30) q < 1.652872e+05;  Thm 2 (rho=11.3, mu=0.572) q < 4.137903e+04  ==> q < 4.138000e+04
+iter 6: a-priori q <= 4.138000e+04:  Cor. 2 (m=30) q < 1.651367e+05;  Thm 2 (rho=11.3, mu=0.572) q < 4.134447e+04  ==> q < 4.134500e+04
+iter 7: a-priori q <= 4.134500e+04:  Cor. 2 (m=30) q < 1.651108e+05;  Thm 2 (rho=11.3, mu=0.572) q < 4.133852e+04  ==> q < 4.133900e+04
+iter 8: a-priori q <= 4.133900e+04:  Cor. 2 (m=30) q < 1.651064e+05;  Thm 2 (rho=11.3, mu=0.572) q < 4.133750e+04  ==> q < 4.133800e+04
+iter 9: a-priori q <= 4.133800e+04:  Cor. 2 (m=30) q < 1.651056e+05;  Thm 2 (rho=11.3, mu=0.572) q < 4.133733e+04  ==> q < 4.133800e+04
+final Thm 2 data at qup = 41338: rho = 11.3, mu = 0.572, sigma = [0.90840800 +/- 3e-13], lambda = [2.2027102 +/- 5.54e-9], a_e = 16.572741, a_b(t) = 4t + 24.859112, h = 32.045977, C0 = [0.11354479 +/- 4.31e-9], C0' = [0.26400502 +/- 2.48e-10]
+RESULT t0 = log 10^5: every solution with |y| >= e^t0 and q >= 1000 has q < 41338
+KIT-INDEPENDENT (t0 = log 5): every q in [160284, 2.9368e+15] is excluded (11 intervals); with Matveev (q < 2.9368e+15) this gives q < 160284
+KIT-INDEPENDENT (t0 = log 10^5): every q in [41545, 1.9420e+15] is excluded (11 intervals); with Matveev (q < 1.9420e+15) this gives q < 41545
+
+==============================================================================
+t0 = log 10^6 (hypothetical larger sieve, for comparison)  (t0' = 13.815510557964 <= log 10^6 (hypothetical larger sieve, for comparison)),  start: certified q < 1.788175e+09 (BAKER3Q Sec. 9)
+==============================================================================
+k = 0 (Liouville): q <= 6.9788  (contradiction with q >= 1000)
+iter 1: a-priori q <= 1.788175e+09:  Cor. 2 (m=30) q < 6.434700e+05;  Thm 2 (rho=11.85, mu=0.6) q < 1.402171e+05  ==> q < 1.402180e+05
+iter 2: a-priori q <= 1.402180e+05:  Cor. 2 (m=30) q < 2.013736e+05;  Thm 2 (rho=11.85, mu=0.578) q < 4.697506e+04  ==> q < 4.697600e+04
+iter 3: a-priori q <= 4.697600e+04:  Cor. 2 (m=30) q < 1.663530e+05;  Thm 2 (rho=11.85, mu=0.574) q < 3.937729e+04  ==> q < 3.937800e+04
+iter 4: a-priori q <= 3.937800e+04:  Cor. 2 (m=30) q < 1.610162e+05;  Thm 2 (rho=11.9, mu=0.572) q < 3.821358e+04  ==> q < 3.821400e+04
+iter 5: a-priori q <= 3.821400e+04:  Cor. 2 (m=30) q < 1.601172e+05;  Thm 2 (rho=11.9, mu=0.572) q < 3.801738e+04  ==> q < 3.801800e+04
+iter 6: a-priori q <= 3.801800e+04:  Cor. 2 (m=30) q < 1.599634e+05;  Thm 2 (rho=11.9, mu=0.572) q < 3.798381e+04  ==> q < 3.798400e+04
+iter 7: a-priori q <= 3.798400e+04:  Cor. 2 (m=30) q < 1.599366e+05;  Thm 2 (rho=11.9, mu=0.572) q < 3.797797e+04  ==> q < 3.797800e+04
+iter 8: a-priori q <= 3.797800e+04:  Cor. 2 (m=30) q < 1.599319e+05;  Thm 2 (rho=11.9, mu=0.572) q < 3.797694e+04  ==> q < 3.797700e+04
+iter 9: a-priori q <= 3.797700e+04:  Cor. 2 (m=30) q < 1.599311e+05;  Thm 2 (rho=11.9, mu=0.572) q < 3.797676e+04  ==> q < 3.797700e+04
+final Thm 2 data at qup = 37977: rho = 11.9, mu = 0.572, sigma = [0.90840800 +/- 3e-13], lambda = [2.2497073 +/- 5.03e-9], a_e = 17.381168, a_b(t) = 4t + 26.071752, h = 31.644597, C0 = [0.10620843 +/- 2.97e-9], C0' = [0.24750227 +/- 4.91e-9]
+RESULT t0 = log 10^6 (hypothetical larger sieve, for comparison): every solution with |y| >= e^t0 and q >= 1000 has q < 37977
+
+==============================================================================
+t0 = log 10^7 (hypothetical larger sieve, for comparison)  (t0' = 16.118095650958 <= log 10^7 (hypothetical larger sieve, for comparison)),  start: certified q < 1.788175e+09 (BAKER3Q Sec. 9)
+==============================================================================
+k = 0 (Liouville): q <= 6.8390  (contradiction with q >= 1000)
+iter 1: a-priori q <= 1.788175e+09:  Cor. 2 (m=30) q < 6.366234e+05;  Thm 2 (rho=12.35, mu=0.6) q < 1.331076e+05  ==> q < 1.331080e+05
+iter 2: a-priori q <= 1.331080e+05:  Cor. 2 (m=30) q < 1.973640e+05;  Thm 2 (rho=12.4, mu=0.578) q < 4.412530e+04  ==> q < 4.412600e+04
+iter 3: a-priori q <= 4.412600e+04:  Cor. 2 (m=30) q < 1.625549e+05;  Thm 2 (rho=12.4, mu=0.574) q < 3.687502e+04  ==> q < 3.687600e+04
+iter 4: a-priori q <= 3.687600e+04:  Cor. 2 (m=30) q < 1.572151e+05;  Thm 2 (rho=12.4, mu=0.572) q < 3.575725e+04  ==> q < 3.575800e+04
+iter 5: a-priori q <= 3.575800e+04:  Cor. 2 (m=30) q < 1.563081e+05;  Thm 2 (rho=12.4, mu=0.572) q < 3.556723e+04  ==> q < 3.556800e+04
+iter 6: a-priori q <= 3.556800e+04:  Cor. 2 (m=30) q < 1.561514e+05;  Thm 2 (rho=12.4, mu=0.572) q < 3.553439e+04  ==> q < 3.553500e+04
+iter 7: a-priori q <= 3.553500e+04:  Cor. 2 (m=30) q < 1.561241e+05;  Thm 2 (rho=12.4, mu=0.572) q < 3.552867e+04  ==> q < 3.552900e+04
+iter 8: a-priori q <= 3.552900e+04:  Cor. 2 (m=30) q < 1.561192e+05;  Thm 2 (rho=12.4, mu=0.572) q < 3.552763e+04  ==> q < 3.552800e+04
+iter 9: a-priori q <= 3.552800e+04:  Cor. 2 (m=30) q < 1.561183e+05;  Thm 2 (rho=12.4, mu=0.572) q < 3.552746e+04  ==> q < 3.552800e+04
+final Thm 2 data at qup = 35528: rho = 12.4, mu = 0.572, sigma = [0.90840800 +/- 3e-13], lambda = [2.2870956 +/- 1.73e-8], a_e = 18.054856, a_b(t) = 4t + 27.082285, h = 31.323229, C0 = [0.10078789 +/- 2.87e-10], C0' = [0.23531441 +/- 1.86e-9]
+RESULT t0 = log 10^7 (hypothetical larger sieve, for comparison): every solution with |y| >= e^t0 and q >= 1000 has q < 35528
+
+==============================================================================
+t0 = log 10^8 (hypothetical larger sieve, for comparison)  (t0' = 18.420680743952 <= log 10^8 (hypothetical larger sieve, for comparison)),  start: certified q < 1.788175e+09 (BAKER3Q Sec. 9)
+==============================================================================
+k = 0 (Liouville): q <= 6.7341  (contradiction with q >= 1000)
+iter 1: a-priori q <= 1.788175e+09:  Cor. 2 (m=30) q < 6.314925e+05;  Thm 2 (rho=12.8, mu=0.6) q < 1.276341e+05  ==> q < 1.276350e+05
+iter 2: a-priori q <= 1.276350e+05:  Cor. 2 (m=30) q < 1.942914e+05;  Thm 2 (rho=12.85, mu=0.58) q < 4.194369e+04  ==> q < 4.194400e+04
+iter 3: a-priori q <= 4.194400e+04:  Cor. 2 (m=30) q < 1.596302e+05;  Thm 2 (rho=12.9, mu=0.574) q < 3.496167e+04  ==> q < 3.496200e+04
+iter 4: a-priori q <= 3.496200e+04:  Cor. 2 (m=30) q < 1.542831e+05;  Thm 2 (rho=12.9, mu=0.574) q < 3.387922e+04  ==> q < 3.388000e+04
+iter 5: a-priori q <= 3.388000e+04:  Cor. 2 (m=30) q < 1.533691e+05;  Thm 2 (rho=12.9, mu=0.574) q < 3.369403e+04  ==> q < 3.369500e+04
+iter 6: a-priori q <= 3.369500e+04:  Cor. 2 (m=30) q < 1.532102e+05;  Thm 2 (rho=12.9, mu=0.574) q < 3.366183e+04  ==> q < 3.366200e+04
+iter 7: a-priori q <= 3.366200e+04:  Cor. 2 (m=30) q < 1.531818e+05;  Thm 2 (rho=12.9, mu=0.574) q < 3.365607e+04  ==> q < 3.365700e+04
+iter 8: a-priori q <= 3.365700e+04:  Cor. 2 (m=30) q < 1.531774e+05;  Thm 2 (rho=12.9, mu=0.574) q < 3.365520e+04  ==> q < 3.365600e+04
+iter 9: a-priori q <= 3.365600e+04:  Cor. 2 (m=30) q < 1.531766e+05;  Thm 2 (rho=12.9, mu=0.574) q < 3.365502e+04  ==> q < 3.365600e+04
+final Thm 2 data at qup = 33656: rho = 12.9, mu = 0.574, sigma = [0.90926200 +/- 3e-13], lambda = [2.3251896 +/- 1.96e-8], a_e = 18.728545, a_b(t) = 4t + 28.092818, h = 31.054353, C0 = [0.095925679 +/- 3.32e-11], C0' = [0.22375503 +/- 2.55e-9]
+RESULT t0 = log 10^8 (hypothetical larger sieve, for comparison): every solution with |y| >= e^t0 and q >= 1000 has q < 33656
+
+==============================================================================
+SUMMARY
+==============================================================================
+unconditional (|y| >= 5):        q < 159486
+with the sieve (|y| > 10^5):     q < 41338
+(if |y| > 10^6 were known:     q < 37977)
+(if |y| > 10^7 were known:     q < 35528)
+(if |y| > 10^8 were known:     q < 33656)
+all comparisons certified in ball/rational arithmetic; time 5 s
