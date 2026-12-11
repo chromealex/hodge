@@ -355,11 +355,12 @@ On its own, Theorem~\ref{thm:uniform} says nothing about $n\equiv1\pmod q$, the 
 In this section we prove Theorem~\ref{thm:main} for $q\ge 11$.
 Write $n=3j+r$ with $r\in\{0,1,2\}$ and $w=2^j$. Then $2^n-A^3=Cw^3-A^3$ with $C=2^r$, so a solution is also a primitive solution of $Cw^3+(-A)^3=B^q$, of signature $(3,3,q)$.
 Following Kraus \cite{Kraus} we attach to it the second Frey curve
-\[
-F=F_{A,j}:\ Y^2=X^3-3C\,Aw\,X+C(Cw^3+A^3),\qquad \Delta_F=-432\,C^2\,B^{2q}=-2^{4+2r}3^3B^{2q},
-\]
+\begin{gather*}
+F=F_{A,j}:\ Y^2=X^3-3C\,Aw\,X+C(Cw^3+A^3),\\
+\Delta_F=-432\,C^2\,B^{2q}=-2^{4+2r}3^3B^{2q},
+\end{gather*}
 (the general form is $Y^2=X^3+3C uvX+C(Cv^3-u^3)$ for $u^3+Cv^3$, here $u=-A$, $v=w$).
-The curve $E=E_{A,n}$ of Section~\ref{sec:uniform} always reduces to level $54$ and cannot see the trivial solution go away;
+The curve $E=E_{A,n}$ of Section~\ref{sec:uniform} reduces to level $54$ (when $3\nmid B$) and cannot see the trivial solution go away;
 the curve $F$ sees $j$, and its own obstructions (pseudo-solutions and a CM curve) are different points.
 Requiring both congruences at once removes all of them.
 
