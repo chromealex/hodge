@@ -1,0 +1,38 @@
+name: Beal AR145 two-place second-layer contradiction
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar145-obstruction.yml'
+      - 'beal-search/verifyAR145.py'
+      - 'beal-search/PROOF-AR145.md'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -euo pipefail
+          node beal-search/verifyAR144.mjs > ar144-replay.json
+          python3 beal-search/verifyAR145.py | tee ar145-replay.json
+          python3 - <<'PY'
+          import json
+          r=json.load(open('ar144-replay.json')); s=json.load(open('ar145-replay.json'))
+          w=next(d for d in r['directions'] if d['k']==9)
+          assert r['status']==s['status']=='PASS'
+          assert (w['linear'],w['quadratic'],w['abelian'])==([6,1],[2,5],[9,7])
+          assert s['nonzeroMismatch']==[3,6] and s['allNonzeroScalarsExcluded']
+          assert s['regularParameterResidues']==[91,119] and s['singularUnitPower']==[12,44]
+          print('AR145_AR144_GLOBAL_INPUT_AND_LOCAL_OBSTRUCTION_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar145-replay
+          path: |
+            ar144-replay.json
+            ar145-replay.json
