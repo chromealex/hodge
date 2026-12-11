@@ -227,18 +227,18 @@ The conductor exponents at $p\in\{2,3,5\}$ are given in Lemma~\ref{lem:tate} bel
 
 \begin{lemma}\label{lem:tate}
 Let $(A,B,Z)$ be a solution of \eqref{eq:main}. For a suitable choice of $\tau=\pm1$, the conductor exponent $f_p$ of $E_{A,Z}$ at $p\mid 6D$ is:
-\begin{center}
+\begin{center}\small
 \begin{tabular}{llll}
 \toprule
 $D$ & $p=2$ & $p=3$ & $p=5$\\
 \midrule
 $2$ & $6$ (II) if $s=1$; $4$ ($\mathrm I_0^*$) if $s=2$ & $3$ (II) & --\\
-$3$ & $1$ ($B$ even, $\mathrm I_n$ after rescaling); $4$ (II, $B$ odd) & $5$ (II if $s=1$, IV if $s=2$) & --\\
-$5$ & $1$ ($B$ even); $4$ (II, $B$ odd) & $3$ (II) & $2$ (II if $s=1$, IV if $s=2$)\\
+$3$ & $1$ ($B$ even, $\mathrm I_n$); $4$ ($B$ odd, II) & $5$ (II / IV) & --\\
+$5$ & $1$ ($B$ even, $\mathrm I_n$); $4$ ($B$ odd, II) & $3$ (II) & $2$ (II / IV)\\
 \bottomrule
 \end{tabular}
 \end{center}
-For $D=2$, $s=1$ and at $p=3,5$ the value holds for both $\tau$.
+Here II / IV means type II for $s=1$ and IV for $s=2$, and $\mathrm I_n$ means multiplicative after one rescaling. For $D=2$, $s=1$ and at $p=3,5$ the value holds for both $\tau$.
 \end{lemma}
 \begin{proof}
 If $u\in\Z_p^\times$ is a square, then $E_{uA,uZ}$ is the quadratic twist of $E_{A,Z}$ by $u$, hence isomorphic over $\Q_p$, and $v_p(dZ^3-A^3)$ is unchanged. So we may assume $Z=z_0$ with $z_0$ a fixed residue modulo $p$ (modulo $8$ if $p=2$) when $p\nmid Z$, and $A=a_0$ when $p\mid Z$. The remaining variable runs over $\Z_p$, subject to the local conditions of a solution: $\gcd(A,Z)$ prime to $p$, $p\nmid A$ if $p\mid D$, and $11\mid v_p(dZ^3-A^3)$.
@@ -253,17 +253,17 @@ For $D$ odd and $B$ odd, only one of the two signs $\tau$ gives $f_2=4$; for $D=
 Let $f$ be a newform of level $N$ as in Lemma~\ref{lem:frey} and $\mathfrak L\mid11$ a prime of its coefficient field with $\bar\rho_f\simeq\bar\rho_{E_{A,Z},11}$.
 For every prime $\ell\nmid 66N$ one has $a_\ell(f)\equiv \pm a_\ell(E_{a,z})\pmod{\mathfrak L}$, where $(a,z)\equiv(A,Z)\pmod\ell$, or $a_\ell(f)\equiv\pm(\ell+1)$ if $\ell\mid B$; and, if $\ell\nmid B$, the order-$11$ residue characters of $zX^s-a$ at every prime $\lambda\mid\ell$ of $E$ with $11\mid N\lambda-1$ coincide with those of $\pm\varepsilon^j$.
 Running over all newform orbits and all primes $\ell\le2500$, the pairs $(f,j)$ compatible with all these conditions and with Lemmas~\ref{lem:11B}, \ref{lem:filter} are:
-\begin{center}
-\begin{tabular}{llll}
+\begin{center}\small
+\begin{tabular}{lll}
 \toprule
-$D$ & level & surviving $j$ & remark\\
+$D$ & level & surviving $j$ (number of rational forms)\\
 \midrule
-$5$ & $1350$ & none & \\
-$5$ & $10800$ & $4$ & $4$ rational forms (twists of one curve)\\
-$3$ & $486$ & none & \\
-$3$ & $3888$ & $0$ ($2$ CM forms), $1$ ($2$ forms) & \\
-$2$, $s=1$ & $1728$ & $0,10$ ($4$ CM forms); $1,7$ ($4$ forms each); $8$ ($8$ forms) & \\
-$2$, $s=2$ & $432$ & $0,10$ (CM); $8$ ($2$ forms) &\\
+$5$ & $1350$ & none\\
+$5$ & $10800$ & $4$ ($4$, twists of one curve)\\
+$3$ & $486$ & none\\
+$3$ & $3888$ & $0$ ($2$ CM), $1$ ($2$)\\
+$2$, $s=1$ & $1728$ & $0,10$ ($4$ CM); $1,7$ ($4$ each); $8$ ($8$)\\
+$2$, $s=2$ & $432$ & $0,10$ (CM); $8$ ($2$)\\
 \bottomrule
 \end{tabular}
 \end{center}
