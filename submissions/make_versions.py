@@ -49,8 +49,8 @@ P = {
    msc="14J32, 11G15, 14D07, 32G20",
    kw="Calabi--Yau operators, complex multiplication, AESZ 258, Hodge conjecture, Schoen threefolds", stat=STAT_PLAIN, elsevier=True),
  "acta-beal": dict(src="BEAL", out="x3yq-2n-acta",
-   msc="11D41, 11G30, 14G05",
-   kw="generalized Fermat equation, Chabauty--Coleman method, descent, superelliptic curves", stat=STAT_PLAIN, acta=True),
+   msc="11D41, 11F80, 11G05, 11G30",
+   kw="generalized Fermat equation, Beal conjecture, modular method, Frey curves, multi-Frey, Chabauty--Coleman method, descent", stat=STAT_PLAIN, acta=True),
 }
 def build(key, d):
     if d["src"] == "BEAL":
