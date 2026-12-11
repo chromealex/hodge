@@ -173,6 +173,15 @@ pairrow(z, pp) = vector(#SB[pp], k, hil(z, SB[pp][k], pp) == -1);
 RE = [k | k <- [1..L.r1]];
 realsign(z) = { my(v = nfeltembed(L, z)); vector(#RE, k, real(v[RE[k]]) < 0); }
 print("real embeddings of L: ", L.r1);
+\\ GRH-free completeness (isotropy): D = full squareclass localization at all S-primes of L + real sign.
+\\ dim of target = sum_v dim L_v^*/2 + #real = 46; image of L(S,2) is isotropic for the Hilbert pairing, so dim <= 23.
+\\ If the 23 S-units (verified by idealfactor, no class group input) have D-rank 23 = r_S+1, then D(L(S,2)) = D(S-units).
+SPRIMES = concat(apply(P->P[2], PL));
+print("S-primes of L: ", #SPRIMES, "  total local dim: ", sum(i=1,#PL, sum(j=1,#PL[i][3], 1+#PL[i][3][j][2])) + L.r1);
+okS = 1; for(i=1,#gens, my(f = idealfactor(L, gens[i])); for(k=1,#f[,1], if(!setsearch(Set([2,3,11]), f[k,1].p), okS = 0)));
+print("all generators are S-units (idealfactor): ", okS, "   r_S+1 = ", L.r1+L.r2-1+#SPRIMES+1, "   #gens = ", #gens);
+DROWS = apply(z -> my(v = []); for(i=1,#PL, v = concat(v, locvec(z, PL[i]))); concat(v, realsign(z)), gens);
+print("rank of full localization D on generators: ", matrank(Mod(Mat(apply(r->r~, DROWS)), 2)));
 column(z) = {
   my(c = Vec(lift(ecoords(NE(z)))));
   c = concat(c, realsign(z));

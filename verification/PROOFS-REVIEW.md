@@ -10,7 +10,7 @@
 
 | Ветка | Файл | Проверенная версия |
 |---|---|---|
-| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md; n2mod3/N2MOD3.md 3bf9d59 (N23 checked) | f6ffa82 (D2 / A³+B¹¹=2ˢZ³ fully checked incl. R3-LOCAL and own j=8 2-descent); earlier d45ac15 (AR147, D3-1..D3-3 checked; AR135/136/138 superseded by verified AR144–147); earlier 3d6266e (N13 checked; AR145 triage, queued); earlier 1bc50dc (AR-Q11S = STOLL-RIGOR checked; AR142–144 triage); earlier 56953f3 (AR140/141 triage); earlier 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
+| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md; n2mod3/N2MOD3.md 3bf9d59 (N23 checked) | 1dfff7b (D2-U/LEVELS/PSEUDO checked: levels gap p=D,p|Z; paper read); earlier f6ffa82 (D2 / A³+B¹¹=2ˢZ³ fully checked incl. R3-LOCAL and own j=8 2-descent); earlier d45ac15 (AR147, D3-1..D3-3 checked; AR135/136/138 superseded by verified AR144–147); earlier 3d6266e (N13 checked; AR145 triage, queued); earlier 1bc50dc (AR-Q11S = STOLL-RIGOR checked; AR142–144 triage); earlier 56953f3 (AR140/141 triage); earlier 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
 | research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | 71444aa (HEAT-057 checked); earlier 81bd6bc (HEAT-054 checked); earlier e520e99 (HEAT-053 logic of Thm B checked; Lemma P/Thm A recompute queued); earlier d2c08e0 (HEAT-052 Lemmas 1–5 checked); earlier 92f4f85 (HEAT-051 checked, HEAT-052 Lemmas 2/3 checked); earlier 37beaea (BSD-STRING-23..42 triage, p=61 tower queued for Mac); earlier 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
 | research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | b3aa5c1 (PHYS-11 signed failed-cube measures: fix correct); earlier 0b9e593 (PHYS-11..14, O-N checked); earlier af3edf6 (RDH-6a checked, 6c open); earlier 284e886 (RDH-1/2/5 checked, RDH-6 open); earlier 658e722 (DP-1..4 checked, RDH open); earlier 3b38dbc (OT-A5/A7 checked, DP open); earlier 28becbe (OT-A1..A4 checked); earlier 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
 | main (Ходж) | verification/bloch-kato-5-3/PROOFS.md fa43c4d (BK-6..12 checked) | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
@@ -4093,6 +4093,38 @@ AR146 §2 опирается на Schaefer 1998, Prop. 2.2 и Thm 2.3; стра�
      * Все нечётные t из [−2¹², 2¹²] (4096), все t = u/2^k, k = 1..16, |u| < 2⁹ (8192), и 300 случайных t со знаменателями до 2³⁰ — **0 попаданий**. Значит, у T_(2,8) нет рациональных точек с v₂(t) ≤ 0, то есть карта s = 1 для j = 8 закрыта.
      * Условно по GRH (Cl(L)); полнота перебора опирается на локальное постоянство профиля по t (у ветки — сдвиг при k ≥ 2), согласуется со случайной проверкой.
 
+## Beal D2-U / LEVELS / PSEUDO и статья x3y11-dz3.tex (feature/beal-search 1dfff7b)
+
+**Итог:** (2) и (3) ВЕРНЫ, перепроверены своим кодом. (1) метод верен, но в переборе есть ПРОПУСК: случай p = D, p | Z не рассматривается. Выборочно уровни там те же, но строгого перебора нет — нужна правка в одну строку. Статья в целом корректна, ниже список правок текста.
+
+1. **Уровни (levels-proof/tate_prec.py, classes.py).**
+   * Код tate_prec.py прочитан построчно. Каждая проверка делимости либо решается по известным цифрам, либо даёт Insufficient. Точность произведения min(n₁+v₂, n₂+v₁) верна. Ветви Тейта (II/III/IV/I₀*/Iₙ*/IV*/III*/II*, рескейлинг) и показатели по Оггу (v(Δ) − m + 1; для p=2 у Iₙ* это v(Δ) − 4 − n) правильные. Сведение «WLOG Z = z₀» через твист на квадрат u ∈ Z_p^× законно.
+   * **ПРОПУСК:** в classes.py ветка `Afix` (p | Z) пропускается при `D % p == 0`. Но при p | D случай p | Z, p ∤ A допустим (лемма descent исключает только p | A). Например, D=2, Z чётное, A нечётное.
+   * Своя выборка PARI elllocalred (beal_family_levels_pdivZ_sample.py, по 400 пар (A, Z) с p | Z на каждое (D, s)): D=2 s=1 f₂=6 (оба τ); D=2 s=2 f₂ ∈ {4, 2}, один τ даёт 4; D=3 f₃=5; D=5 f₅=2 — совпадает с таблицей леммы lem:tate.
+   * Правка: убрать `or D%p==0` в цикле Afix и перезапустить.
+2. **Cl(F0)[11] = 0 без GRH (T31/refl.py) — ВЕРНО.**
+   * Свой пересчёт другим методом (beal_d2_reflection_check.py): аддитивный 11-адический логарифм в O_v/121 вместо мультипликативной проекции mod 11.
+   * Все 14 единиц из units-D.json проверены как алгебраические единицы (норма ±1, целый характеристический многочлен). Сертификат единиц не нужен: ранг 2 их проекций уже равен размерности собственного пространства.
+   * Ранги: D=2 в весе 2 quad 1, lin 1, both 2; в весах 4, 6, 8 — 2/1/2. Это точно как в refl-D2.txt. Для D=3 и D=5 both = 2 во всех весах.
+   * ε^10 mod 121 в линейном месте: 45 / 78 / 111 (не 1), поэтому c(1) = 0.
+   * Cl(F⁺) = 1 bnfcertify: D=2 (12 с), D=3 — сертифицировано мной; D=5 считается.
+   * Логика отражения (неразветвлённая куммерова прямая имеет вес 1, единичная решётка имеет кратность 2 в чётных весах) верна.
+3. **D=2, j=8 без GRH для L (runQD2.py) — ВЕРНО.**
+   * Свой счёт (beal_d2_j8_2descent.gp): 23 образующих — S-единицы (idealfactor); r_S + 1 = 23; ранг полной локализации D (все 6 S-простых плюс вещественный знак) равен 23; суммарная локальная размерность 46.
+   * Лучшая формулировка, чем в Remark rem:grh: образ L(S,2) изотропен для спаривания Гильберта (формула произведения), поэтому его размерность не больше 46/2 = 23. Значит, D(L(S,2)) = D(S-единиц) при любой Cl(L). Фраза «ядро локализации лежит в Sel» сама по себе этого не доказывает.
+   * Локальное постоянство профиля (a56f0d4: v_P(x) = 66, v_P(θ) = 60, порог v_π ≥ 6; при k ≥ 2 профиль равен профилю t = ∞) проверено — верно.
+4. **Pseudo (Prop. prop:pseudo).** Доказательство верно (α₀³ = w₀u₀, 3·4 ≡ 1 mod 11). Все 14 записей таблицы псевдорешений пересчитаны вручную (w₀ = D^sZ₀³ − A₀³, простые 2, 3, 5 вполне разветвлены). Утверждение «sieve optimal» — наблюдение, не теорема.
+5. **Вычитка статьи — правки.**
+   * (a) Лемма lem:tate: дополнить перебор случаем p = D, p | Z (см. п. 1).
+   * (b) Remark rem:grh и доказательство Prop. 2descent(3): заменить аргумент на изотропию (п. 3).
+   * (c) Lemma refl: «explicit certified unit» заменить на «explicit unit (norm ±1)»; явно указать конвенцию dim V_{χ^j} = rank E_{χ^j} + c(j).
+   * (d) RG: точное название — «Generalised Fermat equation: a survey of solved cases» (arXiv:2412.11933).
+   * (e) \bibitem{Kraus} нигде не цитируется.
+   * (f) \bibitem{AR} (проектные заметки) как источник лемм для D=5 — для журнала нужно вынести нужные леммы в текст или в приложение.
+   * (g) Sec. comp: «independent implementation» — уточнить, что это скрипты рецензента в verification/proofs-review/.
+   * (h) Утверждения о D=3, 5 (Thm unique, 2-descent (1)–(2)) проверены ранее (D3-2/D3-3, AR144–147).
+   * Остальное (лемма descent, 11B, Frey/неприводимость, a₁₁, cover11, R3, доказательство теоремы, Corollary) прочитано, ошибок нет.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -4102,6 +4134,7 @@ AR146 §2 опирается на Schaefer 1998, Prop. 2.2 и Thm 2.3; стра�
 
 ## Журнал
 
+- 2026-12-11: Beal 1dfff7b D2-U/LEVELS/PSEUDO + статья x3y11-dz3: (2) отражение и (3) GRH-free L верны (свой пересчёт); (1) пропуск случая p=D, p|Z в classes.py (выборочно уровни совпадают); правки текста (a)–(g).
 - 2026-12-11 (плановый проход 15:10): Beal f6ffa82 (D2 проверено), BSD 71444aa и YM b3aa5c1 без изменений; новых файлов proofs в main нет.
 - 2026-12-11: Beal D=2 — 2-спуск j=8, s=1 пересчитан своим кодом (надмножество Sel⁽²⁾ dim 2, 4 профиля, 0 попаданий при v₂(t) ≤ 0); D=2 проверено полностью (условно по GRH, AR64, AR85–146).
 - 2026-12-11: Beal D=2 (A³+B¹¹=2ˢZ³): уровни, сито, диски, шаг a₁₁ при l=11, веса единиц, функционалы f(c) для j=1,7,8,10 — своим кодом, совпало; не проверены лемма режима R3 (D5/вес 6) и 2-спуск j=8 s=1.
