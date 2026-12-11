@@ -57,3 +57,17 @@ height <= 60 besides (2,1,2)).
 => A^3+B^11=2^s Z^3 has no primitive nonzero solution with unit class j=8.
 Conditional on: GRH for the degree-33 field L (class group, S-units; or a D3-2 runQ-type argument),
 Cl(F0)[11]=0 (GRH, cert running), Frey levels (sampled Tate), retained AR lemmas. Not reviewed.
+
+## Local constancy of the 2-adic profile (completeness of the enumeration; reviewer request 12-11)
+Let pi=X (v_pi(2)=3), P the prime of L over 2 (e=33), v_P(x)=66 for x=aU (U a 2-unit), v_P(theta)=60, so
+v_P(x-theta)=60. If x'=x(1+eps) then (x'-theta)/(x-theta) = 1 + x eps/(x-theta) is a square in L_P as soon as
+v_P(x eps/(x-theta)) >= 2·33+1 = 67, i.e. v_P(eps) >= 61, i.e. v_pi(eps) >= 6 (v_P = 11 v_pi). Now
+U^11 = w(t) = kappa (t^3+2)/(t+X)^3 and 11 is a 2-adic unit, so v_pi(U'/U - 1) = v_pi(w(t')/w(t) - 1).
+(i) v2(t)=0: t^3+2 and t+X are units; t' = t + 2^K s changes w by a relative amount of v_pi >= 3K. So the
+    profile depends only on t mod 4 already (3K >= 6 for K=2); enumerated mod 2^11.
+(ii) v2(t)=-1, t=u/2: w = kappa (u^3+16)/(u+2X)^3 · (unit power of 2 cancels: 8/8); u^3+16 and u+2X are units;
+    u -> u + 2^K s changes w relatively by v_pi >= 3K: depends on u mod 4; enumerated mod 2^9.
+(iii) v2(t)=-k <= -2: w/kappa - 1 = [(1+2/t^3)/(1+X/t)^3] - 1 has v_pi >= 1+3k >= 7 >= 6, so the profile equals
+    that of t=infinity (U^11=kappa, a local point since 11th powers are bijective on 2-adic units); enumerated
+    k=2..16 for confirmation.
+Hence the finite enumeration covers all t with v2(t) <= 0, and none has a Sel-compatible profile.
