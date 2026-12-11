@@ -1,0 +1,11 @@
+E=ellinit([0,0,0,-34^2,0]);
+[M,xpm]=msfromell(E,1);
+print("N=",ellglobalred(E)[1]);
+cert(p)={my(ap=ellap(E,p),al=Mod(ap,p),p2=p^2,ph=vector(p-1,a,mseval(M,xpm,[oo,a/p])),c=vector(3,j,Mod(0,p)),mu,t,v);
+  for(a=1,p2-1, if(a%p==0,next);
+    v=mseval(M,xpm,[oo,a/p2]);
+    mu=Mod(v,p)/al^2 - Mod(ph[a%p],p)/al^3;
+    t=lift(Mod(a,p2)^(1-p)); t=((t-1)/p)%p;
+    c[1]+=mu; c[2]+=mu*t; c[3]+=mu*binomial(t,2));
+  [ap,lift(c)]};
+for(i=1,#P,print(P[i]," ",cert(P[i])));
