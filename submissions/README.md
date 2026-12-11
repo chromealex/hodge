@@ -8,7 +8,7 @@
 
 | # | Статья | Журнал | Папка | Стр. | Статус (2026-12-10) |
 |---|--------|--------|-------|------|---------------------|
-| 1 | ψ=5/3: цикл + Galois-структура + L-функция и Делинь (paper5, усилена) | ~~The Ramanujan Journal~~ (desk reject) → **Research in Number Theory** (Springer) | `rnt-guillera/` | 12 | готово, рецензент ОК — подаёт пользователь |
+| 1 | ψ=5/3: цикл + Galois-структура + L-функция и Делинь (paper5, усилена) | ~~The Ramanujan Journal~~ (desk reject) → **Research in Number Theory** (Springer) | `rnt-guillera/` | 12 | **ПОДАНО 2026-12-11 06:48 UTC, RNTB-S-26-00916** (EM rntb, редактор Sutherland) |
 | 2 | CM в неподвижной точке, AESZ 258 (paper6) | Journal of Number Theory (Elsevier) | `jnt-cm/` | 10 | подано ~11:48 UTC |
 | 3 | x^3+y^5=2^n и x^3+y^7=2^n (Beal) | Acta Arithmetica (IMPAN) | `acta-beal/` | 8 | ЖДЁТ q=11, не подавать |
 | 4 | Dwork + монoмиальные деформации четырёхмерных (paper) | manuscripta mathematica (Springer) | `manuscripta-dwork/` | 15 | подано, MAMA-S-26-00516 |
