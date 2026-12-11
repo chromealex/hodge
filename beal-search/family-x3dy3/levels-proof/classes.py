@@ -17,7 +17,7 @@ def run(D,s,p,Mmax=60,q=11):
         if z0%p==0: continue
         for A in range(p): stack.append(('Zfix',z0,A,1))
     for a0 in range(m0):
-        if a0%p==0 or D%p==0: continue      # p|Z case needs p∤A; if p|D then p|Z impossible? (handled by constraint below)
+        if a0%p==0: continue      # p|Z case (A a unit); includes p|D (reviewer 94e7af8)
         stack.append(('Afix',a0,0,1))
     while stack:
         kind,e,x,M=stack.pop()

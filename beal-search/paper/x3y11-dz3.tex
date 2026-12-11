@@ -185,7 +185,7 @@ If $11\mid B$ then $j=0$.
 If $11\mid B$ then $A,Z$ are $11$-adic units and $D^sZ^3\equiv A^3\pmod{11^{11}}$, so $A\equiv R^sZ\pmod{121}$ (cubing is bijective on $\Z_{11}^\times$).
 At the quadratic place $\alpha\equiv ZR^s(\omega^s-1)\pmod{121}$, and $(\omega^s-1)^2=-3\omega^s$ shows that $L_0(\alpha)$ lies in $\F_{11}\subset\F_{121}$.
 On the other hand $L_0(\alpha)=jL_0(\varepsilon)$, and the $\omega$-coordinate of $L_0(\varepsilon)$ at the quadratic place is
-nonzero: it equals $10$, $2$, $4$ for $D=2,3,5$ respectively (for $D=5$ see also \cite[\S2]{AR}). Hence $j=0$.
+nonzero: it equals $10$, $2$, $4$ for $D=2,3,5$ respectively. Hence $j=0$.
 \end{proof}
 
 \begin{lemma}[$11$-adic filter]\label{lem:filter}
@@ -246,7 +246,7 @@ We run Tate's algorithm \cite[IV.9]{Sil2} on residue classes of this variable mo
 \end{proof}
 
 \begin{remark}
-For $D$ odd and $B$ odd, only one of the two signs $\tau$ gives $f_2=4$; for $D=2$, $s=2$, the good sign depends on $A$ modulo $4$. This is why we keep $\tau$ free.
+For $D$ odd and $B$ odd, only one of the two signs $\tau$ gives $f_2=4$; for $D=2$, $s=2$, the good sign depends on $A$ modulo $4$, and when $2\mid Z$ the other sign gives $f_2=2$ (type $\mathrm{IV}^*$). The case $p\mid D$, $p\mid Z$ (so $A$ is a unit) is included in the enumeration. This is why we keep $\tau$ free.
 \end{remark}
 
 \begin{proposition}[Joint sieve]\label{prop:sieve}
@@ -417,7 +417,7 @@ and we use the classical $x-\theta$ map to $L^\times/L^{\times2}$, $L=E[x]/(x^{1
 \end{proposition}
 \begin{proof}[Outline]
 For (1) and (2) we use: the full bad-place localization of the $S$-units has the maximal rank, so the bad-place image of the Selmer group is computed without a class group certificate; the local images at $2,3,11$ attain their theoretical dimensions. The local profile of a rational parameter $t$ is locally constant in $t$; for odd $t$, i.e. $t=-r+2^{11k}u$ with $r^3=D$ in $\Z_2$, the profile is independent of $k\ge2$ by a dominance argument, and $k=1$ is enumerated. At $11$ the profile of the non-base disc is determined by a valuation argument in the cyclotomic factor.
-For (3) we use the class-independent localization of Remark~\ref{rem:grh}, the Hilbert pairing to replace incomplete local images by a safe superset of the Selmer group, the real sign, and an exhaustive enumeration of $2$-adic profiles of $t$ with $v_2(t)\le0$: all odd $t$ modulo $2^{12}$ and all $t=u/2^k$ with $1\le k\le16$. Local constancy: at the relevant places $v_P(x)=66$, $v_P(\theta)=60$, so a perturbation with $v_\pi\ge 6$ does not change the class; the case $v_2(t)\le-2$ coincides with the profile at $t=\infty$.
+For (3) we use the class-independent localization of Remark~\ref{rem:grh} (the image of $L(S,2)$ is isotropic for the Hilbert pairing, hence equals the $23$-dimensional image of the $S$-units), the Hilbert pairing to replace incomplete local images by a safe superset of the Selmer group, the real sign, and an exhaustive enumeration of $2$-adic profiles of $t$ with $v_2(t)\le0$: all odd $t$ modulo $2^{12}$ and all $t=u/2^k$ with $1\le k\le16$. Local constancy: at the relevant places $v_P(x)=66$, $v_P(\theta)=60$, so a perturbation with $v_\pi\ge 6$ does not change the class; the case $v_2(t)\le-2$ coincides with the profile at $t=\infty$.
 \end{proof}
 
 \section{The cyclotomic descent}\label{sec:phi}
@@ -445,7 +445,7 @@ $\Cl(F^+)[11]=0$ (certified by \texttt{bnfcertify}) and $\Cl(F_0)[11]=0$, by Lem
 For $D=2,3,5$ one has $\Cl(F_0)[11]=0$.
 \end{lemma}
 \begin{proof}
-Write $c(k)=\dim\Cl(F_0)[11]_{\chi^k}$. Since $[F_0:F^+]=2$, $\sum_{k\ \rm even}c(k)=\dim\Cl(F^+)[11]=0$. Let $V$ be the group of virtual units of $F_0$ modulo $11$th powers and $R\subset V$ the radical of the maximal unramified abelian extension of exponent $11$; by class field theory and Kummer duality $\dim R_{\chi^j}=c(1-j)$ \cite[Th.~2.8]{Gras}. For even $j\neq0$ the unit lattice has multiplicity $2$ in weight $j$ (one real place and one complex place of $E$), so $\dim V_{\chi^j}=2+c(j)=2$. At each place of $F_0$ above $11$ the only unramified Kummer line has character $\chi$, so $R_{\chi^j}$ localizes to zero for even $j$. For $j=2,4,6,8$ the projections to weight $j$ of the cyclotomic unit $\prod_a(1+\zeta_{11}^a)^{a^{-j}}$ and of an explicit certified unit of $F_0$ have independent localizations at the two places of $E$ above $11$ taken together (rank $2$; for $D=2$, $j=2$, the quadratic place alone gives rank $1$ and the linear place is needed). Hence $c(1-j)=0$. Finally $c(1)=0$ because $\varepsilon$ is not an $11$th power at the linear place. So all $c(k)$ vanish.
+Write $c(k)=\dim\Cl(F_0)[11]_{\chi^k}$. Since $[F_0:F^+]=2$, $\sum_{k\ \rm even}c(k)=\dim\Cl(F^+)[11]=0$. Let $V$ be the group of virtual units of $F_0$ modulo $11$th powers, viewed as an $\F_{11}[\operatorname{Gal}(F_0/E)]$-module, and write $V_{\chi^j}$ for its $\chi^j$-eigenspace, so that $\dim$ always means $\F_{11}$-dimension and $R\subset V$ the radical of the maximal unramified abelian extension of exponent $11$; by class field theory and Kummer duality $\dim R_{\chi^j}=c(1-j)$ \cite[Th.~2.8]{Gras}. For even $j\neq0$ the unit lattice has multiplicity $2$ in weight $j$ (one real place and one complex place of $E$), so $\dim V_{\chi^j}=2+c(j)=2$. At each place of $F_0$ above $11$ the only unramified Kummer line has character $\chi$, so $R_{\chi^j}$ localizes to zero for even $j$. For $j=2,4,6,8$ the projections to weight $j$ of the cyclotomic unit $\prod_a(1+\zeta_{11}^a)^{a^{-j}}$ and of an explicit unit of $F_0$ (an algebraic unit, checked by its norm $\pm1$) have independent localizations at the two places of $E$ above $11$ taken together (rank $2$; for $D=2$, $j=2$, the quadratic place alone gives rank $1$ and the linear place is needed). Hence $c(1-j)=0$. Finally $c(1)=0$ because $\varepsilon$ is not an $11$th power at the linear place. So all $c(k)$ vanish.
 \end{proof}
 
 \section{Local images at \texorpdfstring{$11$}{11}}\label{sec:local}
@@ -570,7 +570,7 @@ Let $(A,B,Z)$ be a solution. By Lemmas~\ref{lem:descent}--\ref{lem:filter}, Prop
 This proves Theorem~\ref{thm:main}. \qed
 
 \begin{remark}[Class groups]\label{rem:grh}
-No class group is assumed. Besides Lemma~\ref{lem:refl}, the only class group that occurs is that of the degree-$33$ field $L$ in the $2$-descent of Proposition~\ref{prop:2descent}(3), and it is not needed: the $23$ verified $S$-units of $L$ ($S$ the primes above $2,3,11$) have full rank $23=r_S+1$ under the complete bad-place and real square-class localization, so the localization of the Selmer group is computed exactly whatever $\Cl(L)$ is (the kernel of the localization consists of everywhere unramified classes split at $S$, and these satisfy all Selmer conditions).
+No class group is assumed. Besides Lemma~\ref{lem:refl}, the only class group that occurs is that of the degree-$33$ field $L$ in the $2$-descent of Proposition~\ref{prop:2descent}(3), and it is not needed: the $23$ verified $S$-units of $L$ ($S$ the primes above $2,3,11$) have full rank $23=r_S+1$ under the complete bad-place and real square-class localization, so the localization of the Selmer group is computed exactly whatever $\Cl(L)$ is. Indeed, let $L(S,2)\subset L^\times/L^{\times2}$ be the group of classes unramified outside $S$, and consider its image in $\bigoplus_{v\in S\cup\{\infty\}}L_v^\times/L_v^{\times2}$, a space of total dimension $46$ carrying the sum of the local Hilbert pairings. By the product formula this image is isotropic, so its dimension is at most $23$. The $23$ $S$-units already give a $23$-dimensional subspace of it, so the image of $L(S,2)$ equals the image of the $S$-units. The Selmer group lies in $L(S,2)$, so its bad-place image is cut out inside the image of the $S$-units by the local conditions, without any information on $\Cl(L)$.
 \end{remark}
 
 \section{Computations}\label{sec:comp}
@@ -578,19 +578,17 @@ All scripts are in the repository \texttt{github.com/chromealex/hodge}, branch \
 \texttt{levels-proof/tate\_prec.py}, \texttt{levels-proof/classes.py} (conductors, Lemma~\ref{lem:tate}), \texttt{jsieve.py} (joint sieve), \texttt{padic11.py} (Lemma~\ref{lem:filter}),
 \texttt{curve/cover11.py} (Lemma~\ref{lem:cover11}), \texttt{D2/sieve11all.py} (Lemma~\ref{lem:a11}), \texttt{descent2/} (Proposition~\ref{prop:2descent}),
 \texttt{T31/verifyT.py} and \texttt{D2/} (Sections~\ref{sec:local}--\ref{sec:functional}). The $D=5$ computation reproduces, with our own unit basis, the functional $f=(6,0,7,8,5,5,3,4,6,10,10,9,7,0,0)$, $f(c)=3$; this is a check of the $D$-general code.
-Every number in the tables was recomputed by an independent implementation written from the formulas.
+Every number in the tables was recomputed by a second implementation, written separately from the formulas and not sharing code with the first (directory \texttt{verification/proofs-review/} on branch \texttt{main} of the same repository); this includes the conductor table, the reflection ranks of Lemma~\ref{lem:refl}, the $S$-unit localization of Remark~\ref{rem:grh} and the pseudo-solution table.
 
 \begin{thebibliography}{99}
-\bibitem{AR} Project notes AR66, AR85--AR147, \texttt{beal-search/ORIGINAL-PROOF-CANDIDATES.md} in the repository cited in Section~\ref{sec:comp}.
 \bibitem{BD} M.~A.~Bennett and S.~R.~Dahmen, \emph{Klein forms and the generalized superelliptic equation}, Ann. of Math. 177 (2013), 171--239.
 \bibitem{BCDT} C.~Breuil, B.~Conrad, F.~Diamond and R.~Taylor, \emph{On the modularity of elliptic curves over $\Q$}, J. Amer. Math. Soc. 14 (2001), 843--939.
 \bibitem{Col} R.~F.~Coleman, \emph{Effective Chabauty}, Duke Math. J. 52 (1985), 765--770.
 \bibitem{DG} H.~Darmon and A.~Granville, \emph{On the equations $z^m=F(x,y)$ and $Ax^p+By^q=Cz^r$}, Bull. London Math. Soc. 27 (1995), 513--543.
 \bibitem{Gras} G.~Gras, \emph{Analysis of the classical cyclotomic approach to Fermat's last theorem}, Publ. Math. Besan\c{c}on (2010), 85--119.
-\bibitem{Kraus} A.~Kraus, \emph{Sur l'\'equation $a^3+b^3=c^p$}, Experiment. Math. 7 (1998), 1--13.
 \bibitem{PARI} The PARI~Group, \emph{PARI/GP version 2.19}, Univ. Bordeaux.
 \bibitem{PS} B.~Poonen and E.~F.~Schaefer, \emph{Explicit descent for Jacobians of cyclic covers of the projective line}, J. reine angew. Math. 488 (1997), 141--188.
-\bibitem{RG} M.~Ratcliffe and B.~Grechuk, \emph{A survey of the generalized Fermat equation}, arXiv:2412.11933.
+\bibitem{RG} M.~Ratcliffe and B.~Grechuk, \emph{Generalised Fermat equation: a survey of solved cases}, arXiv:2412.11933.
 \bibitem{Ribet} K.~A.~Ribet, \emph{On modular representations of $\operatorname{Gal}(\bar\Q/\Q)$ arising from modular forms}, Invent. Math. 100 (1990), 431--476.
 \bibitem{Sil2} J.~H.~Silverman, \emph{Advanced Topics in the Arithmetic of Elliptic Curves}, GTM 151, Springer, 1994.
 \bibitem{S2n} A.~Silaev, \emph{The equations $x^3+y^q=2^n$}, submitted.
