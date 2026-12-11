@@ -28,3 +28,17 @@ carries the same universal constant as the tame one (C = 1/2 = #Ш·Tam/32).
    Test: find weight-1 theta series g,h over Q(i) with 1 ⊂ V_gh and check numerically at p = 5.
 5. "Degree direction" for Q: Weil-étale cohomology (Lichtenbaum, Flach–Morin). No quick test.
 Honest assessment: every angle so far needs one exact rank-2 input (base case); chance of a full proof is very low.
+
+## Addendum: one-constant model for the mixed form (angle 1), derived 2026-12-11
+Basis of the 𝔓-part of E(K)⊗Z_p (p split, ι² = −1 in Z_p): Q_k = P_k − ι[i]P_k, paired with Q'_l = P_l + ι[i]P_l.
+Cyclotomic heights: h_c([i]P,[i]Q) = h_c(P,Q), h_c(P,[i]Q) = 0 for P,Q ∈ E(Q). Anticyclotomic (tame q) heights:
+h_q(P,Q) = 0 and h_q([i]P,[i]Q) = 0 for P,Q ∈ E(Q) (complex conjugation acts by −1 on G_q). With
+B_kl = h_q([i]P_k, P_l), s = B_12 − B_21, A = cyclotomic height matrix of P1,P2:
+    det( x·h_c + y·h_q )(Q_k,Q'_l) = 4x²·det A − y²·s².
+Predictions of a single Tan constant for the two-variable element over Γ_c × G_q:
+ (i) NO cross term t_c·t_q mod (𝔓, I³);  (ii) t_q² coefficient = −C·s² — the minus sign agrees with Jaswal (1.4);
+ (iii) t_c² coefficient = 4C·det A — consistent with Test 1 (cyclotomic constant = #Ш·Tam/tors²).
+Feasibility: exact reduction mod 𝔓 of the mixed values L(ψ·χ_c∘N·Ξ,1)/Ω is NOT cheap: Jaswal's Hermitian-square
+formula (Thm 7.2) covers only ring-class characters (χ∘N is not one), lfun gives only complex numbers (recognition
+in degree ≥ 25 fields), and formula (2.5) needs sums over (O_K/N)^×, N = 8·17·q·25 (~1e10 terms, wild at p).
+Same obstruction for derived elliptic units (angle 2): ray class fields of conductor 17·q·p^k, degree in the hundreds.
