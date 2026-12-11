@@ -9,9 +9,12 @@ curve of rank ≥ 2.** Literature and our own reductions all end at the same mis
   Questions 1–3 (Q3: is there a fixed algebraic number whose prime divisors contain every failure prime?).
   Heuristic: two independent criteria (cyclotomic + Coates–Liang–Sujatha) fail together with prob ~p⁻²,
   Σp⁻² < ∞ ⇒ finitely many failures expected. Heuristic only.
-- Coates–Liang–Sujatha: corank bounds for large ordinary p; per Banwait cannot give vanishing for infinitely many p.
+- Coates–Liang–Sujatha: per-prime criterion for ordinary p (used by Chang–Xiao as the source of Ш[p^∞]=0 at ordinary p<30000);
+  per Banwait it cannot give vanishing for infinitely many p.
 - Chang–Xiao, arXiv:2611.38422: y²=x³+39x (rank 2, CM by Z[i]), Ш[p^∞]=0 for all p < 30000 by the same
-  Pollack–Rubin L^± / ordinary criteria. **Prior art for HEAT-054-type range extensions** (other curve, larger range).
+  Pollack–Rubin L^+ criterion; their own contribution is the 1632 supersingular p ≡ 3 mod 4, ordinary p are quoted
+  from CLS and Banwait. **Prior art for HEAT-054-type range extensions** (other curve, larger range). They also
+  compare numerically the T²-coefficient with −2d_p mod p (d_p from p-adic heights): a direct numerical analogue of (Ж).
 - BCGS arXiv:2312.09301: Kolyvagin systems non-vanishing (ord κ = max r^± − 1); gives Selmer ranks / M_∞,
   not Ш(E/Q)[p^∞] = 0 for rank 2 over Q.
 
@@ -37,3 +40,6 @@ infinitely many p. Conjecturally Z = 1/2 = #Ш·Tam/32. Any proof of (Ж) for in
 ## What we can still do (low value)
 - HEAT-054 numerics (p ≤ 12433) stand; method not new (Chang–Xiao, Banwait).
 - Lemma T (HEAT-053) numerical check at composite conductor qℓ: running.
+
+Reviewer (main 8b0100d): reduction (Ж) ⇒ Ш[p]=0 for infinitely many p correct (via HEAT-039, conditional on Jaswal).
+Banwait 'Thm B', 'remains open' and Questions 1–3 quoted from the arXiv HTML (2609.08431), not re-checked by reviewer.
