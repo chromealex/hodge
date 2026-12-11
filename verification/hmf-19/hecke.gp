@@ -1,0 +1,14 @@
+numimage(M) = { my(B = List()); for (c = 1, #M, my(v = M[,c]);
+    foreach(B, b, v -= (conj(b)~*v)*b); my(n = sqrt(norml2(v))); if (n > 1e-25, listput(B, v/n)));
+  if (#B, matconcat(Vec(B)), matrix(#M~, 0)) };
+unitreps(I) = { my(Ol = lorder(I)); concat(eltsnorm(Ol, 1), eltsnorm(Ol, lift(eps))) };
+heckesetup(C, m, s) = { my(h = #C, d = 2*m+1, Bs = List());
+  for (i = 1, h, my(U = unitreps(C[i]), Pm = sum(k = 1, #U, rho(U[k], m, s))/#U);
+    my(im = numimage(Pm));
+    for (c = 1, #im, my(v = vectorv(h*d)); for (r = 1, d, v[(i-1)*d + r] = im[r, c]); listput(Bs, v)));
+  matconcat(Vec(Bs)) };
+heckemat(C, Ord, m, s, p, pi) = { my(h = #C, d = 2*m+1, T = matrix(h*d, h*d));
+  for (i = 1, h, foreach(neighbours(C[i], Ord, p, pi), J, my(c = classof(J, C), R = rho(c[2], m, s));
+      for (a = 1, d, for (b = 1, d, T[(i-1)*d + a, (c[1]-1)*d + b] += R[a, b]))));
+  T };
+restrictS(T, Bs) = { my(Bh = conj(Bs)~, Bp = matsolve(Bh*Bs, Bh), TS = Bp*T*Bs); if (norml2(T*Bs - Bs*TS) > 1e-20, error("S not preserved")); TS };

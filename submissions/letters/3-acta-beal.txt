@@ -2,13 +2,13 @@ To the Editors of Acta Arithmetica
 
 Dear Editors,
 
-I submit the manuscript "The equations x^3+y^5=2^n and x^3+y^7=2^n" for consideration in Acta Arithmetica.
+I submit the manuscript "The equations x^3+y^q=2^n" for consideration in Acta Arithmetica.
 
-The paper proves that A^3+B^5=2^n and A^3+B^7=2^n have no solutions in coprime integers A, B with |A|,|B|>1 and n>=2; equivalently, the generalized Fermat equations of signatures (3,5,n) and (3,7,n) have no primitive solution whose third term is a power of two. After known results dispose of the cases where n shares a factor with 15 (resp. 21), a descent in pure fields and a sieve reduce the problem to rational points on the genus-four curve x^3+y^5=2 (resp. the genus-six curve x^3+y^7=2) in the 2-adic residue disc at infinity. We show that the Mordell-Weil rank of the Jacobian is exactly 2 in both cases, by a (1-zeta_3)-descent and explicit divisors, and a uniform 2-adic Chabauty-Coleman argument then excludes the disc for all n at once.
+The paper proves that for every prime q>=5 and every n>=2 the equation A^3+B^q=2^n has no solutions in coprime integers A, B with |A|,|B|>1; equivalently, no primitive solution of the generalized Fermat equation of signature (3,q,r) has third term a power of two. For q>=11 the proof is uniform and combines two Frey curves attached to the same solution: the curve of Bennett, Vatsal and Yazdani for signature (q,q,3), which is always congruent to the curve of conductor 54 of the trivial solution 1+1=2, and Kraus's curve for signature (3,3,q). Each curve alone has obstructions (the trivial solution, pseudo-solutions, and a CM curve at level 1728); a joint sieve with both curves removes all of them. For q=5 and q=7 the modular method does not suffice, and the proof uses a descent in pure fields, a (1-zeta_3)-descent showing that the Jacobian of x^3+y^q=2 has rank 2, and a 2-adic Chabauty-Coleman argument in the residue disc at infinity.
 
-All computations (class groups, units, sieves, descents, Coleman integrals) can be reproduced with the PARI/GP and JavaScript scripts in the public repository https://github.com/chromealex/hodge, where independent re-implementations of the key steps are also provided.
+All computations (class groups, units, sieves, descents, Coleman integrals) can be reproduced with the PARI/GP scripts in the public repository https://github.com/chromealex/hodge, where independent re-implementations of the key steps are also provided.
 
-An AI system (Claude, Anthropic) was used to assist with computations, literature searches, drafting and re-checking; this is declared in the manuscript, and I take full responsibility for its content.
+An AI system (Claude Opus 5.5, Anthropic) was used to assist with computations, literature searches, drafting and re-checking; this is declared in the manuscript, and I take full responsibility for its content.
 
 The manuscript has not been published and is not under consideration for publication elsewhere.
 
