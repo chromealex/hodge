@@ -1,0 +1,5 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+form162 #0: gcd_l B_l = [2, 12; 3, 12]
+form162 #1: gcd_l B_l = 0
+form162 #2: gcd_l B_l = [2, 50; 3, 60]
+form162 #3: gcd_l B_l = [2, 8; 3, 12]

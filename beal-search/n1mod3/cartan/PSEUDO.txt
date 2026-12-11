@@ -1,0 +1,6 @@
+j(curve1)= -12288000  j(E_CM)= -12288000
+N(curve2)= 162 [2, 1; 3, 4]
+162 form 0 a_l = a_l(curve2) for l<200: False
+162 form 1 a_l = a_l(curve2) for l<200: True
+162 form 2 a_l = a_l(curve2) for l<200: False
+162 form 3 a_l = a_l(curve2) for l<200: False
