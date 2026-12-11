@@ -1,0 +1,14 @@
+C=19 r=0 jmin=1 level pairs [(171, 9), (171, 36), (171, 72), (171, 144), (513, 9), (513, 36), (513, 72), (513, 144)]
+ E-level 171: E-alone survivors ['171.0']
+ E-level 513: E-alone survivors ['513.7']
+ pair (171,9) done
+ pair (171,36) done
+ pair (171,72) done
+ pair (171,144) done
+ pair (513,9) done
+   SURVIVES 36.0 513.7 [13]
+ pair (513,36) done
+   SURVIVES 72.0 513.7 [13]
+ pair (513,72) done
+ pair (513,144) done
+RESULT C=19 r=0 jmin=1: [('36.0', '513.7', [13]), ('72.0', '513.7', [13])]

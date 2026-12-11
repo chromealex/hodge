@@ -1,0 +1,4 @@
+C=10 r=0 jmin=1 level pairs [(90, 36), (90, 72), (90, 144), (270, 36), (270, 72), (270, 144)]
+ E-level 90: E-alone survivors []
+ E-level 270: E-alone survivors []
+RESULT C=10 r=0 jmin=1: CLOSED (all q>=11)

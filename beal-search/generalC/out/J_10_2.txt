@@ -1,0 +1,9 @@
+C=10 r=2 jmin=1 level pairs [(90, 900), (90, 3600), (270, 900), (270, 3600)]
+ E-level 90: E-alone survivors ['90.1']
+ E-level 270: E-alone survivors ['270.0', '270.3']
+ pair (90,900) done
+   SURVIVES 3600.1 90.1 ['ZERO']
+ pair (90,3600) done
+ pair (270,900) done
+ pair (270,3600) done
+RESULT C=10 r=2 jmin=1: [('3600.1', '90.1', ['ZERO'])]

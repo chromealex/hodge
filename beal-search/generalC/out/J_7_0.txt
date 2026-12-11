@@ -1,0 +1,8 @@
+C=7 r=0 jmin=1 level pairs [(63, 9), (63, 36), (63, 72), (63, 144), (189, 9), (189, 36), (189, 72), (189, 144)]
+ E-level 63: E-alone survivors []
+ E-level 189: E-alone survivors ['189.2', '189.3']
+ pair (189,9) done
+ pair (189,36) done
+ pair (189,72) done
+ pair (189,144) done
+RESULT C=7 r=0 jmin=1: CLOSED (all q>=11)

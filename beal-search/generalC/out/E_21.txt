@@ -1,0 +1,2 @@
+C=21 E-levels [7, 21]
+  form 21.0 deg 1 survivors >=11: []

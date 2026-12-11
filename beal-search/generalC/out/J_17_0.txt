@@ -1,0 +1,4 @@
+C=17 r=0 jmin=1 level pairs [(153, 36), (153, 72), (153, 144), (459, 36), (459, 72), (459, 144)]
+ E-level 153: E-alone survivors []
+ E-level 459: E-alone survivors []
+RESULT C=17 r=0 jmin=1: CLOSED (all q>=11)

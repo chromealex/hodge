@@ -1,0 +1,8 @@
+C=28 r=2 jmin=1 level pairs [(126, 441), (126, 7056), (378, 441), (378, 7056)]
+ E-level 126: E-alone survivors ['126.0']
+ E-level 378: E-alone survivors ['378.1', '378.3', '378.4', '378.6']
+ pair (126,441) done
+ pair (126,7056) done
+ pair (378,441) done
+ pair (378,7056) done
+RESULT C=28 r=2 jmin=1: CLOSED (all q>=11)
