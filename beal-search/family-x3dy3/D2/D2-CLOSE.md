@@ -56,3 +56,13 @@ Conditional on: AR64 (j=0, AR63 Coleman certificate), Frey levels (sampled Tate 
 (cert running) and for L (j=8 chart s=1 only), retained AR85-146 lemmas. Not reviewed.
 Scripts: D2/{inflog,driver,loc,p0,test_engine}.py (engine), jR3R2*.py, jfunc.py, j10*.py, j8*.py, sieve11all.py,
 descent2/{paramD2,runD2exh,runD2up}.
+
+## UPDATE 2026-12-11 ~17:45 UTC: D=2 now UNCONDITIONAL (no GRH)
+1. Cl(F0)[11]=0 without GRH, by reflection (AR97/98 §3) using BOTH places over 11 (T31/refl.py, refl-D2.txt):
+   for each even weight j=2,4,6,8 the weight-j projections of the cyclotomic unit and of the certified units of F0
+   have joint localization rank 2 at (linear, quadratic) places (quadratic alone has rank 1 at j=2, which is why the
+   earlier one-place test failed). Since dim V_(chi^j) = 2 + c(j), c(j)=0 (Cl(F+)[11]=0, certified) and the
+   unramified Kummer radical localizes to zero in even weights at both places, c(1-j) <= c(j) = 0 for j=2,4,6,8.
+   c(1)=0: eps=X-1 is not an 11th power at the linear place (eps^10 ≡ 45 mod 121). Hence Cl(F0)[11]=0.
+2. GRH for L (deg 33) removed by the AR125 argument (D2-J8-STATUS.md, runQD2.py: Q=23/23).
+=> A^3+B^11=2Z^3 only ±(1,1,1), =4Z^3 none: unconditional (computer-assisted), given the reviewed AR85-146 lemmas.

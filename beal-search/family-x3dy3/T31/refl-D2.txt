@@ -1,0 +1,4 @@
+weight 2 rank quad-only 1 rank lin-only 1 rank both 2
+weight 4 rank quad-only 2 rank lin-only 1 rank both 2
+weight 6 rank quad-only 2 rank lin-only 1 rank both 2
+weight 8 rank quad-only 2 rank lin-only 1 rank both 2
