@@ -3481,3 +3481,11 @@ Candidate (2026-12-11, family thread). Frey levels 486/3888 (2-adic as AR67; 3-a
 Files: family-x3dy3/D3-3-LOCAL11.md, family-x3dy3/T31/verifyT.py (D-general port of AR144–146; D=5 control reproduces
 f=(6,0,7,8,5,5,3,4,6,10,10,9,7,0,0), f(c)=3). D=3: f(c)=5 != 0. Also closes the two gaps of D3-2 (§4).
 Status: candidate, NOT reviewed; retains AR64 and the D-independent lemmas listed in §5. PRIORITY UNRESOLVED.
+
+## D2 — A^3+B^11=2^s Z^3 (family extension of AR146, candidate, NOT reviewed)
+Curves T_(2,j), j=1,7,8,10 (j=0 by AR64). New 11-adic regimes (b not an 11th power with square leading term: extra
+weight-5 generator; linear place at a Weierstrass point for j=10) handled by a new exact log engine (validated on D=5).
+Non-t0 11-adic discs killed by the Frey trace at l=11 itself (a_11(f) ≡ ±a_11(E_{A,Z}) mod 11), except j=8 chart s=1
+(killed by exhaustive 2-adic Selmer profiles: v2(t)>=1 forced; GRH for a degree-33 field). t0-discs: AR146 functional,
+f(c) != 0 for all four curves. Result: A^3+B^11=2Z^3 only ±(1,1,1); =4Z^3 none. Conditions: AR64, sampled levels,
+GRH for Cl(F0)[11] (cert running), retained AR lemmas. Files: family-x3dy3/D2/D2-CLOSE.md, D2-J8-STATUS.md.
