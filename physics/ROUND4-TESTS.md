@@ -15,8 +15,9 @@
 ## N3 Heisenberg → AKLT path (spin-1 BLBQ, θ∈(0, arctan 1/3)) — ALIVE, needs a new idea
 - ED (periodic, S^z=0 sector): at L=10 the gap rises monotonically from 0.525 (θ=0) to 0.664 (AKLT). L=6, 8 similar. No sign of closing.
 - RP test (rp.py): the bond is reflection positive iff the realigned matrix of −h is PSD up to a shift along vec(I).
-  Optimising over all local unitaries U∈U(3) on the mirror side gives min-eig = −sin θ exactly (0 at θ=0). This matches
-  Lu Prop. S2 and shows that no on-site basis change rescues RP: the violation is exactly the Q⁺⊗Q⁺ term.
+  Numerical optimisation over local unitaries U∈U(3) on the mirror side (rp2.py, Nelder–Mead, 25 starts; local search, not a proof)
+  never beats min-eig = −sin θ (θ=0.05, 0.2, AKLT). This matches Lu Prop. S2: a local basis change most likely cannot rescue RP;
+  the violation is the Q⁺⊗Q⁺ term.
 - Idea to try: "approximately RP" doubling. The squaring map in the purity bootstrap tolerates an O(sin θ) negative part
   if the purity defects are small enough. Alternatively, interpolate through a Hamiltonian H(0)+t·(H_AKLT-type RP-violating part)
   with a perturbative (Yarotsky-type) bound at each scale.
