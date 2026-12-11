@@ -1,0 +1,43 @@
+name: Beal AR146 critical-series audit and single obstruction
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-ar146-review.yml'
+      - 'beal-search/verifyAR146.py'
+      - 'beal-search/PROOF-AR146.md'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -euo pipefail
+          python3 beal-search/verifyAR146.py | tee ar146-replay.json
+          python3 beal-search/verifyAR145.py > ar145-replay.json
+          node beal-search/verifyAR144.mjs > ar144-replay.json
+          python3 - <<'PY'
+          import json
+          a=json.load(open('ar146-replay.json'))
+          b=json.load(open('ar145-replay.json'))
+          c=json.load(open('ar144-replay.json'))
+          w=next(d for d in c['directions'] if d['k']==9)
+          assert a['status']==b['status']==c['status']=='PASS'
+          assert a['linear']==b['linearTraceRows'] and a['quadratic']==b['quadraticTraceRows']
+          assert (w['linear'],w['quadratic'],w['abelian'])==([6,1],[2,5],[9,7])
+          assert a['globalFunctional']==[6,0,7,8,5,5,3,4,6,10,10,9,7,0,0]
+          assert a['valueOnTangent']==3 and a['valueOnP']==0
+          print('AR146_INDEPENDENT_SERIES_AND_OBSTRUCTION_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ar146-review-replay
+          path: |
+            ar146-replay.json
+            ar145-replay.json
+            ar144-replay.json
