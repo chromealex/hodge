@@ -1,0 +1,4 @@
+C=2 r=2 jmin=1 level pairs [(18, 108), (18, 432), (54, 108), (54, 432)]
+ E-level 18: E-alone survivors []
+ E-level 54: E-alone survivors []
+RESULT C=2 r=2 jmin=1: CLOSED (all q>=11)

@@ -1,0 +1,8 @@
+C=10 E-levels [90, 270]
+  form 90.0 deg 1 survivors >=11: []
+  form 90.1 deg 1 survivors >=11: ['ZERO']
+  form 90.2 deg 1 survivors >=11: []
+  form 270.0 deg 1 survivors >=11: ['ZERO']
+  form 270.1 deg 1 survivors >=11: []
+  form 270.2 deg 1 survivors >=11: []
+  form 270.3 deg 1 survivors >=11: ['ZERO']

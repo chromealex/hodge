@@ -1,0 +1,6 @@
+C=2 r=1 jmin=1 level pairs [(18, 1728), (54, 1728)]
+ E-level 18: E-alone survivors []
+ E-level 54: E-alone survivors ['54.0', '54.1']
+   SURVIVES 1728.15 54.0 ['ZERO']
+ pair (54,1728) done
+RESULT C=2 r=1 jmin=1: [('1728.15', '54.0', ['ZERO'])]

@@ -1,0 +1,10 @@
+C=26 r=0 jmin=1 level pairs [(234, 36), (234, 72), (234, 144), (702, 36), (702, 72), (702, 144)]
+ E-level 234: E-alone survivors ['234.0']
+ E-level 702: E-alone survivors ['702.0', '702.1', '702.6', '702.7']
+ pair (234,36) done
+ pair (234,72) done
+ pair (234,144) done
+ pair (702,36) done
+ pair (702,72) done
+ pair (702,144) done
+RESULT C=26 r=0 jmin=1: CLOSED (all q>=11)

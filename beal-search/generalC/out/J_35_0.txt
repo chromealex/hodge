@@ -1,0 +1,8 @@
+C=35 r=0 jmin=1 level pairs [(315, 9), (315, 36), (315, 72), (315, 144), (945, 9), (945, 36), (945, 72), (945, 144)]
+ E-level 315: E-alone survivors ['315.0']
+ E-level 945: E-alone survivors []
+ pair (315,9) done
+ pair (315,36) done
+ pair (315,72) done
+ pair (315,144) done
+RESULT C=35 r=0 jmin=1: CLOSED (all q>=11)

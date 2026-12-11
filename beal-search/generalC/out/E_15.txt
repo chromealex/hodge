@@ -1,0 +1,2 @@
+C=15 E-levels [5, 15]
+  form 15.0 deg 1 survivors >=11: []
