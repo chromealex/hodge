@@ -15426,3 +15426,16 @@ Full text: yang-mills/T2F-I2-POLYMER-ROBUSTNESS.md §7; plan: yang-mills/T2F-PAP
 
 RDH-6c numerics (same thread, OT-LIPSCHITZ-TRANSPORT.md §12): wall speed ≈ 5/N² ∝ pressure for N = 5, 7, 9, no stick–slip;
 PN barrier ≪ pressure. RDH chain is not needed for the main T2F line.
+
+---
+
+## PHYS-14: Lemma TF (twist free energy) from the partition-function RG, no circularity (thread: T2F)
+
+Status: proof sketch with three checkpoints; PROOF REVIEW OPEN. Text: yang-mills/T2F-I1-AUDIT.md "Item 8, third update".
+Claim: |log Z_u − log Z_tw| <= C(g, N_*) A₀₁/L_lat² (A₀₁ = R² area in fine sites, L_lat = N_* × top block side).
+Argument: in Sussman's construction the chessboard lemma (lem:source-domains-4-15) is used only in the source chapters
+(citations at 61973, 96575–97911), so log Z of both theories comes from the RG induction C1–C4 alone. Non-wrapping terms coincide
+(centre change of variables moves the twist off any non-wrapping domain; non-wrapping consistency S4). Wrapping terms at level j
+have length >= L_j = N_* L^{K-j} and activity e^{-κ L_j}; summed over levels they give O(A₀₁/ℓ_top²). Top level: O(1) per top cell
+for fixed g, N_*. Then PHYS-10 costs <= C' per tile at every level. Checkpoints: (i) C1–C4 do not use the chessboard; (ii) the
+label/torus-dependent constants ℰ_{k,S} differ only via wrapping labels; (iii) anisotropic torus sides.

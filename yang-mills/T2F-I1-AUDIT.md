@@ -121,3 +121,37 @@ Sussman's Lean project builds and its theorems use only `propext, Classical.choi
 formal theorem covers only the untwisted theory on R^4 (cubic tori, infinite volume in all directions); no twisted action, no
 R^2 x T^2 limit. So the T2F existence input stays open; Lean supplies the untwisted comparison theory, AF of the selected couplings,
 and the single-step machinery already stated on anisotropic frames (`BlockFrame.extent : Fin 4 -> N`).
+
+## Item 8, third update (2026-12-11): Lemma TF without circularity (PHYS-14, proof sketch)
+
+Source: public YM4_1400.tex. `lem:source-domains-4-15` (chessboard for the law of the histories, 96692) is cited only at
+61973 (a convention on label sequences "required by" the source propositions), 96575–97911 (source chapters). The
+partition-function induction (C1–C4, large-field chapters ~61900–73100) does not use the chessboard. So the free energy
+`log Z` of either theory is available from the RG *before* any chessboard is applied, and Lemma TF can be proved from it.
+
+**PHYS-14 (Lemma TF, reduction).** Let Z_tw, Z_u be the twisted/untwisted Wilson partition functions on
+`T^2_big × T^2_L` (fine lattice, `L_lat = N_* L^K`, R²-area A₀₁ in fine sites). Assume (TF-a) the RG of both theories runs to the
+top level K with the same local data; (TF-b) "non-wrapping consistency" (S4): every term supported on a non-wrapping domain
+is the value of one Z^4 family; (TF-c) terms wrapping the T² cycles at level j have activity `<= e^{-kappa d_j(X)}` with
+`d_j(X) >= L_j := N_* L^{K-j}`, κ above the animal entropy; (TF-d) at the top level `|log Z_top| <= C(g, N_*) · #top cells` for
+both theories. Then
+
+    |log Z_u - log Z_tw| <= C(g, N_*) · A₀₁ / ℓ_top^2 = C'(g, N_*) · A₀₁ / L_lat^2,
+
+which is Lemma TF (ℓ_top = L_lat/N_*).
+*Proof sketch.* log Z = Σ_j (sum of the vacuum/polymer constants extracted at level j) + log Z_top. On a non-wrapping domain
+the twisted theory equals the untwisted one after a centre change of variables moving the twist stack outside the domain
+(T2F-I1-AUDIT item 5), so by (TF-b) the non-wrapping constants coincide. The difference is the sum over wrapping terms:
+at level j there are `<= C (A₀₁/ℓ_j^2) · C^{L_j}` of them per unit (rooted at a cell, length ≥ L_j), each `<= e^{-kappa L_j}`; the
+sum over j is geometric and dominated by the top levels, `<= C Σ_j (A₀₁/ℓ_j^2) e^{-(kappa - log C) L_j} <= C A₀₁/ℓ_top^2`. The top
+level contributes `<= C(g, N_*) A₀₁/ℓ_top^2` by (TF-d): upper bounds from sup bounds of the densities, lower bounds from a
+Gaussian neighbourhood of the classical minimum (twist eaters, resp. torons) of volume `>= e^{-C log beta}` per top cell. QED
+(sketch; the label-dependent constants ℰ_{k,S} (line 61932, "depend on the label and on the torus") must be shown to differ
+between the theories only through wrapping labels — this is the point to check).
+
+**Use in PHYS-10.** The sector-Hölder chessboard costs `exp(ΔF/n)` per tile, n = #tiles = Vol/l_fine^4 at level k. With TF,
+`ΔF/n <= C' A₀₁ l_fine^4 /(L_lat^2 Vol) = C' (l_fine/L_lat)^4 · (L_lat^2/L_lat^2) <= C'` since l_fine <= L_lat at every level below the
+top; at the top levels where tiles exceed the torus one can instead use tiles l² × T²_L, which need only x0, x1 reflections
+(PHYS-4). No circularity: TF uses only the partition-function RG, the chessboard is used only for source bounds.
+Checkpoints for the reviewer: (i) that no step of C1–C4 uses lem:source-domains-4-15; (ii) the ℰ_{k,S} point above;
+(iii) anisotropic sides (audit item 3).
