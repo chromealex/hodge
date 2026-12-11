@@ -1,0 +1,107 @@
+n=15 k=4 L ⊃ ['Q(sqrt-15)', 'Q(sqrt-3)', 'Q(sqrt5)']: 1 families
+   (1, 5, 5, 4)  tau^2 = zeta^0  (split by root-of-unity rescaling: True)
+n=15 k=11 L ⊃ ['Q(sqrt5)']: 1 families
+   (1, 9, 9, 11)  tau^2 = zeta^0  (split by root-of-unity rescaling: True)
+n=16 k=7 L ⊃ ['Q(sqrt2)']: 2 families
+   (1, 3, 5, 7)  tau^2 = zeta^8  (split by root-of-unity rescaling: True)
+   (1, 5, 3, 7)  tau^2 = zeta^8  (split by root-of-unity rescaling: True)
+n=16 k=9 L ⊃ ['Q(sqrt-2)', 'Q(i)', 'Q(sqrt2)']: 0 families
+n=20 k=9 L ⊃ ['Q(sqrt-5)', 'Q(sqrt5)', 'Q(i)']: 2 families
+   (1, 5, 5, 9)  tau^2 = zeta^0  (split by root-of-unity rescaling: True)
+   (1, 15, 15, 9)  tau^2 = zeta^10  (split by root-of-unity rescaling: True)
+n=20 k=11 L ⊃ ['Q(sqrt5)']: 2 families
+   (1, 4, 4, 11)  tau^2 = zeta^0  (split by root-of-unity rescaling: True)
+   (1, 14, 14, 11)  tau^2 = zeta^8  (split by root-of-unity rescaling: True)
+n=24 k=5 L ⊃ ['Q(sqrt-6)', 'Q(i)', 'Q(sqrt6)']: 2 families
+   (1, 3, 15, 5)  tau^2 = zeta^6  (split by root-of-unity rescaling: True)
+   (1, 15, 3, 5)  tau^2 = zeta^12  (split by root-of-unity rescaling: True)
+n=24 k=7 L ⊃ ['Q(sqrt-6)', 'Q(sqrt-3)', 'Q(sqrt2)']: 4 families
+   (1, 2, 14, 7)  tau^2 = zeta^16  (split by root-of-unity rescaling: True)
+   (1, 8, 8, 7)  tau^2 = zeta^0  (split by root-of-unity rescaling: True)
+   (1, 14, 2, 7)  tau^2 = zeta^0  (split by root-of-unity rescaling: True)
+   (1, 20, 20, 7)  tau^2 = zeta^16  (split by root-of-unity rescaling: True)
+n=24 k=11 L ⊃ ['Q(sqrt-6)', 'Q(sqrt3)', 'Q(sqrt-2)']: 4 families
+   (1, 3, 9, 11)  tau^2 = zeta^12  (split by root-of-unity rescaling: True)
+   (1, 9, 3, 11)  tau^2 = zeta^12  (split by root-of-unity rescaling: True)
+   (1, 15, 21, 11)  tau^2 = zeta^0  (split by root-of-unity rescaling: True)
+   (1, 21, 15, 11)  tau^2 = zeta^0  (split by root-of-unity rescaling: True)
+n=24 k=13 L ⊃ ['Q(i)', 'Q(sqrt-3)', 'Q(sqrt3)']: 0 families
+n=24 k=17 L ⊃ ['Q(i)', 'Q(sqrt2)', 'Q(sqrt-2)']: 2 families
+   (1, 3, 3, 17)  tau^2 = zeta^0  (split by root-of-unity rescaling: True)
+   (1, 15, 15, 17)  tau^2 = zeta^6  (split by root-of-unity rescaling: True)
+n=24 k=19 L ⊃ ['Q(sqrt6)', 'Q(sqrt-3)', 'Q(sqrt-2)']: 0 families
+n=30 k=11 L ⊃ ['Q(sqrt5)']: 3 families
+   (1, 4, 14, 11)  tau^2 = zeta^18  (split by root-of-unity rescaling: True)
+   (1, 14, 4, 11)  tau^2 = zeta^0  (split by root-of-unity rescaling: True)
+   (2, 3, 3, 22)  tau^2 = zeta^0  (split by root-of-unity rescaling: True)
+n=30 k=19 L ⊃ ['Q(sqrt-3)', 'Q(sqrt5)', 'Q(sqrt-15)']: 5 families
+   (1, 2, 8, 19)  tau^2 = zeta^0  (split by root-of-unity rescaling: True)
+   (1, 8, 2, 19)  tau^2 = zeta^0  (split by root-of-unity rescaling: True)
+   (1, 14, 26, 19)  tau^2 = zeta^10  (split by root-of-unity rescaling: True)
+   (1, 26, 14, 19)  tau^2 = zeta^10  (split by root-of-unity rescaling: True)
+   (2, 25, 25, 8)  tau^2 = zeta^10  (split by root-of-unity rescaling: True)
+=== part 2: Sym^2 identity + Fermat decomposability (all partner pairs mod n)
+n=15 k=4 fam (1, 5, 5, 4): Sym^2 const -t**9*(t - 1)**5; Hodge lines 1872, decomposable 1872 []
+n=15 k=11 fam (1, 9, 9, 11): Sym^2 const t**20*(t - 1)**12; Hodge lines 2592, decomposable 2592 []
+n=16 k=7 fam (1, 3, 5, 7): Sym^2 const t**10*(t - 1)**8; Hodge lines 4608, decomposable 4608 []
+n=16 k=7 fam (1, 5, 3, 7): Sym^2 const t**12*(t - 1)**8; Hodge lines 4608, decomposable 4608 []
+n=20 k=9 fam (1, 5, 5, 9): Sym^2 const t**14*(t - 1)**10; Hodge lines 4608, decomposable 4608 []
+n=20 k=9 fam (1, 15, 15, 9): Sym^2 const t**24*(t - 1)**10; Hodge lines 4608, decomposable 4608 []
+n=20 k=11 fam (1, 4, 4, 11): Sym^2 const -t**15*(t - 1)**12; Hodge lines 23040, decomposable 23040 []
+n=20 k=11 fam (1, 14, 14, 11): Sym^2 const -t**25*(t - 1)**12; Hodge lines 23040, decomposable 23040 []
+n=24 k=5 fam (1, 3, 15, 5): Sym^2 const t**8*(t - 1)**6; Hodge lines 52992, decomposable 52992 []
+n=24 k=5 fam (1, 15, 3, 5): Sym^2 const t**20*(t - 1)**6; Hodge lines 52992, decomposable 52992 []
+n=24 k=7 fam (1, 2, 14, 7): Sym^2 const -t**9*(t - 1)**8; Hodge lines 39936, decomposable 39936 []
+n=24 k=7 fam (1, 8, 8, 7): Sym^2 const -t**15*(t - 1)**8; Hodge lines 39936, decomposable 39936 []
+n=24 k=7 fam (1, 14, 2, 7): Sym^2 const -t**21*(t - 1)**8; Hodge lines 39936, decomposable 39936 []
+n=24 k=7 fam (1, 20, 20, 7): Sym^2 const -t**27*(t - 1)**8; Hodge lines 39936, decomposable 39936 []
+n=24 k=11 fam (1, 3, 9, 11): Sym^2 const t**14*(t - 1)**12; Hodge lines 18432, decomposable 18432 []
+n=24 k=11 fam (1, 9, 3, 11): Sym^2 const t**20*(t - 1)**12; Hodge lines 18432, decomposable 18432 []
+n=24 k=11 fam (1, 15, 21, 11): Sym^2 const t**26*(t - 1)**12; Hodge lines 18432, decomposable 18432 []
+n=24 k=11 fam (1, 21, 15, 11): Sym^2 const t**32*(t - 1)**12; Hodge lines 18432, decomposable 18432 []
+n=24 k=17 fam (1, 3, 3, 17): Sym^2 const t**20*(t - 1)**18; Hodge lines 20160, decomposable 20160 []
+n=24 k=17 fam (1, 15, 15, 17): Sym^2 const t**32*(t - 1)**18; Hodge lines 20160, decomposable 20160 []
+n=30 k=11 fam (1, 4, 14, 11): Sym^2 const -t**15*(t - 1)**12; Hodge lines 93312, decomposable 93312 []
+n=30 k=11 fam (1, 14, 4, 11): Sym^2 const -t**25*(t - 1)**12; Hodge lines 93312, decomposable 93312 []
+n=30 k=11 fam (2, 3, 3, 22): Sym^2 const -t**25*(t - 1)**24; Hodge lines 93312, decomposable 93312 []
+n=30 k=19 fam (1, 2, 8, 19): Sym^2 const -t**21*(t - 1)**20; Hodge lines 73152, decomposable 73152 []
+n=30 k=19 fam (1, 8, 2, 19): Sym^2 const -t**27*(t - 1)**20; Hodge lines 73152, decomposable 73152 []
+n=30 k=19 fam (1, 14, 26, 19): Sym^2 const -t**33*(t - 1)**20; Hodge lines 73152, decomposable 73152 []
+n=30 k=19 fam (1, 26, 14, 19): Sym^2 const -t**45*(t - 1)**20; Hodge lines 73152, decomposable 73152 []
+n=30 k=19 fam (2, 25, 25, 8): Sym^2 const -t**33*(t - 1)**10; Hodge lines 73152, decomposable 73152 []
+
+[exited with code 0]
+=== part 3: partner fields and non-vacuity
+n=15 k=4 fam (1, 5, 5, 4): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-15)', 'Q(sqrt-15)'): 0, ('Q(sqrt-15)', 'Q(sqrt-3)'): 576, ('Q(sqrt-3)', 'Q(sqrt-3)'): 0}
+n=15 k=11 fam (1, 9, 9, 11): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-15)', 'Q(sqrt-15)'): 0, ('Q(sqrt-15)', 'Q(sqrt-3)'): 0, ('Q(sqrt-3)', 'Q(sqrt-3)'): 0}
+  control n=15: random Hodge lines / decomposable: (161, 155)
+n=16 k=7 fam (1, 3, 5, 7): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-2)', 'Q(sqrt-2)'): 0, ('Q(i)', 'Q(sqrt-2)'): 0, ('Q(i)', 'Q(i)'): 0}
+n=16 k=7 fam (1, 5, 3, 7): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-2)', 'Q(sqrt-2)'): 0, ('Q(i)', 'Q(sqrt-2)'): 0, ('Q(i)', 'Q(i)'): 0}
+  control n=16: random Hodge lines / decomposable: (123, 113)
+n=20 k=9 fam (1, 5, 5, 9): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-5)', 'Q(sqrt-5)'): 0, ('Q(i)', 'Q(sqrt-5)'): 2304, ('Q(i)', 'Q(i)'): 0}
+n=20 k=9 fam (1, 15, 15, 9): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-5)', 'Q(sqrt-5)'): 0, ('Q(i)', 'Q(sqrt-5)'): 2304, ('Q(i)', 'Q(i)'): 0}
+n=20 k=11 fam (1, 4, 4, 11): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-5)', 'Q(sqrt-5)'): 0, ('Q(i)', 'Q(sqrt-5)'): 0, ('Q(i)', 'Q(i)'): 0}
+n=20 k=11 fam (1, 14, 14, 11): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-5)', 'Q(sqrt-5)'): 0, ('Q(i)', 'Q(sqrt-5)'): 0, ('Q(i)', 'Q(i)'): 0}
+  control n=20: random Hodge lines / decomposable: (145, 138)
+n=24 k=5 fam (1, 3, 15, 5): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-6)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-6)'): 0, ('Q(i)', 'Q(sqrt-6)'): 43776, ('Q(sqrt-2)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(sqrt-3)'): 0, ('Q(sqrt-2)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(i)'): 0, ('Q(i)', 'Q(sqrt-2)'): 0, ('Q(sqrt-2)', 'Q(sqrt-2)'): 0}
+n=24 k=5 fam (1, 15, 3, 5): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-6)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-6)'): 0, ('Q(i)', 'Q(sqrt-6)'): 43776, ('Q(sqrt-2)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(sqrt-3)'): 0, ('Q(sqrt-2)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(i)'): 0, ('Q(i)', 'Q(sqrt-2)'): 0, ('Q(sqrt-2)', 'Q(sqrt-2)'): 0}
+n=24 k=7 fam (1, 2, 14, 7): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-6)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-6)'): 30720, ('Q(i)', 'Q(sqrt-6)'): 0, ('Q(sqrt-2)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(sqrt-3)'): 0, ('Q(sqrt-2)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(i)'): 0, ('Q(i)', 'Q(sqrt-2)'): 0, ('Q(sqrt-2)', 'Q(sqrt-2)'): 0}
+n=24 k=7 fam (1, 8, 8, 7): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-6)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-6)'): 30720, ('Q(i)', 'Q(sqrt-6)'): 0, ('Q(sqrt-2)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(sqrt-3)'): 0, ('Q(sqrt-2)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(i)'): 0, ('Q(i)', 'Q(sqrt-2)'): 0, ('Q(sqrt-2)', 'Q(sqrt-2)'): 0}
+n=24 k=7 fam (1, 14, 2, 7): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-6)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-6)'): 30720, ('Q(i)', 'Q(sqrt-6)'): 0, ('Q(sqrt-2)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(sqrt-3)'): 0, ('Q(sqrt-2)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(i)'): 0, ('Q(i)', 'Q(sqrt-2)'): 0, ('Q(sqrt-2)', 'Q(sqrt-2)'): 0}
+n=24 k=7 fam (1, 20, 20, 7): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-6)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-6)'): 30720, ('Q(i)', 'Q(sqrt-6)'): 0, ('Q(sqrt-2)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(sqrt-3)'): 0, ('Q(sqrt-2)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(i)'): 0, ('Q(i)', 'Q(sqrt-2)'): 0, ('Q(sqrt-2)', 'Q(sqrt-2)'): 0}
+n=24 k=11 fam (1, 3, 9, 11): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-6)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-6)'): 0, ('Q(i)', 'Q(sqrt-6)'): 0, ('Q(sqrt-2)', 'Q(sqrt-6)'): 9216, ('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(sqrt-3)'): 0, ('Q(sqrt-2)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(i)'): 0, ('Q(i)', 'Q(sqrt-2)'): 0, ('Q(sqrt-2)', 'Q(sqrt-2)'): 0}
+n=24 k=11 fam (1, 9, 3, 11): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-6)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-6)'): 0, ('Q(i)', 'Q(sqrt-6)'): 0, ('Q(sqrt-2)', 'Q(sqrt-6)'): 9216, ('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(sqrt-3)'): 0, ('Q(sqrt-2)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(i)'): 0, ('Q(i)', 'Q(sqrt-2)'): 0, ('Q(sqrt-2)', 'Q(sqrt-2)'): 0}
+n=24 k=11 fam (1, 15, 21, 11): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-6)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-6)'): 0, ('Q(i)', 'Q(sqrt-6)'): 0, ('Q(sqrt-2)', 'Q(sqrt-6)'): 9216, ('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(sqrt-3)'): 0, ('Q(sqrt-2)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(i)'): 0, ('Q(i)', 'Q(sqrt-2)'): 0, ('Q(sqrt-2)', 'Q(sqrt-2)'): 0}
+n=24 k=11 fam (1, 21, 15, 11): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-6)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-6)'): 0, ('Q(i)', 'Q(sqrt-6)'): 0, ('Q(sqrt-2)', 'Q(sqrt-6)'): 9216, ('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(sqrt-3)'): 0, ('Q(sqrt-2)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(i)'): 0, ('Q(i)', 'Q(sqrt-2)'): 0, ('Q(sqrt-2)', 'Q(sqrt-2)'): 0}
+n=24 k=17 fam (1, 3, 3, 17): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-6)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-6)'): 0, ('Q(i)', 'Q(sqrt-6)'): 0, ('Q(sqrt-2)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(sqrt-3)'): 0, ('Q(sqrt-2)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(i)'): 0, ('Q(i)', 'Q(sqrt-2)'): 10944, ('Q(sqrt-2)', 'Q(sqrt-2)'): 0}
+n=24 k=17 fam (1, 15, 15, 17): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-6)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-6)'): 0, ('Q(i)', 'Q(sqrt-6)'): 0, ('Q(sqrt-2)', 'Q(sqrt-6)'): 0, ('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(sqrt-3)'): 0, ('Q(sqrt-2)', 'Q(sqrt-3)'): 0, ('Q(i)', 'Q(i)'): 0, ('Q(i)', 'Q(sqrt-2)'): 10944, ('Q(sqrt-2)', 'Q(sqrt-2)'): 0}
+  control n=24: random Hodge lines / decomposable: (126, 114)
+n=30 k=11 fam (1, 4, 14, 11): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(sqrt-15)', 'Q(sqrt-3)'): 0, ('Q(sqrt-15)', 'Q(sqrt-15)'): 0}
+n=30 k=11 fam (1, 14, 4, 11): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(sqrt-15)', 'Q(sqrt-3)'): 0, ('Q(sqrt-15)', 'Q(sqrt-15)'): 0}
+n=30 k=11 fam (2, 3, 3, 22): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(sqrt-15)', 'Q(sqrt-3)'): 0, ('Q(sqrt-15)', 'Q(sqrt-15)'): 0}
+n=30 k=19 fam (1, 2, 8, 19): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(sqrt-15)', 'Q(sqrt-3)'): 26496, ('Q(sqrt-15)', 'Q(sqrt-15)'): 0}
+n=30 k=19 fam (1, 8, 2, 19): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(sqrt-15)', 'Q(sqrt-3)'): 26496, ('Q(sqrt-15)', 'Q(sqrt-15)'): 0}
+n=30 k=19 fam (1, 14, 26, 19): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(sqrt-15)', 'Q(sqrt-3)'): 26496, ('Q(sqrt-15)', 'Q(sqrt-15)'): 0}
+n=30 k=19 fam (1, 26, 14, 19): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(sqrt-15)', 'Q(sqrt-3)'): 26496, ('Q(sqrt-15)', 'Q(sqrt-15)'): 0}
+n=30 k=19 fam (2, 25, 25, 8): Hodge lines by partner (E_K1,E_K2): {('Q(sqrt-3)', 'Q(sqrt-3)'): 0, ('Q(sqrt-15)', 'Q(sqrt-3)'): 26496, ('Q(sqrt-15)', 'Q(sqrt-15)'): 0}
+  control n=30: random Hodge lines / decomposable: (129, 107)
