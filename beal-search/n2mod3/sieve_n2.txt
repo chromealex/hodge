@@ -1,0 +1,15 @@
+PARI stack size set to 4000000000 bytes, maximum size set to 4000002048
+level 216 newforms 4 [1, 1, 1, 1]
+ form 0 y gcd factor: [2, 18; 3, 2; 5, 2]
+ form 1 y gcd factor: [3, 2; 7, 1]
+ form 2 y gcd factor: [3, 4; 7, 1]
+ form 3 y gcd factor: ZERO
+level 432 newforms 8 [1, 1, 1, 1, 1, 1, 1, 1]
+ form 0 y gcd factor: [2, 16; 3, 2]
+ form 1 y gcd factor: [3, 4; 5, 3]
+ form 2 y gcd factor: [3, 2; 7, 2]
+ form 3 y gcd factor: [3, 4; 7, 2]
+ form 4 y gcd factor: [3, 4; 5, 3]
+ form 5 y gcd factor: [2, 16; 3, 6]
+ form 6 y gcd factor: [2, 62; 3, 12; 7, 6]
+ form 7 y gcd factor: [2, 16; 3, 2]
