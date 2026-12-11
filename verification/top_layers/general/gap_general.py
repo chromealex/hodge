@@ -11,7 +11,7 @@ def monos(deg):
     return out
 Md=monos(d)
 def S(a): return frozenset(m for m in Md if all(x<=y for x,y in zip(m,a)))
-bound=comb(n//2+d,d)+comb(n//2+d-1,d-1)-(3*n*n//8+9*n//4+2)
+bound=comb(n//2+d,d)+comb(n//2+d-1,d-1)-(3*n*n+18*n+16)//8
 plane=comb(n//2+d,d)-(n//2+1)**2
 A=monos(sig)
 seen={}
