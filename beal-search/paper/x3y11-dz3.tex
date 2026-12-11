@@ -44,7 +44,7 @@ $(1-\zeta_{11})$-descent on its Jacobian, and determine the local images at $11$
 A single linear functional on simultaneous $11$-adic abelian logarithms at the two places above $11$ then shows
 that the known point is the only rational point in its $11$-adic residue disc. The remaining discs are removed by
 the Frey trace at $\ell=11$ itself and by a $2$-descent.
-For $D=3,5$ the result is unconditional apart from a Coleman integration certificate; for $D=2$ we assume GRH for
+For $D=3,5$ the result is unconditional (computer-assisted); for $D=2$ we assume GRH for
 one class group computation (degree $30$).
 \end{abstract}
 
@@ -68,8 +68,8 @@ Let $D\in\{2,3,5\}$ and $s\in\{1,2\}$. The solutions of \eqref{eq:main} in nonze
 \[
 (A,B,Z)=\pm(1,1,1)\ \text{ for } (D,s)=(2,1),\qquad (A,B,Z)=\pm(2,1,1)\ \text{ for } (D,s)=(3,2),
 \]
-and there are none for the other four pairs $(D,s)$. For $D=3,5$ this is unconditional, apart from the explicit Coleman
-integration certificate of Section~\ref{sec:j0} (which can be replayed exactly). For $D=2$ we assume the
+and there are none for the other four pairs $(D,s)$. For $D=3,5$ the proof is unconditional (it is computer-assisted: all
+computations are exact and certified, see Section~\ref{sec:comp}). For $D=2$ we assume the
 generalized Riemann hypothesis for one class group computation (Remark~\ref{rem:grh}).
 \end{theorem}
 
@@ -87,6 +87,8 @@ Write $r=3k+s'$ with $s'\in\{1,2\}$, and $D=D_1^{e}$ with $D_1\in\{2,3,5\}$, $e\
 
 Note that for \eqref{eq:main} primitivity is the same as pairwise coprimality, since $s\le 2<3$
 (a prime dividing two of $A,B,Z$ divides the third).
+
+This paper is a companion of \cite{S2n}, where we prove that $A^3+B^q=2^n$ has no solutions in coprime integers with $|A|,|B|>1$ for every prime $q\ge5$ and every $n\ge2$. Both papers treat the signature $(3,q,\cdot)$ with a third term supported on a fixed small set of primes: in \cite{S2n} the third term is a power of $2$ and $q$ varies, and there the multi-Frey method (two Frey curves for the same solution) is enough for $q\ge11$; here the third term is $D^sZ^3$ with $Z$ arbitrary, the exponent $q=11$ is fixed, and the modular method provably stops at the classes $j$ of Proposition~\ref{prop:pseudo}, so that the Chabauty-type analysis of the trace curves is unavoidable. The two papers share the descent in pure cubic fields, the joint use of Frey traces and residue characters, and the role of pseudo-solutions such as $1+1=2$ and $2^3-5=3$ as the exact obstructions to the modular method.
 
 \subsection*{Method}
 The proof has four layers, each of which we found necessary.
@@ -329,7 +331,7 @@ In Lemma~\ref{lem:descent} with $j=0$, $X^{11m}\alpha$ with $m=2$ ($s=1$) or $m=
 \end{proof}
 
 \begin{remark}
-The Coleman computation is a finite exact certificate; it has been reproduced twice (two independent implementations, on two machines). It is the only computational input for $D=3,5$ not obtained by a standard certified PARI routine.
+The only inputs are the rank statement of Tzermias (proved via Gross--Rohrlich) and standard properties of Coleman integrals on a curve with good reduction at $7$. The integrals are computed exactly in $\Z_7[t]/(t^3+t-1)$ modulo $7^{30}$ with an explicit error budget (all Frobenius cycles have $v_7(C_{30})=15>0$, so the linear system for the integrals has a unique solution), and the logarithms are needed only modulo $7^3$: $\log(Q_1-Q_0)=(126,336,336,98,266)$, primitive after division by $7$, spans the Mordell--Weil logarithm line. The computation was reproduced by an independent implementation. So Proposition~\ref{prop:j0} is a computer-assisted proof, not a conditional statement.
 \end{remark}
 
 \section{Trace curves and the genus-five quotient}\label{sec:trace}
@@ -587,6 +589,7 @@ Every number in the tables was recomputed by an independent implementation writt
 \bibitem{RG} M.~Ratcliffe and B.~Grechuk, \emph{A survey of the generalized Fermat equation}, arXiv:2412.11933.
 \bibitem{Ribet} K.~A.~Ribet, \emph{On modular representations of $\operatorname{Gal}(\bar\Q/\Q)$ arising from modular forms}, Invent. Math. 100 (1990), 431--476.
 \bibitem{Sil2} J.~H.~Silverman, \emph{Advanced Topics in the Arithmetic of Elliptic Curves}, GTM 151, Springer, 1994.
+\bibitem{S2n} A.~Silaev, \emph{The equations $x^3+y^q=2^n$}, submitted.
 \bibitem{Sch} E.~F.~Schaefer, \emph{Computing a Selmer group of a Jacobian using functions on the curve}, Math. Ann. 310 (1998), 447--471.
 \bibitem{Stoll} M.~Stoll, \emph{Chabauty without the Mordell--Weil group}, in: Algorithmic and Experimental Methods in Algebra, Geometry, and Number Theory, Springer 2017; arXiv:1506.04286.
 \bibitem{Tz} P.~Tzermias, \emph{Parametrization of low-degree points on a Fermat curve}, Acta Arith. 108 (2003), 25--35.
