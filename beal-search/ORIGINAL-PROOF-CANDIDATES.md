@@ -3459,3 +3459,6 @@ AR143 CI PASS. At the quadratic 11-adic completion the global phi ambient weight
 
 ## Candidate N23 — x^3+y^q=2^n, n ≡ 2 (mod 3): Frey curve of signature (3,3,q) with A=1, B=4
 For n=3k+2, w=2^k: 4w^3−x^3=y^q, Frey curve Y^2=X^3−12wxX+4(4w^3+x^3), Δ=−2^8·3^3·y^{2q}; 3∤y (2^n≡4,5 mod 9); v3(N)=3, v2(N)∈{2,4} (k≥1) or {3,4} (n=2); ρ̄ irreducible for q≥5 (odd conductor exponent at 3). Level 108/432: mod-ℓ sieve (ℓ≤200) kills all 9 newforms for q≥11. ⇒ no coprime solutions, |y|>1, for n≥5, n≡2 mod 3, all q≥5 (q=5,7 from the paper). n=2: only form 216 #3 = E_{x=1} (pseudo-solution 4−1=3) survives; with FK1 open only n=2, x≡1 mod 4, q≡±1 mod 8, q≥17. REVIEWER VERIFIED for n>=5 (main ac782b9). See beal-search/n2mod3/N2MOD3.md.
+
+## Candidate N13 — x^3+y^q=2^n, n ≡ 1 (mod 3), n ≥ 4 (takes over crazy-ideas B-R2(3))
+Frey Y^2=X^3−6wxX+2(2w^3+x^3), w=2^((n−1)/3), level 1728; sieve leaves 8 rational forms; exhaustive 2-adic twist signatures leave only x≡1 mod 4 with the CM curve j=−12288000. q≡1 mod 3 ⇒ point on X_s^+(q): Bilu–Parent–Rebolledo (q≥11, q≠13) + BDMTV (q=13) ⇒ contradiction. Corollary: for q=13 only n=1 remains (integral points of x^3+y^13=2); for all q≡1 mod 3, q≥13: only n=1, n=2 (q≡±1 mod 8), n=3 (q>10^9). DERIVED, unreviewed. See beal-search/n1mod3/N1MOD3.md.
