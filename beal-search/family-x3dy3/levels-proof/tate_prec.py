@@ -123,7 +123,7 @@ def tate(a,p,maxloops=6):
                     k=(n+3)//2
                     q1=a[2].divp(k).res(); q0=(-a[4].divp(n+3)).res()
                     if ((q1*q1-4*q0)%p!=0 if p!=2 else q1%2!=0):
-                        return ('I%d*'%n,vD-4-n,nres)
+                        return ('I%d*'%n,(2 if p>2 else vD-4-n),nres)
                     roots=pol_roots_modp([1,q1,-q0 % p],p) if False else [y for y in range(p) if (y*y+q1*y-((-q0)%p))%p==0]
                     # double root y0: Y^2+q1 Y + (-q0)... careful sign: Y^2 + a3,k Y - a6,n+3
                     roots=[y for y in range(p) if (y*y+q1*y+q0)%p==0]
@@ -133,7 +133,7 @@ def tate(a,p,maxloops=6):
                     k=(n+4)//2
                     c2=a[1].divp(1).res(); c1=a[3].divp(k).res(); c0=a[4].divp(n+3).res()
                     dist=(c1*c1-4*c2*c0)%p!=0 if p!=2 else c1%2!=0
-                    if dist: return ('I%d*'%n,vD-4-n,nres)
+                    if dist: return ('I%d*'%n,(2 if p>2 else vD-4-n),nres)
                     roots=[x for x in range(p) if (c2*x*x+c1*x+c0)%p==0]
                     assert roots
                     a=transform(a,p**((n+2)//2)*roots[0],0,0)
