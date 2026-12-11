@@ -1,212 +1,131 @@
+# 40 r=2 rows (q=1 scan) and 90 (row,q) jobs for r=3..5 rows; every line must show cand=0 / exact=0
 DONE B=1133058 M=1133110 W=52 cand=0 time=585.6s
-DONE B=113521 M=113558 W=37 cand=0 time=5.5s
 DONE B=113255 M=113285 W=30 cand=0 time=5.3s
-DONE B=11329 M=11355 W=26 cand=0 time=0.1s
 DONE B=1454 M=1475 W=21 cand=0 time=0.0s
-DONE B=11897 M=11922 W=25 cand=0 time=0.1s
-DONE B=119202 M=119233 W=31 cand=0 time=5.9s
-DONE B=14697 M=14724 W=27 cand=0 time=0.1s
 DONE B=1795882 M=1795934 W=52 cand=0 time=1419.6s
-DONE B=17926 M=17952 W=26 cand=0 time=0.1s
-DONE B=17969 M=17995 W=26 cand=0 time=0.1s
-DONE B=179520 M=179555 W=35 cand=0 time=13.5s
+DONE B=11329 M=11355 W=26 cand=0 time=0.1s
 DONE B=188946 M=188979 W=33 cand=0 time=15.1s
-DONE B=179946 M=179980 W=34 cand=0 time=13.7s
-DONE B=2314 M=2335 W=21 cand=0 time=0.0s
-DONE B=18868 M=18894 W=26 cand=0 time=0.2s
 DONE B=284550 M=284585 W=35 cand=0 time=34.2s
-DONE B=28493 M=28521 W=28 cand=0 time=0.4s
-DONE B=23307 M=23335 W=28 cand=0 time=0.3s
-DONE B=28425 M=28454 W=29 cand=0 time=0.3s
 DONE B=354 M=372 W=18 cand=0 time=0.0s
-DONE B=3677 M=3699 W=22 cand=0 time=0.0s
-DONE B=285225 M=285261 W=36 cand=0 time=41.6s
-DONE B=29918 M=29948 W=30 cand=0 time=0.4s
+DONE B=11897 M=11922 W=25 cand=0 time=0.1s
 DONE B=451019 M=451055 W=36 cand=0 time=111.6s
-DONE B=45174 M=45204 W=30 cand=0 time=1.0s
-DONE B=36954 M=36982 W=28 cand=0 time=0.6s
-DONE B=45067 M=45098 W=31 cand=0 time=1.0s
+DONE B=119202 M=119233 W=31 cand=0 time=5.9s
 DONE B=5838 M=5861 W=23 cand=0 time=0.0s
-DONE B=47434 M=47465 W=31 cand=0 time=1.0s
-DONE B=569 M=589 W=20 cand=0 time=0.0s
-DONE B=58584 M=58617 W=33 cand=0 time=1.5s
-DONE B=7499 M=7523 W=24 cand=0 time=0.0s
-DONE B=714867 M=714906 W=39 cand=0 time=225.4s
-DONE B=71445 M=71479 W=34 cand=0 time=2.3s
+DONE B=179520 M=179555 W=35 cand=0 time=13.5s
+DONE B=113521 M=113558 W=37 cand=0 time=5.5s
+DONE B=17926 M=17952 W=26 cand=0 time=0.1s
 DONE B=71614 M=71645 W=31 cand=0 time=2.3s
+DONE B=18868 M=18894 W=26 cand=0 time=0.2s
+DONE B=179946 M=179980 W=34 cand=0 time=13.7s
+DONE B=14697 M=14724 W=27 cand=0 time=0.1s
+DONE B=23307 M=23335 W=28 cand=0 time=0.3s
+DONE B=17969 M=17995 W=26 cand=0 time=0.1s
+DONE B=9264 M=9292 W=28 cand=0 time=0.1s
+DONE B=28425 M=28454 W=29 cand=0 time=0.3s
+DONE B=2314 M=2335 W=21 cand=0 time=0.0s
+DONE B=285225 M=285261 W=36 cand=0 time=41.6s
+DONE B=28493 M=28521 W=28 cand=0 time=0.4s
+DONE B=36954 M=36982 W=28 cand=0 time=0.6s
+DONE B=29918 M=29948 W=30 cand=0 time=0.4s
+DONE B=45174 M=45204 W=30 cand=0 time=1.0s
+DONE B=45067 M=45098 W=31 cand=0 time=1.0s
+DONE B=569 M=589 W=20 cand=0 time=0.0s
+DONE B=3677 M=3699 W=22 cand=0 time=0.0s
+DONE B=47434 M=47465 W=31 cand=0 time=1.0s
+DONE B=714867 M=714906 W=39 cand=0 time=225.4s
+DONE B=58584 M=58617 W=33 cand=0 time=1.5s
+DONE B=75197 M=75232 W=35 cand=0 time=2.5s
+DONE B=7499 M=7523 W=24 cand=0 time=0.0s
+DONE B=71445 M=71479 W=34 cand=0 time=2.3s
 DONE B=92870 M=92901 W=31 cand=0 time=3.6s
 DONE B=911 M=933 W=22 cand=0 time=0.0s
-DONE B=75197 M=75232 W=35 cand=0 time=2.5s
-DONE B=9264 M=9292 W=28 cand=0 time=0.1s
 DONE B=1095 M=1146 W=51 cand=0 time=0.0s
-DONE B=11294 M=11344 W=50 cand=0 time=0.1s
-DONE B=130 M=154 W=24 cand=0 time=0.0s
+DONE B=1098 M=1152 q=2 W=54 near=888001 exact=0 time=1.5s
+DONE B=1095 M=1146 q=2 W=51 near=883157 exact=0 time=1.5s
 DONE B=1098 M=1152 W=54 cand=0 time=0.0s
-DONE B=1162 M=1197 W=35 cand=0 time=0.0s
-DONE B=144 M=188 W=44 cand=0 time=0.0s
-DONE B=147 M=192 W=45 cand=0 time=0.0s
-DONE B=156 M=201 W=45 cand=0 time=0.0s
-DONE B=1760 M=1800 W=40 cand=0 time=0.0s
-DONE B=1858 M=1896 W=38 cand=0 time=0.0s
-DONE B=252 M=292 q=2 W=40 cand=44199 time=0.1s
-DONE B=266 M=310 q=3 W=44 near=3709786 exact=0 time=4.5s
-DONE B=2818 M=2860 q=2 W=42 near=5910292 exact=0 time=26.0s
-DONE B=414 M=459 q=2 W=45 cand=122581 time=0.2s
-DONE B=417 M=460 q=3 W=43 near=14794132 exact=0 time=20.9s
-DONE B=4472 M=4518 W=46 cand=0 time=0.0s
-DONE B=4718 M=4762 W=44 cand=0 time=0.0s
-DONE B=677 M=724 q=3 W=47 near=65007955 exact=0 time=123.6s
-DONE B=7111 M=7158 W=47 cand=0 time=0.0s
-DONE B=719 M=767 W=48 cand=0 time=0.0s
-DONE B=75 M=101 q=2 W=26 cand=3293 time=0.0s
-DONE B=81 M=120 q=4 W=39 near=2329082 exact=0 time=1.7s
-DONE B=83 M=122 q=4 W=39 near=2591818 exact=0 time=1.9s
-DONE B=89 M=128 q=4 W=39 near=3515494 exact=0 time=2.5s
-DONE B=144 M=188 q=3 W=44 cand=543812 time=1.0s
-DONE B=1095 M=1146 q=2 W=51 cand=883157 time=2.2s
-DONE B=130 M=154 q=2 W=24 cand=10882 time=0.0s
+DONE B=1095 M=1146 q=3 W=51 near=279367501 exact=0 time=877.2s
+DONE B=1098 M=1152 q=3 W=54 near=281812715 exact=0 time=910.4s
+DONE B=11294 M=11344 q=2 W=50 near=95479897 exact=0 time=1621.8s
+DONE B=11294 M=11344 W=50 cand=0 time=0.1s
+DONE B=130 M=154 q=2 W=24 near=10882 exact=0 time=0.0s
 DONE B=144 M=188 q=4 W=44 near=27256848 exact=0 time=16.5s
 DONE B=147 M=192 q=4 W=45 near=29621982 exact=0 time=18.5s
+DONE B=1162 M=1197 q=2 W=35 near=995367 exact=0 time=1.9s
 DONE B=156 M=201 q=4 W=45 near=38083679 exact=0 time=30.1s
-DONE B=1098 M=1152 q=2 W=54 cand=888001 time=2.1s
-DONE B=147 M=192 q=3 W=45 cand=578175 time=1.2s
-DONE B=144 M=188 q=2 W=44 cand=13643 time=0.0s
+DONE B=144 M=188 q=2 W=44 near=13643 exact=0 time=0.0s
+DONE B=147 M=192 q=2 W=45 near=14182 exact=0 time=0.0s
+DONE B=1766 M=1806 q=2 W=40 near=2310925 exact=0 time=6.6s
+DONE B=130 M=154 W=24 cand=0 time=0.0s
+DONE B=216 M=244 q=2 W=28 near=32052 exact=0 time=0.0s
+DONE B=1162 M=1197 W=35 cand=0 time=0.0s
+DONE B=144 M=188 q=3 W=44 near=543812 exact=0 time=0.7s
+DONE B=144 M=188 W=44 cand=0 time=0.0s
+DONE B=147 M=192 q=3 W=45 near=578175 exact=0 time=0.7s
+DONE B=147 M=192 W=45 cand=0 time=0.0s
+DONE B=156 M=201 q=2 W=45 near=16164 exact=0 time=0.0s
+DONE B=156 M=201 q=3 W=45 near=699568 exact=0 time=1.0s
+DONE B=1760 M=1800 q=2 W=40 near=2296007 exact=0 time=6.5s
 DONE B=1766 M=1806 W=40 cand=0 time=0.0s
-DONE B=147 M=192 q=2 W=45 cand=14182 time=0.0s
+DONE B=247 M=298 q=4 W=51 near=255893468 exact=0 time=228.3s
+DONE B=1858 M=1896 q=2 W=38 near=2559455 exact=0 time=7.3s
 DONE B=216 M=244 W=28 cand=0 time=0.0s
-DONE B=156 M=201 q=2 W=45 cand=16164 time=0.0s
-DONE B=216 M=244 q=2 W=28 cand=32052 time=0.0s
-DONE B=156 M=201 q=3 W=45 cand=699568 time=1.5s
-DONE B=247 M=298 q=2 W=51 cand=42532 time=0.1s
-DONE B=252 M=292 W=40 cand=0 time=0.0s
-DONE B=266 M=310 W=44 cand=0 time=0.0s
-DONE B=2809 M=2851 q=2 W=42 near=5871629 exact=0 time=24.6s
-DONE B=2963 M=3008 q=2 W=45 near=6539893 exact=0 time=31.1s
-DONE B=417 M=460 W=43 cand=0 time=0.0s
-DONE B=1162 M=1197 q=2 W=35 cand=995367 time=2.2s
-DONE B=441 M=486 q=2 W=45 cand=139676 time=0.2s
-DONE B=4487 M=4531 W=44 cand=0 time=0.0s
-DONE B=677 M=724 W=47 cand=0 time=0.0s
-DONE B=680 M=725 q=2 W=45 cand=337198 time=0.6s
-DONE B=7133 M=7180 W=47 cand=0 time=0.0s
-DONE B=719 M=767 q=3 W=48 near=78071671 exact=0 time=206.7s
-DONE B=81 M=120 q=2 W=39 cand=3953 time=0.0s
-DONE B=83 M=122 q=2 W=39 cand=4137 time=0.0s
-DONE B=89 M=128 q=2 W=39 cand=4797 time=0.0s
+DONE B=247 M=298 q=2 W=51 near=42532 exact=0 time=0.0s
+DONE B=156 M=201 W=45 cand=0 time=0.0s
 DONE B=247 M=298 q=3 W=51 near=2947765 exact=0 time=4.6s
-DONE B=247 M=298 W=51 cand=0 time=0.0s
-DONE B=266 M=310 q=2 W=44 cand=49277 time=0.1s
+DONE B=252 M=292 q=2 W=40 near=44199 exact=0 time=0.0s
 DONE B=252 M=292 q=3 W=40 near=3140196 exact=0 time=3.6s
-DONE B=2818 M=2860 W=42 cand=0 time=0.0s
+DONE B=266 M=310 W=44 cand=0 time=0.0s
+DONE B=1760 M=1800 W=40 cand=0 time=0.0s
 DONE B=2809 M=2851 W=42 cand=0 time=0.0s
-DONE B=414 M=459 W=45 cand=0 time=0.0s
+DONE B=1858 M=1896 W=38 cand=0 time=0.0s
+DONE B=2963 M=3008 q=2 W=45 near=6539893 exact=0 time=31.1s
+DONE B=2809 M=2851 q=2 W=42 near=5871629 exact=0 time=24.6s
+DONE B=266 M=310 q=3 W=44 near=3709786 exact=0 time=4.5s
 DONE B=2963 M=3008 W=45 cand=0 time=0.0s
-DONE B=417 M=460 q=2 W=43 cand=124209 time=0.2s
+DONE B=2818 M=2860 q=2 W=42 near=5910292 exact=0 time=26.0s
+DONE B=247 M=298 W=51 cand=0 time=0.0s
+DONE B=414 M=459 W=45 cand=0 time=0.0s
+DONE B=417 M=460 q=2 W=43 near=124209 exact=0 time=0.1s
 DONE B=414 M=459 q=3 W=45 near=14490616 exact=0 time=21.5s
-DONE B=441 M=486 q=3 W=45 near=17555160 exact=0 time=26.4s
-DONE B=441 M=486 W=45 cand=0 time=0.0s
+DONE B=441 M=486 q=2 W=45 near=139676 exact=0 time=0.1s
 DONE B=4487 M=4531 q=2 W=44 near=15031786 exact=0 time=109.1s
+DONE B=417 M=460 q=3 W=43 near=14794132 exact=0 time=20.9s
+DONE B=677 M=724 q=3 W=47 near=65007955 exact=0 time=123.6s
+DONE B=7133 M=7180 W=47 cand=0 time=0.0s
+DONE B=4472 M=4518 W=46 cand=0 time=0.0s
+DONE B=719 M=767 q=3 W=48 near=78071671 exact=0 time=206.7s
 DONE B=4472 M=4518 q=2 W=46 near=14933030 exact=0 time=111.9s
-DONE B=677 M=724 q=2 W=47 cand=334205 time=0.6s
-DONE B=4718 M=4762 q=2 W=44 near=16622856 exact=0 time=122.1s
-DONE B=680 M=725 q=3 W=45 near=65925162 exact=0 time=127.4s
-DONE B=680 M=725 W=45 cand=0 time=0.0s
-DONE B=7133 M=7180 q=2 W=47 near=38040421 exact=0 time=438.2s
-DONE B=7111 M=7158 q=2 W=47 near=37802772 exact=0 time=457.3s
-DONE B=75 M=101 W=26 cand=0 time=0.0s
-DONE B=1766 M=1806 q=2 W=40 cand=2310925 time=7.6s
-DONE B=81 M=120 q=3 W=39 cand=84114 time=0.2s
-DONE B=83 M=122 q=3 W=39 cand=91482 time=0.2s
-DONE B=719 M=767 q=2 W=48 cand=377269 time=0.7s
 DONE B=81 M=120 W=39 cand=0 time=0.0s
+DONE B=4718 M=4762 q=2 W=44 near=16622856 exact=0 time=122.1s
 DONE B=83 M=122 W=39 cand=0 time=0.0s
-DONE B=89 M=128 q=3 W=39 cand=115401 time=0.2s
-DONE B=1760 M=1800 q=2 W=40 cand=2296007 time=7.4s
-DONE B=1858 M=1896 q=2 W=38 cand=2559455 time=8.7s
+DONE B=83 M=122 q=3 W=39 near=91482 exact=0 time=0.1s
+DONE B=414 M=459 q=2 W=45 near=122581 exact=0 time=0.1s
+DONE B=89 M=128 q=2 W=39 near=4797 exact=0 time=0.0s
+DONE B=266 M=310 q=2 W=44 near=49277 exact=0 time=0.0s
+DONE B=252 M=292 W=40 cand=0 time=0.0s
+DONE B=441 M=486 q=3 W=45 near=17555160 exact=0 time=26.4s
+DONE B=2818 M=2860 W=42 cand=0 time=0.0s
+DONE B=4718 M=4762 W=44 cand=0 time=0.0s
+DONE B=417 M=460 W=43 cand=0 time=0.0s
+DONE B=441 M=486 W=45 cand=0 time=0.0s
+DONE B=680 M=725 W=45 cand=0 time=0.0s
+DONE B=4487 M=4531 W=44 cand=0 time=0.0s
+DONE B=7111 M=7158 W=47 cand=0 time=0.0s
+DONE B=677 M=724 q=2 W=47 near=334205 exact=0 time=0.3s
+DONE B=7133 M=7180 q=2 W=47 near=38040421 exact=0 time=438.2s
+DONE B=680 M=725 q=2 W=45 near=337198 exact=0 time=0.4s
+DONE B=75 M=101 W=26 cand=0 time=0.0s
+DONE B=81 M=120 q=2 W=39 near=3953 exact=0 time=0.0s
+DONE B=677 M=724 W=47 cand=0 time=0.0s
+DONE B=719 M=767 W=48 cand=0 time=0.0s
+DONE B=83 M=122 q=2 W=39 near=4137 exact=0 time=0.0s
+DONE B=75 M=101 q=2 W=26 near=3293 exact=0 time=0.0s
+DONE B=680 M=725 q=3 W=45 near=65925162 exact=0 time=127.4s
+DONE B=7111 M=7158 q=2 W=47 near=37802772 exact=0 time=457.3s
+DONE B=81 M=120 q=4 W=39 near=2329082 exact=0 time=1.7s
 DONE B=89 M=128 W=39 cand=0 time=0.0s
-logsm/m_1095_1146_1.log.ver: []
-logsm/m_1095_1146_2.log.ver: cands 883157 solutions 0 []
-logsm/m_1098_1152_1.log.ver: []
-logsm/m_1098_1152_2.log.ver: cands 888001 solutions 0 []
-logsm/m_11294_11344_1.log.ver: []
-logsm/m_1162_1197_1.log.ver: []
-logsm/m_1162_1197_2.log.ver: cands 995367 solutions 0 []
-logsm/m_130_154_1.log.ver: []
-logsm/m_130_154_2.log.ver: cands 10882 solutions 0 []
-logsm/m_144_188_1.log.ver: []
-logsm/m_144_188_2.log.ver: cands 13643 solutions 0 []
-logsm/m_144_188_3.log.ver: cands 543812 solutions 0 []
-logsm/m_144_188_4.log.ver: cands 0 solutions 0 []
-logsm/m_147_192_1.log.ver: []
-logsm/m_147_192_2.log.ver: cands 14182 solutions 0 []
-logsm/m_147_192_3.log.ver: cands 578175 solutions 0 []
-logsm/m_147_192_4.log.ver: cands 0 solutions 0 []
-logsm/m_156_201_1.log.ver: []
-logsm/m_156_201_2.log.ver: cands 16164 solutions 0 []
-logsm/m_156_201_3.log.ver: cands 699568 solutions 0 []
-logsm/m_156_201_4.log.ver: cands 0 solutions 0 []
-logsm/m_1760_1800_1.log.ver: []
-logsm/m_1760_1800_2.log.ver: cands 2296007 solutions 0 []
-logsm/m_1766_1806_1.log.ver: []
-logsm/m_1766_1806_2.log.ver: cands 2310925 solutions 0 []
-logsm/m_1858_1896_1.log.ver: []
-logsm/m_1858_1896_2.log.ver: cands 2559455 solutions 0 []
-logsm/m_216_244_1.log.ver: []
-logsm/m_216_244_2.log.ver: cands 32052 solutions 0 []
-logsm/m_247_298_1.log.ver: []
-logsm/m_247_298_2.log.ver: cands 42532 solutions 0 []
-logsm/m_247_298_3.log.ver: cands 0 solutions 0 []
-logsm/m_252_292_1.log.ver: []
-logsm/m_252_292_2.log.ver: cands 44199 solutions 0 []
-logsm/m_252_292_3.log.ver: cands 0 solutions 0 []
-logsm/m_266_310_1.log.ver: []
-logsm/m_266_310_2.log.ver: cands 49277 solutions 0 []
-logsm/m_266_310_3.log.ver: cands 0 solutions 0 []
-logsm/m_2809_2851_1.log.ver: []
-logsm/m_2809_2851_2.log.ver: cands 0 solutions 0 []
-logsm/m_2818_2860_1.log.ver: []
-logsm/m_2818_2860_2.log.ver: cands 0 solutions 0 []
-logsm/m_2963_3008_1.log.ver: []
-logsm/m_2963_3008_2.log.ver: cands 0 solutions 0 []
-logsm/m_414_459_1.log.ver: []
-logsm/m_414_459_2.log.ver: cands 122581 solutions 0 []
-logsm/m_414_459_3.log.ver: cands 0 solutions 0 []
-logsm/m_417_460_1.log.ver: []
-logsm/m_417_460_2.log.ver: cands 124209 solutions 0 []
-logsm/m_417_460_3.log.ver: cands 0 solutions 0 []
-logsm/m_441_486_1.log.ver: []
-logsm/m_441_486_2.log.ver: cands 139676 solutions 0 []
-logsm/m_441_486_3.log.ver: cands 0 solutions 0 []
-logsm/m_4472_4518_1.log.ver: []
-logsm/m_4472_4518_2.log.ver: cands 0 solutions 0 []
-logsm/m_4487_4531_1.log.ver: []
-logsm/m_4487_4531_2.log.ver: cands 0 solutions 0 []
-logsm/m_4718_4762_1.log.ver: []
-logsm/m_4718_4762_2.log.ver: cands 0 solutions 0 []
-logsm/m_677_724_1.log.ver: []
-logsm/m_677_724_2.log.ver: cands 334205 solutions 0 []
-logsm/m_677_724_3.log.ver: cands 0 solutions 0 []
-logsm/m_680_725_1.log.ver: []
-logsm/m_680_725_2.log.ver: cands 337198 solutions 0 []
-logsm/m_680_725_3.log.ver: cands 0 solutions 0 []
-logsm/m_7111_7158_1.log.ver: []
-logsm/m_7111_7158_2.log.ver: cands 0 solutions 0 []
-logsm/m_7133_7180_1.log.ver: []
-logsm/m_7133_7180_2.log.ver: cands 0 solutions 0 []
-logsm/m_719_767_1.log.ver: []
-logsm/m_719_767_2.log.ver: cands 377269 solutions 0 []
-logsm/m_719_767_3.log.ver: cands 0 solutions 0 []
-logsm/m_75_101_1.log.ver: []
-logsm/m_75_101_2.log.ver: cands 3293 solutions 0 []
-logsm/m_81_120_1.log.ver: []
-logsm/m_81_120_2.log.ver: cands 3953 solutions 0 []
-logsm/m_81_120_3.log.ver: cands 84114 solutions 0 []
-logsm/m_81_120_4.log.ver: cands 0 solutions 0 []
-logsm/m_83_122_1.log.ver: []
-logsm/m_83_122_2.log.ver: cands 4137 solutions 0 []
-logsm/m_83_122_3.log.ver: cands 91482 solutions 0 []
-logsm/m_83_122_4.log.ver: cands 0 solutions 0 []
-logsm/m_89_128_1.log.ver: []
-logsm/m_89_128_2.log.ver: cands 4797 solutions 0 []
-logsm/m_89_128_3.log.ver: cands 115401 solutions 0 []
-logsm/m_89_128_4.log.ver: cands 0 solutions 0 []
+DONE B=83 M=122 q=4 W=39 near=2591818 exact=0 time=1.9s
+DONE B=719 M=767 q=2 W=48 near=377269 exact=0 time=0.4s
+DONE B=81 M=120 q=3 W=39 near=84114 exact=0 time=0.1s
+DONE B=89 M=128 q=4 W=39 near=3515494 exact=0 time=2.5s
+DONE B=89 M=128 q=3 W=39 near=115401 exact=0 time=0.1s
