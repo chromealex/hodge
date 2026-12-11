@@ -31,6 +31,7 @@ degrees with fake linear cycles}
 \address{Zillion Whales LLC, Paphos, Cyprus}
 \date{December 2026}
 
+\emergencystretch=3em
 \begin{document}
 \begin{abstract}
 Let $X_0\subset\PP^{n+1}$ be the Fermat hypersurface of even dimension $n$ and degree $d$. Villaflor Loyola showed that
@@ -136,7 +137,7 @@ Remark~\ref{rem:84}. For $d\gg n$, components of small codimension were describe
 
 \subsection*{Computations}
 All computations are exact. Scripts are in the public repository \url{https://github.com/chromealex/hodge}, directory
-\texttt{verification/top\_layers}: \texttt{gap\_d6\_proof.py} (independent check of the tangent gap for $(4,6)$),
+\texttt{verification/top\_layers}:\\ \texttt{gap\_d6\_proof.py} (independent check of the tangent gap for $(4,6)$),
 \texttt{general/fake\_system.py} (the period system, exact over $\Q$), \texttt{general/fake\_cert\_p.py} and
 \texttt{general/fake\_cert.py} (certificates, \textsc{Singular}~4), \texttt{general/quadric\_locus.py} and
 \texttt{certify\_components.py} (\S\ref{sec:list}). The certificate for $(4,6)$ was also reproduced with an independently
@@ -205,7 +206,8 @@ $x^{(d-1)-a}$ in $P_\lambda$.
 
 \begin{proof}
 If $g_i\ge d-1$, write $x^g=\frac1dx^{g-(d-1)e_i}\partial_iF_0$; Griffiths reduction gives
-$x^g\Omega/F_0^K\equiv\frac{g_i-d+1}{d(K-1)}x^{g-de_i}\Omega/F_0^{K-1}$ modulo exact forms, and
+\[x^g\Omega/F_0^K\equiv\frac{g_i-d+1}{d(K-1)}x^{g-de_i}\Omega/F_0^{K-1}\]
+modulo exact forms, and
 $\frac{g_i-d+1}{d}=\frac{a_i}{d}+u_i-1$. Iterating down to pole order $n/2+1$ gives the formula; if $a_i=0$ the last step in the
 variable $i$ has the factor $0$.
 \end{proof}
@@ -239,7 +241,8 @@ $e_{2j}+e_{2j+1}=d-2$ for all $j$, and $0$ otherwise. Rescale
 t_m\mapsto t_m\prod_j c_j^{m_{2j+1}},\qquad f_{k,\beta}\mapsto c_\lambda^{-1}\prod_jc_j^{\beta_{2j+1}+2-d}f_{k,\beta}.
 \]
 By Lemma~\ref{lem:fermat} the coefficient of $t^r$ in $f_{k,\beta}$ then carries the factor
-$\prod_jc_j^{(g_{2j+1}+1)-a_{2j+1}}=\prod_j\gamma_j^{(g_{2j+1}+1-a_{2j+1})/d}$ with $\gamma_j=c_j^d$, times a rational number
+\[\textstyle\prod_jc_j^{(g_{2j+1}+1)-a_{2j+1}}=\prod_j\gamma_j^{(g_{2j+1}+1-a_{2j+1})/d}\]
+with $\gamma_j=c_j^d$, times a rational number
 independent of $c$. So after rescaling, $L$ and $Q$ have entries in $\Q[\gamma_0,\dots,\gamma_{n/2}]$.
 
 \begin{proposition}\label{prop:delta}
