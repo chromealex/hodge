@@ -12,7 +12,7 @@
 |---|---|---|
 | feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | 1bc50dc (AR-Q11S = STOLL-RIGOR checked; AR142–144 triage); earlier 56953f3 (AR140/141 triage); earlier 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
 | research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | e520e99 (HEAT-053 logic of Thm B checked; Lemma P/Thm A recompute queued); earlier d2c08e0 (HEAT-052 Lemmas 1–5 checked); earlier 92f4f85 (HEAT-051 checked, HEAT-052 Lemmas 2/3 checked); earlier 37beaea (BSD-STRING-23..42 triage, p=61 tower queued for Mac); earlier 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
-| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | 284e886 (RDH-1/2/5 checked, RDH-6 open); earlier 658e722 (DP-1..4 checked, RDH open); earlier 3b38dbc (OT-A5/A7 checked, DP open); earlier 28becbe (OT-A1..A4 checked); earlier 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
+| research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | af3edf6 (RDH-6a checked, 6c open); earlier 284e886 (RDH-1/2/5 checked, RDH-6 open); earlier 658e722 (DP-1..4 checked, RDH open); earlier 3b38dbc (OT-A5/A7 checked, DP open); earlier 28becbe (OT-A1..A4 checked); earlier 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
 | main (Ходж) | — | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
 
 ---
@@ -3078,6 +3078,30 @@ Remark 7.1 (стр. 262):
 - «n = 3, q > 109» исправить на «n = 3, q > 10⁹»: при n = 3 (a = 2, ord₂ = 1) Kraus не работает, но Chen–Siksek покрывает q ≤ 10⁹.
 - Это следствие известных теорем, а не новая теорема (ветка так и пишет). В статье о Биле ссылаться на Kraus 1998 и Chen–Siksek 2009.
 
+## YM RDH-6a/6b (research/yang-mills af3edf6, §12): тождество вириала — КОРРЕКТНО
+
+**Пересчёт тождества.**
+- Соглашение |F|² = Σ_{μ<ν} F²: тогда T_{μν} = Σ_λ F_{μλ}F_{νλ} − ½δ|F|² — стандартный бесследовый тензор.
+- T₀₀ + T₁₁ = 2F₀₁² + F₀₂² + F₀₃² + F₁₂² + F₁₃² − Σ_{μ<ν}F² = F₀₁² − F₂₃². Проверено.
+- ∂_μ(x_a T_{μa}) = T_{aa} + x_a ∂_μT_{μa} = T_{aa} на решениях.
+
+**Гипотезы.**
+- Твист: T_{μν} калибровочно инвариантен, поэтому однозначен на скрученном расслоении. Члены ∂₂, ∂₃ интегрируются по T² в ноль.
+- Граница по R²: поток через окружность радиуса R есть O(R²·sup_{|x|=R}|T|). Условие «плотность энергии O(|x|^{−2−δ})» достаточно.
+- Конечная энергия относительно вакуума поедателей твиста (F = 0) этому условию соответствует.
+
+**Следствия.**
+- (i) Любое решение конечной энергии делит энергию поровну: ∫F₀₁² = ∫F₂₃². Значит, критических точек с F₀₁ ≡ 0 и F₂₃ ≢ 0 нет. Это исключает все абелевы домены вида RDH-5, и минимумы, и сёдла.
+- (ii) Плоская стенка с зависимостью только от x₀: ∂₀T₀₀ = 0 ⇒ T₀₀ постоянно. На абелевом конце T₀₀ = −½F₂₃² ≠ 0, на вакуумном 0 — противоречие. Верно.
+- Давление N²(1 − cos(π/N²)) ≈ π²/(2N²) на узел R² пересчитано.
+- Это классический аргумент Деррика/Похожаева в двух направлениях; новизны нет, ветка это и не заявляет.
+
+**Чего это не даёт.**
+- Континуальная теорема не переносится на решётку Вильсона: RDH-6c (барьер Пайерлса–Набарро меньше давления) открыта.
+- Динамическая оценка времени схлопывания тоже открыта.
+- RDH-6b — только численные данные, не пересчитаны.
+- Прогресса по щели нет: условие сдвинуто в RDH-6c и инстантонный канал.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -3087,6 +3111,7 @@ Remark 7.1 (стр. 262):
 
 ## Журнал
 
+- 2026-12-11 ~06:55 UTC: YM RDH-6a (вириал ∫(F01²−F23²)=0 на R²×T² с твистом) КОРРЕКТНО, гипотезы достаточны; исключает статические абелевы домены/стенки в континууме; решёточная RDH-6c открыта.
 - 2026-12-11 ~06:40 UTC: crazy-ideas P2 (x³+y^q=2^n, 3|n, n≥6, все q) КОРРЕКТНО как следствие Kraus 1998 (ord₂a=1) + Chen–Siksek Thm 2 (3≤q≤10⁹); опечатка 109→10⁹.
 - 2026-12-11 03:10 UTC (плановый): веток без изменений; 12 non-split AB6-012 подтверждены через доказанную формулу AB6-013 (31/31 n=6 без расхождений).
 - 2026-12-11 00:10 UTC (плановый): веток без изменений; pi2 #11 (7.18) подтверждено до 10⁻¹¹⁹ своим кодом; новизна/механизм открыты (связь с Sun 2.22 при −1/3072).
