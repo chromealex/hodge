@@ -1,0 +1,107 @@
+
+==============================================================================
+1. Constants in ball arithmetic (256 bits)
+==============================================================================
+theta        = [1.259921049894873164767210607278228350570251464701507980081975112155299676514 +/- 6.11e-77]
+sqrt3*theta  = [2.182247271943442807120145228379617762651746677480601881407282146473560220114 +/- 5.24e-76]
+c_up         = [0.892271020820128385006690322875959921057848738046254830618004167798285815802 +/- 2.99e-76]
+arch part    = [0.0820626515552474769209014011963464047303934699125443464833392417630385867815 +/- 1.53e-77]
+eps          = [3.847322101863072639518916246550536610961744792601360989890260873980516182138 +/- 2.58e-76]
+h2 = h(beta2) = [0.6736886741646920504590939457228265231415311366603288870912395608477695933792 +/- 5.41e-77]
+phi2 = |Arg beta2| = [1.17980882608912313952022550592577497682290817046134108221985042860988229165 +/- 7.78e-75]
+min poly of beta2 = x^6+12x^5+51x^4-20x^3+51x^2+12x+1 (coefficients enclosed): OK; h(beta2) = log(eps)/2: OK
+
+==============================================================================
+0. Sources
+==============================================================================
+Laurent 2008 Cor. 1 / Table 1 (C1): (10,32.3), (12,29.9), (14,28.2), (16,26.9), (18,26.0), (20,25.2), (22,24.5), (24,24.0), (26,23.5), (28,23.1), (30,22.8); h uses +0.38 (published +0.21)
+Gouillon 2006 Thm 2.1: V = (1/4)(1 - 1/(L+1) + sqrt(1-2/(L+1)))(K+2)(L+1) log E
+
+==============================================================================
+t0 = log 5 (unconditional)
+==============================================================================
+t0' (rational lower bound of t0) = 1.609437912434100
+Liouville (k = 0 = j): q < 17.279
+  Matveev constant C = max(C(3,2)C0, C1_kit) = 4.95262e+10;  certified a-priori bound q < 2.93677e+15
+
+-- iteration 1: a-priori bound q <= qup = 2.936768e+15 (rigorous)
+   k != 0, j = 0 (Laurent Cor. 1):  q < 3.07295e+06
+   k = 0, j != 0 (Gouillon Thm 2.1): q < 1.21419e+07   (2): slope margin 0.0004, t0 margin 0.0002, g <= 0.24298, kappa = float kappa * 1.001
+   kit idx3=P (rho=5, L=560, m=20, chi=4): nondeg q < 2.05165e+10, degenerate q < 1.96893e+10; (2.8) slope margin 0.00150, t0 margin 0.00150; (2.14): q <= 65658; U_B <= 88.42, U_C <= 46.54
+   kit idx3=B (rho=5, L=560, m=20, chi=4): nondeg q < 2.05165e+10, degenerate q < 1.96893e+10; (2.8) slope margin 0.00061, t0 margin 0.00061; (2.14): q <= 65658; U_B <= 88.42, U_C <= 46.54
+   kit idx3=C (rho=5.5, L=480, m=20, chi=4): nondeg q < 1.99999e+10, degenerate q < 2.07919e+10; (2.8) slope margin 0.00292, t0 margin 0.00292; (2.14): q <= 69037; U_B <= 88.97, U_C <= 48.63
+   ==> certified: q < 2.079186e+10
+
+-- iteration 2: a-priori bound q <= qup = 2.079186e+10 (rigorous)
+   k != 0, j = 0 (Laurent Cor. 1):  q < 1.36563e+06
+   k = 0, j != 0 (Gouillon Thm 2.1): q < 9.68201e+06   (2): slope margin 0.0004, t0 margin 0.0002, g <= 0.24344, kappa = float kappa * 1.001
+   kit idx3=P (rho=5.5, L=320, m=20, chi=3): nondeg q < 8.88883e+09, degenerate q < 8.97186e+09; (2.8) slope margin 0.00949, t0 margin 0.00949; (2.14): q <= 43490; U_B <= 94.25, U_C <= 51.50
+   kit idx3=B (rho=5.5, L=320, m=20, chi=3): nondeg q < 8.88883e+09, degenerate q < 8.97186e+09; (2.8) slope margin 0.00796, t0 margin 0.00796; (2.14): q <= 43490; U_B <= 94.25, U_C <= 51.50
+   kit idx3=C (rho=5.5, L=320, m=20, chi=3): nondeg q < 8.88883e+09, degenerate q < 8.97186e+09; (2.8) slope margin 0.00467, t0 margin 0.00467; (2.14): q <= 43490; U_B <= 94.25, U_C <= 51.50
+   ==> certified: q < 8.971865e+09
+
+-- iteration 3: a-priori bound q <= qup = 8.971865e+09 (rigorous)
+   k != 0, j = 0 (Laurent Cor. 1):  q < 1.27054e+06
+   k = 0, j != 0 (Gouillon Thm 2.1): q < 9.51134e+06   (2): slope margin 0.0004, t0 margin 0.0002, g <= 0.24360, kappa = float kappa * 1.001
+   kit idx3=P (rho=5, L=320, m=24, chi=3): nondeg q < 8.03914e+09, degenerate q < 7.82326e+09; (2.8) slope margin 0.00188, t0 margin 0.00188; (2.14): q <= 42146; U_B <= 94.56, U_C <= 49.75
+   kit idx3=B (rho=5, L=320, m=24, chi=3): nondeg q < 8.03914e+09, degenerate q < 7.82326e+09; (2.8) slope margin 0.00032, t0 margin 0.00032; (2.14): q <= 42146; U_B <= 94.56, U_C <= 49.75
+   kit idx3=C (rho=5.5, L=280, m=24, chi=3): nondeg q < 8.16662e+09, degenerate q < 8.46025e+09; (2.8) slope margin 0.00360, t0 margin 0.00360; (2.14): q <= 44928; U_B <= 95.80, U_C <= 52.34
+   ==> certified: q < 8.460251e+09
+
+-- iteration 4: a-priori bound q <= qup = 8.460251e+09 (rigorous)
+   k != 0, j = 0 (Laurent Cor. 1):  q < 1.26402e+06
+   k = 0, j != 0 (Gouillon Thm 2.1): q < 9.49845e+06   (2): slope margin 0.0004, t0 margin 0.0002, g <= 0.24360, kappa = float kappa * 1.001; literal checks at 6 t: OK
+   kit idx3=P (rho=5, L=320, m=24, chi=3): nondeg q < 8.03914e+09, degenerate q < 7.77349e+09; (2.8) slope margin 0.00279, t0 margin 0.00279; (2.14): q <= 42146; U_B <= 94.56, U_C <= 49.75; literal checks at 6 t: OK
+   kit idx3=B (rho=5, L=320, m=24, chi=3): nondeg q < 8.03914e+09, degenerate q < 7.77349e+09; (2.8) slope margin 0.00123, t0 margin 0.00123; (2.14): q <= 42146; U_B <= 94.56, U_C <= 49.75; literal checks at 6 t: OK
+   kit idx3=C (rho=5.5, L=280, m=24, chi=3): nondeg q < 8.16662e+09, degenerate q < 8.40634e+09; (2.8) slope margin 0.00459, t0 margin 0.00459; (2.14): q <= 44928; U_B <= 95.80, U_C <= 52.34; literal checks at 6 t: OK
+   ==> certified: q < 8.406337e+09
+
+RESULT t0 = log 5 (unconditional): every solution with |y| >= e^t0, k,j arbitrary, has q < 8.406337e+09  (or q <= 10^6)
+
+==============================================================================
+t0 = log 10^5 (needs the sieve, |y| > 10^5 for q > 31)
+==============================================================================
+t0' (rational lower bound of t0) = 11.512925464970229
+Liouville (k = 0 = j): q < 7.577
+  Matveev constant C = max(C(3,2)C0, C1_kit) = 4.95262e+10;  certified a-priori bound q < 1.94202e+15
+
+-- iteration 1: a-priori bound q <= qup = 1.942021e+15 (rigorous)
+   k != 0, j = 0 (Laurent Cor. 1):  q < 1.65376e+06
+   k = 0, j != 0 (Gouillon Thm 2.1): q < 3.39557e+06   (2): slope margin 0.0003, t0 margin 0.0002, g <= 0.24308, kappa = float kappa * 1.001
+   kit idx3=P (rho=7, L=400, m=14, chi=4): nondeg q < 4.81743e+09, degenerate q < 4.82965e+09; (2.8) slope margin 0.00084, t0 margin 0.00084; (2.14): q <= 71651; U_B <= 86.81, U_C <= 51.71
+   kit idx3=B (rho=6.5, L=420, m=16, chi=4): nondeg q < 4.98936e+09, degenerate q < 4.86135e+09; (2.8) slope margin 0.00705, t0 margin 0.00705; (2.14): q <= 71529; U_B <= 87.83, U_C <= 51.02
+   kit idx3=C (rho=6.5, L=420, m=16, chi=4): nondeg q < 4.98936e+09, degenerate q < 4.86135e+09; (2.8) slope margin 0.00474, t0 margin 0.00474; (2.14): q <= 71529; U_B <= 87.83, U_C <= 51.02
+   ==> certified: q < 4.989360e+09
+
+-- iteration 2: a-priori bound q <= qup = 4.989360e+09 (rigorous)
+   k != 0, j = 0 (Laurent Cor. 1):  q < 6.60078e+05
+   k = 0, j != 0 (Gouillon Thm 2.1): q < 2.67084e+06   (2): slope margin 0.0003, t0 margin 0.0002, g <= 0.24361, kappa = float kappa * 1.001
+   kit idx3=P (rho=6.5, L=260, m=16, chi=3): nondeg q < 1.91202e+09, degenerate q < 1.71206e+09; (2.8) slope margin 0.00115, t0 margin 0.00115; (2.14): q <= 42888; U_B <= 90.77, U_C <= 52.71
+   kit idx3=B (rho=6, L=260, m=20, chi=3): nondeg q < 1.93618e+09, degenerate q < 1.73278e+09; (2.8) slope margin 0.00083, t0 margin 0.00083; (2.14): q <= 43625; U_B <= 92.85, U_C <= 52.41
+   kit idx3=C (rho=6, L=240, m=24, chi=3): nondeg q < 1.97971e+09, degenerate q < 1.86564e+09; (2.8) slope margin 0.00017, t0 margin 0.00017; (2.14): q <= 46703; U_B <= 96.06, U_C <= 54.23
+   ==> certified: q < 1.979711e+09
+
+-- iteration 3: a-priori bound q <= qup = 1.979711e+09 (rigorous)
+   k != 0, j = 0 (Laurent Cor. 1):  q < 6.05978e+05
+   k = 0, j != 0 (Gouillon Thm 2.1): q < 2.61786e+06   (2): slope margin 0.0003, t0 margin 0.0002, g <= 0.24380, kappa = float kappa * 1.001
+   kit idx3=P (rho=5.5, L=280, m=20, chi=2.5): nondeg q < 1.78817e+09, degenerate q < 1.76622e+09; (2.8) slope margin 0.00805, t0 margin 0.00805; (2.14): q <= 35232; U_B <= 101.86, U_C <= 55.64
+   kit idx3=B (rho=5.5, L=280, m=20, chi=2.5): nondeg q < 1.78817e+09, degenerate q < 1.76622e+09; (2.8) slope margin 0.00546, t0 margin 0.00546; (2.14): q <= 35232; U_B <= 101.86, U_C <= 55.64
+   kit idx3=C (rho=5.5, L=280, m=20, chi=2.5): nondeg q < 1.78817e+09, degenerate q < 1.76622e+09; (2.8) slope margin 0.00118, t0 margin 0.00118; (2.14): q <= 35232; U_B <= 101.86, U_C <= 55.64
+   ==> certified: q < 1.788175e+09
+
+-- iteration 4: a-priori bound q <= qup = 1.788175e+09 (rigorous)
+   k != 0, j = 0 (Laurent Cor. 1):  q < 6.00164e+05
+   k = 0, j != 0 (Gouillon Thm 2.1): q < 2.61195e+06   (2): slope margin 0.0003, t0 margin 0.0002, g <= 0.24380, kappa = float kappa * 1.001; literal checks at 6 t: OK
+   kit idx3=P (rho=6.5, L=260, m=14, chi=2.5): nondeg q < 1.67302e+09, degenerate q < 1.75790e+09; (2.8) slope margin 0.00009, t0 margin 0.00009; (2.14): q <= 34745; U_B <= 98.12, U_C <= 56.96; literal checks at 6 t: OK
+   kit idx3=B (rho=5.5, L=280, m=20, chi=2.5): nondeg q < 1.78817e+09, degenerate q < 1.74484e+09; (2.8) slope margin 0.00717, t0 margin 0.00717; (2.14): q <= 35232; U_B <= 101.86, U_C <= 55.64; literal checks at 6 t: OK
+   kit idx3=C (rho=5.5, L=280, m=20, chi=2.5): nondeg q < 1.78817e+09, degenerate q < 1.74484e+09; (2.8) slope margin 0.00289, t0 margin 0.00289; (2.14): q <= 35232; U_B <= 101.86, U_C <= 55.64; literal checks at 6 t: OK
+   ==> certified: q < 1.788175e+09
+
+RESULT t0 = log 10^5 (needs the sieve, |y| > 10^5 for q > 31): every solution with |y| >= e^t0, k,j arbitrary, has q < 1.788175e+09  (or q <= 10^6)
+
+==============================================================================
+SUMMARY
+==============================================================================
+unconditional (|y| >= 5):  q < 8.406337e+09
+with sieve   (|y| > 10^5): q < 1.788175e+09
+all checks certified in ball/rational arithmetic; time 9 s

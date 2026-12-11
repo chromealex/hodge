@@ -1,0 +1,67 @@
+M = 720720, phi(M) = 138240, #sieving primes l (l=1 mod 3, l-1 | M) = 59
+sieving primes: [7, 13, 19, 31, 37, 43, 61, 67, 73, 79, 127, 157, 181, 199, 211, 241, 313, 331, 337, 397, 421, 463, 547, 631, 661, 859, 937, 991, 1009, 1093, 1171, 1321, 1873, 2311, 2341, 2521, 2731, 3121, 3433, 3697, 4621, 6007, 6553, 8191, 8581, 9241, 16381, 18481, 20593, 21841, 25741, 36037, 48049, 51481, 55441, 65521, 72073, 120121, 180181]
+checked 66664 values of z with 5 <= |z| <= 100000, gcd(z,6)=1
+survivors: 30
+  z = -91127  #classes mod M: 1  e.g. [1]
+  z = -68923  #classes mod M: 1  e.g. [1]
+  z = -59321  #classes mod M: 1  e.g. [1]
+  z = -42877  #classes mod M: 1  e.g. [1]
+  z = -35939  #classes mod M: 1  e.g. [1]
+  z = -24391  #classes mod M: 1  e.g. [1]
+  z = -19685  #classes mod M: 1  e.g. [1]
+  z = -12169  #classes mod M: 1  e.g. [1]
+  z = -9263  #classes mod M: 1  e.g. [1]
+  z = -4915  #classes mod M: 1  e.g. [1]
+  z = -3377  #classes mod M: 1  e.g. [1]
+  z = -1333  #classes mod M: 1  e.g. [1]
+  z = -731  #classes mod M: 1  e.g. [1]
+  z = -127  #classes mod M: 1  e.g. [1]
+  z = -29  #classes mod M: 1  e.g. [1]
+  z = 25  #classes mod M: 2  e.g. [1, 360361]
+  z = 341  #classes mod M: 1  e.g. [1]
+  z = 727  #classes mod M: 1  e.g. [1]
+  z = 2195  #classes mod M: 1  e.g. [1]
+  z = 3373  #classes mod M: 1  e.g. [1]
+  z = 6857  #classes mod M: 1  e.g. [1]
+  z = 9259  #classes mod M: 1  e.g. [1]
+  z = 15623  #classes mod M: 1  e.g. [1]
+  z = 19681  #classes mod M: 1  e.g. [1]
+  z = 29789  #classes mod M: 1  e.g. [1]
+  z = 35935  #classes mod M: 1  e.g. [1]
+  z = 50651  #classes mod M: 1  e.g. [1]
+  z = 59317  #classes mod M: 1  e.g. [1]
+  z = 79505  #classes mod M: 1  e.g. [1]
+  z = 91123  #classes mod M: 1  e.g. [1]
+
+Stage 2 (target N > 1.000e+11):
+  z =  -91127: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =  -68923: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =  -59321: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =  -42877: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =  -35939: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =  -24391: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =  -19685: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =  -12169: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =   -9263: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =   -4915: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =   -3377: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =   -1333: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =    -731: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =    -127: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =     -29: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =      25: q = 1 mod 360360 * [17, 19, 23, 29, 31] = 2.4067e+12;  max auxiliary prime p = 31
+  z =     341: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =     727: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =    2195: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =    3373: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =    6857: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =    9259: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =   15623: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =   19681: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =   29789: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =   35935: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =   50651: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =   59317: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =   79505: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+  z =   91123: q = 1 mod 720720 * [17, 19, 23, 29] = 1.5527e+11;  max auxiliary prime p = 29
+stage 2 complete for all survivors: True
