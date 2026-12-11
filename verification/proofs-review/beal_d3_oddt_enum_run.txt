@@ -1,0 +1,51 @@
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+deg L 33  sign [1, 16]  Cl(L) GRH []
+check theta^11-3a^10 = 0: 1
+E primes over 2: [[1, 1], [1, 2]]  over 3: [[3, 1]]  over 11: [[1, 1], [1, 2]]
+E-place p=2 f=1 : L-primes [[11, 1]] local sq dims [13]
+E-place p=2 f=2 : L-primes [[11, 2]] local sq dims [24]
+E-place p=3 f=1 : L-primes [[3, 1], [3, 5], [3, 5]] local sq dims [2, 2, 2]
+E-place p=11 f=1 : L-primes [[10, 1], [1, 1]] local sq dims [2, 2]
+E-place p=11 f=2 : L-primes [[11, 2]] local sq dims [2]
+  place p=2 f=1: rational points used 194  image rank 3  expected 5
+  place p=2 f=1: + quadratic divisors used 90  image rank 5  expected 5
+  place p=2 f=2: rational points used 557  image rank 7  expected 10
+  place p=2 f=2: + quadratic divisors used 135  image rank 10  expected 10
+  place p=3 f=1: rational points used 338  image rank 1  expected 2
+  3-adic normalized radicand residue c = Mod(1, 3)
+  factors mod 3: [Mod(1, 3)*x + Mod(2, 3), Mod(1, 3)*x^5 + Mod(2, 3)*x^3 + Mod(1, 3)*x^2 + Mod(2, 3)*x + Mod(2, 3), Mod(1, 3)*x^5 + Mod(1, 3)*x^4 + Mod(2, 3)*x^3 + Mod(1, 3)*x^2 + Mod(2, 3)]~
+  factor -> L-prime: [1, 3, 2]  (degrees [1, 5, 5]~; L-prime f [1, 5, 5])
+  2-torsion D_1 image [0, 1, 1, 1, 1, 0]
+  2-torsion D_2 image [1, 1, 1, 0, 0, 1]
+  2-torsion D_3 image [1, 0, 0, 1, 1, 1]
+  near3: v_pi f(theta0 approx) = 123
+  place p=3: + near-root points used 120  image rank 1  expected 2
+  place p=11 f=1: rational points used 228  image rank 0  expected 1
+  place p=11 f=1: + quadratic divisors used 130  image rank 1  expected 1
+  place p=11 f=2: rational points used 10  image rank 0  expected 0
+#S_L = 6  #generators = 23 (expected 1+16+6 = 23)
+constraint matrix size [38, 23]  rank 20
+kernel dimension (Sel^(2) upper bound if Cl_S(L)[2]=0) = 3
+P: N(x-theta) square in E? 1
+  P local vector at p=2 f=1: [0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1]  in local image: 1
+  P local vector at p=2 f=2: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0]  in local image: 1
+  P local vector at p=3 f=1: [0, 1, 1, 1, 1, 0]  in local image: 1
+  P local vector at p=11 f=1: [0, 0, 0, 0]  in local image: 1
+  P local vector at p=11 f=2: [0, 0]  in local image: 1
+  kernel elt local at p=2 f=1: [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+  kernel elt local at p=2 f=2: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 1, 1]
+  kernel elt local at p=3 f=1: [1, 1, 1, 0, 0, 1]
+  kernel elt local at p=11 f=1: [0, 0, 0, 0]
+  kernel elt local at p=11 f=2: [0, 0]
+bad-place profile of Sel generator equals P's: [0, 0, 0, 1, 1]
+rank of full bad-place localization on the 23 S-units: 23
+Sel image elements: 8
+profile of P (t=-3/2): [0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0]  in Sel image: True
+(59, 1, 'notSel', '[0, 0, 0, 0, 0, 0, 0, 0]') 32
+(59, 2, 'notSel', '[0, 0, 0, 0, 0, 0, 0, 0]') 32
+(59, 3, 'notSel', '[0, 0, 0, 0, 0, 0, 0, 0]') 32
+(59, 4, 'notSel', '[0, 0, 0, 0, 0, 0, 0, 0]') 32
+(86, 1, 'notSel', '[0, 0, 0, 0, 0, 0, 0, 0]') 32
+(86, 2, 'notSel', '[0, 0, 0, 0, 0, 0, 0, 0]') 32
+(86, 3, 'notSel', '[0, 0, 0, 0, 0, 0, 0, 0]') 32
+(86, 4, 'notSel', '[0, 0, 0, 0, 0, 0, 0, 0]') 32

@@ -1,0 +1,26 @@
+=== D = 5
+R=47  b_lin=120 mod121 (res 10)  b_quad=(15,119) res (4,9)  a_quad=(6,2)  D=(8,6)
+L0(f(P))=(1,8) L0(f(T0))=(4,2) det=3
+ranks lin/quad 5 9  deep 3 6 (rows k<=9 lin 4 , quad 8 )
+  AS c=(1,0): 11 roots, T_c/T'_c formulas hold: True
+  AS c=(0,1): 11 roots, T_c/T'_c formulas hold: True
+P1 = [2, 1, 8, 6, 7]  P2 = [0, 3, 0, 7, 0, 1, 0, 9, 0, 5]
+tangent c = ((8,0) ; (9,4))
+forced linear coordinate = 9*y + 2*z
+claimed f: kills deeper lin [0, 0, 0] deeper quad [0, 0, 0, 0, 0, 0]  f on k=9 rows (10, 2, 9) prop. to (10,-9,-2): True  f(P)= 0  f(c)= 3
+solution space of f: dim 3 ; f(c) on basis [2, 6, 10] ; f(l9) on basis [3, 9, 4]
+  claim P1 matches: True
+  claim P2 matches: True
+=== D = 3
+R=9  b_lin=112 mod121 (res 2)  b_quad=(90,19) res (2,8)  a_quad=(5,3)  D=(4,9)
+L0(f(P))=(3,1) L0(f(T0))=(10,3) det=10
+ranks lin/quad 5 9  deep 3 6 (rows k<=9 lin 4 , quad 8 )
+  AS c=(1,0): 11 roots, T_c/T'_c formulas hold: True
+  AS c=(0,1): 11 roots, T_c/T'_c formulas hold: True
+P1 = [4, 2, 5, 1, 3]  P2 = [4, 6, 2, 3, 5, 2, 1, 7, 3, 10]
+tangent c = ((10,0) ; (10,8))
+forced linear coordinate = 9*y + 8*z
+claimed f: kills deeper lin [0, 0, 0] deeper quad [0, 0, 0, 0, 0, 0]  f on k=9 rows (10, 2, 3) prop. to (10,-9,-8): True  f(P)= 0  f(c)= 5
+solution space of f: dim 3 ; f(c) on basis [1, 0, 10] ; f(l9) on basis [2, 10, 10]
+  claim P1 matches: True
+  claim P2 matches: True
