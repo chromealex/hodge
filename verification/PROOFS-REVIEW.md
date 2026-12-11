@@ -10,7 +10,7 @@
 
 | Ветка | Файл | Проверенная версия |
 |---|---|---|
-| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md | 1bc50dc (AR-Q11S = STOLL-RIGOR checked; AR142–144 triage); earlier 56953f3 (AR140/141 triage); earlier 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
+| feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md; n2mod3/N2MOD3.md 3bf9d59 (N23 checked) | 1bc50dc (AR-Q11S = STOLL-RIGOR checked; AR142–144 triage); earlier 56953f3 (AR140/141 triage); earlier 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
 | research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | e520e99 (HEAT-053 logic of Thm B checked; Lemma P/Thm A recompute queued); earlier d2c08e0 (HEAT-052 Lemmas 1–5 checked); earlier 92f4f85 (HEAT-051 checked, HEAT-052 Lemmas 2/3 checked); earlier 37beaea (BSD-STRING-23..42 triage, p=61 tower queued for Mac); earlier 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
 | research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | af3edf6 (RDH-6a checked, 6c open); earlier 284e886 (RDH-1/2/5 checked, RDH-6 open); earlier 658e722 (DP-1..4 checked, RDH open); earlier 3b38dbc (OT-A5/A7 checked, DP open); earlier 28becbe (OT-A1..A4 checked); earlier 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
 | main (Ходж) | — | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
@@ -3168,6 +3168,24 @@ Remark 7.1 (стр. 262):
 
 **(4) Новизна** второго слоя при d = 6 (нет компонент коразмерности 20–31): в DFV и Villaflor не найдено. Kloosterman 2312.12363 / 2401.10775 касаются комбинаций линейных циклов, не фейковых. Оценка «вероятно ново» разумна.
 
+## Beal N23 (feature/beal-search 3bf9d59, beal-search/n2mod3/N2MOD3.md) — проверка 2026-12-11
+
+**Вердикт: теорема N23 для n ≥ 5 ВЕРНА (q ≥ 11 — новое, q = 5, 7 — из статьи x3yq-2n); остаток n = 2 описан честно.**
+Свой скрипт: `verification/proofs-review/beal_n23_check.py` (cypari2, ~5 мин; код ветки не запускался).
+
+1. **3 ∤ y** — верно: 2^n = 4·8^k ≡ 4, 5 (mod 9), кубы ≡ 0, ±1, значит v_3(2^n − x^3) ≤ 1 < q.
+2. **Кривая Фрея** Y^2 = X^3 − 12wxX + 4(4w^3 + x^3): Δ = −2^8·3^3·y^{2q}, c4 = 576wx — проверено вручную; при ℓ | y, ℓ ≥ 5 редукция мультипликативная.
+   **Проводники в 2, 3** — воспроизведены на 300 случайных (x, k) (ellglobalred): v_3(N) = 3 всегда; k ≥ 1: v_2 = 2 / 4 при x ≡ 1 / 3 (mod 4); k = 0: v_2 = 3 / 4. Совпадает с local.py.
+3. **Неприводимость** — верно. Уточнение для текста: равенство v_3(N(ρ̄)) = v_3(N(E)) = 3 использует, что ρ̄|_{I_3} полупросто (|ρ(I_3)| | 24, q ≥ 5, теорема Машке), поэтому проводник ρ̄ равен проводнику ρ̄^ss = χ1 ⊕ χ2, а он чётен (χ1χ2|_{I_3} = 1). Стоит написать «по Машке» явно.
+4. **Понижение уровня** до 108/432 (n ≥ 5) и 216/432 (n = 2) — верно (в q: конечная плоскостность при q | y).
+5. **Сито** (своя реализация, ℓ ∈ [5, 200], все w ∈ ⟨2⟩ mod ℓ, все x mod ℓ):
+   - n ≥ 5: уровень 108 — простые gcd {2, 3, 7}; уровень 432, формы 0–7 — подмножества {2, 3, 5, 7}. ⇒ q ≥ 11 исключено. ✔
+   - n = 2: уровень 216 формы 0–2 убиты ({2,3,5}, {3,5,7}, {3,5,7}), **форма 216 #3 не убивается (gcd = 0)** — это E_1, как в тексте; уровень 432 — все 8 форм убиты ({2,3,5,7}). ✔
+6. **n = 2**: закрыто при x ≡ 3 (mod 4) (уровень 432) и при q ≡ ±3 (mod 8) через FK1 (так получается и q = 11); q = 5, 7 — статья. Открыто n = 2, x ≡ 1 (mod 4), q ≡ ±1 (mod 8), q ≥ 17 — согласен.
+   Мелочь: случай x = ±1 при n ≥ 5 (2^n ∓ 1 = y^q) закрывается Михайлеску; в формулировке |y| > 1 его не исключает, а статья требует |x| > 1 — одна строка в тексте.
+
+**Новизна** — не проверена (метод стандартный: Kraus 1998, Bennett–Vatsal–Yazdani 2004, Dahmen). Перед статьёй нужен поиск по Ax^3 + By^3 = Cz^p с B = 4.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -3177,6 +3195,7 @@ Remark 7.1 (стр. 262):
 
 ## Журнал
 
+- 2026-12-11: Beal N23 (3bf9d59) — n ≥ 5 верно (своё сито 108/432), n = 2: остаток E_1 подтверждён; правки: Машке, x = ±1.
 - 2026-12-11 ~08:15 UTC: paper9 (second-layer): математика корректна, сертификат Thm 4.6 воспроизведён своей конструкцией (3 карты → 1, контроль → dim 14, δ=(1,0,0) e=18 → dim 0); ОБЯЗАТЕЛЬНО: Prop 3.1 = Villaflor Thm 1.3 (8) (без условия на ζ_d), исправить цитирование.
 - 2026-12-11 ~08:00 UTC: paper10 (nonweil-sixfolds) КОРРЕКТНО: §3.1, Prop 4.3 проверены; таблица Ходжа 1,4,12,14,12,4,1 и dim W=4 пересчитаны своим кодом (биквадр. и циклич.); 2 мелкие правки.
 - 2026-12-11 ~06:55 UTC: YM RDH-6a (вириал ∫(F01²−F23²)=0 на R²×T² с твистом) КОРРЕКТНО, гипотезы достаточны; исключает статические абелевы домены/стенки в континууме; решёточная RDH-6c открыта.
