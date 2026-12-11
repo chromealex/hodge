@@ -174,12 +174,11 @@ Moreover $B$ is odd if $D=2$.
 \end{lemma}
 \begin{proof}
 If $p\mid D$ divides $A$ then $p\mid B$; then $p^3\mid D^sZ^3$ forces $p\mid Z$ since $s\le2$ and $D$ is squarefree. So $D\nmid A$, and then $D\nmid B$ since $B^{11}\equiv -A^3\pmod D$.
-For $D=2$, $A$ and $B$ have opposite parity unless both are odd; $A$ even would make $B$ odd and $A^3+B^{11}$ odd, contradicting $2\mid D^sZ^3$; hence $A$ and $B$ are odd.
+For $D=2$ the right-hand side is even, so $A\equiv B\pmod 2$, and coprimality forces $A$ and $B$ to be odd.
 We have $\Nm_{E/\Q}(\alpha)=D^sZ^3-A^3=B^{11}$. If a prime $\mathfrak p$ of $E(\omega)$ divides two conjugates of $\alpha$, it divides
 $Z(X_1^s-X_2^s)$, so either $\mathfrak p\mid Z$ (and then $\mathfrak p\mid A$, impossible) or $\mathfrak p\mid 3D$.
-At primes above $D$, $\alpha$ is a unit because $D\nmid A$; at primes above $3$ (for $D\neq3$) the conjugates are coprime because
-$B$ is prime to $3$ whenever $3\mid \gcd$ of two conjugates would force $3\mid A$ and $3\mid Z$. Hence $(\alpha)$ is an $11$th power of an ideal; $h_E=1$ and the
-unit group is $\pm\varepsilon^{\Z}$, so the claim follows.
+At primes above $D$, $\alpha$ is a unit because $D\nmid A$. A prime above $3$ dividing $\alpha$ divides $\Nm(\alpha)=B^{11}$; for $D=3$ this is excluded by $3\nmid B$, and for $D=2,5$ we have $3\nmid B$ as well (cubes of $3$-adic units are $\equiv\pm1\pmod 9$, while $D^s\not\equiv\pm1\pmod9$, so $D^sZ^3\not\equiv A^3\pmod{9}$ when $3\nmid AZ$; and $3\mid AZ$ gives $3\nmid B$ directly). Hence the conjugates of $\alpha$ are pairwise coprime, and since their product is $B^{11}$, the ideal $(\alpha)$ is an $11$th power. As $h_E=1$ and the
+unit group is $\pm\varepsilon^{\Z}$, the claim follows.
 \end{proof}
 
 \begin{lemma}[$11\mid B$ forces $j=0$]\label{lem:11B}
@@ -189,7 +188,7 @@ If $11\mid B$ then $j=0$.
 If $11\mid B$ then $A,Z$ are $11$-adic units and $D^sZ^3\equiv A^3\pmod{11^{11}}$, so $A\equiv R^sZ\pmod{121}$ (cubing is bijective on $\Z_{11}^\times$).
 At the quadratic place $\alpha\equiv ZR^s(\omega^s-1)\pmod{121}$, and $(\omega^s-1)^2=-3\omega^s$ shows that $L_0(\alpha)$ lies in $\F_{11}\subset\F_{121}$.
 On the other hand $L_0(\alpha)=jL_0(\varepsilon)$, and the $\omega$-coordinate of $L_0(\varepsilon)$ at the quadratic place is
-nonzero: it equals $10$, $2$, $10$ for $D=2,3,5$ respectively (for $D=5$ see also \cite[\S2]{AR}). Hence $j=0$.
+nonzero: it equals $10$, $2$, $4$ for $D=2,3,5$ respectively (for $D=5$ see also \cite[\S2]{AR}). Hence $j=0$.
 \end{proof}
 
 \begin{lemma}[$11$-adic filter]\label{lem:filter}
@@ -279,7 +278,7 @@ For each $\ell$ and each $j$ we enumerate $(a,z)\in\F_\ell^2\setminus\{0\}$ and 
 Completeness of the list of newforms was checked by comparing the sum of orbit degrees with the dimension of the new subspace.
 \end{proof}
 
-The surviving forms correspond to explicit small points: for $D=5$, $j=4$ to $2^3-5=3$ (the AR witness $[10:5:4]$ below); for $D=3$, $j=1$ to $2^3+1=9$;
+The surviving forms correspond to explicit small points: for $D=5$, $j=4$ to $2^3-5=3$ (the point $z=10+5X+4X^2$ of $T_{5,4}$); for $D=3$, $j=1$ to $2^3+1=9$;
 for $D=2$, $j=1$ to $1+1=2$, and $j=7,8,10$ to norm-$(\pm3)$ elements (pseudo-solutions with $|B|^{11}=3$).
 So no further modular sieving is possible.
 
@@ -313,7 +312,7 @@ $5$ & $(1;2,1;-3)$, $(2;5,2;75)$ & $4$\\
 \bottomrule
 \end{tabular}
 \end{center}
-and the set of $j_0$ coincides with the set of non-CM survivors in Proposition~\ref{prop:sieve}. So for these $D$ the sieve is optimal, and the survivors are given by the formula $j_0=4m$. We checked the same phenomenon for $D=7$ (pseudo-solution $2^3-7=1$, $j_0=1$; at level $2646$, $B$ even, nothing survives). We do not know whether the sieve always leaves exactly the classes $j_0$ of pseudo-solutions; a possible exception is under investigation for $D=6$.
+and the set of $j_0$ coincides with the set of non-CM survivors in Proposition~\ref{prop:sieve}. So for these $D$ the sieve is optimal, and the survivors are given by the formula $j_0=4m$. We checked the same phenomenon for $D=7$ (pseudo-solution $2^3-7=1$, $j_0=1$; at level $2646$, $B$ even, nothing survives). The sieve does not always leave exactly the classes $j_0$: for $D=6$, $s=2$ (level $3888$), the classes $j=4$ and $j=8$ survive the sieve up to $\ell\le2500$ and the $11$-adic filter, both with the Frey curve of $6^2-3^3=9$, while the formula gives only $j_0=4$. Note that this pseudo-solution has $3\mid A_0$ with $3\mid D$, which never happens for genuine solutions (Lemma~\ref{lem:descent}).
 
 \section{The class \texorpdfstring{$j=0$}{j=0}}\label{sec:j0}
 
@@ -404,7 +403,7 @@ The curve $E_{A,Z}$ modulo $11$ depends on $(A:Z)$ up to quadratic twist, hence 
 \end{proof}
 
 For each $(D,j,s)$ and each non-base residue class in the table, every surviving form is incompatible with Lemma~\ref{lem:a11}, with one exception: $D=2$, $j=8$, $s=1$, disc $63$, where the forms $5,6,13,14$ of level $1728$ are compatible (they come from the pseudo-solution $(A,Z)=(-1,1)$).
-For $D=3,5$ we also have an independent argument by $2$-descent, which we describe now, because it is needed for the exceptional case.
+For $D=3,5$ the non-base disc is removed by the $2$-descent below; for $D=2$ the $2$-descent is needed only for the exceptional case.
 
 \subsection{\texorpdfstring{$2$}{2}-descent}
 Put $a=12/\kappa$ and $x=aU$. Then $C$ is isomorphic over $E$ to the hyperelliptic curve
@@ -449,7 +448,7 @@ $\Cl(F^+)[11]=0$ (certified) and $\Cl(F_0)[11]=0$ (certified for $D=3$ via refle
 
 Let $K$ be the completion of $E$ at $\mathfrak l$ or $\mathfrak q$ ($f=1$ or $2$), $H=K(\zeta_{11})$, $\lambda=\zeta_{11}-1$, $b=\kappa/4$.
 By Poonen--Schaefer the index $\#J(H)/\phi J(H)$ is $11^5$ for $f=1$ and $11^{11}$ for $f=2$.
-Write $b=\tau(1+11h)$ with $\tau$ a Teichm\"uller unit; $b$ is an $11$th power iff $h\not\equiv0$ fails, i.e. iff $h\equiv0\pmod{11}$. If not, let $b_0$ be the Teichm\"uller $11$th root of $\tau$ and $D_0=(\tau/b-1)/3$, of valuation $10$ in $H$.
+Write $b=\tau(1+11h)$ with $\tau$ a Teichm\"uller unit; $b$ is an $11$th power iff $h\equiv0\pmod{11}$. If not, let $b_0$ be the Teichm\"uller $11$th root of $\tau$ and $D_0=(\tau/b-1)/3$, of valuation $10$ in $H$.
 
 \begin{definition}
 The place is in regime
@@ -518,9 +517,10 @@ If $\sigma_{\rm raw}(Q)=0$, the linear rows are independent, so the local first-
 \begin{proposition}[Tangent]\label{prop:tangent}
 For $t\in t_0+121\Z_{11}$, write $w=(t-t_0)/11$ and $m=v_{11}(w)\ge1$. The point $Q_t\in C(E_v)$ with parameter $t$ satisfies
 \[
-\Lambda([Q_t-P])=w\,(c+11^mL_t),\qquad c=\text{residue of }\frac{3\kappa X}{(t_0+X)^2}\cdot(\ldots),
+\Lambda([Q_t-P])=w\,(c+11^mL_t)
 \]
-with $L_t$ integral, where $c\in\F_{11}^{15}$ is the explicit vector obtained from $U^i\,dU/Y=\frac{3\kappa X}{11}U^{i-10}(t+X)^{-2}\,dt$.
+with $L_t$ integral, where $c\in\F_{11}^{15}$ is the reduction of the vector whose $i$-th coordinate at each place is $3\kappa X/(t_0+X)^2$ (evaluated at $X=R$, resp.\ $X=R\omega$), in the normalisation of Lemma~\ref{lem:rows}.
+This follows from $U^i\,dU/Y=\frac{3\kappa X}{11}\,U^{i-10}(t+X)^{-2}\,dt$ on the image of the $t$-line, $U(P)=1$, and the uniform expansion of the integrand in $t-t_0$.
 \end{proposition}
 
 \begin{theorem}\label{thm:unique}
@@ -572,7 +572,7 @@ The $2$-descent of Proposition~\ref{prop:2descent}(3) does not need the class gr
 
 \section{Computations}\label{sec:comp}
 All scripts are in the repository \texttt{github.com/chromealex/hodge}, branch \texttt{feature/beal-search}, directory \texttt{beal-search/family-x3dy3}:
-\texttt{levels.py}, \texttt{level3.py} (conductors), \texttt{jsieve.py} (joint sieve), \texttt{padic11.py} (Lemma~\ref{lem:filter}),
+\texttt{levels-proof/tate\_prec.py}, \texttt{levels-proof/classes.py} (conductors, Lemma~\ref{lem:tate}), \texttt{jsieve.py} (joint sieve), \texttt{padic11.py} (Lemma~\ref{lem:filter}),
 \texttt{curve/cover11.py} (Lemma~\ref{lem:cover11}), \texttt{D2/sieve11all.py} (Lemma~\ref{lem:a11}), \texttt{descent2/} (Proposition~\ref{prop:2descent}),
 \texttt{T31/verifyT.py} and \texttt{D2/} (Sections~\ref{sec:local}--\ref{sec:functional}). The $D=5$ computation reproduces, with our own unit basis, the functional $f=(6,0,7,8,5,5,3,4,6,10,10,9,7,0,0)$, $f(c)=3$; this is a check of the $D$-general code.
 Every number in the tables was recomputed by an independent implementation written from the formulas.
