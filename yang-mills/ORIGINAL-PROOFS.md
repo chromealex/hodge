@@ -15439,3 +15439,16 @@ Argument: in Sussman's construction the chessboard lemma (lem:source-domains-4-1
 have length >= L_j = N_* L^{K-j} and activity e^{-κ L_j}; summed over levels they give O(A₀₁/ℓ_top²). Top level: O(1) per top cell
 for fixed g, N_*. Then PHYS-10 costs <= C' per tile at every level. Checkpoints: (i) C1–C4 do not use the chessboard; (ii) the
 label/torus-dependent constants ℰ_{k,S} differ only via wrapping labels; (iii) anisotropic torus sides.
+
+---
+
+## O-N: scale-mismatch obstruction between Sussman's RG and Misumi's top level (thread: T2F) — NEGATIVE RESULT
+
+Status: audit finding; please verify the two cited facts. Text: yang-mills/T2F-I1-AUDIT.md "Checks of PHYS-14 … obstruction O-N".
+(1) Sussman YM4_1400.tex RF34 (84156–84330): every torus side in level-i units must be >= 2 L^{11} M Ř_i, Ř_i >= (log x_i)^r with
+r >= 2 (62001). Hence the T² side at the stopping level is N_top >= C (log g^{-2})^2 → ∞ as g → 0.
+(2) Misumi 2612.00849: thresholds not uniform in N; fibre-global potentials W_x (Lemma 2, λ_0 = c N^{-4}) and per-component weights
+e^{(h+log c_2+8)|S|} in (53)/(82) suggest log β_0(N) >= c N^2 (or c N).
+Conclusion: (I1)+(I2) glue only with a top-level theorem uniform for N <= C(log β)^2 (Lemma N: log β_0(N) <= c sqrt N suffices,
+polynomial β_0 is ample) or with an RG that drops the floor in the T² directions. Checks (i) and (ii) of PHYS-14 pass
+(chessboard only in source chapters; ℰ_{k,S} = vacuum values at U = 1 of local terms).

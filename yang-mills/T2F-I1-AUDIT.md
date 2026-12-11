@@ -155,3 +155,42 @@ top; at the top levels where tiles exceed the torus one can instead use tiles l�
 (PHYS-4). No circularity: TF uses only the partition-function RG, the chessboard is used only for source bounds.
 Checkpoints for the reviewer: (i) that no step of C1–C4 uses lem:source-domains-4-15; (ii) the ℰ_{k,S} point above;
 (iii) anisotropic sides (audit item 3).
+
+## Checks of PHYS-14 against the text (2026-12-11) and a new obstruction O-N
+
+**(i) Partition-function induction is chessboard-free — passes.** `lem:source-domains-4-15` is cited only at 61973 (a
+convention on label sequences required by source propositions) and in the source chapters 96575–97911; the only mention of
+reflection positivity in the large-field/flow part (81167) is in the list of what remains conditional for sources. RP and the
+chessboard enter only through sources, Gibbs states and the continuum passage (100474: "Reflection positivity then carries it
+from this torus to the remaining volumes").
+
+**(ii) Label constants ℰ_{k,S} — passes, with a remark.** Lines 1515–1530, 61915: `A_{k,S} = −A(x_k(·),U) + Σ{E^{(j)}(X,U,z) −
+E^{(j)}(X,1,z)} − Σ b_j A(φ_j,U) + Σ{R^{(j)}(X,U) − R^{(j)}(X,1)} + Σ B_S − ℰ_{k,S}`; ℰ_{k,S} is the vacuum bookkeeping of the
+subtracted values at U = 1 of the local terms (with drop-out stage numbers). In the twisted (transition-function) formulation
+U = 1 is the local classical vacuum on every non-wrapping domain, so the subtractions coincide for the two theories except on
+wrapping X. Remark: on wrapping X the twisted theory has no U = 1 vacuum; those terms are part of the wrapping sum anyway.
+
+**(iii) Anisotropic sides — FAILS as planned: torus floor vs Misumi's N-dependence (obstruction O-N).**
+Admissibility (84156–84330, eq. RF34): `ℓ L^{K'−i} >= 2 L^{11} M Ř_i` for all levels i, i.e. *every* torus side, in level-i units,
+must exceed the localisation cube. `Ř_i` = smallest power of L not below `(log x_i)^r` with **r ≥ 2** (61992–62001, Balaban: the
+cube side must beat every power of g). For the T² directions at the stopping level this forces
+
+    N_top >= 2 L^{11} M (log g^{-2})^2      (N_top = T² side in top-level cells).
+
+So N_top cannot be fixed as g → 0: it must grow at least like (log β)^2. On the other side, Misumi's threshold β_0(N) is not
+uniform in N ("No estimate uniform as N → ∞ is claimed"); his convergence conditions (53), (82) carry `e^{(h+log c_2+8)|S_α|}` per
+field component, and the non-Gaussian potentials W_x, W_e of Lemma 2 (λ_0 = c_* N^{-4}) depend on the whole gauge-fixed fibre
+coordinate q_x (O(N^2) components). Unless the activities of these factors are themselves `e^{-cN^2}`-small (they are not: they are
+O(β^{-1/2}) Taylor remainders), the threshold is of the form `log β_0(N) >= c N^2` (or at best `c N` if supports are fibre paths).
+With N_top ~ (log β)^2 this is **inconsistent**: log β >= c (log β)^4 fails.
+
+**Consequence.** (I1) + (I2) do not glue as designed. The chain closes iff one of:
+* **Lemma N (top level, N-uniform).** Misumi's Theorem 1 (with R-I2(a) polymers) holds for `N <= C (log β)^2` with threshold
+  `log β_0(N) <= c N^{1/2}`; any polynomial `β_0(N) <= C N^a` is more than enough. Plausible route: replace the fibre-global
+  potentials W_x (global action bound) by a Balaban-type *local* small-field/large-field split in the fibre (large fields
+  pay e^{-c p_0(g)^2} per plaquette locally) and use PHYS-13 (twisted Gaussian gap s_N ~ (π/N)^2 on any base, polynomial
+  covariance norms). Then supports stay O(1) and the per-base-site activity is ~ N^2 g, giving `β_0(N) ~ N^a`.
+* **Remove the floor in the T² directions** for the last ~log_L(M Ř) levels (fibre-column localisation domains). Entropy
+  per column ~ e^{C N^2 M Ř^2} against activities g^{κ_0 ·size}: also not automatic.
+This is exactly the "extension uniform in N" that Misumi names as missing (his §III.3 and the Sussman remark). It is now the
+central open lemma of T2F; Lemma TF (PHYS-14) and R-I2(b) (PHYS-11–13) are unaffected.
