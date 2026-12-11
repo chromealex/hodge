@@ -5,11 +5,23 @@ from frey import pari
 @functools.lru_cache(None)
 def newforms(N, LM=200):
     if N < 11: return []
+    import os
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache", "nf_%d_%d.bin" % (N, LM))
+    if os.path.exists(path):
+        V = pari("read(\"%s\")" % path)
+        return [("%d.%d" % (N, i), v[1], v[2]) for i, v in enumerate(V)]
+    res = _compute(N, LM)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    pari.writebin(path, [[r[0], r[1], r[2]] for r in res])
+    return res
+
+def _compute(N, LM):
     mf = pari.mfinit([N, 2], 0)
     B = pari.mfeigenbasis(mf)
+    FL = pari.mffields(mf)
     res = []
     for i, f in enumerate(B):
-        P = pari.mffields(mf)[i]
+        P = FL[i]
         c = pari.mfcoefs(f, LM)
         res.append(("%d.%d" % (N, i), P, c))
     return res

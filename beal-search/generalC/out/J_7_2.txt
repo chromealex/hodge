@@ -1,0 +1,4 @@
+PARI stack size set to 5000000000 bytes, maximum size set to 5000003584
+C=7 r=2 jmin=1 level pairs [(63, 1323), (63, 5292), (63, 10584), (63, 21168), (189, 1323), (189, 5292), (189, 10584), (189, 21168)]
+ E-level 63: E-alone survivors []
+ E-level 189: E-alone survivors ['189.2', '189.3']

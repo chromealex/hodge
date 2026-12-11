@@ -49,8 +49,11 @@ if __name__ == "__main__":
         surv[NE] = [g for g in newforms(NE) if big(G_E(C, g, LM, Kset)) != []]
         print(" E-level %d: E-alone survivors %s" % (NE, [g[0] for g in surv[NE]]), flush=True)
     bad = []
+    import os
+    skip = {int(x) for x in os.environ.get("SKIPNF", "").split(",") if x}
     for NE, NF in pairs:
         if not surv[NE]: continue
+        if NF in skip: print(" pair (%d,%d) SKIPPED" % (NE, NF)); bad.append(("skipped", NF, NE)); continue
         for f in newforms(NF):
             for g in surv[NE]:
                 b = big(G_joint(C, r, f, g, LM))
