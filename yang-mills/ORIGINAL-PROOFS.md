@@ -15382,3 +15382,26 @@ the homogeneous abelian state is a saddle for every holonomy. Corrected target:
 stable critical points below E₀(N); in particular abelian flux domains of size R (stable in the bulk for R ≲ N by
 finite-size gap) collapse through their walls. Evidence: 86/86 zero-T healings from random starts, blob healing
 at M = 12.
+
+---
+
+## RDH-6a, RDH-6b: abelian domains in the twisted vacuum collapse (thread: YM optimal transport)
+
+Status: RDH-6a standard argument (Pohozaev/Derrick in the R² directions); RDH-6b numerics; PROOF REVIEW OPEN.
+Files: yang-mills/OT-LIPSCHITZ-TRANSPORT.md §12, tools/ot/domain_wall.py.
+
+**RDH-6a (continuum virial identity).** Let A be a smooth Yang–Mills solution on R² × T² (twisted bundle) whose energy
+density is O(|x|^{-2-δ}) in the R² directions. With T_{μν} = Σ_λ tr F_{μλ}F_{νλ} − ½δ_{μν}|F|², |F|² = Σ_{μ<ν} tr F_{μν}²,
+∂_μT_{μν} = 0 on solutions, and for a ∈ {0,1}: ∂_μ(x_a T_{μa}) = T₀₀ + T₁₁ = |F₀₁|² − |F₂₃|². Integrating (boundary terms
+vanish by decay): ∫(|F₀₁|² − |F₂₃|²) = 0.
+Corollaries: (i) no critical point with F₀₁ ≡ 0 and F₂₃ ≢ 0 (no static abelian flux domain); (ii) on R × S¹ × T² a solution
+depending on x₀ only has ∫_{x₀=c} T₀₀ independent of c; it equals −½∫|F₂₃|² ≠ 0 on the abelian end and 0 on the
+twist-eater end, so no static wall. Pressure = energy-density difference ≈ π²/(2N²) per R² site.
+
+**RDH-6b (lattice numerics, zero-T coordinate dynamics U ← V̄/|V|).** Disks R = 4, 8 (N = 3, 5, 7) vanish in 10–50 sweeps.
+Strip W = 16 on Z₃₂ × Z₆ × T_N² with Polyakov angle π/2 along x₁ (abelian state bulk-stable there; whole-lattice control stays
+at S = 48 e_A for 300 sweeps): walls move inwards (~0.1–0.15 site/sweep at N = 7), strip vanishes after ~100 (N = 7, 9) and
+~250 (N = 11, 13) sweeps; N = 7, 9, 11 reach S < 1e-8 (200–600 sweeps), N = 13 at S = 0.016 by t = 400, still decreasing. No Peierls–Nabarro pinning observed.
+
+**RDH-6c (open).** Lattice version: the O(a²) violation of the virial/translation identity for the Wilson action is smaller
+than the pressure, i.e. the PN barrier of the abelian/twist-eater wall is < π²/(2N²) per unit length.
