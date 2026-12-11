@@ -37,7 +37,7 @@ So Tan's conjecture for E34 ⇔ the classical Mazur–Tate refined conjecture fo
 ## Numerical test of the corollary (mt-cyc/): M2(θ_r) ≡ κ·#E(F_r)·det A_r (mod p)
 θ_r from the level-18496 Manin table (mt.c), A_r from Jaswal-type tame heights h_r(X) = log_r(Ψ_p(Y)/d_X), X = 2P (ht.gp).
 p = 5, 7, 11, 13, 19, 23; all primes r < 1500/3000 with r ≡ 1 mod p, p ∤ #E(F_r): M0 = M1 = 0 always;
-**κ ≡ −1 mod p in all 205 cases with det A_r ≠ 0**, and M2 = 0 exactly when det A_r = 0 (41 cases). One rational constant
+**κ ≡ −1 mod p in all 189 cases with det A_r ≠ 0**, and M2 = 0 exactly when det A_r = 0 (39 cases); r of both residues mod 4 used. One rational constant
 for all p and r, consistent with C = 1/2 via a fixed factor −2 (period/height normalisations).
 
 ## What remains (the wall)
