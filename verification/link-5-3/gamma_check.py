@@ -20,7 +20,8 @@ while True:
     k3=int(P(f'kronecker(3,{p})'))
     ok=(b==k3*a)
     rows.append((p,a,b,k3,ok))
-    if a!=0:
+    c=(int(P(f'kronecker(-1,{p})'))+int(P(f'kronecker(-3,{p})')))*(p+1)
+    if a!=0 and a+2*c!=0 and b!=0 and b+2*c!=0:   # robust to the sign of input E
         for d in list(need):
             if int(P(f'kronecker({3*d},{p})'))==-1: need.discard(d)
 for r in rows: print(r)
