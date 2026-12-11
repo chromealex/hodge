@@ -17,6 +17,13 @@ Joint sieve (l<=2500): s=1 survivors j=0,10 (CM), 1,7,8; s=2: j=0,10 (CM), 8. 11
 | 10 | 1+100X-80X^2 | -5/4 | (4,2,1) | R1 (b≡1 mod 121, P near Weierstrass pt) / R3 | 29=t0, 64, 104 |
 Singular residues (t ≡ -R mod 11) survive the quadratic place only at one class each (59, 4, 15, 37) and are killed
 at the linear place (v11(t+R)=1 => v(U^11)=-2). Non-integral t never allowed.
+Note (reviewer 12-11): the class t ≡ -R ≡ 48 (mod 121), where v11(t+R) >= 2 and could be ≡ 0 mod 11, is NOT
+handled by the linear-place valuation argument; it is excluded at the QUADRATIC place: for singular t the
+condition is that the omega-coordinate of L(kappa/(t+R omega)^3) vanishes (t^3+2 is rational), which depends only on
+t mod 121, and cover11.py finds it nonzero for t ≡ 48 for all four j. So T(Q)={P} holds as stated, without
+restricting to 11∤B.
+Levels: for s=2 the minimum over tau is 2^2 or 2^3 at 2, but one sign tau always gives exponent 4 (depending on
+A mod 4); we choose that tau, giving N=432. For s=1 the conductor is 2^6 3^3 = 1728 for both tau.
 
 ## 2. Extra discs: Frey trace at l=11 itself (D2/sieve11all.py)
 For j != 0 the Frey curve is good at 11 and a_11(f) ≡ ±a_11(E_{A,Z}) (mod 11) (ordinary: unramified quotient
