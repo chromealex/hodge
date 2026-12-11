@@ -374,8 +374,8 @@ $A,B$ are odd. If $q\mid n$ we conclude by Darmon--Merel as in Section~\ref{sec:
 
 From now on $n\in\{2,3\}$ or $n\not\equiv0\pmod3$.
 
-\emph{Step 1: the curve $E$.} By the proof of Theorem~\ref{thm:uniform}, $\bar\rho_{E,q}$ arises from one of the two newforms of level $54$ (we do not need to know which).
-For $n=3$ and $3\mid B$ the same argument gives level $18$ (potentially multiplicative reduction at $3$, conductor exponent $2$ preserved by level lowering), and $S_2(\Gamma_0(18))=0$; so $3\nmid B$ in all remaining cases (for $n\ne3$ because $2^n\bmod 9\in\{\pm2,\pm4\}$ is not a cube).
+\emph{Step 1: the curve $E$.} By the proof of Theorem~\ref{thm:uniform}, when $3\nmid B$ the conductor exponent of $E$ at $3$ is $2$ or $3$; level $18$ is empty, so $\bar\rho_{E,q}$ arises from one of the two newforms of level $54$ (we do not need to know which).
+For $n=3$ and $3\mid B$ the same argument gives level $18$ ($E$ has potentially multiplicative reduction at $3$, $\bar\rho_{E,q}|_{I_3}$ is a ramified quadratic twist of a Steinberg-type representation and has conductor exponent $2$), and $S_2(\Gamma_0(18))=0$; so $3\nmid B$ in all remaining cases (for $n\ne3$ because $2^n\bmod 9\in\{\pm2,\pm4\}$ is not a cube).
 This matters: in the classes $(A\bmod3,\,n\bmod 6)$ in which $3\mid 2^n-A^3$ (for $n\equiv1\pmod 3$ these are $(1,4)$ and $(2,1)$), the curve $E$ has conductor exponent $4$ at $3$, level $162$, and the newform 162b survives the joint sieve below, through the pseudo-solution $5^3+3=2^7$. Since $3\nmid B$, these classes do not occur.
 
 \emph{Step 2: the curve $F$.} At primes $\ell\ge5$ dividing $B$ the model is minimal with multiplicative reduction and $q\mid v_\ell(\Delta_F)$.
@@ -388,13 +388,16 @@ By level lowering, $\bar\rho_{F,q}$ arises from a newform $f$ of level $N_f=2^{v
 
 \emph{Step 3: $n\equiv2\pmod 3$, $n\ge5$.} For $\ell\ge5$ put $B_\ell(f)=\ell\cdot\mathrm{Norm}\prod_{a,b}(a_\ell(F_{a,b})-a_\ell(f))$, the product over $a\bmod\ell$ and $b\in\langle2\rangle\subset\F_\ell^*$ (the possible values of $A$ and $w$), with the factor replaced by $(\ell+1)^2-a_\ell(f)^2$ when $\ell\mid 4b^3-a^3$. Then $q\mid B_\ell(f)$. For each of the $9$ newforms of levels $108$ and $432$, $\gcd_{\ell\le200}B_\ell(f)$ has no prime factor $\ge11$.
 
-\emph{Step 4: the remaining cases, jointly.} For $n=2$, $n=3$ and $n\equiv1\pmod 3$ (with $n\ge4$) there are forms $f$ that survive Step~3: the curves of the pseudo-solutions $4-1^3=3$ (conductor $216$) and $8-(-1)^3=3^2$ (conductor $72$), and, at level $1728$, a curve with complex multiplication ($Y^2=X^3-1080X-13662$, $j=-12288000$).
+\emph{Step 3$'$: $n\equiv1\pmod3$, $n\ge4$, the curve $F$ alone.} At level $1728$ there are $30$ newforms; the sieve of Step~3 eliminates $22$ of them for $q\ge11$, and the remaining $8$ have rational coefficients and potentially good reduction at $2$.
+For $q\ge5$ the vector $\bigl(v_2(N(E'\otimes\chi_d))\bigr)_{d\in\{-1,\pm2,\pm3,\pm6\}}$ is an invariant of $\bar\rho_{E',q}|_{I_2}$ for such curves $E'$. For $j\ge1$ the Frey curve has $(6,0,4,6,6,4,0)$ if $A\equiv1\pmod 4$ and $(6,4,0,6,6,0,4)$ if $A\equiv3\pmod4$ (checked for all $A\bmod 2^{14}$). The second vector belongs to none of the $8$ surviving forms, the first only to the curve $E_{\rm CM}:Y^2=X^3-1080X-13662$ with complex multiplication ($j=-12288000$). Hence $A\equiv1\pmod 4$ and $\bar\rho_{F,q}\cong\bar\rho_{E_{\rm CM},q}$. (Without this step the joint sieve below does not suffice: the pseudo-solutions $2-(-1)^3=3$ and $2^7-5^3=3$ give a level-$1728$ curve that survives it.)
+
+\emph{Step 4: the remaining cases, jointly.} For $n=2$, $n=3$ and $n\equiv1\pmod 3$ (with $n\ge4$) there are forms $f$ that survive Step~3: the curves of the pseudo-solutions $4-1^3=3$ (conductor $216$) and $8-(-1)^3=3^2$ (conductor $144$), and, at level $1728$, a curve with complex multiplication ($Y^2=X^3-1080X-13662$, $j=-12288000$).
 We use both curves at once: for a pair $(f,g)$ of newforms ($f$ for $F$, $g$ of level $54$ for $E$) put
 \[
 B_\ell(f,g)=\ell\cdot\prod_{a,b}\gcd\bigl(\mathrm{Norm}(a_\ell(F_{a,b})-a_\ell(f)),\ a_\ell(E_{a,b})-a_\ell(g)\bigr),
 \]
 with $a_\ell(\cdot)$ replaced by $(\ell+1)^2-a_\ell(\cdot)^2$ in both entries when $\ell$ divides $2^n-a^3$ (here $E_{a,b}:Y^2+3aXY+Cb^3Y=X^3$).
-The solution gives $q\mid B_\ell(f,g)$ for every $\ell\ge5$. For all pairs $(f,g)$ with $f$ of the levels in Step~2, $\gcd_{\ell\le150}B_\ell(f,g)$ is divisible only by $2$ and $3$, with one exception: $n=3$ and the curve $E_{-1}$ of conductor $72$ attached to $x=-1$ (whose second Frey curve is $E_0$ itself, as $(-1)^3+3^2=8$ is a solution with $q=2$). This pair is separated at $3$: $v_3(j(E_{-1}))=-1$, so $E_{-1}$ has potentially multiplicative reduction at $3$ and $\bar\rho_{E_{-1},q}(I_3)$ contains an element of order $q$, whereas for $3\nmid B$ one has $v_3(j(F))\ge3$, potentially good reduction and $|\bar\rho_{F,q}(I_3)|\mid 24$.
+The solution gives $q\mid B_\ell(f,g)$ for every $\ell\ge5$. For all pairs $(f,g)$ with $f$ of level $216$ or $432$ ($n=2$), of level $72$ or $144$ ($n=3$), and $f=E_{\rm CM}$ ($n\equiv1\pmod 3$, by Step~3$'$), $\gcd_{\ell\le150}B_\ell(f,g)$ is divisible only by $2$ and $3$, with one exception: $n=3$ and the curve $F_{-1,1}:Y^2=X^3+6X+7$ of conductor $144$ attached to $A=-1$ (whose second Frey curve is $E_0$ itself, as $(-1)^3+3^2=8$ is a solution with $q=2$). This pair is separated at $3$: $v_3(j(F_{-1,1}))=-1$, so $F_{-1,1}$ has potentially multiplicative reduction at $3$ and $\bar\rho_{F_{-1,1},q}(I_3)$ contains an element of order $q$, whereas for $3\nmid B$ one has $v_3(j(F))\ge3$, potentially good reduction and $|\bar\rho_{F,q}(I_3)|\mid 24$.
 \end{proof}
 
 \begin{remark}
