@@ -1,0 +1,23 @@
+proc enc(poly m) { intvec e = leadexp(m); int s=0; int k; for(k=6;k>=1;k--){ s = s*19+e[k]; } return(s+1); }
+proc nlrank(poly F, poly P, int dA, int dP)
+{
+  ideal G = std(jacob(F));
+  ideal BA = kbase(G,dA); ideal BT = kbase(G,dA+dP);
+  int nA = size(BA); int nT = size(BT);
+  intvec idx = 0:(19^6);
+  int i,j; for(i=1;i<=nT;i++){ idx[enc(BT[i])]=i; }
+  matrix M[nT][nA];
+  poly q; int nz=0;
+  for (j=1;j<=nA;j++) {
+    q = reduce(BA[j]*P, G); if(q==0){nz++;}
+    while (q!=0) { M[idx[enc(leadmonom(q))],j] = leadcoef(q); q = q - lead(q); }
+  }
+  print("dimA "+string(nA)+" rank "+string(rank(M))+" monomials killed "+string(nz));
+}
+ring r = (0,a),(x0,x1,x2,x3,x4,x5),dp; minpoly = a^2-5;
+poly Pi = x0*x1*x2*x3*x4*x5;
+"Guillera 2, lambda*mu = 24 sqrt5:"; nlrank(x0^6+x1^6+x2^6+x3^6+x4^6-x5^6-24*a*Pi, Pi^2, 6, 12);
+ring r2 = (0,l),(x0,x1,x2,x3,x4,x5),dp;
+poly Pi = x0*x1*x2*x3*x4*x5;
+"symbolic lambda:"; nlrank(x0^6+x1^6+x2^6+x3^6+x4^6+x5^6-l*Pi, Pi^2, 6, 12);
+quit;

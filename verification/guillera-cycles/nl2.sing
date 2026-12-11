@@ -1,0 +1,15 @@
+ring r = 0,(x0,x1,x2,x3,x4,x5),dp;
+poly Pi = x0*x1*x2*x3*x4*x5;
+proc scan(poly F)
+{
+  ideal G = std(jacob(F));
+  ideal BA = kbase(G,6);
+  int j; int nz=0; poly q;
+  for (j=1;j<=size(BA);j++) {
+    q = reduce(BA[j]*Pi^2, G);
+    if (q==0) { nz++; print(BA[j]); }
+  }
+  print("monomials killed: "+string(nz));
+}
+scan(x0^6+x1^6+x2^6+x3^6+x4^6+x5^6-10*Pi);
+quit;
