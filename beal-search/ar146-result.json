@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "ar145CI": "success",
+  "ar145Job": 149829260689,
+  "reviewStatus": "triage only; self-audit not independent referee",
+  "linearRank": 5,
+  "quadraticRank": 9,
+  "linearDeepRank": 4,
+  "quadraticDeepRank": 8,
+  "weight9PredictionWeights": [
+    9,
+    2
+  ],
+  "globalFunctional": [
+    6,
+    0,
+    7,
+    8,
+    5,
+    5,
+    3,
+    4,
+    6,
+    10,
+    10,
+    9,
+    7,
+    0,
+    0
+  ],
+  "valueOnP": 0,
+  "valueOnTangent": 3,
+  "quadraticLatticeNormal": [
+    1,
+    8,
+    8,
+    7,
+    1,
+    2,
+    0,
+    7,
+    7,
+    1
+  ],
+  "rawKernelProof": "subject to retained descent and local trace lemmas",
+  "claim": "candidate T(Q)={P}",
+  "degree33ClassParityNeeded": false,
+  "goodPrimeAuditsNeeded": false,
+  "independentReviewCompleted": false
+}

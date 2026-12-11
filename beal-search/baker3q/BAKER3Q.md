@@ -1,5 +1,17 @@
 # BAKER3Q: an explicit exponent bound for x^3 + y^q = 2
 
+> **Update (Section 12, k = −1 forced):** for every prime 13 ≤ q ≤ 159486 the unit exponent is
+> forced to k = −1 by an exact F_l sieve, and Laurent's Theorem 2 then gives **q < 19041**
+> (with sieves: |y| > 10^5, and |y| > 10^12 for 19041 ≤ q < 19921), **q < 24733 unconditionally**.
+> No lower bound for |y| can take this method below **17585**. See Section 12.4 for why the
+> remaining 2158 primes q are out of reach.
+>
+> **Update (Section 11, real two-log form):** the bound is now **q < 41338** (with the sieve,
+> |y| > 10^5) and **q < 159486** unconditionally, certified in ball arithmetic by
+> `baker3q_real.py`. Sections 1–10 (three-log kit, Q0 = 1.79·10^9) remain valid and serve as the
+> a-priori bound; Section 11 also gives a kit-independent route (Matveev + Laurent only):
+> q < 41545 / 160284.
+
 ## Theorem
 
 Let q be a prime with **q > Q0 = 1.79·10^9**. Then the equation x^3 + y^q = 2 has no
@@ -369,6 +381,10 @@ Without the sieve, Q0 = 8.41·10^9.
 
 ## 10. Files
 
+* `baker3q_real.py`, `baker3q_real.out`: Section 11, the real two-log form (python-flint,
+  optional cypari2 for the Part 0 sanity checks). Run with
+  `python3 baker3q_real.py > baker3q_real.out`; takes about 5 s.
+
 * `baker3q.py`: PARI field data; Sections 2–6 constants; Matveev; kit search with literal
   checks; Laurent; Gouillon with literal checks; iteration. Run with
   `python3 baker3q.py` (t0 = log 5) or `python3 baker3q.py --t0 11.512925464970229`.
@@ -379,6 +395,369 @@ Without the sieve, Q0 = 8.41·10^9.
 * `baker3q_interval.py`, `baker3q_interval.out`: rigorous re-verification (python-flint ≥ 0.6,
   `pip install python-flint`). It reads the parameter choices from the two `.out` files. Run
   with `python3 baker3q_interval.py > baker3q_interval.out`; takes about 10 s.
+
+* §12: `kforce.c` (k-forcing sieve; `gcc -O2 -o kforce kforce.c; ./kforce 13 159486`),
+  `kforce_cert.txt` (certificates), `kforce.out`, `kforce_verify.py` / `kforce_verify.out`
+  (independent PARI check; `python3 kforce_verify.py kforce_cert.txt 13 159486`, a few minutes),
+  `baker3q_k1.py` / `baker3q_k1.out` (Laurent Thm 2 with k = −1; 15 s),
+  `zsieve.c` / `zsieve_1e12.out` (`./zsieve 19041 19921 1e12`, about 1 CPU-minute per q),
+  `xsieve_est.c` / `xsieve_est.out` (cost estimate for the x ≡ 1 (mod M) sieve).
+
+## 11. Real two-log form (`baker3q_real.py`, `baker3q_real.out`)
+
+**Result.** Every solution of x^3 + y^q = 2 with |y| > 1, q prime, q ≥ 1000 has
+
+* **q < 41338** if |y| > 10^5 (by the §7 sieve this holds whenever q > 31);
+* **q < 159486** unconditionally (|y| ≥ 5 only).
+
+So **Q0' = 41338**, replacing Q0 = 1.79·10^9. Lower bound used: Laurent 2008 **Theorem 2**
+(Corollary 2 alone gives 1.65·10^5 resp. 3.34·10^5). All numbers are certified in ball arithmetic.
+
+### 11.1 The form
+
+Notation of §§1–2: z = -y, x^3 - 2 = z^q, gcd(z, 6) = 1, |z| ≥ 5, t = log|z|,
+x - θ = ε^k α^q, |k| ≤ (q-1)/2 (Lemma 2).
+
+* N(ε) = 1 (minimal polynomial X^3 - 3X^2 - 3X - 1) and N(x - θ) = x^3 - 2 = z^q, so
+  N(α)^q = z^q and, q being odd, **N(α) = z**.
+* Put **β := α^3 / z**. In the real embedding, z = N(α) = α·|σα|^2, so β = α^2/|σα|^2 > 0.
+  Hence no sign choice is needed: β > 0 automatically.
+* x^3 - 2 = (x - θ)(x^2 + xθ + θ^2), and the cube of x - θ = ε^k α^q gives
+  (x - θ)^3/(x^3 - 2) = ε^{3k} β^q. All three numbers are positive reals, so
+
+  **Λ_R := log((x-θ)^3/(x^3-2)) = 3k·log ε + q·log β** (real logarithms, no 2πi ambiguity,
+  no root of unity).
+
+**Smallness.** (x-θ)^3/(x^3-2) = (x-θ)^2/(x^2+xθ+θ^2) = 1 - w with w = 3xθ/(x^2+xθ+θ^2).
+* |w| ≤ 3θ|x|/(x^2 - θ|x|) = 3θ/(|x| - θ), and |log(1-w)| ≤ |w|/(1-|w|), so
+  |Λ_R| ≤ 3θ/(|x| - 4θ).
+* |x|^3 = |z^q + 2| ≥ |z|^q - 2. With q ≥ 1000 this gives
+  **log|Λ_R| ≤ c_up^R - q t/3, c_up^R = log(3θ) + δ = 1.3296613…, δ < 10^-200.**
+* Λ_R ≠ 0: equality (x-θ)^2 = x^2+xθ+θ^2 forces x = 0, and x = 0 is not a solution.
+
+So |Λ_R| ≈ 3θ/|x| ≈ 3θ|z|^{-q/3}: the same decay as the complex form, with one log fewer.
+
+### 11.2 Heights (exact)
+
+**h(ε) = (1/3) log ε = 0.449126.** ε > 1 is a unit, and its complex conjugates have modulus ε^{-1/2}.
+
+**h(β) = (2/3) t + |log β|/3** (exact, for gcd(z, 6) = 1). Proof:
+* O_K = Z[θ], since disc(X^3-2) = -108 = d_K. Hence O_K/(x - θ) ≅ Z/(x^3 - 2) is cyclic.
+* So for each prime l | z (l ≥ 5, unramified), the l-part of (x - θ) is 𝔩^{q e}, with 𝔩 a single
+  prime of degree 1 and e = v_l(z). (Two different primes above l would make the quotient
+  non-cyclic.)
+* Hence (α) = ∏ 𝔩^e. With (l) = 𝔩·𝔩*, N𝔩* = l^2, we get (β) = (α)^3/(z) = ∏ 𝔩^{2e} 𝔩*^{-e}.
+  The finite places contribute (1/3)Σ e·log N𝔩* = **(2/3) log|z|**.
+* Archimedean places: β_real = b := α^2/|σα|^2, and |β_σ| = |σα|^3/|z| = |σα|/|α| = b^{-1/2}. So
+  the contribution is (1/3)[log⁺ b + 2 log⁺ b^{-1/2}] = **(1/3)|log b|**.
+
+PARI cross-check (`baker3q_real.py`, Part 0): the formula holds to 10^-14 for 938 test numbers
+α = (x0 - θ)ε^s with gcd(x0^3 - 2, 6) = 1, computed from minimal polynomials. When 3 | x0^3 - 2,
+the formula is off by exactly (2/3)log 3, as expected, because 3 ramifies.
+
+**Correction to the original sketch: |β_σ| ≈ 1 is false in general.** The k-dependence enters
+through log β:
+* q·log β = Λ_R - 3k·log ε, so |log β| ≤ (3|k| log ε + |Λ_R|)/q ≤ (3/2) log ε.
+* Hence **h(β) ≤ (2/3)t + (1/2) log ε = (2/3)t + 0.6737**.
+* At t0 = log 10^5 this is a 9% increase of log A_β. In Theorem 2, the corresponding term in a_β is
+  (3/2)(ρ+1) log ε ≈ 24.9 next to 4t0 = 46.
+* The range |k| ≤ (q-1)/2 is optimal: α → αε^s changes k by multiples of q.
+
+### 11.3 Independence, signs, D
+
+* **Independence.** If ε^a β^b = 1, take the valuation at 𝔩 for a prime l | z (exists because
+  |z| > 1): 2e·b = 0, so b = 0, and then a = 0.
+* **k ≠ 0, signs.** q·log β = Λ_R - 3k·log ε with |3k log ε| ≥ 4.04 > |Λ_R|, so
+  sign(log β) = -sign(k). Write Λ_R = b2 log α2 - b1 log α1 with α1, α2 > 1 real and b1, b2
+  positive integers:
+  * for k < 0: (α1, b1, α2, b2) = (ε, 3|k|, β, q);
+  * for k > 0: (α1, b1, α2, b2) = (1/β, q, ε, 3k).
+
+  Both logs are real and positive, which is the hypothesis of Corollary 2 and the setting
+  |α_i| ≥ 1 of Theorem 2. Also h(1/β) = h(β).
+* **D.** Q(α1, α2) = K, because ε has degree 3, and R(α1, α2) = R. So **D = 3**.
+* In both orientations, b1/a2 + b2/a1 = q/a_ε + 3|k|/a_β, and
+  b' = q/(3 log A_ε) + 3|k|/(3 log A_β) ≤ q(1/log ε + 3/(4t)).
+
+### 11.4 Case k = 0 (Liouville)
+
+Here Λ_R = q log β, and β ≠ 1 because (x-θ)^3 ∉ Q.
+* If |β - 1| ≥ 1/2, then |Λ_R| ≥ q log(3/2) > e^{c_up^R}, which is impossible.
+* Otherwise |log β| ≥ (2/3)|β - 1|. The product formula in K gives
+  log|β - 1| ≥ -3h(β - 1) ≥ -3(h(β) + log 2), with h(β) ≤ (2/3)t + (log 2)/3.
+* Together: q ≤ 6 + 3(c_up^R + 4 log 2 + log 3/2)/t0, that is **q < 14.4 (t0 = log 5) and
+  q < 7.2 (t0 = log 10^5)**. This contradicts q ≥ 1000.
+
+### 11.5 Case k ≠ 0: Laurent 2008
+
+Source: the publisher's PDF of Acta Arith. 133 (2008), pp. 325–331. **Theorem 2 and Corollary 2
+were re-read from a 200-dpi rendering of p. 327** (the text extraction loses the square roots).
+
+**Corollary 2** (α_i, log α_i real and positive):
+* Statement: log|Λ| ≥ -C2 D^4 (max{log b' + 0.38, m/D, 1})^2 log A1 log A2, with C2(m) =
+  25.2, 23.4, 22.1, 21.1, 20.3, 19.7, 19.2, 18.8, 18.4, 18.1, 17.9 for m = 10, …, 30.
+* Our choices: log A_ε = (1/3) log ε and log A_β = (2/3)t + (1/2) log ε.
+* Best choice is m = 30. Final values: q < 1.651·10^5 (t0 = log 10^5) and q < 3.339·10^5
+  (t0 = log 5). This matches the rough estimate of about 3·10^5.
+
+**Theorem 2** (ρ > 1, 1/3 ≤ μ ≤ 1, σ = (1+2μ-μ^2)/2, λ = σ log ρ, H = h/λ + 1/σ,
+ω = 2(1+√(1+1/(4H^2))), θ_L = √(1+1/(4H^2)) + 1/(2H)):
+* Hypothesis (4): for α > 1 real, ρ|log α| - log α + 6h(α) = (ρ-1) log α + 6h(α). So we take
+  * a_ε = (ρ+1) log ε;
+  * a_β(t) = 4t + (3/2)(ρ+1) log ε.
+
+  The point is that 2D·h(β) = 4t, while ρ|log β| is only O(ρ): the real form does not pay ρ times
+  the height of β. This is why Theorem 2 beats Corollary 2 by a factor of 4 here.
+* Hypothesis (3): h is chosen ≥ 3(log(q_up(1/a_ε + 3/(2a_β(t0)))) + log λ + 1.75) + 0.06, ≥ λ,
+  ≥ (3/2) log 2. This is valid for all t ≥ t0, because the left side of (3) decreases in t.
+* Hypothesis (5): a_ε·a_β(t0) ≥ λ^2 is checked.
+* Conclusion: log|Λ| ≥ -C G^2 a1 a2 - √(ωθ_L) G - log(C' G^2 a1 a2), with G = h + λ/σ.
+  * C(t) decreases in a2 = a_β(t), so C ≤ C0 := C(t0) and C' ≤ C0'.
+  * Combined with §11.1, this gives
+
+    q ≤ 3C0 G^2 a_ε (4 + c_β/t) + 3(c_up^R + √(ωθ_L) G + log(C0' G^2 a_ε (4t + c_β)))/t.
+* **For all t ≥ t0**:
+  * the first term decreases in t;
+  * log(X(4t+c))/t decreases once log(X(4t0+c)) ≥ 1, which is checked.
+
+  So the value at t0 (a rational t0' ≤ t0) bounds every t ≥ t0. No sampling is involved.
+* Parameters searched: ρ ∈ {4, 4.5, …, 30}, μ ∈ {0.34, …, 1}, then a local refinement.
+* Iteration of q_up through log b': 1.788175·10^9 (the certified kit bound, §9) →
+  1.50·10^5 → 50878 → 42810 → 41584 → 41380 → 41345 → 41339 → 41338 (fixed point).
+  Every step uses the certified bound of the previous step.
+
+**Final data:**
+
+| t0 | ρ | μ | a_ε | a_β(t) | h | C0 | C0' | Q0' |
+|---|---|---|---|---|---|---|---|---|
+| log 10^5 | 11.3 | 0.572 | 16.5727 | 4t + 24.8591 | 32.0460 | 0.113545 | 0.264005 | **41338** |
+| log 5 | 7.15 | 0.568 | 10.9811 | 4t + 16.4717 | 37.4216 | 0.218975 | 0.502106 | **159486** |
+
+An independent mpmath re-implementation of the Theorem 2 formula reproduces 41337.33 at
+t = log 10^5. It also decreases monotonically for t = 12, 15, 30, 100 (40664, 37468, 30985, 26255).
+
+### 11.6 Kit-independent route
+
+Sections 5–6 (the Mignotte–Voutier kit and Gouillon) are only needed to start the iteration.
+`chain()` replaces them by Matveev alone:
+* For q in [lo, hi], use q ≤ hi, so q < F(hi). If F(hi) ≤ lo, the whole interval is excluded.
+* 11 intervals cover [41545, 1.94·10^15] (t0 = log 10^5) and [160284, 2.94·10^15] (t0 = log 5).
+* Combined with the certified Matveev bound (§4/§9): **q < 41545** (with sieve) and **q < 160284**
+  (unconditional), using only Matveev + Laurent + Liouville + the sieve.
+
+### 11.7 What this does not change / caveats
+
+* The bound needs q ≥ 1000. This is only used for δ < 10^-200 and for the k = 0 case; smaller q
+  are below Q0' anyway.
+* As before, nothing is said for q < Q0'. The sieve bound |y| > 10^5 still needs q > 31.
+* A larger sieve helps only slowly: |y| > 10^6, 10^7, 10^8 would give 37977, 35528, 33656
+  (printed in `baker3q_real.out` as hypothetical runs).
+* The Laurent constants and formulas are the only external input. The 1.75 in (3) could be
+  lowered for large h (Laurent's Remark), which is not used here.
+
+## 12. Forcing k = −1, and the remaining wall
+
+**Result.** Every solution of x^3 + y^q = 2 with |y| > 1 and q prime has
+
+* **q < 19041** (with the §7 sieve |y| > 10^5 and the new per-q sieve of §12.3, |y| > 10^12 for
+  19041 ≤ q < 19921);
+* q < 19921 with the §7 sieve only; **q < 24733 unconditionally** (|y| ≥ 5 only);
+* no choice of lower bound for |y| can take this method below **Q∞ = 17585** (the t → ∞ limit
+  of the Laurent bound, §12.2).
+
+So 2158 primes 13 ≤ q < 19041 remain open. 2017 of them lie below the wall 17585. §12.4 explains
+why none of the three per-q methods we considered can close them.
+
+### 12.1 The k-forcing sieve (`kforce.c`, `kforce_cert.txt`, `kforce_verify.py`)
+
+**Convention.** This is Lemma 2: x − θ = ε^k α^q with α ∈ O_K and |k| ≤ (q−1)/2, where
+ε = 1 + θ + θ^2. The trivial solution (x, z) = (1, −1) has 1 − θ = −ε^{-1} = ε^{-1}·(−1)^q,
+so **k = −1** and α = −1. For each q, k is unique: changing α by a unit changes k by a multiple
+of q, and the sign is absorbed because q is odd.
+
+**Local condition.** Take a prime l ≡ 1 (mod 6q) such that 2 is a cube mod l. Let t1, t2, t3 be
+the cube roots of 2 in F_l, so that 𝔩_i = (l, θ − t_i) are the three degree-1 primes above l.
+Define χ: F_l^* → Z/q by a ↦ dlog_w(a^{(l−1)/q}), where w is a fixed element of order q. Its
+kernel is H = (F_l^*)^q. Put e_i = χ(ε(t_i)).
+
+Reduce x − θ = ε^k α^q modulo 𝔩_i:
+* if x ≢ t_i (mod l), then α(t_i) ≠ 0 and **χ(x − t_i) = k·e_i (mod q)**;
+* if x ≡ t_i (mod l), which happens only when l | z, there is no condition at i.
+
+Moreover x^3 − 2 = z^q lies in H ∪ {0}. Let S_l be the set of k mod q for which some x ∈ F_l
+satisfies all of these conditions. Then every solution has k mod q ∈ ∩_l S_l.
+
+* x = 1 always lies in S_l with k = −1, because χ(−1) = 0.
+* The case l | z (x ≡ t_i) is kept as a candidate, with conditions only at the other two primes.
+  So the DP1 Frey-trace filter of DARMON-PROGRAM.md is not needed.
+* A prime l is skipped when e1 = e2 = e3 = 0, because then it gives no information.
+
+A spurious k ∈ S_l needs some x with x^3 − 2 ∈ H (about (l−1)/q candidates) whose two
+independent conditions χ(x − t_i) = k e_i are consistent (probability about 1/q). So
+|S_l \ {−1}| ≈ l/q^2, and one l of size about 10^2·q usually suffices.
+
+**Computation.** `kforce.c` scans all x ∈ F_l, so each prime l costs O(l). It adds primes
+l = 1 + 6qm with 2 a cube until ∩ S_l = {−1}. Since |k| ≤ (q−1)/2, this gives **k = −1 exactly**.
+
+Results (`kforce.out`):
+
+| range of q | primes q | one l | two l | three l | max l |
+|---|---|---|---|---|---|
+| 13 ≤ q ≤ 41338 | 4320 | 4265 | 54 | 1 (q = 31) | 2.69·10^7 |
+| 13 ≤ q ≤ 159486 | 14632 | 14570 | 61 | 1 | 1.24·10^8 |
+
+* **No q failed.** The computation takes a few CPU-minutes up to 41338 and about 1 CPU-hour up
+  to 159486.
+* For q = 5, 7, 11 the method fails. Up to l ≈ 10^7 there remain |S| = 3, 2, 2 classes, which
+  probably come from everywhere-local "fake" points. These q are not needed here.
+* The certificate `kforce_cert.txt` has one line per q: `q n l_1 … l_n`, 237 kB.
+
+**Independent check.** `kforce_verify.py` (cypari2) uses a different enumeration:
+* the candidates are the cube roots of 2 + h for h ∈ H, found with `polrootsmod`, together with
+  the t_i;
+* χ is computed with `znlog`;
+* the primality of q and l is certified with PARI `isprime`.
+
+It recomputes every S_l from scratch, checks ∩ = {−1} and checks that every prime in the range
+is covered. Output `kforce_verify.out`: all 14632 q verified. Everything is exact arithmetic
+in F_l.
+
+### 12.2 Laurent Theorem 2 with k = −1 (`baker3q_k1.py`, `baker3q_k1.out`)
+
+With k = −1, the form of §11 becomes **Λ_R = q log β − 3 log ε**. Since |Λ_R| < 10^-200 and
+3 log ε = 4.04, we have log β = (3 log ε + Λ_R)/q > 0. Take (α1, b1) = (ε, 3) and
+(α2, b2) = (β, q), both > 1, with D = 3. The hypotheses of §11.5 change as follows.
+
+* (4): a_ε = (ρ+1) log ε as before. a_β = 4t + (ρ+1) log β ≤ 4t + c_β, where
+  c_β = (ρ+1)(3 log ε + 10^-200)/1000 ≈ 0.004(ρ+1), using q ≥ 1000. **This is the main gain:**
+  before, the a_β term was (3/2)(ρ+1) log ε ≈ 25 next to 4t0 = 46, coming from the worst case
+  |k| = (q−1)/2.
+* (3): b1/a2 + b2/a1 = 3/a_β + q/a_ε, against q/a_ε + 3q/(2a_β) before. This removes about 1 from h.
+* (5), C(t) ≤ C(t0), and the "for all t ≥ t0" argument are unchanged. The bound is a sum of terms
+  that are nonincreasing in t.
+
+Because a_β no longer grows with ρ, the optimum moves from ρ ≈ 11 to **ρ ≈ 28**. The iteration
+starts from q < 41338 (§11; k = −1 is known on this range by §12.1).
+
+| t0 | ρ | μ | a_ε | h | C0 | Q0 |
+|---|---|---|---|---|---|---|
+| log 10^5 (§7 sieve) | 27.56 | 0.555 | 38.4811 | 27.3423 | 0.0457338 | **19921** |
+| log 5 (no sieve; start q < 159486, k-forcing up to 159486) | 24.4 | 0.487 | 34.2234 | 28.1220 | 0.0600985 | **24733** |
+| log 10^12 (§12.3 sieve) | | | | | | **19041** |
+
+* Certified in 256-bit balls and exact rationals, in the same way as `baker3q_real.py`.
+* An independent mpmath evaluation of the Theorem 2 inequality at (ρ, μ) = (27.56, 0.555) and
+  q = 19921 gives 19920.148 at t = log 10^5. The values decrease to 19666, 19160, 18635 and 18223
+  at t = 15, 30, 100 and 1000.
+
+**Dependence on the lower bound for |y|** (`baker3q_k1.out`; every row is certified for all t ≥ t0):
+
+| t0 | log 10^5 | 10^6 | 10^7 | 10^8 | 10^9 | 10^10 | 10^11 | 10^12 | 10^15 | 10^20 | 10^30 | 10^50 | 10^100 | t=1000 | 3000 | 8800 | ∞ |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Q0 | 19921 | 19700 | 19530 | 19395 | 19283 | 19190 | 19110 | 19041 | 18879 | 18696 | 18484 | 18274 | 18067 | 17813 | 17716 | 17661 | **17585** |
+
+* **The wall: Q∞ = 17585.** This is lim_{t→∞} of the bound, re-optimised over (ρ, μ):
+  12·C∞·G^2·a_ε with ρ = 28.36, μ = 0.588 and h = 26.96.
+* For q < Q∞ the two sides of the inequality are both linear in t, roughly −c(log q)^2·t against
+  −qt/3. So no lower bound on |y|, however large, excludes such q with this lower bound for
+  linear forms.
+* Empirically, Q0(t) − Q∞ ≈ 7900/√t.
+
+**Alternatives considered.**
+* *Complex form.* It keeps the torsion term 6j log ζ, with |j| < 0.6q unknown (§2). Since
+  |k| = 1, one could absorb 2πij into the determination of log β2. But then |log α1| ≈ 2π|j| ~ q,
+  so a1 ≳ ρ·2π|j|, and the resulting inequality no longer depends on q, so it proves nothing. The
+  three-log kit (§5) is far weaker.
+* *Corollary 2.* About 1.3·10^5 here, so it is worse.
+* *Using α1 = ε^3 with b1 = 1.* This lowers h by about log 3 but triples a1, so it is worse.
+
+So the real form with Theorem 2 is the best rigorous option we have. Two further sources of a few
+per cent were not used: Laurent's Remark, which lowers the 1.75 in (3) for large h, and a finer
+(ρ, μ) grid. Neither moves Q∞ by more than about 10%.
+
+### 12.3 Per-q sieve |y| > 10^12 for 19041 ≤ q < 19921 (`zsieve.c`, `zsieve_1e12.out`)
+
+Fix a prime q. For primes l ≡ 1 (mod 3), let T_l[r] be true when (r^q + 2) mod l is a cube or 0.
+A solution needs T_l[z mod l] for every l. The method:
+* the conditions z ≡ ±1 (mod 6) and l = 7, 13, 19, 31, 37 are combined into a wheel of period
+  P = 11898978, which leaves 30030 admissible residues;
+* every z with 5 ≤ |z| ≤ 10^12 in those classes is tested against the next 60 primes l ≡ 1 (mod 3);
+* this takes about 5·10^9 values of z per q, about 1 CPU-minute.
+
+Result: **no survivor for any of the 89 primes 19041 ≤ q ≤ 19920**. A small-Z run was cross-checked
+against a Python brute force (q = 19087, Z = 10^5: 503 wheel survivors in both).
+
+The argument then goes as follows. A solution with q ≥ 19041 has q < 19921 (§12.2), so
+|y| > 10^12 by this sieve. Then t > log 10^12, so q < 19041, a contradiction.
+
+The cost grows like Z, so the next factor of 10 (Q0 → 18960 or so) would cost about 15 CPU-hours.
+
+### 12.4 Can 13 ≤ q < 19041 be closed? (honest assessment)
+
+Remaining: **2158 primes** q. Of these, 2017 lie in 13 ≤ q < 17585, below the wall, and 141 lie in
+17585 ≤ q < 19041.
+
+**(ii) |y| lower bounds via "x ≡ 1 (mod M)" (`xsieve_est.c`, `xsieve_est.out`).** With k = −1
+fixed, the admissible x mod l (l ≡ 1 mod 6q, 2 a cube) are
+X_l = {x : χ(x − t_i) = −e_i for every i with x ≢ t_i}.
+* These are two conditions, each of probability 1/q, on about l/q candidates. So |X_l| = 1, that
+  is X_l = {1}, for l ≲ q^3. Measured: q = 17599 and q = 19001 give X_l = {1} for every one of the
+  1901 and 1798 usable l < 4.2·10^9.
+* Each such l gives x ≡ 1 (mod l). With M the product of these l, a nontrivial solution has
+  |x| ≥ M − 1, hence **t ≥ 3 log(M−1)/q**. This is rigorous, using only F_l arithmetic.
+* Measured: log M ≈ X/(6q) for l < X. At X = 4.2·10^9 this gives t ≥ 6.85 (q = 17599) and
+  t ≥ 5.99 (q = 19001), in 17–20 s. Reaching t ≥ T needs X ≈ 2q^2·T, and the cost grows like
+  X^2 (the work per l is l/q).
+* Calibrated cost per q, with a factor 2 for 128-bit arithmetic above 2^32:
+
+| target q ≥ | 19041 | 18696 | 18484 | 18274 | 18067 | 17813 | 17661 |
+|---|---|---|---|---|---|---|---|
+| T needed | 27.6 | 46.1 | 69.1 | 115 | 230 | 1000 | 8800 |
+| X ≈ 2q^2T | 2.0·10^10 | 3.2·10^10 | 4.7·10^10 | 7.7·10^10 | 1.5·10^11 | 6.3·10^11 | 5.5·10^12 |
+| CPU per q | 13 min | 35 min | 1.2 h | 3 h | 12 h | 9 days | ≈ 2 years |
+
+* The singleton regime ends at X ≈ q^3 ≈ 5.4·10^12, where T ≈ q/2 ≈ 8800. Beyond it, X_l has
+  several elements, and combining them by CRT would require enumerating exponentially large
+  residue sets.
+* So this sieve **could** close 17661 ≲ q < 19041 in principle. Realistically (≤ 1 CPU-day per q)
+  it reaches about q ≥ 18067: the 92 primes 18067 ≤ q < 19041 for about 275 CPU-hours in total
+  (estimated with the fit T(q) ≈ (7900/(q − Q∞))^2).
+* **It cannot pass Q∞ = 17585.** Below the wall the Baker inequality fails for every t, so no
+  lower bound on |y| helps.
+* For comparison, the |z|-sieve of §12.3 costs about e^T and is cheaper only for T ≲ 28.
+
+**(i) Per-q Thue / Bilu–Hanrot.**
+* With k = −1, a solution is (a, b, c) ∈ Z^3 with ε^{-1}(a + bθ + cθ^2)^q = x − θ. That is two
+  ternary forms of degree q: the θ^2-coordinate must be 0 and the θ-coordinate must be −1. This
+  is not a binary Thue equation.
+* The superelliptic reduction (Bilu–Hanrot 1998) uses the Siegel identity among the three
+  conjugates, and factors ε_1^{-1}α_1^q − ε_2^{-1}α_2^q = θ_2 − θ_1 into the q factors
+  α_1ε_1^{-1/q} − ζ_q^s α_2ε_2^{-1/q}. These are S-units in M_q = Q(θ, ω, ζ_q, (ε_1/ε_2)^{1/q}).
+* Its degree is 6q(q−1): 936 for q = 13, and 2.2·10^9 for q ≈ 19000. Present technology computes
+  unit groups up to degree about 50–100, and then only under GRH.
+* Without the q-th roots, the S-unit equation is exactly the linear form already used, so the
+  per-q method gives nothing beyond §12.2.
+* **Infeasible for every q in the range**, including q = 13.
+
+**(iii) Per-q Chabauty.**
+* The curve C_q: x^3 + y^q = 2 has genus q − 1 (12 for q = 13). Its Jacobian has CM by
+  Q(ζ_q) over Q(ζ_q).
+* Chabauty–Coleman needs rank J(Q) < q − 1, together with explicit generators or a Selmer bound.
+* The natural descent is the (1 − ζ_q)-descent. It needs class groups and units of Q(θ, ζ_q)
+  (degree 3(q−1): 36, 48, 54, 66, 84, 90 for q = 13, …, 31), assuming GRH, followed by Coleman
+  integration on a superelliptic curve of genus q − 1.
+* Optimistically this is feasible for q ≤ 31 (6 primes). Each case would be a substantial project.
+* DARMON-PROGRAM.md reports q = 5, 7 done this way, with q = 11 within reach.
+* There is no route to the remaining 2000+ primes. The modular method gives nothing new per q:
+  by DP1, a hypothetical solution has the same mod-q representation as E0.
+
+**Bottom line.** Baker's method together with the sieves proves q < 19041. Feasible additional
+computation (§12.4 (ii)) could lower this to about 18100, and in principle to about 17660. Every
+prime 13 ≤ q < 17585 is out of reach of all three methods (i)–(iii) as they stand. What could
+close it is:
+* a qualitatively better lower bound for two logarithms, since Q∞ scales like the constant in
+  Laurent's Theorem 2 times (log q)^2; or
+* a uniform argument, namely Frey–Mazur for E0 (DARMON-PROGRAM.md).
 
 ## References used
 

@@ -1,0 +1,6 @@
+PARI stack size set to 8000000000 bytes, maximum size set to 8000000000
+POLY x^15 - 3*x^14 - 9*x^13 + 17*x^12 + 63*x^11 - 132*x^10 + 35*x^9 + 102*x^8 + 453*x^7 - 1335*x^6 + 2046*x^5 - 3459*x^4 + 4218*x^3 - 5454*x^2 + 1233*x + 683
+DISC -2659154615148387841976403
+PROVISIONAL_CYC []
+PROVISIONAL_11_RANK 0
+CERT 1

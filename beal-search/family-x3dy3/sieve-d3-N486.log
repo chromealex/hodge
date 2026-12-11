@@ -1,0 +1,5 @@
+PARI stack size set to 4000000000 bytes, maximum size set to 4000002048
+SETS 3 486 {5: 7, 7: 6, 13: 8, 17: 9, 19: 8, 23: 9, 29: 11, 31: 11, 37: 11, 41: 11, 43: 11, 47: 11}
+RESULT d=3 N=486 dim=12 survivors=2
+  SURV (1, 1, [0, -1, -1, 6, 5, -6])
+  SURV (4, 1, [0, -1, -1, -6, 5, 6])

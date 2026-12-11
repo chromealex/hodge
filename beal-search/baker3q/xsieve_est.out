@@ -1,0 +1,6 @@
+# xsieve_est.c runs (singleton primes l give x = 1 mod l)
+q=101 LMAX=1e+07: usable l: 1099, with X_l={1}: 118, log M_q = 1550.7, => t >= 3 log M_q / q = 46.061;  ideal-CRT info sum log(l/|X_l|) = 14864.5 (=> t <~ 441.520); max |X_l| = 21
+q=17599 LMAX=1e+08: usable l: 54, with X_l={1}: 54, log M_q = 940.0, => t >= 3 log M_q / q = 0.160;  ideal-CRT info sum log(l/|X_l|) = 940.0 (=> t <~ 0.160); max |X_l| = 1
+q=17599 LMAX=4.2e+09: usable l: 1901, with X_l={1}: 1901, log M_q = 40166.4, => t >= 3 log M_q / q = 6.847;  ideal-CRT info sum log(l/|X_l|) = 40166.4 (=> t <~ 6.847); max |X_l| = 1
+q=19001 LMAX=4.2e+09: usable l: 1798, with X_l={1}: 1798, log M_q = 37941.8, => t >= 3 log M_q / q = 5.990;  ideal-CRT info sum log(l/|X_l|) = 37941.8 (=> t <~ 5.990); max |X_l| = 1
+q=1009 LMAX=1e+09: usable l: 8452, with X_l={1}: 5457, log M_q = 105901.4, => t >= 3 log M_q / q = 314.870;  ideal-CRT info sum log(l/|X_l|) = 163786.2 (=> t <~ 486.976); max |X_l| = 7   (395 s)

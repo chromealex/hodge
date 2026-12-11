@@ -1,0 +1,39 @@
+name: Beal family D=3 degree-30 class certificate
+on:
+  push:
+    branches: [feature/beal-search]
+    paths:
+      - '.github/workflows/beal-family-class30.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PARI/GP
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Cl(Q(3^(1/3),zeta11))[11], certified quotient bound
+        shell: bash
+        run: |
+          set -euo pipefail
+          gp --version
+          cat > c30.gp <<'GP'
+          f=polredbest(polcompositum(x^3-3,polcyclo(11))[1]);
+          print("POLY ",f); nf=nfinit(f); print("DISC ",nf.disc);
+          B=bnfinit(nf,0); print("PROVISIONAL_CYC ",B.cyc);
+          print("PROVISIONAL_11_RANK ",sum(i=1,#B.cyc,B.cyc[i]%11==0));
+          print("CLASS_GROUP_QUOTIENT_CERTIFIED ",bnfcertify(B,1));
+          print("FAMILY_CLASS30_COMPLETE");
+          quit();
+          GP
+          gp -f -q -s 256M -D parisizemax=6000000000 < c30.gp 2>&1 | tee class30-D3.log
+          grep -F 'CLASS_GROUP_QUOTIENT_CERTIFIED 1' class30-D3.log
+      - name: Save log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: family-class30-D3
+          path: class30-D3.log

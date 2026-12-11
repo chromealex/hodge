@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "coprimePairs": 2519,
+  "mapChecks": 2519,
+  "oddMinimalityChecks": 8650,
+  "twoAdicResidues": 8192,
+  "criticalResidues": 64,
+  "maxInvariantScaling": 2,
+  "cubeChecks": 999,
+  "parameterChecks": [
+    {
+      "alpha": "61/10",
+      "exponentThreshold": "7",
+      "otherSignaturesGap": "173/120",
+      "twoCubeGap": "4/5",
+      "uniformGap": "4/5",
+      "twoCubesActualLowerAtThreshold": "107/105"
+    },
+    {
+      "alpha": "7",
+      "exponentThreshold": "10",
+      "otherSignaturesGap": "11/12",
+      "twoCubeGap": "1/2",
+      "uniformGap": "1/2",
+      "twoCubesActualLowerAtThreshold": "8/15"
+    },
+    {
+      "alpha": "15/2",
+      "exponentThreshold": "15",
+      "otherSignaturesGap": "5/8",
+      "twoCubeGap": "1/3",
+      "uniformGap": "1/3",
+      "twoCubesActualLowerAtThreshold": "1/3"
+    },
+    {
+      "alpha": "8",
+      "exponentThreshold": "32",
+      "otherSignaturesGap": "1/3",
+      "twoCubeGap": "1/6",
+      "uniformGap": "1/6",
+      "twoCubesActualLowerAtThreshold": "1/6"
+    },
+    {
+      "alpha": "41/5",
+      "exponentThreshold": "55",
+      "otherSignaturesGap": "13/60",
+      "twoCubeGap": "1/10",
+      "uniformGap": "1/10",
+      "twoCubesActualLowerAtThreshold": "83/825"
+    },
+    {
+      "alpha": "83/10",
+      "exponentThreshold": "83",
+      "otherSignaturesGap": "19/120",
+      "twoCubeGap": "1/15",
+      "uniformGap": "1/15",
+      "twoCubesActualLowerAtThreshold": "1/15"
+    },
+    {
+      "alpha": "42/5",
+      "exponentThreshold": "168",
+      "otherSignaturesGap": "1/10",
+      "twoCubeGap": "1/30",
+      "uniformGap": "1/30",
+      "twoCubesActualLowerAtThreshold": "1/30"
+    },
+    {
+      "alpha": "169/20",
+      "exponentThreshold": "338",
+      "otherSignaturesGap": "17/240",
+      "twoCubeGap": "1/60",
+      "uniformGap": "1/60",
+      "twoCubesActualLowerAtThreshold": "1/60"
+    },
+    {
+      "alpha": "849/100",
+      "exponentThreshold": "1698",
+      "otherSignaturesGap": "19/400",
+      "twoCubeGap": "1/300",
+      "uniformGap": "1/300",
+      "twoCubesActualLowerAtThreshold": "1/300"
+    }
+  ],
+  "concrete": {
+    "alpha": "42/5",
+    "exponentThreshold": 168,
+    "delta": "1/30",
+    "constant": "2^-75",
+    "lowerBound": "abs(Delta_min(E0)) >= 2^-75 * N^(42/5) * c^(1/30)",
+    "conditionalExponentBound": "max(p,q,r) <= 30*(75+log2(K)) for max>=168 if Delta<=K*N^(42/5)"
+  },
+  "unconditionalUpperBoundProved": false,
+  "universalBealProved": false
+}
