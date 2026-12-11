@@ -1,0 +1,10 @@
+5 ambient rank (quad,theta*lin): 2  quad-only 2  lin-only 1  theta*lin rational: True
+  weight 5: condition matrix rank (det(q,y0/theta), theta*lin): 2  ambient 2
+  sample rows [((0, 0), (0, 0)), ((0, 0), (0, 0)), ((0, 0), (0, 0))] ((3, 6), (3, 6))
+  weight 5: condition matrix rank (det(q,y0/theta), theta*lin): 1  ambient 2
+  sample rows [((0, 0), (0, 0)), ((0, 0), (0, 0)), ((0, 0), (0, 0))] ((3, 6), (3, 6))
+6 ambient rank (quad,theta*lin): 1  quad-only 1  lin-only 1  theta*lin rational: True
+7 ambient rank (quad,theta*lin): 2  quad-only 2  lin-only 1  theta*lin rational: True
+8 ambient rank (quad,theta*lin): 1  quad-only 1  lin-only 1  theta*lin rational: True
+9 ambient rank (quad,theta*lin): 2  quad-only 1  lin-only 1  theta*lin rational: True
+Q9 own: [(7, 3), (4, 8), (2, 4)]

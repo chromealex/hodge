@@ -8,7 +8,10 @@ D = int(os.environ.get('CORE','5')); EPS = os.environ.get('EPS','1-4*x+2*x^2')
 JS = [int(a) for a in os.environ.get('JS','4,10').split(',')]
 LEVELS = [int(a) for a in sys.argv[1:]] or [1350, 10800]
 LMAX = int(os.environ.get('LMAX','0'))
-PR = [7,13,17,19,23,67,89,199,263,1123] if not LMAX else [l for l in range(7, LMAX+1) if pari.isprime(l) and l not in (11,)]
+SS = [int(a) for a in os.environ.get('SS','1,2').split(',')]
+if os.environ.get('PRS'): PRS_ENV=[int(a) for a in os.environ['PRS'].split(',')]
+else: PRS_ENV=None
+PR = PRS_ENV if PRS_ENV else [7,13,17,19,23,67,89,199,263,1123] if not LMAX else [l for l in range(7, LMAX+1) if pari.isprime(l) and l not in (11,)]
 def allowed(l, j, s):
     # exact enumeration over projective classes [A:Z] and scalings h (only the order-11 character of h matters;
     # scaling (A,Z)->(hA,hZ) twists the Frey curve by h, covered by allowing +-a_l)
@@ -45,9 +48,9 @@ t0 = time.time()
 ALW = {}
 for l in PR:
     for j in JS:
-        for s in (1, 2):
+        for s in SS:
             ALW[(l,j,s)] = allowed(l, j, s)
-    print(f"l={l}: " + ' | '.join(f'j{j}: {sorted(ALW[(l,j,1)])}' for j in JS) + f'  ({time.time()-t0:.0f}s)', flush=True) if (not LMAX or l<40) else None
+    print(f"l={l}: " + ' | '.join(f'j{j}: {sorted(ALW[(l,j,SS[0])])}' for j in JS) + f'  ({time.time()-t0:.0f}s)', flush=True) if (not LMAX or l<40) else None
 for N in LEVELS:
     t1 = time.time()
     mf = pari.mfinit([N, 2], 0)
@@ -77,7 +80,7 @@ for N in LEVELS:
                         al = co[l]
                         red = pari.nfmodpr(nf, pari.lift(al) if pari.type(al) == 't_POLMOD' else al, modpr)
                         reds[l] = next((c for c in range(11) if red == tab[c]), None)
-                for s in (1, 2):
+                for s in SS:
                     alive = True
                     for l in PR:
                         if N % l == 0 or D % l == 0: continue
