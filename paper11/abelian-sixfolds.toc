@@ -21,6 +21,6 @@
 \contentsline {subsection}{\tocsubsection {}{11.1}{Status of the Hodge conjecture for non-CM abelian sixfolds}}{12}{subsection.11.1}%
 \contentsline {subsection}{\tocsubsection {}{11.2}{The non-Galois case}}{13}{subsection.11.2}%
 \contentsline {subsection}{\tocsubsection {}{11.3}{Relation to Hodge-generic results}}{13}{subsection.11.3}%
-\contentsline {section}{\tocsection {}{}{Acknowledgements and use of AI tools}}{13}{section*.3}%
+\contentsline {section}{\tocsection {}{}{Methods and use of AI tools}}{13}{section*.3}%
 \contentsline {section}{\tocsection {}{}{Statements and declarations}}{13}{section*.4}%
 \contentsline {section}{\tocsection {}{}{References}}{13}{section*.5}%
