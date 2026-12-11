@@ -12,14 +12,14 @@
 \contentsline {subsection}{\tocsubsection {}{5.1}{The Hodge structures $M$ and $N$}}{8}{subsection.5.1}%
 \contentsline {subsection}{\tocsubsection {}{5.2}{The non-Galois case}}{9}{subsection.5.2}%
 \contentsline {section}{\tocsection {}{6}{The cyclic families}}{9}{section.6}%
-\contentsline {subsection}{\tocsubsection {}{6.1}{The Hodge-generic member}}{9}{subsection.6.1}%
+\contentsline {subsection}{\tocsubsection {}{6.1}{The Hodge-generic member}}{10}{subsection.6.1}%
 \contentsline {section}{\tocsection {}{7}{Isotriviality of $\wedge ^2_L$ via the symmetric square}}{10}{section.7}%
 \contentsline {section}{\tocsection {}{8}{The Fermat side}}{11}{section.8}%
 \contentsline {section}{\tocsection {}{9}{Proof of Theorem\nonbreakingspace \ref {thmC}}}{11}{section.9}%
-\contentsline {section}{\tocsection {}{10}{Prym-type families: proof of Theorem\nonbreakingspace \ref {thmD}}}{11}{section.10}%
+\contentsline {section}{\tocsection {}{10}{Prym-type families: proof of Theorem\nonbreakingspace \ref {thmD}}}{12}{section.10}%
 \contentsline {section}{\tocsection {}{11}{Consequences and open cases}}{12}{section.11}%
 \contentsline {subsection}{\tocsubsection {}{11.1}{Status of the Hodge conjecture for non-CM abelian sixfolds}}{12}{subsection.11.1}%
 \contentsline {subsection}{\tocsubsection {}{11.2}{The non-Galois case}}{12}{subsection.11.2}%
-\contentsline {subsection}{\tocsubsection {}{11.3}{Relation to Hodge-generic results}}{12}{subsection.11.3}%
-\contentsline {section}{\tocsection {}{}{Acknowledgements and use of AI tools}}{12}{section*.3}%
+\contentsline {subsection}{\tocsubsection {}{11.3}{Relation to Hodge-generic results}}{13}{subsection.11.3}%
+\contentsline {section}{\tocsection {}{}{Acknowledgements and use of AI tools}}{13}{section*.3}%
 \contentsline {section}{\tocsection {}{}{References}}{13}{section*.4}%
