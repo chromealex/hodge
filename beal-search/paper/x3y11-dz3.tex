@@ -45,7 +45,7 @@ A single linear functional on simultaneous $11$-adic abelian logarithms at the t
 that the known point is the only rational point in its $11$-adic residue disc. The remaining discs are removed by
 the Frey trace at $\ell=11$ itself and by a $2$-descent.
 For $D=3,5$ the result is unconditional apart from a Coleman integration certificate; for $D=2$ we assume GRH for
-two class group computations (degrees $30$ and $33$).
+one class group computation (degree $30$).
 \end{abstract}
 
 \maketitle
@@ -70,7 +70,7 @@ Let $D\in\{2,3,5\}$ and $s\in\{1,2\}$. The solutions of \eqref{eq:main} in nonze
 \]
 and there are none for the other four pairs $(D,s)$. For $D=3,5$ this is unconditional, apart from the explicit Coleman
 integration certificate of Section~\ref{sec:j0} (which can be replayed exactly). For $D=2$ we assume the
-generalized Riemann hypothesis for the class groups of the two number fields named in Remark~\ref{rem:grh}.
+generalized Riemann hypothesis for one class group computation (Remark~\ref{rem:grh}).
 \end{theorem}
 
 \begin{corollary}\label{cor:sig}
@@ -419,7 +419,7 @@ and we use the classical $x-\theta$ map to $L^\times/L^{\times2}$, $L=E[x]/(x^{1
 \end{proposition}
 \begin{proof}[Outline]
 For (1) and (2) we use: the full bad-place localization of the $S$-units has the maximal rank, so the bad-place image of the Selmer group is computed without a class group certificate; the local images at $2,3,11$ attain their theoretical dimensions. The local profile of a rational parameter $t$ is locally constant in $t$; for odd $t$, i.e. $t=-r+2^{11k}u$ with $r^3=D$ in $\Z_2$, the profile is independent of $k\ge2$ by a dominance argument, and $k=1$ is enumerated. At $11$ the profile of the non-base disc is determined by a valuation argument in the cyclotomic factor.
-For (3) we use $\Cl(L)=1$ (under GRH), the Hilbert pairing to replace incomplete local images by a safe superset of the Selmer group, the real sign, and an exhaustive enumeration of $2$-adic profiles of $t$ with $v_2(t)\le0$: all odd $t$ modulo $2^{12}$ and all $t=u/2^k$ with $1\le k\le16$. Local constancy: at the relevant places $v_P(x)=66$, $v_P(\theta)=60$, so a perturbation with $v_\pi\ge 6$ does not change the class; the case $v_2(t)\le-2$ coincides with the profile at $t=\infty$.
+For (3) we use the class-independent localization of Remark~\ref{rem:grh}, the Hilbert pairing to replace incomplete local images by a safe superset of the Selmer group, the real sign, and an exhaustive enumeration of $2$-adic profiles of $t$ with $v_2(t)\le0$: all odd $t$ modulo $2^{12}$ and all $t=u/2^k$ with $1\le k\le16$. Local constancy: at the relevant places $v_P(x)=66$, $v_P(\theta)=60$, so a perturbation with $v_\pi\ge 6$ does not change the class; the case $v_2(t)\le-2$ coincides with the profile at $t=\infty$.
 \end{proof}
 
 \section{The cyclotomic descent}\label{sec:phi}
@@ -564,7 +564,8 @@ Let $(A,B,Z)$ be a solution. By Lemmas~\ref{lem:descent}--\ref{lem:filter}, Prop
 This proves Theorem~\ref{thm:main}. \qed
 
 \begin{remark}[Conditions]\label{rem:grh}
-For $D=2$ we use GRH for: (a) $\Cl(F_0)$, $F_0=\Q(\sqrt[3]2,\zeta_{11})$ of degree $30$, which PARI computes as $\Z/3$ (so the $11$-part vanishes); (b) $\Cl(L)$ for $L$ defined by $x^{33}-6x^{22}-12x^{11}-8$ (discriminant $2^{32}3^{33}11^{33}$), computed as trivial, used only for $j=8$, $s=1$. Both certifications (\texttt{bnfcertify}) are running; when they finish the theorem for $D=2$ becomes unconditional (apart from the Coleman certificate).
+For $D=2$ we use GRH only for $\Cl(F_0)[11]=0$, $F_0=\Q(\sqrt[3]2,\zeta_{11})$ of degree $30$; PARI computes $\Cl(F_0)\simeq\Z/3$, and the certification that the class group is a quotient of $\Z/3$ (\texttt{bnfcertify} with flag $1$) is running.
+The $2$-descent of Proposition~\ref{prop:2descent}(3) does not need the class group of $L$: the $23$ verified $S$-units of $L$ ($S$ the primes above $2,3,11$) have full rank $23=r_S+1$ under the complete bad-place and real square-class localization, so the localization of the Selmer group is computed exactly whatever $\Cl(L)$ is (the kernel of the localization consists of everywhere unramified classes split at $S$, and these satisfy all Selmer conditions).
 \end{remark}
 
 \section{Computations}\label{sec:comp}

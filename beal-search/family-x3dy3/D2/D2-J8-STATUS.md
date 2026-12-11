@@ -71,3 +71,11 @@ U^11 = w(t) = kappa (t^3+2)/(t+X)^3 and 11 is a 2-adic unit, so v_pi(U'/U - 1) =
     that of t=infinity (U^11=kappa, a local point since 11th powers are bijective on 2-adic units); enumerated
     k=2..16 for confirmation.
 Hence the finite enumeration covers all t with v2(t) <= 0, and none has a Sel-compatible profile.
+
+## UPDATE 2026-12-11 ~17:30 UTC: GRH for L removed (AR125 class-independent completeness)
+descent2/runQD2.py: the 23 S-units of L (S = primes over 2,3,11; each verified to be an S-unit by idealfactor)
+have full rank Q = 23 = r_S+1 (Dirichlet) under the full bad-place + real squareclass localization D.
+Since 2 ∈ S, ker D = C_S (unramified, split at S and real) and C_S ⊂ ker T, so T factors through D and
+D(Sel^(2)) = D(kernel on the S-unit span) exactly, whatever Cl(L) is (AR125 §2-3 verbatim). The j=8, s=1 profile
+exclusion compares only bad-place profiles, hence holds without GRH for L.
+Remaining GRH for D=2: only Cl(F0)[11]=0 (F0 of degree 30; bnfcertify(.,1) running).

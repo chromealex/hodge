@@ -116,6 +116,7 @@ def tate(a,p,maxloops=6):
         assert mult is not None
         r0,m=mult
         if m==2:
+            if p>2: return ('In*',2,nres)
             a=transform(a,p*r0,0,0)
             n=1
             while True:
