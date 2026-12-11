@@ -25,363 +25,319 @@
 \newcommand{\im}{\operatorname{im}}
 \newcommand{\Ann}{\operatorname{Ann}}
 
-\title[The second layer of the Hodge locus at the Fermat sextic]{The second layer of the Hodge locus of sextic fourfolds at the Fermat point}
+\title[The second layer of the Hodge locus at Fermat points]{The second layer of the Hodge locus at the Fermat point in
+degrees with fake linear cycles}
 \author{Aleksandr Silaev}
 \address{Zillion Whales LLC, Paphos, Cyprus}
 \date{December 2026}
 
 \begin{document}
 \begin{abstract}
-Let $X_0\subset\PP^5$ be the Fermat sextic fourfold. Duque Franco and Villaflor Loyola showed that the components of the
-Hodge locus of smallest codimension through $X_0$ are the loci of sextics containing a plane (codimension $19$), even
-though $X_0$ carries rational Hodge classes, the fake linear cycles, with the same tangent codimension. Villaflor Loyola
-proved that every other component through the Fermat point has codimension at least
-$\binom{n/2+d}{d}+\binom{n/2+d-1}{d-1}-(\tfrac38 n^2+\tfrac94 n+2)$ when $\zeta_d+\zeta_d^{-1}\notin\Q$, a hypothesis that
-excludes $d=3,4,6$. We settle the case of sextic fourfolds: every component of the Hodge locus through $X_0$ other than a
-plane locus has codimension at least $32$, and $32$ is attained by sextics containing a quadric surface. The proof has two
-parts. A Gorenstein--Hilbert-function argument shows that the tangent codimension of any Hodge class lies in
-$\{19\}\cup[32,\infty)$. For fake linear cycles we compute the second-order obstruction of the period map exactly: up to
-a rescaling it is $\sum_j (c_j^6+1)\,q_j$ with three fixed quadratic systems $q_j$, and an elimination certificate over
-$\PP^2$ shows that the second-order cone of every fake linear cycle has codimension at least $32$ (at least $37$ when only
-one factor is fake). We also record the smooth components of codimension $32$, $37$ and $38$ through $X_0$.
+Let $X_0\subset\PP^{n+1}$ be the Fermat hypersurface of even dimension $n$ and degree $d$. Villaflor Loyola showed that
+the components of the Hodge locus through $X_0$, other than the loci of hypersurfaces containing a linear
+$\PP^{n/2}$, have codimension at least the codimension $c_2(n,d)$ of the locus of hypersurfaces containing a complete
+intersection of type $(1,\dots,1,2)$, provided $\zeta_d+\zeta_d^{-1}\notin\Q$. In the excluded degrees $d=3,4,6$ there are
+\emph{fake linear cycles} (Duque Franco--Villaflor Loyola): rational Hodge classes that are not classes of linear
+subvarieties but whose Hodge loci have Zariski tangent spaces of the same codimension as the linear ones, so the
+tangent-space method cannot bound their Hodge loci. We compute the second-order obstruction of the period map for all
+fake linear cycles at once: after a rescaling the linear part does not depend on the cycle, and modulo its image the quadratic
+part is $\sum_j(c_j^d+1)\,q_j$ for fixed quadratic systems $q_j$. An elimination certificate over the projective space of
+the parameters $(c_j^d+1)$ then shows that the Hodge locus of every fake linear cycle has codimension at least $c_2(n,d)$.
+As a consequence, for quartic fourfolds, sextic fourfolds and quartic sixfolds the second layer of the Hodge locus at the
+Fermat point is exactly $c_2(n,d)=8$, $32$ and $26$ respectively, attained by hypersurfaces containing a quadric.
 \end{abstract}
 \maketitle
 
 \section{Introduction}
 
-Let $S=\C[x_0,\dots,x_5]$ and let $S_6$ be the space of sextic forms. For a smooth $F\in S_6$ and a
-Hodge class $\lambda\in H^4(X_F,\Q)$ we write $V_\lambda\subset(S_6,F)$ for the germ of the Hodge locus of $\lambda$: the
-set of $F'$ near $F$ for which the flat transport of $\lambda$ to $X_{F'}$ is of type $(2,2)$. By Cattani--Deligne--Kaplan
-the Hodge locus $\HL_{4,6}=\bigcup_\lambda V_\lambda$ is a countable union of algebraic subvarieties of the parameter
-space. We call an irreducible component $\Sigma$ of a germ $(V_\lambda,F)$ a \emph{component of the Hodge locus through
-$X_F$}; its codimension is taken in $S_6$ (equivalently, in the $426$-dimensional moduli space, since $V_\lambda$ is
-invariant under the action of $\mathrm{GL}_6$).
+Let $n$ be even, $N=n+1$, $S=\C[x_0,\dots,x_{N}]$ and $S_d$ the space of forms of degree $d$. For a smooth $F\in S_d$ and a
+Hodge class $\lambda\in H^n(X_F,\Q)$ we write $V_\lambda\subset(S_d,F)$ for the germ of the Hodge locus of $\lambda$: the
+set of $F'$ near $F$ for which the flat transport of $\lambda$ to $X_{F'}$ is of type $(n/2,n/2)$. By Cattani--Deligne--Kaplan
+\cite{CDK} the Hodge locus $\HL_{n,d}=\bigcup_\lambda V_\lambda$ is a countable union of algebraic subvarieties. We call an
+irreducible component $\Sigma$ of a germ $(V_\lambda,F)$ a \emph{component of the Hodge locus through $X_F$}; its codimension
+is taken in $S_d$, equivalently in moduli, since $V_\lambda$ is invariant under $\mathrm{GL}_{N+1}$.
 
-Let $F_0=x_0^6+\dots+x_5^6$ and $X_0=X_{F_0}$. The Fermat point is the most special point of the moduli space and the
-natural place to study the stratification of $\HL$ by codimension, a programme initiated by Movasati
-\cite{Mov-book,Mov-GM}. For a linear subspace $\PP^2\subset X_0$ the locus of sextics containing a plane is smooth of
-codimension $\binom{8}{6}-9=19$, and by Duque Franco and Villaflor Loyola \cite[Thm.~1.2]{DFV} these plane loci are the
-components of minimal codimension through $X_0$. The difficulty at $d=6$ is the existence of \emph{fake linear cycles}
-\cite{DFV}: rational Hodge classes $\lambda$ of $X_0$ whose Hodge locus has Zariski tangent space of codimension $19$ but
-which are not classes of planes. The Hodge loci of some of them are known to be non-reduced or singular at $X_0$ \cite{DFV,DFV-join}, but their
-reduced dimension has not been determined.
-
-For the next layer Villaflor Loyola \cite[Thm.~1.3]{Vil} proved, for $n$ even and $d$ with $\zeta_d+\zeta_d^{-1}\notin\Q$,
-that every component through the Fermat point other than the linear-cycle loci has codimension at least
+Let $F_0=\sum x_i^d$ and $X_0=X_{F_0}$. At the Fermat point Movasati initiated the study of the stratification of $\HL$ by
+codimension \cite{Mov-book,Mov-GM}. Put
 \[
-\binom{n/2+d}{d}+\binom{n/2+d-1}{d-1}-\Bigl(\frac{3n^2}{8}+\frac{9n}{4}+2\Bigr),
+\ell(n,d)=\binom{n/2+d}{d}-\Bigl(\frac n2+1\Bigr)^2,\qquad
+c_2(n,d)=\binom{n/2+d}{d}+\binom{n/2+d-1}{d-1}-\Bigl(\frac{3n^2}{8}+\frac{9n}{4}+2\Bigr),
 \]
-which is the codimension of the locus of hypersurfaces containing a complete intersection of type $(1,\dots,1,2)$. For
-$(n,d)=(4,6)$ the bound is $28+21-17=32$, but the theorem does not apply: the excluded degrees $d=3,4,6$ are exactly the
-degrees with fake linear cycles, and Villaflor Loyola notes that the problem remains open there \cite[\S8]{Vil}.
-The purpose of this note is to settle the case $(n,d)=(4,6)$.
+the codimensions of the loci of hypersurfaces containing a linear $\PP^{n/2}$, respectively a complete intersection of type
+$(1,\dots,1,2)$. For $d\ge2+6/n$ the loci of hypersurfaces containing a deformation of one of the linear subspaces of $X_0$
+are the components of minimal codimension through $X_0$: by Villaflor Loyola \cite{Vil} when $\zeta_d+\zeta_d^{-1}\notin\Q$,
+and by Duque Franco--Villaflor Loyola \cite[Thm.~1.2]{DFV} in general.
 
-\begin{maintheorem}\label{thmA}
-Let $\Sigma$ be a component of the Hodge locus of sextic fourfolds through the Fermat point $X_0$, that is, an
-irreducible component of a germ $(V_\lambda,F_0)$ with $\lambda\in H^4(X_0,\Q)$ a Hodge class, $\lambda_{\rm prim}\ne0$.
-Then either $\lambda_{\rm prim}$ is a rational multiple of the primitive class of a plane $P\subset X_0$ and $\Sigma$ is
-the locus of sextics containing a deformation of $P$, of codimension $19$; or
-\[
-\codim\Sigma\ \ge\ 32 .
-\]
-The bound is attained: the locus of sextics containing a quadric surface is a smooth component of codimension exactly
-$32$ through $X_0$.
-\end{maintheorem}
+For the next layer, Villaflor Loyola proved \cite[Thm.~1.3]{Vil} that when $\zeta_d+\zeta_d^{-1}\notin\Q$ every other
+component through $X_0$ has codimension at least $c_2(n,d)$. The proof has two parts. The second part \cite[Thm.~1.3,
+inequality (8)]{Vil} is a statement about Zariski tangent spaces and holds for all $d\ge\max\{4,2+6/n\}$: if $\lambda$ is a
+Hodge class whose tangent codimension $r(\lambda)=\codim T_{F_0}V_\lambda$ is not the minimal value $\ell(n,d)$, then
+$r(\lambda)\ge c_2(n,d)$. The arithmetic hypothesis is used to show that classes with $r(\lambda)=\ell(n,d)$ are classes of
+linear subspaces. This fails exactly for $d=3,4,6$: there are \emph{fake linear cycles} \cite{DFV}, rational Hodge classes of
+$X_0$ with $r=\ell(n,d)$ that are not multiples of linear cycles. Their Hodge loci are non-reduced or singular at $X_0$
+\cite{DFV,DFV-join}, but their actual codimension is not known, and nothing prevented them from producing components of
+codimension strictly between $\ell(n,d)$ and $c_2(n,d)$. The second layer at the Fermat point has therefore been open in the
+degrees $d=4,6$ (for $d=3$ the number $c_2$ is not larger than $\ell$).
 
-The input specific to $d=6$ is a statement about fake linear cycles. By \cite[Lemma~4.1]{DFV}, after a permutation of the
-coordinates and the action of the diagonal torus, a Hodge class with tangent codimension $19$ has Carlson--Griffiths
-polynomial
-\begin{equation}\label{eq:fake}
-P_\lambda=c_\lambda\prod_{j=0}^{2}\frac{x_{2j}^5-(c_jx_{2j+1})^5}{x_{2j}-c_jx_{2j+1}}
-=c_\lambda\prod_{j=0}^{2}\ \sum_{k=0}^{4}x_{2j}^{4-k}(c_jx_{2j+1})^{k},
-\end{equation}
-with $c_\lambda,c_0,c_1,c_2\in\C^\times$. It is the class of the plane $\{x_{2j}=c_jx_{2j+1}\}$ when $c_j^6=-1$ for all
-$j$, and a fake linear cycle otherwise (the rational ones are described in \cite[Thm.~5.4]{DFV}).
+Our main result bounds the Hodge loci of all fake linear cycles in the first cases.
 
 \begin{maintheorem}\label{thmB}
-Let $\lambda$ be a Hodge class of $X_0$ of the form \eqref{eq:fake} with $(c_0^6+1,c_1^6+1,c_2^6+1)\ne0$. Then every
-component of $(V_\lambda,F_0)$ has codimension at least $32$. If exactly one of the $c_j^6+1$ is non-zero, every component
-has codimension at least $37$.
+Let $(n,d)\in\{(4,4),(4,6),(6,4)\}$ and let $\lambda$ be a Hodge class of $X_0$ which is a fake linear cycle, i.e.\ (up to
+permutation of coordinates and the diagonal torus) its Carlson--Griffiths polynomial is
+\begin{equation}\label{eq:fake}
+P_\lambda=c_\lambda\prod_{j=0}^{n/2}\frac{x_{2j}^{d-1}-(c_jx_{2j+1})^{d-1}}{x_{2j}-c_jx_{2j+1}}
+=c_\lambda\prod_{j=0}^{n/2}\ \sum_{k=0}^{d-2}x_{2j}^{d-2-k}(c_jx_{2j+1})^{k}
+\end{equation}
+with $c_\lambda,c_j\in\C^\times$ and $(c_0^d+1,\dots,c_{n/2}^d+1)\ne0$. Then every component of $(V_\lambda,F_0)$ has
+codimension at least $\ell(n,d)+e(n,d)$, where
+\[
+\begin{array}{c|ccc}
+(n,d)&(4,4)&(4,6)&(6,4)\\\hline
+\ell(n,d)&6&19&19\\
+\ell(n,d)+e(n,d)&8&32&27\\
+c_2(n,d)&8&32&26
+\end{array}
+\]
+For $(n,d)=(4,6)$ and exactly one $c_j^6\ne-1$ the bound improves to $37$.
 \end{maintheorem}
 
-The proof of Theorem~\ref{thmB} rests on a structural observation (Proposition~\ref{prop:delta}): after rescaling the
-deformation parameters, the linear part of the period map of a class \eqref{eq:fake} does not depend on $c$, and modulo its
-image the quadratic part is $\sum_j(c_j^6+1)q_j$ for three fixed systems of quadrics $q_j$. This is the whole-system
-version of the factor $c^d+1$ in Maclean's second-order invariant computed in \cite[Prop.~6.1]{DFV}. The second-order cone
-therefore depends only on $[c_0^6+1:c_1^6+1:c_2^6+1]\in\PP^2$, and one elimination over $\PP^2$ (in three charts, over
-$\F_{32003}$, lifted to characteristic $0$ by properness) covers all fake linear cycles at once.
+By \cite[Lemma~4.1]{DFV}, stated for $d\ge2+6/n$, every Hodge class with $r(\lambda)=\ell(n,d)$ has the form
+\eqref{eq:fake}; it is the class of the linear space $\{x_{2j}=c_jx_{2j+1}\}$ when all $c_j^d=-1$. Together with
+\cite[Thm.~1.3 (8)]{Vil} this gives:
 
-The tangent part is elementary and holds for every non-zero $P\in R_{12}$, not only for Hodge classes.
+\begin{maintheorem}\label{thmA}
+Let $(n,d)\in\{(4,4),(4,6),(6,4)\}$, i.e.\ quartic fourfolds, sextic fourfolds or quartic sixfolds, and let $\Sigma$ be a
+component of the Hodge locus through the Fermat point, $\Sigma\subset(V_\lambda,F_0)$ with $\lambda_{\rm prim}\ne0$. Then
+either $\lambda_{\rm prim}$ is a rational multiple of the primitive class of a linear subspace $P\subset X_0$ and $\Sigma$ is
+the locus of hypersurfaces containing a deformation of $P$, of codimension $\ell(n,d)$, or
+\[
+\codim\Sigma\ \ge\ c_2(n,d)\in\{8,32,26\}.
+\]
+The bound is attained by the locus of hypersurfaces containing a complete intersection of type $(1,\dots,1,2)$, which is a
+component of the Hodge locus through $X_0$ of codimension exactly $c_2(n,d)$.
+\end{maintheorem}
 
-\begin{proposition}[Proposition~\ref{prop:gap}]
-Let $R=S/(x_0^5,\dots,x_5^5)$ be the Jacobian ring of $F_0$. For every non-zero $P\in R_{12}$ the rank of
-$R_6\to R_{18}$, $G\mapsto GP$, lies in $\{19\}\cup[32,\infty)$.
-\end{proposition}
+In particular there is no component of codimension $7$ through the Fermat quartic fourfold, none of codimension
+$20,\dots,31$ through the Fermat sextic fourfold, and none of codimension $20,\dots,25$ through the Fermat quartic sixfold.
 
-Together with \cite[Lemma~4.1]{DFV} this gives Theorem~\ref{thmA} (\S\ref{sec:proofA}). As a by-product we obtain the
-list of the smooth components through $X_0$ in codimension at most $38$ that arise from configurations of planes on $X_0$
-(Proposition~\ref{prop:list}); for these the Hodge conjecture for the very general member is known by
-Otwinowska--Saito \cite{OS}.
+The proof of Theorem~\ref{thmB} rests on a structural observation (Proposition~\ref{prop:delta}). After rescaling the
+deformation parameters, the linear part $L$ of the period map of a class \eqref{eq:fake} does not depend on the $c_j$, and
+modulo $\im L$ the quadratic part is $\sum_j(c_j^d+1)\,q_j$ for $n/2+1$ fixed systems of quadrics $q_j$. This is the
+whole-system version of the factor $c^d+1$ in Maclean's second-order invariant \cite{Mac} computed in \cite[Prop.~6.1]{DFV}.
+The second-order cone therefore depends only on $[c_0^d+1:\dots:c_{n/2}^d+1]\in\PP^{n/2}$, and one elimination over
+$\PP^{n/2}$ (chart by chart, over $\F_{32003}$, lifted to characteristic $0$ by properness) treats all fake linear cycles at
+once. For $(n,d)=(4,4)$ the elimination even runs over $\Q$.
 
 \begin{remark}
-For $d\gg n$ Otwinowska \cite{Ot} proved that components of small codimension of the Hodge locus are loci of
-hypersurfaces containing linear subvarieties; at the Fermat point the second layer for $d\ne3,4,6$ is \cite[Thm.~1.3]{Vil}.
-Theorem~\ref{thmA} is the first case of the second layer in a degree with fake linear cycles. The counting argument of
-\S\ref{sec:gap} does not extend verbatim to other $(n,d)$: for $(n,d)=(6,4)$, for instance, the first case of the argument
-gives tangent codimension $26$ below the bound $27$. We have not attempted $d=3,4$.
+The method is uniform in $(n,d)$; what limits it is the size of the elimination, since the slice dimension needed is
+$c_2(n,d)-\ell(n,d)$, which grows quickly (it is $43$ for sextic sixfolds). The case $(n,d)=(8,4)$ is discussed in
+Remark~\ref{rem:84}. For $d\gg n$, components of small codimension were described by Otwinowska \cite{Ot}.
 \end{remark}
 
 \subsection*{Computations}
-All finite computations are exact (over $\Q$ or modulo a prime, with a lifting argument stated each time). The scripts
-are in the public repository \url{https://github.com/chromealex/hodge}, directory \texttt{verification/top\_layers}.
-Proposition~\ref{prop:gap} is checked by \texttt{gap\_d6\_proof.py} (seconds); Theorem~\ref{thmB} by
-\texttt{gamma\_system.py}, \texttt{gamma\_slice.py} and \texttt{all\_fakes\_certificate.sh} (about $4$ minutes with
-\textsc{Singular}~4); Proposition~\ref{prop:list} by \texttt{certify\_components.py}.
+All computations are exact. Scripts are in the public repository \url{https://github.com/chromealex/hodge}, directory
+\texttt{verification/top\_layers}: \texttt{gap\_d6\_proof.py} (independent check of the tangent gap for $(4,6)$),
+\texttt{general/fake\_system.py} (the period system, exact over $\Q$), \texttt{general/fake\_cert\_p.py} and
+\texttt{general/fake\_cert.py} (certificates, \textsc{Singular}~4), \texttt{general/quadric\_locus.py} and
+\texttt{certify\_components.py} (\S\ref{sec:list}). The certificate for $(4,6)$ was also reproduced with an independently
+written program.
 
 \section{Set-up}\label{sec:setup}
 
 \subsection{Carlson--Griffiths polynomial and tangent space}
-Write $\Omega=\sum_i(-1)^ix_i\,dx_0\wedge\dots\widehat{dx_i}\dots\wedge dx_5$. By Griffiths, $F^{3}H^4(X_F,\C)$ is spanned
-by the residues of $x^\beta\Omega/F^{k}$ with $k\in\{1,2\}$ and $\deg x^\beta=6k-6$. For the Fermat sextic the Jacobian ring
-is $R=S/(x_0^5,\dots,x_5^5)$, an Artinian Gorenstein ring with socle in degree $24$ spanned by $x^{(4,\dots,4)}$. For a
-Hodge class $\lambda$ of $X_0$ there is a unique $P_\lambda\in R_{12}$ with
+Write $\Omega=\sum_i(-1)^ix_i\,dx_0\wedge\dots\widehat{dx_i}\dots\wedge dx_{N}$. By Griffiths, $F^{n/2+1}H^n(X_F,\C)$ is
+spanned by the residues of $x^\beta\Omega/F^{k}$ with $1\le k\le n/2$ and $\deg x^\beta=dk-n-2$. For the Fermat
+hypersurface the Jacobian ring is $R=S/(x_0^{d-1},\dots,x_N^{d-1})$, Artinian Gorenstein with socle in degree
+$(n+2)(d-2)$ spanned by $x^{(d-2,\dots,d-2)}$. Put $\sigma=(n/2+1)d-n-2$. For a Hodge class $\lambda$ there is a unique
+$P_\lambda\in R_\sigma$ with
 \begin{equation}\label{eq:CG}
-\int_{\lambda}\Res\frac{Q\,\Omega}{F_0^{3}}=c\cdot\mathrm{coef}_{x^{(4,\dots,4)}}(QP_\lambda)\qquad(Q\in R_{12}),
+\int_{\lambda}\Res\frac{Q\,\Omega}{F_0^{n/2+1}}=c\cdot\mathrm{coef}_{x^{(d-2,\dots,d-2)}}(QP_\lambda)\qquad(Q\in R_\sigma),
 \end{equation}
-for a universal non-zero constant $c$, and $P_\lambda=0$ if and only if $\lambda_{\rm prim}=0$ (Carlson--Griffiths; see
-\cite[\S2]{Vil} and \cite{Mov-book}). The Zariski tangent space of $V_\lambda$ at $F_0$ is (\cite{Mov-book}, \cite{Vil})
-\[
-T_{F_0}V_\lambda=\{G\in S_6:\ GP_\lambda=0\ \text{in}\ R_{18}\},
-\]
-and we put $r(\lambda)=\codim T_{F_0}V_\lambda=\operatorname{rank}(R_6\xrightarrow{\cdot P_\lambda}R_{18})$. Every component
-$\Sigma$ of $(V_\lambda,F_0)$ satisfies $\codim\Sigma\ge r(\lambda)$.
+for a universal constant $c\ne0$, and $P_\lambda=0$ iff $\lambda_{\rm prim}=0$ (Carlson--Griffiths; see \cite{Vil,Mov-book}).
+The Zariski tangent space is $T_{F_0}V_\lambda=\{G\in S_d:\ GP_\lambda=0\text{ in }R\}$ \cite{Mov-book,Vil}, and
+$r(\lambda)=\codim T_{F_0}V_\lambda=\operatorname{rank}(R_d\xrightarrow{\cdot P_\lambda}R_{d+\sigma})$. Every component $\Sigma$ of
+$(V_\lambda,F_0)$ satisfies $\codim\Sigma\ge r(\lambda)$.
 
-\subsection{Gorenstein symmetry}
-For $P\in R_{12}$ put $J=\Ann_R(P)$ and $h(k)=\dim R_kP=\dim(R/J)_k$. The pairing $R_kP\times R_{12-k}\to R_{24}=\C$,
-$(gP,f)\mapsto gfP$, is perfect: its right kernel is $J_{12-k}$ and its left kernel is zero because $R_k\times R_{24-k}\to
-R_{24}$ is perfect. Hence
-\begin{equation}\label{eq:sym}
-h(k)=h(12-k)\qquad(0\le k\le12),
-\end{equation}
-which is Macaulay's statement that $R/J$ is Gorenstein with socle degree $12$. Fix a monomial order and let $B$ be the set
-of standard monomials of $J$ (monomials not in the initial ideal of $J+(x_i^5)$). Then $B$ is an order ideal of monomials
-with exponents at most $4$, and $|B_k|=h(k)$.
-
-\section{The tangent gap}\label{sec:gap}
-
-\begin{proposition}\label{prop:gap}
-For every non-zero $P\in R_{12}$, $r=h(6)\in\{19\}\cup[32,\infty)$.
+\subsection{The tangent gap}\label{sec:gap}
+\begin{proposition}[{\cite[Thm.~1.3, (8)]{Vil}}]\label{prop:gap}
+Let $d\ge\max\{4,2+6/n\}$ and let $\lambda$ be a Hodge class of $X_0$ with $r(\lambda)\ne\ell(n,d)$. Then
+$r(\lambda)\ge c_2(n,d)$.
 \end{proposition}
 
-\begin{proof}
-For a monomial $x^\alpha$ let $S_6(\alpha)$ be the set of monomials of degree $6$ with exponents $\le4$ dividing
-$x^\alpha$. Since $h(12)=h(0)=1$, $B_{12}=\{x^\alpha\}$ for a single $\alpha$ with $|\alpha|=12$ and $\alpha_i\le4$.
-Every divisor of a standard monomial is standard, so $r=h(6)=|B_6|\ge|S_6(\alpha)|$.
-
-\emph{Case 1: $\alpha$ is not a permutation of $(4,4,4,0,0,0)$.} There are $1731$ such $\alpha$, and a direct enumeration
-gives $|S_6(\alpha)|\ge32$; the distribution of $|S_6(\alpha)|$ is
-\[
-\begin{array}{l|cccccccccccccccc}
-|S_6(\alpha)|&32&37&40&44&50&54&62&68&71&78&84&92&96&106&122&141\\\hline
-\#\alpha&180&90&180&15&180&180&360&135&30&60&120&20&60&90&30&1
-\end{array}
-\]
-The minimum $32$ is attained for instance by $\alpha=(4,4,3,1,0,0)$.
-
-\emph{Case 2: $\alpha=4(e_i+e_j+e_k)$.} Then $|S_6(\alpha)|=19$ (compositions of $6$ into three parts $\le4$). Suppose
-$r>19$. Then some standard monomial of degree $6$ does not divide $x^\alpha$, so it involves a variable $x_l$ with
-$l\notin\{i,j,k\}$; as $B$ is an order ideal, $x_l$ is standard, and $h(1)\ge4$. By \eqref{eq:sym}, $h(11)\ge4$. Only
-three monomials of degree $11$ divide $x^\alpha$, so there is a standard $x^{\alpha'}$ of degree $11$ not dividing $x^\alpha$,
-and $r\ge|S_6(\alpha)\cup S_6(\alpha')|$. Enumerating the $1683$ possible $\alpha'$ (for $\alpha=(4,4,4,0,0,0)$, the other
-cases being permutations) gives $|S_6(\alpha)\cup S_6(\alpha')|\ge32$, with minimum $32$ attained $18$ times.
-\end{proof}
-
-\begin{remark}
-This is Villaflor Loyola's argument in \cite[\S7]{Vil} specialised to $(n,d)=(4,6)$, where the arithmetic hypothesis on
-$\zeta_d$ is not used; it enters only in the identification of the classes with $r=19$. No rationality of $P$ is needed.
-The value $19$ is attained by the planes and by the fake linear cycles, and $32$ by the quadric surfaces
-(\S\ref{sec:list}).
-\end{remark}
+For $(n,d)\in\{(4,4),(4,6),(6,4)\}$ the statement holds for every non-zero $P\in R_\sigma$, by an elementary argument which we
+include as an independent check. Let $h(k)=\dim R_kP$. The pairing $R_kP\times R_{\sigma-k}\to R_{\rm top}$ is perfect, so
+$h(k)=h(\sigma-k)$. The standard monomials $B$ of $\Ann(P)$ for a monomial order form an order ideal with $|B_k|=h(k)$; since
+$h(\sigma)=1$, $B_\sigma=\{x^\alpha\}$ and $r\ge|S_d(\alpha)|$, the number of monomials of degree $d$ (with exponents
+$\le d-2$) dividing $x^\alpha$. If $\alpha$ is not of the form $(d-2)\sum_{i\in I}e_i$ with $|I|=n/2+1$, enumeration gives
+$|S_d(\alpha)|\ge c_2$. Otherwise $|S_d(\alpha)|=\ell$, and if $r>\ell$ some standard monomial of degree $d$ involves a variable
+outside $I$, so $h(1)\ge n/2+2$, hence $h(\sigma-1)\ge n/2+2$, and a second standard monomial $x^{\alpha'}$ of degree
+$\sigma-1$ not dividing $x^\alpha$ exists; enumeration gives $|S_d(\alpha)\cup S_d(\alpha')|\ge c_2$. For $(4,6)$ the first
+case has $1731$ exponents (minimum $32$, attained by $(4,4,3,1,0,0)$) and the second $1683$ (minimum $32$). For $(4,4)$ and $(6,4)$ the
+minima in both cases are $8,8$ and $26,26$.
 
 \section{Fake linear cycles}\label{sec:fake}
 
 \subsection{Coordinates and period equations}
-Let $M$ be the set of $426$ monomials of degree $6$ with all exponents $\le4$; they span a complement of the Jacobian ideal
-$J^{F_0}_6=\langle x_i^5x_j\rangle$ in $S_6$. Since $V_\lambda$ is invariant under $\mathrm{GL}_6$ near the identity (flat
-transport along an orbit is push-forward by the corresponding isomorphism) and $\mathrm{GL}_6\times\C^{M}\to S_6$ is a
-submersion at $(1,0)$, codimensions may be computed in the slice
+Let $M$ be the set of monomials of degree $d$ with all exponents $\le d-2$; they span a complement of $J^{F_0}_d$ in $S_d$
+($|M|=90,426,266$ for $(n,d)=(4,4),(4,6),(6,4)$). Since $V_\lambda$ is invariant under $\mathrm{GL}_{N+1}$ near the identity and
+$\mathrm{GL}_{N+1}\times\C^M\to S_d$ is a submersion at $(1,0)$, codimensions may be computed in the slice
+$F_t=F_0-\sum_{m\in M}t_mx^m$. Let $\mathcal B$ be the set of pairs $(k,\beta)$, $1\le k\le n/2$, $x^\beta$ a monomial of degree
+$dk-n-2$ with exponents $\le d-2$; the residues of $x^\beta\Omega/F_t^k$ span $F^{n/2+1}H^n(X_{F_t})$. Hence near $t=0$
 \[
-F_t=F_0-\sum_{m\in M}t_m x^m,\qquad t\in(\C^{M},0).
+V_\lambda\cap\{F_t\}=\{t:\ f_{k,\beta}(t)=0\ \ \forall(k,\beta)\in\mathcal B\},\qquad
+f_{k,\beta}(t)=\int_{\lambda_t}\Res\frac{x^\beta\Omega}{F_t^{k}},
 \]
-Let $\mathcal B=\{0\}\cup M$ and $k_\beta=1$ for $\beta=0$, $k_\beta=2$ otherwise. The residues of $x^\beta\Omega/F_t^{k_\beta}$,
-$\beta\in\mathcal B$, span $F^3H^4(X_{F_t})$, so near $t=0$
-\[
-V_\lambda\cap\{F_t\}=\{t:\ f_\beta(t)=0\ \ \forall\beta\in\mathcal B\},\qquad f_\beta(t)=\int_{\lambda_t}\Res\frac{x^\beta\Omega}{F_t^{k_\beta}}.
-\]
-Expanding $F_t^{-k}$ and integrating over the (locally constant) Leray tube of $\lambda$,
+and expanding $F_t^{-k}$ and integrating over the (locally constant) Leray tube of $\lambda$,
 \begin{equation}\label{eq:taylor}
-f_\beta(t)=\sum_{r\in\mathbb N^{M}}\frac{(k+|r|-1)!}{(k-1)!\,r!}\,t^r\int_{\lambda}\Res\frac{x^{g}\,\Omega}{F_0^{k+|r|}},\qquad g=\beta+\sum_m r_mm,\ k=k_\beta .
+f_{k,\beta}(t)=\sum_{r\in\mathbb N^{M}}\frac{(k+|r|-1)!}{(k-1)!\,r!}\,t^r\int_{\lambda}\Res\frac{x^{g}\,\Omega}{F_0^{k+|r|}},
+\qquad g=\beta+\sum_m r_mm .
 \end{equation}
 
 \begin{lemma}\label{lem:fermat}
-Let $g\in\mathbb N^6$ with $|g|=6K-6$, and let $a\in\{0,\dots,5\}^6$, $a\equiv g+1\pmod 6$, $u=(g-a+1)/6$. Then
+Let $|g|=dK-n-2$, $a\in\{0,\dots,d-1\}^{N+1}$ with $a\equiv g+1\pmod d$, and $u=(g-a+1)/d$. Then
 \[
-\int_{\lambda}\Res\frac{x^{g}\Omega}{F_0^{K}}=\frac{2}{(K-1)!}\prod_{i=0}^5\Bigl(\frac{a_i}{6}\Bigr)_{u_i}\cdot
-\int_{\lambda}\Res\frac{x^{a-1}\Omega}{F_0^{3}}
+\int_{\lambda}\Res\frac{x^{g}\Omega}{F_0^{K}}=\frac{(n/2)!}{(K-1)!}\prod_{i}\Bigl(\frac{a_i}{d}\Bigr)_{u_i}\cdot
+\int_{\lambda}\Res\frac{x^{a-1}\Omega}{F_0^{n/2+1}}
 \]
-when all $a_i\ne0$, and the integral vanishes if some $a_i=0$. Here $(x)_u=x(x+1)\cdots(x+u-1)$ and by \eqref{eq:CG} the
-last integral equals $c$ times the coefficient of $x^{5-a}$ in $P_\lambda$ (zero unless $5-a$ has entries $\le4$).
+if all $a_i\ne0$, and the integral vanishes otherwise. By \eqref{eq:CG} the last integral is $c$ times the coefficient of
+$x^{(d-1)-a}$ in $P_\lambda$.
 \end{lemma}
 
 \begin{proof}
-If $g_i\ge5$, write $x^g=\tfrac16x^{g-5e_i}\partial_iF_0$; Griffiths reduction gives
-$x^g\Omega/F_0^K\equiv\frac{g_i-5}{6(K-1)}x^{g-6e_i}\Omega/F_0^{K-1}$ modulo exact forms, and $\frac{g_i-5}{6}=\frac{a_i}6+u_i-1$.
-Iterating until all exponents are $\le4$ gives the formula (the pole order drops from $K$ to $3$). If $a_i=0$ the last step in
-the variable $i$ has factor $0$.
+If $g_i\ge d-1$, write $x^g=\frac1dx^{g-(d-1)e_i}\partial_iF_0$; Griffiths reduction gives
+$x^g\Omega/F_0^K\equiv\frac{g_i-d+1}{d(K-1)}x^{g-de_i}\Omega/F_0^{K-1}$ modulo exact forms, and
+$\frac{g_i-d+1}{d}=\frac{a_i}{d}+u_i-1$. Iterating down to pole order $n/2+1$ gives the formula; if $a_i=0$ the last step in the
+variable $i$ has the factor $0$.
 \end{proof}
 
-So every Taylor coefficient of every $f_\beta$ is an explicit rational multiple of a coefficient of $P_\lambda$. Write
-$f=L(t)+Q(t)+O(t^3)$ with $L:\C^M\to\C^{\mathcal B}$ linear and $Q$ quadratic.
+Write $f=L(t)+Q(t)+O(t^3)$ with $L:\C^M\to\C^{\mathcal B}$ linear and $Q$ quadratic. By Lemma~\ref{lem:fermat} all their entries
+are explicit rational multiples of coefficients of $P_\lambda$.
 
 \subsection{Second-order cone}
-For a germ $Z=\{f=0\}\subset(\C^M,0)$ with linear and quadratic parts $L,Q$ put
-\[
-C_2=\{v\in\ker L:\ Q(v)\in\im L\}.
-\]
+For a germ $Z=\{f=0\}\subset(\C^M,0)$ with linear and quadratic parts $L,Q$ put $C_2=\{v\in\ker L:\ Q(v)\in\im L\}$.
 
 \begin{lemma}\label{lem:cone}
-The tangent cone of every irreducible component of $Z$ at $0$ is contained in $C_2$. In particular
-$\dim Z\le\dim C_2$.
+The tangent cone at $0$ of every irreducible component of $Z$ is contained in $C_2$; in particular $\dim Z\le\dim C_2$.
 \end{lemma}
 
 \begin{proof}
-By the curve selection lemma a vector $v\ne0$ of the tangent cone is the leading term of an analytic arc
+By the curve selection lemma a non-zero vector $v$ of the tangent cone is the leading term of an analytic arc
 $\gamma(s)=vs^\nu+w_{\nu+1}s^{\nu+1}+\dots$ in $Z$. In $f(\gamma(s))=0$ the coefficient of $s^\nu$ is $Lv$, those of
-$s^{\nu+1},\dots,s^{2\nu-1}$ are $Lw_{\nu+i}$, and that of $s^{2\nu}$ is $Lw_{2\nu}+Q(v)$. Hence $Lv=0$ and $Q(v)\in\im L$.
-The dimension of a germ equals that of its tangent cone.
+$s^{\nu+1},\dots,s^{2\nu-1}$ are $Lw_{\nu+i}$, and that of $s^{2\nu}$ is $Lw_{2\nu}+Q(v)$. Hence $Lv=0$ and $Q(v)\in\im L$. A
+germ and its tangent cone have the same dimension.
 \end{proof}
 
 \begin{lemma}\label{lem:slice}
 $C_2$ is a cone defined by quadrics in $\ker L$. If $E\subset\ker L$ is a linear subspace of dimension $e$ with
-$E\cap C_2=\{0\}$, then $\dim C_2\le\dim\ker L-e$.
+$E\cap C_2=\{0\}$, then $\dim C_2\le\dim\ker L-e$. \qed
 \end{lemma}
-
-\begin{proof}
-Projective dimension count in $\PP(\ker L)$.
-\end{proof}
 
 \subsection{Dependence on $c$}
 For $\lambda$ as in \eqref{eq:fake} the coefficient of $P_\lambda$ at $x^e$ is $c_\lambda\prod_jc_j^{e_{2j+1}}$ if
-$e_{2j}+e_{2j+1}=4$ for $j=0,1,2$, and $0$ otherwise. Rescale
+$e_{2j}+e_{2j+1}=d-2$ for all $j$, and $0$ otherwise. Rescale
 \[
-t_m\mapsto t_m\prod_j c_j^{m_{2j+1}},\qquad f_\beta\mapsto c_\lambda^{-1}\prod_jc_j^{\beta_{2j+1}-4}f_\beta .
+t_m\mapsto t_m\prod_j c_j^{m_{2j+1}},\qquad f_{k,\beta}\mapsto c_\lambda^{-1}\prod_jc_j^{\beta_{2j+1}+2-d}f_{k,\beta}.
 \]
-By Lemma~\ref{lem:fermat} the coefficient of $t^r$ in $f_\beta$ then carries the factor
-$\prod_jc_j^{(g_{2j+1}+1)-a_{2j+1}}=\prod_j\gamma_j^{\lfloor(g_{2j+1}+1)/6\rfloor}$ with $\gamma_j=c_j^6$, times a rational number
-independent of $c$. Thus after rescaling $L$ and $Q$ have entries in $\Q[\gamma_0,\gamma_1,\gamma_2]$.
+By Lemma~\ref{lem:fermat} the coefficient of $t^r$ in $f_{k,\beta}$ then carries the factor
+$\prod_jc_j^{(g_{2j+1}+1)-a_{2j+1}}=\prod_j\gamma_j^{(g_{2j+1}+1-a_{2j+1})/d}$ with $\gamma_j=c_j^d$, times a rational number
+independent of $c$. So after rescaling, $L$ and $Q$ have entries in $\Q[\gamma_0,\dots,\gamma_{n/2}]$.
 
 \begin{proposition}\label{prop:delta}
-After the rescaling:
+For $(n,d)\in\{(4,4),(4,6),(6,4)\}$, after the rescaling:
 \begin{enumerate}
-\item $L$ has rational entries independent of $\gamma$, and $\operatorname{rank}L=19$. More precisely, grading rows and
-columns by the pair weight $\mathrm{pw}(m)=(m_0+m_1,m_2+m_3,m_4+m_5)\bmod6$, $L$ maps weight $w$ to weight $(4,4,4)-w$, and
-each of its $19$ non-zero row blocks has rank one.
-\item $Q=Q_0+\gamma_0Q_1+\gamma_1Q_2+\gamma_2Q_3$ with rational $Q_i$ independent of $\gamma$.
-\item Let $\pi:\C^{\mathcal B}\to\operatorname{coker}L$ and $q_j=\pi\circ Q_{j+1}|_{\ker L}$. Then for $v\in\ker L$
+\item $L$ has rational entries independent of $\gamma$, and $\operatorname{rank}L=\ell(n,d)$;
+\item $Q=Q_0+\sum_j\gamma_jQ_{j+1}$ with rational $Q_i$ independent of $\gamma$;
+\item if $\pi:\C^{\mathcal B}\to\operatorname{coker}L$ and $q_j=\pi\circ Q_{j+1}|_{\ker L}$, then for $v\in\ker L$
 \[
-\pi(Q(v))=\sum_{j=0}^2(\gamma_j+1)\,q_j(v)=\sum_{j=0}^{2}(c_j^6+1)\,q_j(v).
+\pi(Q(v))=\sum_{j}(c_j^d+1)\,q_j(v).
 \]
 \end{enumerate}
-Consequently $C_2(\lambda)=\{v\in\ker L:\sum_j\delta_jq_j(v)=0\}$, $\delta_j=c_j^6+1$, depends only on
-$[\delta_0:\delta_1:\delta_2]\in\PP^2$.
+Consequently $C_2(\lambda)=\{v\in\ker L:\sum_j\delta_jq_j(v)=0\}$, $\delta_j=c_j^d+1$, depends only on
+$[\delta]\in\PP^{n/2}$.
 \end{proposition}
 
 \begin{proof}
-(1) and (2) are an exact computation over $\Q$ (\texttt{gamma\_system.py}): only the exponents $0$ and $e_j$ of
-$\gamma$ occur. For (3): at $\gamma=(-1,-1,-1)$ the class is a plane, $V_\lambda$ is smooth at $F_0$ with tangent space
-$\ker L$ (codimension $19=r$), so by Lemma~\ref{lem:cone} applied to arcs through every tangent vector,
-$\pi(Q_0-Q_1-Q_2-Q_3)$ vanishes on $\ker L$. (This is also checked directly by the script.) Subtracting gives (3).
+(1), (2): exact computation over $\Q$ (\texttt{fake\_system.py}); only the exponents $0$ and $e_j$ of $\gamma$ occur. (3): at
+$\gamma=(-1,\dots,-1)$ the class is a linear cycle, $V_\lambda$ is smooth at $F_0$ with tangent space $\ker L$, so by
+Lemma~\ref{lem:cone} applied to arcs through every tangent vector $\pi(Q_0-\sum_jQ_{j+1})$ vanishes on $\ker L$ (this is also
+checked by the scripts). Subtracting gives (3).
 \end{proof}
 
 \subsection{The certificate}
 
 \begin{theorem}\label{thm:cert}
-There is an explicit $13$-dimensional subspace $E\subset\ker L$, spanned by integer vectors, such that
-$E\cap C_2(\delta)=\{0\}$ for every $\delta\in\PP^2(\C)$. For $\delta=(1,0,0)$ there is an explicit $18$-dimensional
-integral subspace $E'\subset\ker L$ with $E'\cap C_2(\delta)=\{0\}$.
+For $(n,d,e)=(4,4,2),(4,6,13),(6,4,8)$ there is an explicit $e$-dimensional subspace $E\subset\ker L$, spanned by integer
+vectors, with $E\cap C_2(\delta)=\{0\}$ for every $\delta\in\PP^{n/2}(\C)$. For $(n,d)=(4,6)$ and $\delta=(1,0,0)$ there is
+such a subspace with $e=18$.
 \end{theorem}
 
 \begin{proof}
-$\ker L$ has the explicit integral basis of $407$ vectors coming from the rank-one blocks of $L$; $E$ is spanned by
-$13$ pseudo-random integral combinations (fixed seed) of these. By Proposition~\ref{prop:delta}(1), $\im L$ is the sum
-over the $19$ non-zero row blocks of the line spanned by one column $\ell^{(w)}$, so the condition
-$\pi(\sum_j\delta_jQ_{j+1}(y))=0$ for $y\in E$ is the vanishing of the $2\times2$ minors
-$\ell^{(w)}_{p}\,(\cdot)_{k}-\ell^{(w)}_{k}\,(\cdot)_{p}$ inside every row block, and of all coordinates in the zero blocks.
-These are bihomogeneous of bidegree $(1,2)$ in $(\delta,y)$, with integer coefficients after multiplying by $6$.
-Let $\mathcal Z\subset\PP^2\times\PP(E)$ be the scheme they define over $\Z[1/N]$ for a suitable $N$.
-
-Over $\F_{32003}$ we computed, in each of the charts $\delta=(1,r,s)$, $(0,1,s)$, $(0,0,1)$, the saturation of the
-ideal with respect to $(y_1,\dots,y_{13})$ followed by elimination of $y$ (\textsc{Singular}, \texttt{elim.lib}). In all
-three charts the result is the unit ideal, so $\mathcal Z_{\overline{\F}_{32003}}=\emptyset$. As a control, if one
-basis vector of $E$ is replaced by a direction tangent to the join family $f_0(x_0,x_1)+f_1(x_2,x_3)+f_2(x_4,x_5)$ (along
-which every class \eqref{eq:fake} stays Hodge), the same pipeline returns the zero ideal.
-
-Suppose $\mathcal Z_{\C}\ne\emptyset$. Then $\mathcal Z$ has a $\overline\Q$-point, which extends, by properness of
-$\PP^2\times\PP(E)$ over $\Z[1/N]$, to a point over the ring of integers of a number field localised at a prime above
-$32003$; its reduction is a point of $\mathcal Z_{\overline\F_{32003}}$, a contradiction. (We use that $E$ still has rank
-$13$ modulo $32003$ and that the reductions of $L$ and of its row blocks keep their ranks, which the script checks.)
-For $\delta=(1,0,0)$, the ideal of the $13\to18$-dimensional slice has Krull dimension $0$ over $\F_{32003}$, and the same
-lifting argument applies.
+We compute an integral basis of $\ker L$ and of the left kernel $Y$ of $L$ (so $\pi$ is $v\mapsto Yv$) exactly over $\Q$,
+and take $E$ spanned by small integral combinations of kernel vectors (fixed seed). Writing $y$ for coordinates on $E$, the
+condition $\sum_j\delta_jYQ_{j+1}(y)=0$ is a system of bihomogeneous forms of bidegree $(1,2)$ in $(\delta,y)$ with
+rational coefficients, defining $\mathcal Z\subset\PP^{n/2}\times\PP(E)$. In each standard affine chart
+$\delta=(0,\dots,0,1,s_{k+1},\dots,s_{n/2})$ we saturate with respect to $(y)$ and eliminate $y$ (\textsc{Singular},
+\texttt{elim.lib}); in all charts the result is the unit ideal, so $\mathcal Z=\emptyset$. For $(4,4)$ this is done over $\Q$.
+For $(4,6)$ and $(6,4)$ it is done over $\F_{32003}$; the ranks of $L$, of the kernel bases and of $E$ are unchanged modulo
+$32003$, so the reduction of $\mathcal Z$ is the fibre over $32003$ of the closure of $\mathcal Z$ in
+$\PP^{n/2}\times\PP(E)$ over $\Z_{(32003)}$, and a $\overline\Q$-point of $\mathcal Z$ would reduce to a point of
+$\mathcal Z_{\overline\F_{32003}}=\emptyset$ by properness. As a control, replacing one vector of $E$ by a direction tangent to
+the join family $\sum_jf_j(x_{2j},x_{2j+1})$, along which every class \eqref{eq:fake} remains Hodge, the same pipeline returns
+the zero ideal. For $\delta=(1,0,0)$ the ideal on an $18$-dimensional slice has Krull dimension $0$.
 \end{proof}
 
 \subsection{Proof of Theorem~\ref{thmB}}
-Let $\Sigma$ be a component of $(V_\lambda,F_0)$, viewed in the slice $\C^M$. By Lemmas~\ref{lem:cone}, \ref{lem:slice} and
-Theorem~\ref{thm:cert},
-\[
-\dim\Sigma\le\dim C_2(\lambda)\le407-13,\qquad\text{so}\qquad\codim_{\C^M}\Sigma\ge19+13=32 .
-\]
-If exactly one $\delta_j\ne0$, then after permuting the three coordinate pairs $\delta=(1,0,0)$ and
-$\codim\Sigma\ge19+18=37$. Codimension in the slice equals codimension in $S_6$. \qed
+Let $\Sigma$ be a component of $(V_\lambda,F_0)$ in the slice $\C^M$. By Lemmas~\ref{lem:cone}, \ref{lem:slice} and
+Theorem~\ref{thm:cert}, $\dim\Sigma\le\dim C_2(\lambda)\le\dim\ker L-e$, so $\codim\Sigma\ge\operatorname{rank}L+e=\ell(n,d)+e$.
+For $(4,6)$ with one fake factor, after permuting the coordinate pairs $\delta=(1,0,0)$ and $\codim\Sigma\ge19+18=37$. \qed
 
-\begin{remark}
-For particular fake classes with three fake factors ($c_j=i u$, $u=(1+4\sqrt{-3})/7$) a slice of dimension $20$ is still
-transversal, giving codimension $\ge39$; we have not determined the exact reduced codimension of any fake Hodge locus.
+\begin{remark}\label{rem:84}
+For particular fake classes on the sextic fourfold with three fake factors a slice of dimension $20$ is still transversal
+(codimension $\ge39$). We have not determined the exact reduced codimension of any fake Hodge locus. For quartic eightfolds
+$(n,d)=(8,4)$ one has $\ell=45$, $c_2=61$, so a $16$-dimensional slice over $\PP^4$ would be needed; the period system has $615$ deformation parameters and we have not run this case.
 \end{remark}
 
 \section{Proof of Theorem~\ref{thmA}}\label{sec:proofA}
 
-Let $\Sigma$ be a component of $(V_\lambda,F_0)$ with $\lambda_{\rm prim}\ne0$, so $P_\lambda\ne0$. By
-Proposition~\ref{prop:gap}, either $r(\lambda)\ge32$, and then $\codim\Sigma\ge r(\lambda)\ge32$; or $r(\lambda)=19$. In the
-latter case \cite[Lemma~4.1]{DFV}, which is stated for $d\ge2+6/n$ and so covers $(n,d)=(4,6)$, puts $P_\lambda$ in the
-form \eqref{eq:fake} with $c_j\in\C^\times$. If all $c_j^6=-1$, $P_\lambda$ is a non-zero multiple of the polynomial of the
-plane $\{x_{2j}=c_jx_{2j+1}\}$, so $\lambda_{\rm prim}$ is a rational multiple of the primitive plane class, $V_\lambda$
-coincides near $F_0$ with the smooth locus of sextics containing a deformation of the plane, of codimension $19$, and
-$\Sigma$ is that locus. Otherwise $\lambda$ is a fake linear cycle and Theorem~\ref{thmB} gives $\codim\Sigma\ge32$.
-That $32$ is attained is Proposition~\ref{prop:list} below. \qed
+Let $\Sigma$ be a component of $(V_\lambda,F_0)$, $\lambda_{\rm prim}\ne0$. If $r(\lambda)\ne\ell(n,d)$, then
+$\codim\Sigma\ge r(\lambda)\ge c_2(n,d)$ by Proposition~\ref{prop:gap}. If $r(\lambda)=\ell(n,d)$, then \cite[Lemma~4.1]{DFV}
+puts $P_\lambda$ in the form \eqref{eq:fake}. If all $c_j^d=-1$, $P_\lambda$ is a non-zero multiple of the polynomial of the linear
+space $P=\{x_{2j}=c_jx_{2j+1}\}$, so $\lambda_{\rm prim}$ is a rational multiple of $[P]_{\rm prim}$, $V_\lambda=V_{[P]}$ is near
+$F_0$ the smooth locus of hypersurfaces containing a deformation of $P$, and $\Sigma$ is that locus. Otherwise $\lambda$ is a
+fake linear cycle and Theorem~\ref{thmB} gives $\codim\Sigma\ge\ell+e\ge c_2$.
+
+\emph{Attainment.} Let $Z_0=\{x_0-\eta x_1=\dots=x_{n-2}-\eta x_{n-1}=(x_n-\eta x_{n+1})(x_n-\eta'x_{n+1})=0\}\subset X_0$
+with $\eta^d=\eta'^d=-1$, $\eta\ne\eta'$, a degenerate quadric (two linear spaces meeting in codimension one), and write
+$F_0=\sum A_iB_i$ with $A$ the equations of $Z_0$. The locus $N$ of $F=\sum A_i'B_i'$ (hypersurfaces containing a complete
+intersection of type $(1,\dots,1,2)$) is irreducible, contains $F_0$, and lies in $V_{\lambda}$ for $\lambda=[Z_0]$, whose primitive
+part is not a multiple of a linear class. The image $V=(A,B)_d+J^{F_0}_d$ of the differential of $(A',B')\mapsto\sum A_i'B_i'$
+at $(A,B)$ has codimension $8$, $32$, $26$ in $S_d$ (computed modulo $10009$, \texttt{quadric\_locus.py}; the rank can only
+drop modulo $p$), so $\codim N\le c_2(n,d)$. The component of $V_\lambda$ containing $N$ has codimension $\ge c_2$ by the first
+part, hence equals $N$ near $F_0$ and has codimension exactly $c_2(n,d)$. \qed
 
 \begin{corollary}
-Near the Fermat point the Hodge locus of sextic fourfolds has no component of codimension $20,\dots,31$. The components
-of codimension $<32$ through $X_0$ are exactly the $3240$ loci of sextics containing a deformation of one of the
-$15\cdot6^3=3240$ planes of $X_0$.
+Near the Fermat point the components of codimension $<c_2(n,d)$ are exactly the loci of hypersurfaces containing a
+deformation of one of the linear subspaces of $X_0$; for the sextic fourfold these are $15\cdot6^3=3240$ components of
+codimension $19$, and the next codimension is $32$.
 \end{corollary}
 
-\section{Components of codimension 32 to 38}\label{sec:list}
+\section{Smooth components of small codimension on the Fermat sextic fourfold}\label{sec:list}
 
-For a configuration $Z$ of planes of $X_0$ let $\lambda_Z$ be the sum of the plane classes, $P_{\lambda_Z}$ the sum of
-the plane polynomials (with the normalisation of \cite{Vil-CI}: the sign of the pairing permutation and a factor $6\eta$
-for each linear factor $x_i-\eta x_j$), and let $N_Z$ be a locus of sextics containing a deformation of $Z$ (or of a
-surface degenerating to $Z$).
+For the sextic fourfold we also record the components coming from configurations of planes on $X_0$ up to codimension $38$.
+For a configuration $Z$ let $\lambda_Z$ be the sum of the plane classes, with $P_{\lambda_Z}$ the sum of the plane polynomials
+in the normalisation of \cite{Vil-CI} (the sign of the pairing permutation and a factor $6\eta$ for each linear factor
+$x_i-\eta x_j$), and $N_Z$ the locus of sextics containing a deformation of $Z$ (or of a surface degenerating to $Z$).
 
 \begin{proposition}\label{prop:list}
-The following loci are smooth components of the Hodge locus through $X_0$, of the indicated codimension:
+The following loci are smooth components of the Hodge locus through the Fermat sextic fourfold:
 \begin{center}
 \begin{tabular}{lll}
 \toprule
 codim & sextics containing & configuration on $X_0$\\
 \midrule
 $19$ & a plane & a plane\\
-$32$ & a quadric surface (complete intersection of type $(1,1,2)$) & two planes meeting in a line\\
-$37$ & a cubic surface in a $\PP^3$ (type $(1,1,3)$) & three planes through a line\\
+$32$ & a quadric surface & two planes meeting in a line\\
+$37$ & a cubic surface in a $\PP^3$ & three planes through a line\\
 $38$ & two planes meeting in a point & the same\\
 $38$ & two disjoint planes & the same\\
 \bottomrule
@@ -390,30 +346,23 @@ $38$ & two disjoint planes & the same\\
 \end{proposition}
 
 \begin{proof}
-Let $r_p$ be the rank of $G\mapsto GP_{\lambda_Z}$ modulo $p=10009$ ($p\equiv1\bmod12$, so the needed roots of unity
-exist), and let $V$ be the image of the differential of the natural parametrisation of $N_Z$: $V=(A,B)_6+J_6$ for a complete
-intersection $\{A_1=A_2=A_3=0\}$ with $F_0=\sum A_iB_i$, and $V=I_6+J_6$ with $I=(h,a_ib_j)$ or $I=I_1I_2$ for two planes
-meeting in a point or disjoint. Then
-\[
-\dim V\le\dim N_Z\le\dim V_{\lambda_Z}\le\dim T_{F_0}V_{\lambda_Z}\le462-r_p,
-\]
-using $\operatorname{rank}_p\le\operatorname{rank}_0$ twice. The computation (\texttt{certify\_components.py}) gives
-$(r_p,\dim_pV)=(19,443),(32,430),(37,425),(38,424),(38,424)$; in each case $\dim V=462-r_p$, so all inequalities are
-equalities: $V_{\lambda_Z}$ is smooth at $F_0$ and coincides with $N_Z$.
+Let $r_p$ be the rank of $G\mapsto GP_{\lambda_Z}$ modulo $p=10009$ and $V$ the image of the differential of the natural
+parametrisation of $N_Z$: $V=(A,B)_6+J_6$ for complete intersections, $V=I_6+J_6$ with $I=(h,a_ib_j)$ or $I_1I_2$ for two planes
+meeting in a point or disjoint. Then $\dim V\le\dim N_Z\le\dim V_{\lambda_Z}\le\dim T_{F_0}V_{\lambda_Z}\le462-r_p$. The computation
+(\texttt{certify\_components.py}) gives $(r_p,\dim V)=(19,443),(32,430),(37,425),(38,424),(38,424)$, so all inequalities are
+equalities.
 \end{proof}
 
-For complete intersections this smoothness is a case of Kloosterman's results on Hodge loci of complete intersection cycles
-\cite{Kl-CI}; for sums of linear subspaces see \cite{Kl-lin,Kl-cod1}. By Otwinowska--Saito \cite[Thm.~0.4, Cor.~0.5]{OS}
-the very general member of each locus in the table satisfies the Hodge conjecture: its Hodge classes are spanned by $h^2$ and
-the components of the surface. The locus of two planes meeting in a line has codimension $35$ and lies in the quadric locus;
-classes $[P_1]+s[P_2]$ with $s\ne1$ for such a pair also have $r=32$ or $33$ but are obstructed at second order. A census
-of all classes $[P_1]+s[P_2]$, $s\in\{1,-1,2\}$, over the $3240$ planes of $X_0$ gives $r\in\{32,33,38\}$ only.
+For complete intersections smoothness is a case of Kloosterman's results \cite{Kl-CI}; for sums of linear subspaces see
+\cite{Kl-lin,Kl-cod1}. By Otwinowska--Saito \cite[Thm.~0.4, Cor.~0.5]{OS} the very general member of each locus in the table
+satisfies the Hodge conjecture. A census of all classes $[P_1]+s[P_2]$, $s\in\{1,-1,2\}$, over the $3240$ planes of $X_0$ gives
+$r\in\{32,33,38\}$ only.
 
 \section*{Acknowledgements and use of AI tools}
 The computations, the literature search and a first draft of the arguments were produced with the AI assistant Claude
 Opus 5.5 (Anthropic) working under the author's direction. Every finite statement is backed by the scripts cited above.
-The proofs were checked by a separate, independent run of the assistant acting as a strict referee with its own code
-(Proposition~\ref{prop:gap} was re-enumerated independently). The author takes full responsibility for the content.
+The proofs were checked by a separate, independent run of the assistant acting as a strict referee with its own code. The
+author takes full responsibility for the content.
 
 \begin{thebibliography}{99}
 \bibitem{CDK} E.~Cattani, P.~Deligne, A.~Kaplan, \emph{On the locus of Hodge classes}, J.\ Amer.\ Math.\ Soc.\
@@ -421,7 +370,8 @@ The proofs were checked by a separate, independent run of the assistant acting a
 \bibitem{DFV} J.~Duque Franco, R.~Villaflor Loyola, \emph{On fake linear cycles inside Fermat varieties}, Algebra Number
 Theory \textbf{17} (2023), no.~10, arXiv:2112.14818.
 \bibitem{DFV-join} J.~Duque Franco, R.~Villaflor Loyola, \emph{Periods of join algebraic cycles}, arXiv:2312.17222.
-\bibitem{Kl-CI} R.~Kloosterman, \emph{Variational Hodge conjecture for complete intersections on hypersurfaces in projective space}, Rend.\ Sem.\ Mat.\ Univ.\ Padova, doi:10.4171/RSMUP/110, arXiv:2104.14845.
+\bibitem{Kl-CI} R.~Kloosterman, \emph{Variational Hodge conjecture for complete intersections on hypersurfaces in projective
+space}, Rend.\ Sem.\ Mat.\ Univ.\ Padova, doi:10.4171/RSMUP/110, arXiv:2104.14845.
 \bibitem{Kl-lin} R.~Kloosterman, \emph{On a conjecture on Hodge loci of linear combinations of linear subvarieties},
 arXiv:2312.12363.
 \bibitem{Kl-cod1} R.~Kloosterman, \emph{Hodge loci associated with linear subspaces intersecting in codimension one},
@@ -430,13 +380,15 @@ arXiv:2401.10775.
 Math.\ \textbf{9} (2005).
 \bibitem{Mov-GM} H.~Movasati, \emph{Gauss--Manin connection in disguise: Noether--Lefschetz and Hodge loci}, Asian J.\
 Math.\ \textbf{21} (2017), arXiv:1411.1766.
-\bibitem{Mov-book} H.~Movasati, \emph{A Course in Hodge Theory: With Emphasis on Multiple Integrals}, Somerville, MA:
-International Press, 2021.
-\bibitem{OS} A.~Otwinowska, M.~Saito, \emph{Monodromy of a family of hypersurfaces containing a given subvariety}, Ann.\ Sci.\ \'Ec.\ Norm.\ Sup\'er.\ \textbf{38} (2005), arXiv:math/0404469.
+\bibitem{Mov-book} H.~Movasati, \emph{A Course in Hodge Theory: With Emphasis on Multiple Integrals}, International Press,
+2021.
+\bibitem{OS} A.~Otwinowska, M.~Saito, \emph{Monodromy of a family of hypersurfaces containing a given subvariety}, Ann.\
+Sci.\ \'Ec.\ Norm.\ Sup\'er.\ \textbf{38} (2005), arXiv:math/0404469.
 \bibitem{Ot} A.~Otwinowska, \emph{Composantes de dimension maximale d'un analogue du lieu de Noether--Lefschetz},
 Compositio Math.\ \textbf{131} (2002).
 \bibitem{Vil} R.~Villaflor Loyola, \emph{Small codimension components of the Hodge locus containing the Fermat variety},
 Commun.\ Contemp.\ Math.\ (2022), arXiv:2001.01019.
-\bibitem{Vil-CI} R.~Villaflor Loyola, \emph{Periods of complete intersection algebraic cycles}, Manuscripta Math.\ (2022), arXiv:1812.03964.
+\bibitem{Vil-CI} R.~Villaflor Loyola, \emph{Periods of complete intersection algebraic cycles}, Manuscripta Math.\ (2022),
+arXiv:1812.03964.
 \end{thebibliography}
 \end{document}
