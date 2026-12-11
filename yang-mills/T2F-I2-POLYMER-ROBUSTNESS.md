@@ -76,3 +76,63 @@ Balaban-type endpoints are not globally bounded perturbations: the effective act
 - PHYS-9: standard cluster expansion, complete modulo constants.
 - R-I2(a): proved modulo Misumi's lemmas (used as stated) and re-check points A–C. Key observation: Misumi's estimates use only sup-bounds of the non-Gaussian factors (derivatives fall on the Gaussian density, his Eq. (81)), so bounded RG polymers can be added as extra factors; no analyticity of the polymers is needed.
 - R-I2(b): open.
+
+## 7. R-I2(b): reduction of the Sussman endpoint interface (2026-12-11, PHYS-11…PHYS-13)
+
+Source read: Sussman YM4_1400.tex (public repo ethanwsussman/Yang--Mills-LLM-experiment, lines ~2307–2345, 4196–4255,
+61905–61935, 72819–72870). What the endpoint provides (as stated there, to be re-read by the reviewer):
+* (S1) the density at level k is a sum over labels (nested regions with marks) of **non-negative measures**;
+* (S2) in the weighted label sum every large-field component C of Z_k keeps a factor `exp[-c p_0(g_k) - kappa_1 |C|_k]`,
+  `p_0(g) = A_0 (log g^{-2})^{p_0}`, `kappa_1` above the animal entropy; the large-field operations include all
+  Jacobians, gauge factors and the Wilson weight actually available, and the per-cell normalisation cost
+  `exp[C(1 + log x_j)]` (lines 4239) is dominated by `p_0` because `p_0 > 1`;
+* (S3) on the small-field region the density is `chi · exp(-x_k A - sum_X K_X)` with analytic polymer bounds
+  `|K_X| <= g^{kappa_0} e^{-kappa d(X)}` on the support of the tests `chi` (product of local small-field indicators);
+* (S4) terms on non-wrapping domains are values of a single family on Z^4 (so open base rectangles make sense).
+
+**PHYS-11 (reduction).** Assume (S1)–(S4) at the top level (coupling g, top lattice `Z_M^2 x (Z/N_*)^2`, twist). Then the
+endpoint measure on an open base rectangle can be written as
+
+    mu = sum_{D} prod_{C in D} m_C  ×  [ e^{-beta S_0^tw - sum_X K~_X} prod dU ] restricted to Lambda \ D,
+
+where D runs over families of disjoint connected "large" sets, each `m_C` is a non-negative measure on the links of C
+(including all plaquettes touching C, so it sees the outer links only as boundary data, with sup over them) of total mass
+`<= exp(-c' p_0(g) |C|)`, and `K~_X = K_X · 1{small field on X}` is globally bounded, `sup |K~_X| <= g^{kappa_0} e^{-kappa d(X)}`.
+*Proof.* On the small-field support `chi e^{-K} = chi e^{-K~}`. Expand `chi = prod_cubes (1 - chi^c)`: each failing cube
+carries the Wilson weight of its failed plaquette, `e^{-x A} <= e^{-c p_0(g)^2}` (Sussman line 61905: thresholds
+`eps_k = g_k p_0(g_k)`), so after splitting off half of the Wilson weight on such cubes the failing cubes are large sets of
+type (S2) with mass `<= e^{-c p_0^2/2}`. Merge them with the Sussman components into connected families D; masses multiply
+(non-negativity, Tonelli, S1). Plaquettes touching D are assigned to D. QED (bookkeeping; constants to be re-checked).
+
+Consequently the clustering of mu follows from:
+* **Lemma H (Misumi on domains with holes).** Proposition R-I2(a) holds on `(R \ D) x T^2_N` for every open base rectangle R
+  and every finite family of holes D, with constants uniform in R and D, and `|log Z(R \ D) - log Z(R) + f |D|| <= C |∂D|`
+  for normalised Haar measure (f = free energy per site, |f| <= C log beta).
+* Outer gas: activities `exp(-c' p_0(g)|C| + C (1 + log beta)|C|)`; since `p_0 = A_0 (log g^{-2})^{p_0}` with `p_0 > 1` this is
+  `<= e^{-kappa'' |C|}` with `kappa''` → ∞ as g → 0, so Kotecky–Preiss converges and the outer gas clusters at rate `→ ∞`.
+  Two-layer cluster expansion (inner Misumi expansion at rate `mu_*`, outer gas) gives Theorem 1 for mu at rate `mu_*`.
+
+Lemma H reduces to Misumi's lemmas on general base domains. Two of the three geometric inputs are proved here:
+
+**PHYS-12 (sign summation on planar domains).** For any finite planar base domain G (subcomplex of Z^2, holes allowed), the
+coboundary `C^1(G; Z_2) → C^2(G; Z_2)` is onto, so PHYS-7 (exact centre-sign summation) holds on G. *Proof.* H^2(G; Z_2) = 0
+for a finite 2-complex embedded in the plane (it has no closed 2-cycles: a non-zero 2-chain has boundary on its outer
+boundary), hence δ is onto; fibres are cosets of ker δ, so all have the same size. QED.
+
+**PHYS-13 (uniform Gaussian gap on arbitrary base domains).** Let G be any finite base subcomplex and consider the twisted
+lattice Hodge Laplacian (or Misumi's gauge-fixed free form, if it is the Hodge form d_0 d_0^* + d_1^* d_1) on
+`G × T^2_N` with adjoint twisted coefficients. Then its lowest eigenvalue is `>= 4 sin^2(pi/(2N)) = s_N`, uniformly in G, and the
+covariance satisfies `|C_uv| <= c e^{-kappa d_G(u,v)}` for `kappa` with `6 (e^kappa - 1) < s_N` (Combes–Thomas), uniformly in G.
+*Proof.* The cochain complex of the product cell complex is the tensor product of the base complex of G (untwisted) and the
+fibre complex of T^2_N with twisted adjoint coefficients; the Hodge Laplacian of a tensor product is `Δ_G ⊗ 1 + 1 ⊗ Δ_F` on each
+bidegree. `Δ_G >= 0`, and `Δ_F >= s_N` on every degree because the twisted fibre complex has no cohomology and its Laplacian is
+diagonal in compact momenta, each colour having a non-zero momentum (Misumi Eq. (7)): the smallest eigenvalue is
+`4 sin^2(pi/(2N))`. Combes–Thomas: conjugating by `e^{kappa d_G}` perturbs the base part by an operator of norm
+`<= 6 (e^kappa - 1)` (each base cell has at most 6 neighbouring cells in the cochain Laplacians), which is smaller than the gap. QED. (Misumi's sharper rate
+condition (63) is for rectangles; any positive uniform rate suffices for PHYS-5.)
+
+Remaining for Lemma H: (H3) Lemma 1 global bounds and Lemma 2 decomposition are local per base site/edge (fine on any G);
+(H4) the forest/Mayer combinatorics (Lemmas 5–8) on subgraphs of Z^2 (animal counts only get smaller); (H5) the free-energy
+bound with holes: follows from the same expansion, `log Z = sum_{X ⊂ G} phi(X)` with `phi` translation-covariant away from
+∂G. Status: R-I2(b) = PHYS-11 + Lemma H; Lemma H = PHYS-12 + PHYS-13 (proved) + H3–H5 (standard, to be written out);
+plus the structural facts (S1)–(S4) to be confirmed against Sussman's statements at the stopping level with twist (I1 audit).

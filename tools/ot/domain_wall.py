@@ -38,7 +38,15 @@ else:
     sweeps = int(rest[0]); W = int(os.environ.get('W', M_ // 2)); inside = X[0] < W
 for mu in range(4): U[mu][inside] = A[mu][inside]
 S0 = action(U); out = []
+def crossings(prof):
+    f = prof / eA - 0.5; xs = []
+    for i in range(len(f)):
+        j = (i + 1) % len(f)
+        if f[i] * f[j] < 0: xs.append(i + f[i] / (f[i] - f[j]))
+    return xs
 for t in range(sweeps + 1):
+    if os.environ.get('TRACK'):
+        print("track", t, f"{action(U):.6f}", " ".join(f"{x:.4f}" for x in crossings(site_torus_energy(U).mean(axis=1))), flush=True)
     if t % int(os.environ.get('EVERY', max(1, sweeps // 40))) == 0 or t < 5 or t == sweeps:
         e = site_torus_energy(U); area = int((e > eA / 2).sum())
         prof = (e > eA / 2).sum(axis=1) if MODE == 'wall' else None

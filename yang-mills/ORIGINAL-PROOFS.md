@@ -15405,3 +15405,24 @@ at S = 48 e_A for 300 sweeps): walls move inwards (~0.1–0.15 site/sweep at N =
 
 **RDH-6c (open).** Lattice version: the O(a²) violation of the virial/translation identity for the Wilson action is smaller
 than the pressure, i.e. the PN barrier of the abelian/twist-eater wall is < π²/(2N²) per unit length.
+
+---
+
+## PHYS-11, PHYS-12, PHYS-13: the Sussman-endpoint / Misumi interface R-I2(b) (thread: YM optimal transport → T2F)
+
+Status: PHYS-12, PHYS-13 complete proofs; PHYS-11 bookkeeping reduction (constants to be re-checked); PROOF REVIEW OPEN.
+Full text: yang-mills/T2F-I2-POLYMER-ROBUSTNESS.md §7; plan: yang-mills/T2F-PAPER-PLAN.md.
+- PHYS-11: under the structural properties (S1)–(S4) of Sussman's endpoint (non-negative label measures; every large-field
+  component keeps exp[-c p_0(g) - kappa_1|C|], p_0 = A_0 (log g^{-2})^{p_0}, p_0 > 1; analytic polymer bounds on the
+  small-field support; non-wrapping consistency), the endpoint on an open base rectangle is a gas of disjoint large sets with
+  masses <= exp(-c' p_0 |C|) times the measure e^{-beta S_0^tw - sum K~_X} on the complement with globally bounded
+  K~_X = K_X 1{small}. Hence R-I2(b) <= Lemma H (Misumi/R-I2(a) uniformly on base domains with holes + free-energy bound with
+  holes) + Kotecky–Preiss for the outer gas (activity exp(-c' p_0 + C log beta) per cell → 0).
+- PHYS-12: for any finite planar base subcomplex G, δ: C^1(G;Z_2) → C^2(G;Z_2) is onto (H^2 = 0), so the exact centre-sign
+  summation (PHYS-7) holds on domains with holes.
+- PHYS-13: the twisted Hodge Laplacian on G × T^2_N has spectrum >= 4 sin^2(pi/(2N)) uniformly in G (Künneth: Δ_G ⊗ 1 + 1 ⊗ Δ_F,
+  twisted fibre complex acyclic with gap s_N); Combes–Thomas gives |C_uv| <= c e^{-kappa d_G(u,v)} for 6(e^kappa - 1) < s_N,
+  uniformly in G. Caveat: assumes Misumi's gauge-fixed free form is the Hodge form; check against his Eq. (44)/(56).
+
+RDH-6c numerics (same thread, OT-LIPSCHITZ-TRANSPORT.md §12): wall speed ≈ 5/N² ∝ pressure for N = 5, 7, 9, no stick–slip;
+PN barrier ≪ pressure. RDH chain is not needed for the main T2F line.
