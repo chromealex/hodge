@@ -95,14 +95,16 @@ endpoint measure on an open base rectangle can be written as
 
     mu = sum_{D} prod_{C in D} m_C  ×  [ e^{-beta S_0^tw - sum_X K~_X} prod dU ] restricted to Lambda \ D,
 
-where D runs over families of disjoint connected "large" sets, each `m_C` is a non-negative measure on the links of C
+where D runs over families of disjoint connected "large" sets, each `m_C` is a (signed, for the failed-cube terms coming from
+`chi = prod(1 - chi^c)`; non-negative for Sussman's components) measure on the links of C
 (including all plaquettes touching C, so it sees the outer links only as boundary data, with sup over them) of total mass
 `<= exp(-c' p_0(g) |C|)`, and `K~_X = K_X · 1{small field on X}` is globally bounded, `sup |K~_X| <= g^{kappa_0} e^{-kappa d(X)}`.
 *Proof.* On the small-field support `chi e^{-K} = chi e^{-K~}`. Expand `chi = prod_cubes (1 - chi^c)`: each failing cube
 carries the Wilson weight of its failed plaquette, `e^{-x A} <= e^{-c p_0(g)^2}` (Sussman line 61905: thresholds
 `eps_k = g_k p_0(g_k)`), so after splitting off half of the Wilson weight on such cubes the failing cubes are large sets of
-type (S2) with mass `<= e^{-c p_0^2/2}`. Merge them with the Sussman components into connected families D; masses multiply
-(non-negativity, Tonelli, S1). Plaquettes touching D are assigned to D. QED (bookkeeping; constants to be re-checked).
+type (S2) with mass `<= e^{-c p_0^2/2}`. Merge them with the Sussman components into connected families D; total-variation masses multiply
+(Tonelli on |m_C|; S1). Signs are harmless: Kotecky–Preiss and Misumi's estimates use only sup/total-variation bounds
+(reviewer remark, 2026-12-11). Plaquettes touching D are assigned to D. QED (bookkeeping; constants to be re-checked).
 
 Consequently the clustering of mu follows from:
 * **Lemma H (Misumi on domains with holes).** Proposition R-I2(a) holds on `(R \ D) x T^2_N` for every open base rectangle R
