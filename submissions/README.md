@@ -10,7 +10,7 @@
 |---|--------|--------|-------|------|---------------------|
 | 1 | ψ=5/3: цикл + Galois-структура + L-функция и Делинь (paper5, усилена) | ~~The Ramanujan Journal~~ (desk reject) → **Research in Number Theory** (Springer) | `rnt-guillera/` | 12 | **ПОДАНО 2026-12-11 06:48 UTC, RNTB-S-26-00916** (EM rntb, редактор Sutherland) |
 | 2 | CM в неподвижной точке, AESZ 258 (paper6) | Journal of Number Theory (Elsevier) | `jnt-cm/` | 10 | подано ~11:48 UTC |
-| 3 | x^3+y^q=2^n для всех q>=5 (Beal) | Acta Arithmetica (IMPAN) | `acta-beal/` | 8 | ЖДЁТ q=11, не подавать |
+| 3 | x^3+y^q=2^n для всех q>=5 (Beal) | **Monatshefte für Mathematik** (Springer, EM mofm) | `monatsh-beal/` | 11 | **подана 2026-12-11, MOFM-S-26-00873** (редактор запрошен: T. Browning). Acta отменена: их соглашение автора ограничивает ИИ нерисследовательскими задачами |
 | 4 | Dwork + монoмиальные деформации четырёхмерных (paper) | manuscripta mathematica (Springer) | `manuscripta-dwork/` | 15 | подано, MAMA-S-26-00516 |
 | 5 | Шестимерные (paper4) | Experimental Mathematics (Taylor & Francis) | `expmath-sixfolds/` | 15 | подано, ID 266616738 |
 | 6 | K3 с автоморфизмом порядка 3, компонента M_{3,0}: Куга–Сатаке и Кимура (paper7) | **Rendiconti del Circolo Matematico di Palermo** (Springer; выбор пользователя — Comptes Rendus требует аффилиации с университетом/НИИ) | `rcmp-k3/` | 4 | **ПОДАНО 2026-12-11 ~07:02 UTC, RCMP-S-26-01213** (EM rcmp) |
