@@ -9,7 +9,7 @@ B-factors (K-type rank 3,4,5; quartic CM L rank 2 with signatures (2,0),(1,1)) a
 block-stabiliser in the centraliser of c (GAP, up to conjugacy) transitive on each block. Hg = SL(U_sigma) parts .
 torus spanned by the G-orbit of nu_sigma = (p_sigma - q_sigma)/m. Engine: ../hodge_engine.py (exact mod p).
 
-Result (2026-12-11): 1,844 cases, hits only of two kinds:
+Result (2026-12-11): 1,566 cases (after the primitivity filter), hits only of two kinds:
 * [6,2] new classes = Weil classes for an imaginary quadratic K contained in all factor fields, K-signature (3,3);
   in every hit some K-stable factor has odd dimension (E or the B-factor) => Lemma R => split => Markman.
   Configurations: B3 x B3', B3 x CM3, B4K x E x E', B4K x E^2, B5 x E, B4L x E x E', B4L x E^2.
