@@ -68,6 +68,7 @@ In the language of \eqref{eq:gfe} it says that for $q\ge5$ no primitive solution
 
 \begin{remark}
 For $n=1$ the equation $A^3+B^q=2$ asks for the integral points of the curve $x^3+y^q=2$ other than $(1,1)$. This is not a Beal-type case, and we do not settle it: both Frey curves are then congruent to the curves of the trivial solution. For $q=5,7$ our argument treats only the residue disc at infinity.
+For large $q$ the case $n=1$ yields to linear forms in logarithms. Every solution has $x$ odd and $\gcd(B,6)=1$, and $x-\sqrt[3]2=\varepsilon^k\alpha^q$ in $\Z[\sqrt[3]2]$ with $\varepsilon=1+\sqrt[3]2+\sqrt[3]4$ and $|k|\le(q-1)/2$. The kit of Mignotte and Voutier~\cite{MV} for three logarithms, the two-logarithm bounds of Laurent~\cite{Laurent} and Gouillon~\cite{Gouillon}, and a congruence sieve showing $|B|>10^5$ for $q>31$ give the following. \emph{For every prime $q>1.79\cdot10^9$ the equation $x^3+y^q=2$ has no integral solution with $|y|>1$.} Without the sieve the same argument gives $q>8.41\cdot10^9$. All inequalities were checked in interval arithmetic. For $5\le q\le 1.79\cdot10^9$ the case $n=1$ remains open.
 \end{remark}
 
 \subsection*{Strategy for $q=5$}
@@ -446,11 +447,14 @@ All scripts used for the computations are publicly available in the repository \
 \bibitem{DG} H.~Darmon, A.~Granville, \emph{On the equations $z^m=F(x,y)$ and $Ax^p+By^q=Cz^r$}, Bull. London Math. Soc. 27 (1995), 513--543.
 \bibitem{DM} H.~Darmon, L.~Merel, \emph{Winding quotients and some variants of Fermat's Last Theorem}, J. reine angew. Math. 490 (1997), 81--100.
 \bibitem{FK} N.~Freitas, A.~Kraus, \emph{On the symplectic type of isomorphisms of the $p$-torsion of elliptic curves}, Mem. Amer. Math. Soc. 277 (2022), no.~1361; theorem numbers refer to arXiv:1607.01218.
+\bibitem{Gouillon} N.~Gouillon, \emph{Explicit lower bounds for linear forms in two logarithms}, J. Th\'eor. Nombres Bordeaux 18 (2006), 125--146.
 \bibitem{Kenku} M.~A. Kenku, \emph{On the number of $\mathbf{Q}$-isomorphism classes of elliptic curves in each $\mathbf{Q}$-isogeny class}, J. Number Theory 15 (1982), 199--202.
 \bibitem{KL} O.~Kihel, C.~Levesque, \emph{On a few Diophantine equations related to Fermat's Last Theorem}, Canad. Math. Bull. 45 (2002), 247--256.
 \bibitem{Kraus} A.~Kraus, \emph{Sur l'\'equation $a^3+b^3=c^p$}, Experiment. Math. 7 (1998), 1--13.
 \bibitem{KO} A.~Kraus, J.~Oesterl\'e, \emph{Sur une question de B.~Mazur}, Math. Ann. 293 (1992), 259--275.
+\bibitem{Laurent} M.~Laurent, \emph{Linear forms in two logarithms and interpolation determinants II}, Acta Arith. 133 (2008), 325--348.
 \bibitem{Mazur} B.~Mazur, \emph{Rational isogenies of prime degree}, Invent. Math. 44 (1978), 129--162.
+\bibitem{MV} M.~Mignotte, P.~Voutier, \emph{A kit for linear forms in three logarithms}, arXiv:2205.08899.
 \bibitem{Mih} P.~Mih\u{a}ilescu, \emph{Primary cyclotomic units and a proof of Catalan's conjecture}, J. reine angew. Math. 572 (2004), 167--195.
 \bibitem{PVT} A.~Pacetti, L.~Villagra Torcomian, \emph{On the generalized Fermat equation of signature $(5,p,3)$}, arXiv:2512.17845.
 \bibitem{PARI} The PARI~Group, \emph{PARI/GP}, Univ. Bordeaux.
