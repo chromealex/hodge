@@ -3,7 +3,7 @@
 Goal: a characteristic-0 reason for C_{34,p} = 1/2 (all p), i.e. Tan's refined Mazur–Tate conjecture in rank 2.
 
 ## Test 1 (done): cyclotomic constant is one rational number
-cyc.gp: for all 70 ordinary p ≡ 1 mod 4, 29 ≤ p ≤ 400 (p ≠ 61), with c2 from heat-sha-primary-census (B = 16·Néron),
+cyc.gp: for all 33 ordinary p ≡ 1 mod 4, 29 ≤ p ≤ 400 (p ≠ 61; cyc.out), with c2 from heat-sha-primary-census (B = 16·Néron),
     c2(p) ≡ 16 · (1 − 1/α_p)² · Reg_p^{PARI}/p²   (mod p),
 i.e. the exact p-adic BSD formula mod p with #Ш·Tam/tors² = 16/16 = 1 (Ш = 1). Same phenomenon as Chang–Xiao's
 "T²-coefficient ≡ −2d_p". Known numerically in principle (p-adic BSD), but it shows that the cyclotomic direction
