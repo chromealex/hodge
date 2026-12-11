@@ -431,6 +431,54 @@ The class $n\equiv 1$ is the real obstruction: if Mazur's question has a positiv
 For $q=11$ part~(2) says that every prime divisor of $B$ is one of $19,79,97,101,107,127,\dots$; for $q=13$ they are at least $107$.
 \end{remark}
 
+
+\section{All exponents: the residue of $n$ modulo $3$}\label{sec:mod3}
+
+Write $n=3j+r$ with $r\in\{0,1,2\}$ and $w=2^j$. Then $2^n-A^3=Cw^3-A^3$ with $C=2^r$, and a solution of $A^3+B^q=2^n$ is a primitive solution of $Cw^3+(-A)^3=B^q$, of signature $(3,3,q)$.
+For such equations Kraus \cite{Kraus} attached the Frey curve
+\[
+F:\ Y^2=X^3+3C\,uv\,X+C(Cv^3-u^3),\qquad \Delta_F=-432\,C^2\,(u^3+Cv^3)^2 ,
+\]
+here with $u=-A$, $v=w$, so that $\Delta_F=-2^{4+2r}3^3B^{2q}$. In contrast with Section~\ref{sec:uniform}, the trivial solution $1+1=2$ lives only at $j=0$, and for $j\ge1$ the curve $F$ is $2$-adically far from it.
+
+\begin{theorem}\label{thm:mod3}
+Let $q\ge 11$ be prime and let $A,B,n$ be integers with $\gcd(A,B)=1$, $|A|>1$, $|B|>1$ and $A^3+B^q=2^n$.
+\begin{enumerate}
+\item If $3\mid n$, then $n=3$ and $q>10^9$.
+\item $n\not\equiv 2\pmod 3$ unless $n=2$; and if $n=2$ then $A\equiv1\pmod 4$ and $q\equiv\pm1\pmod 8$.
+\item If $n\equiv1\pmod3$ and $n\ge4$, then $A\equiv1\pmod4$, $q\equiv2\pmod3$ and $q\nmid B$.
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}\label{cor:mod3}
+For every prime $q\ge 13$ with $q\equiv1\pmod 3$, a solution as in Theorem~\ref{thm:mod3} has $n=1$, or $n=2$ and $q\equiv1,7\pmod{24}$, or $n=3$ and $q>10^9$. For $q=13$: every solution has $n=1$, i.e.\ is an integral point of $x^3+y^{13}=2$.
+\end{corollary}
+
+\begin{proof}[Proof of Theorem~\ref{thm:mod3}]
+(1) $(2^{n/3})^3+(-A)^3=B^q$. For $3\le q\le10^9$ this has no primitive solution with $|B|>1$ by Chen and Siksek \cite{CS}; for $q\ge17$ Kraus \cite{Kraus} (see \cite[Proposition~2.1]{CS}) shows that $v_2(2^{n/3})=1$.
+
+In (2) and (3) the following hold. $A$ and $B$ are odd. $3\nmid B$: indeed $2^n\equiv 4\cdot8^j$ or $2\cdot 8^j\pmod 9$ lies in $\{\pm2,\pm4\}$, which contains no cube modulo $9$, so $v_3(2^n-A^3)\le1<q$.
+At primes $\ell\ge5$ dividing $B$ the model is minimal with multiplicative reduction ($c_4=-48\cdot3C\,uv$ is prime to $\ell$) and $q\mid v_\ell(\Delta_F)$.
+By Tate's algorithm (a finite computation, since $v_2(\Delta_F)$ and $v_3(\Delta_F)$ are bounded and the reduction type depends only on $(A,w)$ modulo $2^{11}$ and $3^6$) the conductor exponents are $v_3(N_F)=3$ always, and
+$v_2(N_F)=2$ or $4$ for $r=2$, $j\ge1$ and $A\equiv1$ or $3\pmod4$; $v_2(N_F)=3$ or $4$ for $r=2$, $j=0$; $v_2(N_F)=6$ for $r=1$.
+\emph{Irreducibility.} $F$ has potentially good reduction at $3$; inertia at $3$ acts through a finite group of order dividing $24$, prime to $q$, so $\bar\rho_{F,q}|_{I_3}$ is semisimple and has conductor exponent $3$. If $\bar\rho_{F,q}$ were reducible, its semisimplification $\chi_1\oplus\chi_2$ would satisfy $\chi_1\chi_2|_{I_3}=1$, so its conductor exponent at $3$ would be the even number $2c(\chi_1)$. Hence $\bar\rho_{F,q}$ is irreducible for every $q\ge5$, and by level lowering it arises from a newform $f$ of level $2^{v_2(N_F)}\cdot27$.
+\emph{Elimination.} For a newform $f$ and a prime $\ell\ge5$ put $B_\ell(f)=\ell\cdot\mathrm{Norm}\prod_{A,w}(a_\ell(F_{A,w})-a_\ell(f))$, the product over $A\bmod\ell$ and $w\in\langle2\rangle\subset\F_\ell^*$, with the factor $(\ell+1)^2-a_\ell(f)^2$ when $\ell\mid 2^n-A^3$; then $q\mid B_\ell(f)$.
+For $r=2$, $j\ge1$ (levels $108$, $432$) and for $r=2$, $j=0$, $A\equiv3\pmod4$ (level $432$), $\gcd_{\ell\le200}B_\ell(f)$ has no prime factor $\ge11$ for all newforms. For $r=2$, $j=0$, $A\equiv1\pmod4$ (level $216$) the only survivor is the curve $F_{1,1}:Y^2=X^3-12X+20$ of the pseudo-solution $4-1^3=3$, and Corollary~\ref{cor:uniform} gives $q\equiv\pm1\pmod8$. This proves (2); $|A|=1$ is excluded by Mih\u{a}ilescu \cite{Mih}.
+For $r=1$ (level $1728$, $30$ newforms) $22$ forms are eliminated by $\ell\le200$; the remaining $8$ have rational coefficients and potentially good reduction at $2$.
+For these we compare the vector $\bigl(v_2(N(E\otimes\chi_d))\bigr)_{d\in\{-1,\pm2,\pm3,\pm6\}}$, an invariant of $\bar\rho|_{I_2}$ for $q\ge5$. For $j\ge1$ the Frey curve has $(6,0,4,6,6,4,0)$ if $A\equiv1\pmod 4$ and $(6,4,0,6,6,0,4)$ if $A\equiv3\pmod4$ (exhaustively for $A\bmod 2^{14}$). The second vector belongs to no surviving form, the first only to the CM curve $E_{\rm CM}:Y^2=X^3-1080X-13662$ ($j=-12288000$, CM by the order of discriminant $-27$).
+So $A\equiv1\pmod4$ and $\bar\rho_{F,q}\cong\bar\rho_{E_{\rm CM},q}$. If $q\equiv1\pmod3$, the image lies in the normalizer of a split Cartan subgroup and $F$ defines a rational point of $X_s^+(q)$; $F$ has multiplicative reduction at the primes $\ell\ge5$ dividing $B$, so it is neither CM nor a cusp, contradicting Bilu--Parent--Rebolledo \cite{BPR} for $q\ne13$ and Balakrishnan--Dogra--M\"uller--Tuitman--Vonk \cite{BDMTV} for $q=13$.
+If $q\equiv2\pmod 3$ and $q\mid B$, the image of inertia at $q$ contains an element with eigenvalues $\{a,1\}$, $a\in\F_q^*\setminus\{\pm1\}$, which does not lie in the normalizer of a non-split Cartan subgroup. This proves (3).
+\end{proof}
+
+\begin{proposition}\label{prop:kraus}
+The cases left open in Theorem~\ref{thm:mod3}(2),(3) do not occur for $q<Q_0$: there are no solutions with $n\equiv1\pmod 3$, $n\ge4$, for primes $11\le q\le Q_1$, and none with $n=2$ for $11\le q\le Q_2$.
+\end{proposition}
+
+\begin{proof}
+Kraus's method \cite{Kraus}. Let $\ell=2kq+1$ be prime. Then $B^q\bmod\ell\in\mu_{2k}\cup\{0\}$.
+For $n=3j+1$ write $t=A/w$; then $a_\ell(F_{A,w})=\bigl(\tfrac{w}{\ell}\bigr)a_\ell(F_{t,1})$ and $B^q=w^3(2-t^3)$, so for $2-t^3\ne0$ the condition $B^q\in\mu_{2k}$ fixes $j\bmod q$ (when $2$ is not a $q$-th power modulo $\ell$), and $\bar\rho_{F,q}\cong\bar\rho_{E_{\rm CM},q}$ requires $\pm a_\ell(F_{t,1})\equiv a_\ell(E_{\rm CM})\pmod q$. This gives a set of admissible $(j\bmod q,\,j\bmod2)$ for each $\ell$; for every $q$ in the range the intersection over a few $\ell$ is empty. For $n=2$ ($w=1$) a single $\ell$ for which no $A\bmod\ell$ satisfies $4-A^3\in\mu_{2k}\cup\{0\}$ and $a_\ell(F_{A,1})\equiv a_\ell(F_{1,1})$ suffices.
+\end{proof}
+
 \section{Computations}\label{sec:comp}
 All scripts are in the repository \url{https://github.com/chromealex/hodge}, branches \texttt{feature/beal-search} (directory \texttt{beal-search}) and \texttt{main} (directory \texttt{verification/proofs-review}).
 \begin{itemize}
@@ -467,5 +515,10 @@ The method applies to $A^3+B^q=2^n$ for other primes $q$: one needs the class gr
 \bibitem{RG} A.~Ratcliffe, B.~Grechuk, \emph{Generalised Fermat equation: a survey of solved cases}, Expo. Math. 43 (2025), 125688.
 \bibitem{Schaefer} E.~F. Schaefer, \emph{Computing a Selmer group of a Jacobian using functions on the curve}, Math. Ann. 310 (1998), 447--471; corrected version arXiv:1507.08325.
 \bibitem{Coleman} R.~F. Coleman, \emph{Effective Chabauty}, Duke Math. J. 52 (1985), 765--770.
+\bibitem{Kraus} A.~Kraus, \emph{Sur l'\'equation $a^3+b^3=c^p$}, Experiment. Math. 7 (1998), 1--13.
+\bibitem{CS} I.~Chen, S.~Siksek, \emph{Perfect powers expressible as sums of two cubes}, J. Algebra 322 (2009), 638--656.
+\bibitem{BPR} Yu.~Bilu, P.~Parent, M.~Rebolledo, \emph{Rational points on $X_0^+(p^r)$}, Ann. Inst. Fourier 63 (2013), 957--984.
+\bibitem{BDMTV} J.~Balakrishnan, N.~Dogra, J.~S.~M\"uller, J.~Tuitman, J.~Vonk, \emph{Explicit Chabauty--Kim for the split Cartan modular curve of level $13$}, Ann. of Math. 189 (2019), 885--944.
+\bibitem{Mih} P.~Mih\u{a}ilescu, \emph{Primary cyclotomic units and a proof of Catalan's conjecture}, J. reine angew. Math. 572 (2004), 167--195.
 \end{thebibliography}
 \end{document}
