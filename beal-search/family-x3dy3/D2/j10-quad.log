@@ -1,0 +1,13 @@
+PARI stack size set to 4000000000 bytes, maximum size set to 4000002048
+quad sqrt residue (0, 1)
+v(Lambda(P0)) lam-units: [-5, -5, -5, -5, -5]
+10 1 point check val 265  v(Lambda(D_k)): [0, 0, 0, 0, 0]  row [(2, 0), (8, 0), (10, 0), (7, 0), (6, 0)]
+10 w point check val 265  v(Lambda(D_k)): [0, 0, 0, 0, 0]  row [(0, 2), (0, 8), (0, 10), (0, 7), (0, 6)]
+9 1 point check val 204  v(Lambda(D_k)): [-1, -1, -1, -1, -1]  row [(9, 0), (6, 0), (3, 0), (5, 0), (3, 0)]
+9 w point check val 204  v(Lambda(D_k)): [-1, -1, -1, -1, -1]  row [(0, 9), (0, 6), (0, 3), (0, 5), (0, 3)]
+8 1 point check val 143  v(Lambda(D_k)): [-2, -2, -2, -2, -2]  row [(2, 0), (10, 0), (2, 0), (2, 0), (7, 0)]
+8 w point check val 143  v(Lambda(D_k)): [-2, -2, -2, -2, -2]  row [(0, 2), (0, 10), (0, 2), (0, 2), (0, 7)]
+7 1 point check val 82  v(Lambda(D_k)): [-3, -3, -3, -3, -3]  row [(9, 0), (2, 0), (5, 0), (3, 0), (9, 0)]
+7 w point check val 82  v(Lambda(D_k)): [-3, -3, -3, -3, -3]  row [(0, 9), (0, 2), (0, 5), (0, 3), (0, 9)]
+6 point check 82 v [-4, -4, -4, -4, -4] row [(2, 2), (0, 6), (0, 1), (1, 9), (3, 5)]
+D5 row [(10, 6), (4, 9), (3, 8), (8, 3), (5, 4)]
