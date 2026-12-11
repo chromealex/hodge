@@ -65,10 +65,11 @@ We avoid all of this by using simultaneously the Frey curve of Bennett, Vatsal a
 
 Signs are arbitrary, so the theorem also covers $A^3-B^q=\pm 2^n$.
 In the language of \eqref{eq:gfe} it says that for $q\ge5$ no primitive solution of signature $(3,q,r)$, for any $r\ge 2$, has $z$ equal to a power of $2$ (up to sign).
+Section~\ref{sec:bases} applies the same two Frey curves to other bases $c$ in $A^3+B^q=c^n$ (Theorem~\ref{thm:bases}).
 
 \begin{remark}
 For $n=1$ the equation $A^3+B^q=2$ asks for the integral points of the curve $x^3+y^q=2$ other than $(1,1)$. This is not a Beal-type case, and we do not settle it: both Frey curves are then congruent to the curves of the trivial solution. For $q=5,7$ our argument treats only the residue disc at infinity.
-For large $q$ the case $n=1$ yields to linear forms in logarithms. Every solution has $x$ odd and $\gcd(B,6)=1$, and $x-\sqrt[3]2=\varepsilon^k\alpha^q$ in $\Z[\sqrt[3]2]$ with $\varepsilon=1+\sqrt[3]2+\sqrt[3]4$ and $|k|\le(q-1)/2$. The kit of Mignotte and Voutier~\cite{MV} for three logarithms, the two-logarithm bounds of Laurent~\cite{Laurent} and Gouillon~\cite{Gouillon}, and a congruence sieve showing $|B|>10^5$ for $q>31$ give the following. \emph{For every prime $q>1.79\cdot10^9$ the equation $x^3+y^q=2$ has no integral solution with $|y|>1$.} Without the sieve the same argument gives $q>8.41\cdot10^9$. All inequalities were checked in interval arithmetic. For $5\le q\le 1.79\cdot10^9$ the case $n=1$ remains open.
+For large $q$ the case $n=1$ yields to linear forms in logarithms. Every solution has $x$ odd and $\gcd(B,6)=1$, and $x-\sqrt[3]2=\varepsilon^k\alpha^q$ in $\Z[\sqrt[3]2]$ with $\varepsilon=1+\sqrt[3]2+\sqrt[3]4$ and $|k|\le(q-1)/2$. Then $\beta=\alpha^3/B'$ with $B'=N(\alpha)$ is totally positive in the real embedding and $\Lambda=\log\bigl((x-\sqrt[3]2)^3/(x^3-2)\bigr)=3k\log\varepsilon+q\log\beta$ is a real linear form in two logarithms with $|\Lambda|\le 3\sqrt[3]2/(|x|-4\sqrt[3]2)$. Laurent's lower bound \cite[Thm.~2]{Laurent}, together with a congruence sieve showing $|B|>10^5$ for $q>31$, gives the following. \emph{For every prime $q>41338$ the equation $x^3+y^q=2$ has no integral solution with $|y|>1$.} Without the sieve the same argument gives $q>159486$. All inequalities were checked in ball arithmetic. For $5\le q\le 41338$ the case $n=1$ remains open.
 \end{remark}
 
 \subsection*{Strategy for $q=5$}
@@ -413,6 +414,33 @@ For $q\equiv1\pmod3$ the CM obstruction at level $1728$ can also be removed with
 For $q\equiv2\pmod 3$ the Cartan subgroup is non-split and no such theorem is available; the second Frey curve is what makes the argument uniform.
 Likewise, Kraus's method (choosing $\ell=2kq+1$) eliminates each of the obstructions for every fixed $q$ that we tried ($11\le q\le 10^4$), but only the joint sieve is uniform in $q$.
 \end{remark}
+\section{Other bases}\label{sec:bases}
+
+The two Frey curves make sense for $A^3+B^q=c^n$ with any base $c$. We record what the same sieve gives; here $q\ge11$ is prime, $n\ge3$, $q\nmid n$ (the case $q\mid n$ is the theorem of Darmon and Merel \cite{DM}), and $A,B$ are coprime nonzero integers with $|B|>1$.
+
+\begin{theorem}\label{thm:bases}
+There are no such solutions in each of the following cases.
+\begin{enumerate}
+\item[(a)] $c=2^a3^b$ with $b\ge1$, and $c\in\{15,21,45,63\}$, for all $n$.
+\item[(b)] $3\mid n$ and $c\in\{7,10,14,17,26,28,35,37\}$; also $c=19$, $3\mid n$, $q\ne13$.
+\item[(c)] $c=28$, $n\equiv2\pmod3$, $q\ne13$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}[Sketch]
+Let $E:Y^2+3AXY+c^nY=X^3$ be the curve of Section~\ref{sec:uniform}. It has the rational $3$-torsion point $(0,0)$, so $\bar\rho_{E,q}$ is irreducible for $q\ge11$ \cite{Mazur,Kenku}. Primes dividing $B$ leave the level, and primes $p\ge5$ dividing $c$ stay with exponent $1$.
+
+(a) If $3\mid c$ then $3\nmid A$ and $v_3(c^n)\ge3$; the substitution $X\mapsto9X$, $Y\mapsto27Y$ gives the integral model $Y^2+AXY+(c^n/27)Y=X^3$ with $c_4\equiv A^4\not\equiv0\pmod3$, so the reduction at $3$ is good or multiplicative. At $2$ the reduction is good when $c$ is odd, and $2$ leaves the level when $2\mid B$. Hence the level divides $\mathrm{rad}(c)$. For $c=2^a3^b$ it divides $6$ and $S_2(\Gamma_0(N))=0$. For $c=15,21,45,63$ the only newforms (15a, 21a) are removed by the sieve of Section~\ref{sec:mod3}. For $c=3^b$ this is \cite[Thm.~1.5]{BVY}; for $a,b\ge1$ it is a direct application of their method.
+
+(b) For $n=3j$ we use in addition the curve $F:Y^2=X^3-3Aw X+(w^3+A^3)$, $w=c^j$, of signature $(3,3,q)$. It has the rational $2$-torsion point $X=-(A+w)$, so $\bar\rho_{F,q}$ is irreducible for $q\ge11$; at primes $p\ge5$ dividing $c$ its reduction is good, since $\Delta_F=-432B^{2q}$. The pairs of levels $(N_E,N_F)$ are, e.g., $\{63,189\}\times\{9,36,72,144\}$ for $c=7$ and $\{126,378\}\times\{36,144\}$ for $c=28$. The joint sieve of Step~4 of Theorem~\ref{thm:mod3} with $\ell\le150$ removes every pair of newforms, except for $c=19$ the pair $(513,\{36,72\})$ at $q=13$.
+
+(c) For $c=28$, $n\equiv2\pmod3$ the levels are $\{126,378\}\times\{441,7056\}$ and the joint sieve removes every pair. Here $F$ has no rational $2$-torsion; since $B$ is odd, $F$ has potentially multiplicative reduction at primes dividing $B$, and its $j$-invariant is not one of the $j$-invariants with a rational $q$-isogeny for $q=11,17,19,37,43,67,163$. This proves irreducibility for $q\ne13$.
+\end{proof}
+
+\begin{remark}
+The obstructions are pseudo-solutions $a^3\pm3^t=c^k$ with $t\ne1$: their Frey curves lie on the same levels as those of a genuine solution with $n\equiv k\pmod3$ and pass every sieve. Examples: $2^3-1=7$, $2^3+3^2=17$, $-2^3+3^3=19$, $3^3-1=26$, $1+3^3=28$, $2^3+3^3=35$, $4^3-3^3=37$, all with $k=1$; for $c=10$ even $7^3-3^5=10^2$ is a genuine solution with $q=5$. In all cases $c\le100$ that we computed, the class $n\equiv r\pmod3$ closes uniformly in $q$ exactly when there is no primitive pseudo-solution with $k\equiv r\pmod3$; we do not prove this in general. The base $c=2$ is special because $F$ distinguishes $j=0$ from $j\ge1$ $2$-adically (Step~3$'$); this separates the pseudo-solutions that obstruct the single-curve sieves in the proof of Theorem~\ref{thm:mod3}. For odd $p\mid c$ the reduction type of $F$ at $p$ does not depend on $j$, so this separation is not available. For prime $c$ the single curve $E$ recovers \cite[Thm.~1.6]{BVY}; the joint sieve for $3\mid n$ in Theorem~\ref{thm:bases}(b) is new.
+\end{remark}
+
 \section{Computations}\label{sec:comp}
 All scripts are in the repository \url{https://github.com/chromealex/hodge}, branches \texttt{feature/beal-search} (directory \texttt{beal-search}) and \texttt{main} (directory \texttt{verification/proofs-review}).
 \begin{itemize}
@@ -422,6 +450,7 @@ All scripts are in the repository \url{https://github.com/chromealex/hodge}, bra
 \item Case $q=7$: \texttt{verifyAR45.mjs} (class number, units, sieve) and \texttt{dyadic37/} (descent \texttt{desc37.py}, logarithms \texttt{logs37q.py}); independent re-implementations in \texttt{verification/proofs-review/}.
 \item Section~\ref{sec:mod3}: \texttt{n2mod3/} (levels \texttt{local.py}, sieve \texttt{sieve.py}), \texttt{n1mod3/} (levels \texttt{local1.py}, sieve \texttt{sieve1.py}, curves of conductor $1728$ \texttt{curves1728.py}, $2$-adic signatures \texttt{sig1b.py}), \texttt{n2multifrey/} (joint sieves \texttt{joint\_all.py}, \texttt{joint\_n1.py}, \texttt{joint\_n3.py}; the case $n=3$ at $3$: \texttt{n3sig.py}, \texttt{n3\_3divy.py}), \texttt{kraus/} (Kraus's method for fixed $q$).
 \item Section~\ref{sec:uniform}: \texttt{darmon/dp1\_check.py} (newforms of level $18$ and $54$, conductor exponents at $3$, admissible primes), \texttt{darmon/fk\_check.py} (Freitas--Kraus invariants at $3$, Table~\ref{tab:three}), \texttt{darmon/fk\_cremona\_test.py} (the symplectic criterion tested on all $12$ congruences $E'[p]\cong E_0[p]$, $p=5,7$, in Cremona's tables); independent check \texttt{beal\_fk1\_check.py}.
+\item Section~\ref{sec:bases}: \texttt{generalC/} (levels \texttt{levels.py}, sieves \texttt{sieve\_E.py}, \texttt{joint.py}, pseudo-solutions \texttt{pseudo.py}); independent check \texttt{beal\_generalC\_check.py}.
 \end{itemize}
 
 \section{Outlook}
@@ -447,14 +476,12 @@ All scripts used for the computations are publicly available in the repository \
 \bibitem{DG} H.~Darmon, A.~Granville, \emph{On the equations $z^m=F(x,y)$ and $Ax^p+By^q=Cz^r$}, Bull. London Math. Soc. 27 (1995), 513--543.
 \bibitem{DM} H.~Darmon, L.~Merel, \emph{Winding quotients and some variants of Fermat's Last Theorem}, J. reine angew. Math. 490 (1997), 81--100.
 \bibitem{FK} N.~Freitas, A.~Kraus, \emph{On the symplectic type of isomorphisms of the $p$-torsion of elliptic curves}, Mem. Amer. Math. Soc. 277 (2022), no.~1361; theorem numbers refer to arXiv:1607.01218.
-\bibitem{Gouillon} N.~Gouillon, \emph{Explicit lower bounds for linear forms in two logarithms}, J. Th\'eor. Nombres Bordeaux 18 (2006), 125--146.
 \bibitem{Kenku} M.~A. Kenku, \emph{On the number of $\mathbf{Q}$-isomorphism classes of elliptic curves in each $\mathbf{Q}$-isogeny class}, J. Number Theory 15 (1982), 199--202.
 \bibitem{KL} O.~Kihel, C.~Levesque, \emph{On a few Diophantine equations related to Fermat's Last Theorem}, Canad. Math. Bull. 45 (2002), 247--256.
 \bibitem{Kraus} A.~Kraus, \emph{Sur l'\'equation $a^3+b^3=c^p$}, Experiment. Math. 7 (1998), 1--13.
 \bibitem{KO} A.~Kraus, J.~Oesterl\'e, \emph{Sur une question de B.~Mazur}, Math. Ann. 293 (1992), 259--275.
 \bibitem{Laurent} M.~Laurent, \emph{Linear forms in two logarithms and interpolation determinants II}, Acta Arith. 133 (2008), 325--348.
 \bibitem{Mazur} B.~Mazur, \emph{Rational isogenies of prime degree}, Invent. Math. 44 (1978), 129--162.
-\bibitem{MV} M.~Mignotte, P.~Voutier, \emph{A kit for linear forms in three logarithms}, arXiv:2205.08899.
 \bibitem{Mih} P.~Mih\u{a}ilescu, \emph{Primary cyclotomic units and a proof of Catalan's conjecture}, J. reine angew. Math. 572 (2004), 167--195.
 \bibitem{PVT} A.~Pacetti, L.~Villagra Torcomian, \emph{On the generalized Fermat equation of signature $(5,p,3)$}, arXiv:2512.17845.
 \bibitem{PARI} The PARI~Group, \emph{PARI/GP}, Univ. Bordeaux.
