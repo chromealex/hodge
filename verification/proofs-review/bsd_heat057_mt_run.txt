@@ -1,0 +1,7 @@
+p=5: kappa values over r with det!=0: [2]
+p=7: kappa values over r with det!=0: [1]
+p=11: kappa values over r with det!=0: [7]
+p=13: kappa values over r with det!=0: [5]
+p=19: kappa values over r with det!=0: [12]
+p=23: kappa values over r with det!=0: [3]
+{'nz': 225, 'z': 41, 'bad': 0, 'skip': 9}
