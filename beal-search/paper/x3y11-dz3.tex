@@ -218,16 +218,37 @@ N=\begin{cases}
 \]
 \end{lemma}
 \begin{proof}
-The rational $j$-invariants with a rational $11$-isogeny are $-11^2$, $-2^{15}$, $-11\cdot131^3$; all are $3$-adic units, while
-$j(E_{A,Z})=-6912\,dA^3Z^3/B^{22}$ has positive $3$-adic valuation (as $3\nmid B$ for $D\ne 3$, and $v_3(d)\ge1$ for $D=3$). So $\bar\rho$ is irreducible.
-Modularity is \cite{BCDT}. Primes $p\nmid 6D$ dividing $B$ are multiplicative with $11\mid v_p(\Delta)$, and $11\mid B$ is finite flat at $11$; these are removed by Ribet's theorem \cite{Ribet}.
-The conductor exponents at $2,3,D$ are determined by Tate's algorithm on residue classes: at $3$ the exponent is $3$ ($D=2,5$) or $5$ ($D=3$, checked on all classes modulo $3^5$ with $3\nmid A$); at $5$ for $D=5$ it is $2$;
-at $2$ it is $1$ ($B$ even, $D$ odd, one choice of $\tau$), $4$ ($B$ odd, $D$ odd, one choice of $\tau$), $6$ ($D=2$, $s=1$) and $4$ ($D=2$, $s=2$, choosing $\tau$ according to $A\bmod 4$).
+The rational $j$-invariants with a rational $11$-isogeny are $-11^2$, $-2^{15}$, $-11\cdot131^3$; all are integral $3$-adic units.
+We have $j(E_{A,Z})=-6912\,dA^3Z^3/B^{22}$. If $3\mid B$ then $j$ is not $3$-integral. If $3\nmid B$ and $3\mid dAZ$ then $v_3(j)>0$. If $3\nmid dABZ$ then $v_3(j)=3>0$. In all cases $j$ differs from the three values, so $\bar\rho$ is irreducible.
+Modularity is \cite{BCDT}. Primes $p\nmid 6D$ dividing $B$ are multiplicative with $11\mid v_p(\Delta_{\min})$, and $11\mid B$ is finite flat at $11$; these are removed by Ribet's theorem \cite{Ribet}. At the remaining primes $p\in\{2,3,D\}$, $p\neq11$, the conductor exponent of $\bar\rho$ equals that of $E_{A,Z}$ for additive reduction (as $11\ge5$), and for multiplicative reduction it is $1$ unless $11\mid v_p(\Delta_{\min})$.
+
+Note that $3\nmid B$ for $D=2,5$: if $3\mid B$ then $dZ^3\equiv A^3\pmod{3^{11}}$ with $3\nmid AZ$, but cubes of units are $\pm1$ modulo $9$ while $d\not\equiv\pm1\pmod 9$ for $d\in\{2,4,5,25\}$.
+
+The conductor exponents at $p\in\{2,3,5\}$ are given in Lemma~\ref{lem:tate} below. For $D$ odd and $B$ even, Lemma~\ref{lem:tate} gives multiplicative reduction after one rescaling, so $v_2(\Delta_{\min})=v_2(\Delta)-12=22v_2(B)-8\not\equiv0\pmod{11}$ and the exponent $1$ survives level lowering.
+\end{proof}
+
+\begin{lemma}\label{lem:tate}
+Let $(A,B,Z)$ be a solution of \eqref{eq:main}. For a suitable choice of $\tau=\pm1$, the conductor exponent $f_p$ of $E_{A,Z}$ at $p\mid 6D$ is:
+\begin{center}
+\begin{tabular}{llll}
+\toprule
+$D$ & $p=2$ & $p=3$ & $p=5$\\
+\midrule
+$2$ & $6$ (II) if $s=1$; $4$ ($\mathrm I_0^*$) if $s=2$ & $3$ (II) & --\\
+$3$ & $1$ ($B$ even, $\mathrm I_n$ after rescaling); $4$ (II, $B$ odd) & $5$ (II if $s=1$, IV if $s=2$) & --\\
+$5$ & $1$ ($B$ even); $4$ (II, $B$ odd) & $3$ (II) & $2$ (II if $s=1$, IV if $s=2$)\\
+\bottomrule
+\end{tabular}
+\end{center}
+For $D=2$, $s=1$ and at $p=3,5$ the value holds for both $\tau$.
+\end{lemma}
+\begin{proof}
+If $u\in\Z_p^\times$ is a square, then $E_{uA,uZ}$ is the quadratic twist of $E_{A,Z}$ by $u$, hence isomorphic over $\Q_p$, and $v_p(dZ^3-A^3)$ is unchanged. So we may assume $Z=z_0$ with $z_0$ a fixed residue modulo $p$ (modulo $8$ if $p=2$) when $p\nmid Z$, and $A=a_0$ when $p\mid Z$. The remaining variable runs over $\Z_p$, subject to the local conditions of a solution: $\gcd(A,Z)$ prime to $p$, $p\nmid A$ if $p\mid D$, and $11\mid v_p(dZ^3-A^3)$.
+We run Tate's algorithm \cite[IV.9]{Sil2} on residue classes of this variable modulo $p^M$, in exact $p$-adic arithmetic with absolute precision $M$: every divisibility test of the algorithm is either decided by the known digits or the class is split into $p$ subclasses modulo $p^{M+1}$. This is a finite procedure (all classes are decided for $M\le 60$), and the outcome on a decided class is valid for every element of that class. Classes on which the $11$-adic condition fails are discarded. The result is the table. The implementation (\texttt{levels-proof/tate\_prec.py}) agrees with PARI's \texttt{elllocalred} on $3000$ random curves at $p=2,3,5$.
 \end{proof}
 
 \begin{remark}
-The conductor computation at $2$ and $3$ was carried out by Tate's algorithm on all residue classes of $(A,Z)$ to sufficient
-$p$-adic precision (stability under perturbation was checked), and independently on random lifts. A hand proof along the lines of Kraus's computations for signature $(3,3,p)$ \cite{Kraus} is routine but lengthy and is omitted.
+For $D$ odd and $B$ odd, only one of the two signs $\tau$ gives $f_2=4$; for $D=2$, $s=2$, the good sign depends on $A$ modulo $4$. This is why we keep $\tau$ free.
 \end{remark}
 
 \begin{proposition}[Joint sieve]\label{prop:sieve}
@@ -532,6 +553,7 @@ Every number in the tables was recomputed by an independent implementation writt
 \bibitem{PS} B.~Poonen and E.~F.~Schaefer, \emph{Explicit descent for Jacobians of cyclic covers of the projective line}, J. reine angew. Math. 488 (1997), 141--188.
 \bibitem{RG} M.~Ratcliffe and B.~Grechuk, \emph{A survey of the generalized Fermat equation}, arXiv:2412.11933.
 \bibitem{Ribet} K.~A.~Ribet, \emph{On modular representations of $\operatorname{Gal}(\bar\Q/\Q)$ arising from modular forms}, Invent. Math. 100 (1990), 431--476.
+\bibitem{Sil2} J.~H.~Silverman, \emph{Advanced Topics in the Arithmetic of Elliptic Curves}, GTM 151, Springer, 1994.
 \bibitem{Sch} E.~F.~Schaefer, \emph{Computing a Selmer group of a Jacobian using functions on the curve}, Math. Ann. 310 (1998), 447--471.
 \bibitem{Stoll} M.~Stoll, \emph{Chabauty without the Mordell--Weil group}, in: Algorithmic and Experimental Methods in Algebra, Geometry, and Number Theory, Springer 2017; arXiv:1506.04286.
 \bibitem{Tz} P.~Tzermias, \emph{Parametrization of low-degree points on a Fermat curve}, Acta Arith. 108 (2003), 25--35.
