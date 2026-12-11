@@ -157,7 +157,9 @@ the hypothesis $\sigma_1|_K=\sigma_2|_K$ forces $\sigma_2=(\varphi,\bar\varphi')
 Then $N=H^1(E_K)\otimes H^1(E_{K'})$ is an $L$-line with types $(2,0)$ at $(\varphi,\varphi')$, $(0,2)$ at
 $(\bar\varphi,\bar\varphi')$ and $(1,1)$ at the two mixed embeddings: the same as $M$. \emph{Cyclic case.} For a CM abelian
 surface $S$ with CM type $\{\sigma_1,\sigma_2\}$, $T(S)=\wedge^2_LH^1(S)$ is an $L$-line with the types of $M$.
-Lemma~\ref{lem:cm} gives Theorem~\ref{thmA}(1).
+Lemma~\ref{lem:cm} gives Theorem~\ref{thmA}(1). Note that the polarization identifies $M^\vee$ with $M(2)$, so
+Hodge classes in $M^\vee\otimes N$ are the same as Hodge classes in $M\otimes N(2)\subset H^4(A)$ via the K\"unneth
+component $H^2(B)\otimes H^2(P)$; we use both descriptions.
 
 \begin{proposition}\label{prop:new}
 Let $B$ be Hodge-generic of type $(L;(2,0),(1,1))$ and $A$ as in Theorem~\ref{thmA}. Then
@@ -208,7 +210,8 @@ $17$ families of Table~\ref{tab:fam} (up to permuting the branch points and $a\m
 
 \subsection{The Hodge-generic member}\label{sec:generic}
 The eigenspace of signature $(1,1)$ gives a non-constant period map to the upper half plane (the four branch points move), so
-the monodromy of $H^1(B_t)$ is infinite. Its identity component $\mathrm{Mon}^0$ is a non-trivial normal $\Q$-subgroup of
+the monodromy of $H^1(B_t)$ is infinite (Deligne--Mostow \cite{DM}; for four branch points it is the monodromy of a Gauss
+hypergeometric equation, infinite since the hermitian form on this eigenspace is indefinite). Its identity component $\mathrm{Mon}^0$ is a non-trivial normal $\Q$-subgroup of
 $\Hg(B_t)^{\rm der}$ at the Hodge-generic point, and $\Hg(B_t)^{\rm der}\subset\Res_{F/\Q}\SU(h)$ because it commutes with $L$.
 The latter group is $\Q$-simple ($\SU(h)$ is an absolutely simple $F$-form of $\mathrm{SL}_2$), so
 $\Hg(B_t)^{\rm der}=\mathrm{Mon}^0=\Res_{F/\Q}\SU(h)$. Its commutant in $\End(H^1)$ is $L$, so $\End^0(B_t)=L$ and $B_t$ is
@@ -340,6 +343,8 @@ The author takes full responsibility for the content.
 
 \begin{thebibliography}{99}
 \bibitem{Ab} S.~Abdulali, \emph{Tate twists of Hodge structures arising from abelian varieties of type IV}, arXiv:1203.4857.
+\bibitem{DM} P.~Deligne, G.~D.~Mostow, \emph{Monodromy of hypergeometric functions and non-lattice integral
+monodromy}, Publ.\ Math.\ IH\'ES \textbf{63} (1986), 5--89.
 \bibitem{Ha} F.~Hazama, \emph{Algebraic cycles on nonsimple abelian varieties}, Duke Math.\ J.\ \textbf{58} (1989).
 \bibitem{Li} D.~Lieberman, \emph{Numerical and homological equivalence of algebraic cycles on Hodge manifolds}, Amer.\ J.\
 Math.\ \textbf{90} (1968), 366--374.
