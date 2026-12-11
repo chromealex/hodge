@@ -1,0 +1,8 @@
+v3(y^q)=6 x mod4=1  curve1 (v2,v3)=(4,2)  curve2 (v2,v3)=(1,2)
+v3(y^q)=6 x mod4=3  curve1 (v2,v3)=(3,2)  curve2 (v2,v3)=(1,2)
+v3(y^q)=8 x mod4=1  curve1 (v2,v3)=(4,2)  curve2 (v2,v3)=(1,2)
+v3(y^q)=8 x mod4=3  curve1 (v2,v3)=(3,2)  curve2 (v2,v3)=(1,2)
+v3(y^q)=10 x mod4=1  curve1 (v2,v3)=(4,2)  curve2 (v2,v3)=(1,2)
+v3(y^q)=10 x mod4=3  curve1 (v2,v3)=(3,2)  curve2 (v2,v3)=(1,2)
+v3(y^q)=13 x mod4=1  curve1 (v2,v3)=(4,2)  curve2 (v2,v3)=(1,2)
+v3(y^q)=13 x mod4=3  curve1 (v2,v3)=(3,2)  curve2 (v2,v3)=(1,2)
