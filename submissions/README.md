@@ -16,7 +16,7 @@
 | 6 | K3 с автоморфизмом порядка 3, компонента M_{3,0}: Куга–Сатаке и Кимура (paper7) | **Rendiconti del Circolo Matematico di Palermo** (Springer; выбор пользователя — Comptes Rendus требует аффилиации с университетом/НИИ) | `rcmp-k3/` | 4 | **ПОДАНО 2026-12-11 ~07:02 UTC, RCMP-S-26-01213** (EM rcmp) |
 | 7 | Дискриминанты структур Вейля на циклических накрытиях, нерасщеплённые вейлевы 6-мерные (paper8) | **Geometriae Dedicata** (Springer) | `geomded-weil/` | 7 | готово, рецензент ОК (AB6-013) — подаёт пользователь |
 | 8 | Второй слой локуса Ходжа в точке Ферма, фейковые линейные циклы (paper9) | **Annali di Matematica Pura ed Applicata** (Springer) | `annali-second-layer/` | 8 | **ПОДАНО 2026-12-11 10:14 UTC, AMPA-S-26-00858** (EM ampa; \Sym исправлен 97c07cd) |
-| 9 | Исключительные классы Ходжа на абелевых шестимерных (paper11) | **Mathematische Nachrichten** (Wiley) | `mathnachr-abelian6/` | 14 | готово, рецензент ОК — подаётся |
+| 9 | Исключительные классы Ходжа на абелевых шестимерных (paper11) | **Mathematische Nachrichten** (Wiley) | `mathnachr-abelian6/` | 14 | **подана 2026-12-11** (Wiley Research Exchange; номер придёт письмом) |
 
 Почему не другие: CNTP (Communications in Number Theory and Physics) требует, чтобы статья сначала была на arXiv, поэтому пока не подходит.
 
