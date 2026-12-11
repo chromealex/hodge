@@ -60,9 +60,15 @@ P = {
    msc="11D41, 11F80, 11G05, 11G30",
    kw="generalized Fermat equation, Beal conjecture, modular method, Frey curves, Chabauty--Coleman method", stat=STAT_SPRINGER, acta=True, layout=False,
    methods=True, ai_version="Claude Opus 5.5, Anthropic"),
+  "mathcomp-beal-family": dict(src="BEALDZ3", out="x3y11-dz3-mcom",
+   msc="11D41, 11G30, 11Y50, 11F80, 14H40",
+   kw="generalized Fermat equation, Frey curves, Chabauty--Coleman method, cyclotomic descent, Jacobians of superelliptic curves, computer-assisted proof",
+   stat=STAT_PLAIN, methods=True, ai_version="Claude Opus 5.5, Anthropic"),
 }
 def build(key, d):
-    if d["src"] == "BEAL":
+    if d["src"] == "BEALDZ3":
+        t = subprocess.run(["git","-C",str(R),"show","origin/feature/beal-search:beal-search/paper/x3y11-dz3.tex"],capture_output=True,text=True,check=True).stdout
+    elif d["src"] == "BEAL":
         t = subprocess.run(["git","-C",str(R),"show","origin/feature/beal-search:beal-search/paper/x3yq-2n.tex"],capture_output=True,text=True,check=True).stdout
     else:
         t = (R/d["src"]).read_text()

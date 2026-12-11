@@ -1,0 +1,612 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{booktabs}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\OO}{\mathcal{O}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Nm}{\operatorname{N}}
+\newcommand{\Cl}{\operatorname{Cl}}
+
+\title{The equations $A^3+B^{11}=DZ^3$ and $A^3+B^{11}=D^2Z^3$ for $D=2,3,5$}
+\author{Aleksandr Silaev}
+\address{Zillion Whales LLC, Paphos, Cyprus}
+\email{chrome.alex@gmail.com}
+\date{}
+
+\subjclass[2020]{11D41, 11G30, 11Y50, 11F80, 14H40}
+\keywords{generalized Fermat equation, Frey curves, Chabauty--Coleman method, cyclotomic descent, Jacobians of superelliptic curves, computer-assisted proof}
+\begin{document}
+
+\begin{abstract}
+We determine all solutions in nonzero pairwise coprime integers of
+$A^3+B^{11}=D^sZ^3$ for $D\in\{2,3,5\}$ and $s\in\{1,2\}$: the only ones are
+$\pm(1,1,1)$ for $A^3+B^{11}=2Z^3$ and $\pm(2,1,1)$ for $A^3+B^{11}=9Z^3$.
+The equations are of signature $(3,11,3)$ with a fixed cube-free coefficient, so they lie outside the scope of
+asymptotic results for $ax^3+by^3=z^n$, which need $n$ large.
+The proof combines three ingredients.
+A Frey curve together with an order-$11$ character sieve on the cubic unit of $\Q(\sqrt[3]{D})$ reduces every
+solution to a rational point on one of a few explicit plane curves $T_{D,j}\colon \Tr(\varepsilon^jz^{11})=0$ of genus $45$
+(one curve for $D=3,5$, four for $D=2$), each of which carries a known rational point.
+The case $j=0$ is the Fermat quotient treated by Tzermias, completed by a Coleman integration at $7$.
+For $j\ne0$ we pass to a genus-five quotient $C\colon U^{11}=(\kappa/4)(1+3Y^2)$ over the cubic field, run a cyclotomic
+$(1-\zeta_{11})$-descent on its Jacobian, and determine the local images at $11$ in three different reduction regimes.
+A single linear functional on simultaneous $11$-adic abelian logarithms at the two places above $11$ then shows
+that the known point is the only rational point in its $11$-adic residue disc. The remaining discs are removed by
+the Frey trace at $\ell=11$ itself and by a $2$-descent.
+The proof is unconditional and computer-assisted; all computations are exact.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+For coprime integers the generalized Fermat equation $x^p+y^q=z^r$ with $1/p+1/q+1/r<1$ has finitely many solutions
+by Darmon and Granville \cite{DG}, and the equations with a fixed coefficient
+\begin{equation}\label{eq:main}
+A^3+B^{11}=D^sZ^3,\qquad A,B,Z\in\Z\setminus\{0\},\quad \gcd(A,B,Z)=1,
+\end{equation}
+are of signature $(3,11,3)$ with $1/3+1/11+1/3<1$.
+For $D$ cube-free and $s\in\{1,2\}$ the coefficient $D^s$ cannot be absorbed into $Z^3$.
+Equation~\eqref{eq:main} is a twisted form of the generalized Fermat equation with exponent $11$ in the middle, and it appears naturally in the study of $A^3+B^{11}=C^r$ when $C=Dc^3$ (write $r=3k+s$).
+Results of Bennett and Dahmen \cite{BD} on $ax^3+by^3=z^n$ concern large $n$, and the survey of Ratcliffe and Grechuk \cite{RG} records no
+result for a fixed exponent $11$ of this shape.
+
+\begin{theorem}\label{thm:main}
+Let $D\in\{2,3,5\}$ and $s\in\{1,2\}$. The solutions of \eqref{eq:main} in nonzero pairwise coprime integers are
+\[
+(A,B,Z)=\pm(1,1,1)\ \text{ for } (D,s)=(2,1),\qquad (A,B,Z)=\pm(2,1,1)\ \text{ for } (D,s)=(3,2),
+\]
+and there are none for the other four pairs $(D,s)$.
+\end{theorem}
+
+\begin{corollary}\label{cor:sig}
+Let $r\ge2$ be an integer with $3\nmid r$, let $c\ge1$ be an integer and $D\in\{2,3,4,5,9,25\}$, and put $C=Dc^3$. Then the equation
+\[
+A^3+B^{11}=C^r,\qquad \gcd(A,B,C)=1,\ AB\ne0,
+\]
+has exactly one solution, $(A,B,C,r)=(2,1,3,2)$, i.e. $2^3+1^{11}=3^2$.
+In particular, for every such $C$ the generalized Fermat equation of signature $(3,11,r)$ with third term $C$ has no nontrivial primitive solution for any $r\ge 3$ prime to $3$.
+\end{corollary}
+\begin{proof}
+Write $r=3k+s'$ with $s'\in\{1,2\}$, and $D=D_1^{e}$ with $D_1\in\{2,3,5\}$, $e\in\{1,2\}$. Then $C^r=D_1^{s}\,Z^3$ with $s\equiv es'\pmod 3$, $s\in\{1,2\}$, and $Z=D_1^{(er-s)/3}c^r$. A prime dividing $Z$ divides $C$, so $(A,B,Z)$ is a primitive nonzero solution of \eqref{eq:main} for $(D_1,s)$. By Theorem~\ref{thm:main}, $|Z|=1$, hence $c=1$ and $er=s\le2$, so $e=1$, $r=s$; and $r\ge2$ leaves only $(D_1,s)=(3,2)$, i.e. $2^3+1=3^2$.
+\end{proof}
+
+Note that for \eqref{eq:main} primitivity is the same as pairwise coprimality, since $s\le 2<3$
+(a prime dividing two of $A,B,Z$ divides the third).
+
+This paper is a companion of \cite{S2n}, where we prove that $A^3+B^q=2^n$ has no solutions in coprime integers with $|A|,|B|>1$ for every prime $q\ge5$ and every $n\ge2$. Both papers treat the signature $(3,q,\cdot)$ with a third term supported on a fixed small set of primes: in \cite{S2n} the third term is a power of $2$ and $q$ varies, and there the multi-Frey method (two Frey curves for the same solution) is enough for $q\ge11$; here the third term is $D^sZ^3$ with $Z$ arbitrary, the exponent $q=11$ is fixed, and the modular method provably stops at the classes $j$ of Proposition~\ref{prop:pseudo}, so that the Chabauty-type analysis of the trace curves is unavoidable. The two papers share the descent in pure cubic fields, the joint use of Frey traces and residue characters, and the role of pseudo-solutions such as $1+1=2$ and $2^3-5=3$ as the exact obstructions to the modular method.
+
+\subsection*{Method}
+The proof has four layers, each of which we found necessary.
+
+\emph{(i) Descent and a joint modular sieve} (Sections~\ref{sec:descent}--\ref{sec:sieve}).
+In $E=\Q(X)$, $X^3=D$, the element $\alpha=ZX^s-A$ has norm $B^{11}$ and is coprime to its conjugates, so
+$\alpha=\pm\varepsilon^j\beta^{11}$ with $\varepsilon$ a fundamental unit and $j\in\Z/11$. A Frey curve over $\Q$ attached to
+$(A,Z)$ has level $N\in\{1350,10800\}$ ($D=5$), $\{486,3888\}$ ($D=3$), $\{1728,432\}$ ($D=2$).
+Comparing, for each newform and each prime $\ell$, the Frobenius trace \emph{and} the order-$11$ characters of $\alpha$
+at the primes of $E$ above $\ell$ leaves very few unit classes $j$: $j=4$ for $D=5$, $j\in\{0,1\}$ for $D=3$,
+$j\in\{0,1,7,8,10\}$ for $D=2$. The surviving $j\neq0$ are exactly those for which a small solution
+(of norm $\pm3$, or a trivial solution such as $1+1=2$) produces a rational point on the curve below; so the modular method alone cannot go further.
+
+\emph{(ii) The class $j=0$} (Section~\ref{sec:j0}). Here $z^{11}$ has zero trace for some $z\in E$; this is the
+quotient $F_{11}/S_3$ of the Fermat curve studied by Tzermias \cite{Tz}, whose Jacobian has rank one, and a
+Chabauty--Coleman computation at $7$ (inert in $E$ for $D=2,3,5$) finishes it.
+
+\emph{(iii) The trace curves} (Sections~\ref{sec:trace}--\ref{sec:functional}).
+For $j\ne0$ the solution gives a rational point of the plane curve
+\[
+T_{D,j}\colon\ \Tr_{E/\Q}(\varepsilon^jz^{11})=0,\qquad z=u+vX+wX^2,
+\]
+a twist of the Fermat curve of degree $11$, of genus $45$. Over $E$ it has a free quotient by a group of order $11$
+which is the genus-five curve $C\colon U^{11}=(\kappa/4)(1+3Y^2)$, and rational points of $T_{D,j}$ correspond to points of $C(E)$
+with $Y=(t-X)/(t+X)$ for a rational parameter $t$. We use the isogeny $\phi=1-\zeta_{11}$ on $J_C$ over
+$F_0=E(\mu_{11})$, the filtration of $J_C(E)$ by $\phi$-divisibility, a reflection argument for the class group,
+and explicit local images at the two places of $E$ above $11$. There are three local regimes at $11$, depending on whether $\kappa/4$
+is an $11$th power and on a square class; the third regime is new here and requires a point
+$P_0-\iota P_0$ of weight $5$ (Lemma~\ref{lem:R3}).
+The main step is a linear functional $f$ on simultaneous raw $11$-adic logarithms which kills the logarithm of every
+global point of $J_C(E)$, but does not vanish on the tangent direction of the parameter $t$ at the known point. This proves that the
+known point is alone in its $11$-adic residue disc.
+
+\emph{(iv) Coverage} (Section~\ref{sec:cover}). The other $11$-adic residue discs for $t$ are excluded by
+the Frey trace at the prime $\ell=11$ itself (which is a prime of good reduction because $11\nmid B$ when $j\ne0$),
+and in the remaining cases by a $2$-descent on the hyperelliptic model $y^2=x^{11}-3a^{10}$ over $E$.
+
+\subsection*{Relation to the literature}
+The cyclotomic descent and the use of local images in division towers are those of Schaefer \cite{Sch},
+Poonen--Schaefer \cite{PS} and Stoll \cite{Stoll}; Chabauty--Coleman is classical \cite{Col}. The automorphism group of the Fermat curve is due to Tzermias \cite{TzAut}.
+What is specific to the present equations is the reduction to $T_{D,j}$ via the joint
+trace/character sieve, the genus-five quotient over a pure cubic field, the local analysis in three regimes, and the single-functional
+uniqueness criterion. All computations were done with PARI/GP \cite{PARI} (through \texttt{cypari2}) and exact
+rational arithmetic in Python, and were replayed by an independent implementation; see Section~\ref{sec:comp}.
+
+\section{Notation and the cubic fields}\label{sec:notation}
+
+Throughout, $D\in\{2,3,5\}$, $E=\Q(X)$ with $X^3=D$, $\omega$ is a primitive cube root of unity, $F_0=E(\mu_{11})$
+(degree $30$), and $F^+=E(\zeta_{11}+\zeta_{11}^{-1})$ (degree $15$).
+
+\begin{lemma}\label{lem:fields}
+The class number of $E$ is $1$ and the unit $\varepsilon$ below is fundamental, of norm $1$:
+\[
+\begin{array}{c|ccc}
+D & 2 & 3 & 5\\\hline
+\varepsilon & X-1 & X^2-2 & 1-4X+2X^2
+\end{array}
+\]
+The prime $7$ is inert in $E$ (because $D$ is not a cube modulo $7$), and the class number of $E(\omega)$ is $1$.
+\end{lemma}
+\begin{proof}
+Minkowski bounds, or \texttt{bnfinit} followed by \texttt{bnfcertify} in PARI. Inertness at $7$: $X^3-D$ is irreducible modulo $7$
+for $D\in\{2,3,5\}$.
+\end{proof}
+
+At $11$ the prime $11\equiv2\pmod3$ splits in $E$ as $\mathfrak l\mathfrak q$ with residue degrees $1$ and $2$; we
+call the completions the \emph{linear} place $E_{\mathfrak l}=\Q_{11}$ (where $X\mapsto R$, $R^3=D$, $R\in\Z_{11}$) and the
+\emph{quadratic} place $E_{\mathfrak q}=\Q_{11}(\omega)$ (where $X\mapsto R\omega$).
+For a unit $u$ of an unramified extension $K/\Q_{11}$ with residue field of size $q$ we put
+\[
+L_0(u)=\frac{u^{q-1}-1}{11}\bmod 11\in \F_q,
+\]
+an additive map on unit classes whose kernel is exactly the local $11$th powers.
+
+\section{Descent}\label{sec:descent}
+
+\begin{lemma}\label{lem:descent}
+Let $(A,B,Z)$ be a solution of \eqref{eq:main} in nonzero pairwise coprime integers. Then $D\nmid AB$, and
+\[
+\alpha:=ZX^s-A=\pm\varepsilon^j\beta^{11},\qquad \beta\in\OO_E,\ j\in\Z/11\Z.
+\]
+Moreover $B$ is odd if $D=2$.
+\end{lemma}
+\begin{proof}
+If $p\mid D$ divides $A$ then $p\mid B$; then $p^3\mid D^sZ^3$ forces $p\mid Z$ since $s\le2$ and $D$ is squarefree. So $D\nmid A$, and then $D\nmid B$ since $B^{11}\equiv -A^3\pmod D$.
+For $D=2$ the right-hand side is even, so $A\equiv B\pmod 2$, and coprimality forces $A$ and $B$ to be odd.
+We have $\Nm_{E/\Q}(\alpha)=D^sZ^3-A^3=B^{11}$. If a prime $\mathfrak p$ of $E(\omega)$ divides two conjugates of $\alpha$, it divides
+$Z(X_1^s-X_2^s)$, so either $\mathfrak p\mid Z$ (and then $\mathfrak p\mid A$, impossible) or $\mathfrak p\mid 3D$.
+At primes above $D$, $\alpha$ is a unit because $D\nmid A$. A prime above $3$ dividing $\alpha$ divides $\Nm(\alpha)=B^{11}$; for $D=3$ this is excluded by $3\nmid B$, and for $D=2,5$ we have $3\nmid B$ as well (cubes of $3$-adic units are $\equiv\pm1\pmod 9$, while $D^s\not\equiv\pm1\pmod9$, so $D^sZ^3\not\equiv A^3\pmod{9}$ when $3\nmid AZ$; and $3\mid AZ$ gives $3\nmid B$ directly). Hence the conjugates of $\alpha$ are pairwise coprime, and since their product is $B^{11}$, the ideal $(\alpha)$ is an $11$th power. As $h_E=1$ and the
+unit group is $\pm\varepsilon^{\Z}$, the claim follows.
+\end{proof}
+
+\begin{lemma}[$11\mid B$ forces $j=0$]\label{lem:11B}
+If $11\mid B$ then $j=0$.
+\end{lemma}
+\begin{proof}
+If $11\mid B$ then $A,Z$ are $11$-adic units and $D^sZ^3\equiv A^3\pmod{11^{11}}$, so $A\equiv R^sZ\pmod{121}$ (cubing is bijective on $\Z_{11}^\times$).
+At the quadratic place $\alpha\equiv ZR^s(\omega^s-1)\pmod{121}$, and $(\omega^s-1)^2=-3\omega^s$ shows that $L_0(\alpha)$ lies in $\F_{11}\subset\F_{121}$.
+On the other hand $L_0(\alpha)=jL_0(\varepsilon)$, and the $\omega$-coordinate of $L_0(\varepsilon)$ at the quadratic place is
+nonzero: it equals $10$, $2$, $4$ for $D=2,3,5$ respectively. Hence $j=0$.
+\end{proof}
+
+\begin{lemma}[$11$-adic filter]\label{lem:filter}
+If $11\nmid B$, then $j$ lies in the set $J_{11}(D,s)$ of exponents for which some $(A,Z)$ modulo $121$ with $D^sZ^3-A^3$ an $11$-adic unit makes
+$\alpha\varepsilon^{-j}$ a local $11$th power at both places above $11$. One has $J_{11}(5,s)=\{0,4,5,6,10\}$,
+$J_{11}(3,s)=\{0,1,3,4,6,9\}$, and $J_{11}(2,s)=\Z/11$.
+\end{lemma}
+\begin{proof}
+Exhaustive enumeration of $(A,Z)$ modulo $121$, using $L_0$.
+\end{proof}
+
+\section{Frey curves and the joint sieve}\label{sec:sieve}
+
+Put $d=D^s$. For a solution of \eqref{eq:main} and $\tau=\pm1$ consider
+\[
+E_{A,Z}\colon\ y^2=x^3-3dAZ\,x+\tau d(dZ^3+A^3),\qquad \Delta=-432\,d^2B^{22}.
+\]
+(The sign $\tau$ corresponds to $(A,B,Z)\mapsto(-A,-B,-Z)$.)
+
+\begin{lemma}\label{lem:frey}
+$\bar\rho_{E_{A,Z},11}$ is irreducible, and after level lowering it arises from a weight-two newform of trivial character and level
+\[
+N=\begin{cases}
+1350\ (B\text{ even}),\ 10800\ (B\text{ odd}), & D=5,\\
+486\ (B\text{ even}),\ 3888\ (B\text{ odd}), & D=3,\\
+1728\ (s=1),\ 432\ (s=2), & D=2.
+\end{cases}
+\]
+\end{lemma}
+\begin{proof}
+The rational $j$-invariants with a rational $11$-isogeny are $-11^2$, $-2^{15}$, $-11\cdot131^3$; all are integral $3$-adic units.
+We have $j(E_{A,Z})=-6912\,dA^3Z^3/B^{22}$. If $3\mid B$ then $j$ is not $3$-integral. If $3\nmid B$ and $3\mid dAZ$ then $v_3(j)>0$. If $3\nmid dABZ$ then $v_3(j)=3>0$. In all cases $j$ differs from the three values, so $\bar\rho$ is irreducible.
+Modularity is \cite{BCDT}. Primes $p\nmid 6D$ dividing $B$ are multiplicative with $11\mid v_p(\Delta_{\min})$, and $11\mid B$ is finite flat at $11$; these are removed by Ribet's theorem \cite{Ribet}. At the remaining primes $p\in\{2,3,D\}$, $p\neq11$, the conductor exponent of $\bar\rho$ equals that of $E_{A,Z}$ for additive reduction (as $11\ge5$), and for multiplicative reduction it is $1$ unless $11\mid v_p(\Delta_{\min})$.
+
+Note that $3\nmid B$ for $D=2,5$: if $3\mid B$ then $dZ^3\equiv A^3\pmod{3^{11}}$ with $3\nmid AZ$, but cubes of units are $\pm1$ modulo $9$ while $d\not\equiv\pm1\pmod 9$ for $d\in\{2,4,5,25\}$.
+
+The conductor exponents at $p\in\{2,3,5\}$ are given in Lemma~\ref{lem:tate} below. For $D$ odd and $B$ even, Lemma~\ref{lem:tate} gives multiplicative reduction after one rescaling, so $v_2(\Delta_{\min})=v_2(\Delta)-12=22v_2(B)-8\not\equiv0\pmod{11}$ and the exponent $1$ survives level lowering.
+\end{proof}
+
+\begin{lemma}\label{lem:tate}
+Let $(A,B,Z)$ be a solution of \eqref{eq:main}. For a suitable choice of $\tau=\pm1$, the conductor exponent $f_p$ of $E_{A,Z}$ at $p\mid 6D$ is:
+\begin{center}\small
+\begin{tabular}{llll}
+\toprule
+$D$ & $p=2$ & $p=3$ & $p=5$\\
+\midrule
+$2$ & $6$ (II) if $s=1$; $4$ ($\mathrm I_0^*$) if $s=2$ & $3$ (II) & --\\
+$3$ & $1$ ($B$ even, $\mathrm I_n$); $4$ ($B$ odd, II) & $5$ (II / IV) & --\\
+$5$ & $1$ ($B$ even, $\mathrm I_n$); $4$ ($B$ odd, II) & $3$ (II) & $2$ (II / IV)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here II / IV means type II for $s=1$ and IV for $s=2$, and $\mathrm I_n$ means multiplicative after one rescaling. For $D=2$, $s=1$ and at $p=3,5$ the value holds for both $\tau$.
+\end{lemma}
+\begin{proof}
+If $u\in\Z_p^\times$ is a square, then $E_{uA,uZ}$ is the quadratic twist of $E_{A,Z}$ by $u$, hence isomorphic over $\Q_p$, and $v_p(dZ^3-A^3)$ is unchanged. So we may assume $Z=z_0$ with $z_0$ a fixed residue modulo $p$ (modulo $8$ if $p=2$) when $p\nmid Z$, and $A=a_0$ when $p\mid Z$. The remaining variable runs over $\Z_p$, subject to the local conditions of a solution: $\gcd(A,Z)$ prime to $p$, $p\nmid A$ if $p\mid D$, and $11\mid v_p(dZ^3-A^3)$.
+We run Tate's algorithm \cite[IV.9]{Sil2} on residue classes of this variable modulo $p^M$, in exact $p$-adic arithmetic with absolute precision $M$: every divisibility test of the algorithm is either decided by the known digits or the class is split into $p$ subclasses modulo $p^{M+1}$. This is a finite procedure (all classes are decided for $M\le 60$), and the outcome on a decided class is valid for every element of that class. Classes on which the $11$-adic condition fails are discarded. The result is the table. The implementation (\texttt{levels-proof/tate\_prec.py}) agrees with PARI's \texttt{elllocalred} on $3000$ random curves at $p=2,3,5$.
+\end{proof}
+
+\begin{remark}
+For $D$ odd and $B$ odd, only one of the two signs $\tau$ gives $f_2=4$; for $D=2$, $s=2$, the good sign depends on $A$ modulo $4$, and when $2\mid Z$ the other sign gives $f_2=2$ (type $\mathrm{IV}^*$). The case $p\mid D$, $p\mid Z$ (so $A$ is a unit) is included in the enumeration. This is why we keep $\tau$ free.
+\end{remark}
+
+\begin{proposition}[Joint sieve]\label{prop:sieve}
+Let $f$ be a newform of level $N$ as in Lemma~\ref{lem:frey} and $\mathfrak L\mid11$ a prime of its coefficient field with $\bar\rho_f\simeq\bar\rho_{E_{A,Z},11}$.
+For every prime $\ell\nmid 66N$ one has $a_\ell(f)\equiv \pm a_\ell(E_{a,z})\pmod{\mathfrak L}$, where $(a,z)\equiv(A,Z)\pmod\ell$, or $a_\ell(f)\equiv\pm(\ell+1)$ if $\ell\mid B$; and, if $\ell\nmid B$, the order-$11$ residue characters of $zX^s-a$ at every prime $\lambda\mid\ell$ of $E$ with $11\mid N\lambda-1$ coincide with those of $\pm\varepsilon^j$.
+Running over all newform orbits and all primes $\ell\le2500$, the pairs $(f,j)$ compatible with all these conditions and with Lemmas~\ref{lem:11B}, \ref{lem:filter} are:
+\begin{center}\small
+\begin{tabular}{lll}
+\toprule
+$D$ & level & surviving $j$ (number of rational forms)\\
+\midrule
+$5$ & $1350$ & none\\
+$5$ & $10800$ & $4$ ($4$, twists of one curve)\\
+$3$ & $486$ & none\\
+$3$ & $3888$ & $0$ ($2$ CM), $1$ ($2$)\\
+$2$, $s=1$ & $1728$ & $0,10$ ($4$ CM); $1,7$ ($4$ each); $8$ ($8$)\\
+$2$, $s=2$ & $432$ & $0,10$ (CM); $8$ ($2$)\\
+\bottomrule
+\end{tabular}
+\end{center}
+In particular $B$ is odd for $D=3,5$.
+\end{proposition}
+\begin{proof}
+The trace condition is the usual one; the character condition is exact, since $\alpha=\pm\varepsilon^j\beta^{11}$ and $\beta$ is a unit at $\lambda$ when $\ell\nmid B$.
+For each $\ell$ and each $j$ we enumerate $(a,z)\in\F_\ell^2\setminus\{0\}$ and collect the admissible traces; a form survives for $j$ if its $a_\ell$ lies in the admissible set modulo some $\mathfrak L\mid 11$, for every $\ell$.
+Completeness of the list of newforms was checked by comparing the sum of orbit degrees with the dimension of the new subspace.
+\end{proof}
+
+The surviving forms correspond to explicit small points: for $D=5$, $j=4$ to $2^3-5=3$ (the point $z=10+5X+4X^2$ of $T_{5,4}$); for $D=3$, $j=1$ to $2^3+1=9$;
+for $D=2$, $j=1$ to $1+1=2$, and $j=7,8,10$ to norm-$(\pm3)$ elements (pseudo-solutions with $|B|^{11}=3$).
+So no further modular sieving is possible.
+
+\subsection{Which classes survive: pseudo-solutions}
+Call a pair $(A_0,Z_0)$ of nonzero coprime integers a \emph{pseudo-solution} for $(D,s)$ if $w_0=D^sZ_0^3-A_0^3$ is $\pm$ a product of primes dividing $6D$. Put $\alpha_0=Z_0X^s-A_0$.
+
+\begin{proposition}\label{prop:pseudo}
+Let $(A_0,Z_0)$ be a pseudo-solution and suppose $(\alpha_0)$ is supported on primes $\mathfrak p$ of $E$ with $\mathfrak p^3=(p)$ (totally ramified primes). Then $u_0=\alpha_0^3/w_0$ is a unit, $u_0=\pm\varepsilon^{m}$, and
+\[
+\alpha_0\in\pm\varepsilon^{j_0}\,\Q^\times E^{\times11},\qquad j_0\equiv 4m\pmod{11}.
+\]
+In particular $T_{D,j_0}$ has the rational point with parameter $t=-A_0/Z_0$ ($s=1$) or $t=-DZ_0/A_0$ ($s=2$).
+If moreover the conductor of $E_{A_0,Z_0}$ equals the level $N$ of Lemma~\ref{lem:frey}, then the newform attached to $E_{A_0,Z_0}$ satisfies all conditions of Proposition~\ref{prop:sieve} for $j=j_0$ at every prime $\ell\nmid 66N$; so no sieve of this type can exclude $j_0$.
+\end{proposition}
+\begin{proof}
+Both $(\alpha_0^3)$ and $(w_0)$ equal $\prod\mathfrak p^{3e_\mathfrak p}$, so $u_0$ is a unit. Since $3\cdot4\equiv1\pmod{11}$, $\alpha_0=\alpha_0^{12}\alpha_0^{-11}\equiv (w_0u_0)^4\equiv u_0^4$ modulo $\Q^\times E^{\times11}$. The point on $T_{D,j_0}$ is \eqref{eq:charts} with $\beta$ replaced by an $11$th root of $\alpha_0\varepsilon^{-j_0}/q$, $q\in\Q^\times$. For the last claim take $(a,z)=(A_0,Z_0)\bmod\ell$: the Frobenius traces agree by construction, and the characters of $\alpha_0$ at primes above $\ell$ are those of $\pm\varepsilon^{j_0}q$, which is exactly what the sieve allows (the rational factor $q$ is the scaling freedom of $(a,z)$).
+\end{proof}
+
+For $D=2,3,5$ the pseudo-solutions (found with PARI's \texttt{thue} for all right-hand sides $\pm\prod p^{e_p}$, $e_p\le8$) are
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+$D$ & pseudo-solutions $(s;A_0,Z_0;w_0)$ & $j_0$\\
+\midrule
+$2$ & $(1;1,1;1)$, $(2;2,1;-4)$ & $1$\\
+    & $(1;-1,1;3)$, $(2;-2,1;12)$ & $7$\\
+    & $(1;2,1;-6)$, $(2;1,1;3)$ & $8$\\
+    & $(1;5,4;3)$, $(2;8,5;-12)$ & $10$\\
+$3$ & $(1;3,2;-3)$, $(2;2,1;1)$ & $1$\\
+$5$ & $(1;2,1;-3)$, $(2;5,2;75)$ & $4$\\
+\bottomrule
+\end{tabular}
+\end{center}
+and the set of $j_0$ coincides with the set of non-CM survivors in Proposition~\ref{prop:sieve}. So for these $D$ the sieve is optimal, and the survivors are given by the formula $j_0=4m$. We checked the same phenomenon for $D=7$ (pseudo-solution $2^3-7=1$, $j_0=1$; at level $2646$, $B$ even, nothing survives). The sieve does not always leave exactly the classes $j_0$: for $D=6$, $s=2$ (level $3888$), the classes $j=4$ and $j=8$ survive the sieve up to $\ell\le2500$ and the $11$-adic filter, both with the Frey curve of $6^2-3^3=9$, while the formula gives only $j_0=4$. Note that this pseudo-solution has $3\mid A_0$ with $3\mid D$, which never happens for genuine solutions (Lemma~\ref{lem:descent}).
+
+\section{The class \texorpdfstring{$j=0$}{j=0}}\label{sec:j0}
+
+\begin{proposition}\label{prop:j0}
+Let $E$ be a cubic field in which $7$ is inert. If $z\in E^\times$ has $\Tr_{E/\Q}(z^{11})=0$, then either $z^3\in\Q$ and $\Tr(z)=0$, or $z$ is a rational multiple of a root of $T^3+T-1$.
+Consequently, for $E=\Q(\sqrt[3]{D})$ with $D\in\{2,3,5\}$, the element $z^{11}$ is never of the form $uX+vX^2$ with $uv\ne0$; hence $j=0$ is impossible in Lemma~\ref{lem:descent}.
+\end{proposition}
+\begin{proof}[Sketch]
+The three conjugates of $z$ give a rational point on the quotient $C_0=F_{11}/S_3$ of the Fermat curve $x^{11}+y^{11}+z^{11}=0$, a curve of genus $5$ whose Jacobian has rank $1$ over $\Q$ \cite[Lemma~4.1]{Tz}.
+Normalising $z$ to be a unit at the prime above $7$, the reductions of the conjugates are Frobenius conjugates in $\F_{343}$, with $11$th powers summing to zero; this restricts the image to three residue discs of $C_0(\Q_7)$, the same for all cubic fields inert at $7$.
+An explicit Coleman integration on $C_0$ at $7$ (logarithms modulo $7^3$, two truncations, with a precision bound) shows that each of these discs contains only the points $Q_0$ (image of $(1,\omega,\omega^2)$) and $Q_1$ (image of the roots of $T^3+T-1$).
+Fibres over $Q_0$ and $Q_1$ are orbits, which gives the dichotomy.
+For a pure cubic field the discriminant square class is $-3$, not $-31$, so the second case is impossible; in the first, trace zero gives $z=bX+cX^2$ with $e_2(z)=-3Dbc=0$, so $z$ and $z^{11}$ are monomials.
+In Lemma~\ref{lem:descent} with $j=0$, $X^{11m}\alpha$ with $m=2$ ($s=1$) or $m=1$ ($s=2$) has the form $\pm(X^m\beta)^{11}=q(uX+vX^2)$ with $q\in\Q$ and $u,v$ proportional to $A,Z$ (see \eqref{eq:charts} below), both nonzero.
+\end{proof}
+
+\begin{remark}
+The only inputs are the rank statement of Tzermias (proved via Gross--Rohrlich) and standard properties of Coleman integrals on a curve with good reduction at $7$. The integrals are computed exactly in $\Z_7[t]/(t^3+t-1)$ modulo $7^{30}$ with an explicit error budget (all Frobenius cycles have $v_7(C_{30})=15>0$, so the linear system for the integrals has a unique solution), and the logarithms are needed only modulo $7^3$: $\log(Q_1-Q_0)=(126,336,336,98,266)$, primitive after division by $7$, spans the Mordell--Weil logarithm line. The computation was reproduced by an independent implementation. So Proposition~\ref{prop:j0} is a computer-assisted proof, not a conditional statement.
+\end{remark}
+
+\section{Trace curves and the genus-five quotient}\label{sec:trace}
+
+For $j\ne0$, put $m=2$ if $s=1$ and $m=1$ if $s=2$, and $z=X^m\beta$. Using $X^{11}=D^3X^2$ and $X^{22}=D^7X$,
+\begin{equation}\label{eq:charts}
+\varepsilon^jz^{11}=\pm\begin{cases} D^7\,(ZX^2-AX), & s=1,\\ D^3\,(DZX-AX^2), & s=2,\end{cases}
+\end{equation}
+so $z$ is a rational point of $T_{D,j}\colon\Tr(\varepsilon^jz^{11})=0$ with both nonconstant coefficients of $W=\varepsilon^jz^{11}$ nonzero.
+Write $W=c_2X(t+X)$ with $t=c_1/c_2\in\Q$; then
+\[
+t=-A/Z\quad(s=1),\qquad t=-DZ/A\quad(s=2).
+\]
+
+\begin{lemma}\label{lem:C}
+Let $z\in T_{D,j}(\Q)$ with parameter $t$, and let $t_0$ be the parameter of a fixed known point $P\in T_{D,j}(\Q)$. Put
+\[
+\kappa=\frac{(t_0+X)^3}{t_0^3+D},\qquad Y=\frac{t-X}{t+X},\qquad U^{11}=\kappa\,\frac{t^3+D}{(t+X)^3}.
+\]
+Then $U\in E$ (the right-hand side is an $11$th power in $E$), $(U,Y)\in C(E)$ where
+\[
+C\colon\ U^{11}=\frac{\kappa}{4}\,(1+3Y^2),
+\]
+$\kappa\equiv\varepsilon^{3j}$ modulo $E^{\times11}$, and $P$ maps to $U=1$. The map $T_{D,j}\to C$ (over $E$) is the quotient by a free action of $\Z/11$, and $C$ has genus $5$.
+\end{lemma}
+\begin{proof}
+From $W=c_2X(t+X)$ and $\Nm(W)=c_2^3D(t^3+D)$ one gets $(t^3+D)/(t+X)^3=\varepsilon^{-3j}(\Nm(z)/z^3)^{11}$. Evaluating at $t_0$ identifies $\kappa$ with $\varepsilon^{3j}$ times an $11$th power, so $\kappa(t^3+D)/(t+X)^3$ is an $11$th power.
+The identity $1+3Y^2=4(t^3+D)/(t+X)^3$ is immediate from $(t+X)(t^2-tX+X^2)=t^3+D$.
+For the quotient structure: over the splitting field, with $w_i=\varepsilon_i^{j/11}z_i$, $T$ becomes $w_1^{11}+w_2^{11}+w_3^{11}=0$, and the subgroup $(w_1,w_2,w_3)\mapsto(w_1,\zeta w_2,\zeta^{-1}w_3)$ is defined over $E$ and acts freely; $U$ and $Y$ are its invariants, and Riemann--Hurwitz gives genus $(45-1)/11+1=5$.
+\end{proof}
+
+Thus $T_{D,j}(\Q)$ injects into the set of $t\in\Q\cup\{\infty\}$ such that $\kappa(t^3+D)/(t+X)^3\in E^{\times11}$.
+The relevant data are:
+\begin{center}
+\begin{tabular}{cccccc}
+\toprule
+$D$ & $j$ & $\kappa$ & $t_0$ & origin of $P$ & discs of $t$ mod $121$\\
+\midrule
+$5$ & $4$ & $\varepsilon$ & $-2$ & $2^3-5=3$ & $91,\ \mathbf{119}$\\
+$3$ & $1$ & $\varepsilon^3=1-18X+12X^2$ & $-3/2$ & $2^3+1=9$ & $\mathbf{59},\ 86$\\
+$2$ & $1$ & $(X-1)^3$ & $-1$ & $1+1=2$ & $9,\ 90,\ \mathbf{120}$\\
+$2$ & $7$ & $1+X+X^2$ & $1$ & $(-1)^3+B^{11}=2$, $B^{11}=3$ & $\mathbf 1,\ 86$\\
+$2$ & $8$ & $(X-1)^2$ & $-2$ & $B^{11}=3$ & $63,\ \mathbf{119}$\\
+$2$ & $10$ & $1+100X-80X^2$ & $-5/4$ & $B^{11}=3$ & $\mathbf{29},\ 64,\ 104$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The bold residue is that of $t_0$. The last column lists all residues of $t$ modulo $121$ for which $U^{11}$ is a local $11$th power at both places above $11$
+(Lemma~\ref{lem:cover11}).
+
+\begin{lemma}\label{lem:cover11}
+Let $z\in T_{D,j}(\Q)$. Then $t\in\Z_{11}$ and $t\bmod121$ lies in the last column of the table.
+\end{lemma}
+\begin{proof}
+If $t$ is integral and $t\not\equiv -R\pmod{11}$, then $t+X$ and $t^3+D$ are units at both places and the condition depends only on $t\bmod121$; we enumerate.
+If $v_{11}(t)<0$ we put $u=1/t$ and enumerate $\kappa(1+Du^3)/(1+uX)^3$ over $u\in11\Z_{11}/121$: nothing survives.
+If $t\equiv-R\pmod{11}$ (``singular'' $t$), $m=v_{11}(t+R)\ge1$ at the linear place, and $t^3+D$ is $11^m$ times a rational unit. At the quadratic place $U^{11}$ has valuation $m$, so $11\mid m$; then $t\equiv -R\pmod{121}$, and $L_0$ of $\kappa/(t+R\omega)^3$ at the quadratic place has a nonzero $\omega$-coordinate, which cannot be cancelled by the rational unit $(t^3+D)/11^m$. So singular $t$ do not occur.
+\end{proof}
+
+\section{Coverage of the non-base discs}\label{sec:cover}
+
+\subsection{The Frey trace at \texorpdfstring{$\ell=11$}{l=11}}
+\begin{lemma}\label{lem:a11}
+Suppose $j\ne0$. Then $11\nmid B$, $E_{A,Z}$ has good reduction at $11$, and for the newform $f$ of Proposition~\ref{prop:sieve} one has $a_{11}(f)\equiv\pm a_{11}(E_{A,Z})\pmod{\mathfrak L}$.
+The value $a_{11}(E_{A,Z})$ up to sign depends only on $t\bmod 11$.
+\end{lemma}
+\begin{proof}
+$11\nmid B$ by Lemma~\ref{lem:11B}, so $11\nmid\Delta$. Both $\bar\rho_f$ and $\bar\rho_{E}$ are finite flat at $11$. If $E$ is ordinary at $11$, the restriction to the decomposition group is an extension of an unramified character by $\chi_{11}$ times an unramified character, and the unramified quotient sends Frobenius to the unit root, which is $\equiv a_{11}$; matching unramified characters gives $a_{11}(f)\equiv a_{11}(E)$ (the sign accounts for $\tau$). In the supersingular case both restrictions are given by fundamental characters of level $2$ and both traces are $\equiv0$.
+The curve $E_{A,Z}$ modulo $11$ depends on $(A:Z)$ up to quadratic twist, hence on $t$.
+\end{proof}
+
+For each $(D,j,s)$ and each non-base residue class in the table, every surviving form is incompatible with Lemma~\ref{lem:a11}, with one exception: $D=2$, $j=8$, $s=1$, disc $63$, where the forms $5,6,13,14$ of level $1728$ are compatible (they come from the pseudo-solution $(A,Z)=(-1,1)$).
+For $D=3,5$ the non-base disc is removed by the $2$-descent below; for $D=2$ the $2$-descent is needed only for the exceptional case.
+
+\subsection{\texorpdfstring{$2$}{2}-descent}
+Put $a=12/\kappa$ and $x=aU$. Then $C$ is isomorphic over $E$ to the hyperelliptic curve
+\[
+y^2=x^{11}-3a^{10},
+\]
+and we use the classical $x-\theta$ map to $L^\times/L^{\times2}$, $L=E[x]/(x^{11}-3a^{10})$ (degree $33$ over $\Q$), with $S$ the primes above $2$, $3$, $11$ (and the real sign condition).
+\begin{proposition}\label{prop:2descent}
+\begin{enumerate}
+\item ($D=5$) Every point of $T_{5,4}(\Q)$ has $t\equiv-2\pmod{121}$: the disc $91$ is excluded because the $2$-Selmer image at the bad places is the line of $P$ while points with $t\equiv91$ have odd valuation of $U-\alpha_{\mathfrak l}\zeta_{11}$ above the linear place.
+\item ($D=3$) Every point of $T_{3,1}(\Q)$ has $t\equiv-3/2\pmod{121}$: the image of the $2$-Selmer group in the bad-place localization has $8$ elements, and none matches the local profile of $t\equiv86$.
+\item ($D=2$, $j=8$, $s=1$) The chart $s=1$ (that is, $v_2(t)\le0$) contains no point of $T_{2,8}(\Q)$ with $t\equiv63\pmod{121}$; in fact no point at all with $v_2(t)\le0$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}[Outline]
+For (1) and (2) we use: the full bad-place localization of the $S$-units has the maximal rank, so the bad-place image of the Selmer group is computed without a class group certificate; the local images at $2,3,11$ attain their theoretical dimensions. The local profile of a rational parameter $t$ is locally constant in $t$; for odd $t$, i.e. $t=-r+2^{11k}u$ with $r^3=D$ in $\Z_2$, the profile is independent of $k\ge2$ by a dominance argument, and $k=1$ is enumerated. At $11$ the profile of the non-base disc is determined by a valuation argument in the cyclotomic factor.
+For (3) we use the class-independent localization of Remark~\ref{rem:grh} (the image of $L(S,2)$ is isotropic for the Hilbert pairing, hence equals the $23$-dimensional image of the $S$-units), the Hilbert pairing to replace incomplete local images by a safe superset of the Selmer group, the real sign, and an exhaustive enumeration of $2$-adic profiles of $t$ with $v_2(t)\le0$: all odd $t$ modulo $2^{12}$ and all $t=u/2^k$ with $1\le k\le16$. Local constancy: at the relevant places $v_P(x)=66$, $v_P(\theta)=60$, so a perturbation with $v_\pi\ge 6$ does not change the class; the case $v_2(t)\le-2$ coincides with the profile at $t=\infty$.
+\end{proof}
+
+\section{The cyclotomic descent}\label{sec:phi}
+
+Let $J=J_C$ and $\Gamma=J(E)$. Over $F_0=E(\mu_{11})$ the automorphism $\sigma\colon U\mapsto\zeta_{11}U$ gives $\Z[\zeta_{11}]\subset\operatorname{End}J$, and $\phi=1-\sigma$ satisfies $\phi^{10}=11\cdot(\text{unit})$.
+\begin{lemma}\label{lem:tors}
+$J(E)_{\rm tors}=0$ for $D=2,3,5$ and all $j$ in question.
+\end{lemma}
+\begin{proof}
+For two good primes $p$ with $11\nmid p$ the orders $\#J(\F_\mathfrak p)$ have gcd dividing $22$; $J[2](E)=0$ because $x^{11}-3a^{10}$ is irreducible over $E$, and $J[11](E)=0$ from the action of $\sigma$ at a prime $\equiv1\pmod{11}$.
+\end{proof}
+
+Put $M_i=\Gamma\cap\phi^iJ(F_0)$. By \cite{Sch} the map $J(F_0)/\phi J(F_0)\to F_0(\theta)^\times/11$ given by $(Y-\theta)$, $\theta^2=-1/3$, is injective (the dual kernel is generated by the rational divisor $(0,\theta)-\infty$). The quotients $M_i/M_{i+1}$ are $\F_{11}$-spaces on which $\operatorname{Gal}(F_0/E)$ acts by $\chi^{-i}$, $\chi$ the mod-$11$ cyclotomic character; we say they have \emph{weight} $-i\bmod10$. One has $M_{10}=11\Gamma$ and $\operatorname{rank}\Gamma=\sum_{i<10}\dim M_i/M_{i+1}$. Let $d_k$ denote the dimension of the weight-$k$ layer.
+
+\begin{lemma}[Global inputs]\label{lem:global}
+\begin{enumerate}
+\item The first layer $M_0/M_1$ is generated by $P$ (class number one of $E(\omega)$; the image of $P$ is nonzero).
+\item The weight-$k$ evaluation image lies in an explicit space of global units of $F_0$ of the given $\chi$-type (``ambient''); its dimension is $1$ or $2$ for $k=5,\dots,9$, the class groups contributing nothing:
+$\Cl(F^+)[11]=0$ (certified by \texttt{bnfcertify}) and $\Cl(F_0)[11]=0$, by Lemma~\ref{lem:refl}.
+\item (Reflection) For $k=1,\dots,4$, a global weight-$k$ class is unramified at both places above $11$ (Section~\ref{sec:local}); by equivariant Kummer duality $d_k\le c(1-k)=0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{lemma}[Reflection]\label{lem:refl}
+For $D=2,3,5$ one has $\Cl(F_0)[11]=0$.
+\end{lemma}
+\begin{proof}
+Write $c(k)=\dim\Cl(F_0)[11]_{\chi^k}$. Since $[F_0:F^+]=2$, $\sum_{k\ \rm even}c(k)=\dim\Cl(F^+)[11]=0$. Let $V$ be the group of virtual units of $F_0$ modulo $11$th powers, viewed as an $\F_{11}[\operatorname{Gal}(F_0/E)]$-module, and write $V_{\chi^j}$ for its $\chi^j$-eigenspace, so that $\dim$ always means $\F_{11}$-dimension and $R\subset V$ the radical of the maximal unramified abelian extension of exponent $11$; by class field theory and Kummer duality $\dim R_{\chi^j}=c(1-j)$ \cite[Th.~2.8]{Gras}. For even $j\neq0$ the unit lattice has multiplicity $2$ in weight $j$ (one real place and one complex place of $E$), so $\dim V_{\chi^j}=2+c(j)=2$. At each place of $F_0$ above $11$ the only unramified Kummer line has character $\chi$, so $R_{\chi^j}$ localizes to zero for even $j$. For $j=2,4,6,8$ the projections to weight $j$ of the cyclotomic unit $\prod_a(1+\zeta_{11}^a)^{a^{-j}}$ and of an explicit unit of $F_0$ (an algebraic unit, checked by its norm $\pm1$) have independent localizations at the two places of $E$ above $11$ taken together (rank $2$; for $D=2$, $j=2$, the quadratic place alone gives rank $1$ and the linear place is needed). Hence $c(1-j)=0$. Finally $c(1)=0$ because $\varepsilon$ is not an $11$th power at the linear place. So all $c(k)$ vanish.
+\end{proof}
+
+\section{Local images at \texorpdfstring{$11$}{11}}\label{sec:local}
+
+Let $K$ be the completion of $E$ at $\mathfrak l$ or $\mathfrak q$ ($f=1$ or $2$), $H=K(\zeta_{11})$, $\lambda=\zeta_{11}-1$, $b=\kappa/4$.
+By Poonen--Schaefer the index $\#J(H)/\phi J(H)$ is $11^5$ for $f=1$ and $11^{11}$ for $f=2$.
+Write $b=\tau(1+11h)$ with $\tau$ a Teichm\"uller unit; $b$ is an $11$th power iff $h\equiv0\pmod{11}$. If not, let $b_0$ be the Teichm\"uller $11$th root of $\tau$ and $D_0=(\tau/b-1)/3$, of valuation $10$ in $H$.
+
+\begin{definition}
+The place is in regime
+\textbf{R1} if $b$ is an $11$th power in $K$;
+\textbf{R2} if not, and the leading coefficient of $D_0$ is a nonsquare in the residue field;
+\textbf{R3} if not, and it is a nonzero square $y_5^2$.
+\end{definition}
+
+In R1 the local image is spanned by points near a rational Weierstrass point $(a,0)$, of depths $6,\dots,10$ (weights $6,7,8,9,0$, multiplicity $f$), and for $f=2$ one unramified class.
+In R2 one passes to the unramified quadratic extension $H'$ in which $Y_0=\sqrt{D_0}$ exists and takes norms of explicit point differences from $H'$ to $H$; the weights are the same.
+\begin{lemma}[Regime R3]\label{lem:R3}
+In regime R3, $Y_0=\sqrt{D_0}\in H$ with $v(Y_0)=5$, $P_0=(b_0,Y_0)\in C(H)$, and the local image of $J(H)/\phi J(H)$ has the basis
+\begin{center}
+\begin{tabular}{llll}
+\toprule
+depth & generator & leading coefficient & number\\
+\midrule
+$5$ & $[P_0-\iota P_0]$ & $-2y_5/\theta$ & $1$\\
+$6$ & $[(U,Y_0+c\lambda^6)-P_0]$, $\Tr(6y_5c)=0$ & $-c/\theta$ & $f-1$\\
+$7,8,9,10$ & $[(U,Y_0+c\lambda^k)-P_0]$ & $-c/\theta$ & $f$ each\\
+$11$ & $[(U,Y_0+c\lambda^{11})-P_0]$, $\Tr(c/\theta)\neq0$ & unramified & $f-1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $\iota$ is the hyperelliptic involution. In total $5f+(f-1)$ classes, equal to the index.
+\end{lemma}
+\begin{proof}
+For $Y=Y_0+c\lambda^k$, $(1+3Y^2)/(1+3Y_0^2)\in U_{k+5}$; for $k\ge7$ this is in $U_{12}\subset H^{\times11}$, and for $k=6$ it lies in $U_{11}$ with leading coefficient $6y_5\bar c$, and it is an $11$th power iff the absolute trace vanishes. So $U=b_0\cdot(\text{ratio})^{1/11}\in H$ exists. Evaluating, $(Y-\theta)/(Y_0-\theta)\equiv1-(c/\theta)\lambda^k$, and $(Y_0-\theta)/(-Y_0-\theta)\equiv1-(2y_5/\theta)\lambda^5$. An $11$th power in $U_1$ lies in $U_{11}$, so classes of different depths $\le10$ are independent, and within a depth the coefficients are independent by choice. For $f=1$, $\bar\theta=-\theta$ forces $\Tr(c/\theta)=0$, so there is no depth-$11$ class, in accordance with the index $11^5$. Depth $k$ has character $\chi^k$.
+\end{proof}
+
+The regimes of the curves are:
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+$D$ & $j$ & linear place & quadratic place\\
+\midrule
+$5$ & $4$ & R1 & R2\\
+$3$ & $1$ & R1 & R2\\
+$2$ & $1,7$ & R3 & R2\\
+$2$ & $8$ & R2 & R3\\
+$2$ & $10$ & R1 ($b\equiv1\bmod121$; $P$ in a Weierstrass disc) & R3\\
+\bottomrule
+\end{tabular}
+\end{center}
+In particular a global class of weight $k\in\{1,2,3,4\}$ localizes to $0$ or to the unramified line at both places, which is what Lemma~\ref{lem:global}(3) needs. The weight-$5$ class $D_5$ exists only in R3; there one checks directly that the localization of the (two-dimensional) global weight-$5$ ambient at the quadratic place is injective, which is all that is needed below.
+
+\section{Raw logarithms and the uniqueness functional}\label{sec:functional}
+
+Let $\Lambda=(\Lambda_0,\dots,\Lambda_4)$ be the abelian logarithm on $J(E_v)$ attached to the differentials $\omega_i=U^{i}\,dU/Y$ ($i=0,\dots,4$; a basis of holomorphic differentials of $C$, normalised by the formal group at infinity).
+At the linear place it takes values in $\Z_{11}^5$ and at the quadratic place in $\OO_K^5$, after scaling; we write the reduction modulo $11$ of the pair as a vector in $\F_{11}^{15}$ (``raw logarithm'') and obtain a homomorphism
+\[
+\sigma_{\rm raw}\colon \Gamma/11\Gamma\to\F_{11}^{15}.
+\]
+\begin{lemma}[Local rows]\label{lem:rows}
+At each place, the trace generators $B_k=\Tr_{H/K}(\phi^{10-k}D_k)$ ($D_k$ the depth-$k$ generators of Section~\ref{sec:local}) have integral raw logarithms. Their residues (``rows'') have rank $5$ at the linear place and rank $9$ at the quadratic place, and the deep rows ($k\le 9$ resp.\ $k\le8$ in the respective numbering) have ranks $4$ and $8$.
+\end{lemma}
+These rows are computed from exact power series: at the linear place in R1 by an explicit formula with one critical correction at $k=6$; in R2 and R3 from the sparse two-variable expansion of $(1+3Y^2)^{-1/2}$ about $P_0$, with explicit Artin--Schreier roots in $\F_{11^4}$ for the critical weight $6$.
+
+\begin{proposition}[Injectivity]\label{prop:inj}
+$\sigma_{\rm raw}$ is injective.
+\end{proposition}
+\begin{proof}
+If $\sigma_{\rm raw}(Q)=0$, the linear rows are independent, so the local first-layer invariant of $Q$ vanishes; since $M_0/M_1$ is spanned by $P$, whose first linear row coefficient is nonzero, $Q\in M_1$. At the quadratic place, vanishing of the raw log and independence of the deep rows put $Q$ in the local $\phi^9$-subgroup. Inductively, if $Q=\phi^iR$ globally and $Q=\phi^{i+1}R'$ locally, $\phi(R-\phi R')$ lies in the image of $J[\phi^i]$ which has weight $0$, while the global class of $R$ in $M_i/M_{i+1}$ has weight $-i\neq0$; injectivity of localization on the weight $-i$ ambient forces that class to vanish, so $Q\in M_{i+1}$. After the weights with $d_k$ possibly nonzero ($k=5,\dots,9$), $Q\in M_{10}=11\Gamma$.
+\end{proof}
+
+\begin{proposition}[Tangent]\label{prop:tangent}
+For $t\in t_0+121\Z_{11}$, write $w=(t-t_0)/11$ and $m=v_{11}(w)\ge1$. The point $Q_t\in C(E_v)$ with parameter $t$ satisfies
+\[
+\Lambda([Q_t-P])=w\,(c+11^mL_t)
+\]
+with $L_t$ integral, where $c\in\F_{11}^{15}$ is the reduction of the vector whose $i$-th coordinate at each place is $3\kappa X/(t_0+X)^2$ (evaluated at $X=R$, resp.\ $X=R\omega$), in the normalisation of Lemma~\ref{lem:rows}.
+This follows from $U^i\,dU/Y=\frac{3\kappa X}{11}\,U^{i-10}(t+X)^{-2}\,dt$ on the image of the $t$-line, $U(P)=1$, and the uniform expansion of the integrand in $t-t_0$.
+\end{proposition}
+
+\begin{theorem}\label{thm:unique}
+For each curve in the table of Section~\ref{sec:trace} there is a linear functional $f\colon\F_{11}^{15}\to\F_{11}$ which vanishes on $\sigma_{\rm raw}(\Gamma)$ and satisfies $f(c)\neq0$:
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+$D$ & $j$ & $f(c)$ & dimension of admissible $f$\\
+\midrule
+$5$ & $4$ & $3$ & $1$\\
+$3$ & $1$ & $5$ & $1$\\
+$2$ & $1$ & $(2,10,4)$ & $3$\\
+$2$ & $7$ & $(9,2,10)$ & $3$\\
+$2$ & $8$ & $(8,7,5)$ & $3$\\
+$2$ & $10$ & $(4,9,9)$ & $3$\\
+\bottomrule
+\end{tabular}
+\end{center}
+(For $D=2$ we list $f(c)$ on a basis of the admissible functionals.) Consequently the only rational point of $T_{D,j}$ with $t\equiv t_0\pmod{121}$ is $P$.
+\end{theorem}
+\begin{proof}
+$f$ must kill: all deep rows at both places (these span the raw image of $M_1\cap(\text{deep})$), the raw log of $P$, and the raw log of every global weight-$9$ class. The last is the only nontrivial condition: a global weight-$9$ class is determined by its quadratic localization (the global weight-$9$ ambient has rank $2$ for $D=3,5$ and its quadratic localization has rank $1$ for $D=2$), and this forces a linear relation between its linear and quadratic $k=9$ coefficients; for $D=5$ it is $10x-9y-2z=0$. Weights $5$--$8$ are killed by the deep rows. Then $f\circ\sigma_{\rm raw}=0$ on $\Gamma$ because $\Gamma=\Z P+M_1$.
+
+Now let $Q\in T_{D,j}(\Q)$, $Q\ne P$, with $t\equiv t_0\pmod{121}$, and let $s\ge0$ be maximal with $[Q-P]\in 11^s\Gamma$ ($\Gamma$ is torsion free, Lemma~\ref{lem:tors}). By Proposition~\ref{prop:tangent} the raw log of $[Q-P]$ is divisible by $11^m$, so $s\le m$; if $s<m$, the primitive quotient $11^{-s}[Q-P]$ has raw log $0$, contradicting Proposition~\ref{prop:inj}. So $s=m$ and the raw log of the quotient is $uc$ with $u\in\F_{11}^\times$; then $0=f(uc)=uf(c)\neq0$, a contradiction.
+\end{proof}
+
+\begin{remark}
+For $D=2$ the space of admissible $f$ is $3$-dimensional, and $f(c)$ is nonzero for every choice of basis and every conjugation convention for the weight-$5$ classes. For $j=10$ the point $P$ lies in the residue disc of a Weierstrass point at the linear place, and its logarithm is computed by the series
+$\Lambda_i(P)=\frac{6b}{11}a^{i-10}\sum_n\binom{(i-10)/11}{n}3^nY_P^{2n+1}/(2n+1)$, using that $2(W-\infty)$ is principal.
+\end{remark}
+
+\section{Proof of Theorem~\ref{thm:main}}\label{sec:proof}
+
+Let $(A,B,Z)$ be a solution. By Lemmas~\ref{lem:descent}--\ref{lem:filter}, Proposition~\ref{prop:sieve} and Proposition~\ref{prop:j0}, $j$ is one of the values in the table of Section~\ref{sec:trace}, and $z=X^m\beta$ is a rational point of $T_{D,j}$ with parameter $t$ as in \eqref{eq:charts}. By Lemma~\ref{lem:cover11}, Lemma~\ref{lem:a11} and Proposition~\ref{prop:2descent}, $t\equiv t_0\pmod{121}$, and by Theorem~\ref{thm:unique}, $t=t_0$. Now:
+\begin{itemize}
+\item $D=5$, $t_0=-2$: $s=1$ gives $A=2Z$, so $|Z|=1$ and $|B|^{11}=3$; $s=2$ gives $2A=5Z$, so $5\mid A$, excluded by Lemma~\ref{lem:descent}.
+\item $D=3$, $t_0=-3/2$: $s=1$ gives $2A=3Z$, so $3\mid A$, excluded; $s=2$ gives $A=2Z$, so $(A,Z)=\pm(2,1)$ and $B^{11}=9-8=1$.
+\item $D=2$, $j=1$, $t_0=-1$: $s=1$ gives $A=Z=\pm1$ and $B^{11}=1$; $s=2$ gives $A=2Z$, so $2\mid A$, excluded.
+\item $D=2$, $j=7$, $t_0=1$: $s=1$: $A=-Z$, $B^{11}=3$; $s=2$: $A=-2Z$, excluded.
+\item $D=2$, $j=8$, $t_0=-2$: $s=1$: $A=2Z$, excluded; $s=2$: $A=Z$, $B^{11}=3$.
+\item $D=2$, $j=10$, $t_0=-5/4$: $s=1$: $(A,Z)=\pm(5,4)$, $B^{11}=2\cdot64-125=3$; $s=2$: $(A,Z)=\pm(8,5)$, excluded ($2\mid A$).
+\end{itemize}
+This proves Theorem~\ref{thm:main}. \qed
+
+\begin{remark}[Class groups]\label{rem:grh}
+No class group is assumed. Besides Lemma~\ref{lem:refl}, the only class group that occurs is that of the degree-$33$ field $L$ in the $2$-descent of Proposition~\ref{prop:2descent}(3), and it is not needed: the $23$ verified $S$-units of $L$ ($S$ the primes above $2,3,11$) have full rank $23=r_S+1$ under the complete bad-place and real square-class localization, so the localization of the Selmer group is computed exactly whatever $\Cl(L)$ is. Indeed, let $L(S,2)\subset L^\times/L^{\times2}$ be the group of classes unramified outside $S$, and consider its image in $\bigoplus_{v\in S\cup\{\infty\}}L_v^\times/L_v^{\times2}$, a space of total dimension $46$ carrying the sum of the local Hilbert pairings. By the product formula this image is isotropic, so its dimension is at most $23$. The $23$ $S$-units already give a $23$-dimensional subspace of it, so the image of $L(S,2)$ equals the image of the $S$-units. The Selmer group lies in $L(S,2)$, so its bad-place image is cut out inside the image of the $S$-units by the local conditions, without any information on $\Cl(L)$.
+\end{remark}
+
+\section{Computations}\label{sec:comp}
+All scripts are in the repository \texttt{github.com/chromealex/hodge}, branch \texttt{feature/beal-search}, directory \texttt{beal-search/family-x3dy3}:
+\texttt{levels-proof/tate\_prec.py}, \texttt{levels-proof/classes.py} (conductors, Lemma~\ref{lem:tate}), \texttt{jsieve.py} (joint sieve), \texttt{padic11.py} (Lemma~\ref{lem:filter}),
+\texttt{curve/cover11.py} (Lemma~\ref{lem:cover11}), \texttt{D2/sieve11all.py} (Lemma~\ref{lem:a11}), \texttt{descent2/} (Proposition~\ref{prop:2descent}),
+\texttt{T31/verifyT.py} and \texttt{D2/} (Sections~\ref{sec:local}--\ref{sec:functional}). The $D=5$ computation reproduces, with our own unit basis, the functional $f=(6,0,7,8,5,5,3,4,6,10,10,9,7,0,0)$, $f(c)=3$; this is a check of the $D$-general code.
+Every number in the tables was recomputed by a second implementation, written separately from the formulas and not sharing code with the first (directory \texttt{verification/proofs-review/} on branch \texttt{main} of the same repository); this includes the conductor table, the reflection ranks of Lemma~\ref{lem:refl}, the $S$-unit localization of Remark~\ref{rem:grh} and the pseudo-solution table.
+
+
+\section*{Declarations}
+\noindent The author has no competing interests to declare. No external funding was received for this work.
+All scripts used for the computations are publicly available in the repository \url{https://github.com/chromealex/hodge}.
+
+\section*{Methods and use of AI tools}
+\noindent The computations (descents, class group and unit computations, modular-form sieves, Chabauty--Coleman computations), the literature search, a first draft of the arguments and of the text, and independent re-checks of all proofs were carried out with the assistance of an AI system (Claude Opus 5.5, Anthropic) working under the author's direction. Every computation was re-done independently with separate code; all scripts are publicly available in the repository cited above. The author has checked the arguments and takes full responsibility for the content of the manuscript.
+
+\begin{thebibliography}{99}
+\bibitem{BD} M.~A.~Bennett and S.~R.~Dahmen, \emph{Klein forms and the generalized superelliptic equation}, Ann. of Math. 177 (2013), 171--239.
+\bibitem{BCDT} C.~Breuil, B.~Conrad, F.~Diamond and R.~Taylor, \emph{On the modularity of elliptic curves over $\Q$}, J. Amer. Math. Soc. 14 (2001), 843--939.
+\bibitem{Col} R.~F.~Coleman, \emph{Effective Chabauty}, Duke Math. J. 52 (1985), 765--770.
+\bibitem{DG} H.~Darmon and A.~Granville, \emph{On the equations $z^m=F(x,y)$ and $Ax^p+By^q=Cz^r$}, Bull. London Math. Soc. 27 (1995), 513--543.
+\bibitem{Gras} G.~Gras, \emph{Analysis of the classical cyclotomic approach to Fermat's last theorem}, Publ. Math. Besan\c{c}on (2010), 85--119.
+\bibitem{PARI} The PARI~Group, \emph{PARI/GP version 2.19}, Univ. Bordeaux.
+\bibitem{PS} B.~Poonen and E.~F.~Schaefer, \emph{Explicit descent for Jacobians of cyclic covers of the projective line}, J. reine angew. Math. 488 (1997), 141--188.
+\bibitem{RG} M.~Ratcliffe and B.~Grechuk, \emph{Generalised Fermat equation: a survey of solved cases}, arXiv:2412.11933.
+\bibitem{Ribet} K.~A.~Ribet, \emph{On modular representations of $\operatorname{Gal}(\bar\Q/\Q)$ arising from modular forms}, Invent. Math. 100 (1990), 431--476.
+\bibitem{Sil2} J.~H.~Silverman, \emph{Advanced Topics in the Arithmetic of Elliptic Curves}, GTM 151, Springer, 1994.
+\bibitem{S2n} A.~Silaev, \emph{The equations $x^3+y^q=2^n$}, submitted.
+\bibitem{Sch} E.~F.~Schaefer, \emph{Computing a Selmer group of a Jacobian using functions on the curve}, Math. Ann. 310 (1998), 447--471.
+\bibitem{Stoll} M.~Stoll, \emph{Chabauty without the Mordell--Weil group}, in: Algorithmic and Experimental Methods in Algebra, Geometry, and Number Theory, Springer 2017; arXiv:1506.04286.
+\bibitem{Tz} P.~Tzermias, \emph{Parametrization of low-degree points on a Fermat curve}, Acta Arith. 108 (2003), 25--35.
+\bibitem{TzAut} P.~Tzermias, \emph{The group of automorphisms of the Fermat curve}, J. Number Theory 53 (1995), 173--178.
+\end{thebibliography}
+
+\end{document}
