@@ -1,0 +1,13 @@
+# kforce.c summary lines (gcc -O2; ranges run in parallel); certificates in kforce_cert.txt
+# FAIL q=5 |S|=3 after 247 primes l
+# FAIL q=7 |S|=2 after 214 primes l
+# FAIL q=11 |S|=2 after 198 primes l
+# primes q in [5,12]: 3, failures: 3, total l used: 0, max #l per q: 0, max l: 0
+# primes q in [13,15000]: 1749, failures: 0, total l used: 1800, max #l per q: 3, max l: 7951327
+# primes q in [15001,26000]: 1106, failures: 0, total l used: 1109, max #l per q: 2, max l: 12030913
+# primes q in [26001,34000]: 778, failures: 0, total l used: 779, max #l per q: 2, max l: 19509577
+# primes q in [34001,41338]: 687, failures: 0, total l used: 688, max #l per q: 2, max l: 26917087
+# primes q in [41339,80000]: 3512, failures: 0, total l used: 3516, max #l per q: 2, max l: 47227801
+# primes q in [80001,110000]: 2616, failures: 0, total l used: 2618, max #l per q: 2, max l: 77979529
+# primes q in [110001,135000]: 2123, failures: 0, total l used: 2124, max #l per q: 2, max l: 88655821
+# primes q in [135001,159486]: 2061, failures: 0, total l used: 2061, max #l per q: 1, max l: 123584017
