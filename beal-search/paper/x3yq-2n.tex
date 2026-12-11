@@ -63,6 +63,7 @@ In the language of \eqref{eq:gfe} it says that for $q\ge5$ no primitive solution
 
 \begin{remark}
 For $n=1$ the equation $A^3+B^q=2$ asks for the integral points of the curve $x^3+y^q=2$ other than $(1,1)$. This is not a Beal-type case, and we do not settle it: both Frey curves are then congruent to the curves of the trivial solution. For $q=5,7$ our argument treats only the residue disc at infinity.
+For large $q$ the case $n=1$ yields to linear forms in logarithms. Every solution has $x$ odd and $\gcd(B,6)=1$, and $x-\sqrt[3]2=\varepsilon^k\alpha^q$ in $\Z[\sqrt[3]2]$ with $\varepsilon=1+\sqrt[3]2+\sqrt[3]4$ and $|k|\le(q-1)/2$. The kit of Mignotte and Voutier~\cite{MV} for three logarithms, the two-logarithm bounds of Laurent~\cite{Laurent} and Gouillon~\cite{Gouillon}, and a congruence sieve showing $|B|>10^5$ for $q>31$ give the following. \emph{For every prime $q>1.79\cdot10^9$ the equation $x^3+y^q=2$ has no integral solution with $|y|>1$.} Without the sieve the same argument gives $q>8.41\cdot10^9$. All inequalities were checked in interval arithmetic. For $5\le q\le 1.79\cdot10^9$ the case $n=1$ remains open.
 \end{remark}
 
 \subsection*{Strategy for $q=5$}
@@ -446,6 +447,9 @@ The method applies to $A^3+B^q=2^n$ for other primes $q$: one needs the class gr
 \bibitem{CS} I.~Chen, S.~Siksek, \emph{Perfect powers expressible as sums of two cubes}, J. Algebra 322 (2009), 638--656.
 \bibitem{BPR} Yu.~Bilu, P.~Parent, M.~Rebolledo, \emph{Rational points on $X_0^+(p^r)$}, Ann. Inst. Fourier 63 (2013), 957--984.
 \bibitem{BDMTV} J.~Balakrishnan, N.~Dogra, J.~S.~M\"uller, J.~Tuitman, J.~Vonk, \emph{Explicit Chabauty--Kim for the split Cartan modular curve of level $13$}, Ann. of Math. 189 (2019), 885--944.
+\bibitem{MV} M.~Mignotte, P.~Voutier, \emph{A kit for linear forms in three logarithms}, arXiv:2205.08899.
+\bibitem{Laurent} M.~Laurent, \emph{Linear forms in two logarithms and interpolation determinants II}, Acta Arith. 133 (2008), 325--348.
+\bibitem{Gouillon} N.~Gouillon, \emph{Explicit lower bounds for linear forms in two logarithms}, J. Th\'eor. Nombres Bordeaux 18 (2006), 125--146.
 \bibitem{Mih} P.~Mih\u{a}ilescu, \emph{Primary cyclotomic units and a proof of Catalan's conjecture}, J. reine angew. Math. 572 (2004), 167--195.
 \end{thebibliography}
 \end{document}
