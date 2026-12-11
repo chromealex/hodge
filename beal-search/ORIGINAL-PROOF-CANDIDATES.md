@@ -3489,3 +3489,21 @@ Non-t0 11-adic discs killed by the Frey trace at l=11 itself (a_11(f) ≡ ±a_11
 (killed by exhaustive 2-adic Selmer profiles: v2(t)>=1 forced; GRH for a degree-33 field). t0-discs: AR146 functional,
 f(c) != 0 for all four curves. Result: A^3+B^11=2Z^3 only ±(1,1,1); =4Z^3 none. Conditions: AR64, sampled levels,
 GRH for Cl(F0)[11] (cert running), retained AR lemmas. Files: family-x3dy3/D2/D2-CLOSE.md, D2-J8-STATUS.md.
+
+## D2-U / LEVELS / PSEUDO — family A^3+B^11=D^s Z^3 (D=2,3,5): conditions removed, paper draft (2026-12-11)
+Paper draft: beal-search/paper/x3y11-dz3.tex (theorem now unconditional, computer-assisted). New items for review:
+1. LEVELS (levels-proof/tate_prec.py, classes.py): Tate's algorithm with explicit absolute p-adic precision; every
+   divisibility test is decided by known digits or the residue class is split. WLOG Z (or A) fixed by twisting with
+   squares u in Z_p^x (E_{uA,uZ} = twist by u). All classes decided (M<=60); table = paper Lemma lem:tate (levels
+   1350/10800, 486/3888, 1728/432 confirmed, one tau suffices). Implementation agrees with PARI elllocalred on 3000
+   random curves. 3∤B for D=2,5: d ≢ ±1 mod 9.
+2. D=2 Cl(F0)[11]=0 WITHOUT GRH (T31/refl.py, refl-D2.txt): AR97/98 reflection with joint localization at BOTH
+   places over 11: rank 2 in weights 2,4,6,8 (quadratic alone rank 1 at weight 2); Cl(F+)[11]=0 certified; c(1)=0
+   (eps^10 ≡ 45 mod 121 at linear place).
+3. D=2 j=8 2-descent without Cl(L): AR125 argument, descent2/runQD2.py: 23 verified S-units, full bad-place+real
+   localization rank Q=23=r_S+1, 2 ∈ S so ker = C_S ⊂ ker T.
+4. Pseudo-solutions (paper Prop prop:pseudo, pattern/sunit.py): if (A0,Z0) has D^sZ0^3-A0^3 supported on primes
+   of 6D and (alpha0) on totally ramified primes, then alpha0^3/w0 = ±eps^m and alpha0 ∈ ±eps^(4m) Q^* E^*11; its
+   Frey curve passes every sieve for j=4m. Survivor sets for D=2,3,5,7 coincide with these j; D=6 (s=2, N=3888)
+   has an extra survivor j=8 (same form, pseudo-solution (3,1) with 3|A) — so no general converse.
+5. j=0 (AR63/64) recast as unconditional computer-assisted proof (Tzermias rank 1 + Coleman at 7).
