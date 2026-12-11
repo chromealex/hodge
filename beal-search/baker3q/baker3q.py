@@ -143,7 +143,8 @@ print(f"A2 = 6 h2 = {A2:.6f}, A3 = pi/3 (zeta6), A1 = 2t + 3h2 + 0.5/q")
 print(f"Matveev 3-log bound (valid for every k, j): q < {QM3:.4e}")
 
 # ---------------------------------------------------------------------------
-# Laurent 2008, Corollary 2 (general complex case), constants C1(m)
+# Laurent 2008, Corollary 1 (general complex case; Table 1 constants C1(m)); +0.38 used where
+# the published Cor. 1 has +0.21 (weaker, hence valid). Printed as "Cor. 2" below for historical reasons.
 # ---------------------------------------------------------------------------
 LAURENT_C1 = {10: 32.3, 12: 29.9, 14: 28.2, 16: 26.9, 18: 26.0, 20: 25.2, 22: 24.5,
               24: 24.0, 26: 23.5, 28: 23.1, 30: 22.8}

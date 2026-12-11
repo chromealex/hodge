@@ -93,7 +93,7 @@ because |z| > 1. Hence log β1, log β2 and log ζ are Q-linearly independent (k
 |---|---|---|---|
 | k = 0, j = 0 | Liouville: \|Λ\| ≥ q\|β1-1\| ≥ q·e^{-6h(β1-1)} | q < 18 | q < 8 |
 | k = 0, j ≠ 0 | Gouillon 2006, Thm 2.1, with α1 = β1 and α2 = ζ (a root of unity is allowed) | 9.5·10^6 | 2.6·10^6 |
-| k ≠ 0, j = 0 | Laurent 2008, Cor. 2 (general case), on β1, β2; D = 3 | 1.3·10^6 | 6.0·10^5 |
+| k ≠ 0, j = 0 | Laurent 2008, Cor. 1 (general case, Table 1 C1(m)), on β1, β2; D = 3 | 1.3·10^6 | 6.0·10^5 |
 | k ≠ 0, j ≠ 0 | Mignotte–Voutier kit, Thm 2.1, with α's = β1^{±1}, β2^{±1}, ζ^{±1}; D = 3 | **8.41·10^9** | **1.79·10^9** |
 | (any) | Matveev Thm 2.1, n = 3, D = 6, χ = 2 (a priori bound only) | 2.94·10^15 | 1.94·10^15 |
 | k = 0 (comparison only) | Matveev, n = 2 | 7.6·10^12 | — |
@@ -133,7 +133,8 @@ t ≥ t0. The other two values are a_B = ρφ2 + 6h(β2) and a_C = ρπ/3.
 * c3 = (3m^2)^{1/3}L;
 * R_i, S_i, T_i = ⌊c_i·(products of a's)⌋.
 
-By kit §5.2, (2.9)–(2.13) then hold for every t. We also check them literally, at
+By kit §5.2, (2.9)–(2.13) then hold for every t. (Independently of §5.2, `baker3q_interval.py`
+proves them for all t ≥ t0 for the chosen parameters; see §9.) We also check them literally, at
 t = t0·{1, 1.5, 3, 10, 100, 10^4}, in `kit_direct_check`.
 
 **Checking (2.8) for all t ≥ t0.** (2.8) is
@@ -164,8 +165,12 @@ worst one is kept.
    |u_P| ≤ |u_B|/2 + 3.57|u_C|. Eliminate either the ζ-term or the β2-term, whichever is
    better. This leaves a two-log form in γ_P = β1^{±u}·(β2 or ζ)^{...} and
    γ = β2^{±u_C}·ζ^{...}. These are multiplicatively independent, and D = 3 exactly because
-   β2^n generates L. Apply Laurent's Corollary 2 with the general-case constants
-   (m, C1(m)) ∈ {(10, 32.3), ..., (30, 22.8)}.
+   β2^n generates L (more precisely Q(γ) ⊇ Q(γ^6) = Q(β2^{±6u}) = L). Apply Laurent's
+   Corollary 1 (general case) with the constants (m, C1(m)) ∈ {(10, 32.3), ..., (30, 22.8)}
+   of his Table 1, and h = max{log b' + 0.38, m/D, 1} (the published value is +0.21; using
+   0.38 only weakens the bound). Note: earlier versions of this file and the comments/prints
+   of `baker3q.py` call this "Cor. 2"; in Laurent's numbering it is Corollary 1 (Corollary 2
+   is the real case, with constants C2(m)).
 
 **Bounds on U_B and U_C.** We use U_B, U_C ≤ (p+1)(c1A·a·t+1)/(c1At(χ√((p+1)a_Ba_C) - a) - p).
 This expression decreases in t, so evaluating it at t0 bounds it for all t ≥ t0.
@@ -199,8 +204,9 @@ independence hypothesis. The torsion enters only through its cardinality conditi
 these use Card{β1^r ζ^s} = (R+1)·min(S+1, 6), together with R < q.
 
 The parameters are K = ⌊κt⌋, constant R_i, S_i = ⌈σ_i t⌉, T_i = ⌈τ_i t⌉, ω = 1, and
-V = ¼(1 - 1/(L+1) + √(1 - 2/(L+1)))(K+2)(L+1)log E. I re-derived the formula for V from
-the proof (Lemma 4.7), because the PDF text is garbled at that point. Hypothesis (2) is
+V = ¼(1 - 1/(L+1) + √(1 - 2/(L+1)))(K+2)(L+1)log E. This is exactly the V of the published
+statement (confirmed on a clean text extraction of the journal PDF, see "Rigour status"; it
+had first been re-derived from Lemma 4.7 because one extraction was garbled). Hypothesis (2) is
 verified for all t ≥ t0 in the same linear-in-t way as in Section 5.
 
 Result: q < 9.5·10^6 at t0 = log 5 (λ = 1.5, L = 160, K/t = 26357, R = (106, 170, 1446)).
@@ -241,31 +247,125 @@ real embedding produces a small linear form, so a bound uniform in n cannot come
 method. The case n ≡ 0 (mod 3) factors over Z, leading to a problem in Q(√-3), and needs a
 separate treatment.
 
-## 9. Assumptions and gaps (honest list)
+## 9. Rigour status
 
-1. **Laurent 2008, Cor. 2, general-case constants C1(m).** I did not access the primary
-   paper. The table was transcribed from Hilgart–Premstaller–Ziegler (arXiv 2608.20995,
-   Table 1). Its real-case row matches arXiv 2411.12009.
-   *Impact:* only the degenerate branch (≈ equal to the main bound) and the j = 0 branch
-   (≈ 10^6). If these constants were wrong, the parameters would have to be re-balanced
-   (larger χ), and the final bound would change by a factor of order 1.
-2. **Matveev's constant.** Taken from two consistent secondary statements, not from the
-   original paper. It is used only for the first a priori bound.
-3. **Kit §5 (published).** Trusted for (2.9)–(2.13) holding for all t. We only checked
-   these numerically at 6 values of t. (2.8) is verified for all t by explicit linear
-   bounds.
-4. **Gouillon's V.** The constant V in Theorem 2.1 was reconstructed from the proof,
-   because the PDF statement is garbled. The reconstruction matches the maximisation in
-   Lemma 4.7 exactly.
-5. **Floating point.** All bookkeeping is in IEEE doubles. The relevant inequalities have
-   relative slack far above 10^-12, but this is not interval arithmetic.
-6. **Small q.** The method says nothing for q ≤ Q0. Note also that the sieve's lower bound
-   on |y| needs q > 31.
-7. **Possible improvements (not done):**
-   * Laurent's Theorem 2 (with ρ and μ optimised) in the degenerate case; worth perhaps
-     about 15% in Q0.
-   * A finer parameter search.
-   * Pushing the sieve to |z| ≤ 10^6; about 7% gain.
+Status after the follow-up of the independent review (verification/PROOFS-REVIEW.md on main,
+commit 4bdbc2b), which had left three gaps open. All three are now closed.
+
+**Gap 1: Laurent 2008, constants C1(m). Closed: checked against the primary source.**
+* Source: M. Laurent, Acta Arith. 133.4 (2008) 325–348. The publisher's PDF
+  (impan.pl, product 82485) contains pp. 325–331. Those pages hold Theorems 1 and 2,
+  Table 1 and Corollaries 1 and 2.
+* Statement used: Corollary 1 says that if α1 and α2 are multiplicatively independent, then
+  log|Λ| ≥ -C1·D^4·(max{log b' + 0.21, m/D, 1})^2·log A1·log A2 for each pair (m, C1(m))
+  in Table 1. Here:
+  * Λ = b2 log α2 - b1 log α1, with b1, b2 positive integers and arbitrary determinations of
+    the logs;
+  * D = [Q(α1,α2):Q]/[R(α1,α2):R];
+  * b' = b1/(D log A2) + b2/(D log A1);
+  * log Ai ≥ max{h(αi), |log αi|/D, 1/D}.
+* Table 1, row C1: 32.3, 29.9, 28.2, 26.9, 26.0, 25.2, 24.5, 24.0, 23.5, 23.1, 22.8 for
+  m = 10, 12, …, 30. **Every constant used matches.**
+* Differences from what was written before. Neither changes a result.
+  * The general case is **Corollary 1**, not "Corollary 2". Corollary 2 is the real case,
+    with C2(m) = 25.2 … 17.9 and +0.38.
+  * Corollary 1's additive constant is **0.21**. We used 0.38, which makes h larger and the
+    bound weaker, so every bound stays valid. We kept 0.38 so that the numbers stay the same.
+* Hypotheses checked:
+  * The pairs (β1, β2), (γ_P, γ_B) and (γ_P, γ_C) are multiplicatively independent. This
+    follows from the independence of β1 and β2 together with u_B, u_C ≠ 0 (§5).
+  * D = 3 exactly, because each pair contains a number whose 6th power generates L.
+  * b' is formed with the coefficients exactly as in the statement.
+* Laurent's Theorem 2 is also in the same pages. It could replace Corollary 1, but that is
+  not needed.
+
+**Gap 2: Gouillon 2006, the quantity V. Closed.**
+* Source: N. Gouillon, JTNB 18 (2006) 125–146, read from the journal PDF
+  (jtnb.centre-mersenne.org/item/10.5802/jtnb.537.pdf), extracted with `pdftotext -layout`,
+  which gives a clean text.
+* Theorem 2.1 reads: V = (1/4)(1 - 1/(L+1) + √(1 - 2/(L+1)))(K+2)(L+1) log E. This is
+  **identical** to the formula we use.
+* Also re-checked against the text, term by term:
+  * hypothesis (2): D log(N/2), (K/3)log((Rb2+Sb1)/(2K)), 1454K/927, (K/3)log(T/(KL)), 1,
+    (ωT+ω0)log(107(K+3)L/(309ωT)), 2ωT+ω0, T log E, (K/3)log E, log 2, and
+    g(L+1)/2·((R+1)a1+(S+1)a2);
+  * the six conditions (1);
+  * the definitions of N, g, ω, ω0 and of Λ'.
+* Gouillon's theorem has no independence hypothesis.
+* The true D of Q(β1, ζ) is 1 or 3. Every place D enters Thm 2.1 is monotone, so working with
+  D = 3 is safe.
+* No fallback is needed. For the record: replacing Gouillon by Matveev with n = 2 would give
+  q < 7.6·10^12 in the k = 0 branch, and the unconditional Q0 would become 7.6·10^12. Laurent
+  cannot be used there, because β1 and ζ are dependent.
+
+**Gap 3: interval arithmetic. Closed by `baker3q_interval.py`, output `baker3q_interval.out`
+(9 s).**
+* Arithmetic:
+  * every parameter and integer part is an exact rational (`flint.fmpq`);
+  * every transcendental quantity is a 256-bit ball (`flint.arb`/`acb`): θ, √3θ, c_up,
+    the archimedean height term, ε, h(β2), φ2 = |Arg β2|, π, the logs, and the Matveev,
+    Laurent and Gouillon constants;
+  * a comparison is accepted only if it is certain.
+* Constants:
+  * c_up = 0.892271020820128385…, arch = 0.082062651555247476…,
+    h(β2) = 0.673688674164692050…, φ2 = 1.179808826089123139…;
+  * the minimal polynomial of β2 is enclosed coefficient-wise;
+  * h(β2) = ½ log ε is re-derived from the conjugate moduli.
+* "For all t ≥ t0" is proved, not sampled.
+  * Each integer-parameter condition is reduced to p(t) > 0 on [t0, ∞) for an explicit
+    rational polynomial p. This covers the kit's RST ≥ N, (2.9) (all three pair conditions
+    and the χV part), (2.11), (2.12) and (2.13), and Gouillon's conditions (1). Positivity is
+    certified by a Taylor shift: all coefficients of p(t0 + s) are ≥ 0, and the constant
+    coefficient is > 0.
+  * We use only ⌊x⌋+1 > x, K ≤ κt and S_i ≥ σ_i t. So the kit's §5.2 is **no longer
+    trusted**: (2.9)–(2.13) are proved directly for our parameters.
+  * The card conditions (2.10) and Gouillon (1c) are nondecreasing in t, and are checked
+    exactly at t0.
+  * (2.8) and Gouillon's (2) are bounded by explicit linear functions of t. The script
+    comments say why each bound is valid for all t ≥ t0. The resulting linear inequality is
+    certified by comparing slopes and comparing values at t0.
+* Two monotonicity claims of the float code are replaced by certified statements:
+  * kit: r(t) = (κt-1)κt/((βt+1)(γt+1)) is increasing. Its derivative numerator is a
+    polynomial, checked positive on [t0, ∞).
+  * Gouillon: N/(12(R+1)(S+1)(T+1)) is **not** monotone in general. Its lower bound f(t) is
+    unimodal (increasing, then decreasing), so inf f = min(f(t0), lim f) is used for g.
+* Every final bound has the form 3(c + d(t)/t) with d(t)/t nonincreasing, so it is
+  evaluated at t0. t0 is replaced by a rational t0' ≤ t0.
+* The a-priori bound is propagated rigorously: certified Matveev bound → iteration 1 → … →
+  iteration 4. Each iteration uses the certified bound of the previous one. Parameter choices
+  are read from the float `.out` files and only re-validated.
+* Gouillon's κ is the float search's bisection threshold, which has zero margin. It is
+  enlarged by a factor 1.001, and with that factor everything is certified. The k = 0 bound
+  changes only in the 4th digit and stays ≪ Q0.
+* The degenerate case is scanned over the whole box 1 ≤ u_B ≤ ⌊U_B⌋, 1 ≤ u_C ≤ ⌊U_C⌋ in
+  ball arithmetic.
+* As a cross-check, at the last iteration all kit and Gouillon conditions are also verified
+  literally, with exact integer parameters, at t = t0·{1, 1.5, 3, 10, 100, 10^4}.
+* Smallest certified margins in (2.8): 0.009% (t0 = log 10^5, iteration 4, idx3 = P) and
+  0.03% (t0 = log 5, iteration 3, idx3 = B). In Gouillon's (2) the smallest margin is 0.02%. They are tiny, but each is certified for every
+  t ≥ t0.
+* **Certified results** (`baker3q_interval.out`):
+
+| t0 | Matveev (certified) | final, certified |
+|---|---|---|
+| log 5 (unconditional) | 2.93677·10^15 | **q < 8.406337·10^9** |
+| log 10^5 (with the §7 sieve) | 1.94202·10^15 | **q < 1.788175·10^9** |
+
+Hence Q0 = 1.79·10^9 holds rigorously, given the sieve, which is exact integer arithmetic.
+Without the sieve, Q0 = 8.41·10^9.
+
+**What remains taken from the literature**
+* The statements of Mignotte–Voutier Thm 2.1 / Lemma 3.5(b) (arXiv 2205.08899v3, as
+  published) and of Matveev (via MV Thm 3.1, Bennett–Siksek; the larger constant is used).
+  These were read in the sources, not re-proved.
+* The field facts from PARI: h_K = 1 (`bnfcertify`), the unit, and w(L) = 6.
+* Small q: the method says nothing for q ≤ Q0. The sieve bound |y| > 10^5 needs q > 31.
+
+**Possible improvements (not done)**
+* Use Laurent's Theorem 2 in the degenerate case, or the published +0.21: worth perhaps
+  about 15% in Q0.
+* A finer parameter search.
+* Push the sieve to |z| ≤ 10^6: about 7% gain.
 
 ## 10. Files
 
@@ -276,6 +376,9 @@ separate treatment.
 * `baker3q_sieve.py`: Stage 1 and Stage 2 sieve. Run with
   `python3 baker3q_sieve.py 100000 1e11`; takes about 3 minutes.
 * `baker3q_t0_log5.out`, `baker3q_t0_log1e5.out`, `sieve_1e5.out`: outputs.
+* `baker3q_interval.py`, `baker3q_interval.out`: rigorous re-verification (python-flint ≥ 0.6,
+  `pip install python-flint`). It reads the parameter choices from the two `.out` files. Run
+  with `python3 baker3q_interval.py > baker3q_interval.out`; takes about 10 s.
 
 ## References used
 
@@ -283,4 +386,7 @@ separate treatment.
 * Bennett–Siksek, "Differences between perfect powers: the Lebesgue–Nagell equation",
   arXiv:2109.09128. Used for the Matveev statement.
 * Gouillon, JTNB 18 (2006) 125–146. https://www.numdam.org/item/10.5802/jtnb.537.pdf
-* Laurent, Acta Arith. 133 (2008). Statement via arXiv:2608.20995 and arXiv:2411.12009.
+  (same file at jtnb.centre-mersenne.org); Theorem 2.1 checked on the primary text.
+* Laurent, Acta Arith. 133 (2008) 325–348, doi:10.4064/aa133-4-3. Corollary 1 and Table 1
+  checked on the publisher's PDF (impan.pl). The earlier transcription via arXiv:2608.20995
+  agrees.
