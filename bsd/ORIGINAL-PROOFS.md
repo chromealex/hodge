@@ -7214,6 +7214,6 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 
 **Origin:** [heat-sha-primary-census/README-HEAT-054.md](heat-sha-primary-census/README-HEAT-054.md); code `fast18496.c`, output `res10000.txt`.
 
-- Claim. All 926 primes 2000 < p ≤ 10000 satisfy L = T²·unit (c0=c1=0, c2≠0 mod p) ⇒ Sha(E34/Q)[p^∞]=0; hence Sha[p^∞]=0 for every prime p ≤ 10000.
+- Claim (+ addendum: extended to p ≤ 12433, 255 more primes, all CERT). All 926 primes 2000 < p ≤ 10000 satisfy L = T²·unit (c0=c1=0, c2≠0 mod p) ⇒ Sha(E34/Q)[p^∞]=0; hence Sha[p^∞]=0 for every prime p ≤ 10000.
 - Method. E34 Manin-symbol table on Γ0(18496) built from the χ136-twisted level-32 symbols (≈270× faster). Verified against B on 20000 random cusps, byte-identical replay of p ≤ 2000 (300 rows), and the old program at 3 new primes.
 - Caveat. As HEAT-038 (Rubin descent cited, not written out).

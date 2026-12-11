@@ -33,3 +33,7 @@ remains open (λ = 2 is expected to fail for a density-zero set of p, e.g. p | R
 
 Build/run: `gcc -O3 -march=native -o fast18496 fast18496.c && ./fast18496 t && ./fast18496 p1 p2 ...`
 (needs tab32.txt and ms.h in the current directory). Table build ≈ 20 s; p = 10007 ≈ 30 s.
+
+**Addendum (2026-12-11).** Run 10000 < p ≤ 15000 stopped by user decision after 258 primes;
+the contiguous part 10000 < p ≤ 12433 (255 primes) is in res12433.txt, all CERT. Hence
+Sha(E34/Q)[p^∞] = 0 for every prime p ≤ 12433 (next prime 12437 not computed).
