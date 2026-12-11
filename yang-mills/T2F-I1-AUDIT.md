@@ -150,7 +150,7 @@ Gaussian neighbourhood of the classical minimum (twist eaters, resp. torons) of 
 between the theories only through wrapping labels — this is the point to check).
 
 **Use in PHYS-10.** The sector-Hölder chessboard costs `exp(ΔF/n)` per tile, n = #tiles = Vol/l_fine^4 at level k. With TF,
-`ΔF/n <= C' A₀₁ l_fine^4 /(L_lat^2 Vol) = C' (l_fine/L_lat)^4 · (L_lat^2/L_lat^2) <= C'` since l_fine <= L_lat at every level below the
+`ΔF/n <= C' A₀₁ l_fine^4 /(L_lat^2 Vol) = C' (l_fine/L_lat)^4 <= C'` (Vol = A₀₁ L_lat^2) since l_fine <= L_lat at every level below the
 top; at the top levels where tiles exceed the torus one can instead use tiles l² × T²_L, which need only x0, x1 reflections
 (PHYS-4). No circularity: TF uses only the partition-function RG, the chessboard is used only for source bounds.
 Checkpoints for the reviewer: (i) that no step of C1–C4 uses lem:source-domains-4-15; (ii) the ℰ_{k,S} point above;
