@@ -7205,3 +7205,15 @@ The all-prime problem remains unchanged. This stage advances an actual independe
 ## BAD17-IR — independent PARI replay: Sha(E34/Q)[17^∞]=0 without GRH
 
 **Status:** independent second implementation (cypari2/PARI 2.19.1, own code) of every input of the unconditional bad-17 certificate BSD-STRING-125. GRH entered cc30ab2 only through the Poitou–Weil bound for a hypothetical 17^3 unramified extension; h(M)=1 is unconditional (bnfcertify certifies class group and units; rechecked here, R(M)=23.588665590103479…). Reproduced: hR_L from 15 Hecke L(1,χ) (1343613742457.0012177778447598880…), A=56960142036.2120200833192002188…, orbit regulator R_u=9113622725793923.2133310720350212285… via PARI elliptic functions (no root isolation), A/R_u=1/160000 to 61 digits (needed: 19); u proved EXACTLY a unit generating L (monic Z[i] char. poly, constant 1, irreducible, nfisisom with L); residue det mod 289: 204 at q=295937 (as branch) and new independent prime q=1336337 (det 255), both v17=1; Friedman 1989 Cor. p.620 R/w≥0.0031e^{0.241d+0.497r1} ⇒ R(L)>27.7. Hence v17(h(L))=1, d_ρ=1, Sha(E34/Q)[17^∞]=0 with no GRH (inputs: HEAT-037 descent, CM conductor, class number formula, Friedman). PARI floats not interval-certified here; rigour from branch interval verifier, agreement 30+ digits. Same conclusion as Jaswal 2612.00903 Lemma 8.6 — independent certificate, not a new theorem. [Replay, table and scripts](bad17-independent-replay/README.md).
+
+---
+
+## HEAT-054. Sha(E34/Q)[p^∞]=0 for all p ≤ 10000 (extension of HEAT-038)
+
+**Status:** same criterion and published inputs as HEAT-038; exact computation. No new theory, no priority.
+
+**Origin:** [heat-sha-primary-census/README-HEAT-054.md](heat-sha-primary-census/README-HEAT-054.md); code `fast18496.c`, output `res10000.txt`.
+
+- Claim. All 926 primes 2000 < p ≤ 10000 satisfy L = T²·unit (c0=c1=0, c2≠0 mod p) ⇒ Sha(E34/Q)[p^∞]=0; hence Sha[p^∞]=0 for every prime p ≤ 10000.
+- Method. E34 Manin-symbol table on Γ0(18496) built from the χ136-twisted level-32 symbols (≈270× faster). Verified against B on 20000 random cusps, byte-identical replay of p ≤ 2000 (300 rows), and the old program at 3 new primes.
+- Caveat. As HEAT-038 (Rubin descent cited, not written out).
