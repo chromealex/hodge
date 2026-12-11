@@ -15,7 +15,8 @@ from math import lcm
 sys.path.insert(0, '..')
 from hodge_engine import Group, gl_std_dual, subproduct_table, add, E
 from run_gap import galois_sets
-import sympy as sp
+import sympy as sp, os
+DIM = int(os.environ.get('DIM', '6'))
 
 BTYPES = {('B', 2, 3): 3, ('B', 2, 4): 4, ('B', 2, 5): 5, ('B', 4, 2): 4}
 CTYPES = {('C', 2): 1, ('C', 4): 2, ('C', 6): 3}
@@ -31,7 +32,7 @@ def configs():
             t, d = types[i]
             for mult in range(1, left // d + 1):
                 rec(i, left - d * mult, cur + [(t, mult)])   # same type may appear again as a distinct factor
-    rec(0, 6, [])
+    rec(0, DIM, [])
     return sorted(out)
 
 def signatures(t, pts):
@@ -83,7 +84,7 @@ def build(factors, G, sigs, sizes):
         for cp in range(mult):
             for pt in range(offs[fi], offs[fi + 1]):
                 for a in range(m_of(t)): coords.append((fi, cp, pt, a))
-    idx = {c: i for i, c in enumerate(coords)}; n = len(coords); assert n == 12, n
+    idx = {c: i for i, c in enumerate(coords)}; n = len(coords); assert n == 2 * DIM, n
     # torus: G-orbit of nu, basis over Q
     npts = offs[-1]
     vecs = set()
@@ -167,4 +168,4 @@ if __name__ == '__main__':
                                     'sigs': [{str(k): v for k, v in sg.items()} for sg in sigs],
                                     'torus': [joint, parts], 'new': new})
         print(factors, 'groups', len(cache[key]), 'cases', ntot, 'with new classes', nhit, flush=True)
-    json.dump(results, open('enum6_results.json', 'w'), indent=0)
+    json.dump(results, open('enum6_results.json' if DIM == 6 else f'enum{DIM}_results.json', 'w'), indent=0)
