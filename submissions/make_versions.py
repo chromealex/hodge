@@ -14,6 +14,10 @@ AI_ELS = r"""
 \section*{Declaration of generative AI and AI-assisted technologies in the research and writing process}
 \noindent During the preparation of this work the author used Claude (Anthropic) for computations, literature searches, drafting parts of the text and independent re-checks of the proofs. The scripts that reproduce all computations are publicly available in the repository cited above. The author takes full responsibility for the content of the publication.
 """
+METHODS = r"""
+\section*{Methods and use of AI tools}
+\noindent The computations (descents, class group and unit computations, modular-form sieves, Chabauty--Coleman computations), the literature search, a first draft of the arguments and of the text, and independent re-checks of all proofs were carried out with the assistance of an AI system (VERSION) working under the author's direction. Every computation was re-done independently with separate code; all scripts are publicly available in the repository cited above. The author has checked the arguments and takes full responsibility for the content of the manuscript.
+"""
 STAT_PLAIN = r"""
 \section*{Declarations}
 \noindent The author has no competing interests to declare. No external funding was received for this work.
@@ -51,6 +55,11 @@ P = {
  "acta-beal": dict(src="BEAL", out="x3yq-2n-acta",
    msc="11D41, 11F80, 11G05, 11G30",
    kw="generalized Fermat equation, Beal conjecture, modular method, Frey curves, multi-Frey, Chabauty--Coleman method, descent", stat=STAT_PLAIN, acta=True),
+ # 2026-12-11: Acta's author agreement restricts AI to non-research tasks -> user chose Monatshefte (Springer)
+ "monatsh-beal": dict(src="BEAL", out="x3yq-2n-monatsh",
+   msc="11D41, 11F80, 11G05, 11G30",
+   kw="generalized Fermat equation, Beal conjecture, modular method, Frey curves, Chabauty--Coleman method", stat=STAT_SPRINGER, acta=True, layout=False,
+   methods=True, ai_version="Claude Opus 5.5, Anthropic"),
 }
 def build(key, d):
     if d["src"] == "BEAL":
@@ -72,12 +81,16 @@ def build(key, d):
     t = t.replace(r"\begin{document}", meta + r"\begin{document}", 1)
     ai = AI.replace("(Claude, Anthropic)", "(%s)" % d["ai_version"]) if d.get("ai_version") else AI
     stat = d["stat"] + (AI_ELS if d.get("elsevier") else "\n\\smallskip\n\\noindent " + ai)
+    if d.get("methods"):
+        stat = d["stat"] + METHODS.replace("VERSION", d["ai_version"])
     t = t.replace(r"\begin{thebibliography}", stat + "\n" + r"\begin{thebibliography}", 1)
     if r"\usepackage{hyperref}" not in t and "hyperref" not in t:
         t = t.replace(r"\begin{document}", "\\usepackage[hidelinks]{hyperref}\n\\begin{document}",1)
     if d.get("acta"):
+      if d.get("layout", True):
         t = t.replace(r"\documentclass[11pt]{amsart}", r"\documentclass[12pt]{amsart}", 1)
         t = t.replace(r"\usepackage[margin=1in]{geometry}", r"\usepackage[textwidth=13.5cm,textheight=21cm]{geometry}", 1)
+      if True:
         t = t.replace(r"For signature $(3,5,r)$ the case $r=7$ has partial results by Dahmen and Siksek \cite{DS}, and",
                       r"For signature $(3,5,7)$ a computer-assisted proof that there are no primitive solutions has recently been announced by Chocian \cite{Ch}, and")
         t = t.replace("\\[\nT^3-2\\equiv(T+3)(T^2-3T+9),\\qquad T^5-2\\equiv(T+8)(T^2+10T+6)(T^2+11T+6)\\pmod{29}.\n\\]",
