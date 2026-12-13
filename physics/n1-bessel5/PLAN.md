@@ -38,3 +38,17 @@ Risk: step 2 may need a non-congruence or a two-variable parametrisation. Fallba
 - New idea: the product L(f,2)L(f^σ,2) together with the inner twist f^σ = f⊗χ_{−3} points to an Asai / Hilbert-modular (Q(√5)) or Bianchi (Q(√−3))
   origin of the period. Next: identify a Hilbert modular form F over Q(√5) (or Q(√−3)) with Asai/base-change relation to f, and look for a
   Hilbert-modular parametrisation of the 5-Bessel twisted family.
+
+## 2026-12-13: Asai reformulation (key structural step)
+- Exact twist check (bc.gp, p<200, p∤60): for σ: √5→−√5, i→−i (Matuzas' σ) we have f^σ = f⊗χ_5. (The automorphism √5→−√5, i→i corresponds to χ_{−3}; complex conjugation to χ̄_{−15}.)
+  Hence L(f,s)L(f^σ,s) = L(f,s)L(f⊗χ_5,s) = L(F,s), F = BC_{Q(√5)}(f), a Hilbert modular form over Q(√5) of parallel weight 3.
+  The conjecture becomes: A0 = (5π/2) Re[(7√5−5i) L(F,2)]: one critical value of a Hilbert modular form over Q(√5).
+- LTY trace formula m5(p) = −(−1/p)a_f(p)²p + (15/p)p³ together with a_f(p)a_{f^σ}(p) = χ_5(p)a_f(p)² gives:
+  twisted 5-Bessel motive ≅ (χ_{−4}χ_5-twist of) Asai(F)(−1) = Sym²-part ⊕ Tate part (15/p)p³.
+  So the Bessel periods (rows A, B, C) are periods of the ASAI motive of F. This is the same situation as our ψ=5/3 work (U = Ind/Asai over Q(√19)).
+- Proof route now:
+  (a) Asai integral representation: L^{As}(F,s) ∝ ∫_{SL2(Z)\H} F(z,z) E(z,s) dμ (Asai, Ghate's critical-value algebraicity), and
+      the Deligne period of Asai(F) ∝ products of the two Hilbert periods (Shimura/Yoshida) ⇒ explains L(f,2)L(f^σ,2).
+  (b) Geometric side: realise the twisted 5-Bessel family (twisted Kloosterman √z Sym⁵ Kl2, Chuang) inside a Kuga–Sato variety over the
+      Hilbert modular surface of Q(√5) (cf. Nagano 1009.5725 and 1603.09734: K3 family whose period map is the Q(√5) Hilbert modular orbifold).
+  (c) Match the cycle: A0 = ∫ over a real 2-cycle; the diagonal H ⊂ H×H gives the Asai integral.
