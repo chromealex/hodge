@@ -52,3 +52,18 @@ Risk: step 2 may need a non-congruence or a two-variable parametrisation. Fallba
   (b) Geometric side: realise the twisted 5-Bessel family (twisted Kloosterman √z Sym⁵ Kl2, Chuang) inside a Kuga–Sato variety over the
       Hilbert modular surface of Q(√5) (cf. Nagano 1009.5725 and 1603.09734: K3 family whose period map is the Q(√5) Hilbert modular orbifold).
   (c) Match the cycle: A0 = ∫ over a real 2-cycle; the diagonal H ⊂ H×H gives the Asai integral.
+
+## 2026-12-13 (2): LTY trace formula verified; geometric model = Calabi–Yau fourfold
+- kl.gp: −Σ_a (a/p)·Sym⁵Kl(a) = −(−1/p)a_f(p)²p + (15/p)p³ holds for all 7 ≤ p ≤ 61, p∤60 (Sym⁵ = Kl⁵ − 4pKl³ + 3p²Kl).
+  (The raw Σ(a/p)Kl⁵ includes Sym³/Sym¹ contributions.)
+- Gauss-sum computation: Σ_a (a/p)Kl(a)⁵ = (−1/p)·p·Σ_{x∈T⁴(F_p)} ((S·T)/p), S = Σx_i, T = Σ1/x_i, T⁴ = (F_p^*)⁵/scaling.
+  Checked by brute force (y4.c) for p = 17, 19.
+- So the twisted 5-Bessel motive is the middle cohomology of the CY fourfold
+      Y : w² = x1x2x3x4x5 · (x1+…+x5) · e4(x1,…,x5)   (double cover of P⁴ branched in degree 10, K_Y = 0, S5-symmetric),
+  and by K0(t) = ½∫e^{−t(x+1/x)/2}dx/x:
+      A0 = ∫K0⁵ dt = (π/32) ∫_{x_i>0, x5=1} (dx1⋯dx4 / x1x2x3x4) · (S·T)^{−1/2},
+  i.e. A0 is the period of the holomorphic 4-form of Y over the positive real chamber.
+- Reformulated target: Y is a modular CY4 whose transcendental H⁴ contains Asai(F)⊗χ_{−20} (F = BC_{Q(√5)} f) (Galois side = LTY).
+  The conjecture is a statement about one period of Y. Proof route: an algebraic correspondence (Hodge/Tate-type) between Y and a
+  Kuga–Sato / Hilbert modular variety for Q(√5), or a fibration of Y (e.g. by the PTvdV K3 family {S=0, e4=0}-type pencils) that makes the
+  period an Eichler/Asai integral.
