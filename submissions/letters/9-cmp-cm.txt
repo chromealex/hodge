@@ -1,0 +1,18 @@
+To the Editors of Communications in Mathematical Physics
+
+Dear Editors,
+
+I submit the manuscript "Self-dual Calabi-Yau operators: complex multiplication at regular fixed points, forced apparent singularities, and the Hodge conjecture for Hadamard products of modular elliptic families" for consideration in Communications in Mathematical Physics.
+
+The paper studies special points of the complex-structure moduli spaces of one-parameter families of Calabi-Yau threefolds, the B-model moduli spaces of type II compactifications, at the fixed points of a duality z -> c/z. We prove that the sign of the square of the duality intertwiner decides what happens there: a negative sign at a regular fixed point gives complex multiplication by an imaginary quadratic field, while a positive sign forces the fixed point to be a conifold or an apparent singularity, where a smooth fibre is a rank-two attractor. For Hadamard products of Zagier's sporadic Apery-like operators and the Legendre operator the sign factorises, which gives a complete census: 21 products whose fixed points are all degenerate (30 predicted attractor points, 26 of them over real quadratic fields), and 7 products with a regular CM fixed point. One of the seven is AESZ 258 and one is the hypergeometric operator (1/2)^4; five are new Calabi-Yau operators with integral mirror maps. Each comes from a family of Schoen threefolds on which the duality is an explicit algebraic correspondence, so the Hodge conjecture holds for the CM class in all seven cases. For AESZ 258 we prove the Tate conjecture for the self-product at z = 1/512. At z = 1/432 for one of the new operators we prove, by the Faltings-Serre-Livne method, that the motive is induced from an explicit Hecke character of Q(zeta_12).
+
+Attractor points and supersymmetric flux vacua, and CM points as candidate rational conformal field theories, connect these results to string compactifications; the introduction explains this relation and states precisely which results are proved and which are numerical. All computations can be reproduced with the scripts in the public repository https://github.com/chromealex/hodge.
+
+An earlier, much shorter version (only AESZ 258) was submitted to the Journal of Number Theory and declined without review on editorial grounds; the present manuscript is substantially extended. An AI system (Claude Opus 5.5, Anthropic) was used to assist with computations, literature searches, drafting and re-checking; this is declared in the manuscript in the section "Methods and use of AI tools", and I take full responsibility for its content.
+
+The manuscript has not been published and is not under consideration for publication elsewhere.
+
+Sincerely,
+Aleksandr Silaev
+Zillion Whales LLC, Paphos, Cyprus
+chrome.alex@gmail.com

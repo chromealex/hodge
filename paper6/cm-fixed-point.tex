@@ -55,7 +55,9 @@ The case $\mathbf L\star\mathbf E$ is AESZ~258, and $\mathbf L\star\mathbf L$ is
 
 \subsection*{Geometry and the Hodge conjecture} Each block is the period of a rational elliptic surface of Beauville type. The product $\mathbf L\star\mathbf X$ is the Picard--Fuchs operator of a family of Schoen fibre products $X_t=S_{\mathbf L}\times_{\PP^1}\phi_t^*S_{\mathbf X}$. On it the involution lifts to an algebraic correspondence $\Psi_t$, an automorphism on the $\mathbf L$-side times an isogeny of degree $N_{\mathbf X}$ on the $\mathbf X$-side. This proves the Hodge conjecture for the CM class on $\hat X_{t_*}\times\hat X_{t_*}$ in all seven cases (Theorem~\ref{thm:Cgen}). For AESZ~258 we also prove the Tate conjecture for $\hat X\times\hat X$ at $z_*=1/512$ unconditionally. The full Hodge conjecture for $\hat X\times\hat X$ there is equivalent to $V$ not being of CM type, and follows from the Mumford--Tate conjecture for $V$ (Section~\ref{sec:tate}).
 
-All computations are exact or high precision. The scripts are in the repository listed in Section~\ref{sec:data}.
+\subsection*{Relation to physics} The operators studied here are Picard--Fuchs operators of one-parameter families of Calabi--Yau threefolds, i.e.\ of the B-model moduli spaces of type~II compactifications; their integral mirror maps and instanton numbers (Table~\ref{tab:seven}) are the A-model data of the mirror. Special points of these moduli spaces are where arithmetic enters physics. Rank-two attractors are the moduli fixed by the attractor mechanism of $\mathcal N=2$ supergravity for two independent charges \cite{Moore,CdOEvS}, and $\Lambda^2$-type Hodge classes correspond to supersymmetric flux vacua \cite{DKP}. Points of complex multiplication are the conjectural loci of rational conformal field theories \cite{GV}. Our results give a symmetry-based criterion that predicts, before any period computation, which of the two phenomena a duality $z\mapsto c/z$ of the moduli space produces at its fixed points: the sign of $r$ forces either a degenerate fibre, with an attractor when the fibre is smooth, or a CM point. In this way the $21$ products of sporadic blocks give $30$ predicted attractor points, $26$ of them over real quadratic fields, and the seven Legendre products give seven CM points with an explicit geometric correspondence.
+
+Statements described as numerical or as predictions are not proved; all other results are. All computations are exact or high precision. The scripts are in the repository listed in Section~\ref{sec:data}.
 \section{Setting}\label{sec:setting}
 
 Let $L=\sum_{j=0}^{d}z^jP_j(\theta)$, $\theta=z\,d/dz$, be a Fuchsian operator of order four with a point of maximal unipotent monodromy at $z=0$. Let $S\subset\PP^1$ be its set of singular points and $\mathcal V$ the local system of its solutions on $\PP^1\setminus S$. We assume:
@@ -748,9 +750,11 @@ The computations (operator guessing, Riemann schemes, period integrals, Frobeniu
 \bibitem{Schoen} C.~Schoen, \emph{On fiber products of rational elliptic surfaces with section}, Math.\ Z.\ 197 (1988), 177--199.
 
 \bibitem{BEKK} K.~B\"onisch, A.~Klemm, A.~Kidambi, et al., \emph{Rank-two attractors and Deligne's conjecture}, arXiv:2204.06506.
+\bibitem{GV} S.~Gukov, C.~Vafa, \emph{Rational conformal field theories and complex multiplication}, Comm.\ Math.\ Phys.\ 246 (2004), 181--210.
+\bibitem{Moore} G.~W.~Moore, \emph{Arithmetic and attractors}, arXiv:hep-th/9807087.
 \bibitem{CdOEvS} P.~Candelas, X.~de~la~Ossa, M.~Elmi, D.~van~Straten, \emph{A one parameter family of Calabi--Yau manifolds with attractor points of rank two}, JHEP 10 (2020) 202, arXiv:1912.06146.
 \bibitem{CYDB} D.~van~Straten, P.~Metelitsyn, \emph{Calabi--Yau operators database}, \url{https://cydb.mathematik.uni-mainz.de}.
-\bibitem{DKP} arXiv:2503.00272.
+\bibitem{DKP} J.~D\"ucker, A.~Klemm, J.~F.~Piribauer, \emph{Calabi--Yau period geometry and restricted moduli in type II compactifications}, arXiv:2503.00272.
 \bibitem{DPVZ} L.~Demb\'el\'e, A.~Panchishkin, J.~Voight, W.~Zudilin, \emph{Special hypergeometric motives and their L-functions: Asai recognition}, arXiv:1906.07384.
 \bibitem{GGKP} V.~Gaiur, V.~Golyshev, M.~Kerr, E.~Pichon-Pharabod, \emph{Hodge points from two-parameter Calabi--Yau motives}, arXiv:2612.08930.
 \bibitem{Special} \emph{Geometry and arithmetic of special loci in the moduli spaces of type II string theory}, arXiv:2512.20444.

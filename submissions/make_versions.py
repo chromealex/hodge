@@ -52,6 +52,11 @@ P = {
  "jnt-cm": dict(src="paper6/cm-fixed-point.tex", out="cm-fixed-point-jnt",
    msc="14J32, 11G15, 14D07, 32G20",
    kw="Calabi--Yau operators, complex multiplication, AESZ 258, Hodge conjecture, Schoen threefolds", stat=STAT_PLAIN, elsevier=True),
+ # 2026-12-14: JNT desk-rejected v1; v2 (Fricke-Hadamard, Thm LB) -> Comm. Math. Phys. (Springer). Paper has its own Methods/AI section.
+ "cmp-cm": dict(src="paper6/cm-fixed-point.tex", out="cm-fixed-point-cmp",
+   msc="14J32, 14D07, 11G15, 14C30, 81T30",
+   kw="Calabi--Yau operators, complex multiplication, attractor points, Hadamard products, Schoen threefolds, Hodge conjecture, Hecke characters", stat=STAT_SPRINGER, noai=True,
+   subs=[(r"\address{Zillion Whales LLC, Paphos, Cyprus}", r"\address{Zillion Whales LLC, Paphos, Cyprus}" "\n" r"\email{chrome.alex@gmail.com}")]),
  "acta-beal": dict(src="BEAL", out="x3yq-2n-acta",
    msc="11D41, 11F80, 11G05, 11G30",
    kw="generalized Fermat equation, Beal conjecture, modular method, Frey curves, multi-Frey, Chabauty--Coleman method, descent", stat=STAT_PLAIN, acta=True),
@@ -87,6 +92,8 @@ def build(key, d):
     t = t.replace(r"\begin{document}", meta + r"\begin{document}", 1)
     ai = AI.replace("(Claude, Anthropic)", "(%s)" % d["ai_version"]) if d.get("ai_version") else AI
     stat = d["stat"] + (AI_ELS if d.get("elsevier") else "\n\\smallskip\n\\noindent " + ai)
+    if d.get("noai"):
+        stat = d["stat"]
     if d.get("methods"):
         stat = d["stat"] + METHODS.replace("VERSION", d["ai_version"])
     t = t.replace(r"\begin{thebibliography}", stat + "\n" + r"\begin{thebibliography}", 1)
@@ -118,7 +125,9 @@ def build(key, d):
     return t
 if __name__ == "__main__":
     out = R/"submissions"
+    keys = sys.argv[1:] or list(P)
     for k,d in P.items():
+        if k not in keys: continue
         (out/k).mkdir(exist_ok=True)
         (out/k/(d["out"]+".tex")).write_text(build(k,d))
         print("wrote", k)
