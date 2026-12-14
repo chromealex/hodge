@@ -186,4 +186,4 @@ Reports: PATH-1-absolute-hodge.md, PATH-2-degeneration.md (path2/definite_check.
   Zilber–Pink (generic only); Ax–Schanuel (positive period dimension); G-functions (no v-adic closeness).
 - Missing statement (T): τ* (ratio of K-coordinates of the H^{3,0} period vector) is not quadratic over K.
   Numerics: τ* = 0.80666951544289…+0.44681867604502…i (160 digits), no quadratic relation over K up to 10^40.
-Status: UNREVIEWED.
+Status: REVIEWED CORRECT (984548e), fixes applied.
