@@ -13,7 +13,7 @@
 | feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md; n2mod3/N2MOD3.md 3bf9d59 (N23 checked) | f40e802 (levels fix + rem:grh/lem:tate re-checked: all correct); earlier 1dfff7b (D2-U/LEVELS/PSEUDO checked: levels gap p=D,p|Z; paper read); earlier f6ffa82 (D2 / A³+B¹¹=2ˢZ³ fully checked incl. R3-LOCAL and own j=8 2-descent); earlier d45ac15 (AR147, D3-1..D3-3 checked; AR135/136/138 superseded by verified AR144–147); earlier 3d6266e (N13 checked; AR145 triage, queued); earlier 1bc50dc (AR-Q11S = STOLL-RIGOR checked; AR142–144 triage); earlier 56953f3 (AR140/141 triage); earlier 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
 | research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | 71444aa (HEAT-057 checked); earlier 81bd6bc (HEAT-054 checked); earlier e520e99 (HEAT-053 logic of Thm B checked; Lemma P/Thm A recompute queued); earlier d2c08e0 (HEAT-052 Lemmas 1–5 checked); earlier 92f4f85 (HEAT-051 checked, HEAT-052 Lemmas 2/3 checked); earlier 37beaea (BSD-STRING-23..42 triage, p=61 tower queued for Mac); earlier 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
 | research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | b3aa5c1 (PHYS-11 signed failed-cube measures: fix correct); earlier 0b9e593 (PHYS-11..14, O-N checked); earlier af3edf6 (RDH-6a checked, 6c open); earlier 284e886 (RDH-1/2/5 checked, RDH-6 open); earlier 658e722 (DP-1..4 checked, RDH open); earlier 3b38dbc (OT-A5/A7 checked, DP open); earlier 28becbe (OT-A1..A4 checked); earlier 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
-| main (Ходж) | verification/bloch-kato-5-3/PROOFS.md fa43c4d (BK-6..12 checked) | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
+| main (Ходж) | verification/fricke-hadamard/PROOFS.md 4d0b83a (FHG-1..7 checked); verification/bloch-kato-5-3/PROOFS.md fa43c4d (BK-6..12 checked) | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
 
 ---
 
@@ -4126,6 +4126,43 @@ AR146 §2 опирается на Schaefer 1998, Prop. 2.2 и Thm 2.3; стра�
    * (h) Утверждения о D=3, 5 (Thm unique, 2-descent (1)–(2)) проверены ранее (D3-2/D3-3, AR144–147).
    * Остальное (лемма descent, 11B, Frey/неприводимость, a₁₁, cover11, R3, доказательство теоремы, Corollary) прочитано, ошибок нет.
 
+## AESZ 258 v2: Fricke–Hadamard FHG-1..7 (main 4d0b83a, paper6/cm-fixed-point.tex, verification/fricke-hadamard/PROOFS.md)
+
+**Итог: FHG-1..6 ВЕРНЫ. Мягкое место «K_X только численно» закрыто моим строгим аргументом (п. 3). Есть 5 правок текста.**
+
+1. **FHG-1 (prop:signrule, cor:forcing) — верно.** λ глобален: K_Q задаётся ветвью g, монодромия ±1. В каждой неподвижной точке T_i² = λ⁻²·g_i(z_i)² = λ⁻²·h(z_i); знак ветви на T_i² не влияет. Отсюда r₁h(z₂) = r₂h(z₁) и вынужденное вырождение при h(z₁)h(z₂) < 0. Формула (−1)^{2e} для g = z^{−e} верна.
+2. **FHG-2 (lem:blocksym) — верно** (прямая подстановка).
+3. **FHG-3 (lem:weightone) — верно.** Аргумент Thm A для порядка 2 даёт T² = r_X < 0 и κ = −r_X. Цепочка ψ'ψ = [±N] ⇒ r_X = −N_X·□ корректна.
+   * **K_X теперь строго** (свой скрипт fhg_block_cm_field_check.py).
+     * У E_{s*} есть CM (по лемме), j ∈ Q(s*), степень ≤ 2. Значит, порядок CM имеет класс-число ≤ 2, и полей-кандидатов конечное число.
+     * По Дойрингу: суперсингулярность в p ⇔ p не расщепляется в K. Критерий: усечённый ряд Σ_{n<p} u_n s*^n ≡ 0 в F_p или F_{p²}.
+     * 106 простых 7 ≤ p < 600 оставляют ровно одно поле: A Q(√−2), B Q(i), C Q(√−3), D Q(i), E Q(√−2), F Q(√−6), L-swap Q(i) — совпадает с tab:blocks.
+     * Только простые с s* ∈ F_p не различают Q(i)/Q(√−3) для B (и аналогично для E, F); нужны и инертные p.
+     * Единственный внешний вход — классическая конгруэнция Хассе для усечённого периода. В статью: либо этот аргумент, либо точный j(E_{s*}) из моделей Бовиля.
+     * Через лемму это делает строгими K в Thm Cgen для A, B, C, D, F.
+4. **FHG-4 (prop:product) — верно.** Калибровка: s⁻¹·(t/s)⁻¹ = t⁻¹. β_X сохраняет ориентацию P¹, отсюда подобие κ_Xκ_Y.
+5. **FHG-5 (thm:dichotomy, cor:census) — верно.**
+   * (1): в регулярной точке Thm A даёт r < 0 — противоречие. В гладкой точке κ = N_XN_Y = r, T самосопряжён, собственные пространства — {H30, H03} и {H21, H12} (замкнуты относительно сопряжения).
+   * (2) = Thm A.
+   * Спуск в z (z* = κ, −z* от swap-инволюции L) верен.
+   * Правка: cor:census(1) опускает предположение «V неприводимо» из теоремы — нужно сослаться (аргумент Фукса или CYDB).
+6. **FHG-6 (thm:Cgen) — верно.**
+   * (a) коллизии только при t = ±y_i/4, в t* невозможны.
+   * Ранг V' = 2+2+2(m₁−1)+2(m₂−1); dim V = (6−2)·4 − 12 = 4.
+   * (c) Γ² = r_L⁺r_X, знак по Thm A.
+   * Проекторы Кюннета и V' — как в Thm C.
+   * Свой пересчёт (fhg_seven_ops_check.py): все пять новых операторов аннулируют Σ C(2n,n)² u_{X,2n} zⁿ на 300 членах точно. Дискриминанты совпадают с tab:seven, z* — не корень. Индициальное уравнение в −z* имеет корни 0, 1, 3, 4 для A, B, C, D, F.
+   * Аргумент Фукса (prop:irr) переносится: на ∞ показатели ½⁴ из (2θ+1)⁴, k = 2 даёт ≥ −1 > −2.
+   * Правка: для X = L этот аргумент «same shape» не подходит (нет кажущейся точки) — сослаться на Beukers–Heckman.
+   * Отсутствие логарифмов в −z* (то, что точка именно кажущаяся) и Prop minus (21 произведение) я не пересчитывал. Численные проверки D⋆D и E⋆F согласованы с теорией: (T+453)² = 144², (T+786)² = 3·64².
+7. **FHG-7:** новизна относительно CYDB (614 операторов) не проверена — CYDB недоступна офлайн.
+8. **Правки текста.**
+   * (i) lem:weightone: фраза про y₁ = −y₂ лишняя; достаточно s*² = y₁y₂ ⇒ y₁ = y₂.
+   * (ii) cor:census — предположение о неприводимости (п. 5).
+   * (iii) Thm Cgen(b) для L (п. 6).
+   * (iv) Step 3 Thm C: для неприводимости G° сослаться на Testerman–Zalesski (связная редуктивная подгруппа с регулярным унипотентом неприводима).
+   * (v) Убрать из PROOFS.md формулировку «K_X numerical» — заменить ссылкой на п. 3.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -4135,6 +4172,7 @@ AR146 §2 опирается на Schaefer 1998, Prop. 2.2 и Thm 2.3; стра�
 
 ## Журнал
 
+- 2026-12-14: AESZ 258 v2 FHG-1..7 (main 4d0b83a): FHG-1..6 верны; K_X для всех блоков строго (Хассе + класс-число ≤ 2, fhg_block_cm_field_check.py); пять операторов L⋆X пересчитаны (fhg_seven_ops_check.py); 5 правок текста.
 - 2026-12-11 (плановый проход 21:10): изменений в ветках и новых proofs в main нет.
 - 2026-12-11 (плановый проход 18:10): Beal f40e802 (уже проверено), BSD 71444aa, YM b3aa5c1 без изменений; новых proofs в main нет. bnfcertify Cl(F⁺) для D=5 перезапущен.
 - 2026-12-11: Beal eaa06ce/f40e802 — пропуск p=D, p|Z в уровнях исправлен и перезапущен; rem:grh (изотропия) и lem:tate верны; D2-U/LEVELS закрыто.
