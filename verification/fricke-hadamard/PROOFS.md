@@ -37,4 +37,4 @@ T-eigen 2-dim piece W⁻ (labelled by Katz–Messing + Mazur Newton≥Hodge), S=
 p∈{13,37,61,73,97,193,313,337,409,433}; rigorous Frob traces over F_p and F_{p²} by
 Grothendieck–Lefschetz on explicit models (trV.py); residual 2-adic image a 2-group (resid.py,
 isog.py, chichecks.py); determinant via Serre algebraic Hecke characters. Dossier and scripts:
-livne/LIVNE-LB.md. Status: UNREVIEWED.
+livne/LIVNE-LB.md. Status: REVIEWED CORRECT (7403f3b), fixes applied.

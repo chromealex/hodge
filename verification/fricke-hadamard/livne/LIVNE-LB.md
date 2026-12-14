@@ -34,3 +34,8 @@ Steps (scripts in this directory):
    infinity types, so psi = eta/(chi^c chi^h) has finite order, conductor on S, psi ≡ 1 mod 𝔪 -> order | 4; a nontrivial power of order 2 would be
    a quadratic character of Gal(K_S/F) nonzero on some covered class: contradiction. So det W^- = chi^c chi^h.
 10. Livné (Thm 4.3) over F with E = F_𝔮: W^-ss ≅ chi^c ⊕ chi^h. With step 2 and 8: W^+ss ≅ chi ⊕ chi^g. QED.
+
+## Review (main 7403f3b): CORRECT. Fixes applied
+1. Step 5: Mazur replaced by weak admissibility of ker(T-λ) (p≥5, t_N=t_H=2) + small resolution of Schoen model over O_F[1/6].
+2. Step 7 marked optional (Livné needs det only on the test set); Tate cited for HT ⇒ Hecke.
+3. Step 8: Mackey; V defined over Q, the 4 characters form one Gal(F/Q)-orbit ⇒ V ≅ Ind_F^Q χ irreducible, L(V/Q,s)=L(χ,s) incl. factors at 2,3.
