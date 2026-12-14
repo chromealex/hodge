@@ -173,3 +173,17 @@ U_K(1,1). CM-тип означал бы, что прямая H^{3,0} опред�
 K3-тип W = V ⊗_K H¹(E_{√−2}) (ранг 4, числа Ходжа (1,2,1), вырезан алгебраическим проектором из
 Γ и CM кривой с j = 8000) и аргумент Андре (Kuga–Satake в семействе с сохранённой K-структурой). Это
 дало бы абелевость V и, вместе с FH-3, безусловную HC. Не сделано.
+
+## FH-5 (2026-12-14). Three routes to "V not CM" — all dead ends; corrections
+
+Reports: PATH-1-absolute-hodge.md, PATH-2-degeneration.md (path2/definite_check.py), PATH-3-transcendence.md (path3/).
+- CORRECTION: the K-hermitian form is DEFINITE (B=ω(T·,·) positive definite, minors 288, 15552, 186624, 419904;
+  Hodge–Riemann: same sign on H^{3,0} and H^{1,2}). The K-locus is P¹(C) with finite arithmetic group, NOT a Shimura
+  curve for GU(1,1). "Signature (1,1)" in paper6 refers only to the types of the eigenspaces.
+- CORRECTION: the Kuga–Satake idea in FH-4 is impossible: V⊗_K H¹(E) is not of K3 type.
+- Proved: V abelian type ⇔ V CM ⇔ J(V) abelian; with FH-3, V is not an abelian (André-motivated) motive.
+- Dead ends: Voisin/Saito–Schnell/KOU/Principle B (isolated locus, Sp4 monodromy); André MT in families, BKU,
+  Zilber–Pink (generic only); Ax–Schanuel (positive period dimension); G-functions (no v-adic closeness).
+- Missing statement (T): τ* (ratio of K-coordinates of the H^{3,0} period vector) is not quadratic over K.
+  Numerics: τ* = 0.80666951544289…+0.44681867604502…i (160 digits), no quadratic relation over K up to 10^40.
+Status: UNREVIEWED.
