@@ -30,7 +30,8 @@ def Bmat(lam):
 def M_of(W): return mp.matrix(W)
 print('sing:', [mp.nstr(s, 6) for s in sing])
 # conifold monodromy: nearest nonzero singularity
-con = min([s for s in sing if abs(s) > 0], key=abs)
+import os
+_cs = sorted([s for s in sing if abs(s) > 0], key=abs); con = _cs[int(os.environ.get("CONIDX", "0"))]
 r = abs(con)*0.5
 loop = [z0] + [con + (z0-con)*mp.expj(2*mp.pi*k/12) for k in range(1, 13)]
 Wl = walk(q, subdiv(loop), W0)

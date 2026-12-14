@@ -1,0 +1,6 @@
+sing: ['(0.0 + 0.0j)', '(0.00115741 + 0.00200469j)', '(0.00115741 - 0.00200469j)', '(-0.00231481 + 5.80551e-11j)', '(-0.00231481 - 5.80551e-11j)']
+Traceback (most recent call last):
+  File "/home/user/hodge/verification/hodge-points/aesz/hodge_aesz.py", line 54, in <module>
+    LAM = best[0]
+          ~~~~^^^
+TypeError: 'NoneType' object is not subscriptable

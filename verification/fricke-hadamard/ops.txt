@@ -1,0 +1,51 @@
+== A
+J= 4 dim 1
+verified True
+ z^0: -theta**4
+ z^1: 4*(324*theta**4 + 456*theta**3 + 321*theta**2 + 93*theta + 10)
+ z^2: -512*(584*theta**4 + 584*theta**3 + 4*theta**2 - 71*theta - 13)
+ z^3: 65536*(324*theta**4 + 192*theta**3 + 123*theta**2 + 48*theta + 7)
+ z^4: -16777216*(2*theta + 1)**4
+leading coeff: -(16*z - 1)*(128*z - 1)**2*(1024*z - 1)
+== B
+J= 4 dim 1
+verified True
+ z^0: -theta**4
+ z^1: -36*(12*theta**4 - 48*theta**3 - 33*theta**2 - 9*theta - 1)
+ z^2: -3888*(312*theta**2 + 156*theta + 25)
+ z^3: -6718464*(12*theta**4 + 72*theta**3 + 57*theta**2 + 18*theta + 2)
+ z^4: -2176782336*(2*theta + 1)**4
+leading coeff: -(432*z + 1)**2*(186624*z**2 - 432*z + 1)
+== C
+J= 4 dim 1
+verified True
+ z^0: -theta**4
+ z^1: 4*(256*theta**4 + 728*theta**3 + 506*theta**2 + 142*theta + 15)
+ z^2: 144*(2336*theta**4 + 2336*theta**3 - 1768*theta**2 - 1176*theta - 189)
+ z^3: 41472*(512*theta**4 - 432*theta**3 - 404*theta**2 - 108*theta - 9)
+ z^4: -26873856*(2*theta + 1)**4
+leading coeff: -(16*z - 1)*(144*z + 1)**2*(1296*z - 1)
+== D
+J= 4 dim 1
+verified True
+ z^0: -theta**4
+ z^1: 4*(500*theta**4 + 976*theta**3 + 677*theta**2 + 189*theta + 19)
+ z^2: -16*(3968*theta**4 + 3968*theta**3 - 1336*theta**2 - 1164*theta - 177)
+ z^3: 1024*(500*theta**4 + 24*theta**3 - 37*theta**2 + 6*theta + 3)
+ z^4: -4096*(2*theta + 1)**4
+leading coeff: -(16*z - 1)**2*(256*z**2 - 1968*z + 1)
+== F
+J= 4 dim 1
+verified True
+ z^0: -theta**4
+ z^1: 4*(4*theta**4 + 1736*theta**3 + 1217*theta**2 + 349*theta + 42)
+ z^2: 4608*(584*theta**4 + 584*theta**3 - 2044*theta**2 - 1095*theta - 189)
+ z^3: 5308416*(4*theta**4 - 1728*theta**3 - 1381*theta**2 - 432*theta - 45)
+ z^4: -110075314176*(2*theta + 1)**4
+leading coeff: -(1024*z - 1)*(1152*z + 1)**2*(1296*z - 1)
+== L
+J= 1 dim 1
+verified True
+ z^0: theta**4
+ z^1: -16*(2*theta + 1)**4
+leading coeff: 1 - 256*z
