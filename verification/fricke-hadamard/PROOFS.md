@@ -47,4 +47,4 @@ Input: exact Euler factors at 20 primes (tate/FIELDS.txt): a_p rigorous F_p trac
 F_{p²} traces by Grothendieck–Lefschetz on explicit semistable models (tate/trVX.py; Tate normal forms
 E_6(c), E_5(c) with c=-r/(r+1), -r, 8r-1 (A,C,F) and c=-r (D), Hasse-matched in tate/models.py, up to constant
 twist). Checks: |α|=p^{3/2}, irreducible, 2+2 over K_X, no root-of-unity ratios, fields pairwise distinct
-per X; 18/18 agree with operator p-adic Frobenius (tate/crosscheck.py). Status: UNREVIEWED.
+per X; 18/18 agree with operator p-adic Frobenius (tate/crosscheck.py). Status: REVIEWED CORRECT (0fd1f1f), text fixes applied.
