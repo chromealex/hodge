@@ -1,0 +1,21 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+(1) model check: a_p(E_X(r)) = d_p * H_X(r) for ALL good r in F_p, p in 37..61 (|a|<2sqrt p<p/2: exact)
+   A [(37, [1], 0), (41, [1], 0), (43, [1], 0), (47, [1], 0), (53, [1], 0), (59, [1], 0), (61, [1], 0)]  twist d with sign=(d/p): [1]
+   C [(37, [1], 0), (41, [1], 0), (43, [1], 0), (47, [1], 0), (53, [1], 0), (59, [1], 0), (61, [1], 0)]  twist d with sign=(d/p): [1]
+   D [(37, [1], 0), (41, [1], 0), (43, [1], 0), (47, [1], 0), (53, [1], 0), (59, [1], 0), (61, [1], 0)]  twist d with sign=(d/p): [1]
+   F [(37, [1], 0), (41, [1], 0), (43, [1], 0), (47, [1], 0), (53, [1], 0), (59, [1], 0), (61, [1], 0)]  twist d with sign=(d/p): [1]
+(1b) discriminant of model in r (factored):
+   A [rr, 6; rr + 1, -10; 8*rr - 1, 1]  block cusp poly 1-a s+c s^2 = -8*s^2 - 7*s + 1
+   C [rr - 1, 3; rr, 6; 9*rr - 1, 1]  block cusp poly 1-a s+c s^2 = 9*s^2 - 10*s + 1
+   D [rr, 5; rr^2 + 11*rr - 1, 1]  block cusp poly 1-a s+c s^2 = -s^2 - 11*s + 1
+   F [rr, 3; 8*rr - 1, 6; 9*rr - 1, 1]  block cusp poly 1-a s+c s^2 = 72*s^2 - 17*s + 1
+(2) own F_{p^2} traces vs table c_p (a2 = a1^2 - 2 c_p), smallest two primes per X; and unit-root congruences for all rows
+   A [(17, True, True, True), (19, True, True, True), (41, True, True, True), (43, True, True, True), (59, True, True, True)]
+   C [(19, True, True, True), (31, True, True, True), (37, True, True, None), (43, True, True, None), (61, True, True, None)]
+   D [(17, True, True, True), (29, True, True, True), (37, True, True, None), (41, True, True, None), (53, True, True, None), (61, True, True, None)]
+   F [(29, True, True, True), (31, True, True, True), (53, True, True, True), (59, True, True, True)]
+(3) fields: irreducible, |roots|=p^1.5, no root ratio a root of unity, pairwise non-isomorphic
+   A rows 5 irr/Weil/no-cyclo all: True  pairwise non-isomorphic: True
+   C rows 5 irr/Weil/no-cyclo all: True  pairwise non-isomorphic: True
+   D rows 6 irr/Weil/no-cyclo all: True  pairwise non-isomorphic: True
+   F rows 4 irr/Weil/no-cyclo all: True  pairwise non-isomorphic: True
