@@ -56,4 +56,4 @@ i-pattern τ,−τ,τ,−τ, √−3-pattern a,a,−a,−a); (2) unconditionally
 type of ψ_i∘N·ψ_ω²∘N = 3e+2h+g = type of χ); (3) an algebraic correspondence realising (1) gives HC for V⊗V
 (Murasaki/Imai for products of elliptic curves). Search (s3/hecke_search.py): fibred correspondences
 (isogeny degrees n on L, m on B, n,m ≤ 12) — only the T component (1,9). S_{-3} remains NOT algebraic.
-Status: UNREVIEWED.
+Status: REVIEWED CORRECT (f1c128d), citation + wording fixes applied.
