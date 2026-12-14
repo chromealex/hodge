@@ -27,3 +27,14 @@ K_X for all blocks is now rigorous (reviewer, main 04376df: verification/proofs-
 - lb_hecke.py: tr Ind χ = Hasse-polynomial trace (desc.py) for all 122 primes 7<=p<700, 0 mismatches (105 primes not used in fit).
 - Not a tensor product over Q (b=200 at p=5 vs ±150). Route to a theorem: Faltings–Serre–Livné for σ over Q(i) (V=Ind σ by Thm Cgen). Not done.
 - fields_LX.py: for L*A,C,D,F the fields Q(π_p) (p<50, operator Frobenius) are 13/12/12/13 distinct, consistent with End_Hdg=K_X.
+
+## FHG-10. L⋆B at z*=1/432: L(V,s)=L(Ind χ,s) is a theorem (Faltings–Serre–Livné)
+
+Statement: V^ss ≅ χ⊕χ^g⊕χ^h⊕χ^c as Gal(Q̄/F)-reps, F=Q(ζ12), χ the Hecke character of FHG-9
+(infinity type 3e+2h+g, ε exponents [3,2,0] mod 6). Proof: Livné Thm 4.3 over F for the
+T-eigen 2-dim piece W⁻ (labelled by Katz–Messing + Mazur Newton≥Hodge), S={2,3},
+(F_S^×/F_S^×2)^∨ ≅ F_2^4, all 15 nonzero classes covered by 40 prime ideals above
+p∈{13,37,61,73,97,193,313,337,409,433}; rigorous Frob traces over F_p and F_{p²} by
+Grothendieck–Lefschetz on explicit models (trV.py); residual 2-adic image a 2-group (resid.py,
+isog.py, chichecks.py); determinant via Serre algebraic Hecke characters. Dossier and scripts:
+livne/LIVNE-LB.md. Status: UNREVIEWED.
