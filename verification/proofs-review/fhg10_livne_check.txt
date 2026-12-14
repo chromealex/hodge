@@ -1,0 +1,15 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+#S 2 h 1 tu 12 #fu 1 #S-units 2
+generators independent mod squares: True  rank 4
+(1) classes hit by the 40 P: 15  nonzero: 15 of 15
+    rank of evaluation of the 14 cubic-type monomials on T: 14 (non-cubic iff = 14 )
+(2) r0= 1 sqrt3/9: degrees of 2-division factors over F: [1, 2]
+(2) r0= -1 sqrt3/9: degrees of 2-division factors over F: [1, 2]
+(3) s=0  (L I4 x B I1)  SNF diag of gamma-1: [1, 1, 0, 0]
+(3) s=0 inv  SNF diag of gamma-1: [1, 1, 0, 0]
+(3) s=oo (L I4 x B I9)  SNF diag of gamma-1: [1, 1, 0, 0]
+(3) s=oo inv  SNF diag of gamma-1: [1, 1, 0, 0]
+(3) s=+-1/4 (L I2 x smooth)  SNF diag of gamma-1: [2, 2, 0, 0]
+(3) B I1 point  SNF diag of gamma-1: [1, 1, 0, 0]
+(4) a_p == unit root mod p: [(13, True), (37, True), (61, True), (73, True), (97, True), (193, True), (313, True), (337, True), (409, True), (433, True)]
+(5) W^- = {chi(cP),chi(hP)} exactly: 40 of 40
