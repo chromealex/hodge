@@ -48,3 +48,12 @@ F_{p²} traces by Grothendieck–Lefschetz on explicit semistable models (tate/t
 E_6(c), E_5(c) with c=-r/(r+1), -r, 8r-1 (A,C,F) and c=-r (D), Hasse-matched in tate/models.py, up to constant
 twist). Checks: |α|=p^{3/2}, irreducible, 2+2 over K_X, no root-of-unity ratios, fields pairwise distinct
 per X; 18/18 agree with operator p-adic Frobenius (tate/crosscheck.py). Status: REVIEWED CORRECT (0fd1f1f), text fixes applied.
+
+## FHG-12. L⋆B at 1/432: model V ≅ H¹(E_i)⊗N_ω, and no fibred correspondence for S_{-3}
+
+Paper Prop prop:LBmodel: (1) if End_Hdg(V)=Q(ζ12) (numerical), then V ≅ H¹(E_i)⊗N_ω as Q-HS (CM type forced:
+i-pattern τ,−τ,τ,−τ, √−3-pattern a,a,−a,−a); (2) unconditionally V_ℓ ≅ M_ℓ over a finite F'/F (infinity
+type of ψ_i∘N·ψ_ω²∘N = 3e+2h+g = type of χ); (3) an algebraic correspondence realising (1) gives HC for V⊗V
+(Murasaki/Imai for products of elliptic curves). Search (s3/hecke_search.py): fibred correspondences
+(isogeny degrees n on L, m on B, n,m ≤ 12) — only the T component (1,9). S_{-3} remains NOT algebraic.
+Status: UNREVIEWED.
