@@ -1,0 +1,2 @@
+T^2=-648: True  T anti-self-adjoint (T^T J = -J T): True
+B=T^T J symmetric: True  leading minors: [288, 15552, 186624, 419904]  eigenvalues: [2.0731504, 12.493942, 51.865138, 312.56777]
