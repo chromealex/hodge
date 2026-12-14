@@ -20,3 +20,10 @@ K_X for all blocks is now rigorous (reviewer, main 04376df: verification/proofs-
 - lb_cm.py: T_k=ω^{-1}B_k commute; S_i=-5T1+4T2, S_i^2=-6^8; S_{-3}=-T1+8T2, S_{-3}^2=-3(2^4 3^4)^2; T3^2=3·216^2; S_i S_{-3}=-7776 T3. So End_Hdg ⊇ Q(ζ12).
 - lb_euler.py (operator p-adic Frobenius): p=13,37,61,73 (≡1 mod 12): char poly irreducible, polredabs x^4-x^2+1 = Q(ζ12); 15 other p<=71: x^4+bx^2+p^6, (x^2+p^3)^2 for p≡11 mod 12.
 - Algebraic: Q(i)-part (Thm Cgen). Open: a correspondence for S_{-3}; HC for V⊗V ⇔ S_{-3} algebraic.
+
+## FHG-9 (new, 2026-12-14): Hecke character for L*B at z=1/432 (numerical)
+- Roots of Frobenius at p=13,37,61,73 lie in F=Q(ζ12); valuation pattern (e,h,g,c)=(3,2,1,0) at all four, so infinity type 3e+2h+g (G[2]=e, G[1]=h fixes √-3, G[4]=g fixes i, G[3]=c).
+- lb_eps_data.py + lb_eps_fit.py: ε on (O_F/6)^* fitted on 46 prime ideals p<=71 + units: unique solution [3,2,0] on idealstar(K,6,2) generators.
+- lb_hecke.py: tr Ind χ = Hasse-polynomial trace (desc.py) for all 122 primes 7<=p<700, 0 mismatches (105 primes not used in fit).
+- Not a tensor product over Q (b=200 at p=5 vs ±150). Route to a theorem: Faltings–Serre–Livné for σ over Q(i) (V=Ind σ by Thm Cgen). Not done.
+- fields_LX.py: for L*A,C,D,F the fields Q(π_p) (p<50, operator Frobenius) are 13/12/12/13 distinct, consistent with End_Hdg=K_X.
