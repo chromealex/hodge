@@ -13,3 +13,10 @@ Paper: `paper6/cm-fixed-point.tex` (21 pp). The JNT-submitted text is unchanged 
 | FHG-7 | Five new CY operators L*A, L*B, L*C, L*D, L*F (not in CYDB up to z ↦ λz), integral mirror maps | computation | `guessop.py`, `instanton.py`, CYDB JSON (614 ops) |
 
 K_X for all blocks is now rigorous (reviewer, main 04376df: verification/proofs-review/fhg_block_cm_field_check.py): E_{s*} has CM over a field of degree <=2, so class number <=2; Hasse–Witt congruence (Stienstra–Beukers) + Deuring at 106 primes leaves one field per block. Paper §blocks updated. Irreducibility of V is no longer assumed in Thm dichotomy (Prop product supplies rationality/square/similitude). Open, not claimed: L*B at z=1/432: Euler factors vanish for all p ≢ 1 mod 12 (a second Q(√−3) endomorphism?), and there is no period test (complex conifolds).
+
+## FHG-8 (new, 2026-12-14): L*B at z=1/432 is a CM point of full CM type (numerical/arithmetic, NOT proved)
+- Conifolds of L*B (AESZ id 9002) are z=e^{±πi/3}/432; normalising the Γ-class basis on the loop around e^{πi/3}/432 (hodge_aesz.py, env CONARG=1.0472) gives ζ(3)-coefficient λ=4/3 (Im of monodromy < 1e-56). Earlier failure: the sort by |z| picked the apparent point -1/432 (same modulus), whose loop encloses 0.
+- LLL at 60 digits (results/fricke/h_9002_1_432_arg.txt): 4 rational Hodge classes in V⊗V (ω, sym B1,B2, antisym B3); control z=1/500: only ω.
+- lb_cm.py: T_k=ω^{-1}B_k commute; S_i=-5T1+4T2, S_i^2=-6^8; S_{-3}=-T1+8T2, S_{-3}^2=-3(2^4 3^4)^2; T3^2=3·216^2; S_i S_{-3}=-7776 T3. So End_Hdg ⊇ Q(ζ12).
+- lb_euler.py (operator p-adic Frobenius): p=13,37,61,73 (≡1 mod 12): char poly irreducible, polredabs x^4-x^2+1 = Q(ζ12); 15 other p<=71: x^4+bx^2+p^6, (x^2+p^3)^2 for p≡11 mod 12.
+- Algebraic: Q(i)-part (Thm Cgen). Open: a correspondence for S_{-3}; HC for V⊗V ⇔ S_{-3} algebraic.

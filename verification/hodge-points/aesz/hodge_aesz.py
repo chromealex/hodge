@@ -32,6 +32,8 @@ print('sing:', [mp.nstr(s, 6) for s in sing])
 # conifold monodromy: nearest nonzero singularity
 import os
 _cs = sorted([s for s in sing if abs(s) > 0], key=abs); con = _cs[int(os.environ.get("CONIDX", "0"))]
+if os.environ.get("CONARG"): con = min([s for s in sing if abs(s) > 0], key=lambda s: abs(mp.arg(s)-mp.mpf(os.environ["CONARG"])))
+print("conifold used:", mp.nstr(con, 8))
 r = abs(con)*0.5
 loop = [z0] + [con + (z0-con)*mp.expj(2*mp.pi*k/12) for k in range(1, 13)]
 Wl = walk(q, subdiv(loop), W0)
