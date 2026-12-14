@@ -13,7 +13,7 @@
 | feature/beal-search | beal-search/ORIGINAL-PROOF-CANDIDATES.md; n2mod3/N2MOD3.md 3bf9d59 (N23 checked) | f40e802 (levels fix + rem:grh/lem:tate re-checked: all correct); earlier 1dfff7b (D2-U/LEVELS/PSEUDO checked: levels gap p=D,p|Z; paper read); earlier f6ffa82 (D2 / A³+B¹¹=2ˢZ³ fully checked incl. R3-LOCAL and own j=8 2-descent); earlier d45ac15 (AR147, D3-1..D3-3 checked; AR135/136/138 superseded by verified AR144–147); earlier 3d6266e (N13 checked; AR145 triage, queued); earlier 1bc50dc (AR-Q11S = STOLL-RIGOR checked; AR142–144 triage); earlier 56953f3 (AR140/141 triage); earlier 5a781e9 (AR123–139 triage, conditional; AR135/136/138 queued); earlier e90ddb7 (AR112–122 triage, conditional); earlier ac8fdfe (AR93–111 triage, all unresolved; q11 Chabauty checked); earlier c94d3c4 (AR90/91 key facts checked; AR89–92 in queue); earlier c925ea0 (AR81 strictly; AR83/AR88 key facts checked; AR82, AR84–87 triage); earlier 92af5cc (AR40, AR42, AR44, AR45, D37, AR63, AR64 строго; AR65/66 в очереди); ранее f7b9ba6 (новое: AR43 §2–5 строго; AR37–42, 44–49 в очереди); ранее 1b94586 (строго AR01–AR06, AR08, AR13, AR23, AR24, AR29, AR31, AR32–AR36, F59–F66) |
 | research/birch-swinnerton-dyer | bsd/ORIGINAL-PROOFS.md | 71444aa (HEAT-057 checked); earlier 81bd6bc (HEAT-054 checked); earlier e520e99 (HEAT-053 logic of Thm B checked; Lemma P/Thm A recompute queued); earlier d2c08e0 (HEAT-052 Lemmas 1–5 checked); earlier 92f4f85 (HEAT-051 checked, HEAT-052 Lemmas 2/3 checked); earlier 37beaea (BSD-STRING-23..42 triage, p=61 tower queued for Mac); earlier 3c6e549 (BSD-ARITH-21..25 in queue); earlier 19a5a4f (Weber series + BSD-STRING-01..20 queued, triage); earlier cc30ab2 (последняя запись bad-17 проверена; промежуточные de94f6c–5093e42 в очереди); ранее 937bcc1 (новое с прошлого прохода: HEAT-032–037, 040, 042–045, 049 и «candidate deductions» не разобраны; HEAT-038/041/046–048, QK-001, FF проверены отдельно); ранее 2ed14d1 (строго HEAT-002, HEAT-016, HEAT-020 и HEAT-027 условно, HEAT-028; HEAT-029–031 триаж) |
 | research/yang-mills | yang-mills/ORIGINAL-PROOFS.md | b3aa5c1 (PHYS-11 signed failed-cube measures: fix correct); earlier 0b9e593 (PHYS-11..14, O-N checked); earlier af3edf6 (RDH-6a checked, 6c open); earlier 284e886 (RDH-1/2/5 checked, RDH-6 open); earlier 658e722 (DP-1..4 checked, RDH open); earlier 3b38dbc (OT-A5/A7 checked, DP open); earlier 28becbe (OT-A1..A4 checked); earlier 4e94720 (OT-5..9 checked); earlier 01e2ac7 (QM-69..95, OT-1..4 triage, obstructions only; OT-2b numbers queued); earlier ff91e44 (QM-47..68 triage, no theorems); earlier 66f5434 (QM-21..46/PHYS-7..10/ENT triage; QM-42 §1 checked; LE/SQ strictly); earlier 39c86e8 (QM-13..16 in queue); earlier dec0462 (QM-0..4, QM-10, PHYS-1..6 strictly in separate sections; other new sections queued); earlier 872ba8e (≈1000 новых строк: YM-FIBRE-CRITICAL и цепочка седло/score — в очереди); ранее a8e464a (строго YM-234, YM-261 §1–2; новых пунктов нет) |
-| main (Ходж) | verification/fricke-hadamard/PROOFS.md 4d0b83a (FHG-1..7 checked); verification/bloch-kato-5-3/PROOFS.md fa43c4d (BK-6..12 checked) | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
+| main (Ходж) | verification/fricke-hadamard/PROOFS.md aed8532 (FHG-8 + dichotomy round 2 checked); earlier 4d0b83a (FHG-1..7 checked); verification/bloch-kato-5-3/PROOFS.md fa43c4d (BK-6..12 checked) | файла proofs пока нет; ранее проверенное по Ходжу см. CYCLE-SPAN.md, PAIR-QUOTIENT.md, LITERATURE.md |
 
 ---
 
@@ -4163,6 +4163,33 @@ AR146 §2 опирается на Schaefer 1998, Prop. 2.2 и Thm 2.3; стра�
    * (iv) Step 3 Thm C: для неприводимости G° сослаться на Testerman–Zalesski (связная редуктивная подгруппа с регулярным унипотентом неприводима).
    * (v) Убрать из PROOFS.md формулировку «K_X numerical» — заменить ссылкой на п. 3.
 
+## AESZ 258 v2, второй круг (main aed8532: aae18ac правки + 0882399 Prop LB / FHG-8)
+
+**Правки первого круга (aae18ac).** Все пять приняты: weightone, K_X строго через Хассе–Витта + Дойринга, Beukers–Heckman для L⋆L, Saxl–Seitz / Testerman–Zalesski, ссылки. Проверено по тексту.
+
+**Thm dichotomy без неприводимости V: ВЕРНО.** В доказательстве Thm A неприводимость нужна ровно в трёх местах: рациональность Φ, Φ² = скаляр, ω(Φ·,Φ·) ∝ ω. Для Φ_V все три даёт Prop product: морфизм Q-VHS по функториальности H¹(P¹, j_*W) от изогений ψ_X, ψ_Y; Φ_V² = r_X r_Y; множитель подобия κ_Xκ_Y. Остальное локально в t*:
+- флаг: Φ_V плоский и коммутирует с Гаусса–Манина, θ меняет знак под ι; нужна только независимость θ^kΠ в t*, то есть t* не особая и не кажущаяся;
+- κY = −rY при Y(t*) ≠ 0;
+- знак: ω(Π, Π̄) ≠ 0 по Ходжу–Риману для поляризованной VHS.
+
+Порядок оператора X⋆Y равен 4 = rank V. Поэтому Π порождает всю V под θ, и подсистема ранга 2 не мешает.
+
+В (1) при r > 0 противоречие получается уже из κ = −r (Thm A) против κ = κ_Xκ_Y = r (weightone), без шага знака. Вторая часть (1) верна в гладком слое, включая кажущуюся точку: там T — эндоморфизм Ходжа как значение морфизма VHS.
+
+**Prop LB / FHG-8 (L⋆B, z* = 1/432, полный CM-тип Q(ζ12)): ВЕРНО КАК ЧИСЛЕННОЕ УТВЕРЖДЕНИЕ, формулировки честные, две правки.**
+- *Своя проверка* (`proofs-review/fhg8_lb_unitroot_check.py`, вывод в `.txt`). Единичный корень Дворка a_p ≡ Σ_{n<p/2} C(2n,n)² u_{B,2n} z*^n mod p, блок B = (9,3,27). Для всех 194 простых 5 ≤ p < 1200: ≢ 0 тогда и только тогда, когда p ≡ 1 mod 12, без исключений. Это ровно множество вполне распадающихся простых в Q(ζ12); для CM-типа с числами Ходжа (1,1,1,1) так и должно быть. Контроль z = 1/500: ненулевое значение в 148 из 149 простых p ≢ 1 mod 12. Это независимо от периодного LLL и от операторного Фробениуса ветки.
+- *Алгебра п. (1) согласована.* В Q(ζ12) с инволюцией Розати = комплексным сопряжением:
+  - ω-антисамосопряжённые элементы образуют span(i, √−3), им соответствуют симметричные B1, B2;
+  - самосопряжённые образуют span(1, √3), им соответствуют ω и антисимметричный B3, T3² = 3·216² > 0;
+  - i·√−3 = −√3; проверка: 6⁴·2⁴3⁴ = 6⁸ = 7776·216.
+  Четыре класса Ходжа = dim End_Hdg = 4. Это ожидаемо для невырожденного CM-типа.
+- *S_i ∝ класс Thm Cgen.* Утверждение верно, но в тексте не обосновано; нужно добавить строку. В Q(ζ12) выполняется (a·i + b·√−3)² = −a² − 3b² − 2ab·√3, поэтому элементы с квадратом в −(Q^×)² — это ровно Q^×·i, а с квадратом в −3(Q^×)² — ровно Q^×·√−3. Класс T_Ψ из Thm Cgen лежит в End_Hdg и имеет T² ∈ r_B(Q^×)² = −(Q^×)². Значит, T_Ψ ∈ Q^×·S_i, при условии End_Hdg = Q(ζ12), то есть условно на п. (1).
+- *«HC для V⊗V ⇔ алгебраичность S_{−3}»* верно при двух условиях: (а) пространство классов Ходжа ровно четырёхмерно (численно, п. (1)); (б) ω и композиция алгебраичны через алгебраический проектор π_V (как в Thm C: π_V = π3 − π_V′). Правка: в тексте указать оба условия явно.
+- *Честность.* «Numerically and arithmetically» в заголовке Proposition допустимо, но лучше назвать это Observation или Proposition (numerical), чтобы рецензент не принял за теорему. Во введении слово «(numerically)» уже стоит. Заявление п. (b) «a_p = 0 тогда и только тогда, когда p ≢ 1 mod 12» согласуется с моей проверкой mod p. Полные многочлены Фробениуса (неприводимость, x⁴ + bx² + p⁶) я не пересчитывал.
+- *Новизна.* Точка с CM Q(ζ12) на операторе вне CYDB возможно нова (поиск не проводился). Источник S_{−3} открыт: корреспонденции нет.
+
+Не проверено: полные Euler-многочлены lb_euler.py, сам LLL при 60 знаках, отсутствие логарифмов в −z*.
+
 ## Очередь и порядок дальнейшей проверки
 
 1. Новые записи сразу после появления (сейчас: Beal AR05 проверен; BSD HEAT-007, YM-247 ждут).
@@ -4172,6 +4199,7 @@ AR146 §2 опирается на Schaefer 1998, Prop. 2.2 и Thm 2.3; стра�
 
 ## Журнал
 
+- 2026-12-14: AESZ 258 v2 второй круг (aed8532): dichotomy без неприводимости ВЕРНО; Prop LB (Q(ζ12) в z*=1/432) верно как численное утверждение, своя проверка ординарности 194/194 простых (fhg8_lb_unitroot_check.py); 2 правки (обоснование S_i ∝ T_Ψ, условия эквивалентности HC ⇔ S_{−3}).
 - 2026-12-14: AESZ 258 v2 FHG-1..7 (main 4d0b83a): FHG-1..6 верны; K_X для всех блоков строго (Хассе + класс-число ≤ 2, fhg_block_cm_field_check.py); пять операторов L⋆X пересчитаны (fhg_seven_ops_check.py); 5 правок текста.
 - 2026-12-11 (плановый проход 21:10): изменений в ветках и новых proofs в main нет.
 - 2026-12-11 (плановый проход 18:10): Beal f40e802 (уже проверено), BSD 71444aa, YM b3aa5c1 без изменений; новых proofs в main нет. bnfcertify Cl(F⁺) для D=5 перезапущен.

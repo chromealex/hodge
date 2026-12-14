@@ -1,0 +1,3 @@
+z*=1/432: primes 194 mismatches 0
+[]
+control z=1/500: nonzero at p!=1 mod 12: 148 of 149
