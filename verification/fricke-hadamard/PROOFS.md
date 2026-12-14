@@ -38,3 +38,13 @@ p∈{13,37,61,73,97,193,313,337,409,433}; rigorous Frob traces over F_p and F_{p
 Grothendieck–Lefschetz on explicit models (trV.py); residual 2-adic image a 2-group (resid.py,
 isog.py, chichecks.py); determinant via Serre algebraic Hecke characters. Dossier and scripts:
 livne/LIVNE-LB.md. Status: REVIEWED CORRECT (7403f3b), fixes applied.
+
+## FHG-11. Tate conjecture for X̂×X̂ at the CM points of L⋆A, L⋆C, L⋆D, L⋆F
+
+Statement (paper Thm thm:Dgen): for X∈{A,C,D,E,F}, Thms D and E (FH-3/FH-4) hold at z*=1/(16c_X) with K_X:
+End_{G'}(V_ℓ)=K_X⊗Q_ℓ, Tate for X̂×X̂ over every finite F'/Q(t*), and HC ⇔ End_Hdg(V)=K_X.
+Input: exact Euler factors at 20 primes (tate/FIELDS.txt): a_p rigorous F_p traces (desc.py), c_p from
+F_{p²} traces by Grothendieck–Lefschetz on explicit semistable models (tate/trVX.py; Tate normal forms
+E_6(c), E_5(c) with c=-r/(r+1), -r, 8r-1 (A,C,F) and c=-r (D), Hasse-matched in tate/models.py, up to constant
+twist). Checks: |α|=p^{3/2}, irreducible, 2+2 over K_X, no root-of-unity ratios, fields pairwise distinct
+per X; 18/18 agree with operator p-adic Frobenius (tate/crosscheck.py). Status: UNREVIEWED.
