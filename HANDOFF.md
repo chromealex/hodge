@@ -182,6 +182,7 @@ C-1 (сертифицированная граница m-циклов > 133, Mac
 | paper7, K3 M₃,₀: Куга–Сатаке + Кимура (`submissions/rcmp-k3/`) | Rendiconti Circ. Mat. Palermo (Springer SNAPP); Comptes Rendus отпал (нужна аффилиация с НИИ) | готово, рецензент ОК (969bcbb); НЕ подано | подача пользователем | — |
 | paper8, нерасщеплённые вейлевы 6-мерные (`submissions/geomded-weil/`) | Geometriae Dedicata (Springer SNAPP) | готово, рецензент ОК (AB6-013); НЕ подано | подача пользователем | — |
 | Бил x^3+y^q=2^n, все q ≥ 5 (`submissions/monatsh-beal/`, исходник `beal-search/paper/x3yq-2n.tex` в `feature/beal-search`) | Monatshefte für Mathematik (EM mofm) | **ПОДАНО 2026-12-11, MOFM-S-26-00873** (Acta отменена из-за правил про ИИ). Старая запись: Статья пересобрана (main 046b2fb): q = 11 (Штолль, условно на GRH) + §7 (все q ≥ 11 при (n/q) = 1), формат Acta | GRH-свободная сертификация Cl поля степени 22 (bnfcertify на Маке) и воспроизведение шагов Штолля рецензентом; затем решение пользователя: подавать с оговоркой GRH или ждать | при снятии GRH убрать оговорку и пересобрать `make_versions.py` |
+| Бил A³+B¹¹=D^sZ³, D=2,3,5 (`submissions/mathcomp-beal-family/`, исходник `beal-search/paper/x3y11-dz3.tex`) | ~~Mathematics of Computation~~ (ID 261211-Silaev) | **desk reject 2026-12-15** (бэклог, без замечаний по существу) | выбор нового журнала пользователем (IJNT / JTNB / RNT) | пересобрать пакет под новый журнал через `make_versions.py` |
 
 | paper7, Куга–Сатаке и Кимура для M_{3,0} (`paper7/`) | не выбран | не подано | выбор журнала с пользователем | — |
 
