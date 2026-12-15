@@ -69,11 +69,39 @@ P = {
    msc="11D41, 11G30, 11Y50, 11F80, 14H40",
    kw="generalized Fermat equation, Frey curves, Chabauty--Coleman method, cyclotomic descent, Jacobians of superelliptic curves, computer-assisted proof",
    stat=STAT_PLAIN, methods=True, ai_version="Claude Opus 5.5, Anthropic"),
-  "ijnt-beal-family": dict(src="BEALDZ3", out="x3y11-dz3-ijnt",
+  "ijnt-beal-family": dict(src="BEALDZ3", out="x3y11-dz3-ijnt", ijnt=True,
    msc="11D41, 11G30, 11Y50, 11F80, 14H40",
    kw="generalized Fermat equation, Frey curves, Chabauty--Coleman method, cyclotomic descent, Jacobians of superelliptic curves, computer-assisted proof",
    stat=STAT_PLAIN, methods=True, ai_version="Claude Opus 5.5, Anthropic"),
 }
+
+IJNT_ABS = r"""\begin{abstract}
+We determine all solutions in nonzero pairwise coprime integers of
+$A^3+B^{11}=D^sZ^3$ for $D\in\{2,3,5\}$ and $s\in\{1,2\}$: the only ones are
+$\pm(1,1,1)$ for $A^3+B^{11}=2Z^3$ and $\pm(2,1,1)$ for $A^3+B^{11}=9Z^3$.
+As a consequence, for $C=Dc^3$ with $D\in\{2,3,4,5,9,25\}$ the equation $A^3+B^{11}=C^r$ with $3\nmid r$ has only the solution $2^3+1^{11}=3^2$.
+These equations of signature $(3,11,3)$ lie outside the scope of asymptotic results for $ax^3+by^3=z^n$.
+A Frey curve and an order-$11$ character sieve on the cubic unit of $\Q(\sqrt[3]{D})$ reduce every solution to a rational point on a few explicit trace curves of genus $45$, each carrying a known point; we show that the classes left by the sieve are exactly those predicted by $S$-unit pseudo-solutions such as $1+1=2$, so the modular method alone cannot finish.
+The Fermat quotient case $j=0$ is settled by a Coleman integration at $7$.
+For $j\ne0$ we combine a cyclotomic $(1-\zeta_{11})$-descent on a genus-five quotient, local images at $11$ in three reduction regimes and a linear functional on simultaneous $11$-adic logarithms.
+The proof is unconditional and computer-assisted; all computations are exact.
+\end{abstract}"""
+IJNT_AI = r"""\section*{Methods and use of AI tools}
+\noindent An AI system (Claude Opus 5.5, Anthropic) was used substantially in the preparation of this manuscript, under the author's direction: for mathematical reasoning and proof development (drafting the arguments, which the author then checked), for the computations (descents, class group and unit computations, modular-form sieves, Chabauty--Coleman computations), for the literature search, for writing and language editing, and for independent re-checks of all proofs. Every computation was re-done independently with separately written code; all scripts are publicly available in the repository cited above. The author has checked the arguments and takes full responsibility for the content of the manuscript."""
+def ijnt_fix(t):
+    t = re.sub(r"\\begin\{abstract\}.*?\\end\{abstract\}", lambda m: IJNT_ABS, t, count=1, flags=re.S)
+    t = re.sub(r"\\section\*\{Methods and use of AI tools\}\n\\noindent .*?\n\n", lambda m: IJNT_AI + "\n\n", t, count=1, flags=re.S)
+    t = t.replace(r"\begin{document}", "\\usepackage{setspace}\\doublespacing\n\\begin{document}", 1)
+    bib = re.search(r"\\begin\{thebibliography\}\{99\}\n(.*?)\\end\{thebibliography\}", t, re.S)
+    items = [i.strip() for i in re.findall(r"(\\bibitem\{[^}]*\}.*?)(?=\\bibitem|\Z)", bib.group(1), re.S)]
+    def k(i):
+        m = re.match(r"\\bibitem\{[^}]*\}\s*(.*)", i, re.S).group(1)
+        m = re.sub(r"\\emph.*","",m).replace("The PARI~Group","PARI")
+        m = re.sub(r"[A-Z]\.(~|\s|-)?","",m); m = re.sub(r"[^A-Za-z ,]","",m)
+        return m.strip().lower()
+    items.sort(key=k)
+    return t[:bib.start(1)] + "\n".join(items) + "\n" + t[bib.end(1):]
+
 def build(key, d):
     if d["src"] == "BEALDZ3":
         t = subprocess.run(["git","-C",str(R),"show","origin/feature/beal-search:beal-search/paper/x3y11-dz3.tex"],capture_output=True,text=True,check=True).stdout
@@ -125,6 +153,8 @@ def build(key, d):
             return m.strip().lower()
         items.sort(key=key_)
         t = t[:bib.start(1)] + "\n".join(items) + "\n" + t[bib.end(1):]
+    if d.get("ijnt"):
+        t = ijnt_fix(t)
     assert "check exact" not in t, key
     return t
 if __name__ == "__main__":

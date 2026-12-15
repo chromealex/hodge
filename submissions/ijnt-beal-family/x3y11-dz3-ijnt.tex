@@ -29,26 +29,18 @@
 
 \subjclass[2020]{11D41, 11G30, 11Y50, 11F80, 14H40}
 \keywords{generalized Fermat equation, Frey curves, Chabauty--Coleman method, cyclotomic descent, Jacobians of superelliptic curves, computer-assisted proof}
+\usepackage{setspace}\doublespacing
 \begin{document}
 
 \begin{abstract}
 We determine all solutions in nonzero pairwise coprime integers of
 $A^3+B^{11}=D^sZ^3$ for $D\in\{2,3,5\}$ and $s\in\{1,2\}$: the only ones are
 $\pm(1,1,1)$ for $A^3+B^{11}=2Z^3$ and $\pm(2,1,1)$ for $A^3+B^{11}=9Z^3$.
-The equations are of signature $(3,11,3)$ with a fixed cube-free coefficient, so they lie outside the scope of
-asymptotic results for $ax^3+by^3=z^n$, which need $n$ large.
-The proof combines three ingredients.
-A Frey curve together with an order-$11$ character sieve on the cubic unit of $\Q(\sqrt[3]{D})$ reduces every
-solution to a rational point on one of a few explicit plane curves $T_{D,j}\colon \Tr(\varepsilon^jz^{11})=0$ of genus $45$
-(one curve for $D=3,5$, four for $D=2$), each of which carries a known rational point.
-The case $j=0$ is the Fermat quotient treated by Tzermias, completed by a Coleman integration at $7$.
-For $j\ne0$ we pass to a genus-five quotient $C\colon U^{11}=(\kappa/4)(1+3Y^2)$ over the cubic field, run a cyclotomic
-$(1-\zeta_{11})$-descent on its Jacobian, and determine the local images at $11$ in three different reduction regimes.
-A single linear functional on simultaneous $11$-adic abelian logarithms at the two places above $11$ then shows
-that the known point is the only rational point in its $11$-adic residue disc. The remaining discs are removed by
-the Frey trace at $\ell=11$ itself and by a $2$-descent.
 As a consequence, for $C=Dc^3$ with $D\in\{2,3,4,5,9,25\}$ the equation $A^3+B^{11}=C^r$ with $3\nmid r$ has only the solution $2^3+1^{11}=3^2$.
-We also show that every unit class coming from an $S$-unit pseudo-solution such as $1+1=2$ survives any sieve of this type, and for $D=2,3,5$ these classes (together with $j=0$) are exactly the ones the sieve leaves, so the Chabauty-type step cannot be avoided.
+These equations of signature $(3,11,3)$ lie outside the scope of asymptotic results for $ax^3+by^3=z^n$.
+A Frey curve and an order-$11$ character sieve on the cubic unit of $\Q(\sqrt[3]{D})$ reduce every solution to a rational point on a few explicit trace curves of genus $45$, each carrying a known point; we show that the classes left by the sieve are exactly those predicted by $S$-unit pseudo-solutions such as $1+1=2$, so the modular method alone cannot finish.
+The Fermat quotient case $j=0$ is settled by a Coleman integration at $7$.
+For $j\ne0$ we combine a cyclotomic $(1-\zeta_{11})$-descent on a genus-five quotient, local images at $11$ in three reduction regimes and a linear functional on simultaneous $11$-adic logarithms.
 The proof is unconditional and computer-assisted; all computations are exact.
 \end{abstract}
 
@@ -591,7 +583,7 @@ Every number in the tables was recomputed by a second implementation, written se
 All scripts used for the computations are publicly available in the repository \url{https://github.com/chromealex/hodge}.
 
 \section*{Methods and use of AI tools}
-\noindent The computations (descents, class group and unit computations, modular-form sieves, Chabauty--Coleman computations), the literature search, a first draft of the arguments and of the text, and independent re-checks of all proofs were carried out with the assistance of an AI system (Claude Opus 5.5, Anthropic) working under the author's direction. Every computation was re-done independently with separate code; all scripts are publicly available in the repository cited above. The author has checked the arguments and takes full responsibility for the content of the manuscript.
+\noindent An AI system (Claude Opus 5.5, Anthropic) was used substantially in the preparation of this manuscript, under the author's direction: for mathematical reasoning and proof development (drafting the arguments, which the author then checked), for the computations (descents, class group and unit computations, modular-form sieves, Chabauty--Coleman computations), for the literature search, for writing and language editing, and for independent re-checks of all proofs. Every computation was re-done independently with separately written code; all scripts are publicly available in the repository cited above. The author has checked the arguments and takes full responsibility for the content of the manuscript.
 
 \begin{thebibliography}{99}
 \bibitem{BD} M.~A.~Bennett and S.~R.~Dahmen, \emph{Klein forms and the generalized superelliptic equation}, Ann. of Math. 177 (2013), 171--239.
@@ -603,9 +595,9 @@ All scripts used for the computations are publicly available in the repository \
 \bibitem{PS} B.~Poonen and E.~F.~Schaefer, \emph{Explicit descent for Jacobians of cyclic covers of the projective line}, J. reine angew. Math. 488 (1997), 141--188.
 \bibitem{RG} M.~Ratcliffe and B.~Grechuk, \emph{Generalised Fermat equation: a survey of solved cases}, arXiv:2412.11933.
 \bibitem{Ribet} K.~A.~Ribet, \emph{On modular representations of $\operatorname{Gal}(\bar\Q/\Q)$ arising from modular forms}, Invent. Math. 100 (1990), 431--476.
-\bibitem{Sil2} J.~H.~Silverman, \emph{Advanced Topics in the Arithmetic of Elliptic Curves}, GTM 151, Springer, 1994.
-\bibitem{S2n} A.~Silaev, \emph{The equations $x^3+y^q=2^n$}, submitted.
 \bibitem{Sch} E.~F.~Schaefer, \emph{Computing a Selmer group of a Jacobian using functions on the curve}, Math. Ann. 310 (1998), 447--471.
+\bibitem{S2n} A.~Silaev, \emph{The equations $x^3+y^q=2^n$}, submitted.
+\bibitem{Sil2} J.~H.~Silverman, \emph{Advanced Topics in the Arithmetic of Elliptic Curves}, GTM 151, Springer, 1994.
 \bibitem{Stoll} M.~Stoll, \emph{Chabauty without the Mordell--Weil group}, in: Algorithmic and Experimental Methods in Algebra, Geometry, and Number Theory, Springer 2017; arXiv:1506.04286.
 \bibitem{Tz} P.~Tzermias, \emph{Parametrization of low-degree points on a Fermat curve}, Acta Arith. 108 (2003), 25--35.
 \bibitem{TzAut} P.~Tzermias, \emph{The group of automorphisms of the Fermat curve}, J. Number Theory 53 (1995), 173--178.
