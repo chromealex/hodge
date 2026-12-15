@@ -69,6 +69,10 @@ P = {
    msc="11D41, 11G30, 11Y50, 11F80, 14H40",
    kw="generalized Fermat equation, Frey curves, Chabauty--Coleman method, cyclotomic descent, Jacobians of superelliptic curves, computer-assisted proof",
    stat=STAT_PLAIN, methods=True, ai_version="Claude Opus 5.5, Anthropic"),
+  "ijnt-beal-family": dict(src="BEALDZ3", out="x3y11-dz3-ijnt",
+   msc="11D41, 11G30, 11Y50, 11F80, 14H40",
+   kw="generalized Fermat equation, Frey curves, Chabauty--Coleman method, cyclotomic descent, Jacobians of superelliptic curves, computer-assisted proof",
+   stat=STAT_PLAIN, methods=True, ai_version="Claude Opus 5.5, Anthropic"),
 }
 def build(key, d):
     if d["src"] == "BEALDZ3":
