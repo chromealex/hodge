@@ -1,0 +1,37 @@
+|Gal| = 8  polgalois: [8, -1, 3, "D(4)"]
+|Stab(Phi_A)| = 2  -> [L^r:Q] = 4
+reflex type of Phi_A: [1, 3]  complex conj on cosets: [1, 0, 3, 2]
+S type [0, 2] other type
+    ('A',) Hg rank 2  H^4 Hodge monomials 1  exceptional 0 []
+    ('A2',) Hg rank 2  H^4 Hodge monomials 1  exceptional 0 []
+    ('S',) Hg rank 2  H^4 Hodge monomials 1  exceptional 0 []
+    ('A', 'A2') Hg rank 4  H^4 Hodge monomials 6  exceptional 0 []
+    ('A', 'S') Hg rank 4  H^4 Hodge monomials 6  exceptional 0 []
+    ('A2', 'S') Hg rank 4  H^4 Hodge monomials 6  exceptional 0 []
+    ('A', 'A2', 'S') Hg rank 4  H^4 Hodge monomials 19  exceptional 4 [(1, 1, 2)]
+S type [0, 3] other type
+    ('A',) Hg rank 2  H^4 Hodge monomials 1  exceptional 0 []
+    ('A2',) Hg rank 2  H^4 Hodge monomials 1  exceptional 0 []
+    ('S',) Hg rank 2  H^4 Hodge monomials 1  exceptional 0 []
+    ('A', 'A2') Hg rank 4  H^4 Hodge monomials 6  exceptional 0 []
+    ('A', 'S') Hg rank 4  H^4 Hodge monomials 6  exceptional 0 []
+    ('A2', 'S') Hg rank 4  H^4 Hodge monomials 6  exceptional 0 []
+    ('A', 'A2', 'S') Hg rank 4  H^4 Hodge monomials 19  exceptional 4 [(1, 1, 2)]
+S type [1, 2] other type
+    ('A',) Hg rank 2  H^4 Hodge monomials 1  exceptional 0 []
+    ('A2',) Hg rank 2  H^4 Hodge monomials 1  exceptional 0 []
+    ('S',) Hg rank 2  H^4 Hodge monomials 1  exceptional 0 []
+    ('A', 'A2') Hg rank 4  H^4 Hodge monomials 6  exceptional 0 []
+    ('A', 'S') Hg rank 4  H^4 Hodge monomials 6  exceptional 0 []
+    ('A2', 'S') Hg rank 4  H^4 Hodge monomials 6  exceptional 0 []
+    ('A', 'A2', 'S') Hg rank 4  H^4 Hodge monomials 19  exceptional 4 [(1, 1, 2)]
+S type [1, 3] reflex type
+    ('A',) Hg rank 2  H^4 Hodge monomials 1  exceptional 0 []
+    ('A2',) Hg rank 2  H^4 Hodge monomials 1  exceptional 0 []
+    ('S',) Hg rank 2  H^4 Hodge monomials 1  exceptional 0 []
+    ('A', 'A2') Hg rank 4  H^4 Hodge monomials 6  exceptional 0 []
+    ('A', 'S') Hg rank 4  H^4 Hodge monomials 6  exceptional 0 []
+    ('A2', 'S') Hg rank 4  H^4 Hodge monomials 6  exceptional 0 []
+    ('A', 'A2', 'S') Hg rank 4  H^4 Hodge monomials 19  exceptional 4 [(1, 1, 2)]
+control A x A x S: 4 35 0
+Phi_A2 equivalent to Phi_A under Aut(L)? False
