@@ -1,0 +1,20 @@
+To the Editors of the European Journal of Mathematics
+
+Dear Editors,
+
+I submit the manuscript "Exceptional Hodge classes on abelian sixfolds: classification and algebraicity of the classes of non-Weil type" for consideration in the European Journal of Mathematics.
+
+Moonen and Zarhin determined the Hodge rings of all complex abelian varieties of dimension at most 5. The manuscript carries out the analogous classification of exceptional Hodge classes in dimension 6 for abelian varieties not of CM type. For simple sixfolds the exceptional classes are Weil classes. For non-simple sixfolds the problem is reduced to finitely many configurations of CM fields and Galois actions, which are enumerated by computer: apart from Weil classes (always split after rescaling the polarization, hence algebraic by Markman's theorem) exactly one new phenomenon occurs, a 4-dimensional space of non-Weil classes on B x P with B a quartic-CM fourfold of signature (2,0),(1,1). Consequently the Hodge conjecture for non-CM abelian sixfolds reduces to non-split Weil classes and to these classes. For nine quartic CM fields, six of them non-cyclotomic, the paper constructs 45 one-parameter families on which the new classes are algebraic for every member, via Schoen's symmetric-square construction.
+
+The manuscript also observes that at the CM points of the remaining non-Galois case the new classes live on a product of three simple CM abelian surfaces whose Hodge groups are pairwise, but not jointly, independent. This case is not covered by the reduction to pairs of factors in the proof of Proposition 2.18 of Ramon Mari (Collect. Math. 59, 2008), which asserts the Hodge conjecture for all products of abelian surfaces (Remark in the section "Consequences and open cases").
+
+A related shorter manuscript on discriminants of Weil structures on cyclic covers is under consideration at another journal (cited as [Si8]); the results do not overlap. A preprint of an earlier version is on Zenodo (doi:10.5281/zenodo.25101936). All finite checks are reproducible with the scripts in the public repository https://github.com/chromealex/hodge.
+
+An AI system (Claude Opus 5.5, Anthropic) was used substantially for computations, literature search, drafting of arguments and independent re-checking; this is declared in the section "Methods and use of AI tools", and I take full responsibility for the content.
+
+The manuscript has not been published and is not under consideration for publication elsewhere.
+
+Sincerely,
+Aleksandr Silaev
+Zillion Whales LLC, Paphos, Cyprus
+chrome.alex@gmail.com
