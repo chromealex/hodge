@@ -1,0 +1,7 @@
+A rank Hg = 2
+A' rank Hg = 2
+S rank Hg = 2
+AxA' rank Hg = 4
+AxS rank Hg = 4
+A'xS rank Hg = 4
+AxA'xS rank Hg = 4
