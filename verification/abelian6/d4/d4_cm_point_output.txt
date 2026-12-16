@@ -1,0 +1,14 @@
+S type [] h2= 6 h4= 19 div-gen= 15 exceptional= 4 {(1, 1, 2): 4}
+S type [] h2= 6 h4= 19 div-gen= 15 exceptional= 4 {(1, 1, 2): 4}
+S type [] h2= 6 h4= 19 div-gen= 15 exceptional= 4 {(1, 1, 2): 4}
+S type [] h2= 6 h4= 19 div-gen= 15 exceptional= 4 {(1, 1, 2): 4}
+control: S with CM by L itself
+ h4= 35 exc= 0
+ h4= 35 exc= 0
+ h4= 35 exc= 0
+ h4= 35 exc= 0
+control: A_Phi x A_Phi x S (same type twice)
+ h4= 35 exc= 0
+ h4= 35 exc= 0
+ h4= 35 exc= 0
+ h4= 35 exc= 0
